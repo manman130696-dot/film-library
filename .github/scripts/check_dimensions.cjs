@@ -56,6 +56,7 @@ const assert=require('node:assert/strict');
     assert.equal(await page.locator('.paletteChoice').count(),5);
     assert.equal(await page.locator('[data-copy-record]').count(),0);
     await page.locator('.paletteChoice').nth(3).click();
+    await page.locator('.recordheader h1').filter({hasText:'黄橙'}).waitFor();
     assert.match(await page.locator('.recordheader h1').innerText(),/黄橙/);
     assert.ok(await page.locator('.colourChip').count()>0);
     await page.goto(origin+'dimensions.html#/record/AF02');
