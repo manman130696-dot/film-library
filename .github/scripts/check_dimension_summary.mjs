@@ -20,7 +20,7 @@ for(let di=0;di<12;di++){
   for(const g of m.groups[di])for(const id of g.ids){assert(records.has(id),`Missing ${id}`);linked.add(id)}
 }
 for(const r of records.values()){
-  assert(linked.has(r.id),`Orphan ${r.id}`);
+  assert(linked.has(r.id)||r.childRecordIds?.every(id=>linked.has(id)),`Orphan ${r.id}`);
   for(const key of ['source','playback','image','video']){
     const value=r[key];if(!value||/^https?:/.test(value))continue;
     await access(path.join(root,value.split(/[?#]/)[0]));
@@ -33,10 +33,47 @@ for(const film of s.coverage){
   for(const id of film.recordIds)assert(records.has(id));
 }
 assert.equal(s.coverage.reduce((n,f)=>n+f.caseCount,0),152);
-assert.equal(m.records.length,154);
+const paletteWindows=s.records.filter(r=>r.parentRecordId);
+assert.equal(paletteWindows.length,20);
+assert.equal(m.records.length,174);
+const reviewed=s.records.filter(r=>r.caseId&&!r.palette);
+assert.equal(reviewed.length,145);
+assert.equal(new Set(reviewed.map(r=>r.prompt)).size,145);
+for(const r of reviewed){
+  assert.notEqual(r.scene,r.understand,`Scene duplicates benefit: ${r.id}`);
+  assert.notEqual(r.fun,r.understand,`Amusement duplicates benefit: ${r.id}`);
+  assert(!r.prompt.startsWith('为 {新内容与明确关系}'),`Generic prompt ${r.id}`);
+  for(const value of Object.values(r.observations))assert(value);
+}
+const memberships=(id,di)=>m.groups[di].filter(g=>g.ids.includes(id));
+assert.match(memberships('SO03',4)[0].name,/群像上方/);
+assert.match(records.get('SO03').prompt,/群像上方/);
+assert(!records.get('SO03').prompt.includes('两侧'));
+assert.match(memberships('SO02',4)[0].name,/竖排名字/);
+assert.match(memberships('AD29',1)[0].name,/提线木偶/);
+assert(!records.get('AD29').observations['人物与物件造型'].includes('折面'));
+assert(memberships('cityride-b09',10).every(g=>g.kind==='focus'));
+assert(memberships('cityride-b02',10).every(g=>g.kind==='fixed'));
+assert(!records.get('cityride-b02').observations['镜头运动'].includes('水纹'));
+assert(memberships('AD02',10).every(g=>g.kind==='virtual'));
+assert(memberships('casetify-c03',6).every(g=>g.kind==='editing'));
+assert(memberships('casetify-c08',6).every(g=>g.kind==='editing'));
+assert.notEqual(memberships('casetify-c03',6)[0].name,memberships('casetify-c08',6)[0].name);
+assert(!records.get('AD27').prompt.includes('霜纹'));
+assert.match(records.get('AD27').prompt,/漏光/);
+assert(!records.get('cognition-gap-c21').observations['文字与图形设计'].includes('折面人物'));
+for(const child of paletteWindows){
+  const parent=records.get(child.parentRecordId);
+  assert(parent.childRecordIds.includes(child.id));
+  assert(child.palette.groups.length===1);
+  const g=child.palette.groups[0];
+  assert.equal(child.start,g.start);assert.equal(child.end,g.end);
+  assert.equal(child.previewCoversRange,g.preview_covers_range);
+  assert(child.prompt.includes(g.colors[0].hex));
+}
 assert.equal(records.get('rhythm-editing').noPrompt,true);
 assert(!m.groups.some((gs,di)=>di!==6&&gs.some(g=>g.ids.includes('rhythm-editing'))));
 assert.equal(records.get('AF02').previewCoversRange,false);
 assert.equal(s.coverage.find(f=>f.id==='deepseek').recordIds.length,0);
 assert(m.groups[10].some(g=>g.ids.includes('cityride-b08')));
-console.log(`PASS: all 152 cases, ${records.size} records, 12 populated dimensions, source links and scope limits.`);
+console.log(`PASS: 152 source cases, 145 individual editorials, 20 palette windows; classifications, timing and source links checked.`);

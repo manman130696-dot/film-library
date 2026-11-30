@@ -6,6 +6,7 @@ on:
       - dimensions.html
       - dimensions-data.js
       - scripts/build-dimension-summary.mjs
+      - references/dimension-editorial.tsv
       - read/films/**
       - .github/scripts/check_dimension_summary.mjs
       - packaging.html
