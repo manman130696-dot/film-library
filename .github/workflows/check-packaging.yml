@@ -10,6 +10,7 @@ on:
       - index.html
       - tools.html
       - .github/scripts/check_dimensions.cjs
+      - .github/scripts/check_categories.cjs
       - .github/workflows/check-packaging.yml
 permissions:
   contents: read
