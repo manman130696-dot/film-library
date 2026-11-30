@@ -1,0 +1,52 @@
+const {chromium}=require('playwright');
+const {spawn}=require('node:child_process');
+const assert=require('node:assert/strict');
+(async()=>{
+  const server=spawn('python3',['.github/scripts/serve_preview.py'],{stdio:'ignore'});
+  let browser;
+  try {
+    for(let i=0;i<100;i++){
+      try{if((await fetch('http://127.0.0.1:8765/dimensions.html')).ok)break;}catch{}
+      await new Promise(r=>setTimeout(r,100));
+    }
+    browser=await chromium.launch({headless:true});
+    const page=await browser.newPage({viewport:{width:1440,height:1000}}), errors=[];
+    page.on('pageerror',e=>errors.push(e.message));
+    const origin='http://127.0.0.1:8765/';
+    for(const name of ['index.html','tools.html']){
+      await page.goto(origin+name);
+      assert.equal(await page.locator('a[href="packaging.html"],a[href="style-references.html"]').count(),0);
+      assert.equal(await page.locator('a[href="dimensions.html"]').count(),2);
+    }
+    await page.goto(origin+'dimensions.html');
+    assert.equal(await page.locator('.dimcard').count(),12);
+    await page.locator('.dimcard a').first().click();
+    assert.ok(await page.locator('.groupcard').count()>1);
+    await page.locator('.groupcard a').first().click();
+    await page.locator('#collectionSearch').fill('no-such-reference-xyz');
+    assert.equal(await page.locator('#searchEmpty').isVisible(),true);
+    await page.locator('#collectionSearch').fill('');
+    await page.locator('.recordcard .textbtn').first().click();
+    assert.equal(await page.locator('#thumbs button').count(),10);
+    for(let i=0;i<10;i++){
+      await page.locator('#thumbs button').nth(i).click();
+      await page.waitForFunction(()=>document.querySelector('#largeImage').complete&&document.querySelector('#largeImage').naturalWidth>0);
+    }
+    await page.locator('#enlarge').click();
+    assert.equal(await page.locator('#lightbox').isVisible(),true);
+    await page.locator('#closeLightbox').click();
+    await page.goto(origin+'dimensions.html#/record/amazon-outline');
+    await page.waitForFunction(()=>document.querySelector('video').readyState>=1);
+    assert.ok((await page.locator('a[href*="case=amazonia-broll-01"]').count())>0);
+    await page.goto(origin+'dimensions.html#/dimension/10');
+    assert.equal(await page.locator('.empty').isVisible(),true);
+    await page.goto(origin+'dimensions.html#/notes');
+    assert.equal(await page.locator('[data-copy-template]').count(),1);
+    await page.goto(origin+'packaging.html');
+    await page.waitForURL('**/dimensions.html');
+    await page.goto(origin+'style-references.html');
+    await page.waitForURL('**/dimensions.html#/record/travel-card');
+    assert.deepEqual(errors,[]);
+    console.log('PASS: unified navigation, 12 dimensions, collections, search, 10 images, original playback and retired URLs');
+  } finally {if(browser)await browser.close();server.kill();}
+})().catch(e=>{console.error(e);process.exitCode=1;});
