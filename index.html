@@ -198,8 +198,23 @@ a.nav-button{text-decoration:none}.sidebar{overflow-y:auto}.resource-label{margi
   }
   function reset(){direction='all';tag='all';$('#search').value='';$('#status-filter').value='all';render();}
   function jump(time){
+    const t=Number(time)||0;
+    const isLocal = player.dataset.full==='true' && !player.dataset.clipStart;
+    const clip = !isLocal && selected.referenceClips?.find(c=>c.sourceStart<=t+.001 && t<c.sourceEnd);
+    if(clip){
+      const url=new URL(clip.url,document.baseURI).href;
+      if(player.src!==url){player.src=url;player.dataset.fallback='false';}
+      player.dataset.clipStart=String(clip.sourceStart);player.dataset.full='false';
+      $('#playback-label').textContent='参考片段 · 原片 '+clock(clip.sourceStart)+'–'+clock(clip.sourceEnd);
+      $('#playback-notice').hidden=true;
+      const currentId=selected.id;
+      const seekClip=()=>{if(selected?.id!==currentId||player.src!==url)return;player.currentTime=Math.max(0,t-clip.sourceStart);player.play().catch(()=>{});};
+      if(player.readyState)seekClip();else player.addEventListener('loadedmetadata',seekClip,{once:true});
+      return;
+    }
+    if(player.dataset.clipStart){delete player.dataset.clipStart;player.src=asset(selected.preview);player.dataset.full=String(selected.fullPreview);$('#playback-label').textContent=selected.fullPreview?'完整轻量预览':'原片前10秒预览';}
     const currentId=selected?.id, currentSource=player.src;
-    const t=Number(time)||0;if(!selected.preview&&player.dataset.full!=='true'){$('#playback-notice').hidden=false;$('#playback-notice').textContent='视频待确认公开；选择本地完整原片后即可按时间回看。';return;}const max=player.dataset.full==='true'?selected.duration:selected.previewDuration;
+    if(!selected.preview&&player.dataset.full!=='true'){$('#playback-notice').hidden=false;$('#playback-notice').textContent='视频待确认公开；选择本地完整原片后即可按时间回看。';return;}const max=player.dataset.full==='true'?selected.duration:selected.previewDuration;
     if(t>=max){$('#playback-notice').hidden=false;$('#playback-notice').textContent=`当前播放的是前10秒预览，原片对应位置是 ${clock(t)}。可选择完整原片后跳转；右侧资料可直接查看。`;return;}
     const seek=()=>{if(!selected||selected.id!==currentId||player.src!==currentSource)return;if(Number.isFinite(player.duration)&&t>=player.duration){$('#playback-notice').hidden=false;$('#playback-notice').textContent='这个位置超出当前预览，选择完整原片后即可跳转。';return;}player.currentTime=t;player.play().catch(()=>{});};
     if(player.readyState)seek();else player.addEventListener('loadedmetadata',seek,{once:true});
@@ -258,7 +273,7 @@ ${c.apply||'根据新片的叙事重点调整元素、版式与节奏。'}
     panel.scrollTop=0;
   }
   function openVideo(id,caseId){
-    const v=byId[id];if(!v)return;selected=v;
+    const v=byId[id];if(!v)return;selected=v;delete player.dataset.clipStart;
     $$('.detail-tabs button').forEach(b=>{b.hidden=(v.excludedAnalysis||[]).includes(b.dataset.detailTab)||(b.dataset.detailTab==='visuals'&&(v.excludedAnalysis||[]).includes('cases')&&!data.cases.some(c=>c.videoId===v.id&&c.visualAnnotations));});promptIndex=0;tab=caseId?'cases':'overview';analysisMode='overview';player.dataset.fallback='false';
     $('#detail-title').textContent=v.title;$('#detail-subtitle').textContent=v.subtitle||v.summary;$('#detail-categories').textContent=v.categories.join(' / ');$('#detail-eyebrow').textContent='我的片库 · 作品档案';
     const references=data.cases.filter(c=>c.videoId===v.id), annotated=references.filter(c=>c.visualAnnotations);
@@ -271,7 +286,7 @@ ${c.apply||'根据新片的叙事重点调整元素、版式与节奏。'}
     updateDetailSave();renderPanel();if(!detail.open)detail.showModal();
     if(caseId){const c=data.cases.find(c=>c.id===caseId);if(c&&c.kind!=='palette')jump(c.start);requestAnimationFrame(()=>document.getElementById('case-'+caseId)?.scrollIntoView({block:'start'}));}
   }
-  player.addEventListener('error',()=>{if(!selected||!detail.open||!player.hasAttribute('src')||!selected.preview)return;if(player.dataset.fallback!=='true'){player.dataset.fallback='true';player.src=asset(selected.preview);player.dataset.full=String(selected.fullPreview);$('#playback-label').textContent=selected.fullPreview?'完整轻量预览':'原片前10秒预览';$('#playback-notice').hidden=false;$('#playback-notice').textContent='当前浏览器未能打开本地原片，已切换到随附的兼容预览。可用“选择完整原片”重新指定视频。';}});
+  player.addEventListener('error',()=>{if(!selected||!detail.open||!player.hasAttribute('src')||!selected.preview)return;if(player.dataset.fallback!=='true'){player.dataset.fallback='true';delete player.dataset.clipStart;player.src=asset(selected.preview);player.dataset.full=String(selected.fullPreview);$('#playback-label').textContent=selected.fullPreview?'完整轻量预览':'原片前10秒预览';$('#playback-notice').hidden=false;$('#playback-notice').textContent='当前浏览器未能打开本地原片，已切换到随附的兼容预览。可用“选择完整原片”重新指定视频。';}});
   detail.addEventListener('close',()=>{player.pause();player.removeAttribute('src');player.load();player.dataset.fallback='false';selected=null;});
   document.addEventListener('click',e=>{
     const b=e.target.closest('button');if(!b)return;
@@ -298,7 +313,7 @@ ${c.apply||'根据新片的叙事重点调整元素、版式与节奏。'}
   $('#detail-panel').addEventListener('click',e=>{if(e.target.closest('#copy-prompt'))copyText((prompts[selected.id]||[])[promptIndex]?.text||'');});
   $('#copy-detail').addEventListener('click',()=>copyText([selected.title,selected.summary,selected.preference,...(selected.topics||[]).map(t=>t.title+'\n'+t.observed+'\n'+t.meaning+'\n'+t.apply)].join('\n\n')));
   $('#choose-video').addEventListener('click',()=>$('#video-input').click());
-  $('#video-input').addEventListener('change',e=>{const f=e.target.files[0];if(f){player.src=URL.createObjectURL(f);player.dataset.full='true';player.dataset.fallback='false';$('#playback-label').textContent='选择的完整原片';$('#playback-notice').hidden=true;}});
+  $('#video-input').addEventListener('change',e=>{const f=e.target.files[0];if(f){delete player.dataset.clipStart;player.src=URL.createObjectURL(f);player.dataset.full='true';player.dataset.fallback='false';$('#playback-label').textContent='选择的完整原片';$('#playback-notice').hidden=true;}});
   $('#open-original-report').addEventListener('click',()=>{const report=local[selected.id]?.report||selected.report;if(report)window.open(report,'_blank','noopener');});
   $('#export-catalog').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({videos:videos.map(v=>({title:v.title,status:v.statusLabel,categories:v.categories,tags:v.tags,preference:v.preference})),saved:[...saved]},null,2)],{type:'application/json'}));a.download='片库清单.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);});
   document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA'].includes(e.target.tagName)&&!detail.open){e.preventDefault();$('#search').focus();}});

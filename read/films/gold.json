@@ -14,12 +14,28 @@
   ],
   "preference": "具体喜欢的片段、节奏与声音维度仍待确认。",
   "visual_annotation_count": 0,
+  "reference_clips": [
+    {
+      "sourceStart": 45,
+      "sourceEnd": 56,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/gold/clip-01.mp4",
+      "duration": 11,
+      "sha256": "09cc4353daebff1fbe7f8eb6f078f484c7db62c70f43ad9f425db011cecf8d2d"
+    },
+    {
+      "sourceStart": 1619.5,
+      "sourceEnd": 1627,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/gold/clip-02.mp4",
+      "duration": 7.5,
+      "sha256": "f678d78a7311c58d7e2f41e770496c0a5e54f0fd1b9a44e3796e786022543c5c"
+    }
+  ],
   "duration": 2080.33033,
   "preview_duration": 10,
   "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=gold",
   "report_url": null,
-  "preview_url": null,
-  "preview_access": "existing_library_viewer",
+  "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/gold-preview.mp4",
+  "preview_access": "direct_file",
   "poster_url": "https://manman130696-dot.github.io/film-library/read/images/48fbd914f8ded2ecee16085b.svg",
   "details_json": "https://manman130696-dot.github.io/film-library/read/films/gold.json",
   "details_html": "https://manman130696-dot.github.io/film-library/read/films/gold.html",
@@ -41,7 +57,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/gold.html#GO01",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=gold&case=GO01",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/d3855c91bd349cecc6c9f67d.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/gold/clip-01.mp4",
+      "playback_start": 0,
+      "playback_end": 11,
+      "playback_source_start": 45,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "蒙面矿工的眼睛在中央，黄金和矿工分列脸部两侧，较小英文分别在下。",
         "typography": "中文有明显笔触与不规则轮廓，白中文字和黄色英文区分层级。",
@@ -68,7 +88,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/gold.html#GO02",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=gold&case=GO02",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/c229bacc2d32db69c7b13a33.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/gold/clip-02.mp4",
+      "playback_start": 0,
+      "playback_end": 7.5,
+      "playback_source_start": 1619.5,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "章序在上，黄金交易链为主要字组，小英文在下，实景道路与航拍继续变化。",
         "typography": "白色主字有笔触，字号差建立章序、章名、译文三层。",

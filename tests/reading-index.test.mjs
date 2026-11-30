@@ -30,12 +30,15 @@ test('existing observations remain exact, suggestions stay separate and annotati
   assert.equal(resource.broll_status, 'existing_new_work_suggestion_not_original_motion');
 });
 
-test('a screenshot beyond the public preview does not claim playable video coverage', () => {
+test('a reference beyond the opening preview plays its own clip with original time mapping', () => {
   const film = JSON.parse(text('read/films/songmont.json'));
   const c = film.cases.find(c => c.id === 'SO02');
-  assert.equal(c.preview_covers_range, false);
-  assert.equal(film.preview_access, 'existing_library_viewer');
-  assert.equal(film.preview_url, null);
+  assert.equal(c.preview_covers_range, true);
+  assert.equal(film.preview_access, 'direct_file');
+  assert.ok(film.preview_url.endsWith('media/legacy/songmont-preview.mp4'));
+  assert.ok(c.playback_url.includes('media/legacy/songmont/'));
+  assert.equal(c.playback_start,0);
+  assert.ok(Math.abs(c.playback_end-(c.end-c.start))<.001);
   assert.ok(c.image_url.startsWith(SITE + 'read/images/'));
   assert.ok(c.viewer_url.includes('video=songmont&case=SO02'));
 });

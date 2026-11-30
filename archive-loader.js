@@ -55,6 +55,16 @@ window.FILM_LIBRARY_READY = (async () => {
     };
     data.cases = [palette, ...data.cases.filter(item => item.id !== palette.id)];
   }
+  const clipsResponse = await fetch(new URL('entries/legacy-clips.json', document.baseURI));
+  if (!clipsResponse.ok) throw new Error('Reference clips HTTP ' + clipsResponse.status);
+  const legacyClips = await clipsResponse.json();
+  for (const video of data.videos) {
+    const media = legacyClips.films[video.id];
+    if (!media) continue;
+    video.preview = media.preview;
+    video.previewDuration = media.previewDuration;
+    video.referenceClips = media.clips;
+  }
   data.categories = config.categories;
   data.updatedAt = '2026-11-27';
   window.FILM_LIBRARY = data;

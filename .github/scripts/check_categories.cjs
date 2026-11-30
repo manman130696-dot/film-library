@@ -53,7 +53,7 @@ const fs = require('node:fs');
     assert.ok((await page.locator('#detail-panel').innerText()).length > 100);
     await page.locator('#tab-prompts').click();
     assert.ok((await page.locator('#prompt-content').inputValue()).length > 100);
-    assert.ok((await page.locator('#detail-video').getAttribute('src')).startsWith('data:video/'));
+    assert.ok((await page.locator('#detail-video').getAttribute('src')).endsWith('media/legacy/songmont-preview.mp4'));
     await page.locator('#detail-close').click();
     await page.locator('#clear-filters').click();
     assert.equal(await cards.count(), 17);

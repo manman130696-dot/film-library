@@ -15,12 +15,63 @@
   ],
   "preference": "喜欢整体风格、音乐音效、包装与动效；作为短片或Vlog本身学习，不预设套内容。",
   "visual_annotation_count": 0,
+  "reference_clips": [
+    {
+      "sourceStart": 32.77,
+      "sourceEnd": 35.6,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-01.mp4",
+      "duration": 2.833333,
+      "sha256": "1bafee5b0a147f8cb373602c4169c6c22627e292e0d61caea6533fb055e6a5e1"
+    },
+    {
+      "sourceStart": 132,
+      "sourceEnd": 137.6,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-02.mp4",
+      "duration": 5.6,
+      "sha256": "0b163258ef0736d53b773e4bee79b0dac4e2149181c05a8ddf684b4d89a2f588"
+    },
+    {
+      "sourceStart": 453.4,
+      "sourceEnd": 459.23,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-03.mp4",
+      "duration": 5.833333,
+      "sha256": "425a5b4693719f36181c9824040caa385ec93123052562034ce7b9aa63c17315"
+    },
+    {
+      "sourceStart": 1368.4,
+      "sourceEnd": 1371,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-04.mp4",
+      "duration": 2.6,
+      "sha256": "e7d8bbb4f8e6f6356b791ecca2a198fbaa18f8c900fbc2ddba6a5c3d110bedd9"
+    },
+    {
+      "sourceStart": 1688.5,
+      "sourceEnd": 1694.1,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-05.mp4",
+      "duration": 5.6,
+      "sha256": "3cf842eaf9d9f2e53e5ba80963d51955a178955fa2eda8be43b5adb2ec3dd872"
+    },
+    {
+      "sourceStart": 1745.6,
+      "sourceEnd": 1748,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-06.mp4",
+      "duration": 2.4,
+      "sha256": "7697d83cfff7b18dc8043797dce49f0db9497ca26b9a45aea87e35d6c708522f"
+    },
+    {
+      "sourceStart": 1937.5,
+      "sourceEnd": 1940.5,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-07.mp4",
+      "duration": 3,
+      "sha256": "d75cc2f64b8f14c05bc4b41c11c386e8293ba79c54e6d5c3b6373ccdcff54860"
+    }
+  ],
   "duration": 2041.241241,
   "preview_duration": 10,
   "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=sail",
   "report_url": null,
-  "preview_url": null,
-  "preview_access": "existing_library_viewer",
+  "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/sail-preview.mp4",
+  "preview_access": "direct_file",
   "poster_url": "https://manman130696-dot.github.io/film-library/read/images/801d39f3e620f45f5525c173.svg",
   "details_json": "https://manman130696-dot.github.io/film-library/read/films/sail.json",
   "details_html": "https://manman130696-dot.github.io/film-library/read/films/sail.html",
@@ -41,7 +92,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/sail.html#SA01",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=sail&case=SA01",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/a8dbabf59d9adcd5f4e4cc3c.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-01.mp4",
+      "playback_start": 0,
+      "playback_end": 2.8299999999999983,
+      "playback_source_start": 32.77,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "海面与船队作为底片，蓝色大陆覆盖其上，白色地名随尺度变化出现。",
         "typography": "地图填色与白色小地名有明度区别，底部字幕保持解释职能。",
@@ -69,7 +124,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/sail.html#SA02",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=sail&case=SA02",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/b93c88f990a4d7acc27b1ae7.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-02.mp4",
+      "playback_start": 0,
+      "playback_end": 5.599999999999994,
+      "playback_source_start": 132,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "倾斜海面和白帆提供构图方向，大型主题字先居中；后续字号收小，最后系列标志稳定。",
         "typography": "大形象、小字与标志分三个字级，白字依靠较暗海面获得识读。",
@@ -97,7 +156,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/sail.html#SA04",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=sail&case=SA04",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/904fdcc1c22e17ad3a708a5d.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-03.mp4",
+      "playback_start": 0,
+      "playback_end": 5.830000000000041,
+      "playback_source_start": 453.4,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "左右巨大升、帆两字留出中间槽位，悬赏海报占中轴，Part.2在顶端小一层；海浪仍在后方。",
         "typography": "两侧白字很大，中间海报偏黄，与蓝灰尾浪形成色块对照。",
@@ -125,7 +188,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/sail.html#SA05",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=sail&case=SA05",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/4189c232775d1735f4bcd581.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-04.mp4",
+      "playback_start": 0,
+      "playback_end": 2.599999999999909,
+      "playback_source_start": 1368.4,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "人物与海面占主体，左下蓝紫底条承托引号、两行观点和小署名。",
         "typography": "引号最大，正文次之，署名较小，卡片与底部常规字幕有所区隔。",
@@ -152,7 +219,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/sail.html#SA06",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=sail&case=SA06",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/2697dd9697fbe1a90c6e907a.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-05.mp4",
+      "playback_start": 0,
+      "playback_end": 5.599999999999909,
+      "playback_source_start": 1688.5,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "窄窗提供横向亮线，身体和床在暗部，DAY 2只占左下一个小区域。",
         "typography": "白色短字与暗底形成足够对比，无需占满屏幕。",
@@ -180,7 +251,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/sail.html#SA07",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=sail&case=SA07",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/40f242e6828cf60e24634a06.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-06.mp4",
+      "playback_start": 0,
+      "playback_end": 2.400000000000091,
+      "playback_source_start": 1745.6,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "海天线和岸边提供大留白，白线从画面中部弯向远处，地点字在其上。",
         "typography": "手写感地名与箭头成组，底部字幕继续解释位置。",
@@ -208,7 +283,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/sail.html#SA08",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=sail&case=SA08",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/84f5716ab05c4bf9516d830a.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-07.mp4",
+      "playback_start": 0,
+      "playback_end": 3,
+      "playback_source_start": 1937.5,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "窄栏占左侧，文字在上、黑白照片在下，右侧保留现场人物与海面。",
         "typography": "粉紫渐变资料区与黑白照片分层，现场字幕另在底部。",

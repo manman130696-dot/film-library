@@ -2,14 +2,15 @@
   "schema_version": 1,
   "title": "满的片库 · 视觉参考读取入口",
   "updated_at": "2026-11-27",
-  "source_digest": "09bb696c8778cab4ed83ef3a70aba217cfdc5e51c055d5f71b42aebd7af89bd5",
+  "source_digest": "7f80a8c3c19b8130382cc9a18d8b62ecda29b491f26ef1a7a83099a56e356836",
   "source_files": {
-    "archive-loader.js": "08610896017a66893327f18447d91cb5baa6ff3a3f1f3fc3d71ec00b9995e192",
+    "archive-loader.js": "057d3c4c8b2e76bffc1e0f510ec3e40e1eaf06d90d19f04a8f254e60346f1c67",
     "entries/amazonia.json": "3fcf4134edaa26246dc1ba2c49762742585f382b22e051155a07e0cf264c9382",
     "entries/casetify.json": "d241e1c6adfeca6bb9ddc3247b15795a89100d5a8d89172024689a05f0fd4b35",
     "entries/cityride.json": "a49fd1f76e24784f19ac58f5dfe83a238afde9000be5532c113c5b253de62c8b",
     "entries/cognition-gap.json": "ad1173a95df5d4bbc7dc16e4431d6721c9c54f77128c2feb40ca7582a17fc415",
     "entries/five-digit-rhythm.json": "1330943d489d67a21fee8a1a0deea8a6b3edcd1d366feae7c0d779254a5a4b45",
+    "entries/legacy-clips.json": "3d879b41324b7fb7afce65b8d4b0fab37a4d5cb3e6bcc620042b989a257091c7",
     "entries/palette-references.json": "df04e09cb317ea15f7dd12c2547a79e761096ecf02f06bdb5d4bdab5f32e2d1a",
     "film-library-public/index.html": "94a77a0757fb8f212ffd73c69df703d4c10acc5bb0c963aef8d4bac10de7ff17",
     "style-references/references.json": "12dff26d5b321a309a2f6ec8670f56232c0f70be92a97dbed9958fba2c53d9e7",
@@ -47,6 +48,7 @@
       ],
       "preference": "用户原话：“这条视频是审美短片，同时看他的b镜以及包装设计，还有配色”。按审美短片收录；明确参考B镜、包装设计、配色。未将本次需求推广为用户喜欢全部元素或认可片中宣传事实。",
       "visual_annotation_count": 1,
+      "reference_clips": [],
       "duration": 53.466667,
       "preview_duration": 53.466667,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=amazonia",
@@ -263,6 +265,7 @@
       ],
       "preference": "用户原话：“这个视频的剪辑节奏很好”。已确认喜欢剪辑节奏；本条不做包装分析，不提供包装提示词，不加入包装与B镜案例。",
       "visual_annotation_count": 0,
+      "reference_clips": [],
       "duration": 77.177177,
       "preview_duration": 77.177177,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=five-digit-rhythm",
@@ -294,6 +297,7 @@
       ],
       "preference": "用户原话：“这个创意短片挺好的”。已确认整体喜欢这条创意短片；手作拼贴、照片收纳等名称为拉片归纳，具体偏好维度未逐项确认。本次明确“不用声音”，只参考画面、镜头、转场与包装方法。",
       "visual_annotation_count": 0,
+      "reference_clips": [],
       "duration": 27.566667,
       "preview_duration": 27.566667,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=casetify",
@@ -511,6 +515,7 @@
       ],
       "preference": "用户原话：“这个动效包装做的很好，可以作为一个包装风格的方向，这种包装风格可以用在b镜里”。已确认：喜欢动效包装，可作为B镜风格方向。深蓝编辑式拼贴、灰阶折面人物等名称是分析归纳，未逐项确认。",
       "visual_annotation_count": 0,
+      "reference_clips": [],
       "duration": 372.9,
       "preview_duration": 372.9,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cognition-gap",
@@ -916,6 +921,7 @@
       ],
       "preference": "用户原话：“我很喜欢这种风格”“这个片子有些镜头可以用作b镜”。本次归纳：暖色城市生活感、人物稳定的跟拍、低机位细节、白边照片与圆角视窗。具体维度尚未逐项获得用户确认。",
       "visual_annotation_count": 0,
+      "reference_clips": [],
       "duration": 172.172172,
       "preview_duration": 172.172172,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cityride",
@@ -1270,12 +1276,13 @@
       ],
       "preference": "喜欢前10秒片头和整套包装；只作为可选制作方式之一，不设默认风格。",
       "visual_annotation_count": 0,
+      "reference_clips": [],
       "duration": 122.233333,
-      "preview_duration": 122.233333,
+      "preview_duration": 122.252993,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=autumn",
       "report_url": null,
-      "preview_url": null,
-      "preview_access": "existing_library_viewer",
+      "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/autumn-preview.mp4",
+      "preview_access": "direct_file",
       "poster_url": "https://manman130696-dot.github.io/film-library/read/images/b62f0ce177b7612b02d579e3.svg",
       "details_json": "https://manman130696-dot.github.io/film-library/read/films/autumn.json",
       "details_html": "https://manman130696-dot.github.io/film-library/read/films/autumn.html",
@@ -1365,12 +1372,154 @@
       ],
       "preference": "用户指定本片B镜做法可供以后需要时借鉴。",
       "visual_annotation_count": 0,
+      "reference_clips": [
+        {
+          "sourceStart": 0,
+          "sourceEnd": 15.95,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-01.mp4",
+          "duration": 15.966667,
+          "sha256": "25194c2a3220d88971fb59d42b0cea04abc1e557ef76110d43ed7f52303c648e"
+        },
+        {
+          "sourceStart": 46.5,
+          "sourceEnd": 52.2,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-02.mp4",
+          "duration": 5.7,
+          "sha256": "a1a226dbf40b4875edb361d8689ea294d1b9abf93032b49415dcc65a85f73cc0"
+        },
+        {
+          "sourceStart": 53,
+          "sourceEnd": 79.35,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-03.mp4",
+          "duration": 26.366667,
+          "sha256": "1d08017ad028e846014ea2a4e65f86e6f7ea74c592e478324a72e1a7a8556169"
+        },
+        {
+          "sourceStart": 80.4,
+          "sourceEnd": 83.45,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-04.mp4",
+          "duration": 3.066667,
+          "sha256": "76e6d07c6bd413dfa3cc8755fbf88a6795ac3a8344e3c4f2e949d12cdf255bc7"
+        },
+        {
+          "sourceStart": 98.7,
+          "sourceEnd": 115.2,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-05.mp4",
+          "duration": 16.5,
+          "sha256": "e38e9289d33ed05b1870aa3d250141029411eb92ff489c82cca8b3440a4de1d6"
+        },
+        {
+          "sourceStart": 312.15,
+          "sourceEnd": 326.45,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-06.mp4",
+          "duration": 14.3,
+          "sha256": "2150230cacd76e6fe8a486483602baffdcd16010b389617d09a1a750302ca2c9"
+        },
+        {
+          "sourceStart": 339.8,
+          "sourceEnd": 350.05,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-07.mp4",
+          "duration": 10.266667,
+          "sha256": "54ffcd06d67e60a2c3decf05d1dc3d1fad995ac431790d696abe51842fd9fb2c"
+        },
+        {
+          "sourceStart": 357.5,
+          "sourceEnd": 372.3,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-08.mp4",
+          "duration": 14.8,
+          "sha256": "b1ad8a993ec2f38c855198ffa2c8d6248894d81f9ff1b5e636a41cbdd44e1eec"
+        },
+        {
+          "sourceStart": 400.2,
+          "sourceEnd": 449.8,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-09.mp4",
+          "duration": 49.6,
+          "sha256": "4af7ae9303087cbc010ad17d5ce966ec1bb669c3b80ac39beec9f6aad02fa4c9"
+        },
+        {
+          "sourceStart": 466.8,
+          "sourceEnd": 472.35,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-10.mp4",
+          "duration": 5.566667,
+          "sha256": "c346fe87b6dab120005bd187386b8ec46a2869bdca3eab8c3e1185403221b072"
+        },
+        {
+          "sourceStart": 578.05,
+          "sourceEnd": 590.2,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-11.mp4",
+          "duration": 12.166667,
+          "sha256": "a813e047d01658b986f96d90da5f69c939d439efb0c5c4bb25cd08e5499c5c43"
+        },
+        {
+          "sourceStart": 602.8,
+          "sourceEnd": 624.9,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-12.mp4",
+          "duration": 22.1,
+          "sha256": "2694602c4bd7771bc75c424567d372e36636d3977ca6e4b286ce20f7f58fb667"
+        },
+        {
+          "sourceStart": 682.3,
+          "sourceEnd": 693.4,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-13.mp4",
+          "duration": 11.1,
+          "sha256": "8b8ed2f114fd77005545bf6ad5c08ddbb0f1ab14853550f740ab0872a94b82e0"
+        },
+        {
+          "sourceStart": 697.4,
+          "sourceEnd": 725.65,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-14.mp4",
+          "duration": 28.266667,
+          "sha256": "84c8c291f1e35452f089c0f0464415245dacb34e5a28727d4132b21be0a51c7d"
+        },
+        {
+          "sourceStart": 741.8,
+          "sourceEnd": 752.4,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-15.mp4",
+          "duration": 10.6,
+          "sha256": "90fc1841d7b61699ae68504a39405ecbbb2a5c8d17c139f634b6fb38242b12ff"
+        },
+        {
+          "sourceStart": 768,
+          "sourceEnd": 779.3,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-16.mp4",
+          "duration": 11.3,
+          "sha256": "65fbfa8f5ffb5df0e514336bc34622858037d9bdde1aa40c4127b65b277c1256"
+        },
+        {
+          "sourceStart": 781.5,
+          "sourceEnd": 790.6,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-17.mp4",
+          "duration": 9.1,
+          "sha256": "271c463584a21c260a043ba8f9fc4ba31463819e7db0ea9aa011f659b5daac6d"
+        },
+        {
+          "sourceStart": 905.4,
+          "sourceEnd": 916.1,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-18.mp4",
+          "duration": 10.7,
+          "sha256": "1b8995a393e697d715a7d765f5cdc2c6b1853f9e5e7fef5ef25b90b77c10c5ab"
+        },
+        {
+          "sourceStart": 928.4,
+          "sourceEnd": 941.65,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-19.mp4",
+          "duration": 13.266667,
+          "sha256": "d4cdf10b54412a5afe1ed3d5d4b502ca4a480d8e0bc6a27bf0290ad20df37de7"
+        },
+        {
+          "sourceStart": 944.3,
+          "sourceEnd": 948.45,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/appads/clip-20.mp4",
+          "duration": 4.166667,
+          "sha256": "0cc620ec7d546a479ad584bd8ef75c1bf30e7162c896a5df570d3b24c282f893"
+        }
+      ],
       "duration": 992.7,
       "preview_duration": 10,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=appads",
       "report_url": null,
-      "preview_url": null,
-      "preview_access": "existing_library_viewer",
+      "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/appads-preview.mp4",
+      "preview_access": "direct_file",
       "poster_url": "https://manman130696-dot.github.io/film-library/read/images/857129be65a79afa2d2cfa71.svg",
       "details_json": "https://manman130696-dot.github.io/film-library/read/films/appads.json",
       "details_html": "https://manman130696-dot.github.io/film-library/read/films/appads.html",
@@ -1853,12 +2002,77 @@
       ],
       "preference": "喜欢截图对应的花字、画面组合、结构与留白；不扩大为喜欢每个单独元素。",
       "visual_annotation_count": 0,
+      "reference_clips": [
+        {
+          "sourceStart": 8.908909,
+          "sourceEnd": 10.910911,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/songmont/clip-01.mp4",
+          "duration": 2.001995,
+          "sha256": "b6fba5eb862d1b7ed3c83890a6be36a15bf97d9ad8133e13fc4fbb0a5bee1788"
+        },
+        {
+          "sourceStart": 13.14648,
+          "sourceEnd": 17.717718,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/songmont/clip-02.mp4",
+          "duration": 4.571247,
+          "sha256": "84fa1267d90c9477a054bf914faa74fd328064346584446e51c690115262ef04"
+        },
+        {
+          "sourceStart": 19.119119,
+          "sourceEnd": 21.42022,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/songmont/clip-03.mp4",
+          "duration": 2.301111,
+          "sha256": "3ac1cf8a73a6fbb11810f2dc0b080772f9072e1ef3a9476ca7799ad670ef48f1"
+        },
+        {
+          "sourceStart": 32.132132,
+          "sourceEnd": 33.732533000000004,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/songmont/clip-04.mp4",
+          "duration": 1.600408,
+          "sha256": "1a8d5dc29401a6d0c5dc9c1469ddde6c195cff946279475bbf202d24e0e32f97"
+        },
+        {
+          "sourceStart": 40.674007,
+          "sourceEnd": 43.910577,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/songmont/clip-05.mp4",
+          "duration": 3.236576,
+          "sha256": "6ea7389d117c73247180a4a0985ae5bc8898db0b46964063cf81a1158b160e35"
+        },
+        {
+          "sourceStart": 44.177511,
+          "sourceEnd": 81.313447,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/songmont/clip-06.mp4",
+          "duration": 37.135941,
+          "sha256": "c776acb976fe68d9c6581a52441ee8407909a42cf50250acfcb95ce7fe77fb91"
+        },
+        {
+          "sourceStart": 88.121455,
+          "sourceEnd": 89.52165500000001,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/songmont/clip-07.mp4",
+          "duration": 1.400204,
+          "sha256": "5f9b42063979431e47a9c262314bc32d41f3baada46ec1d2b957e02de815d602"
+        },
+        {
+          "sourceStart": 90.156823,
+          "sourceEnd": 91.623757,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/songmont/clip-08.mp4",
+          "duration": 1.466939,
+          "sha256": "20d7b6d2d9c04ce95261d498eee9e046edc7a65225b685d9c6f7179608411a9a"
+        },
+        {
+          "sourceStart": 91.891892,
+          "sourceEnd": 94.893694,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/songmont/clip-09.mp4",
+          "duration": 3.001791,
+          "sha256": "496ea0d2cde27947392c04bf30160234053128ef4b1c5edb0041c6b7c69fb58f"
+        }
+      ],
       "duration": 134.334334,
       "preview_duration": 10,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=songmont",
       "report_url": null,
-      "preview_url": null,
-      "preview_access": "existing_library_viewer",
+      "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/songmont-preview.mp4",
+      "preview_access": "direct_file",
       "poster_url": "https://manman130696-dot.github.io/film-library/read/images/7caa560b475a46dda1675bbc.svg",
       "details_json": "https://manman130696-dot.github.io/film-library/read/films/songmont.json",
       "details_html": "https://manman130696-dot.github.io/film-library/read/films/songmont.html",
@@ -2122,12 +2336,49 @@
       ],
       "preference": "用户明确喜欢这篇视频的动画；纸艺等具体特点是分析归纳。",
       "visual_annotation_count": 0,
+      "reference_clips": [
+        {
+          "sourceStart": 19,
+          "sourceEnd": 21,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/whale/clip-01.mp4",
+          "duration": 2,
+          "sha256": "3263cee31de9ba2404c358926956cfb66f35dde72e409a27b197d42028149dc1"
+        },
+        {
+          "sourceStart": 34,
+          "sourceEnd": 39.5,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/whale/clip-02.mp4",
+          "duration": 5.5,
+          "sha256": "4f93efdaa48b55beaf0dd747ff8bf05a8cd9d061af76bb47df5fb8f943742357"
+        },
+        {
+          "sourceStart": 122,
+          "sourceEnd": 125,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/whale/clip-03.mp4",
+          "duration": 3,
+          "sha256": "9b5ca4321e122dadffbc094f80994e47708d0e4b1a10f38d6afb06f0f814c33d"
+        },
+        {
+          "sourceStart": 164.5,
+          "sourceEnd": 168.3,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/whale/clip-04.mp4",
+          "duration": 3.8,
+          "sha256": "847035b3d0a2374e15e07167c463721f1a051cb5a1a2298517edbb5162162c04"
+        },
+        {
+          "sourceStart": 175.8,
+          "sourceEnd": 177.3,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/whale/clip-05.mp4",
+          "duration": 1.5,
+          "sha256": "3f4a71c1d9554eeda80c0505082ce6f8dfed932703b29d93a01b04cd02c4859c"
+        }
+      ],
       "duration": 183.666667,
       "preview_duration": 10,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=whale",
       "report_url": null,
-      "preview_url": null,
-      "preview_access": "existing_library_viewer",
+      "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/whale-preview.mp4",
+      "preview_access": "direct_file",
       "poster_url": "https://manman130696-dot.github.io/film-library/read/images/d04f531189b5275aeb92d5d6.svg",
       "details_json": "https://manman130696-dot.github.io/film-library/read/films/whale.json",
       "details_html": "https://manman130696-dot.github.io/film-library/read/films/whale.html",
@@ -2247,12 +2498,21 @@
       ],
       "preference": "喜欢本片节奏、配音与音效搭配，希望以后用于类似前奏；具体声音听辨仍待补。",
       "visual_annotation_count": 0,
+      "reference_clips": [
+        {
+          "sourceStart": 0,
+          "sourceEnd": 64.68,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/sapeur/clip-01.mp4",
+          "duration": 64.68,
+          "sha256": "b3ba51ee139064a9e733df90c042c6f3a48f5e51cb92f7d3da4e09136792e1d8"
+        }
+      ],
       "duration": 64.68,
       "preview_duration": 10,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=sapeur",
       "report_url": null,
-      "preview_url": null,
-      "preview_access": "existing_library_viewer",
+      "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/sapeur-preview.mp4",
+      "preview_access": "direct_file",
       "poster_url": "https://manman130696-dot.github.io/film-library/read/images/bf4cd9fc41469ed49732fb22.svg",
       "details_json": "https://manman130696-dot.github.io/film-library/read/films/sapeur.json",
       "details_html": "https://manman130696-dot.github.io/film-library/read/films/sapeur.html",
@@ -2308,12 +2568,13 @@
       ],
       "preference": "用户确认“整体组合都喜欢”：空房分层装满、绿色中英字与家具价格标签的组合。",
       "visual_annotation_count": 0,
+      "reference_clips": [],
       "duration": 295.633333,
       "preview_duration": 10,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=home",
       "report_url": null,
-      "preview_url": null,
-      "preview_access": "existing_library_viewer",
+      "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/home-preview.mp4",
+      "preview_access": "direct_file",
       "poster_url": "https://manman130696-dot.github.io/film-library/read/images/8c99e60001b5e72afb7c5f4a.svg",
       "details_json": "https://manman130696-dot.github.io/film-library/read/films/home.json",
       "details_html": "https://manman130696-dot.github.io/film-library/read/films/home.html",
@@ -2385,12 +2646,28 @@
       ],
       "preference": "用户觉得有深度；重点研究叙事与文案的开头、案例、递进和收束。",
       "visual_annotation_count": 0,
+      "reference_clips": [
+        {
+          "sourceStart": 81.67,
+          "sourceEnd": 86.67,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/capital/clip-01.mp4",
+          "duration": 5,
+          "sha256": "cf1023986dc8dd43223826d0312fa8f8317a90808bc8a597eadb7466c9667369"
+        },
+        {
+          "sourceStart": 196.03,
+          "sourceEnd": 203.37,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/capital/clip-02.mp4",
+          "duration": 7.366667,
+          "sha256": "cedf281cbf3adf157d1bccaffe959bb22efaf28c46fd99501707dbe2fbbc00ae"
+        }
+      ],
       "duration": 822.1,
       "preview_duration": 10,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=capital",
       "report_url": null,
-      "preview_url": null,
-      "preview_access": "existing_library_viewer",
+      "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/capital-preview.mp4",
+      "preview_access": "direct_file",
       "poster_url": "https://manman130696-dot.github.io/film-library/read/images/9be3d95c2f7d8a711d65c75a.svg",
       "details_json": "https://manman130696-dot.github.io/film-library/read/films/capital.json",
       "details_html": "https://manman130696-dot.github.io/film-library/read/films/capital.html",
@@ -2463,12 +2740,63 @@
       ],
       "preference": "喜欢整体风格、音乐音效、包装与动效；作为短片或Vlog本身学习，不预设套内容。",
       "visual_annotation_count": 0,
+      "reference_clips": [
+        {
+          "sourceStart": 32.77,
+          "sourceEnd": 35.6,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-01.mp4",
+          "duration": 2.833333,
+          "sha256": "1bafee5b0a147f8cb373602c4169c6c22627e292e0d61caea6533fb055e6a5e1"
+        },
+        {
+          "sourceStart": 132,
+          "sourceEnd": 137.6,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-02.mp4",
+          "duration": 5.6,
+          "sha256": "0b163258ef0736d53b773e4bee79b0dac4e2149181c05a8ddf684b4d89a2f588"
+        },
+        {
+          "sourceStart": 453.4,
+          "sourceEnd": 459.23,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-03.mp4",
+          "duration": 5.833333,
+          "sha256": "425a5b4693719f36181c9824040caa385ec93123052562034ce7b9aa63c17315"
+        },
+        {
+          "sourceStart": 1368.4,
+          "sourceEnd": 1371,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-04.mp4",
+          "duration": 2.6,
+          "sha256": "e7d8bbb4f8e6f6356b791ecca2a198fbaa18f8c900fbc2ddba6a5c3d110bedd9"
+        },
+        {
+          "sourceStart": 1688.5,
+          "sourceEnd": 1694.1,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-05.mp4",
+          "duration": 5.6,
+          "sha256": "3cf842eaf9d9f2e53e5ba80963d51955a178955fa2eda8be43b5adb2ec3dd872"
+        },
+        {
+          "sourceStart": 1745.6,
+          "sourceEnd": 1748,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-06.mp4",
+          "duration": 2.4,
+          "sha256": "7697d83cfff7b18dc8043797dce49f0db9497ca26b9a45aea87e35d6c708522f"
+        },
+        {
+          "sourceStart": 1937.5,
+          "sourceEnd": 1940.5,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/sail/clip-07.mp4",
+          "duration": 3,
+          "sha256": "d75cc2f64b8f14c05bc4b41c11c386e8293ba79c54e6d5c3b6373ccdcff54860"
+        }
+      ],
       "duration": 2041.241241,
       "preview_duration": 10,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=sail",
       "report_url": null,
-      "preview_url": null,
-      "preview_access": "existing_library_viewer",
+      "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/sail-preview.mp4",
+      "preview_access": "direct_file",
       "poster_url": "https://manman130696-dot.github.io/film-library/read/images/801d39f3e620f45f5525c173.svg",
       "details_json": "https://manman130696-dot.github.io/film-library/read/films/sail.json",
       "details_html": "https://manman130696-dot.github.io/film-library/read/films/sail.html",
@@ -2603,12 +2931,98 @@
       ],
       "preference": "喜欢叙事风格，以及包装与叙事的配合；不需要提示词。",
       "visual_annotation_count": 0,
+      "reference_clips": [
+        {
+          "sourceStart": 54,
+          "sourceEnd": 64,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-01.mp4",
+          "duration": 10,
+          "sha256": "58b464d198b038b0284d9cd41e08b88c9223e78e47f20baefe39fa6633bd4717"
+        },
+        {
+          "sourceStart": 74,
+          "sourceEnd": 84,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-02.mp4",
+          "duration": 10,
+          "sha256": "05e8a4f46334d8af192fbd8bf3ae8d8e878f95b3e777d77782e2dbbeb4c10157"
+        },
+        {
+          "sourceStart": 115,
+          "sourceEnd": 122,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-03.mp4",
+          "duration": 7,
+          "sha256": "b4ca67037de2ef9e0f4ee95c1ed85113ea7b90ccb44f54251523647ad1f0af0f"
+        },
+        {
+          "sourceStart": 275,
+          "sourceEnd": 360,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-04.mp4",
+          "duration": 85,
+          "sha256": "4dd5ecc646cf8c06b260c3cbc6d63d11fe20ca3babd59dabc3698ee738e7f544"
+        },
+        {
+          "sourceStart": 378,
+          "sourceEnd": 415,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-05.mp4",
+          "duration": 37,
+          "sha256": "0c39965083b3b00b5533b161f9416661d5e6abb97e3ec8fdc4eb1456e07664f2"
+        },
+        {
+          "sourceStart": 802,
+          "sourceEnd": 812,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-06.mp4",
+          "duration": 10,
+          "sha256": "0794bcf3de5f7c24c7617773a59b568919abd3c6a323d6452b942a35085c6d82"
+        },
+        {
+          "sourceStart": 1139,
+          "sourceEnd": 1153,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-07.mp4",
+          "duration": 14,
+          "sha256": "eee5e17ea8dcad20b8abd19592dccda1b8557d049440bd746268b706d22d1afa"
+        },
+        {
+          "sourceStart": 1390,
+          "sourceEnd": 1413,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-08.mp4",
+          "duration": 23,
+          "sha256": "002db778fa52464d79278cc4e6639abe79741edaaf3eca09486719ef40845a25"
+        },
+        {
+          "sourceStart": 1505,
+          "sourceEnd": 1518,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-09.mp4",
+          "duration": 13,
+          "sha256": "756231f718bad752692c7f1bc557c7beca7c5d1574acf86f8f66213344220384"
+        },
+        {
+          "sourceStart": 1584,
+          "sourceEnd": 1600,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-10.mp4",
+          "duration": 16,
+          "sha256": "b8e4151b1947509f02eeafe7dfabae6cb5906a846853b7682b8716c4c7a02ec9"
+        },
+        {
+          "sourceStart": 1630,
+          "sourceEnd": 1645,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-11.mp4",
+          "duration": 15,
+          "sha256": "1fe3fb9b3c4a0aaecad5070fbc5a33bfb4c1a9a5d93b0b997ee688ed7e796a36"
+        },
+        {
+          "sourceStart": 1960,
+          "sourceEnd": 1998,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-12.mp4",
+          "duration": 38,
+          "sha256": "68142e62e06ac570779d0f1fb8096047145458745fe9a4a538a43b468e8e1394"
+        }
+      ],
       "duration": 2181.32,
       "preview_duration": 10,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin",
       "report_url": null,
-      "preview_url": null,
-      "preview_access": "existing_library_viewer",
+      "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin-preview.mp4",
+      "preview_access": "direct_file",
       "poster_url": "https://manman130696-dot.github.io/film-library/read/images/77a6aa379283d3d255587f9d.svg",
       "details_json": "https://manman130696-dot.github.io/film-library/read/films/harbin.json",
       "details_html": "https://manman130696-dot.github.io/film-library/read/films/harbin.html",
@@ -2812,12 +3226,28 @@
       ],
       "preference": "具体喜欢的片段、节奏与声音维度仍待确认。",
       "visual_annotation_count": 0,
+      "reference_clips": [
+        {
+          "sourceStart": 45,
+          "sourceEnd": 56,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/gold/clip-01.mp4",
+          "duration": 11,
+          "sha256": "09cc4353daebff1fbe7f8eb6f078f484c7db62c70f43ad9f425db011cecf8d2d"
+        },
+        {
+          "sourceStart": 1619.5,
+          "sourceEnd": 1627,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/gold/clip-02.mp4",
+          "duration": 7.5,
+          "sha256": "f678d78a7311c58d7e2f41e770496c0a5e54f0fd1b9a44e3796e786022543c5c"
+        }
+      ],
       "duration": 2080.33033,
       "preview_duration": 10,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=gold",
       "report_url": null,
-      "preview_url": null,
-      "preview_access": "existing_library_viewer",
+      "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/gold-preview.mp4",
+      "preview_access": "direct_file",
       "poster_url": "https://manman130696-dot.github.io/film-library/read/images/48fbd914f8ded2ecee16085b.svg",
       "details_json": "https://manman130696-dot.github.io/film-library/read/films/gold.json",
       "details_html": "https://manman130696-dot.github.io/film-library/read/films/gold.html",
@@ -2872,12 +3302,35 @@
       ],
       "preference": "尚未记录可独立确认的具体偏好。",
       "visual_annotation_count": 0,
+      "reference_clips": [
+        {
+          "sourceStart": 225,
+          "sourceEnd": 228,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/africa/clip-01.mp4",
+          "duration": 3,
+          "sha256": "4011ad716ff979bd76f490dcca596b331f5b7e593f47333d3566926db40a4bcb"
+        },
+        {
+          "sourceStart": 255,
+          "sourceEnd": 558,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/africa/clip-02.mp4",
+          "duration": 303,
+          "sha256": "1ef4b9c14df196a7977867a0bf7260d3da93f90ebd91c2aef1031130fb2a0b56"
+        },
+        {
+          "sourceStart": 600,
+          "sourceEnd": 722,
+          "url": "https://manman130696-dot.github.io/film-library/media/legacy/africa/clip-03.mp4",
+          "duration": 122,
+          "sha256": "69f05c021dd3aa5c33e2c133dd2b95b2cc102d8f4e24402bc138ad62dbc4d789"
+        }
+      ],
       "duration": 945.378712,
       "preview_duration": 10,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=africa",
       "report_url": null,
-      "preview_url": null,
-      "preview_access": "existing_library_viewer",
+      "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/africa-preview.mp4",
+      "preview_access": "direct_file",
       "poster_url": "https://manman130696-dot.github.io/film-library/read/images/9a0482b4744a77b44647f317.svg",
       "details_json": "https://manman130696-dot.github.io/film-library/read/films/africa.json",
       "details_html": "https://manman130696-dot.github.io/film-library/read/films/africa.html",
@@ -2964,12 +3417,13 @@
       ],
       "preference": "尚未记录可独立确认的具体偏好。",
       "visual_annotation_count": 0,
+      "reference_clips": [],
       "duration": 561.633333,
       "preview_duration": 10,
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=deepseek",
       "report_url": null,
-      "preview_url": null,
-      "preview_access": "existing_library_viewer",
+      "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/deepseek-preview.mp4",
+      "preview_access": "direct_file",
       "poster_url": "https://manman130696-dot.github.io/film-library/read/images/93a77f8b681bb7d1bdc1c45f.svg",
       "details_json": "https://manman130696-dot.github.io/film-library/read/films/deepseek.json",
       "details_html": "https://manman130696-dot.github.io/film-library/read/films/deepseek.html",

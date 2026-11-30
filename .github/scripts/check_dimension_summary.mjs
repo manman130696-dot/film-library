@@ -73,7 +73,9 @@ for(const child of paletteWindows){
 }
 assert.equal(records.get('rhythm-editing').noPrompt,true);
 assert(!m.groups.some((gs,di)=>di!==6&&gs.some(g=>g.ids.includes('rhythm-editing'))));
-assert.equal(records.get('AF02').previewCoversRange,false);
+assert.equal(records.get('AF02').previewCoversRange,true);
+assert.equal(records.get('AF02').playbackStart,0);
+assert.match(records.get('AF02').video,/media\/legacy\/africa\//);
 assert.equal(s.coverage.find(f=>f.id==='deepseek').recordIds.length,0);
 assert(m.groups[10].some(g=>g.ids.includes('cityride-b08')));
 console.log(`PASS: 152 source cases, 145 individual editorials, 20 palette windows; classifications, timing and source links checked.`);

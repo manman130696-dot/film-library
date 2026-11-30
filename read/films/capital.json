@@ -14,12 +14,28 @@
   ],
   "preference": "用户觉得有深度；重点研究叙事与文案的开头、案例、递进和收束。",
   "visual_annotation_count": 0,
+  "reference_clips": [
+    {
+      "sourceStart": 81.67,
+      "sourceEnd": 86.67,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/capital/clip-01.mp4",
+      "duration": 5,
+      "sha256": "cf1023986dc8dd43223826d0312fa8f8317a90808bc8a597eadb7466c9667369"
+    },
+    {
+      "sourceStart": 196.03,
+      "sourceEnd": 203.37,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/capital/clip-02.mp4",
+      "duration": 7.366667,
+      "sha256": "cedf281cbf3adf157d1bccaffe959bb22efaf28c46fd99501707dbe2fbbc00ae"
+    }
+  ],
   "duration": 822.1,
   "preview_duration": 10,
   "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=capital",
   "report_url": null,
-  "preview_url": null,
-  "preview_access": "existing_library_viewer",
+  "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/capital-preview.mp4",
+  "preview_access": "direct_file",
   "poster_url": "https://manman130696-dot.github.io/film-library/read/images/9be3d95c2f7d8a711d65c75a.svg",
   "details_json": "https://manman130696-dot.github.io/film-library/read/films/capital.json",
   "details_html": "https://manman130696-dot.github.io/film-library/read/films/capital.html",
@@ -41,6 +57,10 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/capital.html#CA01",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=capital&case=CA01",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/3d782c6b46892783e69a08fd.svg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/capital-preview.mp4",
+      "playback_start": 0,
+      "playback_end": 3.54,
+      "playback_source_start": 0,
       "preview_covers_range": true,
       "existing_record": {
         "structure": "实拍人物在后，中部框承托两行观点，框的圆角与细线维持边界。",
@@ -69,7 +89,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/capital.html#CA02",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=capital&case=CA02",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/b81fe4b1d5cbf8daffb62ab5.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/capital/clip-01.mp4",
+      "playback_start": 0,
+      "playback_end": 5,
+      "playback_source_start": 81.67,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "硬币在中轴，四周数据框围绕它，深色颗粒背景减少干扰。",
         "typography": "数字和币种采用白色，边框用细点线，统一视觉重量。",
@@ -97,7 +121,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/capital.html#CA03",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=capital&case=CA03",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/120ec0cdbc2461fa20285271.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/capital/clip-02.mp4",
+      "playback_start": 0,
+      "playback_end": 7.340000000000003,
+      "playback_source_start": 196.03,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "大框表示场域，里面三个小框横排，实拍人物压在后层。",
         "typography": "场域字号最大，三个条件次之，浅色框和白字保持一致。",

@@ -15,12 +15,98 @@
   ],
   "preference": "喜欢叙事风格，以及包装与叙事的配合；不需要提示词。",
   "visual_annotation_count": 0,
+  "reference_clips": [
+    {
+      "sourceStart": 54,
+      "sourceEnd": 64,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-01.mp4",
+      "duration": 10,
+      "sha256": "58b464d198b038b0284d9cd41e08b88c9223e78e47f20baefe39fa6633bd4717"
+    },
+    {
+      "sourceStart": 74,
+      "sourceEnd": 84,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-02.mp4",
+      "duration": 10,
+      "sha256": "05e8a4f46334d8af192fbd8bf3ae8d8e878f95b3e777d77782e2dbbeb4c10157"
+    },
+    {
+      "sourceStart": 115,
+      "sourceEnd": 122,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-03.mp4",
+      "duration": 7,
+      "sha256": "b4ca67037de2ef9e0f4ee95c1ed85113ea7b90ccb44f54251523647ad1f0af0f"
+    },
+    {
+      "sourceStart": 275,
+      "sourceEnd": 360,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-04.mp4",
+      "duration": 85,
+      "sha256": "4dd5ecc646cf8c06b260c3cbc6d63d11fe20ca3babd59dabc3698ee738e7f544"
+    },
+    {
+      "sourceStart": 378,
+      "sourceEnd": 415,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-05.mp4",
+      "duration": 37,
+      "sha256": "0c39965083b3b00b5533b161f9416661d5e6abb97e3ec8fdc4eb1456e07664f2"
+    },
+    {
+      "sourceStart": 802,
+      "sourceEnd": 812,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-06.mp4",
+      "duration": 10,
+      "sha256": "0794bcf3de5f7c24c7617773a59b568919abd3c6a323d6452b942a35085c6d82"
+    },
+    {
+      "sourceStart": 1139,
+      "sourceEnd": 1153,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-07.mp4",
+      "duration": 14,
+      "sha256": "eee5e17ea8dcad20b8abd19592dccda1b8557d049440bd746268b706d22d1afa"
+    },
+    {
+      "sourceStart": 1390,
+      "sourceEnd": 1413,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-08.mp4",
+      "duration": 23,
+      "sha256": "002db778fa52464d79278cc4e6639abe79741edaaf3eca09486719ef40845a25"
+    },
+    {
+      "sourceStart": 1505,
+      "sourceEnd": 1518,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-09.mp4",
+      "duration": 13,
+      "sha256": "756231f718bad752692c7f1bc557c7beca7c5d1574acf86f8f66213344220384"
+    },
+    {
+      "sourceStart": 1584,
+      "sourceEnd": 1600,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-10.mp4",
+      "duration": 16,
+      "sha256": "b8e4151b1947509f02eeafe7dfabae6cb5906a846853b7682b8716c4c7a02ec9"
+    },
+    {
+      "sourceStart": 1630,
+      "sourceEnd": 1645,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-11.mp4",
+      "duration": 15,
+      "sha256": "1fe3fb9b3c4a0aaecad5070fbc5a33bfb4c1a9a5d93b0b997ee688ed7e796a36"
+    },
+    {
+      "sourceStart": 1960,
+      "sourceEnd": 1998,
+      "url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-12.mp4",
+      "duration": 38,
+      "sha256": "68142e62e06ac570779d0f1fb8096047145458745fe9a4a538a43b468e8e1394"
+    }
+  ],
   "duration": 2181.32,
   "preview_duration": 10,
   "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin",
   "report_url": null,
-  "preview_url": null,
-  "preview_access": "existing_library_viewer",
+  "preview_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin-preview.mp4",
+  "preview_access": "direct_file",
   "poster_url": "https://manman130696-dot.github.io/film-library/read/images/77a6aa379283d3d255587f9d.svg",
   "details_json": "https://manman130696-dot.github.io/film-library/read/films/harbin.json",
   "details_html": "https://manman130696-dot.github.io/film-library/read/films/harbin.html",
@@ -41,7 +127,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/harbin.html#HA01",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin&case=HA01",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/383283d6a44a0ab809d7c89e.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-01.mp4",
+      "playback_start": 0,
+      "playback_end": 10,
+      "playback_source_start": 54,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "蓝色城市实景承底，细线地图轻叠上方；远处天际线仍然能读。",
         "typography": "地图线与小地名强度低于城市主体。",
@@ -68,7 +158,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/harbin.html#HA02",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin&case=HA02",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/760854a766de16abf54aba3e.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-02.mp4",
+      "playback_start": 0,
+      "playback_end": 10,
+      "playback_source_start": 74,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "城市剪影作共同背景，竖向电影海报依次占据中央，周围留出色块和天空。",
         "typography": "海报保留自身文字，底部小片名负责确认。",
@@ -95,7 +189,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/harbin.html#HA03",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin&case=HA03",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/0a38e020b502d3e1ac65b371.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-03.mp4",
+      "playback_start": 0,
+      "playback_end": 7,
+      "playback_source_start": 115,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "路牌框和电线仍在实拍里，红色章序、地点与片名按大小排成纵向结构。",
         "typography": "章序较小，核心白日焰火大一层，红字延续后续章节。",
@@ -122,7 +220,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/harbin.html#HA04",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin&case=HA04",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/a983ade7e3b32ab77d711360.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-04.mp4",
+      "playback_start": 0,
+      "playback_end": 85,
+      "playback_source_start": 275,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "现今桥面上叠一张有白边的旧照片，上方红色日期独占一行。",
         "typography": "红批注与黑白资料分工，底部原字幕继续说明。",
@@ -149,7 +251,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/harbin.html#HA05",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin&case=HA05",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/085408c28505fa0e8f4e977f.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-05.mp4",
+      "playback_start": 0,
+      "playback_end": 37,
+      "playback_source_start": 378,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "灰粉底包围绿色圆角画框，电影原片标识在框外上方，底片保持独立。",
         "typography": "小字明确素材层，彩色边框区分现场与电影。",
@@ -176,7 +282,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/harbin.html#HA06",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin&case=HA06",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/2783833c297cdac4c7e057b0.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-06.mp4",
+      "playback_start": 0,
+      "playback_end": 10,
+      "playback_source_start": 802,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "实景被一圈白线选中局部，周围人物仍在完整画面里。",
         "typography": "无需再加一块大标题，线圈本身已经指出重点。",
@@ -203,7 +313,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/harbin.html#HA07",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin&case=HA07",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/e6220a4320de6674df35d3fb.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-07.mp4",
+      "playback_start": 0,
+      "playback_end": 14,
+      "playback_source_start": 1139,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "门口、空地和室内活动保留，犹豫不决中……小红字放在中央空处。",
         "typography": "字小且与现场色彩有差别，像旁注。",
@@ -230,7 +344,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/harbin.html#HA08",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin&case=HA08",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/71b67dff5d43842a4cb214bf.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-08.mp4",
+      "playback_start": 0,
+      "playback_end": 23,
+      "playback_source_start": 1390,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "夕照城市全景作底，第二章在上，文艺之都在下，横纵间距充足。",
         "typography": "深红字与天空、建筑的明暗相分离，沿用同套章名字形。",
@@ -257,7 +375,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/harbin.html#HA09",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin&case=HA09",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/d4653fceae1f258ed57ca91d.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-09.mp4",
+      "playback_start": 0,
+      "playback_end": 13,
+      "playback_source_start": 1505,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "音乐厅与座椅占大画面，作者脸的小窗在右下，顶部一条小字说明现场状态。",
         "typography": "小窗与说明字各占一角，场所仍是主视觉。",
@@ -284,7 +406,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/harbin.html#HA10",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin&case=HA10",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/9ecde1d58ece7b0234313a5a.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-10.mp4",
+      "playback_start": 0,
+      "playback_end": 16,
+      "playback_source_start": 1584,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "锅、盆和制作动作铺满背景，第三章与人情味红字叠在中部。",
         "typography": "章序、章名分行，小字与大字有明确差别。",
@@ -311,7 +437,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/harbin.html#HA11",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin&case=HA11",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/53205a608bd076276dbfff31.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-11.mp4",
+      "playback_start": 0,
+      "playback_end": 15,
+      "playback_source_start": 1630,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "制作煎饼的手与锅在主屏，右下小窗显示作者现场体验。",
         "typography": "人物小窗缩小，食物细节留作主要观看对象。",
@@ -338,7 +468,11 @@
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/harbin.html#HA12",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=harbin&case=HA12",
       "image_url": "https://manman130696-dot.github.io/film-library/read/images/0d1f0e759a8cb187b2dd3f6d.svg",
-      "preview_covers_range": false,
+      "playback_url": "https://manman130696-dot.github.io/film-library/media/legacy/harbin/clip-12.mp4",
+      "playback_start": 0,
+      "playback_end": 38,
+      "playback_source_start": 1960,
+      "preview_covers_range": true,
       "existing_record": {
         "structure": "旧建筑图与当代街景叠在一个暗框里，顶部资料文字较轻。",
         "typography": "资料字保持低于主要图像的强度。",

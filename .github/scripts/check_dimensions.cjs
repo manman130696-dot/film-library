@@ -60,8 +60,22 @@ const assert=require('node:assert/strict');
     assert.match(await page.locator('.recordheader h1').innerText(),/黄橙/);
     assert.ok(await page.locator('.colourChip').count()>0);
     await page.goto(origin+'dimensions.html#/record/AF02');
-    assert.equal(await page.locator('video').count(),0);
-    assert.ok((await page.locator('.reportpanel').innerText()).includes('预览未覆盖'));
+    assert.equal(await page.locator('video').count(),1);
+    await page.waitForFunction(()=>document.querySelector('video').readyState>=1);
+    assert.ok((await page.locator('video').getAttribute('src')).includes('media/legacy/africa/'));
+    for (const id of ['SO02','AD29','whale-palette--1','AU02']) {
+      await page.goto(origin+'dimensions.html#/record/'+id);
+      await page.locator('video').waitFor();
+      await page.waitForFunction(()=>document.querySelector('video').readyState>=2);
+      const start=await page.locator('video').evaluate(v=>v.currentTime);
+      await page.locator('video').evaluate(v=>{v.muted=true;return v.play();});
+      await page.waitForFunction(t=>document.querySelector('video').currentTime>t+.1,start);
+    }
+    await page.goto(origin+'index.html?video=songmont&case=SO02');
+    await page.waitForFunction(()=>document.querySelector('#detail-video').readyState>=2);
+    assert.ok((await page.locator('#detail-video').getAttribute('src')).includes('media/legacy/songmont/'));
+    assert.match(await page.locator('#playback-label').innerText(),/参考片段/);
+    assert.ok((await page.locator('#detail-video').evaluate(v=>v.currentTime))<5);
     await page.goto(origin+'dimensions.html#/record/rhythm-editing');
     assert.equal(await page.locator('[data-copy-record]').count(),0);
     assert.ok((await page.locator('.detailtext').innerText()).includes('仅剪辑节奏参考'));

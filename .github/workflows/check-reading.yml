@@ -12,6 +12,7 @@ on:
       - 'read/**'
       - 'scripts/build-reading-index.mjs'
       - 'tests/reading-index.test.mjs'
+      - 'tests/legacy-clips.test.mjs'
       - '.github/workflows/check-reading.yml'
   pull_request:
     paths:
@@ -24,6 +25,7 @@ on:
       - 'read/**'
       - 'scripts/build-reading-index.mjs'
       - 'tests/reading-index.test.mjs'
+      - 'tests/legacy-clips.test.mjs'
       - '.github/workflows/check-reading.yml'
 permissions:
   contents: read
@@ -38,5 +40,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/reading-index.test.mjs
+      - run: node --test tests/reading-index.test.mjs tests/legacy-clips.test.mjs
       - run: node scripts/build-reading-index.mjs --check
