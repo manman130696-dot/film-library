@@ -4,6 +4,10 @@ on:
     branches: [main, codex/packaging-design]
     paths:
       - dimensions.html
+      - dimensions-data.js
+      - scripts/build-dimension-summary.mjs
+      - read/films/**
+      - .github/scripts/check_dimension_summary.mjs
       - packaging.html
       - packaging/**
       - tests/packaging-core.test.mjs
@@ -28,6 +32,8 @@ jobs:
       - run: npm install --no-save --package-lock=false playwright
       - run: npx playwright install --with-deps chromium
       - run: node .github/scripts/check_dimensions.cjs
+      - run: node scripts/build-dimension-summary.mjs --check
+      - run: node .github/scripts/check_dimension_summary.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
