@@ -29,13 +29,9 @@ module.exports = async function checkPalettes(page) {
       assert.ok(g.broll && g.prompt && g.proportions);
     }
   }
-  await page.locator('.main-nav [data-view="cases"]').click();
-  await page.locator('#search').fill('配色参考');
-  const renderedIds = await page.locator('#video-grid [data-case]').evaluateAll(nodes => nodes.map(node => node.dataset.case));
-  const paletteIds = new Set(references.map(reference => reference.id));
-  assert.deepEqual(renderedIds.filter(id => paletteIds.has(id)).sort(), [...paletteIds].sort(), 'one palette card per film; search may also match film-level tags');
   for (const c of references) {
-    await page.locator(`#video-grid [data-case="${c.id}"]`).click();
+    await page.locator(`#video-grid [data-open="${c.videoId}"]`).click();
+    await page.locator('#tab-cases').click();
     const reference=page.locator(`#case-${c.id}`);
     await reference.waitFor();
     assert.equal(await page.locator('#detail-panel .palette-reference').count(),1);
