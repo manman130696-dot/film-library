@@ -1,0 +1,45 @@
+name: Restore approved legacy reference video clips
+on:
+  push:
+    branches: [main]
+    paths: ['media/legacy/upload-parts/**']
+permissions:
+  contents: write
+concurrency:
+  group: film-library-legacy-clips-publish
+  cancel-in-progress: false
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and restore approved video clips
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          root = Path('media/legacy/upload-parts')
+          expected = ["clip-02-00.part","clip-02-01.part","clip-02-02.part","clip-02-03.part","clip-02-04.part","clip-03-00.part","clip-03-01.part","clip-03-02.part"]
+          assert sorted(p.name for p in root.glob('*.part')) == sorted(expected), 'Incomplete video transfer'
+          data = b''.join((root / name).read_bytes() for name in ["clip-02-00.part","clip-02-01.part","clip-02-02.part","clip-02-03.part","clip-02-04.part"])
+          assert len(data) == 24299523, 'Video size mismatch'
+          assert hashlib.sha256(data).hexdigest() == '1ef4b9c14df196a7977867a0bf7260d3da93f90ebd91c2aef1031130fb2a0b56', 'Video checksum mismatch'
+          output = Path('media/legacy/africa/clip-02.mp4')
+          output.parent.mkdir(parents=True, exist_ok=True)
+          output.write_bytes(data)
+          data = b''.join((root / name).read_bytes() for name in ["clip-03-00.part","clip-03-01.part","clip-03-02.part"])
+          assert len(data) == 17919840, 'Video size mismatch'
+          assert hashlib.sha256(data).hexdigest() == '69f05c021dd3aa5c33e2c133dd2b95b2cc102d8f4e24402bc138ad62dbc4d789', 'Video checksum mismatch'
+          output = Path('media/legacy/africa/clip-03.mp4')
+          output.parent.mkdir(parents=True, exist_ok=True)
+          output.write_bytes(data)
+          PY
+      - name: Commit verified video files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add media/legacy/africa/clip-02.mp4 media/legacy/africa/clip-03.mp4
+          git rm media/legacy/upload-parts/*.part
+          git commit -m 'Restore approved full-quality legacy reference clips'
+          git push origin HEAD:main
