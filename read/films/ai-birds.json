@@ -1,0 +1,2920 @@
+{
+  "id": "ai-birds",
+  "title": "AI伪科普与假鸟｜知识解说包装参考",
+  "summary": "7分32秒科技知识解说。71个检测观察单元（含纹理闪帧），160个定位时间窗，24组包装与视觉参考、15份提示词。图文、流程和数据展示已据原帧及连续采样分析；连续播放与声音听辨待核对。",
+  "subtitle": "双图找差异 · 图海分组 · 流程关卡 · 点阵章节",
+  "categories": [
+    "知识解说",
+    "视觉动效"
+  ],
+  "tags": [
+    "包装动效",
+    "整体视觉风格",
+    "图文资料",
+    "双图对照",
+    "流程图",
+    "图片阵列"
+  ],
+  "preference": "用户原话：“包装动效和整体视觉风格都很好”。明确作为这两个维度的参考；未表示认同片中事实判断，也不扩展为喜欢每个元素。",
+  "visual_annotation_count": 24,
+  "reference_clips": [],
+  "duration": 452.2,
+  "preview_duration": 452.2,
+  "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds",
+  "report_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+  "preview_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+  "preview_access": "direct_file",
+  "poster_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c02-1.jpg",
+  "details_json": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.json",
+  "details_html": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html",
+  "cases": [
+    {
+      "id": "ai-birds-c01",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "鸟图聚成数字：对象与数量共用一套轮廓",
+      "start": 0.533333,
+      "end": 3.566667,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c01",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c01",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c01-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 0.533333,
+      "playback_end": 3.566667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "浅色底先出现单鸟，随后多鸟堆叠并展开成11064的数字轮廓，末尾保持完整数形。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "浅色底先出现单鸟，随后多鸟堆叠并展开成11064的数字轮廓，末尾保持完整数形。",
+        "why": "把是什么和有多少合为一个可辨数形。"
+      },
+      "adaptation_suggestion": "新作设计建议：先将{主题抠图}聚成一簇，再分配到{准确数字}轮廓；数形成立后停读。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "鸟图聚成数字：对象与数量共用一套轮廓",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "人物与物件造型",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "数量、规模或素材总量的开场"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：浅色底先出现单鸟，随后多鸟堆叠并展开成11064的数字轮廓，末尾保持完整数形。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "subjects",
+            "description": "自然色鸟类抠图以不同姿态组成数形，不是统一灰阶人物造型。",
+            "tags": [
+              "人物与物件造型"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "color",
+            "description": "浅灰白底配自然色鸟图，数形由图片本身的颜色组成。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "浅色底先出现单鸟，随后多鸟堆叠并展开成11064的数字轮廓，末尾保持完整数形。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "浅色底先出现单鸟，随后多鸟堆叠并展开成11064的数字轮廓，末尾保持完整数形。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "rhythm",
+            "description": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "鸟图排列成11064数形；底部白色烧录字幕独立于主体数形。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c01-0.jpg",
+            "time": 1,
+            "caption": "鸟图聚成数字：对象与数量共用一套轮廓 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c01-1.jpg",
+            "time": 3,
+            "caption": "鸟图聚成数字：对象与数量共用一套轮廓 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 0.533333,
+          "end": 3.566667,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c01"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c02",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "双图先猜，再圈出同部位的差异",
+      "start": 16.8,
+      "end": 29.2,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c02",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c02",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c02-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 16.8,
+      "playback_end": 29.2,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "A、B黑底卡片先描出轮廓再显出鸟图；题头和箭头建立提问。右图放大到爪部，黄圈和爪子标签出现；退回双图后转看左图粗壮、右图细长，末尾多张鸟图叠入。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "A、B黑底卡片先描出轮廓再显出鸟图；题头和箭头建立提问。右图放大到爪部，黄圈和爪子标签出现；退回双图后转看左图粗壮、右图细长，末尾多张鸟图叠入。",
+        "why": "先统一观看条件，再放大同一部位，观众知道比较哪一处。"
+      },
+      "adaptation_suggestion": "新作设计建议：等大并排{图A与图B}，先问一个问题；放大同部位，黄圈标出差异，最后退回总览。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "双图先猜，再圈出同部位的差异",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "镜头运动",
+          "真假、优劣、版本或细节差异比较"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：A、B黑底卡片先描出轮廓再显出鸟图；题头和箭头建立提问。右图放大到爪部，黄圈和爪子标签出现；退回双图后转看左图粗壮、右图细长，末尾多张鸟图叠入。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "color",
+            "description": "浅纸感底、黑色双图卡、白边鸟图；黄色圈线与局部关键词。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "A、B黑底卡片先描出轮廓再显出鸟图；题头和箭头建立提问。右图放大到爪部，黄圈和爪子标签出现；退回双图后转看左图粗壮、右图细长，末尾多张鸟图叠入。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "A、B黑底卡片先描出轮廓再显出鸟图；题头和箭头建立提问。右图放大到爪部，黄圈和爪子标签出现；退回双图后转看左图粗壮、右图细长，末尾多张鸟图叠入。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "rhythm",
+            "description": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "camera",
+            "description": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。",
+            "tags": [
+              "镜头运动"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c02-0.jpg",
+            "time": 17.5,
+            "caption": "双图先猜，再圈出同部位的差异 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c02-1.jpg",
+            "time": 28.5,
+            "caption": "双图先猜，再圈出同部位的差异 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 16.8,
+          "end": 29.2,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c02"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c03",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "人物照片、大姓名与作品清单依次建立",
+      "start": 31.166667,
+      "end": 36.866667,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c03",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c03",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c03-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 31.166667,
+      "playback_end": 36.866667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "浅纸感底上左侧人物照片配英文小字，右侧大姓名先成立，再补黄色身份牌、著作列表与封面。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "浅纸感底上左侧人物照片配英文小字，右侧大姓名先成立，再补黄色身份牌、著作列表与封面。",
+        "why": "照片识人，身份牌说明角色，作品证明关联领域。"
+      },
+      "adaptation_suggestion": "新作设计建议：浅纸感底左放{真实肖像}，右放{姓名}；先建立姓名，再补{核实身份与作品}。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "人物照片、大姓名与作品清单依次建立",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "材质与纹理",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "专家、受访者、创作者或团队介绍"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：浅纸感底上左侧人物照片配英文小字，右侧大姓名先成立，再补黄色身份牌、著作列表与封面。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "texture",
+            "description": "可见纸感或深色颗粒纹理；制作工艺未确认。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "color",
+            "description": "浅纸感底、黑灰大姓名、黄色身份牌与红色著作下划线。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "浅纸感底上左侧人物照片配英文小字，右侧大姓名先成立，再补黄色身份牌、著作列表与封面。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "浅纸感底上左侧人物照片配英文小字，右侧大姓名先成立，再补黄色身份牌、著作列表与封面。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c03-0.jpg",
+            "time": 32,
+            "caption": "人物照片、大姓名与作品清单依次建立 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c03-1.jpg",
+            "time": 36.5,
+            "caption": "人物照片、大姓名与作品清单依次建立 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 31.166667,
+          "end": 36.866667,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c03"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c04",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "双问题章节：固定刻度与少量重点色",
+      "start": 36.866667,
+      "end": 47.433333,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c04",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c04",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c04-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 36.866667,
+      "playback_end": 47.433333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "深灰底先问号，再以白色大字提出两个问题；黄绿色突出一只鸟、紫色突出惹毛了，角标和底部刻度贯穿，最后出现APPSO点阵标志。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "深灰底先问号，再以白色大字提出两个问题；黄绿色突出一只鸟、紫色突出惹毛了，角标和底部刻度贯穿，最后出现APPSO点阵标志。",
+        "why": "两个问题分开成立，关键词颜色对应本章重点。"
+      },
+      "adaptation_suggestion": "新作设计建议：深灰底固定角标与细刻度，用白色粗标题建立{问题}；仅{关键词}上黄绿或紫色。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "双问题章节：固定刻度与少量重点色",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "材质与纹理",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "知识片开题、章节问题与主题切换"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：深灰底先问号，再以白色大字提出两个问题；黄绿色突出一只鸟、紫色突出惹毛了，角标和底部刻度贯穿，最后出现APPSO点阵标志。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "texture",
+            "description": "可见纸感或深色颗粒纹理；制作工艺未确认。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "color",
+            "description": "炭灰底、白色主字；问题一用黄绿、问题二用浅紫突出短词。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "深灰底先问号，再以白色大字提出两个问题；黄绿色突出一只鸟、紫色突出惹毛了，角标和底部刻度贯穿，最后出现APPSO点阵标志。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "深灰底先问号，再以白色大字提出两个问题；黄绿色突出一只鸟、紫色突出惹毛了，角标和底部刻度贯穿，最后出现APPSO点阵标志。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c04-0.jpg",
+            "time": 37.5,
+            "caption": "双问题章节：固定刻度与少量重点色 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c04-1.jpg",
+            "time": 47,
+            "caption": "双问题章节：固定刻度与少量重点色 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 36.866667,
+          "end": 47.433333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c04"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c05",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "资料卡在暗色展示空间中轮流成为主角",
+      "start": 53.6,
+      "end": 58.8,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "镜头运动"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c05",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c05",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c05-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 53.6,
+      "playback_end": 58.8,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "深色舞台中多张白色截图片分布在前后不同平面，黄字不会写代码等短词出现，取景随资料次序转向不同卡片。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "深色舞台中多张白色截图片分布在前后不同平面，黄字不会写代码等短词出现，取景随资料次序转向不同卡片。",
+        "why": "资料始终处于同一舞台，当前卡放大，其余退后。"
+      },
+      "adaptation_suggestion": "新作设计建议：暗底将{资料卡}排成有深度的弧形序列；一次只突出一张，旧卡保留低对比。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "资料卡在暗色展示空间中轮流成为主角",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "镜头运动",
+          "多条声明、背景资料或步骤的串联"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：深色舞台中多张白色截图片分布在前后不同平面，黄字不会写代码等短词出现，取景随资料次序转向不同卡片。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "color",
+            "description": "近黑背景、白色资料卡和黄色短标题。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "深色舞台中多张白色截图片分布在前后不同平面，黄字不会写代码等短词出现，取景随资料次序转向不同卡片。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "深色舞台中多张白色截图片分布在前后不同平面，黄字不会写代码等短词出现，取景随资料次序转向不同卡片。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "camera",
+            "description": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。",
+            "tags": [
+              "镜头运动"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c05-0.jpg",
+            "time": 54.5,
+            "caption": "资料卡在暗色展示空间中轮流成为主角 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c05-1.jpg",
+            "time": 58.5,
+            "caption": "资料卡在暗色展示空间中轮流成为主角 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 53.6,
+          "end": 58.8,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c05"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c06",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "单张照片扩成图海，再汇成九宫格输入",
+      "start": 58.8,
+      "end": 68.8,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "镜头运动"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c06",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c06",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c06-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 58.8,
+      "playback_end": 68.8,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "带署名的单张照片移向右侧，代码和下载进度进入左侧；周边照片逐渐增多，随后汇入九宫格并对接生图框。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "带署名的单张照片移向右侧，代码和下载进度进入左侧；周边照片逐渐增多，随后汇入九宫格并对接生图框。",
+        "why": "保留一张核心照片，周围数量增加后再解释如何组织输入。"
+      },
+      "adaptation_suggestion": "新作设计建议：中央建立{主照片与来源}，侧面加入{处理面板}；图卡增多后汇成九宫格，进入{下一步骤框}。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "单张照片扩成图海，再汇成九宫格输入",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "镜头运动",
+          "搜集、批量处理与输入准备过程"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "带署名的单张照片移向右侧，代码和下载进度进入左侧；周边照片逐渐增多，随后汇入九宫格并对接生图框。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "带署名的单张照片移向右侧，代码和下载进度进入左侧；周边照片逐渐增多，随后汇入九宫格并对接生图框。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "rhythm",
+            "description": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "camera",
+            "description": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。",
+            "tags": [
+              "镜头运动"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c06-0.jpg",
+            "time": 59.5,
+            "caption": "单张照片扩成图海，再汇成九宫格输入 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c06-1.jpg",
+            "time": 68.5,
+            "caption": "单张照片扩成图海，再汇成九宫格输入 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 58.8,
+          "end": 68.8,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c06"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c07",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "图片矩阵分色：把占比变成能看见的区域",
+      "start": 69.5,
+      "end": 77.4,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c07",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c07",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c07-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 69.5,
+      "playback_end": 77.4,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "图库矩阵先完整铺开，再分成绿色、红色与灰色区域；17.9%和其他分类数字错峰补入，后段出现红色评价。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "图库矩阵先完整铺开，再分成绿色、红色与灰色区域；17.9%和其他分类数字错峰补入，后段出现红色评价。",
+        "why": "保留总量矩阵，再分色和标注，分母不会消失。"
+      },
+      "adaptation_suggestion": "新作设计建议：铺开{样本矩阵}，按{核实分类}分色；先显示整体，再依次给区域名称与准确数量。面积须按数据映射。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "图片矩阵分色：把占比变成能看见的区域",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "授权、质量、完成状态或组成比例"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "暗底样本矩阵，绿色表示一类、红色表示另一类，其他区域低彩灰。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "图库矩阵先完整铺开，再分成绿色、红色与灰色区域；17.9%和其他分类数字错峰补入，后段出现红色评价。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "图库矩阵先完整铺开，再分成绿色、红色与灰色区域；17.9%和其他分类数字错峰补入，后段出现红色评价。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c07-0.jpg",
+            "time": 70.5,
+            "caption": "图片矩阵分色：把占比变成能看见的区域 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c07-1.jpg",
+            "time": 77,
+            "caption": "图片矩阵分色：把占比变成能看见的区域 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 69.5,
+          "end": 77.4,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c07"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c08",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "对象排队过关卡：处理、检查与输出共用一条路径",
+      "start": 77.4,
+      "end": 91.5,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c08",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c08",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c08-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 77.4,
+      "playback_end": 91.5,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "白边鸟抠图排队经过黄色评分框，绿色分数替换；空心专家符号与红色未审阅标题加入，选中鸟随后进入右上图库。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "白边鸟抠图排队经过黄色评分框，绿色分数替换；空心专家符号与红色未审阅标题加入，选中鸟随后进入右上图库。",
+        "why": "同一对象从队列进入检查框再到结果区，减少抽象步骤词。"
+      },
+      "adaptation_suggestion": "新作设计建议：让{对象抠图}沿一条路径依次经过{检查框}，检查后才显示{结果}并送到输出区；需要缺席步骤时用空心占位表达。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "对象排队过关卡：处理、检查与输出共用一条路径",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "人物与物件造型",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "审核、筛选、质检、审批或自动处理流程"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "鸟图保持可识别轮廓，抠像白边与资料照片分开使用。",
+            "tags": [
+              "人物与物件造型"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "白边鸟抠图排队经过黄色评分框，绿色分数替换；空心专家符号与红色未审阅标题加入，选中鸟随后进入右上图库。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "白边鸟抠图排队经过黄色评分框，绿色分数替换；空心专家符号与红色未审阅标题加入，选中鸟随后进入右上图库。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "rhythm",
+            "description": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c08-0.jpg",
+            "time": 78,
+            "caption": "对象排队过关卡：处理、检查与输出共用一条路径 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c08-1.jpg",
+            "time": 91,
+            "caption": "对象排队过关卡：处理、检查与输出共用一条路径 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 77.4,
+          "end": 91.5,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c08"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c09",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "放大高分反例，再回矩阵画出阈值",
+      "start": 91.5,
+      "end": 100.1,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c09",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c09",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c09-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 91.5,
+      "playback_end": 100.1,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "从图库放大单鸟与91分，红色标出爪部问题；退回矩阵后出现3388张和水平阈值线。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "从图库放大单鸟与91分，红色标出爪部问题；退回矩阵后出现3388张和水平阈值线。",
+        "why": "先看一个反例，再将它放回总体和标准线对照。"
+      },
+      "adaptation_suggestion": "新作设计建议：先放大{单项与分数}并圈出{实际问题}，随后退回{总量图}，画标准线标出未达标部分。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "放大高分反例，再回矩阵画出阈值",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "单项得分与实际质量不一致、质量门槛"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "暗底、绿色大分数与红色未过线数量、黄色标准线。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "从图库放大单鸟与91分，红色标出爪部问题；退回矩阵后出现3388张和水平阈值线。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "从图库放大单鸟与91分，红色标出爪部问题；退回矩阵后出现3388张和水平阈值线。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c09-0.jpg",
+            "time": 92.5,
+            "caption": "放大高分反例，再回矩阵画出阈值 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c09-1.jpg",
+            "time": 99.5,
+            "caption": "放大高分反例，再回矩阵画出阈值 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 91.5,
+          "end": 100.1,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c09"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c10",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "主体不动，科研字段和声明用引线挂到对象",
+      "start": 100.1,
+      "end": 114.2,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c10",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c10",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c10-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 100.1,
+      "playback_end": 114.2,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "两张鸟卡配红字硬伤；随后鸟抠图与文档分布于暗色场景，授权标签和科研编号通过黄色引线连接主体。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "两张鸟卡配红字硬伤；随后鸟抠图与文档分布于暗色场景，授权标签和科研编号通过黄色引线连接主体。",
+        "why": "每条字段都有明确指向，不与正文混排。"
+      },
+      "adaptation_suggestion": "新作设计建议：保持{对象}位置，用细引线逐项接{字段}；不同性质字段分组，编号不替代真实性判断。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "主体不动，科研字段和声明用引线挂到对象",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "人物与物件造型",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "对象属性、参数、身份资料和使用范围说明"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "鸟图保持可识别轮廓，抠像白边与资料照片分开使用。",
+            "tags": [
+              "人物与物件造型"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "两张鸟卡配红字硬伤；随后鸟抠图与文档分布于暗色场景，授权标签和科研编号通过黄色引线连接主体。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "两张鸟卡配红字硬伤；随后鸟抠图与文档分布于暗色场景，授权标签和科研编号通过黄色引线连接主体。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c10-0.jpg",
+            "time": 101,
+            "caption": "主体不动，科研字段和声明用引线挂到对象 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c10-1.jpg",
+            "time": 113.5,
+            "caption": "主体不动，科研字段和声明用引线挂到对象 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 100.1,
+          "end": 114.2,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c10"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c11",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "双轨对照：版本修复与多方向分叉",
+      "start": 126.2,
+      "end": 141.9,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c11",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c11",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c11-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 126.2,
+      "playback_end": 141.9,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "暗底先画软件版本直线和Issue节点，虚线弧接到下一版本；下方自然科学线从单点展开多支黄色细线。图形上移后补能力问题、态度问题两行判断。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "暗底先画软件版本直线和Issue节点，虚线弧接到下一版本；下方自然科学线从单点展开多支黄色细线。图形上移后补能力问题、态度问题两行判断。",
+        "why": "上轨一条修复回路，下轨同一点分出多个影响方向。"
+      },
+      "adaptation_suggestion": "新作设计建议：上轨画{版本线与修复弧}；下轨从{共同节点}分出{多类影响}，最后给两行短判断，第一行保留。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "双轨对照：版本修复与多方向分叉",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "单线迭代和复杂系统差异、问题类型区分"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "暗底细灰基线与黄色节点、分叉；白色和黄色判断分层。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "暗底先画软件版本直线和Issue节点，虚线弧接到下一版本；下方自然科学线从单点展开多支黄色细线。图形上移后补能力问题、态度问题两行判断。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "暗底先画软件版本直线和Issue节点，虚线弧接到下一版本；下方自然科学线从单点展开多支黄色细线。图形上移后补能力问题、态度问题两行判断。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "rhythm",
+            "description": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c11-0.jpg",
+            "time": 127,
+            "caption": "双轨对照：版本修复与多方向分叉 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c11-1.jpg",
+            "time": 141.5,
+            "caption": "双轨对照：版本修复与多方向分叉 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 126.2,
+          "end": 141.9,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c11"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c12",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "中心线稿与周围资料：结果与依据同时可见",
+      "start": 163.666667,
+      "end": 175.333333,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c12",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c12",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c12-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 163.666667,
+      "playback_end": 175.333333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "暗底中央白卡展示鸟线稿，多角度鸟照片在上方和两侧逐步出现，主卡仍保留。 照片卡片在不同深度分布，局部框选颜色区域，再切换到翼部结构图与鉴别特征黄字，资料逐层交叠。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "暗底中央白卡展示鸟线稿，多角度鸟照片在上方和两侧逐步出现，主卡仍保留。 照片卡片在不同深度分布，局部框选颜色区域，再切换到翼部结构图与鉴别特征黄字，资料逐层交叠。",
+        "why": "中心成果不变，周边照片和结构图解释依据。"
+      },
+      "adaptation_suggestion": "新作设计建议：中央保留{成果图}，周围错峰加入{多视角照片与结构图}；到当前证据时放大，旧图退后。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "中心线稿与周围资料：结果与依据同时可见",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "展示设计研究、观察素材与结构分析"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：暗底中央白卡展示鸟线稿，多角度鸟照片在上方和两侧逐步出现，主卡仍保留。 照片卡片在不同深度分布，局部框选颜色区域，再切换到翼部结构图与鉴别特征黄字，资料逐层交叠。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "暗底中央白卡展示鸟线稿，多角度鸟照片在上方和两侧逐步出现，主卡仍保留。 照片卡片在不同深度分布，局部框选颜色区域，再切换到翼部结构图与鉴别特征黄字，资料逐层交叠。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "暗底中央白卡展示鸟线稿，多角度鸟照片在上方和两侧逐步出现，主卡仍保留。 照片卡片在不同深度分布，局部框选颜色区域，再切换到翼部结构图与鉴别特征黄字，资料逐层交叠。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c12-0.jpg",
+            "time": 164.5,
+            "caption": "中心线稿与周围资料：结果与依据同时可见 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c12-1.jpg",
+            "time": 175,
+            "caption": "中心线稿与周围资料：结果与依据同时可见 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 163.666667,
+          "end": 175.333333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c12"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c13",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "单卡向后展开：用空间厚度表达长期积累",
+      "start": 175.333333,
+      "end": 184.1,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "镜头运动"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c13",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c13",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c13-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 175.333333,
+      "playback_end": 184.1,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "单张鸟线稿卡先配平均脸标题，标题退出后卡片向后展开一叠，日积月累出现；后段换红字网上找不到。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "单张鸟线稿卡先配平均脸标题，标题退出后卡片向后展开一叠，日积月累出现；后段换红字网上找不到。",
+        "why": "同一成果后展开多层，呈现背后工作。"
+      },
+      "adaptation_suggestion": "新作设计建议：先展示{单一成果卡}，再向后错峰展开{资料层}；前卡保持清楚，标题最后说明积累，重复数不冒充真实统计。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "单卡向后展开：用空间厚度表达长期积累",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "材质与纹理",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "镜头运动",
+          "研究、经验、训练、劳动或长期数据积累"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "可见纸感或深色颗粒纹理；制作工艺未确认。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "单张鸟线稿卡先配平均脸标题，标题退出后卡片向后展开一叠，日积月累出现；后段换红字网上找不到。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "单张鸟线稿卡先配平均脸标题，标题退出后卡片向后展开一叠，日积月累出现；后段换红字网上找不到。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "rhythm",
+            "description": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "camera",
+            "description": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。",
+            "tags": [
+              "镜头运动"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c13-0.jpg",
+            "time": 176,
+            "caption": "单卡向后展开：用空间厚度表达长期积累 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c13-1.jpg",
+            "time": 183.5,
+            "caption": "单卡向后展开：用空间厚度表达长期积累 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 175.333333,
+          "end": 184.1,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c13"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c14",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "采访引文卡：黑色波形栏与黄色逐句底标",
+      "start": 196,
+      "end": 210.7,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c14",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c14",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c14-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 196,
+      "playback_end": 210.7,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "浅纸感底上白色圆角引文卡出现，上方黑色波形栏保留红色播放头与时间，文字按句补入并以黄底标记当前句。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "浅纸感底上白色圆角引文卡出现，上方黑色波形栏保留红色播放头与时间，文字按句补入并以黄底标记当前句。",
+        "why": "引文脱离复杂背景，当前句清楚，先前句可回读。"
+      },
+      "adaptation_suggestion": "新作设计建议：浅底圆角{引文卡}上方放黑色媒体栏，下方逐句加入{准确引文}并高亮当前句；波形须真实或明确标作示意。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "采访引文卡：黑色波形栏与黄色逐句底标",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "材质与纹理",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "受访意见、口述说明或可核实的短引文"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：浅纸感底上白色圆角引文卡出现，上方黑色波形栏保留红色播放头与时间，文字按句补入并以黄底标记当前句。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "texture",
+            "description": "可见纸感或深色颗粒纹理；制作工艺未确认。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "color",
+            "description": "浅灰纸感底与白色圆角卡，黑色波形栏，黄底引文，红色播放头。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "浅纸感底上白色圆角引文卡出现，上方黑色波形栏保留红色播放头与时间，文字按句补入并以黄底标记当前句。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "浅纸感底上白色圆角引文卡出现，上方黑色波形栏保留红色播放头与时间，文字按句补入并以黄底标记当前句。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c14-0.jpg",
+            "time": 197,
+            "caption": "采访引文卡：黑色波形栏与黄色逐句底标 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c14-1.jpg",
+            "time": 210,
+            "caption": "采访引文卡：黑色波形栏与黄色逐句底标 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 196,
+          "end": 210.7,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c14"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c15",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "总览网格原位淡化：分组比较仍保留整体位置",
+      "start": 225.5,
+      "end": 240.5,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c15",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c15",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c15-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 225.5,
+      "playback_end": 240.5,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "图鉴全页保持网格位置，计数建立后，无关鸟图原位淡化；分别保留两只、三只对照并加短标签，最后回到总览。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "图鉴全页保持网格位置，计数建立后，无关鸟图原位淡化；分别保留两只、三只对照并加短标签，最后回到总览。",
+        "why": "保留总览位置，只淡化无关项，让观众追踪分组。"
+      },
+      "adaptation_suggestion": "新作设计建议：建立{有核实标签的网格}，只保留当前比较组清晰，其余原位淡化；切换组时先恢复全貌，再淡化新无关项。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "总览网格原位淡化：分组比较仍保留整体位置",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "相似外观却不同类别、同类不同外观的比较"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：图鉴全页保持网格位置，计数建立后，无关鸟图原位淡化；分别保留两只、三只对照并加短标签，最后回到总览。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "color",
+            "description": "浅灰白底自然绿色鸟图，无关对象淡化成低对比灰白，分类强调字用红。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "图鉴全页保持网格位置，计数建立后，无关鸟图原位淡化；分别保留两只、三只对照并加短标签，最后回到总览。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "图鉴全页保持网格位置，计数建立后，无关鸟图原位淡化；分别保留两只、三只对照并加短标签，最后回到总览。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "rhythm",
+            "description": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c15-0.jpg",
+            "time": 226.5,
+            "caption": "总览网格原位淡化：分组比较仍保留整体位置 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c15-1.jpg",
+            "time": 240,
+            "caption": "总览网格原位淡化：分组比较仍保留整体位置 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 225.5,
+          "end": 240.5,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c15"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c16",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "曲线逐渐趋平：改进有效但存在边界",
+      "start": 268.666667,
+      "end": 276.5,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c16",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c16",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c16-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 268.666667,
+      "playback_end": 276.5,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "暗底先给问题，再画坐标轴，黄色曲线从左下逐步延长并趋于平缓，最后加入能好一点但有限。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "暗底先给问题，再画坐标轴，黄色曲线从左下逐步延长并趋于平缓，最后加入能好一点但有限。",
+        "why": "先画坐标，曲线延伸后趋平，最后才给结论。"
+      },
+      "adaptation_suggestion": "新作设计建议：明确写{示意图或数据来源}，逐步画出{趋势曲线}并趋平，最后显示{短结论}；非数据示意不标伪造精确刻度。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "曲线逐渐趋平：改进有效但存在边界",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "边际收益、性能上限或学习趋势解释"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "暗底灰轴、黄色趋势曲线、黄字结论。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "暗底先给问题，再画坐标轴，黄色曲线从左下逐步延长并趋于平缓，最后加入能好一点但有限。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "暗底先给问题，再画坐标轴，黄色曲线从左下逐步延长并趋于平缓，最后加入能好一点但有限。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "rhythm",
+            "description": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c16-0.jpg",
+            "time": 269.5,
+            "caption": "曲线逐渐趋平：改进有效但存在边界 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c16-1.jpg",
+            "time": 276,
+            "caption": "曲线逐渐趋平：改进有效但存在边界 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 268.666667,
+          "end": 276.5,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c16"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c17",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "原文总览到局部：两段措辞依次高亮",
+      "start": 290.333333,
+      "end": 304.333333,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c17",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c17",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c17-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 290.333333,
+      "playback_end": 304.333333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "白底长文先总览，再放大这些是插画不是图鉴图版等句，接着换到可用作图鉴区段。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "白底长文先总览，再放大这些是插画不是图鉴图版等句，接着换到可用作图鉴区段。",
+        "why": "总览提供上下文，局部强调只负责定位当前句。"
+      },
+      "adaptation_suggestion": "新作设计建议：先给{真实文档全页}，推进到{准确句A}并黄底标出，再回语境转向{准确句B}；保留引用来源。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "原文总览到局部：两段措辞依次高亮",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "镜头运动",
+          "声明、规则、合同或报道措辞核对"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：白底长文先总览，再放大这些是插画不是图鉴图版等句，接着换到可用作图鉴区段。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "color",
+            "description": "白色原文、黑色正文、黄色底标，不混入其他强调色。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "白底长文先总览，再放大这些是插画不是图鉴图版等句，接着换到可用作图鉴区段。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "白底长文先总览，再放大这些是插画不是图鉴图版等句，接着换到可用作图鉴区段。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "camera",
+            "description": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。",
+            "tags": [
+              "镜头运动"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c17-0.jpg",
+            "time": 291,
+            "caption": "原文总览到局部：两段措辞依次高亮 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c17-1.jpg",
+            "time": 304,
+            "caption": "原文总览到局部：两段措辞依次高亮 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 290.333333,
+          "end": 304.333333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c17"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c18",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "资料在后，引文卡在前：焦点改变而对象不换",
+      "start": 304.333333,
+      "end": 315.433333,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "光影处理"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c18",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c18",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c18-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 304.333333,
+      "playback_end": 315.433333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "浅底鸟图旁列拉丁名、科研编号、字段，随后白色引文卡覆盖中心，底层资料模糊并后退。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "浅底鸟图旁列拉丁名、科研编号、字段，随后白色引文卡覆盖中心，底层资料模糊并后退。",
+        "why": "底图字段仍在，前景引文成为当前阅读重点。"
+      },
+      "adaptation_suggestion": "新作设计建议：先排{对象图与字段}，再将{准确引文卡}置于前景；后景只做弱模糊和压暗，不删改原图字段。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "资料在后，引文卡在前：焦点改变而对象不换",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "光影处理",
+          "展示对象与补充声明、限定条件或观点"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：浅底鸟图旁列拉丁名、科研编号、字段，随后白色引文卡覆盖中心，底层资料模糊并后退。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "color",
+            "description": "浅灰纸感资料底，白色前景引文卡与黄色重点。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "浅底鸟图旁列拉丁名、科研编号、字段，随后白色引文卡覆盖中心，底层资料模糊并后退。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "浅底鸟图旁列拉丁名、科研编号、字段，随后白色引文卡覆盖中心，底层资料模糊并后退。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "lighting",
+            "description": "前景文字更清楚、底图后退弱化；不反推灯位或渲染设置。",
+            "tags": [
+              "光影处理"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c18-0.jpg",
+            "time": 305,
+            "caption": "资料在后，引文卡在前：焦点改变而对象不换 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c18-1.jpg",
+            "time": 315,
+            "caption": "资料在后，引文卡在前：焦点改变而对象不换 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 304.333333,
+          "end": 315.433333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c18"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c19",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "固定左右模板：真实样本与模型结果连续换对象",
+      "start": 319.766667,
+      "end": 334.466667,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c19",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c19",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c19-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 319.766667,
+      "playback_end": 334.466667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "暗底依次给出物种名和照片视频数量，左侧真实资料图与右侧鸟抠图并列，多种鸟沿用同版式替换。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "暗底依次给出物种名和照片视频数量，左侧真实资料图与右侧鸟抠图并列，多种鸟沿用同版式替换。",
+        "why": "左右位置与来源标签不动，替换对象后仍能对应。"
+      },
+      "adaptation_suggestion": "新作设计建议：左侧{真实样本}右侧{结果样本}，上方保留{核实数量与名称}；每轮只替换对象和对应数据。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "固定左右模板：真实样本与模型结果连续换对象",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "多个对象沿同一标准比较"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：暗底依次给出物种名和照片视频数量，左侧真实资料图与右侧鸟抠图并列，多种鸟沿用同版式替换。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "color",
+            "description": "暗底白字物种名、黄色数量、自然色照片和白边鸟图。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "暗底依次给出物种名和照片视频数量，左侧真实资料图与右侧鸟抠图并列，多种鸟沿用同版式替换。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "暗底依次给出物种名和照片视频数量，左侧真实资料图与右侧鸟抠图并列，多种鸟沿用同版式替换。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c19-0.jpg",
+            "time": 320.5,
+            "caption": "固定左右模板：真实样本与模型结果连续换对象 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c19-1.jpg",
+            "time": 334,
+            "caption": "固定左右模板：真实样本与模型结果连续换对象 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 319.766667,
+          "end": 334.466667,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c19"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c20",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "搜索图海分组竖起，再把结果送入论文语境",
+      "start": 349.133333,
+      "end": 361.466667,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "镜头运动"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c20",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c20",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c20-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 349.133333,
+      "playback_end": 361.466667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "暗底搜索框逐字输入baby peacock，结果图片铺成透视地面；鲜艳组照片竖起，换为灰棕组后，论文截图在上方进入，少数结果图从图海移向论文。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "暗底搜索框逐字输入baby peacock，结果图片铺成透视地面；鲜艳组照片竖起，换为灰棕组后，论文截图在上方进入，少数结果图从图海移向论文。",
+        "why": "图海保留整体，当前类竖起；后段图片向论文移动表示进入下个语境。"
+      },
+      "adaptation_suggestion": "新作设计建议：输入{查询词}后铺开{结果网格}，让{分类A}竖起并标词，放下后换{分类B}；最后只取相关卡移向{下一语境}。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "搜索图海分组竖起，再把结果送入论文语境",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "镜头运动",
+          "检索结果、类别误认、信息传播与证据流向"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：暗底搜索框逐字输入baby peacock，结果图片铺成透视地面；鲜艳组照片竖起，换为灰棕组后，论文截图在上方进入，少数结果图从图海移向论文。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "color",
+            "description": "暗底自然色图片阵列，黄色边框与标题突出当前组。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "暗底搜索框逐字输入baby peacock，结果图片铺成透视地面；鲜艳组照片竖起，换为灰棕组后，论文截图在上方进入，少数结果图从图海移向论文。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "暗底搜索框逐字输入baby peacock，结果图片铺成透视地面；鲜艳组照片竖起，换为灰棕组后，论文截图在上方进入，少数结果图从图海移向论文。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "rhythm",
+            "description": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "camera",
+            "description": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。",
+            "tags": [
+              "镜头运动"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c20-0.jpg",
+            "time": 350,
+            "caption": "搜索图海分组竖起，再把结果送入论文语境 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c20-1.jpg",
+            "time": 361,
+            "caption": "搜索图海分组竖起，再把结果送入论文语境 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 349.133333,
+          "end": 361.466667,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c20"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c21",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "同图编辑前后：先指出局部，再并排复核",
+      "start": 361.466667,
+      "end": 374.133333,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c21",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c21",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c21-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 361.466667,
+      "playback_end": 374.133333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "蓝天鸟图先单独出现，短暂像素化后显出编辑版本。先放大红色局部并标一抹红，再并排原图和编辑图，黄圈对原图、红圈对改动处，标签与箭头补齐。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "蓝天鸟图先单独出现，短暂像素化后显出编辑版本。先放大红色局部并标一抹红，再并排原图和编辑图，黄圈对原图、红圈对改动处，标签与箭头补齐。",
+        "why": "始终同一裁切尺度，黄圈给原图、红圈给改变处。"
+      },
+      "adaptation_suggestion": "新作设计建议：锁定{原图}与{编辑版}尺度，先单图圈{局部变化}，再并排同一位置，并补{原图／编辑图}标签；一次只改一个关键处。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "同图编辑前后：先指出局部，再并排复核",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "修图差异、版本错误、细节改动对照"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "暗底蓝天照片保持同色，原图黄圈、编辑图红圈与红字。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "蓝天鸟图先单独出现，短暂像素化后显出编辑版本。先放大红色局部并标一抹红，再并排原图和编辑图，黄圈对原图、红圈对改动处，标签与箭头补齐。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "蓝天鸟图先单独出现，短暂像素化后显出编辑版本。先放大红色局部并标一抹红，再并排原图和编辑图，黄圈对原图、红圈对改动处，标签与箭头补齐。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "rhythm",
+            "description": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c21-0.jpg",
+            "time": 362.5,
+            "caption": "同图编辑前后：先指出局部，再并排复核 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c21-1.jpg",
+            "time": 373.5,
+            "caption": "同图编辑前后：先指出局部，再并排复核 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 361.466667,
+          "end": 374.133333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c21"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c22",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "三节点逐步闭环：结果名最后出现",
+      "start": 381.733333,
+      "end": 387.466667,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c22",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c22",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c22-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 381.733333,
+      "playback_end": 387.466667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "暗底鸟图标在上，线条先连右下假图喂AI，再到左下AI教下一代并回起点，闭合后中央科普污染变黄。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "暗底鸟图标在上，线条先连右下假图喂AI，再到左下AI教下一代并回起点，闭合后中央科普污染变黄。",
+        "why": "每条线按因果方向出现，先读关系再看命名。"
+      },
+      "adaptation_suggestion": "新作设计建议：上方{起点}先成立，曲线连右下{结果一}再到左下{结果二}，最后回起点；闭合后中央出现{循环名称}。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "三节点逐步闭环：结果名最后出现",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "反馈循环、自我强化或信息污染机制"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "暗底细白线节点与标题，闭环后转黄圈和黄色中心命名。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "暗底鸟图标在上，线条先连右下假图喂AI，再到左下AI教下一代并回起点，闭合后中央科普污染变黄。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "暗底鸟图标在上，线条先连右下假图喂AI，再到左下AI教下一代并回起点，闭合后中央科普污染变黄。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "rhythm",
+            "description": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "typography",
+            "description": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c22-0.jpg",
+            "time": 382.5,
+            "caption": "三节点逐步闭环：结果名最后出现 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c22-1.jpg",
+            "time": 387,
+            "caption": "三节点逐步闭环：结果名最后出现 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 381.733333,
+          "end": 387.466667,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c22"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c23",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "单张可信资料退成无边图海：用尺度变化表现传播",
+      "start": 387.533333,
+      "end": 412.733333,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "镜头运动"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c23",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c23",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c23-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 387.533333,
+      "playback_end": 412.733333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "鸟图鉴先以暖色聚光突出局部，随后整页缩小，周围大量点阵鸟构成阵列；再进一步退远至密集小点，之后改变观察角度接近倾斜的鸟图地面。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "鸟图鉴先以暖色聚光突出局部，随后整页缩小，周围大量点阵鸟构成阵列；再进一步退远至密集小点，之后改变观察角度接近倾斜的鸟图地面。",
+        "why": "始终保留一个中心图作为尺度锚点，再扩大重复范围。"
+      },
+      "adaptation_suggestion": "新作设计建议：先以柔和聚光看{一张资料}，将其缩小并逐级扩展{重复阵列}；最后降低观察角度看整片图海，保持中心锚点。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "单张可信资料退成无边图海：用尺度变化表现传播",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "材质与纹理",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "镜头运动",
+          "信息扩散、复制规模与个体成本"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：鸟图鉴先以暖色聚光突出局部，随后整页缩小，周围大量点阵鸟构成阵列；再进一步退远至密集小点，之后改变观察角度接近倾斜的鸟图地面。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "texture",
+            "description": "可见纸感或深色颗粒纹理；制作工艺未确认。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "color",
+            "description": "暖浅色图鉴局部对比近黑图海，白灰点阵鸟保留少量自然色。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "composition",
+            "description": "鸟图鉴先以暖色聚光突出局部，随后整页缩小，周围大量点阵鸟构成阵列；再进一步退远至密集小点，之后改变观察角度接近倾斜的鸟图地面。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "鸟图鉴先以暖色聚光突出局部，随后整页缩小，周围大量点阵鸟构成阵列；再进一步退远至密集小点，之后改变观察角度接近倾斜的鸟图地面。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "rhythm",
+            "description": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "camera",
+            "description": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。",
+            "tags": [
+              "镜头运动"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c23-0.jpg",
+            "time": 388.5,
+            "caption": "单张可信资料退成无边图海：用尺度变化表现传播 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c23-1.jpg",
+            "time": 412,
+            "caption": "单张可信资料退成无边图海：用尺度变化表现传播 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 387.533333,
+          "end": 412.733333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c23"
+        }
+      }
+    },
+    {
+      "id": "ai-birds-c24",
+      "videoId": "ai-birds",
+      "kind": "packaging",
+      "title": "颗粒回到真实鸟，再用同套章节页收束",
+      "start": 417.633333,
+      "end": 441.8,
+      "tags": [
+        "镜头包装",
+        "整体视觉风格",
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c24",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c24",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c24-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+      "playback_start": 417.633333,
+      "playback_end": 441.8,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "鸟头由密集暗色颗粒显露，噪点逐步减少，轮廓、眼和喙变得可辨，后段保留低彩色鸟头。 蓝天群鸟飞行，随后深灰章节组件接管，点阵鸟在右，左侧从命令行文字转为把大自然的面貌还给耐心的观察。",
+        "typography": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "motion": "鸟头由密集暗色颗粒显露，噪点逐步减少，轮廓、眼和喙变得可辨，后段保留低彩色鸟头。 蓝天群鸟飞行，随后深灰章节组件接管，点阵鸟在右，左侧从命令行文字转为把大自然的面貌还给耐心的观察。",
+        "why": "真实眼喙和活动替代抽象点阵，片尾标题给出最后判断。"
+      },
+      "adaptation_suggestion": "新作设计建议：保留{真实自然片段}，只给开头一次颗粒显露；结尾接同套章节卡，点阵物件与{收束短句}分区。实拍内容不生成。 默认不生成声音；题材、数据和引文按本次内容重新核实。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "颗粒回到真实鸟，再用同套章节页收束",
+        "borrowScope": [
+          "包装动效",
+          "整体视觉风格"
+        ],
+        "searchTags": [
+          "视觉风格",
+          "材质与纹理",
+          "配色",
+          "动效方式",
+          "运动节奏",
+          "转场与画面衔接",
+          "技术话题回到真实对象与观察情绪的片尾"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式知识解说：鸟头由密集暗色颗粒显露，噪点逐步减少，轮廓、眼和喙变得可辨，后段保留低彩色鸟头。 蓝天群鸟飞行，随后深灰章节组件接管，点阵鸟在右，左侧从命令行文字转为把大自然的面貌还给耐心的观察。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "texture",
+            "description": "可见纸感或深色颗粒纹理；制作工艺未确认。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "color",
+            "description": "暗颗粒到真实绿底鸟头，再接蓝天群鸟；片尾灰底白字、黄绿短词。 视觉近似，未测标准色值或面积比例。",
+            "tags": [
+              "配色"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "animation",
+            "description": "鸟头由密集暗色颗粒显露，噪点逐步减少，轮廓、眼和喙变得可辨，后段保留低彩色鸟头。 蓝天群鸟飞行，随后深灰章节组件接管，点阵鸟在右，左侧从命令行文字转为把大自然的面貌还给耐心的观察。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "rhythm",
+            "description": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "transition",
+            "description": "自然素材与章节图形接交，纹理闪帧按状态变化记录；不据此新增实拍机位。",
+            "tags": [
+              "转场与画面衔接"
+            ],
+            "status": "sequence_and_record"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c24-0.jpg",
+            "time": 418.5,
+            "caption": "颗粒回到真实鸟，再用同套章节页收束 · 起始状态（采样帧，非严格边界）"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c24-1.jpg",
+            "time": 441.5,
+            "caption": "颗粒回到真实鸟，再用同套章节页收束 · 后续状态（采样帧，非严格边界）"
+          }
+        ],
+        "evidenceBasis": "本次原片前后帧、全片2秒采样与重点0.5秒连续采样；连续播放未验收。",
+        "pending": [
+          "微小动态、精确缓动和实际播放观感待核对",
+          "配乐音效未听辨",
+          "片内事实与统计未外部核查"
+        ],
+        "source": {
+          "filmId": "ai-birds",
+          "start": 417.633333,
+          "end": 441.8,
+          "report": "https://manman130696-dot.github.io/film-library/reports/ai-birds/shots-report.html",
+          "sha256": "39838d13b8446cbe9ceb7c07dc953dbeacbcf8779407fe6a080e569064d8f038",
+          "caseId": "ai-birds-c24"
+        }
+      }
+    }
+  ]
+}

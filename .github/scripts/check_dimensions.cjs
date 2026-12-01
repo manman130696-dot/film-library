@@ -6,7 +6,7 @@ const assert=require('node:assert/strict');
   let browser;
   try {
     for(let i=0;i<100;i++){
-      try{if((await fetch('http://127.0.0.1:8765/dimensions.html')).ok)break;}catch{}
+      try{if((await fetch('http://127.0.0.1:8765/dimensions.html',{method:'HEAD'})).ok)break;}catch{}
       await new Promise(r=>setTimeout(r,100));
     }
     browser=await chromium.launch({headless:true});
@@ -44,7 +44,7 @@ const assert=require('node:assert/strict');
     await page.locator('#referenceQuery').fill('no-such-reference-xyz');
     assert.equal(await page.locator('#referenceEmpty').isVisible(),true);
     await page.goto(origin+'read/references.html');
-    assert.equal(await page.locator('article').count(),167);
+    assert.equal(await page.locator('article').count(),191);
     await page.goto(origin+'dimensions.html');
     await page.locator('.dimcard a').first().click();
     await page.locator('.groupcard').first().waitFor();

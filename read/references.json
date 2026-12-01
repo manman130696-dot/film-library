@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "af236308609b6d27eb015a6d57685b61496ef2c4396a3f5814ced13d51348797",
+  "source_digest": "f0ad14e4b5b1eac464c6a631adfcf7f86120b1ebdc9b6dc9d5216debf3ab2b0a",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 167,
+  "entry_count": 191,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1764 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c01",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c01",
+      "title": "鸟图聚成数字：对象与数量共用一套轮廓",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "00:00.533–00:03.567",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 0.533333,
+        "end": 3.566667
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把是什么和有多少合为一个可辨数形。"
+      },
+      "observation": "浅色底先出现单鸟，随后多鸟堆叠并展开成11064的数字轮廓，末尾保持完整数形。",
+      "understanding": "把是什么和有多少合为一个可辨数形。",
+      "scene": "数量、规模或素材总量的开场。",
+      "fun": "鸟图从一簇变成数字，主题物件参与文字造型。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：浅色底先出现单鸟，随后多鸟堆叠并展开成11064的数字轮廓，末尾保持完整数形。",
+        "人物与物件造型": "自然色鸟类抠图以不同姿态组成数形，不是统一灰阶人物造型。",
+        "配色": "浅灰白底配自然色鸟图，数形由图片本身的颜色组成。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "浅色底先出现单鸟，随后多鸟堆叠并展开成11064的数字轮廓，末尾保持完整数形。",
+        "动效方式": "浅色底先出现单鸟，随后多鸟堆叠并展开成11064的数字轮廓，末尾保持完整数形。",
+        "运动节奏": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+        "文字与图形设计": "鸟图排列成11064数形；底部白色烧录字幕独立于主体数形。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "鸟图聚成数字：对象与数量共用一套轮廓",
+        "鸟图聚成数字：对象与数量共用一套轮廓",
+        "鸟图聚成数字：对象与数量共用一套轮廓",
+        "鸟图聚成数字：对象与数量共用一套轮廓",
+        "鸟图聚成数字：对象与数量共用一套轮廓",
+        "鸟图聚成数字：对象与数量共用一套轮廓",
+        "鸟图聚成数字：对象与数量共用一套轮廓"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；数量、规模或素材总量的开场。"
+      },
+      "search_aliases": [
+        "鸟图聚成数字"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c01-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 0.533333,
+        "end": 3.566667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c02",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c02",
+      "title": "双图先猜，再圈出同部位的差异",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "00:16.800–00:29.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 16.8,
+        "end": 29.2
+      },
+      "purpose_ids": [
+        "compare",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先统一观看条件，再放大同一部位，观众知道比较哪一处。"
+      },
+      "observation": "A、B黑底卡片先描出轮廓再显出鸟图；题头和箭头建立提问。右图放大到爪部，黄圈和爪子标签出现；退回双图后转看左图粗壮、右图细长，末尾多张鸟图叠入。",
+      "understanding": "先统一观看条件，再放大同一部位，观众知道比较哪一处。",
+      "scene": "真假、优劣、版本或细节差异比较。",
+      "fun": "提问、猜测、局部揭晓，参与感来自找到差异。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：A、B黑底卡片先描出轮廓再显出鸟图；题头和箭头建立提问。右图放大到爪部，黄圈和爪子标签出现；退回双图后转看左图粗壮、右图细长，末尾多张鸟图叠入。",
+        "配色": "浅纸感底、黑色双图卡、白边鸟图；黄色圈线与局部关键词。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "A、B黑底卡片先描出轮廓再显出鸟图；题头和箭头建立提问。右图放大到爪部，黄圈和爪子标签出现；退回双图后转看左图粗壮、右图细长，末尾多张鸟图叠入。",
+        "动效方式": "A、B黑底卡片先描出轮廓再显出鸟图；题头和箭头建立提问。右图放大到爪部，黄圈和爪子标签出现；退回双图后转看左图粗壮、右图细长，末尾多张鸟图叠入。",
+        "运动节奏": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "镜头运动": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "methods": [
+        "双图先猜，再圈出同部位的差异",
+        "双图先猜，再圈出同部位的差异",
+        "双图先猜，再圈出同部位的差异",
+        "双图先猜，再圈出同部位的差异",
+        "双图先猜，再圈出同部位的差异",
+        "双图先猜，再圈出同部位的差异",
+        "双图先猜，再圈出同部位的差异"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；真假、优劣、版本或细节差异比较。"
+      },
+      "search_aliases": [
+        "双图先猜，再圈出同部位的差异"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c02-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 16.8,
+        "end": 29.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c03",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c03",
+      "title": "人物照片、大姓名与作品清单依次建立",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "00:31.167–00:36.867",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 31.166667,
+        "end": 36.866667
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "照片识人，身份牌说明角色，作品证明关联领域。"
+      },
+      "observation": "浅纸感底上左侧人物照片配英文小字，右侧大姓名先成立，再补黄色身份牌、著作列表与封面。",
+      "understanding": "照片识人，身份牌说明角色，作品证明关联领域。",
+      "scene": "专家、受访者、创作者或团队介绍。",
+      "fun": "大姓名、黄牌和细列表的尺度反差。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：浅纸感底上左侧人物照片配英文小字，右侧大姓名先成立，再补黄色身份牌、著作列表与封面。",
+        "材质与纹理": "可见纸感或深色颗粒纹理；制作工艺未确认。",
+        "配色": "浅纸感底、黑灰大姓名、黄色身份牌与红色著作下划线。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "浅纸感底上左侧人物照片配英文小字，右侧大姓名先成立，再补黄色身份牌、著作列表与封面。",
+        "动效方式": "浅纸感底上左侧人物照片配英文小字，右侧大姓名先成立，再补黄色身份牌、著作列表与封面。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "人物照片、大姓名与作品清单依次建立",
+        "人物照片、大姓名与作品清单依次建立",
+        "人物照片、大姓名与作品清单依次建立",
+        "人物照片、大姓名与作品清单依次建立",
+        "人物照片、大姓名与作品清单依次建立",
+        "人物照片、大姓名与作品清单依次建立"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；专家、受访者、创作者或团队介绍。"
+      },
+      "search_aliases": [
+        "人物照片、大姓名与作品清单依次建立"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c03-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 31.166667,
+        "end": 36.866667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c04",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c04",
+      "title": "双问题章节：固定刻度与少量重点色",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "00:36.867–00:47.433",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 36.866667,
+        "end": 47.433333
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "两个问题分开成立，关键词颜色对应本章重点。"
+      },
+      "observation": "深灰底先问号，再以白色大字提出两个问题；黄绿色突出一只鸟、紫色突出惹毛了，角标和底部刻度贯穿，最后出现APPSO点阵标志。",
+      "understanding": "两个问题分开成立，关键词颜色对应本章重点。",
+      "scene": "知识片开题、章节问题与主题切换。",
+      "fun": "问号和大字接力，点阵风格形成统一识别。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：深灰底先问号，再以白色大字提出两个问题；黄绿色突出一只鸟、紫色突出惹毛了，角标和底部刻度贯穿，最后出现APPSO点阵标志。",
+        "材质与纹理": "可见纸感或深色颗粒纹理；制作工艺未确认。",
+        "配色": "炭灰底、白色主字；问题一用黄绿、问题二用浅紫突出短词。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "深灰底先问号，再以白色大字提出两个问题；黄绿色突出一只鸟、紫色突出惹毛了，角标和底部刻度贯穿，最后出现APPSO点阵标志。",
+        "动效方式": "深灰底先问号，再以白色大字提出两个问题；黄绿色突出一只鸟、紫色突出惹毛了，角标和底部刻度贯穿，最后出现APPSO点阵标志。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "双问题章节：固定刻度与少量重点色",
+        "双问题章节：固定刻度与少量重点色",
+        "双问题章节：固定刻度与少量重点色",
+        "双问题章节：固定刻度与少量重点色",
+        "双问题章节：固定刻度与少量重点色",
+        "双问题章节：固定刻度与少量重点色"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；知识片开题、章节问题与主题切换。"
+      },
+      "search_aliases": [
+        "双问题章节"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c04-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 36.866667,
+        "end": 47.433333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c05",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c05",
+      "title": "资料卡在暗色展示空间中轮流成为主角",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "00:53.600–00:58.800",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 53.6,
+        "end": 58.8
+      },
+      "purpose_ids": [
+        "process",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "资料始终处于同一舞台，当前卡放大，其余退后。"
+      },
+      "observation": "深色舞台中多张白色截图片分布在前后不同平面，黄字不会写代码等短词出现，取景随资料次序转向不同卡片。",
+      "understanding": "资料始终处于同一舞台，当前卡放大，其余退后。",
+      "scene": "多条声明、背景资料或步骤的串联。",
+      "fun": "轻透视的卡片层次带来翻阅感。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：深色舞台中多张白色截图片分布在前后不同平面，黄字不会写代码等短词出现，取景随资料次序转向不同卡片。",
+        "配色": "近黑背景、白色资料卡和黄色短标题。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "深色舞台中多张白色截图片分布在前后不同平面，黄字不会写代码等短词出现，取景随资料次序转向不同卡片。",
+        "动效方式": "深色舞台中多张白色截图片分布在前后不同平面，黄字不会写代码等短词出现，取景随资料次序转向不同卡片。",
+        "镜头运动": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "镜头运动"
+      ],
+      "methods": [
+        "资料卡在暗色展示空间中轮流成为主角",
+        "资料卡在暗色展示空间中轮流成为主角",
+        "资料卡在暗色展示空间中轮流成为主角",
+        "资料卡在暗色展示空间中轮流成为主角",
+        "资料卡在暗色展示空间中轮流成为主角"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；多条声明、背景资料或步骤的串联。"
+      },
+      "search_aliases": [
+        "资料卡在暗色展示空间中轮流成为主角"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c05-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 53.6,
+        "end": 58.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c06",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c06",
+      "title": "单张照片扩成图海，再汇成九宫格输入",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "00:58.800–01:08.800",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 58.8,
+        "end": 68.8
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "保留一张核心照片，周围数量增加后再解释如何组织输入。"
+      },
+      "observation": "带署名的单张照片移向右侧，代码和下载进度进入左侧；周边照片逐渐增多，随后汇入九宫格并对接生图框。",
+      "understanding": "保留一张核心照片，周围数量增加后再解释如何组织输入。",
+      "scene": "搜集、批量处理与输入准备过程。",
+      "fun": "由单件到很多，再回到规整九宫格。",
+      "visual_observations": {
+        "构图与空间": "带署名的单张照片移向右侧，代码和下载进度进入左侧；周边照片逐渐增多，随后汇入九宫格并对接生图框。",
+        "动效方式": "带署名的单张照片移向右侧，代码和下载进度进入左侧；周边照片逐渐增多，随后汇入九宫格并对接生图框。",
+        "运动节奏": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+        "镜头运动": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "镜头运动"
+      ],
+      "methods": [
+        "单张照片扩成图海，再汇成九宫格输入",
+        "单张照片扩成图海，再汇成九宫格输入",
+        "单张照片扩成图海，再汇成九宫格输入",
+        "单张照片扩成图海，再汇成九宫格输入"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；搜集、批量处理与输入准备过程。"
+      },
+      "search_aliases": [
+        "单张照片扩成图海，再汇成九宫格输入"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c06-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 58.8,
+        "end": 68.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c07",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c07",
+      "title": "图片矩阵分色：把占比变成能看见的区域",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "01:09.500–01:17.400",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 69.5,
+        "end": 77.4
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "保留总量矩阵，再分色和标注，分母不会消失。"
+      },
+      "observation": "图库矩阵先完整铺开，再分成绿色、红色与灰色区域；17.9%和其他分类数字错峰补入，后段出现红色评价。",
+      "understanding": "保留总量矩阵，再分色和标注，分母不会消失。",
+      "scene": "授权、质量、完成状态或组成比例。",
+      "fun": "原本杂乱的图片重组为清楚的绿红灰区域。",
+      "visual_observations": {
+        "配色": "暗底样本矩阵，绿色表示一类、红色表示另一类，其他区域低彩灰。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "图库矩阵先完整铺开，再分成绿色、红色与灰色区域；17.9%和其他分类数字错峰补入，后段出现红色评价。",
+        "动效方式": "图库矩阵先完整铺开，再分成绿色、红色与灰色区域；17.9%和其他分类数字错峰补入，后段出现红色评价。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "图片矩阵分色：把占比变成能看见的区域",
+        "图片矩阵分色：把占比变成能看见的区域",
+        "图片矩阵分色：把占比变成能看见的区域",
+        "图片矩阵分色：把占比变成能看见的区域"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；授权、质量、完成状态或组成比例。"
+      },
+      "search_aliases": [
+        "图片矩阵分色"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c07-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 69.5,
+        "end": 77.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c08",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c08",
+      "title": "对象排队过关卡：处理、检查与输出共用一条路径",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "01:17.400–01:31.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 77.4,
+        "end": 91.5
+      },
+      "purpose_ids": [
+        "process",
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一对象从队列进入检查框再到结果区，减少抽象步骤词。"
+      },
+      "observation": "白边鸟抠图排队经过黄色评分框，绿色分数替换；空心专家符号与红色未审阅标题加入，选中鸟随后进入右上图库。",
+      "understanding": "同一对象从队列进入检查框再到结果区，减少抽象步骤词。",
+      "scene": "审核、筛选、质检、审批或自动处理流程。",
+      "fun": "抠图像排队过门，空心专家符号突出缺少的人审环节。",
+      "visual_observations": {
+        "人物与物件造型": "鸟图保持可识别轮廓，抠像白边与资料照片分开使用。",
+        "构图与空间": "白边鸟抠图排队经过黄色评分框，绿色分数替换；空心专家符号与红色未审阅标题加入，选中鸟随后进入右上图库。",
+        "动效方式": "白边鸟抠图排队经过黄色评分框，绿色分数替换；空心专家符号与红色未审阅标题加入，选中鸟随后进入右上图库。",
+        "运动节奏": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "对象排队过关卡：处理、检查与输出共用一条路径",
+        "对象排队过关卡：处理、检查与输出共用一条路径",
+        "对象排队过关卡：处理、检查与输出共用一条路径",
+        "对象排队过关卡：处理、检查与输出共用一条路径",
+        "对象排队过关卡：处理、检查与输出共用一条路径"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；审核、筛选、质检、审批或自动处理流程。"
+      },
+      "search_aliases": [
+        "对象排队过关卡"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c08-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 77.4,
+        "end": 91.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c09",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c09",
+      "title": "放大高分反例，再回矩阵画出阈值",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "01:31.500–01:40.100",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 91.5,
+        "end": 100.1
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先看一个反例，再将它放回总体和标准线对照。"
+      },
+      "observation": "从图库放大单鸟与91分，红色标出爪部问题；退回矩阵后出现3388张和水平阈值线。",
+      "understanding": "先看一个反例，再将它放回总体和标准线对照。",
+      "scene": "单项得分与实际质量不一致、质量门槛。",
+      "fun": "高分数字与红色问题局部形成反差。",
+      "visual_observations": {
+        "配色": "暗底、绿色大分数与红色未过线数量、黄色标准线。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "从图库放大单鸟与91分，红色标出爪部问题；退回矩阵后出现3388张和水平阈值线。",
+        "动效方式": "从图库放大单鸟与91分，红色标出爪部问题；退回矩阵后出现3388张和水平阈值线。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "放大高分反例，再回矩阵画出阈值",
+        "放大高分反例，再回矩阵画出阈值",
+        "放大高分反例，再回矩阵画出阈值",
+        "放大高分反例，再回矩阵画出阈值"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；单项得分与实际质量不一致、质量门槛。"
+      },
+      "search_aliases": [
+        "放大高分反例，再回矩阵画出阈值"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c09-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 91.5,
+        "end": 100.1,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c10",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c10",
+      "title": "主体不动，科研字段和声明用引线挂到对象",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "01:40.100–01:54.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 100.1,
+        "end": 114.2
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "每条字段都有明确指向，不与正文混排。"
+      },
+      "observation": "两张鸟卡配红字硬伤；随后鸟抠图与文档分布于暗色场景，授权标签和科研编号通过黄色引线连接主体。",
+      "understanding": "每条字段都有明确指向，不与正文混排。",
+      "scene": "对象属性、参数、身份资料和使用范围说明。",
+      "fun": "抠像主体周围逐层增加标签。",
+      "visual_observations": {
+        "人物与物件造型": "鸟图保持可识别轮廓，抠像白边与资料照片分开使用。",
+        "构图与空间": "两张鸟卡配红字硬伤；随后鸟抠图与文档分布于暗色场景，授权标签和科研编号通过黄色引线连接主体。",
+        "动效方式": "两张鸟卡配红字硬伤；随后鸟抠图与文档分布于暗色场景，授权标签和科研编号通过黄色引线连接主体。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "主体不动，科研字段和声明用引线挂到对象",
+        "主体不动，科研字段和声明用引线挂到对象",
+        "主体不动，科研字段和声明用引线挂到对象",
+        "主体不动，科研字段和声明用引线挂到对象"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；对象属性、参数、身份资料和使用范围说明。"
+      },
+      "search_aliases": [
+        "主体不动，科研字段和声明用引线挂到对象"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c10-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 100.1,
+        "end": 114.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c11",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c11",
+      "title": "双轨对照：版本修复与多方向分叉",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "02:06.200–02:21.900",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 126.2,
+        "end": 141.9
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "上轨一条修复回路，下轨同一点分出多个影响方向。"
+      },
+      "observation": "暗底先画软件版本直线和Issue节点，虚线弧接到下一版本；下方自然科学线从单点展开多支黄色细线。图形上移后补能力问题、态度问题两行判断。",
+      "understanding": "上轨一条修复回路，下轨同一点分出多个影响方向。",
+      "scene": "单线迭代和复杂系统差异、问题类型区分。",
+      "fun": "相同起点形成两种完全不同的走势。",
+      "visual_observations": {
+        "配色": "暗底细灰基线与黄色节点、分叉；白色和黄色判断分层。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "暗底先画软件版本直线和Issue节点，虚线弧接到下一版本；下方自然科学线从单点展开多支黄色细线。图形上移后补能力问题、态度问题两行判断。",
+        "动效方式": "暗底先画软件版本直线和Issue节点，虚线弧接到下一版本；下方自然科学线从单点展开多支黄色细线。图形上移后补能力问题、态度问题两行判断。",
+        "运动节奏": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "双轨对照：版本修复与多方向分叉",
+        "双轨对照：版本修复与多方向分叉",
+        "双轨对照：版本修复与多方向分叉",
+        "双轨对照：版本修复与多方向分叉",
+        "双轨对照：版本修复与多方向分叉"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；单线迭代和复杂系统差异、问题类型区分。"
+      },
+      "search_aliases": [
+        "双轨对照"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c11-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 126.2,
+        "end": 141.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c12",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c12",
+      "title": "中心线稿与周围资料：结果与依据同时可见",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "02:43.667–02:55.333",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 163.666667,
+        "end": 175.333333
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "中心成果不变，周边照片和结构图解释依据。"
+      },
+      "observation": "暗底中央白卡展示鸟线稿，多角度鸟照片在上方和两侧逐步出现，主卡仍保留。 照片卡片在不同深度分布，局部框选颜色区域，再切换到翼部结构图与鉴别特征黄字，资料逐层交叠。",
+      "understanding": "中心成果不变，周边照片和结构图解释依据。",
+      "scene": "展示设计研究、观察素材与结构分析。",
+      "fun": "白卡从稀到密，当前证据依次接管。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：暗底中央白卡展示鸟线稿，多角度鸟照片在上方和两侧逐步出现，主卡仍保留。 照片卡片在不同深度分布，局部框选颜色区域，再切换到翼部结构图与鉴别特征黄字，资料逐层交叠。",
+        "构图与空间": "暗底中央白卡展示鸟线稿，多角度鸟照片在上方和两侧逐步出现，主卡仍保留。 照片卡片在不同深度分布，局部框选颜色区域，再切换到翼部结构图与鉴别特征黄字，资料逐层交叠。",
+        "动效方式": "暗底中央白卡展示鸟线稿，多角度鸟照片在上方和两侧逐步出现，主卡仍保留。 照片卡片在不同深度分布，局部框选颜色区域，再切换到翼部结构图与鉴别特征黄字，资料逐层交叠。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "中心线稿与周围资料：结果与依据同时可见",
+        "中心线稿与周围资料：结果与依据同时可见",
+        "中心线稿与周围资料：结果与依据同时可见",
+        "中心线稿与周围资料：结果与依据同时可见"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；展示设计研究、观察素材与结构分析。"
+      },
+      "search_aliases": [
+        "中心线稿与周围资料"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c12-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 163.666667,
+        "end": 175.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c13",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c13",
+      "title": "单卡向后展开：用空间厚度表达长期积累",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "02:55.333–03:04.100",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 175.333333,
+        "end": 184.1
+      },
+      "purpose_ids": [
+        "process",
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一成果后展开多层，呈现背后工作。"
+      },
+      "observation": "单张鸟线稿卡先配平均脸标题，标题退出后卡片向后展开一叠，日积月累出现；后段换红字网上找不到。",
+      "understanding": "同一成果后展开多层，呈现背后工作。",
+      "scene": "研究、经验、训练、劳动或长期数据积累。",
+      "fun": "平面单张忽然有了厚度。",
+      "visual_observations": {
+        "材质与纹理": "可见纸感或深色颗粒纹理；制作工艺未确认。",
+        "构图与空间": "单张鸟线稿卡先配平均脸标题，标题退出后卡片向后展开一叠，日积月累出现；后段换红字网上找不到。",
+        "动效方式": "单张鸟线稿卡先配平均脸标题，标题退出后卡片向后展开一叠，日积月累出现；后段换红字网上找不到。",
+        "运动节奏": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+        "镜头运动": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "镜头运动"
+      ],
+      "methods": [
+        "单卡向后展开：用空间厚度表达长期积累",
+        "单卡向后展开：用空间厚度表达长期积累",
+        "单卡向后展开：用空间厚度表达长期积累",
+        "单卡向后展开：用空间厚度表达长期积累",
+        "单卡向后展开：用空间厚度表达长期积累"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；研究、经验、训练、劳动或长期数据积累。"
+      },
+      "search_aliases": [
+        "单卡向后展开"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c13-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 175.333333,
+        "end": 184.1,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c14",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c14",
+      "title": "采访引文卡：黑色波形栏与黄色逐句底标",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "03:16.000–03:30.700",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 196,
+        "end": 210.7
+      },
+      "purpose_ids": [
+        "emphasize",
+        "explain"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "引文脱离复杂背景，当前句清楚，先前句可回读。"
+      },
+      "observation": "浅纸感底上白色圆角引文卡出现，上方黑色波形栏保留红色播放头与时间，文字按句补入并以黄底标记当前句。",
+      "understanding": "引文脱离复杂背景，当前句清楚，先前句可回读。",
+      "scene": "受访意见、口述说明或可核实的短引文。",
+      "fun": "播放头、计时与逐句高亮带来阅读进度感。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：浅纸感底上白色圆角引文卡出现，上方黑色波形栏保留红色播放头与时间，文字按句补入并以黄底标记当前句。",
+        "材质与纹理": "可见纸感或深色颗粒纹理；制作工艺未确认。",
+        "配色": "浅灰纸感底与白色圆角卡，黑色波形栏，黄底引文，红色播放头。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "浅纸感底上白色圆角引文卡出现，上方黑色波形栏保留红色播放头与时间，文字按句补入并以黄底标记当前句。",
+        "动效方式": "浅纸感底上白色圆角引文卡出现，上方黑色波形栏保留红色播放头与时间，文字按句补入并以黄底标记当前句。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "采访引文卡：黑色波形栏与黄色逐句底标",
+        "采访引文卡：黑色波形栏与黄色逐句底标",
+        "采访引文卡：黑色波形栏与黄色逐句底标",
+        "采访引文卡：黑色波形栏与黄色逐句底标",
+        "采访引文卡：黑色波形栏与黄色逐句底标",
+        "采访引文卡：黑色波形栏与黄色逐句底标"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；受访意见、口述说明或可核实的短引文。"
+      },
+      "search_aliases": [
+        "采访引文卡"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c14-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 196,
+        "end": 210.7,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c15",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c15",
+      "title": "总览网格原位淡化：分组比较仍保留整体位置",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "03:45.500–04:00.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 225.5,
+        "end": 240.5
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "保留总览位置，只淡化无关项，让观众追踪分组。"
+      },
+      "observation": "图鉴全页保持网格位置，计数建立后，无关鸟图原位淡化；分别保留两只、三只对照并加短标签，最后回到总览。",
+      "understanding": "保留总览位置，只淡化无关项，让观众追踪分组。",
+      "scene": "相似外观却不同类别、同类不同外观的比较。",
+      "fun": "看似相同和看似不同产生认知反差。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：图鉴全页保持网格位置，计数建立后，无关鸟图原位淡化；分别保留两只、三只对照并加短标签，最后回到总览。",
+        "配色": "浅灰白底自然绿色鸟图，无关对象淡化成低对比灰白，分类强调字用红。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "图鉴全页保持网格位置，计数建立后，无关鸟图原位淡化；分别保留两只、三只对照并加短标签，最后回到总览。",
+        "动效方式": "图鉴全页保持网格位置，计数建立后，无关鸟图原位淡化；分别保留两只、三只对照并加短标签，最后回到总览。",
+        "运动节奏": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "总览网格原位淡化：分组比较仍保留整体位置",
+        "总览网格原位淡化：分组比较仍保留整体位置",
+        "总览网格原位淡化：分组比较仍保留整体位置",
+        "总览网格原位淡化：分组比较仍保留整体位置",
+        "总览网格原位淡化：分组比较仍保留整体位置",
+        "总览网格原位淡化：分组比较仍保留整体位置"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；相似外观却不同类别、同类不同外观的比较。"
+      },
+      "search_aliases": [
+        "总览网格原位淡化"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c15-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 225.5,
+        "end": 240.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c16",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c16",
+      "title": "曲线逐渐趋平：改进有效但存在边界",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "04:28.667–04:36.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 268.666667,
+        "end": 276.5
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先画坐标，曲线延伸后趋平，最后才给结论。"
+      },
+      "observation": "暗底先给问题，再画坐标轴，黄色曲线从左下逐步延长并趋于平缓，最后加入能好一点但有限。",
+      "understanding": "先画坐标，曲线延伸后趋平，最后才给结论。",
+      "scene": "边际收益、性能上限或学习趋势解释。",
+      "fun": "预期继续增长而线条逐渐停下。",
+      "visual_observations": {
+        "配色": "暗底灰轴、黄色趋势曲线、黄字结论。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "暗底先给问题，再画坐标轴，黄色曲线从左下逐步延长并趋于平缓，最后加入能好一点但有限。",
+        "动效方式": "暗底先给问题，再画坐标轴，黄色曲线从左下逐步延长并趋于平缓，最后加入能好一点但有限。",
+        "运动节奏": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "曲线逐渐趋平：改进有效但存在边界",
+        "曲线逐渐趋平：改进有效但存在边界",
+        "曲线逐渐趋平：改进有效但存在边界",
+        "曲线逐渐趋平：改进有效但存在边界",
+        "曲线逐渐趋平：改进有效但存在边界"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；边际收益、性能上限或学习趋势解释。"
+      },
+      "search_aliases": [
+        "曲线逐渐趋平"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c16-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 268.666667,
+        "end": 276.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c17",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c17",
+      "title": "原文总览到局部：两段措辞依次高亮",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "04:50.333–05:04.333",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 290.333333,
+        "end": 304.333333
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "总览提供上下文，局部强调只负责定位当前句。"
+      },
+      "observation": "白底长文先总览，再放大这些是插画不是图鉴图版等句，接着换到可用作图鉴区段。",
+      "understanding": "总览提供上下文，局部强调只负责定位当前句。",
+      "scene": "声明、规则、合同或报道措辞核对。",
+      "fun": "同一页面的两处文字被接续并置在记忆中。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：白底长文先总览，再放大这些是插画不是图鉴图版等句，接着换到可用作图鉴区段。",
+        "配色": "白色原文、黑色正文、黄色底标，不混入其他强调色。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "白底长文先总览，再放大这些是插画不是图鉴图版等句，接着换到可用作图鉴区段。",
+        "动效方式": "白底长文先总览，再放大这些是插画不是图鉴图版等句，接着换到可用作图鉴区段。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。",
+        "镜头运动": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "methods": [
+        "原文总览到局部：两段措辞依次高亮",
+        "原文总览到局部：两段措辞依次高亮",
+        "原文总览到局部：两段措辞依次高亮",
+        "原文总览到局部：两段措辞依次高亮",
+        "原文总览到局部：两段措辞依次高亮",
+        "原文总览到局部：两段措辞依次高亮"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；声明、规则、合同或报道措辞核对。"
+      },
+      "search_aliases": [
+        "原文总览到局部"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c17-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 290.333333,
+        "end": 304.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c18",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c18",
+      "title": "资料在后，引文卡在前：焦点改变而对象不换",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "05:04.333–05:15.433",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 304.333333,
+        "end": 315.433333
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "底图字段仍在，前景引文成为当前阅读重点。"
+      },
+      "observation": "浅底鸟图旁列拉丁名、科研编号、字段，随后白色引文卡覆盖中心，底层资料模糊并后退。",
+      "understanding": "底图字段仍在，前景引文成为当前阅读重点。",
+      "scene": "展示对象与补充声明、限定条件或观点。",
+      "fun": "专业资料外观与短声明的层级切换。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：浅底鸟图旁列拉丁名、科研编号、字段，随后白色引文卡覆盖中心，底层资料模糊并后退。",
+        "配色": "浅灰纸感资料底，白色前景引文卡与黄色重点。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "浅底鸟图旁列拉丁名、科研编号、字段，随后白色引文卡覆盖中心，底层资料模糊并后退。",
+        "动效方式": "浅底鸟图旁列拉丁名、科研编号、字段，随后白色引文卡覆盖中心，底层资料模糊并后退。",
+        "光影处理": "前景文字更清楚、底图后退弱化；不反推灯位或渲染设置。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "光影处理"
+      ],
+      "methods": [
+        "资料在后，引文卡在前：焦点改变而对象不换",
+        "资料在后，引文卡在前：焦点改变而对象不换",
+        "资料在后，引文卡在前：焦点改变而对象不换",
+        "资料在后，引文卡在前：焦点改变而对象不换",
+        "资料在后，引文卡在前：焦点改变而对象不换"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；展示对象与补充声明、限定条件或观点。"
+      },
+      "search_aliases": [
+        "资料在后，引文卡在前"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c18-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 304.333333,
+        "end": 315.433333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c19",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c19",
+      "title": "固定左右模板：真实样本与模型结果连续换对象",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "05:19.767–05:34.467",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 319.766667,
+        "end": 334.466667
+      },
+      "purpose_ids": [
+        "compare"
+      ],
+      "purpose_labels": [
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "左右位置与来源标签不动，替换对象后仍能对应。"
+      },
+      "observation": "暗底依次给出物种名和照片视频数量，左侧真实资料图与右侧鸟抠图并列，多种鸟沿用同版式替换。",
+      "understanding": "左右位置与来源标签不动，替换对象后仍能对应。",
+      "scene": "多个对象沿同一标准比较。",
+      "fun": "不同对象反复套入同一规则，差异逐渐累积。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：暗底依次给出物种名和照片视频数量，左侧真实资料图与右侧鸟抠图并列，多种鸟沿用同版式替换。",
+        "配色": "暗底白字物种名、黄色数量、自然色照片和白边鸟图。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "暗底依次给出物种名和照片视频数量，左侧真实资料图与右侧鸟抠图并列，多种鸟沿用同版式替换。",
+        "动效方式": "暗底依次给出物种名和照片视频数量，左侧真实资料图与右侧鸟抠图并列，多种鸟沿用同版式替换。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "固定左右模板：真实样本与模型结果连续换对象",
+        "固定左右模板：真实样本与模型结果连续换对象",
+        "固定左右模板：真实样本与模型结果连续换对象",
+        "固定左右模板：真实样本与模型结果连续换对象",
+        "固定左右模板：真实样本与模型结果连续换对象"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；多个对象沿同一标准比较。"
+      },
+      "search_aliases": [
+        "固定左右模板"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c19-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 319.766667,
+        "end": 334.466667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c20",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c20",
+      "title": "搜索图海分组竖起，再把结果送入论文语境",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "05:49.133–06:01.467",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 349.133333,
+        "end": 361.466667
+      },
+      "purpose_ids": [
+        "process",
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "图海保留整体，当前类竖起；后段图片向论文移动表示进入下个语境。"
+      },
+      "observation": "暗底搜索框逐字输入baby peacock，结果图片铺成透视地面；鲜艳组照片竖起，换为灰棕组后，论文截图在上方进入，少数结果图从图海移向论文。",
+      "understanding": "图海保留整体，当前类竖起；后段图片向论文移动表示进入下个语境。",
+      "scene": "检索结果、类别误认、信息传播与证据流向。",
+      "fun": "平铺图片像可翻起的卡片，空间动作承担分类。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：暗底搜索框逐字输入baby peacock，结果图片铺成透视地面；鲜艳组照片竖起，换为灰棕组后，论文截图在上方进入，少数结果图从图海移向论文。",
+        "配色": "暗底自然色图片阵列，黄色边框与标题突出当前组。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "暗底搜索框逐字输入baby peacock，结果图片铺成透视地面；鲜艳组照片竖起，换为灰棕组后，论文截图在上方进入，少数结果图从图海移向论文。",
+        "动效方式": "暗底搜索框逐字输入baby peacock，结果图片铺成透视地面；鲜艳组照片竖起，换为灰棕组后，论文截图在上方进入，少数结果图从图海移向论文。",
+        "运动节奏": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+        "镜头运动": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "镜头运动"
+      ],
+      "methods": [
+        "搜索图海分组竖起，再把结果送入论文语境",
+        "搜索图海分组竖起，再把结果送入论文语境",
+        "搜索图海分组竖起，再把结果送入论文语境",
+        "搜索图海分组竖起，再把结果送入论文语境",
+        "搜索图海分组竖起，再把结果送入论文语境",
+        "搜索图海分组竖起，再把结果送入论文语境"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；检索结果、类别误认、信息传播与证据流向。"
+      },
+      "search_aliases": [
+        "搜索图海分组竖起，再把结果送入论文语境"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c20-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 349.133333,
+        "end": 361.466667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c21",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c21",
+      "title": "同图编辑前后：先指出局部，再并排复核",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "06:01.467–06:14.133",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 361.466667,
+        "end": 374.133333
+      },
+      "purpose_ids": [
+        "compare",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "始终同一裁切尺度，黄圈给原图、红圈给改变处。"
+      },
+      "observation": "蓝天鸟图先单独出现，短暂像素化后显出编辑版本。先放大红色局部并标一抹红，再并排原图和编辑图，黄圈对原图、红圈对改动处，标签与箭头补齐。",
+      "understanding": "始终同一裁切尺度，黄圈给原图、红圈给改变处。",
+      "scene": "修图差异、版本错误、细节改动对照。",
+      "fun": "一个很小的改动造成明显认知偏差。",
+      "visual_observations": {
+        "配色": "暗底蓝天照片保持同色，原图黄圈、编辑图红圈与红字。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "蓝天鸟图先单独出现，短暂像素化后显出编辑版本。先放大红色局部并标一抹红，再并排原图和编辑图，黄圈对原图、红圈对改动处，标签与箭头补齐。",
+        "动效方式": "蓝天鸟图先单独出现，短暂像素化后显出编辑版本。先放大红色局部并标一抹红，再并排原图和编辑图，黄圈对原图、红圈对改动处，标签与箭头补齐。",
+        "运动节奏": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "同图编辑前后：先指出局部，再并排复核",
+        "同图编辑前后：先指出局部，再并排复核",
+        "同图编辑前后：先指出局部，再并排复核",
+        "同图编辑前后：先指出局部，再并排复核",
+        "同图编辑前后：先指出局部，再并排复核"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；修图差异、版本错误、细节改动对照。"
+      },
+      "search_aliases": [
+        "同图编辑前后"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c21-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 361.466667,
+        "end": 374.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c22",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c22",
+      "title": "三节点逐步闭环：结果名最后出现",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "06:21.733–06:27.467",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 381.733333,
+        "end": 387.466667
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "每条线按因果方向出现，先读关系再看命名。"
+      },
+      "observation": "暗底鸟图标在上，线条先连右下假图喂AI，再到左下AI教下一代并回起点，闭合后中央科普污染变黄。",
+      "understanding": "每条线按因果方向出现，先读关系再看命名。",
+      "scene": "反馈循环、自我强化或信息污染机制。",
+      "fun": "线条回到起点时才意识到循环。",
+      "visual_observations": {
+        "配色": "暗底细白线节点与标题，闭环后转黄圈和黄色中心命名。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "暗底鸟图标在上，线条先连右下假图喂AI，再到左下AI教下一代并回起点，闭合后中央科普污染变黄。",
+        "动效方式": "暗底鸟图标在上，线条先连右下假图喂AI，再到左下AI教下一代并回起点，闭合后中央科普污染变黄。",
+        "运动节奏": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+        "文字与图形设计": "大字标题与小号资料分层，短标签与对应对象邻近；字体名称未确认。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "三节点逐步闭环：结果名最后出现",
+        "三节点逐步闭环：结果名最后出现",
+        "三节点逐步闭环：结果名最后出现",
+        "三节点逐步闭环：结果名最后出现",
+        "三节点逐步闭环：结果名最后出现"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；反馈循环、自我强化或信息污染机制。"
+      },
+      "search_aliases": [
+        "三节点逐步闭环"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c22-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 381.733333,
+        "end": 387.466667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c23",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c23",
+      "title": "单张可信资料退成无边图海：用尺度变化表现传播",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "06:27.533–06:52.733",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 387.533333,
+        "end": 412.733333
+      },
+      "purpose_ids": [
+        "process",
+        "mood",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "表现情绪与氛围",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "始终保留一个中心图作为尺度锚点，再扩大重复范围。"
+      },
+      "observation": "鸟图鉴先以暖色聚光突出局部，随后整页缩小，周围大量点阵鸟构成阵列；再进一步退远至密集小点，之后改变观察角度接近倾斜的鸟图地面。",
+      "understanding": "始终保留一个中心图作为尺度锚点，再扩大重复范围。",
+      "scene": "信息扩散、复制规模与个体成本。",
+      "fun": "退远成小点，又靠近倾斜图海，规模被空间化。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：鸟图鉴先以暖色聚光突出局部，随后整页缩小，周围大量点阵鸟构成阵列；再进一步退远至密集小点，之后改变观察角度接近倾斜的鸟图地面。",
+        "材质与纹理": "可见纸感或深色颗粒纹理；制作工艺未确认。",
+        "配色": "暖浅色图鉴局部对比近黑图海，白灰点阵鸟保留少量自然色。 视觉近似，未测标准色值或面积比例。",
+        "构图与空间": "鸟图鉴先以暖色聚光突出局部，随后整页缩小，周围大量点阵鸟构成阵列；再进一步退远至密集小点，之后改变观察角度接近倾斜的鸟图地面。",
+        "动效方式": "鸟图鉴先以暖色聚光突出局部，随后整页缩小，周围大量点阵鸟构成阵列；再进一步退远至密集小点，之后改变观察角度接近倾斜的鸟图地面。",
+        "运动节奏": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+        "镜头运动": "资料与阵列发生展示尺度／透视变化，属于合成画面视点，不当作真实摄影机轨迹。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "镜头运动"
+      ],
+      "methods": [
+        "单张可信资料退成无边图海：用尺度变化表现传播",
+        "单张可信资料退成无边图海：用尺度变化表现传播",
+        "单张可信资料退成无边图海：用尺度变化表现传播",
+        "单张可信资料退成无边图海：用尺度变化表现传播",
+        "单张可信资料退成无边图海：用尺度变化表现传播",
+        "单张可信资料退成无边图海：用尺度变化表现传播",
+        "单张可信资料退成无边图海：用尺度变化表现传播"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；信息扩散、复制规模与个体成本。"
+      },
+      "search_aliases": [
+        "单张可信资料退成无边图海"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c23-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 387.533333,
+        "end": 412.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-birds-c24",
+      "film_id": "ai-birds",
+      "case_id": "ai-birds-c24",
+      "title": "颗粒回到真实鸟，再用同套章节页收束",
+      "work": "AI伪科普与假鸟｜知识解说包装参考",
+      "source_range": {
+        "label": "06:57.633–07:21.800",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 417.633333,
+        "end": 441.8
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "真实眼喙和活动替代抽象点阵，片尾标题给出最后判断。"
+      },
+      "observation": "鸟头由密集暗色颗粒显露，噪点逐步减少，轮廓、眼和喙变得可辨，后段保留低彩色鸟头。 蓝天群鸟飞行，随后深灰章节组件接管，点阵鸟在右，左侧从命令行文字转为把大自然的面貌还给耐心的观察。",
+      "understanding": "真实眼喙和活动替代抽象点阵，片尾标题给出最后判断。",
+      "scene": "技术话题回到真实对象与观察情绪的片尾。",
+      "fun": "颗粒、真实生命和点阵片尾形成视觉回环。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说：鸟头由密集暗色颗粒显露，噪点逐步减少，轮廓、眼和喙变得可辨，后段保留低彩色鸟头。 蓝天群鸟飞行，随后深灰章节组件接管，点阵鸟在右，左侧从命令行文字转为把大自然的面貌还给耐心的观察。",
+        "材质与纹理": "可见纸感或深色颗粒纹理；制作工艺未确认。",
+        "配色": "暗颗粒到真实绿底鸟头，再接蓝天群鸟；片尾灰底白字、黄绿短词。 视觉近似，未测标准色值或面积比例。",
+        "动效方式": "鸟头由密集暗色颗粒显露，噪点逐步减少，轮廓、眼和喙变得可辨，后段保留低彩色鸟头。 蓝天群鸟飞行，随后深灰章节组件接管，点阵鸟在右，左侧从命令行文字转为把大自然的面貌还给耐心的观察。",
+        "运动节奏": "连续采样支持出现顺序与停留；精确缓动与帧间速度仍待连续播放复核。",
+        "转场与画面衔接": "自然素材与章节图形接交，纹理闪帧按状态变化记录；不据此新增实拍机位。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "颗粒回到真实鸟，再用同套章节页收束",
+        "颗粒回到真实鸟，再用同套章节页收束",
+        "颗粒回到真实鸟，再用同套章节页收束",
+        "颗粒回到真实鸟，再用同套章节页收束",
+        "颗粒回到真实鸟，再用同套章节页收束",
+        "颗粒回到真实鸟，再用同套章节页收束"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：准备对应真实图片、准确文案与必要的核实数据；技术话题回到真实对象与观察情绪的片尾。"
+      },
+      "search_aliases": [
+        "颗粒回到真实鸟，再用同套章节页收束"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/evidence/ai-birds-c24-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-birds-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-birds.html#ai-birds-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-birds&case=ai-birds-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-birds/preview-web.mp4",
+        "start": 417.633333,
+        "end": 441.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
       "prompt_available": true
     },
     {
@@ -425,13 +2183,13 @@
       "scene": "真实形状提炼为原创图形的来源说明。",
       "fun": "自然纹理与简洁字形之间的识别转换带来发现感。",
       "visual_observations": {
-        "视觉风格": "先以河道局部占满画面，再拉出版面，显露横向错位并排的卫星图卡与细小来源标注；最后撤去图卡与标注，只留下深绿底上的浅黄流动字标。",
-        "人物与物件造型": "先以河道局部占满画面，再拉出版面，显露横向错位并排的卫星图卡与细小来源标注；最后撤去图卡与标注，只留下深绿底上的浅黄流动字标。\n浅黄连续曲线沿河道弯折，逐步组成横向字标；图卡周围用细引线和小字标注来源。底部中文为成片解说字幕，单独记录；本段没有地名粗体标题。字体名称未核实。",
+        "视觉风格": "卫星影像与平面矢量曲线叠合，再组织为带来源标注的图卡版面；视觉逻辑从真实轮廓逐步提炼为标志。",
+        "人物与物件造型": "人物造型不适用，本段没有人物。物件以河流影像图卡和圆润、连续弯折的线形字标为主；图卡保留矩形边界，曲线轮廓跨卡片衔接。",
         "动效方式": "约0–2.8秒：浅黄线逐渐显露，版面缩小并带出更多图卡。约2.8–5.3秒：各段河流轮廓组成完整字标，图卡与来源小字仍在。约5.3–7.27秒：图卡和标注退去，浅黄字标留在深绿底上停读。时间为既有镜内观察的约数，不是工程关键帧。",
-        "运动节奏": "约0–2.8秒：浅黄线逐渐显露，版面缩小并带出更多图卡。约2.8–5.3秒：各段河流轮廓组成完整字标，图卡与来源小字仍在。约5.3–7.27秒：图卡和标注退去，浅黄字标留在深绿底上停读。时间为既有镜内观察的约数，不是工程关键帧。",
+        "运动节奏": "先跟随局部描线，再通过整体版面退远增加信息；约5.5秒后的采样已进入字标停读状态，持续到本段末尾。整体为“显露—展开—停读”，不据此推定弹性、节拍或具体缓动曲线。",
         "文字与图形设计": "浅黄连续曲线沿河道弯折，逐步组成横向字标；图卡周围用细引线和小字标注来源。底部中文为成片解说字幕，单独记录；本段没有地名粗体标题。字体名称未核实。",
-        "镜头运动": "约0–2.8秒：浅黄线逐渐显露，版面缩小并带出更多图卡。约2.8–5.3秒：各段河流轮廓组成完整字标，图卡与来源小字仍在。约5.3–7.27秒：图卡和标注退去，浅黄字标留在深绿底上停读。时间为既有镜内观察的约数，不是工程关键帧。",
-        "转场与画面衔接": "约0–2.8秒：浅黄线逐渐显露，版面缩小并带出更多图卡。约2.8–5.3秒：各段河流轮廓组成完整字标，图卡与来源小字仍在。约5.3–7.27秒：图卡和标注退去，浅黄字标留在深绿底上停读。时间为既有镜内观察的约数，不是工程关键帧。"
+        "镜头运动": "可见的是整组图卡与字标的合成尺度变化，从局部退到整体；不是已经核实的真实摄影机拉升。",
+        "转场与画面衔接": "本段内部由“河道影像＋描线”过渡到“图卡组＋完整字标”，再撤去图卡与来源标注，接到纯底字标停读。连续采样可确认前后状态，具体遮罩、透明度曲线与工程接法仍待核对。"
       },
       "dimensions": [
         "视觉风格",
