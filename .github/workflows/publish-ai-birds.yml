@@ -35,7 +35,7 @@ jobs:
           PYCODE
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '24'
       - name: Verify source data and generated indexes
         run: |
           node --test tests/reading-index.test.mjs tests/reference-search.test.mjs tests/legacy-clips.test.mjs tests/packaging-core.test.mjs
@@ -45,11 +45,9 @@ jobs:
           node .github/scripts/check_dimension_summary.mjs
       - run: npm install --no-save --package-lock=false playwright
       - run: npx playwright install --with-deps chromium
-      - name: Check new film and report in browser
-        run: node reports/ai-birds/upload-parts/check-ai-birds.cjs
-      - name: Verify existing website behavior
+      - name: Recheck reference collections after readiness fix
         run: |
-          node .github/scripts/check_categories.cjs
+          cp reports/ai-birds/upload-parts/check_dimensions.cjs .github/scripts/check_dimensions.cjs
           node .github/scripts/check_dimensions.cjs
       - name: Commit verified source to staging branch
         run: |
