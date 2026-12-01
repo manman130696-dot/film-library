@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "f0ad14e4b5b1eac464c6a631adfcf7f86120b1ebdc9b6dc9d5216debf3ab2b0a",
+  "source_digest": "0542b4d4c03388c1361b10b96058a2b6f910bd1c4bee66da8874ed682f2603b6",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 191,
+  "entry_count": 215,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1730 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c01",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c01",
+      "title": "成果与代价反差",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "00:00.000–00:09.000",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 0,
+        "end": 9
+      },
+      "purpose_ids": [
+        "reveal",
+        "fun"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "交代反常处境；先建立想要的成果，再给难以置信的代价，数字与身体反应一起兑现钩子。"
+      },
+      "observation": "空房／布置后成果／账单大字／夸张倒置表情",
+      "understanding": "先建立想要的成果，再给难以置信的代价，数字与身体反应一起兑现钩子。",
+      "scene": "项目进展、装修、预算、挑战失败的开场。",
+      "fun": "交代反常处境：空房／布置后成果／账单大字／夸张倒置表情（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "真人实拍与综艺式夸张反应交替。",
+        "整体审美气质": "交代反常处境：空房／布置后成果／账单大字／夸张倒置表情（设计作用归纳）（审美与设计归纳）",
+        "转场与画面衔接": "成果空间、成本证据和夸张反应由剪辑接续。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍与综艺编辑旁注",
+        "年轻团队的轻松自嘲",
+        "成果与代价切镜反差"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：输入自己拍摄的成果空间、成本物件与表情反应，按成果→代价→人物反应排列。主金额用红色粗字，常规字幕维持底部白色。数字不连续霸屏；留下反应阅读时间。不要沿用参考片人物或未经核验的金额。"
+      },
+      "search_aliases": [
+        "交代反常处境",
+        "成果与代价反差"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c01-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 0,
+        "end": 9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c02",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c02",
+      "title": "作品列表滚动",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "00:12.480–00:15.520",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 12.48,
+        "end": 15.52
+      },
+      "purpose_ids": [
+        "emphasize",
+        "process"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "表达数量与积累；列表自身是证据型B镜，固定的一条成果说明比让观众逐个读封面更有效。"
+      },
+      "observation": "作品网格向下滚动，缩略图和数据密集流过",
+      "understanding": "列表自身是证据型B镜，固定的一条成果说明比让观众逐个读封面更有效。",
+      "scene": "做过很多期、灵感很多、素材太多、长期积累。",
+      "fun": "表达数量与积累：作品网格向下滚动，缩略图和数据密集流过（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "双列作品卡片在同一页面中纵向排列。",
+        "动效方式": "列表持续向下滚动，固定字幕不随列表一起移动。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "资料列表与人物数量",
+        "列表滚动和合照减员"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：以自己的真实作品缩略图构建双列列表，纵向连续滚动，保持卡片比例和统一间距；底部或中央保留一条稳定的数量说明。主信息不能跟着列表一起飞走。起步加速、末尾收慢为新设计建议，不宣称源片精确速度曲线。"
+      },
+      "search_aliases": [
+        "表达数量与积累",
+        "作品列表滚动"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c02-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 12.48,
+        "end": 15.52,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c03",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c03",
+      "title": "合照减员",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "00:18.740–00:20.220",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 18.74,
+        "end": 20.22
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "表达人员或可投入时间减少；用人物消失把成员越来越少直接做出来，图像变化承担句子的谓语。"
+      },
+      "observation": "毕业合照中的人物先多后少，最后仅少数人和座椅留在球场",
+      "understanding": "用人物消失把成员越来越少直接做出来，图像变化承担句子的谓语。",
+      "scene": "团队变动、毕业各奔东西、计划只剩少数人。",
+      "fun": "表达人员或可投入时间减少：毕业合照中的人物先多后少，最后仅少数人和座椅留在球场（设计作用归纳）",
+      "visual_observations": {
+        "人物与物件造型": "合照人物按图像区域分离，背景和座椅保留。",
+        "构图与空间": "同一球场背景与座位维持，人物数量改变。",
+        "动效方式": "合照从多人变为少数成员，人物分层退出。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "合照人物减员",
+        "资料列表与人物数量",
+        "列表滚动和合照减员"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：使用已授权的合照，将背景补齐后把人物分层。先完整展示，再按旁白提及的变化分组移除，最终保留仍在场的成员；人物消失后背景应连续、座椅和地面透视不跳。移除顺序根据新文案确定，不沿用原故事。"
+      },
+      "search_aliases": [
+        "表达人员或可投入时间减少",
+        "合照减员"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c03-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 18.74,
+        "end": 20.22,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c04",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c04",
+      "title": "计算—结果—反应—发问",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "00:20.220–00:25.140",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 20.22,
+        "end": 25.14
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让抽象成本具体化；先给实际计算动作和结果，再切人物表情，最后以缩窗和大字把问题交给观众。"
+      },
+      "observation": "手按计算器、数值特写、三人围看、黑底缩窗加大问题",
+      "understanding": "先给实际计算动作和结果，再切人物表情，最后以缩窗和大字把问题交给观众。",
+      "scene": "成本核算、意外账单、方案难度、结果反转。",
+      "fun": "让抽象成本具体化：手按计算器、数值特写、三人围看、黑底缩窗加大问题（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "手按计算器、数值特写、三人围看、黑底缩窗加大问题",
+        "构图与空间": "物件近景、三人低角度围看、黑底缩窗形成三种信息尺度。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间"
+      ],
+      "methods": [
+        "实拍与综艺编辑旁注",
+        "黑底缩窗与外围留白"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：用实拍计算物件的操作特写、结果特写、围看反应组成四拍。最后把反应画面等比缩小到黑底中央，在不挡住眼睛的位置放一条简短问题。缩小画面是后期排版动作，物理相机保持源素材透视。"
+      },
+      "search_aliases": [
+        "让抽象成本具体化",
+        "计算—结果—反应—发问"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c04-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 20.22,
+        "end": 25.14,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c05",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c05",
+      "title": "楼宇章节字",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "00:27.120–00:30.180",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 27.12,
+        "end": 30.18
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "建立新任务；斜排标题让空间空镜获得明确章节职责，蓝色背景和红色字产生识别。"
+      },
+      "observation": "蓝玻璃建筑仰视＋斜置红色PART 1与租个工作室",
+      "understanding": "斜排标题让空间空镜获得明确章节职责，蓝色背景和红色字产生识别。",
+      "scene": "城市选址、找工作室、进入下一关。",
+      "fun": "建立新任务：蓝玻璃建筑仰视＋斜置红色PART 1与租个工作室（设计作用归纳）",
+      "visual_observations": {
+        "配色": "蓝玻璃和天空上叠红色章节字，色相对比明显。",
+        "构图与空间": "建筑围合天空，章节字斜放在较空的区域。",
+        "文字与图形设计": "PART 1与租个工作室分两级，红色粗字斜置。",
+        "镜头运动": "楼宇仰视取景；没有据截图推定真实摄影机运动。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "methods": [
+        "图文强调色分层",
+        "章节与人物卡标题留白",
+        "实拍上的红色章节字",
+        "观察机位：仰拍建筑与稳定夜谈"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：选一条向上看的城市建筑B镜，保留天空留白。在建筑透视方向附近斜排红色粗体章节编号和短任务标题，标题分两级，读完后交给下一条信息卡。不要把标题做成无法阅读的持续旋转。"
+      },
+      "search_aliases": [
+        "建立新任务",
+        "楼宇章节字"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c05-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 27.12,
+        "end": 30.18,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c06",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c06",
+      "title": "聊天提问与短答案",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "00:30.180–00:35.820",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 30.18,
+        "end": 35.82
+      },
+      "purpose_ids": [
+        "fun",
+        "explain"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "简化解释并制造反转；先顺着省钱问题建立预期，再用更短答案突然改方向。"
+      },
+      "observation": "金额卡过渡到输入法界面，问题输入后用不租作极短答案",
+      "understanding": "先顺着省钱问题建立预期，再用更短答案突然改方向。",
+      "scene": "建议反常、选项对比、简单答案、思路反转。",
+      "fun": "简化解释并制造反转：金额卡过渡到输入法界面，问题输入后用不租作极短答案（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "金额卡过渡到输入法界面，问题输入后用不租作极短答案",
+        "动效方式": "输入框出现问题、短暂停留，再切出不租两个字。",
+        "整体审美气质": "简化解释并制造反转：金额卡过渡到输入法界面，问题输入后用不租作极短答案（设计作用归纳）（审美与设计归纳）"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "整体审美气质"
+      ],
+      "methods": [
+        "实拍与综艺编辑旁注",
+        "输入问题与极短答案",
+        "年轻团队的轻松自嘲"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：在干净浅色背景设计聊天提问画面，问题逐字输入，停留供阅读，再出现一条只有两三个字的反常答案并放大。字形清楚，输入状态与最终答案不能混在同一层；所有文案替换为本次真实问题。"
+      },
+      "search_aliases": [
+        "简化解释并制造反转",
+        "聊天提问与短答案"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c06-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 30.18,
+        "end": 35.82,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c07",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c07",
+      "title": "用行为说明空间问题",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "00:35.820–00:49.520",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 35.82,
+        "end": 49.52
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "解释效率低与诱惑；桌与床同画面使距离关系可见，人物的移动让因果成立，再用红字结论补笑点。"
+      },
+      "observation": "台灯工作、电脑后喝饮料、桌椅挪向床并躺下，转黑白红字",
+      "understanding": "桌与床同画面使距离关系可见，人物的移动让因果成立，再用红字结论补笑点。",
+      "scene": "在家工作、拖延、环境干扰、计划落空。",
+      "fun": "解释效率低与诱惑：台灯工作、电脑后喝饮料、桌椅挪向床并躺下，转黑白红字（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "嵌入式实拍片段转成黑白吐槽。",
+        "配色": "正常卧室色彩转为黑白，红色结论成为强调层。",
+        "构图与空间": "床与桌同在画面中，人物由工作位移到床边。",
+        "整体审美气质": "解释效率低与诱惑：台灯工作、电脑后喝饮料、桌椅挪向床并躺下，转黑白红字（设计作用归纳）（审美与设计归纳）",
+        "光影处理": "工作镜头由台灯暖光照亮人物与电脑附近，周围较暗。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "光影处理"
+      ],
+      "methods": [
+        "实拍与综艺编辑旁注",
+        "黑白实拍与红色吐槽",
+        "空间前中后景层次",
+        "年轻团队的轻松自嘲",
+        "工作台灯与电脑明暗"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：实拍B镜拍出工作位置与诱惑物在同一空间，保留人物从工作转向诱惑物的完整变化。动作结果出现后再降低画面饱和度，叠一条红色短结论。普通实拍以现有素材剪辑，不另写生成指令。"
+      },
+      "search_aliases": [
+        "解释效率低与诱惑",
+        "用行为说明空间问题"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c07-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 35.82,
+        "end": 49.52,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c08",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c08",
+      "title": "金额在人物背后加码",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "00:54.580–01:10.580",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 54.58,
+        "end": 70.58
+      },
+      "purpose_ids": [
+        "emphasize",
+        "fun"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "表达预算不断上涨；数字承担压力，纸页交代加的是什么，反应决定笑点。前后遮挡让文字属于这个画面。"
+      },
+      "observation": "夹板纸页与人物近景交替；巨型白金额在人物后面，青色短句靠近反应",
+      "understanding": "数字承担压力，纸页交代加的是什么，反应决定笑点。前后遮挡让文字属于这个画面。",
+      "scene": "采购预算、报销、账单累加、资源要求过高。",
+      "fun": "表达预算不断上涨：夹板纸页与人物近景交替；巨型白金额在人物后面，青色短句靠近反应（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "夹板纸页与人物近景交替；巨型白金额在人物后面，青色短句靠近反应",
+        "配色": "白金额、青色短句与自然实拍分层。",
+        "构图与空间": "人物在前景，大号金额在人物之后，蓝夹板位于手边。",
+        "动效方式": "每个新支出插入纸页再更新数字，末尾转成省略号。",
+        "文字与图形设计": "巨型金额负责数值；工资单、报销等纸页负责项目；短句负责反应。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍与综艺编辑旁注",
+        "图文强调色分层",
+        "人物前层与后层巨型金额",
+        "图卡数字按项目更新",
+        "巨型金额和反应短句"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：使用人物手持清单或平板的实拍，分出人物前景蒙版。超大白色金额置于人物之后，数字可以超出画框，但货币单位与关键位可辨；每出现一个新支出才更新一次。青色黑描边短句贴近反应处，结尾去掉金额，只留省略号和人物。"
+      },
+      "search_aliases": [
+        "表达预算不断上涨",
+        "金额在人物背后加码"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c08-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 54.58,
+        "end": 70.58,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c09",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c09",
+      "title": "黑白红字的失败母题",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "01:08.400–01:24.220",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 68.4,
+        "end": 84.22
+      },
+      "purpose_ids": [
+        "fun",
+        "process"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "重复升级吐槽；重复同一个身体母题让观众认识规则，理由替换带来递进。不是每轮发明一种新特效。"
+      },
+      "observation": "俯卧撑画面由一人扩展到多人，黑白处理，红色理由替换，最后Wasted横条",
+      "understanding": "重复同一个身体母题让观众认识规则，理由替换带来递进。不是每轮发明一种新特效。",
+      "scene": "连续踩坑、失败清单、原因越来越离谱。",
+      "fun": "重复升级吐槽：俯卧撑画面由一人扩展到多人，黑白处理，红色理由替换，最后Wasted横条（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑白实拍叠红字，形成反复使用的失败界面。",
+        "配色": "黑白压低背景，红字和暗横条聚焦结论。",
+        "运动节奏": "同一俯卧撑母题重复，每轮替换一个理由，人数和理由逐渐升级。",
+        "整体审美气质": "重复升级吐槽：俯卧撑画面由一人扩展到多人，黑白处理，红色理由替换，最后Wasted横条（设计作用归纳）（审美与设计归纳）"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "运动节奏",
+        "整体审美气质"
+      ],
+      "methods": [
+        "实拍与综艺编辑旁注",
+        "黑白实拍与红色吐槽",
+        "重复结果与次数递进",
+        "年轻团队的轻松自嘲"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：选择同一类型的失败结果实拍作为母镜，统一黑白和轻暗角；每轮只换一条红色粗字理由，位置稳定、主动作可见。第三轮再加入半透明暗横条和失败词收口。避免照搬原片具体理由及标识；音效另行试听后设计。"
+      },
+      "search_aliases": [
+        "重复升级吐槽",
+        "黑白红字的失败母题"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c09-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 68.4,
+        "end": 84.22,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c10",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c10",
+      "title": "工具动作快切",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "01:36.560–01:42.780",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 96.56,
+        "end": 102.78
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "压缩过程并建立执行感；各细节都与搬运任务有关，近处动作带出速度，最后全景说明进度。"
+      },
+      "observation": "胶带、箱子、刀具、落地包裹、俯视满屋杂物，红色章标题跨镜保留",
+      "understanding": "各细节都与搬运任务有关，近处动作带出速度，最后全景说明进度。",
+      "scene": "搬家、搭建、开箱、准备、收拾素材。",
+      "fun": "压缩过程并建立执行感：胶带、箱子、刀具、落地包裹、俯视满屋杂物，红色章标题跨镜保留（设计作用归纳）",
+      "visual_observations": {
+        "运动节奏": "工具与接触动作连续快切，最后空间全景说明结果；属于剪辑组织。",
+        "文字与图形设计": "红色PART 2标题跨多个镜头保持位置。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "剪辑参考：工具接触动作快切",
+        "实拍上的红色章节字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：剪辑自己拍摄的工具、接触动作和完成状态：胶带拉出→物件放下→拆封→物件落定→全景结果。短镜长短交替，不强求全都同长；同一红色章节标题跨镜保持位置。动作峰值附近切，最后一镜留足看清结果的时间。"
+      },
+      "search_aliases": [
+        "压缩过程并建立执行感",
+        "工具动作快切"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c10-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 96.56,
+        "end": 102.78,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c11",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c11",
+      "title": "绿色人物卡",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "01:42.780–01:47.180",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 102.78,
+        "end": 107.18
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "快速记住人物；纸块清背景，大名建立身份，夸张表情让人物特征可记。"
+      },
+      "observation": "实拍挤脸→绿描边→绿色纸块→白色竖标签→黑描边绿名→退回实拍",
+      "understanding": "纸块清背景，大名建立身份，夸张表情让人物特征可记。",
+      "scene": "团队介绍、嘉宾亮相、角色登场。",
+      "fun": "快速记住人物：实拍挤脸→绿描边→绿色纸块→白色竖标签→黑描边绿名→退回实拍（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "纸纹抠像人物介绍卡。",
+        "人物与物件造型": "搬箱人物的表情与纸箱一起保留，人物轮廓单独提取。",
+        "材质与纹理": "背景有纸张颗粒和不规则刷痕边缘。",
+        "配色": "绿色作为本角色主色，配灰白底和黑色字边。",
+        "构图与空间": "人物靠一侧，大名与白色竖标签分占剩余空间。",
+        "动效方式": "实拍表情先保留，绿描边先出现，纸块铺开，再进入大名，最后退回实拍。",
+        "运动节奏": "103.4秒描边、103.6秒色块、103.8–104秒名字先后出现，随后停读。",
+        "整体审美气质": "快速记住人物：实拍挤脸→绿描边→绿色纸块→白色竖标签→黑描边绿名→退回实拍（设计作用归纳）（审美与设计归纳）",
+        "文字与图形设计": "大名用绿色黑边粗字；白色短标签小一层。",
+        "转场与画面衔接": "从同构图实拍进入人物卡，撤图文后恢复原画面。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸纹抠像人物介绍",
+        "表情与工作道具同组抠像",
+        "刷痕与纸张颗粒背景",
+        "人物卡按角色换主色",
+        "章节与人物卡标题留白",
+        "轮廓纸块名字依次上场",
+        "人物卡错峰与停读",
+        "年轻团队的轻松自嘲",
+        "黑边大名与白色角色标签",
+        "实拍表情接人物卡并恢复"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：对输入实拍选择一个清楚的表情峰值，人物和主要道具单独抠像，锁定当帧姿势。粗绿色不规则轮廓先出现，后方铺绿色和灰白纸纹块；大号绿色字配厚黑边错峰进入，白色短标签落在另一侧留白。读字后先撤标题和纸块，再恢复同构图实拍。不要让静帧人物凭空换姿势。"
+      },
+      "search_aliases": [
+        "快速记住人物",
+        "绿色人物卡"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c11-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 102.78,
+        "end": 107.18,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c12",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c12",
+      "title": "洋红人物卡",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "01:47.180–01:53.120",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 107.18,
+        "end": 113.12
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用颜色区分成员；沿用人物卡语法而换主色，人物可识别、整组仍统一。"
+      },
+      "observation": "小叹号提示→洋红刷痕和人物轮廓→大号yoyo与短标签→回到整理现场",
+      "understanding": "沿用人物卡语法而换主色，人物可识别、整组仍统一。",
+      "scene": "团队群像、多位嘉宾连续介绍。",
+      "fun": "用颜色区分成员：小叹号提示→洋红刷痕和人物轮廓→大号yoyo与短标签→回到整理现场（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "纸纹抠像人物介绍卡。",
+        "人物与物件造型": "闭眼皱脸的眼镜女子作为前景主体。",
+        "材质与纹理": "洋红刷痕与灰纸颗粒底。",
+        "配色": "洋红描边和字面配黑字边、灰白底。",
+        "构图与空间": "大名位于人物一侧，顶部短标签留出独立位置。",
+        "动效方式": "小叹号先提示，再出现描边、刷痕背景与大名，之后回到劳动现场。",
+        "运动节奏": "108.4秒提示，108.6–109秒铺背景，109.2–109.4秒名字进入；并非所有层同时出现。",
+        "整体审美气质": "用颜色区分成员：小叹号提示→洋红刷痕和人物轮廓→大号yoyo与短标签→回到整理现场（设计作用归纳）（审美与设计归纳）",
+        "文字与图形设计": "yoyo大字与白色短标签分级。",
+        "转场与画面衔接": "人物卡前后保持同一人物的现场行为。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸纹抠像人物介绍",
+        "表情与工作道具同组抠像",
+        "刷痕与纸张颗粒背景",
+        "人物卡按角色换主色",
+        "章节与人物卡标题留白",
+        "轮廓纸块名字依次上场",
+        "人物卡错峰与停读",
+        "年轻团队的轻松自嘲",
+        "黑边大名与白色角色标签",
+        "实拍表情接人物卡并恢复"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：沿用同一套人物卡图层关系，主色换洋红。先保留人物当前表情，在头部附近给一个小叹号，再铺顶端粗糙刷痕和灰纸底；名字靠人物一侧大幅排版，小标签占另一层级。名字不遮眼、不每个字单独乱弹；最后回到原镜头状态。"
+      },
+      "search_aliases": [
+        "用颜色区分成员",
+        "洋红人物卡"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c12-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 107.18,
+        "end": 113.12,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c13",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c13",
+      "title": "把道具一起抠进人物卡",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "01:53.120–01:58.240",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 113.12,
+        "end": 118.24
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "通过工作物件说明角色；灯具不是装饰贴图，而是人物正在做的事情，身份说明和现场行为接上了。"
+      },
+      "observation": "眼镜男子和发亮灯具同为前景，橙黄纸纹、白标签、大名",
+      "understanding": "灯具不是装饰贴图，而是人物正在做的事情，身份说明和现场行为接上了。",
+      "scene": "技术成员、手工角色、摄影师、道具师介绍。",
+      "fun": "通过工作物件说明角色：眼镜男子和发亮灯具同为前景，橙黄纸纹、白标签、大名（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "纸纹抠像人物介绍卡。",
+        "人物与物件造型": "眼镜男子与手中发亮灯具作为同一前景组。",
+        "材质与纹理": "橙黄纸纹色块和粗糙边缘。",
+        "配色": "暖灯光、橙黄字与纸块相互呼应。",
+        "构图与空间": "灯具靠镜头，人物位于其后侧，名字利用另一侧空位。",
+        "动效方式": "先是灯具操作，之后轮廓、色块、标签和大名依次进入，最后恢复灯具实拍。",
+        "运动节奏": "先建立操作，再给几秒读名，末尾回到现场；精确曲线未确认。",
+        "整体审美气质": "通过工作物件说明角色：眼镜男子和发亮灯具同为前景，橙黄纸纹、白标签、大名（设计作用归纳）（审美与设计归纳）",
+        "文字与图形设计": "黑边橙字大名与白色角色标签分层。",
+        "转场与画面衔接": "保留同一灯具与手的关系进入人物卡后再退出。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸纹抠像人物介绍",
+        "表情与工作道具同组抠像",
+        "刷痕与纸张颗粒背景",
+        "人物卡按角色换主色",
+        "章节与人物卡标题留白",
+        "轮廓纸块名字依次上场",
+        "人物卡错峰与停读",
+        "年轻团队的轻松自嘲",
+        "黑边大名与白色角色标签",
+        "实拍表情接人物卡并恢复"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：从人物正在操作关键道具的实拍切出介绍卡，人物与手中道具作为同一抠像组，保留手指接触和光源方向。用道具相关主色铺纸纹背景，大名和一句角色特征错峰进入；道具不可漂浮或在遮罩边缘断裂。"
+      },
+      "search_aliases": [
+        "通过工作物件说明角色",
+        "把道具一起抠进人物卡"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c13-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 113.12,
+        "end": 118.24,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c14",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c14",
+      "title": "人物卡中途自我拆台",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "01:58.700–02:05.060",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 118.7,
+        "end": 125.06
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "打破自夸语气；完整立起夸赞模板后才拆台，包袱来自前后立场变化。减淡旧层比继续叠字更易读。"
+      },
+      "observation": "青色人物卡先摆出大名和多行赞语，后原图文减淡，中央注释转移注意力",
+      "understanding": "完整立起夸赞模板后才拆台，包袱来自前后立场变化。减淡旧层比继续叠字更易读。",
+      "scene": "夸张人设、自嘲、宣传语反转。",
+      "fun": "打破自夸语气：青色人物卡先摆出大名和多行赞语，后原图文减淡，中央注释转移注意力（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "纸纹人物卡叠加自我拆台旁注。",
+        "人物与物件造型": "主角抱物件抬头张嘴的表情保留在卡片中。",
+        "材质与纹理": "青色纸纹与灰白颗粒底。",
+        "配色": "青色轮廓和大名，白色赞语及注释。",
+        "构图与空间": "人物在一侧，赞语和大名占不同留白；后来中央注释接管注意力。",
+        "动效方式": "先建立人物大名与多行夸赞，后旧字减淡、注释进入，人物位置保持。",
+        "运动节奏": "123.4–124.4秒旧图文减淡并换成注释，先读夸赞再读拆台。",
+        "整体审美气质": "打破自夸语气：青色人物卡先摆出大名和多行赞语，后原图文减淡，中央注释转移注意力（设计作用归纳）（审美与设计归纳）",
+        "文字与图形设计": "大名、赞语、中央注释有三层字阶。",
+        "转场与画面衔接": "没有换人物姿态，以撤层和换字完成语气变化。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸纹抠像人物介绍",
+        "表情与工作道具同组抠像",
+        "刷痕与纸张颗粒背景",
+        "人物卡按角色换主色",
+        "章节与人物卡标题留白",
+        "轮廓纸块名字依次上场",
+        "人物卡错峰与停读",
+        "年轻团队的轻松自嘲",
+        "黑边大名与白色角色标签",
+        "实拍表情接人物卡并恢复"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：先按青色人物卡完成名字和三行短赞语，保留阅读停顿。然后让赞语和大名一起减淡，人物留在原位，将一条短注释放到画面中央。注释与原话属于新文案，明确是自嘲；旧字与新字不应同等抢眼。"
+      },
+      "search_aliases": [
+        "打破自夸语气",
+        "人物卡中途自我拆台"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c14-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 118.7,
+        "end": 125.06,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c15",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c15",
+      "title": "协作细节与门牌结果",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "02:08.620–02:21.520",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 128.62,
+        "end": 141.52
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把建设感拍具体；工具细节是进度证据，门牌承担阶段完成标志，休息镜头给付出的劳动一点余味。"
+      },
+      "observation": "剪、锁、组装、拧、改门牌，最后多人窗前休息",
+      "understanding": "工具细节是进度证据，门牌承担阶段完成标志，休息镜头给付出的劳动一点余味。",
+      "scene": "工作室搭建、手作项目、布展、制作纪录。",
+      "fun": "把建设感拍具体：剪、锁、组装、拧、改门牌，最后多人窗前休息（设计作用归纳）",
+      "visual_observations": {
+        "运动节奏": "多条具体劳动短镜之后接较长的窗前休息，形成换气。",
+        "文字与图形设计": "门牌文字成为空间整理后的实体结果。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "剪辑参考：工具接触动作快切",
+        "劳动结果成为实体门牌"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：用现有实拍挑出接触与结果清楚的劳动细节，按任务而不是随机画面排序；最后给一张空间命名或成品结果，再接人物停下来的一镜。保留材料方向和手的接触连续，普通实拍不生成提示。"
+      },
+      "search_aliases": [
+        "把建设感拍具体",
+        "协作细节与门牌结果"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c15-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 128.62,
+        "end": 141.52,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c16",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c16",
+      "title": "反应标签和局部畸变",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "02:31.520–03:05.560",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 151.52,
+        "end": 185.56
+      },
+      "purpose_ids": [
+        "fun"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让闲聊更有角色关系；文字像画外编辑在补一句话，颜色区分反应类型。畸变只负责强调，不承担叙事实质。"
+      },
+      "observation": "辩解／命令／卑微等短字贴到相应人物，局部脸部变形只出现在被吐槽的反应点",
+      "understanding": "文字像画外编辑在补一句话，颜色区分反应类型。畸变只负责强调，不承担叙事实质。",
+      "scene": "轻松采访、同伴互动、反应镜、非严肃调侃。",
+      "fun": "让闲聊更有角色关系：辩解／命令／卑微等短字贴到相应人物，局部脸部变形只出现在被吐槽的反应点（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "辩解／命令／卑微等短字贴到相应人物，局部脸部变形只出现在被吐槽的反应点",
+        "人物与物件造型": "人物脸部比例在反应点局部放大变形。",
+        "配色": "青色和粉色短标签贴近不同人物。",
+        "动效方式": "面部夸张与短标签只出现在特定反应点，后恢复正常比例。",
+        "整体审美气质": "让闲聊更有角色关系：辩解／命令／卑微等短字贴到相应人物，局部脸部变形只出现在被吐槽的反应点（设计作用归纳）（审美与设计归纳）",
+        "文字与图形设计": "辩解、命令、卑微、开始胡说八道等短语是编辑旁注。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍与综艺编辑旁注",
+        "反应点脸部夸张",
+        "图文强调色分层",
+        "短标签与局部面部畸变",
+        "年轻团队的轻松自嘲",
+        "贴近表情的编辑短语"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：从自己的实拍选择被调侃者明确的表情变化，在其头肩附近留白加2–6字短标签，用青或粉配黑边；关键反应可以短暂局部放大脸部，眼睛和嘴部保持可认。仅用于双方接受的轻松语境；恢复正常比例后再接下一句。"
+      },
+      "search_aliases": [
+        "让闲聊更有角色关系",
+        "反应标签和局部畸变"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c16-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 151.52,
+        "end": 185.56,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c17",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c17",
+      "title": "购买截图与标价",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "02:35.140–03:27.240",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 155.14,
+        "end": 207.24
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "提供可以核对的具体信息；截图给来源感，简洁价格给可读性。让人物继续说话时信息仍能被一眼读到。"
+      },
+      "observation": "真实物件旁出现小幅商品截图和金额，桌、椅、二手升降桌都各有对应",
+      "understanding": "截图给来源感，简洁价格给可读性。让人物继续说话时信息仍能被一眼读到。",
+      "scene": "设备清单、空间改造、采购、制作成本。",
+      "fun": "提供可以核对的具体信息：真实物件旁出现小幅商品截图和金额，桌、椅、二手升降桌都各有对应（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "真实物件旁出现小幅商品截图和金额，桌、椅、二手升降桌都各有对应",
+        "构图与空间": "小幅商品截图和价格贴在对应物件附近，避开主要人物。",
+        "动效方式": "讲到不同物件时切换对应截图与金额，不永久堆积。",
+        "文字与图形设计": "购买截图提供来源感，独立数字保证金额易读。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍与综艺编辑旁注",
+        "物件小图和价格邻接",
+        "图卡数字按项目更新",
+        "采购截图与组件金额清单"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：以输入实拍的真实物件为锚点，在人脸和主要手势之外放一张可阅读的购买卡，旁边用一层清晰金额。对象切换才换卡，不长期堆积。若没有真实凭据，改用明确标为预算的原创卡片，不伪造订单。"
+      },
+      "search_aliases": [
+        "提供可以核对的具体信息",
+        "购买截图与标价"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c17-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 155.14,
+        "end": 207.24,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c18",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c18",
+      "title": "同款卡片计次与缩窗",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "03:43.920–04:11.040",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 223.92,
+        "end": 251.04
+      },
+      "purpose_ids": [
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "表达事情反复发生；重复用相同卡片和计数节省重新解释；缩窗让观众从信息中暂时抽离，看见荒诞反应。"
+      },
+      "observation": "破板展示、补发，商品卡从2x到3x，部分画面缩入黑底窗口",
+      "understanding": "重复用相同卡片和计数节省重新解释；缩窗让观众从信息中暂时抽离，看见荒诞反应。",
+      "scene": "反复返工、补发、尝试失败、次数增加。",
+      "fun": "表达事情反复发生：破板展示、补发，商品卡从2x到3x，部分画面缩入黑底窗口（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "破板展示、补发，商品卡从2x到3x，部分画面缩入黑底窗口",
+        "构图与空间": "重复讲述中实拍暂时缩到黑底窗口，人物和物件关系保留。",
+        "动效方式": "相同商品卡复用，倍数更新为2x、3x；部分实拍等比缩小再恢复。",
+        "运动节奏": "重复事件由相同卡片和次数更新建立递进，缩窗提供反应停顿。",
+        "整体审美气质": "表达事情反复发生：破板展示、补发，商品卡从2x到3x，部分画面缩入黑底窗口（设计作用归纳）（审美与设计归纳）",
+        "文字与图形设计": "商品卡、价格和倍数各自清楚，不用整段字幕解释次数。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍与综艺编辑旁注",
+        "黑底缩窗与外围留白",
+        "图卡数字按项目更新",
+        "重复结果与次数递进",
+        "年轻团队的轻松自嘲",
+        "采购截图与组件金额清单"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：第一次展示物件和失败点；第二、三次复用同一价格卡，只更新2x、3x或累计数。某次重复后把实拍等比缩小到黑底中，字幕随窗口保持可读，留半拍反应再恢复大画面。缩窗是视觉设计，不制造虚假的相机后退。"
+      },
+      "search_aliases": [
+        "表达事情反复发生",
+        "同款卡片计次与缩窗"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c18-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 223.92,
+        "end": 251.04,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c19",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c19",
+      "title": "组件清单与色板",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "04:35.800–04:50.220",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 275.8,
+        "end": 290.22
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把采购思路分解给观众；一件家具分成多个组成项，观众能理解怎么搭、钱花在哪。色块把口述配色变成可见比较。"
+      },
+      "observation": "左侧沙发、套布、垫子图片与价格逐条出现，后段竖向少量色块贴近场景",
+      "understanding": "一件家具分成多个组成项，观众能理解怎么搭、钱花在哪。色块把口述配色变成可见比较。",
+      "scene": "软装搭配、套装拆解、器材组合、设计选择。",
+      "fun": "把采购思路分解给观众：左侧沙发、套布、垫子图片与价格逐条出现，后段竖向少量色块贴近场景（设计作用归纳）",
+      "visual_observations": {
+        "配色": "后段从真实布景提取少量灰绿、暖木色块作对照。",
+        "构图与空间": "侧边一列组件小图与金额，人物继续在场景中解释。",
+        "动效方式": "每提到一个部件才增加一项，清单建立后再交给色板。",
+        "文字与图形设计": "组件小图和金额逐项配对，避免混用。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "图文强调色分层",
+        "物件小图和价格邻接",
+        "图卡数字按项目更新",
+        "采购截图与组件金额清单"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：人物在场景里解释组成项时，在侧边固定一列清单。每说到一个部件才出现对应小图和价格，旧项位置不跳；完成后把注意力交给取自实拍的3–4块主色。色块不能遮住人物与最终搭配，不把参考画面的价格作为自己成本。"
+      },
+      "search_aliases": [
+        "把采购思路分解给观众",
+        "组件清单与色板"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c19-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 275.8,
+        "end": 290.22,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c20",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c20",
+      "title": "暖木与灰绿的空间层次",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "04:11.160–05:57.360",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 251.16,
+        "end": 357.36
+      },
+      "purpose_ids": [
+        "mood"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "建立长期可用的视觉风格；统一色调由大面积木色和灰绿建立，黄灯组织注意力，少量红色制造记忆点。器材和生活物件一起保留，使空间有使用痕迹。"
+      },
+      "observation": "木桌在前、灰绿沙发居中、窗和绿植在后；黄吊灯与灯牌发暖光，红色小冰箱／圆镜为局部重音",
+      "understanding": "统一色调由大面积木色和灰绿建立，黄灯组织注意力，少量红色制造记忆点。器材和生活物件一起保留，使空间有使用痕迹。",
+      "scene": "室内访谈、创作空间、轻松工作室、审美B镜。",
+      "fun": "建立长期可用的视觉风格：木桌在前、灰绿沙发居中、窗和绿植在后；黄吊灯与灯牌发暖光，红色小冰箱／圆镜为局部重音（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "木桌在前、灰绿沙发居中、窗和绿植在后；黄吊灯与灯牌发暖光，红色小冰箱／圆镜为局部重音",
+        "配色": "暖木和灰绿为大面积基础，暖黄灯点及局部红色道具作重音。",
+        "构图与空间": "前景木桌和灯牌、中景人物沙发、后景窗与绿植分层。",
+        "整体审美气质": "温暖、生活化、有使用痕迹的工作室气质（审美归纳）。",
+        "光影处理": "局部暖灯与明暗层次组织注意力，人脸和发亮灯牌容易读到。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "光影处理"
+      ],
+      "methods": [
+        "真实布景与夜谈空间",
+        "暖木灰绿与黄灯红物",
+        "空间前中后景层次",
+        "温暖生活化工作室",
+        "环境暖光和局部亮点"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：以自己的房间为基础选择暖木、低饱和灰绿两种大面积色，少量暖黄灯点和一处红色小物作重音。前景放桌边或灯牌，中景人物／沙发，后景留窗、灯、绿植；控制亮部，使人脸先读到，暗部保留轮廓。不要把所有物体都染橙，也不要仅靠滤镜代替布景。"
+      },
+      "search_aliases": [
+        "建立长期可用的视觉风格",
+        "暖木与灰绿的空间层次"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c20-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 251.16,
+        "end": 357.36,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c21",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c21",
+      "title": "设备到光效的对照B镜",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "05:17.040–05:47.380",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 317.04,
+        "end": 347.38
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "帮助观众理解工具作用；讲灯具时不只列参数，还给同场景实际效果。相同空间锚点让变化可比。"
+      },
+      "observation": "灯体特写→大面积柔光→网格附件→窄条和圆形光斑→人物轮廓→全景空间",
+      "understanding": "讲灯具时不只列参数，还给同场景实际效果。相同空间锚点让变化可比。",
+      "scene": "灯光技巧、工具演示、前后对比、制作教学。",
+      "fun": "帮助观众理解工具作用：灯体特写→大面积柔光→网格附件→窄条和圆形光斑→人物轮廓→全景空间（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "设备局部与空间效果交替，场所物件保持对照锚点。",
+        "运动节奏": "工具是什么与改变了什么成对剪辑，属于解释型剪辑。",
+        "光影处理": "同场景可见大面积柔光、网格附件、窄条光、圆形光斑及人物轮廓照明。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "光影处理"
+      ],
+      "methods": [
+        "空间前中后景层次",
+        "工具与效果成对剪辑",
+        "同场工具到光效对照"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：选同一场所的实拍示范，用设备局部与结果全景成对剪辑：工具是什么→实际改变了哪里。比较时尽量锁定人物站位与构图，只换一个光效条件；明确参数若无记录不要补写，结果优先于宣传形容词。"
+      },
+      "search_aliases": [
+        "帮助观众理解工具作用",
+        "设备到光效的对照B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c21-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 317.04,
+        "end": 347.38,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c22",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c22",
+      "title": "夜景门口的情绪构图",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "07:47.000–08:56.420",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 467,
+        "end": 536.42
+      },
+      "purpose_ids": [
+        "mood"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让玩笑之后的真实想法有落点；固定远一点的构图把人放回环境，减少图文后，手势和停顿获得重量；门口亮区像一个共同的小空间。"
+      },
+      "observation": "三人聚在门口，暖光落到人和一块墙面，其余外墙偏暗，人物在整幅画面中较小",
+      "understanding": "固定远一点的构图把人放回环境，减少图文后，手势和停顿获得重量；门口亮区像一个共同的小空间。",
+      "scene": "阶段总结、创业记录、夜谈、片尾B镜。",
+      "fun": "让玩笑之后的真实想法有落点：三人聚在门口，暖光落到人和一块墙面，其余外墙偏暗，人物在整幅画面中较小（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "三人聚在门口，暖光落到人和一块墙面，其余外墙偏暗，人物在整幅画面中较小",
+        "配色": "门口暖光与周围偏冷暗环境对比。",
+        "构图与空间": "三人聚在局部亮区，大片暗墙留在外围，人物在整幅画面中较小。",
+        "整体审美气质": "减少图文后的夜谈和阶段收束（审美归纳）。",
+        "光影处理": "门口暖光落在人和局部墙面，其余环境显著偏暗。",
+        "镜头运动": "远一点的稳定取景保留人物和环境关系，不强调真实运镜。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "光影处理",
+        "镜头运动"
+      ],
+      "methods": [
+        "真实布景与夜谈空间",
+        "暖门口与外围暗环境",
+        "空间前中后景层次",
+        "夜谈与克制收口",
+        "环境暖光和局部亮点",
+        "观察机位：仰拍建筑与稳定夜谈"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：借鉴参考构图关系：人物聚在一处有暖光的入口附近，外围保留更大面积暗环境，机位保持稳定，脸和手仍能辨认。常规对白字幕只占底部，真正需要收束时才加一条手写句。光色、人物距离和亮区位置按自己场景重新设计。"
+      },
+      "search_aliases": [
+        "让玩笑之后的真实想法有落点",
+        "夜景门口的情绪构图"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c22-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 467,
+        "end": 536.42,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c23",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c23",
+      "title": "文字逐层退场收口",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "08:54.000–09:14.000",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 534,
+        "end": 554
+      },
+      "purpose_ids": [
+        "emphasize",
+        "mood"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让观点停留并留下系列感；先从画面抽离观点，再减少到更短结尾；有层次的停留比一次性堆完整段落更轻。"
+      },
+      "observation": "实拍上叠手写句，实拍退出后文字留在黑底，再换引用，最后下次不定",
+      "understanding": "先从画面抽离观点，再减少到更短结尾；有层次的停留比一次性堆完整段落更轻。",
+      "scene": "观点片尾、项目日记、系列视频结束。",
+      "fun": "让观点停留并留下系列感：实拍上叠手写句，实拍退出后文字留在黑底，再换引用，最后下次不定（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "从实拍上的句子，退成纯黑底文字，再减少为系列短句。",
+        "运动节奏": "观点、引用、系列短句分段停留，字量逐步减少。",
+        "整体审美气质": "让观点停留并留下系列感：实拍上叠手写句，实拍退出后文字留在黑底，再换引用，最后下次不定（设计作用归纳）（审美与设计归纳）",
+        "文字与图形设计": "白色手写句、引用段落和片尾短句分别占一层。",
+        "转场与画面衔接": "实拍先退，文字暂留，后换引用，再换短句并淡出。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "章节与人物卡标题留白",
+        "退层收束与观点停留",
+        "夜谈与克制收口",
+        "手写观点与片尾短句",
+        "退去实拍保留文字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：先在自己的实拍结尾叠一条短手写句，让人物仍可见；实拍淡出，句子短暂停留，再切换为需要的引用或署名，最后只留系列短句并淡出。引用内容与出处另行核对，字量逐段减少，不复制参考台词。"
+      },
+      "search_aliases": [
+        "让观点停留并留下系列感",
+        "文字逐层退场收口"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c23-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 534,
+        "end": 554,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "startup-debt-c24",
+      "film_id": "startup-debt",
+      "case_id": "startup-debt-c24",
+      "title": "旋转模糊交接场景",
+      "work": "00后创业未半，而先欠下80w？！｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "04:11.040–04:11.160",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 251.04,
+        "end": 251.16
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "快速切换空间或谈话阵容；把一次明确的内容切换集中到短转场里，减少反复解释；不属于真实相机一定做了旋转。"
+      },
+      "observation": "全幅旋转模糊连接办公区和拍摄区；约357秒附近再次用于替换谈话阵容",
+      "understanding": "把一次明确的内容切换集中到短转场里，减少反复解释；不属于真实相机一定做了旋转。",
+      "scene": "章节换场、位置切换、同场人物阵容变化。",
+      "fun": "快速切换空间或谈话阵容：全幅旋转模糊连接办公区和拍摄区；约357秒附近再次用于替换谈话阵容（设计作用归纳）",
+      "visual_observations": {
+        "动效方式": "全幅旋转模糊遮住场景替换，下一画面随即趋稳。",
+        "转场与画面衔接": "以短促旋转模糊连接办公区和拍摄区，之后也用于替换谈话阵容。"
+      },
+      "dimensions": [
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "全幅旋转模糊",
+        "旋转模糊换场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：在自己的两个场景之间使用一次短促的全幅旋转模糊交接，旋转只负责遮住切点，尾部立即稳定到下一场景。前后主体重心尽量接近，文字不在转场中承担阅读任务。不持续旋转、不让物体或人物在模糊中变形生成。"
+      },
+      "search_aliases": [
+        "快速切换空间或谈话阵容",
+        "旋转模糊交接场景"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/evidence/startup-debt-c24-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/startup-debt-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/startup-debt.html#startup-debt-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=startup-debt&case=startup-debt-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/startup-debt/preview-web.mp4",
+        "start": 251.04,
+        "end": 251.16,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
       "prompt_available": true
     },
     {

@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "playback": {
+    "duration": 554.025011,
+    "time": 554.025011,
+    "quality": 13999,
+    "ended": true
+  },
+  "checks": [
+    "focus search and purpose filter",
+    "prompt clipboard exact equality",
+    "source-time seek",
+    "fragment stop",
+    "preview reaches end at accelerated technical playback",
+    "151-unit report search",
+    "report clipboard",
+    "cue layout",
+    "390px overflow",
+    "film-library deep link"
+  ],
+  "humanContinuousReview": false,
+  "audioListening": false
+}

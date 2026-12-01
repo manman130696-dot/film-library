@@ -1,0 +1,18 @@
+{
+  "method": "Node VM with minimal DOM; behavior checks only, not real browser rendering",
+  "pass": [
+    "24 cards render",
+    "purpose filter",
+    "keyword search",
+    "no-results state",
+    "reset",
+    "seek and play",
+    "end-of-fragment pause",
+    "clipboard text equals source prompt"
+  ],
+  "notTested": [
+    "actual browser media decoding",
+    "responsive layout and screenshots",
+    "real clipboard permission"
+  ]
+}

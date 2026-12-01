@@ -62,3 +62,7 @@ City Ride 已经用户确认公开：172 秒完整预览、原片、114 个镜�
 GPT 先读轻量的 `read/reference-index.json` 定位候选，再读条目指定的单片 JSON 核对原记录；网页与完整用途资料共用 `read/references.json`。无需运行 JavaScript 的全文入口为 `read/references.html`，总目录 `read/index.json` 的 `reference_index` 字段指向这两个入口。每条保留表达目的及判断依据、原有归档做法、适用场景、理解收益、新作素材建议、十二维归属、来源与原片时间，并分开记录播放器文件内时间。用途是基于归档的编辑判断，不代表本轮重新审看；素材条件属于新作建议。
 
 维护 `references/search-purpose-editorial.json` 中逐条用途与素材条件。源资料更新后，依次运行三个生成器：`node scripts/build-reading-index.mjs`、`node scripts/build-dimension-summary.mjs`、`node scripts/build-reference-search.mjs`。各生成器支持 `--check`；`node --test tests/reference-search.test.mjs` 核对组合搜索、近义表达、用途筛选与时间范围。
+
+## 创业短片 B镜与综艺包装参考
+
+新增《00后创业未半，而先欠下80w？！》：554秒完整同轴预览、24组参考、151个分析单元、九项分析和七份提示词方案。按Vlog、剧情短片、综艺包装收录；搜索、表达目的、十二维合集与GPT读取索引同步。用户确认重点为B镜、镜头包装、整体视觉及其理解与趣味作用。人工连续审看、精确工程参数和声音听辨仍按实际状态记录。
