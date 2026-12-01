@@ -4,7 +4,7 @@ module.exports = async function checkVisualReference(page) {
   const base = 'http://127.0.0.1:8765';
   await page.setViewportSize({width:1440,height:1000});
   await page.goto(base + '/');
-  await page.waitForFunction(() => document.querySelectorAll('#video-grid .video-card').length === 17);
+  await page.waitForFunction(() => document.querySelectorAll('#video-grid .video-card').length === 18);
   await page.locator('#search').fill('卫星影像');
   assert.equal(await page.locator('#video-grid .video-card').count(), 1);
   await page.locator('#video-grid [data-open="amazonia"]').click();

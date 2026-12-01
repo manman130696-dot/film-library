@@ -13,7 +13,7 @@ const {MODEL:m,LIBRARY_SUMMARY:s}=context.result;
 const records=new Map(m.records.map(r=>[r.id,r]));
 assert.equal(records.size,m.records.length,'Duplicate record IDs');
 assert.equal(m.groups.length,12);
-assert.equal(s.coverage.length,17);
+assert.equal(s.coverage.length,18);
 const linked=new Set();
 for(let di=0;di<12;di++){
   assert(m.groups[di].length>0,`Empty dimension ${di}`);
@@ -32,13 +32,13 @@ for(const film of s.coverage){
   assert.equal(film.caseCount,original.cases.length);
   for(const id of film.recordIds)assert(records.has(id));
 }
-assert.equal(s.coverage.reduce((n,f)=>n+f.caseCount,0),152);
+assert.equal(s.coverage.reduce((n,f)=>n+f.caseCount,0),176);
 const paletteWindows=s.records.filter(r=>r.parentRecordId);
 assert.equal(paletteWindows.length,20);
-assert.equal(m.records.length,174);
+assert.equal(m.records.length,198);
 const reviewed=s.records.filter(r=>r.caseId&&!r.palette);
-assert.equal(reviewed.length,145);
-assert.equal(new Set(reviewed.map(r=>r.prompt)).size,145);
+assert.equal(reviewed.length,169);
+assert.equal(new Set(reviewed.map(r=>r.prompt)).size,169);
 for(const r of reviewed){
   assert.notEqual(r.scene,r.understand,`Scene duplicates benefit: ${r.id}`);
   assert.notEqual(r.fun,r.understand,`Amusement duplicates benefit: ${r.id}`);
