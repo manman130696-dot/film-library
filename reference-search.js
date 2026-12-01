@@ -46,7 +46,10 @@
       let score = 0;
       const matches = [];
       for (const group of groups) {
-        const hit = group.terms.filter(term => text.includes(term)).sort((a,b) => (title.includes(b)*3+intent.includes(b))-(title.includes(a)*3+intent.includes(a)))[0];
+        // An imagination query must match the individual segment's expression,
+        // rather than a whole film name or a broad whimsical-style collection.
+        const candidateText = group.terms === concepts[0] ? title+' '+intent : text;
+        const hit = group.terms.filter(term => candidateText.includes(term)).sort((a,b) => (title.includes(b)*3+intent.includes(b))-(title.includes(a)*3+intent.includes(a)))[0];
         if (!hit) { if(group.optional) continue; return []; }
         score += (title.includes(hit) ? 12 : intent.includes(hit) ? 8 : 3) * (group.optional ? .25 : 1);
         matches.push({query:group.word,term:hit});

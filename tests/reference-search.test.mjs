@@ -21,6 +21,8 @@ test('incompatible conditions return no matches, and clearing shows all unique e
   assert.equal(Search.search(data.entries,{query:'不存在的参考xyz'}).length,0);
   assert.equal(Search.search(data.entries,{query:'想法+低机位'}).length,0);
   assert.equal(Search.search(data.entries,{query:'人物+拼贴+想法',purpose:'compare'}).length,0);
+  assert.equal(Search.search(data.entries,{query:'这个人脑子里总有很多奇怪的想法',purpose:'compare'}).length,0);
+  assert.equal(Search.search(data.entries,{query:'想法'}).some(x=>x.entry.id==='AU03'),false);
   const all=Search.search(data.entries);
   assert.equal(all.length,167);
   assert.equal(new Set(all.map(x=>x.entry.id)).size,167);
