@@ -38,6 +38,9 @@ jobs:
           for f in m['files']:
               data=(Path('/tmp/startup-debt-check')/f['path']).read_bytes()
               assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==f['sha'],f['path']
+          checker='.github/scripts/check_visual_reference.cjs'
+          (Path('/tmp/startup-debt-check')/checker).write_text((p/'check_visual_reference.cjs').read_text())
+          names.append(checker)
           Path('/tmp/startup-paths.json').write_text(json.dumps(names))
           PYCODE
       - uses: actions/setup-node@v4
