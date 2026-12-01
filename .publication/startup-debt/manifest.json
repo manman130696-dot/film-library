@@ -1,0 +1,2077 @@
+{
+  "repository": "manman130696-dot/film-library",
+  "baseCommit": "aef2d54330be271d26f6ff5e045578787b738cde",
+  "baseTree": "67fcb9de5928f74954ac94590f464abf150d0f47",
+  "stagingBranch": "codex/startup-debt-publication",
+  "readyBranch": "codex/startup-debt-ready",
+  "files": [
+    {
+      "path": ".github/scripts/check_categories.cjs",
+      "sha": "eb2c8dd53abb441d0a64617e2fdfe869bd18aa62",
+      "bytes": 7290
+    },
+    {
+      "path": ".github/scripts/check_dimension_summary.mjs",
+      "sha": "970b3ad3573356db85418d67fef3672c982c5d4b",
+      "bytes": 4512
+    },
+    {
+      "path": ".github/scripts/check_dimensions.cjs",
+      "sha": "3dae00fd5fa3ce5f753423bdc7d84f8fb431acb0",
+      "bytes": 7859
+    },
+    {
+      "path": ".github/scripts/check_palettes.cjs",
+      "sha": "eacfae57c63ddc55ae44241defb43f0fbba32f47",
+      "bytes": 2925
+    },
+    {
+      "path": ".github/scripts/check_startup_debt.cjs",
+      "sha": "896b8b72c35d6d6b0c705ec2a3168d08d3d29f26",
+      "bytes": 4406
+    },
+    {
+      "path": "README.md",
+      "sha": "85005ac6bac927a9a7b97ec312aee0354eaf1534",
+      "bytes": 7473
+    },
+    {
+      "path": "archive-loader.js",
+      "sha": "aa6b45d2ccc164d827b83169d28a176764c43beb",
+      "bytes": 5785
+    },
+    {
+      "path": "dimensions-data.js",
+      "sha": "779e469ab9e23f792d8d24859bafd467f80f510e",
+      "bytes": 974746
+    },
+    {
+      "path": "entries/startup-debt.json",
+      "sha": "c8746f216907bec95648f4b1e74cae4a86ddec8e",
+      "bytes": 794579
+    },
+    {
+      "path": "read/films/startup-debt.html",
+      "sha": "a46b8a7376655001a5de8027476497e2e249a54a",
+      "bytes": 114815
+    },
+    {
+      "path": "read/films/startup-debt.json",
+      "sha": "54596b08162a57ab41bdeeec9a9e67b382a7f990",
+      "bytes": 124887
+    },
+    {
+      "path": "read/index.html",
+      "sha": "be13973e57e9952a02aec0fa103adf18087f2ea6",
+      "bytes": 48161
+    },
+    {
+      "path": "read/index.json",
+      "sha": "04844867815b2b70fda150f8f19b47771a6a1bf5",
+      "bytes": 185986
+    },
+    {
+      "path": "read/reference-index.json",
+      "sha": "d6c52da135e62347e8e09653d6d9d507f1d52f4f",
+      "bytes": 114207
+    },
+    {
+      "path": "read/references.html",
+      "sha": "1f23a1d8d590b1e04a653cc01e2b8d3a4d702dfc",
+      "bytes": 295298
+    },
+    {
+      "path": "read/references.json",
+      "sha": "37ec041c776868ac83e4f02f93213088736be5c1",
+      "bytes": 718014
+    },
+    {
+      "path": "reference-search-data.js",
+      "sha": "fa5d453728aecd38b0ecb2e3855fc7d4d48cbece",
+      "bytes": 601868
+    },
+    {
+      "path": "references/dimension-editorial.tsv",
+      "sha": "8ce8ca280d8a50cda40e826bc6faceb0d082533e",
+      "bytes": 76118
+    },
+    {
+      "path": "references/search-purpose-editorial.json",
+      "sha": "5dd2e72066143f7c687180b9a754a23f7087c378",
+      "bytes": 77048
+    },
+    {
+      "path": "references/startup-debt-groups.json",
+      "sha": "21291f7c3a2f3d571cc46b433d30ce0de14acbf6",
+      "bytes": 12086
+    },
+    {
+      "path": "reports/startup-debt/analysis.json",
+      "sha": "27c20e0748da2ffe086bd955b2f22af48a7aeac2",
+      "bytes": 9481
+    },
+    {
+      "path": "reports/startup-debt/analysis.md",
+      "sha": "b8d97372156f63c0206e8b5540ba3c7546dd61c0",
+      "bytes": 7752
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c01-0.jpg",
+      "sha": "ddbdf381a9c5b8b68a55b183462cc616d21b333e",
+      "bytes": 34620
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c01-1.jpg",
+      "sha": "7341922d52d9607141e519951d563c60b728966a",
+      "bytes": 43358
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c02-0.jpg",
+      "sha": "36f420ded4b61b20ce4d074d7789431b44f9947b",
+      "bytes": 92624
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c02-1.jpg",
+      "sha": "25b1309a17bdf8789334dbb12d7aa33a1e9620fa",
+      "bytes": 93287
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c03-0.jpg",
+      "sha": "67a7010a1fd5efa928436d88d2af0716d1bfd1c3",
+      "bytes": 73110
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c03-1.jpg",
+      "sha": "67a7010a1fd5efa928436d88d2af0716d1bfd1c3",
+      "bytes": 73110
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c04-0.jpg",
+      "sha": "ea60db75c2a069fc5cfcfc729416bb925eecf092",
+      "bytes": 62425
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c04-1.jpg",
+      "sha": "7244ba73fefb69ea778f5bb4638e1ec8feceac9f",
+      "bytes": 47871
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c05-0.jpg",
+      "sha": "95a063b05694e9a9f35f4d69d3aa7dcf7e9a2327",
+      "bytes": 77910
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c05-1.jpg",
+      "sha": "95a063b05694e9a9f35f4d69d3aa7dcf7e9a2327",
+      "bytes": 77910
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c06-0.jpg",
+      "sha": "0ca510b360496760ae26a91f1ff7c5b32a884a9a",
+      "bytes": 34994
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c06-1.jpg",
+      "sha": "0ca510b360496760ae26a91f1ff7c5b32a884a9a",
+      "bytes": 34994
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c07-0.jpg",
+      "sha": "ccdf9ca87c3ca2d54988e509528a74be2b99988c",
+      "bytes": 49492
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c07-1.jpg",
+      "sha": "ddfc86b7e50588b72a1ffd38a55d4e4a176c3cc0",
+      "bytes": 36893
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c08-0.jpg",
+      "sha": "fc1640208c686bf3aac01b6d71c3d6fa552d9b61",
+      "bytes": 48583
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c08-1.jpg",
+      "sha": "775a06999b75081462c1d0975de659c7a9c5cd6f",
+      "bytes": 64317
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c09-0.jpg",
+      "sha": "ef2e15d1b6d43bf76c9c09d7d3539b0b7b307fa0",
+      "bytes": 69076
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c09-1.jpg",
+      "sha": "0bdc5f07f097ad863e3fdf6d81363513082d73c4",
+      "bytes": 24229
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c10-0.jpg",
+      "sha": "aaf5f85d423e60ddf941d8c65b294e2635489e99",
+      "bytes": 58973
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c10-1.jpg",
+      "sha": "ef4e51e9442a13c503b3fe70354d2c1e03aeb0f8",
+      "bytes": 44474
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c11-0.jpg",
+      "sha": "e5a8c4636edc27f862016a16fa24905b69c1c6ae",
+      "bytes": 59250
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c11-1.jpg",
+      "sha": "46e1b6b6af0ed06a812df1366e6ee34c66db51f7",
+      "bytes": 56287
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c12-0.jpg",
+      "sha": "2415f75434f7168c765e6ea485c2a2de33681326",
+      "bytes": 77612
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c12-1.jpg",
+      "sha": "6ee6d2e35209e04d1b5d5502aedabaf0bdb63d55",
+      "bytes": 40792
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c13-0.jpg",
+      "sha": "b7ab107b9789b5206f1adb78769466e98903bb1e",
+      "bytes": 72028
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c13-1.jpg",
+      "sha": "b631fd31d636db242770d75a2247b787629762ad",
+      "bytes": 69605
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c14-0.jpg",
+      "sha": "dce438c2f04e36982a3517a591cd32ff02ea6660",
+      "bytes": 71986
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c14-1.jpg",
+      "sha": "8b7cffe57e75af861a4e0a47bb61376fcb608791",
+      "bytes": 64846
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c15-0.jpg",
+      "sha": "cd0bc26390975b603bc8e42ef2dbbee0ffb0a23c",
+      "bytes": 44574
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c15-1.jpg",
+      "sha": "389090e62f4dc6ba1914f98fb8eec1ce8c212a7b",
+      "bytes": 68986
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c16-0.jpg",
+      "sha": "35051e692982e864893cf5e406ebb985996a669e",
+      "bytes": 51300
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c16-1.jpg",
+      "sha": "eb45d46fdd7de8698feec85ed139eda5f1c83d50",
+      "bytes": 43954
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c17-0.jpg",
+      "sha": "c82e6b764817383c11679fb55cdebd8add44653a",
+      "bytes": 58432
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c17-1.jpg",
+      "sha": "9aefae16bc3bbea72bd9f3910958a12e5a4c120d",
+      "bytes": 56814
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c18-0.jpg",
+      "sha": "29118d57c80808be2cb9df01362db572cb3266f5",
+      "bytes": 59417
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c18-1.jpg",
+      "sha": "76897b00f2e59244edf6f1054a95068221ba49f3",
+      "bytes": 56439
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c19-0.jpg",
+      "sha": "f1f2d9e4a80565886487c6e0ff9608387e3066fc",
+      "bytes": 68875
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c19-1.jpg",
+      "sha": "db3f1c3e1dc6eb613f4230a286cd533620f06a5a",
+      "bytes": 50154
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c20-0.jpg",
+      "sha": "3e30490d588b1b354b86e1d32cce5e1810daa644",
+      "bytes": 62123
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c20-1.jpg",
+      "sha": "6773119346d8fe73e40e0710574d9eebfcb1b09a",
+      "bytes": 33308
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c21-0.jpg",
+      "sha": "4725ea2ed6226e4636054c37baa1943ddd593f77",
+      "bytes": 34087
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c21-1.jpg",
+      "sha": "04d34380c1bc3e1bc49d6abf8aa5c9281d3a0c4a",
+      "bytes": 77181
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c22-0.jpg",
+      "sha": "5b0a6573be5671780da0a9c2770089f2b85368f5",
+      "bytes": 36214
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c22-1.jpg",
+      "sha": "8150b54d09a768d1e6305d7dcbf28d830c0da356",
+      "bytes": 39937
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c23-0.jpg",
+      "sha": "b0502553e5172d032b550900a679e7eff5d16e7e",
+      "bytes": 25979
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c23-1.jpg",
+      "sha": "0090fc9c07df317ed36f12c9e9a6587790978caa",
+      "bytes": 10804
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c24-0.jpg",
+      "sha": "9f2c98fa7f9008b45bd26b93c53694a41363c5ec",
+      "bytes": 25848
+    },
+    {
+      "path": "reports/startup-debt/evidence/startup-debt-c24-1.jpg",
+      "sha": "9f2c98fa7f9008b45bd26b93c53694a41363c5ec",
+      "bytes": 25848
+    },
+    {
+      "path": "reports/startup-debt/focus-behavior-check.json",
+      "sha": "1be6408f69c5ac3ae64b748378a20184b4bdc763",
+      "bytes": 437
+    },
+    {
+      "path": "reports/startup-debt/frames/RS146a.jpg",
+      "sha": "19456ff18c44f42eb09a2c74d3a281a2d7cfff56",
+      "bytes": 69842
+    },
+    {
+      "path": "reports/startup-debt/frames/RS146b.jpg",
+      "sha": "139bd421ffd73c1910c32cca2d7134f08590311b",
+      "bytes": 67653
+    },
+    {
+      "path": "reports/startup-debt/frames/RS147a.jpg",
+      "sha": "8523296941c5c296bfbadd21c5d8ec6b75fdeb48",
+      "bytes": 66606
+    },
+    {
+      "path": "reports/startup-debt/frames/RS147b.jpg",
+      "sha": "5b617e47c433bf4aa6c16873232fb86246aaab1a",
+      "bytes": 65194
+    },
+    {
+      "path": "reports/startup-debt/frames/RS148a.jpg",
+      "sha": "c42b0baf84dac76aeb313aabfb4ce6bba1dc302a",
+      "bytes": 67619
+    },
+    {
+      "path": "reports/startup-debt/frames/RS148b.jpg",
+      "sha": "fee8221c1434d2bcf5224913fc9ae89727eb5750",
+      "bytes": 64949
+    },
+    {
+      "path": "reports/startup-debt/frames/RS149a.jpg",
+      "sha": "d29a2e615a54cc2dcc3501d8b2c9ba90a6fdb56e",
+      "bytes": 68069
+    },
+    {
+      "path": "reports/startup-debt/frames/RS149b.jpg",
+      "sha": "8bb79043579aab7f64ddabe6e6b754e7a4cf58df",
+      "bytes": 70042
+    },
+    {
+      "path": "reports/startup-debt/frames/RS150a.jpg",
+      "sha": "532e3d5b777d73909782e43eed3a988f49f0961e",
+      "bytes": 67877
+    },
+    {
+      "path": "reports/startup-debt/frames/RS150b.jpg",
+      "sha": "f04fb4a718d841fa80bf9d6cc61dc77a316e78b9",
+      "bytes": 30934
+    },
+    {
+      "path": "reports/startup-debt/frames/RS151a.jpg",
+      "sha": "68e10a6484a822c6a2945a2cf7c6a130c6d36429",
+      "bytes": 8804
+    },
+    {
+      "path": "reports/startup-debt/frames/RS151b.jpg",
+      "sha": "e252a50721c8af2a35e962d81ff17c93a140ccad",
+      "bytes": 11605
+    },
+    {
+      "path": "reports/startup-debt/frames/S01a.jpg",
+      "sha": "90b8d1283ded8ed4d3fd612ca4c34b37e512d87a",
+      "bytes": 37795
+    },
+    {
+      "path": "reports/startup-debt/frames/S01b.jpg",
+      "sha": "2c61d081abf2bd518aa9a8562f10ad702996097c",
+      "bytes": 40821
+    },
+    {
+      "path": "reports/startup-debt/frames/S02a.jpg",
+      "sha": "4ff8b33f16cafd13d87705d1ff9f055ae4973a15",
+      "bytes": 56760
+    },
+    {
+      "path": "reports/startup-debt/frames/S02b.jpg",
+      "sha": "782976d0edf1c66ec9742191c2e478216c86de96",
+      "bytes": 67269
+    },
+    {
+      "path": "reports/startup-debt/frames/S03a.jpg",
+      "sha": "f1f24418c9d65f40945b1cc44d4d5b79e0bb6f2a",
+      "bytes": 69928
+    },
+    {
+      "path": "reports/startup-debt/frames/S03b.jpg",
+      "sha": "7b1e7d749b3c56bacda2e7f7a33722129d078498",
+      "bytes": 71041
+    },
+    {
+      "path": "reports/startup-debt/frames/S04a.jpg",
+      "sha": "ca6d7caca8d416555d1fc8f1b07bac0ae7edfe3d",
+      "bytes": 29338
+    },
+    {
+      "path": "reports/startup-debt/frames/S04b.jpg",
+      "sha": "b4abdc9adb7ac8a644b30658f06f23c29865bbb4",
+      "bytes": 27269
+    },
+    {
+      "path": "reports/startup-debt/frames/S05a.jpg",
+      "sha": "7a37e7bb7ab1a2a780bbedbe1078f15f95594d8a",
+      "bytes": 29572
+    },
+    {
+      "path": "reports/startup-debt/frames/S05b.jpg",
+      "sha": "204484eceeb6a48edfe5f0685a7159f0e2700bd1",
+      "bytes": 36947
+    },
+    {
+      "path": "reports/startup-debt/frames/S06a.jpg",
+      "sha": "68e10a6484a822c6a2945a2cf7c6a130c6d36429",
+      "bytes": 8804
+    },
+    {
+      "path": "reports/startup-debt/frames/S06b.jpg",
+      "sha": "68e10a6484a822c6a2945a2cf7c6a130c6d36429",
+      "bytes": 8804
+    },
+    {
+      "path": "reports/startup-debt/frames/S07a.jpg",
+      "sha": "9ffa16bb866773c71c7e71f93502db7a496204ad",
+      "bytes": 45858
+    },
+    {
+      "path": "reports/startup-debt/frames/S08b.jpg",
+      "sha": "25b4993fcdbfdcd4277965856306ed397a6c82ac",
+      "bytes": 46685
+    },
+    {
+      "path": "reports/startup-debt/frames/S09a.jpg",
+      "sha": "50f66fb13d9ec76c10cf311f8bc27c01c9a6b5e4",
+      "bytes": 78568
+    },
+    {
+      "path": "reports/startup-debt/frames/S100a.jpg",
+      "sha": "01ac95707156743042aacff83679ae073440322e",
+      "bytes": 39354
+    },
+    {
+      "path": "reports/startup-debt/frames/S100b.jpg",
+      "sha": "87177c95a3e7c769069ebd42c8d3236999545aae",
+      "bytes": 40191
+    },
+    {
+      "path": "reports/startup-debt/frames/S101a.jpg",
+      "sha": "c0a422b405857b4d49318756b2fa6d7c3fb500b0",
+      "bytes": 22884
+    },
+    {
+      "path": "reports/startup-debt/frames/S101b.jpg",
+      "sha": "443d5edf087811a31a77992dbd01067b6cd5fe6c",
+      "bytes": 23300
+    },
+    {
+      "path": "reports/startup-debt/frames/S102a.jpg",
+      "sha": "5aedd1083eefc65214594894e808fdd548627761",
+      "bytes": 26029
+    },
+    {
+      "path": "reports/startup-debt/frames/S102b.jpg",
+      "sha": "b721340f3ea1525aaddf1179c20352d7a302bff1",
+      "bytes": 27935
+    },
+    {
+      "path": "reports/startup-debt/frames/S103a.jpg",
+      "sha": "35865c7ecf013bd23f31bf8d8a15d05cf81b7eb4",
+      "bytes": 57564
+    },
+    {
+      "path": "reports/startup-debt/frames/S103b.jpg",
+      "sha": "20e7f8780e190067643bdf2528c921bb0d3d8859",
+      "bytes": 58608
+    },
+    {
+      "path": "reports/startup-debt/frames/S104a.jpg",
+      "sha": "8db7639589445aa461528c32276534f006982e8a",
+      "bytes": 48135
+    },
+    {
+      "path": "reports/startup-debt/frames/S104b.jpg",
+      "sha": "9ecf4f661dcc781f5a17214b4cf109f8bf2c1f6e",
+      "bytes": 53491
+    },
+    {
+      "path": "reports/startup-debt/frames/S105a.jpg",
+      "sha": "9d4e4be27df395582772b830d92c35f47f6172fd",
+      "bytes": 28870
+    },
+    {
+      "path": "reports/startup-debt/frames/S105b.jpg",
+      "sha": "3097c3bdaead45ea6036d892d6ba5e7a7acaf4b4",
+      "bytes": 25227
+    },
+    {
+      "path": "reports/startup-debt/frames/S106a.jpg",
+      "sha": "8299c9530d78582698a1f3d6ad9ffb413728de6e",
+      "bytes": 28622
+    },
+    {
+      "path": "reports/startup-debt/frames/S106b.jpg",
+      "sha": "95630fbeb00d5a340083067b00d6d4b3727056ec",
+      "bytes": 28802
+    },
+    {
+      "path": "reports/startup-debt/frames/S107a.jpg",
+      "sha": "e53fc67587bfe636e4d6facde5cd20637ad5a9af",
+      "bytes": 39282
+    },
+    {
+      "path": "reports/startup-debt/frames/S107b.jpg",
+      "sha": "09761aebde1ef777b55be71305f98b8878b9d4e1",
+      "bytes": 37207
+    },
+    {
+      "path": "reports/startup-debt/frames/S108a.jpg",
+      "sha": "d0f8dc4ace1c0428f0304241de0815134450ad8a",
+      "bytes": 28217
+    },
+    {
+      "path": "reports/startup-debt/frames/S108b.jpg",
+      "sha": "5a739dfe3a801790db669973403592827cd689d2",
+      "bytes": 26544
+    },
+    {
+      "path": "reports/startup-debt/frames/S109a.jpg",
+      "sha": "982286a40918c0aaf2fc81e7e0dee478dc77e1ec",
+      "bytes": 25174
+    },
+    {
+      "path": "reports/startup-debt/frames/S109b.jpg",
+      "sha": "e99888a2c7b6c2a26a431fc14612291763a234c1",
+      "bytes": 27104
+    },
+    {
+      "path": "reports/startup-debt/frames/S110a.jpg",
+      "sha": "beba008f3e03e98d938aac3e7f475b8a122024f6",
+      "bytes": 52392
+    },
+    {
+      "path": "reports/startup-debt/frames/S110b.jpg",
+      "sha": "3e984ebe220433f81449c5368aa456660857181b",
+      "bytes": 51649
+    },
+    {
+      "path": "reports/startup-debt/frames/S111a.jpg",
+      "sha": "a73ed9c4013720099492100b7451ba377d1e217b",
+      "bytes": 32061
+    },
+    {
+      "path": "reports/startup-debt/frames/S111b.jpg",
+      "sha": "5ecf4decb3f976782273dddc7f2c6badff49f975",
+      "bytes": 31960
+    },
+    {
+      "path": "reports/startup-debt/frames/S112a.jpg",
+      "sha": "1e2a91209f3a4428dcc7f6e5de8d1e673049c8c0",
+      "bytes": 27610
+    },
+    {
+      "path": "reports/startup-debt/frames/S112b.jpg",
+      "sha": "6527c9b9ddd1a1fa32d87473717b1fff99642bdc",
+      "bytes": 67407
+    },
+    {
+      "path": "reports/startup-debt/frames/S113a.jpg",
+      "sha": "626044d4c6512b4376f850117d5da1df0303fe44",
+      "bytes": 22868
+    },
+    {
+      "path": "reports/startup-debt/frames/S113b.jpg",
+      "sha": "b8334d7a8841eb3e458e79b6fcc6743598256a6c",
+      "bytes": 23366
+    },
+    {
+      "path": "reports/startup-debt/frames/S114a.jpg",
+      "sha": "3a0d9ae11af6b2d981ab35ecd3f51d16c95d4e2f",
+      "bytes": 21344
+    },
+    {
+      "path": "reports/startup-debt/frames/S114b.jpg",
+      "sha": "51212bc7c787c8a9bb633e9d35d1a6f4908630f6",
+      "bytes": 90024
+    },
+    {
+      "path": "reports/startup-debt/frames/S115a.jpg",
+      "sha": "d087b217a106890b8781e35fa7d337df4d7381ae",
+      "bytes": 48520
+    },
+    {
+      "path": "reports/startup-debt/frames/S115b.jpg",
+      "sha": "8474a25b5d396c6d0e6491ed4cc0e431a43cddc4",
+      "bytes": 47178
+    },
+    {
+      "path": "reports/startup-debt/frames/S116a.jpg",
+      "sha": "51c0f6ed3ef0f5d3e63676810b8242a799a7fb76",
+      "bytes": 39356
+    },
+    {
+      "path": "reports/startup-debt/frames/S116b.jpg",
+      "sha": "bf8062b15a8d6e81c70ae51cce1740591eb5caed",
+      "bytes": 46305
+    },
+    {
+      "path": "reports/startup-debt/frames/S117a.jpg",
+      "sha": "30be36dae756c5964a26f615e1bf46c2246ef6ef",
+      "bytes": 63517
+    },
+    {
+      "path": "reports/startup-debt/frames/S117b.jpg",
+      "sha": "d6ba904b98298640952cee5c02eac27c06f25c37",
+      "bytes": 81732
+    },
+    {
+      "path": "reports/startup-debt/frames/S118a.jpg",
+      "sha": "3daea09ff39b341f2f9810af772ffff182da6a78",
+      "bytes": 47280
+    },
+    {
+      "path": "reports/startup-debt/frames/S118b.jpg",
+      "sha": "601e808b05a0286b762d8eb6efb3218ead39a2dc",
+      "bytes": 44323
+    },
+    {
+      "path": "reports/startup-debt/frames/S119a.jpg",
+      "sha": "27318661bf273c0bc669909c7fb7b44ea8fabdf9",
+      "bytes": 34900
+    },
+    {
+      "path": "reports/startup-debt/frames/S119b.jpg",
+      "sha": "46858416f2a6fabeec3bc454b73a634252fb7d9b",
+      "bytes": 27976
+    },
+    {
+      "path": "reports/startup-debt/frames/S120a.jpg",
+      "sha": "7fb336d5092907616f18ef773c7940403c7cd56a",
+      "bytes": 49919
+    },
+    {
+      "path": "reports/startup-debt/frames/S120b.jpg",
+      "sha": "f939bdd3663dc20f7c7405f336d764475094d706",
+      "bytes": 36873
+    },
+    {
+      "path": "reports/startup-debt/frames/S121a.jpg",
+      "sha": "75f9dcb9fbea66257d76030c1a2a71a369b7dadc",
+      "bytes": 92253
+    },
+    {
+      "path": "reports/startup-debt/frames/S121b.jpg",
+      "sha": "7032f9cb49fae710f7b94b3fb3921d4b9db6ab13",
+      "bytes": 78530
+    },
+    {
+      "path": "reports/startup-debt/frames/S122a.jpg",
+      "sha": "5183431a474bec3c98743285375aef795a85f3c3",
+      "bytes": 20658
+    },
+    {
+      "path": "reports/startup-debt/frames/S122b.jpg",
+      "sha": "6669335935b6a8e1258121bed39137c7f0f22618",
+      "bytes": 25260
+    },
+    {
+      "path": "reports/startup-debt/frames/S123a.jpg",
+      "sha": "55bd61663f4ab08bb22d5cc54819cdbd7797a8e0",
+      "bytes": 29887
+    },
+    {
+      "path": "reports/startup-debt/frames/S123b.jpg",
+      "sha": "577f81d89ed67c69fad550523b6d740a3dc7a0a6",
+      "bytes": 22643
+    },
+    {
+      "path": "reports/startup-debt/frames/S124a.jpg",
+      "sha": "9a156cdb1d4525a259fb9bb5c41a8c524e4173b7",
+      "bytes": 34086
+    },
+    {
+      "path": "reports/startup-debt/frames/S124b.jpg",
+      "sha": "489214edbd49df41f45b3b5d13080ee2964e2112",
+      "bytes": 36711
+    },
+    {
+      "path": "reports/startup-debt/frames/S125a.jpg",
+      "sha": "484a9c08996732416fac1f8bb96c753297c02e9f",
+      "bytes": 44523
+    },
+    {
+      "path": "reports/startup-debt/frames/S125b.jpg",
+      "sha": "62bc5173eb1df81e11c74abc9d3b939a09962f52",
+      "bytes": 43550
+    },
+    {
+      "path": "reports/startup-debt/frames/S126a.jpg",
+      "sha": "ef282fa1bd9c373d5dbb9c2dc1156527e85608c1",
+      "bytes": 32095
+    },
+    {
+      "path": "reports/startup-debt/frames/S126b.jpg",
+      "sha": "99e5d8083e8fb92849ec5b049462b8cd748377f5",
+      "bytes": 32126
+    },
+    {
+      "path": "reports/startup-debt/frames/S127a.jpg",
+      "sha": "affd2859ef622ce42025bdbce9cad071d78b9389",
+      "bytes": 29623
+    },
+    {
+      "path": "reports/startup-debt/frames/S127b.jpg",
+      "sha": "3f5d555dfa1b6aba0046a72626944c7d5d4bb9e5",
+      "bytes": 28880
+    },
+    {
+      "path": "reports/startup-debt/frames/S128a.jpg",
+      "sha": "cfcedc2fe936d411aef8962bb297c8ff42de4b41",
+      "bytes": 41858
+    },
+    {
+      "path": "reports/startup-debt/frames/S128b.jpg",
+      "sha": "d99ff5899e574e4368f9b0d59f5d879ad5273f95",
+      "bytes": 41816
+    },
+    {
+      "path": "reports/startup-debt/frames/S129a.jpg",
+      "sha": "d802d693549db779aaff9add195b2fac184db486",
+      "bytes": 33855
+    },
+    {
+      "path": "reports/startup-debt/frames/S129b.jpg",
+      "sha": "86e16a9789674a3ada27c8a241ede0fd65b4584a",
+      "bytes": 35305
+    },
+    {
+      "path": "reports/startup-debt/frames/S130a.jpg",
+      "sha": "fccd819d75addb456b71a48f87a8416e6fd7b9b6",
+      "bytes": 35171
+    },
+    {
+      "path": "reports/startup-debt/frames/S130b.jpg",
+      "sha": "1c15bc16cf9c56a42181d7fdad16aeeff81b5a05",
+      "bytes": 31271
+    },
+    {
+      "path": "reports/startup-debt/frames/S131a.jpg",
+      "sha": "78910afe191ba2a7e09246b4405d5139d2cce876",
+      "bytes": 60453
+    },
+    {
+      "path": "reports/startup-debt/frames/S131b.jpg",
+      "sha": "8c93bbdf1f9ff3467ed8364460ab69568c264549",
+      "bytes": 61445
+    },
+    {
+      "path": "reports/startup-debt/frames/S132a.jpg",
+      "sha": "68e10a6484a822c6a2945a2cf7c6a130c6d36429",
+      "bytes": 8804
+    },
+    {
+      "path": "reports/startup-debt/frames/S132b.jpg",
+      "sha": "b548c9e8c2c1ddcaa4f1f74016269929ce9079fe",
+      "bytes": 45550
+    },
+    {
+      "path": "reports/startup-debt/frames/S133a.jpg",
+      "sha": "dbd6bc322bd48f20470ee33e44bd2ac3f548b709",
+      "bytes": 44931
+    },
+    {
+      "path": "reports/startup-debt/frames/S133b.jpg",
+      "sha": "5a9c161b61a8ba1e378cb397894e9e299d9a2f7d",
+      "bytes": 37820
+    },
+    {
+      "path": "reports/startup-debt/frames/S134a.jpg",
+      "sha": "642835c149af07f64f64b701aa907e30864dfb43",
+      "bytes": 38952
+    },
+    {
+      "path": "reports/startup-debt/frames/S134b.jpg",
+      "sha": "08419cfbdb853d3d4d0053b2dbac95061986970c",
+      "bytes": 42144
+    },
+    {
+      "path": "reports/startup-debt/frames/S135a.jpg",
+      "sha": "eb039be669e575fb96a8c8ed477e3bb26b5f8f52",
+      "bytes": 34516
+    },
+    {
+      "path": "reports/startup-debt/frames/S135b.jpg",
+      "sha": "c703b757ffef5b9c3a83b4951849f37e87796698",
+      "bytes": 29388
+    },
+    {
+      "path": "reports/startup-debt/frames/S136a.jpg",
+      "sha": "b3a45ea0146cbdd00fc341dd99475d35bb25af36",
+      "bytes": 40408
+    },
+    {
+      "path": "reports/startup-debt/frames/S136b.jpg",
+      "sha": "0153d426bd9f7c22c4c2055b8eddbae2e88bb7d1",
+      "bytes": 41952
+    },
+    {
+      "path": "reports/startup-debt/frames/S137a.jpg",
+      "sha": "1bb9f061e72f3911ff645696d6d400d3dd2f9325",
+      "bytes": 52492
+    },
+    {
+      "path": "reports/startup-debt/frames/S137b.jpg",
+      "sha": "421e3634ab17125a7bb5d0250f5473a06a10ed9d",
+      "bytes": 53437
+    },
+    {
+      "path": "reports/startup-debt/frames/S138a.jpg",
+      "sha": "c258a861df8843a5e8fcfade1bdefb1a868e5648",
+      "bytes": 64595
+    },
+    {
+      "path": "reports/startup-debt/frames/S138b.jpg",
+      "sha": "a2f5b5de8a3fc38882ce7c5884783a48f92e60dd",
+      "bytes": 60336
+    },
+    {
+      "path": "reports/startup-debt/frames/S139a.jpg",
+      "sha": "c5a0c796940d4d5c6628a95954a8b06615a18067",
+      "bytes": 68942
+    },
+    {
+      "path": "reports/startup-debt/frames/S139b.jpg",
+      "sha": "91206773bd6c670e996090e8d19a6a1be9b5e961",
+      "bytes": 70304
+    },
+    {
+      "path": "reports/startup-debt/frames/S140a.jpg",
+      "sha": "14b539381f8ab953c4ec4530d8212f22bb4a6f24",
+      "bytes": 65499
+    },
+    {
+      "path": "reports/startup-debt/frames/S140b.jpg",
+      "sha": "e71088bc7ca5f36d36834b0b4afa872343a42d41",
+      "bytes": 67111
+    },
+    {
+      "path": "reports/startup-debt/frames/S141a.jpg",
+      "sha": "3914a675767f80b3cdb4a3111fb638031b491d0c",
+      "bytes": 45358
+    },
+    {
+      "path": "reports/startup-debt/frames/S141b.jpg",
+      "sha": "e145669b980cfd84d92c5f1d75625675d79869a5",
+      "bytes": 52692
+    },
+    {
+      "path": "reports/startup-debt/frames/S142a.jpg",
+      "sha": "8451c4601d0772c53f037a5cd1bec0e5fd813436",
+      "bytes": 41444
+    },
+    {
+      "path": "reports/startup-debt/frames/S142b.jpg",
+      "sha": "e88b8b95d9b6a22d18be81c54b59155a1323ca16",
+      "bytes": 43881
+    },
+    {
+      "path": "reports/startup-debt/frames/S143a.jpg",
+      "sha": "6fe942df1919f0733d9193ebc217d76280646d4c",
+      "bytes": 38090
+    },
+    {
+      "path": "reports/startup-debt/frames/S143b.jpg",
+      "sha": "1603e2abb81aa2bfbb1524d23d665a9bbfe63d2f",
+      "bytes": 34655
+    },
+    {
+      "path": "reports/startup-debt/frames/S144a.jpg",
+      "sha": "bd50f2674921fbd2bdbb97c19dde40aeee3298ac",
+      "bytes": 59036
+    },
+    {
+      "path": "reports/startup-debt/frames/S144b.jpg",
+      "sha": "3f82d874f34983d242e14a836da61d4bc05ae402",
+      "bytes": 40336
+    },
+    {
+      "path": "reports/startup-debt/frames/S145a.jpg",
+      "sha": "75d0c380f617abe01aa1763abf3f5e0c6e2ea900",
+      "bytes": 44130
+    },
+    {
+      "path": "reports/startup-debt/frames/S145b.jpg",
+      "sha": "f476168674a06d5a9827f0e2ab1dc28a8a30e084",
+      "bytes": 48030
+    },
+    {
+      "path": "reports/startup-debt/frames/S146a.jpg",
+      "sha": "e8174697fdf5a30a5a7de176f976cc34669fa70b",
+      "bytes": 33963
+    },
+    {
+      "path": "reports/startup-debt/frames/S146b.jpg",
+      "sha": "affa62fa8ef2acbe51bfb7ed085f98df5595eefb",
+      "bytes": 32970
+    },
+    {
+      "path": "reports/startup-debt/frames/S147a.jpg",
+      "sha": "771d8c88d42c9ae970d260382faeb34fb7119c0c",
+      "bytes": 43882
+    },
+    {
+      "path": "reports/startup-debt/frames/S147b.jpg",
+      "sha": "85bbb9763465b4ee1e00175747be4ead660db33c",
+      "bytes": 38089
+    },
+    {
+      "path": "reports/startup-debt/frames/S148a.jpg",
+      "sha": "eaea2d7a5682e8a9fd74baeef0690b0ee747ec9a",
+      "bytes": 45259
+    },
+    {
+      "path": "reports/startup-debt/frames/S148b.jpg",
+      "sha": "1998c686f42cb31bd62fb2540b963811e771d0b9",
+      "bytes": 56799
+    },
+    {
+      "path": "reports/startup-debt/frames/S149a.jpg",
+      "sha": "15a348da12bfd7fdcf318052ae8e0ca46985640a",
+      "bytes": 44712
+    },
+    {
+      "path": "reports/startup-debt/frames/S149b.jpg",
+      "sha": "e773d8151cec6cfa4535796cecffd73d3f4d5933",
+      "bytes": 47536
+    },
+    {
+      "path": "reports/startup-debt/frames/S150a.jpg",
+      "sha": "698e8164fb8765cddc1671f8dc00347f2a1329c9",
+      "bytes": 51087
+    },
+    {
+      "path": "reports/startup-debt/frames/S150b.jpg",
+      "sha": "deb06496947b06a03e8a85669817964309d86daa",
+      "bytes": 53155
+    },
+    {
+      "path": "reports/startup-debt/frames/S151a.jpg",
+      "sha": "965dbb7cfcbdcd1543ccd05b692fa6970d244287",
+      "bytes": 48325
+    },
+    {
+      "path": "reports/startup-debt/frames/S151b.jpg",
+      "sha": "7b5ca90fd7e796f70c4025da387967e59b22aafd",
+      "bytes": 43693
+    },
+    {
+      "path": "reports/startup-debt/frames/S152a.jpg",
+      "sha": "00a07e648896e32d481f913432642c6f6d65d8b5",
+      "bytes": 51192
+    },
+    {
+      "path": "reports/startup-debt/frames/S152b.jpg",
+      "sha": "b7961b7d0bb9b3689878eeec169c7c13fb39670c",
+      "bytes": 47155
+    },
+    {
+      "path": "reports/startup-debt/frames/S153a.jpg",
+      "sha": "84d632436832d1eadd94c7f9572baea1dc4f90b2",
+      "bytes": 48704
+    },
+    {
+      "path": "reports/startup-debt/frames/S153b.jpg",
+      "sha": "10715db3368680a1e86782baf82fc2b98b18a2a0",
+      "bytes": 49410
+    },
+    {
+      "path": "reports/startup-debt/frames/S154a.jpg",
+      "sha": "3a7bd64a27f61a4bba789fd9b81806be7d4cbef0",
+      "bytes": 35975
+    },
+    {
+      "path": "reports/startup-debt/frames/S154b.jpg",
+      "sha": "6a084abb10897f888de5802f2548a42f3399aa74",
+      "bytes": 34438
+    },
+    {
+      "path": "reports/startup-debt/frames/S155a.jpg",
+      "sha": "733ffa1607ced5ecac90033280bd95ee8499ee51",
+      "bytes": 46090
+    },
+    {
+      "path": "reports/startup-debt/frames/S155b.jpg",
+      "sha": "11bf7c5fdce437dc42f420c94252d24804fca4d1",
+      "bytes": 45006
+    },
+    {
+      "path": "reports/startup-debt/frames/S156a.jpg",
+      "sha": "fb607664be5f604ed3be3c22e1cd3b921b4233ea",
+      "bytes": 28168
+    },
+    {
+      "path": "reports/startup-debt/frames/S156b.jpg",
+      "sha": "78694eb29ae0f60d132ff62e4378f3bc86bd6411",
+      "bytes": 28491
+    },
+    {
+      "path": "reports/startup-debt/frames/S157a.jpg",
+      "sha": "58296ea0500e33f48575618001ac7b8cc45d0085",
+      "bytes": 48447
+    },
+    {
+      "path": "reports/startup-debt/frames/S157b.jpg",
+      "sha": "ea6a55c78e1641f2b83d3288fc67b412de537199",
+      "bytes": 46240
+    },
+    {
+      "path": "reports/startup-debt/frames/S158a.jpg",
+      "sha": "0db7c14ed405f83d35a98ed895e5a5999b1985ec",
+      "bytes": 54904
+    },
+    {
+      "path": "reports/startup-debt/frames/S158b.jpg",
+      "sha": "fac80199a4b6356c40ebc97a0a2a4666c789d9fc",
+      "bytes": 53189
+    },
+    {
+      "path": "reports/startup-debt/frames/S159a.jpg",
+      "sha": "0951868014bf44cca57a3680bfadec4ba9ad3dc4",
+      "bytes": 59250
+    },
+    {
+      "path": "reports/startup-debt/frames/S159b.jpg",
+      "sha": "0c68c1683aa24d0f783d407ab8f8c15de359d372",
+      "bytes": 56149
+    },
+    {
+      "path": "reports/startup-debt/frames/S160a.jpg",
+      "sha": "dc460c65837307d82367de3918cd52d831d817a9",
+      "bytes": 51355
+    },
+    {
+      "path": "reports/startup-debt/frames/S160b.jpg",
+      "sha": "95e278374d8525b4bbc450bca64c60e1400997d2",
+      "bytes": 50610
+    },
+    {
+      "path": "reports/startup-debt/frames/S161a.jpg",
+      "sha": "05a3efa58c946489026ce235ea917b5ca24b78a6",
+      "bytes": 37516
+    },
+    {
+      "path": "reports/startup-debt/frames/S161b.jpg",
+      "sha": "cc435fbcf06b440d7f7480956b4fba59d8e1cdaa",
+      "bytes": 37182
+    },
+    {
+      "path": "reports/startup-debt/frames/S162a.jpg",
+      "sha": "3f85b0d318f140dd330098a492fd4dc3b53138d7",
+      "bytes": 40941
+    },
+    {
+      "path": "reports/startup-debt/frames/S162b.jpg",
+      "sha": "ff64fa60801c1474d697e4f3373c17a052297b82",
+      "bytes": 38869
+    },
+    {
+      "path": "reports/startup-debt/frames/S163a.jpg",
+      "sha": "fcec46054328e488a60dc3c9a3c2553109ef3792",
+      "bytes": 54035
+    },
+    {
+      "path": "reports/startup-debt/frames/S163b.jpg",
+      "sha": "9d7dab3dc421a1de427145fd02dfde76b3bf38bc",
+      "bytes": 61190
+    },
+    {
+      "path": "reports/startup-debt/frames/S164a.jpg",
+      "sha": "7c6ad3a506513254ae06a0d08338a40a6f7540ae",
+      "bytes": 56823
+    },
+    {
+      "path": "reports/startup-debt/frames/S164b.jpg",
+      "sha": "14ceb9c25d5c287ef2bfbb513cc8f4527337f61f",
+      "bytes": 55786
+    },
+    {
+      "path": "reports/startup-debt/frames/S165a.jpg",
+      "sha": "0777fc333fab72f93b0213439f140c0be0559522",
+      "bytes": 45340
+    },
+    {
+      "path": "reports/startup-debt/frames/S165b.jpg",
+      "sha": "aaf42724fa1f338c216142185557869c85ab1024",
+      "bytes": 46968
+    },
+    {
+      "path": "reports/startup-debt/frames/S166a.jpg",
+      "sha": "ff7b6dd2516eab8bf1acd4a006da914924ec3f60",
+      "bytes": 46122
+    },
+    {
+      "path": "reports/startup-debt/frames/S166b.jpg",
+      "sha": "67fd9d904ab3b77833ffba44333ea6be087e5094",
+      "bytes": 45465
+    },
+    {
+      "path": "reports/startup-debt/frames/S167a.jpg",
+      "sha": "4c2003dcbbb311013c8c242fef290ca3a45caa9c",
+      "bytes": 51714
+    },
+    {
+      "path": "reports/startup-debt/frames/S167b.jpg",
+      "sha": "a9aa1ddd1faee7bc07f74dc74f6df81b9700eab6",
+      "bytes": 36438
+    },
+    {
+      "path": "reports/startup-debt/frames/S168a.jpg",
+      "sha": "f30f984797f7ac18973a8de02db853c98fb70b1a",
+      "bytes": 55131
+    },
+    {
+      "path": "reports/startup-debt/frames/S168b.jpg",
+      "sha": "79209c9a74fab5f1c082a966c921ea7ce3c65d10",
+      "bytes": 53664
+    },
+    {
+      "path": "reports/startup-debt/frames/S169a.jpg",
+      "sha": "6a0fdf540ba5faff172c0f7cc3bfe1d88b5592ba",
+      "bytes": 53324
+    },
+    {
+      "path": "reports/startup-debt/frames/S169b.jpg",
+      "sha": "8ee0d7ca7f74399478be01c8be2032b1af9c8c38",
+      "bytes": 49446
+    },
+    {
+      "path": "reports/startup-debt/frames/S170a.jpg",
+      "sha": "4ddce6a70fd037ee7293e7e903e473eaebaa0f77",
+      "bytes": 22161
+    },
+    {
+      "path": "reports/startup-debt/frames/S170b.jpg",
+      "sha": "4e305d011523092edfb77570de2d32bdb6f01527",
+      "bytes": 23412
+    },
+    {
+      "path": "reports/startup-debt/frames/S171a.jpg",
+      "sha": "82f22469225ed21aa676ff13d0d336b74211478a",
+      "bytes": 39021
+    },
+    {
+      "path": "reports/startup-debt/frames/S171b.jpg",
+      "sha": "412f619053f93ef882ac50322d6fe1331b886b54",
+      "bytes": 52807
+    },
+    {
+      "path": "reports/startup-debt/frames/S172a.jpg",
+      "sha": "258071266c9a639102b7b4c31130454ce95c4444",
+      "bytes": 58471
+    },
+    {
+      "path": "reports/startup-debt/frames/S172b.jpg",
+      "sha": "d7aea30fb657abb6db9d5ce9320134fd76a61144",
+      "bytes": 58565
+    },
+    {
+      "path": "reports/startup-debt/frames/S173a.jpg",
+      "sha": "9ee2272cd95132465abf6b858068c512c1c21373",
+      "bytes": 57641
+    },
+    {
+      "path": "reports/startup-debt/frames/S173b.jpg",
+      "sha": "276c0e19fb60b428bee9f0bc5c24b44023b58303",
+      "bytes": 61059
+    },
+    {
+      "path": "reports/startup-debt/frames/S174a.jpg",
+      "sha": "1a47bd9a80132451dfa60c4ecb8e730655a39f3c",
+      "bytes": 56360
+    },
+    {
+      "path": "reports/startup-debt/frames/S174b.jpg",
+      "sha": "41cdfdfd3732ee5633b3ffbdd764bdd991283ed3",
+      "bytes": 47986
+    },
+    {
+      "path": "reports/startup-debt/frames/S175a.jpg",
+      "sha": "95422645543321bb425aa2e1e2e20b9922fadbed",
+      "bytes": 36539
+    },
+    {
+      "path": "reports/startup-debt/frames/S175b.jpg",
+      "sha": "fa90cbf3cc4c5a23f8baed737298c81249b5a021",
+      "bytes": 45935
+    },
+    {
+      "path": "reports/startup-debt/frames/S176a.jpg",
+      "sha": "1a291101c37192d7ccac0f87025e9f7350f60e4a",
+      "bytes": 35610
+    },
+    {
+      "path": "reports/startup-debt/frames/S176b.jpg",
+      "sha": "1ddfa239f6c37eec8e5ad40d4c37f5c9a80cd5d1",
+      "bytes": 48385
+    },
+    {
+      "path": "reports/startup-debt/frames/S177a.jpg",
+      "sha": "2ad660827634a744937e2eb965cd9f8fb35c241f",
+      "bytes": 28494
+    },
+    {
+      "path": "reports/startup-debt/frames/S177b.jpg",
+      "sha": "667eeb2896955c49c327a0047dd170b9058e6f14",
+      "bytes": 28055
+    },
+    {
+      "path": "reports/startup-debt/frames/S178a.jpg",
+      "sha": "2efd644af535277f75497bf765f02d0e1bc3b834",
+      "bytes": 58584
+    },
+    {
+      "path": "reports/startup-debt/frames/S178b.jpg",
+      "sha": "b5ffaa0747bb82ec62ff637648dd97248bcbe4be",
+      "bytes": 45580
+    },
+    {
+      "path": "reports/startup-debt/frames/S179a.jpg",
+      "sha": "fdc627f9838c45245e6a612390f8057dbeb2c003",
+      "bytes": 34757
+    },
+    {
+      "path": "reports/startup-debt/frames/S179b.jpg",
+      "sha": "151d85aa4b31918d4e6086af1faac987cbaa3c18",
+      "bytes": 40263
+    },
+    {
+      "path": "reports/startup-debt/frames/S180a.jpg",
+      "sha": "bd47de37cf2eb4cf097143a4317dd47ad721d6b2",
+      "bytes": 48346
+    },
+    {
+      "path": "reports/startup-debt/frames/S180b.jpg",
+      "sha": "a6041891bc5be65d0e1c82885727c13d8d072f3c",
+      "bytes": 55156
+    },
+    {
+      "path": "reports/startup-debt/frames/S181a.jpg",
+      "sha": "54a6d1c91320c8a6160d4f46647549333a3dd63b",
+      "bytes": 45571
+    },
+    {
+      "path": "reports/startup-debt/frames/S181b.jpg",
+      "sha": "90f858960c32a38a7e2924bd0cdce9c17b12065c",
+      "bytes": 35086
+    },
+    {
+      "path": "reports/startup-debt/frames/S182a.jpg",
+      "sha": "ed4f441d526e76c6124cc4812af3de640ba76f7f",
+      "bytes": 19973
+    },
+    {
+      "path": "reports/startup-debt/frames/S182b.jpg",
+      "sha": "36220b1afe19c9825d589f65a1f23a7b76afeb4d",
+      "bytes": 24157
+    },
+    {
+      "path": "reports/startup-debt/frames/S183a.jpg",
+      "sha": "2aa4f8732bbd9384da45e5f227d3ad755e6d0f92",
+      "bytes": 52172
+    },
+    {
+      "path": "reports/startup-debt/frames/S183b.jpg",
+      "sha": "d3e7b66c3a16de7a9aaf1bb2ac35dba309a1a19c",
+      "bytes": 52428
+    },
+    {
+      "path": "reports/startup-debt/frames/S184a.jpg",
+      "sha": "00b6539181fc4e40ec5fc8934965e6f8f97ec773",
+      "bytes": 56848
+    },
+    {
+      "path": "reports/startup-debt/frames/S184b.jpg",
+      "sha": "e79871e7e1f61f93800b8555a35140152053a7d7",
+      "bytes": 39467
+    },
+    {
+      "path": "reports/startup-debt/frames/S185a.jpg",
+      "sha": "188a0cd9b5a4d93b50db58385fcd561643ad8d9d",
+      "bytes": 36285
+    },
+    {
+      "path": "reports/startup-debt/frames/S185b.jpg",
+      "sha": "b40eb58b0ee862edb889f018601bb409967e0690",
+      "bytes": 42054
+    },
+    {
+      "path": "reports/startup-debt/frames/S186a.jpg",
+      "sha": "d4cd1d33d91f28e409d5016426a0f9ff9ffc989e",
+      "bytes": 34717
+    },
+    {
+      "path": "reports/startup-debt/frames/S186b.jpg",
+      "sha": "e8d0e4c88e14e94a6ec5d8ec1aa81dc8f3ea1c99",
+      "bytes": 37998
+    },
+    {
+      "path": "reports/startup-debt/frames/S187a.jpg",
+      "sha": "d70453e9473fa20c66cb30ae50d2250eb22056be",
+      "bytes": 37104
+    },
+    {
+      "path": "reports/startup-debt/frames/S187b.jpg",
+      "sha": "b592bb49ba847cc1d5ea4ee6c720ff8a8ec228e4",
+      "bytes": 27483
+    },
+    {
+      "path": "reports/startup-debt/frames/S188a.jpg",
+      "sha": "f4d48dc1335aad55a639a3265d4e97458c6c5b36",
+      "bytes": 41376
+    },
+    {
+      "path": "reports/startup-debt/frames/S188b.jpg",
+      "sha": "3b4571a0eb50bdfe10fb5837013681cfcdd1d104",
+      "bytes": 38086
+    },
+    {
+      "path": "reports/startup-debt/frames/S189a.jpg",
+      "sha": "9db4ee7382350d481df41e0bd92ec1b7c2fb8a30",
+      "bytes": 57188
+    },
+    {
+      "path": "reports/startup-debt/frames/S189b.jpg",
+      "sha": "f551995091ae56f623c79bf9b8f4b960ce98c4c1",
+      "bytes": 59807
+    },
+    {
+      "path": "reports/startup-debt/frames/S190a.jpg",
+      "sha": "648208944067f7fb03d5429cd2118006272ba8a6",
+      "bytes": 54114
+    },
+    {
+      "path": "reports/startup-debt/frames/S190b.jpg",
+      "sha": "d24dacbb9d627b3f8a328efb9d5a8e3dbbbf0872",
+      "bytes": 55723
+    },
+    {
+      "path": "reports/startup-debt/frames/S191a.jpg",
+      "sha": "7de13f218266b1004621ff80909244cb2bd62b33",
+      "bytes": 69200
+    },
+    {
+      "path": "reports/startup-debt/frames/S191b.jpg",
+      "sha": "74230a95ad2736c84e8ef3de57a71f0fb3519e2b",
+      "bytes": 68175
+    },
+    {
+      "path": "reports/startup-debt/frames/S192a.jpg",
+      "sha": "01e86e9a262581679ad650d3f22ce3b5b2731cc0",
+      "bytes": 56870
+    },
+    {
+      "path": "reports/startup-debt/frames/S192b.jpg",
+      "sha": "6e448038a41492ce5b0a389dbfbede977a640d0b",
+      "bytes": 56215
+    },
+    {
+      "path": "reports/startup-debt/frames/S193a.jpg",
+      "sha": "b12ae99b30c88f15417fb66c476a01d4c269be99",
+      "bytes": 49990
+    },
+    {
+      "path": "reports/startup-debt/frames/S193b.jpg",
+      "sha": "ef0278cd61dd1aa5e11eac00eff60e44563b6aaa",
+      "bytes": 50825
+    },
+    {
+      "path": "reports/startup-debt/frames/S194a.jpg",
+      "sha": "86b8f0b86686d56a7235fe8989206fa1aea910b1",
+      "bytes": 31793
+    },
+    {
+      "path": "reports/startup-debt/frames/S194b.jpg",
+      "sha": "9bee208105c32c0d1de416cce3fe51005871797e",
+      "bytes": 31640
+    },
+    {
+      "path": "reports/startup-debt/frames/S195a.jpg",
+      "sha": "253e858a84704f81114cc3184f33aa6fe73921ef",
+      "bytes": 22535
+    },
+    {
+      "path": "reports/startup-debt/frames/S195b.jpg",
+      "sha": "3a1e9a9aab99ed5bbee998a1f22f788d78ebd0ab",
+      "bytes": 24423
+    },
+    {
+      "path": "reports/startup-debt/frames/S58b.jpg",
+      "sha": "b09fb064852ebca9178426375a0497bf08ef5894",
+      "bytes": 85965
+    },
+    {
+      "path": "reports/startup-debt/frames/S59a.jpg",
+      "sha": "bc3bf4bc27404b2fb954ad4a6815ce916a514249",
+      "bytes": 44581
+    },
+    {
+      "path": "reports/startup-debt/frames/S59b.jpg",
+      "sha": "46100a43c4b481fb45e3593e41fa456f768121f9",
+      "bytes": 43212
+    },
+    {
+      "path": "reports/startup-debt/frames/S60a.jpg",
+      "sha": "d1d9db885929b8e26fd407747b99b52bcbcb75f4",
+      "bytes": 30856
+    },
+    {
+      "path": "reports/startup-debt/frames/S60b.jpg",
+      "sha": "0052c0dcf5ca5ee964300fc441c44b8d2c1691f8",
+      "bytes": 30890
+    },
+    {
+      "path": "reports/startup-debt/frames/S61a.jpg",
+      "sha": "12f8966333c3449a4752441db121e0f1ad8911f3",
+      "bytes": 75328
+    },
+    {
+      "path": "reports/startup-debt/frames/S61b.jpg",
+      "sha": "5be289ab24d32c5dd879b64f1b3080b1ec09b17b",
+      "bytes": 65081
+    },
+    {
+      "path": "reports/startup-debt/frames/S62a.jpg",
+      "sha": "be67f87910a291236096d12640ca32496536d5a4",
+      "bytes": 44199
+    },
+    {
+      "path": "reports/startup-debt/frames/S62b.jpg",
+      "sha": "49cb682da0118e6ff3edf5a39650c7bfc2be854f",
+      "bytes": 45567
+    },
+    {
+      "path": "reports/startup-debt/frames/S63a.jpg",
+      "sha": "052de578f50f66ea358c240981f7fc0275f210b8",
+      "bytes": 39957
+    },
+    {
+      "path": "reports/startup-debt/frames/S63b.jpg",
+      "sha": "24bec5d6873852c17803e68898db34c7e5e8d441",
+      "bytes": 42606
+    },
+    {
+      "path": "reports/startup-debt/frames/S64a.jpg",
+      "sha": "daf1558f06635e0d7ef8b7131f3c139d7084b309",
+      "bytes": 57170
+    },
+    {
+      "path": "reports/startup-debt/frames/S64b.jpg",
+      "sha": "cf115b0741de87bb3936847acc19dea4b6d780d1",
+      "bytes": 45059
+    },
+    {
+      "path": "reports/startup-debt/frames/S65a.jpg",
+      "sha": "d6640b334a8a4294d12aafe8fa92bfb601b5981c",
+      "bytes": 37582
+    },
+    {
+      "path": "reports/startup-debt/frames/S65b.jpg",
+      "sha": "28a91d14d2abdb6834166d86487f339524139323",
+      "bytes": 37572
+    },
+    {
+      "path": "reports/startup-debt/frames/S66a.jpg",
+      "sha": "53f374513cd5eb5a9066a520827b251910ee5147",
+      "bytes": 40908
+    },
+    {
+      "path": "reports/startup-debt/frames/S66b.jpg",
+      "sha": "17cfd9e02882f9edb05ef41a8da218d6c7e44d60",
+      "bytes": 46690
+    },
+    {
+      "path": "reports/startup-debt/frames/S67a.jpg",
+      "sha": "8a7e9c351f47b2882d99f5ae9ebe6716c7c84018",
+      "bytes": 70793
+    },
+    {
+      "path": "reports/startup-debt/frames/S67b.jpg",
+      "sha": "c603b52b714d55fd1347e5ebd7fbadd586c6a827",
+      "bytes": 68929
+    },
+    {
+      "path": "reports/startup-debt/frames/S68a.jpg",
+      "sha": "0009494c6764d578eadfffdcab10ad1222400d50",
+      "bytes": 21186
+    },
+    {
+      "path": "reports/startup-debt/frames/S68b.jpg",
+      "sha": "abefb8d6024d4a81b6d73da4dd1fcbceddbc3411",
+      "bytes": 29119
+    },
+    {
+      "path": "reports/startup-debt/frames/S69a.jpg",
+      "sha": "4646cdf904a9e9e2453e683249997b02cbe46461",
+      "bytes": 42372
+    },
+    {
+      "path": "reports/startup-debt/frames/S69b.jpg",
+      "sha": "6ce8f8fc33224adc7dd1c028e717bba99a06c69a",
+      "bytes": 32965
+    },
+    {
+      "path": "reports/startup-debt/frames/S70a.jpg",
+      "sha": "94efadd13c7d27bcd1e7cee41359e95e82143dd8",
+      "bytes": 43470
+    },
+    {
+      "path": "reports/startup-debt/frames/S70b.jpg",
+      "sha": "753a3eb4f94a5521c1586c5c385673b2df10d7b6",
+      "bytes": 43987
+    },
+    {
+      "path": "reports/startup-debt/frames/S71a.jpg",
+      "sha": "9bac7ba0ee3f6d7f7377d3cfa951f121a31ee1dd",
+      "bytes": 30168
+    },
+    {
+      "path": "reports/startup-debt/frames/S71b.jpg",
+      "sha": "38a0f00e1e4047dc4e90491b3419899cd9c69197",
+      "bytes": 30658
+    },
+    {
+      "path": "reports/startup-debt/frames/S72a.jpg",
+      "sha": "268e9e786df322b7a15f98886282330713d503d9",
+      "bytes": 46940
+    },
+    {
+      "path": "reports/startup-debt/frames/S72b.jpg",
+      "sha": "11188e7743d452882b87983428cd539a0c67a9fb",
+      "bytes": 45676
+    },
+    {
+      "path": "reports/startup-debt/frames/S73a.jpg",
+      "sha": "848d4ed1a965e16da8f40c3c397d4b0a86dd98b3",
+      "bytes": 31487
+    },
+    {
+      "path": "reports/startup-debt/frames/S73b.jpg",
+      "sha": "ef4fbd531d661daa69c12dba13d66ed50c162484",
+      "bytes": 34367
+    },
+    {
+      "path": "reports/startup-debt/frames/S74a.jpg",
+      "sha": "62b9090453c657ca5929cfb3393b454f477ee2b8",
+      "bytes": 67283
+    },
+    {
+      "path": "reports/startup-debt/frames/S74b.jpg",
+      "sha": "e7ffa9c4d014dbd795e24d6b37a7bb82b5fca303",
+      "bytes": 65348
+    },
+    {
+      "path": "reports/startup-debt/frames/S75a.jpg",
+      "sha": "1c7a160eead8fd1e1664ebe9a592c76c291ad8ab",
+      "bytes": 37890
+    },
+    {
+      "path": "reports/startup-debt/frames/S75b.jpg",
+      "sha": "ea98f3676217aad505f9af6a0096cdec358ba43b",
+      "bytes": 39243
+    },
+    {
+      "path": "reports/startup-debt/frames/S76a.jpg",
+      "sha": "3e65bbe9b8cf9f1b9f349f0383b7fa003ea0ef09",
+      "bytes": 32317
+    },
+    {
+      "path": "reports/startup-debt/frames/S76b.jpg",
+      "sha": "530b0149f47f30896888e0bbcb2af9e53dd40fe7",
+      "bytes": 60244
+    },
+    {
+      "path": "reports/startup-debt/frames/S77a.jpg",
+      "sha": "a41f7919090e85d9e5ec604156a1ca111bdd5bc8",
+      "bytes": 34014
+    },
+    {
+      "path": "reports/startup-debt/frames/S77b.jpg",
+      "sha": "f4a6a56602b502a16c717cbf4fdb82d17c2eeafe",
+      "bytes": 34022
+    },
+    {
+      "path": "reports/startup-debt/frames/S78a.jpg",
+      "sha": "f83006c389581588a68cf3818eefc3bbc895c1a6",
+      "bytes": 28689
+    },
+    {
+      "path": "reports/startup-debt/frames/S78b.jpg",
+      "sha": "0220484623429f20d5cb7dfbe8e90be90ae76664",
+      "bytes": 28728
+    },
+    {
+      "path": "reports/startup-debt/frames/S79a.jpg",
+      "sha": "9517721a58389f830f539c53b295234ebc36bfb9",
+      "bytes": 35858
+    },
+    {
+      "path": "reports/startup-debt/frames/S79b.jpg",
+      "sha": "a80a4ac2f5239c114f16445b835ad1f750bdd028",
+      "bytes": 39510
+    },
+    {
+      "path": "reports/startup-debt/frames/S80a.jpg",
+      "sha": "4f116a3033b4d694266e344491627077af4640c6",
+      "bytes": 23233
+    },
+    {
+      "path": "reports/startup-debt/frames/S80b.jpg",
+      "sha": "c5ea9a2922c931d6ace62f28d53164b8a43c9f06",
+      "bytes": 25552
+    },
+    {
+      "path": "reports/startup-debt/frames/S81a.jpg",
+      "sha": "5cd210cf47aac9cef0f8075b30b1dbd950a69dae",
+      "bytes": 31374
+    },
+    {
+      "path": "reports/startup-debt/frames/S81b.jpg",
+      "sha": "1860d9c9ca9ed7b72947f47351136c6d429148cb",
+      "bytes": 33681
+    },
+    {
+      "path": "reports/startup-debt/frames/S82a.jpg",
+      "sha": "de23f190e661086bed0d158dc4aaaed7af282684",
+      "bytes": 37436
+    },
+    {
+      "path": "reports/startup-debt/frames/S82b.jpg",
+      "sha": "8b8ca122a78b27ec1e00a1cc3855187ca9ab901e",
+      "bytes": 44178
+    },
+    {
+      "path": "reports/startup-debt/frames/S83a.jpg",
+      "sha": "13a15a79a09e4c5078c61a370e166ef6695a3334",
+      "bytes": 21418
+    },
+    {
+      "path": "reports/startup-debt/frames/S83b.jpg",
+      "sha": "8265a364a180b8b9cd838764b6a16eeb84557c55",
+      "bytes": 30181
+    },
+    {
+      "path": "reports/startup-debt/frames/S84a.jpg",
+      "sha": "0f12d8f56aa3c3ba84527fca4dc89d73538688d3",
+      "bytes": 32752
+    },
+    {
+      "path": "reports/startup-debt/frames/S84b.jpg",
+      "sha": "4d9f72de11e3f74e7bbb97e0ef8ecbfc865e439e",
+      "bytes": 32886
+    },
+    {
+      "path": "reports/startup-debt/frames/S85a.jpg",
+      "sha": "c267f8e53e0141f513becdd7ec5cc4b1d35ebd57",
+      "bytes": 41908
+    },
+    {
+      "path": "reports/startup-debt/frames/S85b.jpg",
+      "sha": "48a42d6077d6a432448b9ba146738137ccf35c21",
+      "bytes": 45264
+    },
+    {
+      "path": "reports/startup-debt/frames/S86a.jpg",
+      "sha": "15b2c26858e557dd821e5d95bcf57e56dc414bff",
+      "bytes": 21735
+    },
+    {
+      "path": "reports/startup-debt/frames/S86b.jpg",
+      "sha": "ff001fd88b2a2199046b6073dafafac2276ff811",
+      "bytes": 31306
+    },
+    {
+      "path": "reports/startup-debt/frames/S87a.jpg",
+      "sha": "6911d3a3083e3579c4e28ea97735661fb9e9a1d7",
+      "bytes": 36587
+    },
+    {
+      "path": "reports/startup-debt/frames/S87b.jpg",
+      "sha": "8caa855291096db25528a9d5c7011b1739efdefe",
+      "bytes": 31731
+    },
+    {
+      "path": "reports/startup-debt/frames/S88a.jpg",
+      "sha": "b30bc2de8a5648450b22623c09d54a28f38d9dc5",
+      "bytes": 33884
+    },
+    {
+      "path": "reports/startup-debt/frames/S88b.jpg",
+      "sha": "934a533febf28fbc23d07fb4114d2f4f36ca6ea7",
+      "bytes": 38086
+    },
+    {
+      "path": "reports/startup-debt/frames/S89a.jpg",
+      "sha": "6c8251a5ebfc6b59c540d1002339f2708964bd1c",
+      "bytes": 27730
+    },
+    {
+      "path": "reports/startup-debt/frames/S89b.jpg",
+      "sha": "39cfecc8be2ab2584249e10256e7e6b361ad2a3a",
+      "bytes": 37388
+    },
+    {
+      "path": "reports/startup-debt/frames/S90a.jpg",
+      "sha": "19387d13c283f27ffb8149b24659ab87e59fba83",
+      "bytes": 18957
+    },
+    {
+      "path": "reports/startup-debt/frames/S90b.jpg",
+      "sha": "c9dc33c158991f54a06f2a7704d6d258beb59060",
+      "bytes": 20180
+    },
+    {
+      "path": "reports/startup-debt/frames/S91a.jpg",
+      "sha": "a98f9db0a95732ca482f8e99cff3b80719e7490e",
+      "bytes": 20355
+    },
+    {
+      "path": "reports/startup-debt/frames/S91b.jpg",
+      "sha": "9c52c6fbfc71fe34762185c7fcdcb5c86b7fce2b",
+      "bytes": 64739
+    },
+    {
+      "path": "reports/startup-debt/frames/S92a.jpg",
+      "sha": "4c70abc8edae4f99a0e0e33d8e4ad449999d48c8",
+      "bytes": 30168
+    },
+    {
+      "path": "reports/startup-debt/frames/S92b.jpg",
+      "sha": "cbe62bcad3e225c75e8f47a985d81579da8063ac",
+      "bytes": 32123
+    },
+    {
+      "path": "reports/startup-debt/frames/S93a.jpg",
+      "sha": "08138229541fc7fb8076a9c2473cd444c60460d3",
+      "bytes": 35602
+    },
+    {
+      "path": "reports/startup-debt/frames/S93b.jpg",
+      "sha": "e4c5836cf45e4ac4b835a58f2478046e2d9670fa",
+      "bytes": 34994
+    },
+    {
+      "path": "reports/startup-debt/frames/S94a.jpg",
+      "sha": "c6fe90f22b3ddb1cecce52dfbf2a00d1c845560a",
+      "bytes": 53076
+    },
+    {
+      "path": "reports/startup-debt/frames/S94b.jpg",
+      "sha": "59e8903401216ae8474ab3f59389c60d748cd4a6",
+      "bytes": 59229
+    },
+    {
+      "path": "reports/startup-debt/frames/S95a.jpg",
+      "sha": "8e2da907a3307103893b7d555eb72018c5bd31e0",
+      "bytes": 37408
+    },
+    {
+      "path": "reports/startup-debt/frames/S95b.jpg",
+      "sha": "092c973a12119509810ce2dba74bb768af234628",
+      "bytes": 36698
+    },
+    {
+      "path": "reports/startup-debt/frames/S96a.jpg",
+      "sha": "42f93b9ad00a98a843bebbc4b6c2925de7743ca2",
+      "bytes": 33521
+    },
+    {
+      "path": "reports/startup-debt/frames/S96b.jpg",
+      "sha": "9ae86a37115003ed14a4386ee6d3ab94ccc9d70c",
+      "bytes": 37501
+    },
+    {
+      "path": "reports/startup-debt/frames/S97a.jpg",
+      "sha": "1001c486db2abace35043f2fc1a226cee02b2093",
+      "bytes": 59764
+    },
+    {
+      "path": "reports/startup-debt/frames/S97b.jpg",
+      "sha": "dbe113359395c64a51dfe49e241fb42c8570f101",
+      "bytes": 25611
+    },
+    {
+      "path": "reports/startup-debt/frames/S98a.jpg",
+      "sha": "c042cf8b74b22817b08cd4d90694e12fb3e86523",
+      "bytes": 20364
+    },
+    {
+      "path": "reports/startup-debt/frames/S98b.jpg",
+      "sha": "14cacb920125f3529bc6a227a1fc433d36694272",
+      "bytes": 20392
+    },
+    {
+      "path": "reports/startup-debt/frames/S99a.jpg",
+      "sha": "e0e44ef74f11dcefafdb3fa67ccebaaa22fb607f",
+      "bytes": 23382
+    },
+    {
+      "path": "reports/startup-debt/frames/S99b.jpg",
+      "sha": "9cdedf7a29a54caa46095bb9a6b0c8ff9b5754e1",
+      "bytes": 40585
+    },
+    {
+      "path": "reports/startup-debt/portraits/A.jpg",
+      "sha": "3466ffff8816c09c690bcace52b816ba3fff3e3c",
+      "bytes": 24031
+    },
+    {
+      "path": "reports/startup-debt/portraits/B-clear.jpg",
+      "sha": "d71872f7052ebe576ae0996b98b6a66417f91d2c",
+      "bytes": 31225
+    },
+    {
+      "path": "reports/startup-debt/portraits/C.jpg",
+      "sha": "f41b671cabbb7f4cfcc46b0ae9091303b1f22c67",
+      "bytes": 27914
+    },
+    {
+      "path": "reports/startup-debt/portraits/D.jpg",
+      "sha": "2a734d1da912bb1e96f9e7a48f03091849f6d0b5",
+      "bytes": 21296
+    },
+    {
+      "path": "reports/startup-debt/portraits/E.jpg",
+      "sha": "d4baacc8c7623a5e422c3d863b36bc551f34406f",
+      "bytes": 42113
+    },
+    {
+      "path": "reports/startup-debt/portraits/G.jpg",
+      "sha": "e69a59d53608fee22eadfb5cf336f92d9e104ac4",
+      "bytes": 47008
+    },
+    {
+      "path": "reports/startup-debt/preview-web.mp4",
+      "sha": "9b5962a92f97df10c0603dca6bdff8d16681114d",
+      "bytes": 31552605
+    },
+    {
+      "path": "reports/startup-debt/reverse-prompts.json",
+      "sha": "1fb1b53bcb54c1bab873c3e48bce40a942d2b0fd",
+      "bytes": 116335
+    },
+    {
+      "path": "reports/startup-debt/reverse-prompts.md",
+      "sha": "fccfd90cec2fde08b1ee94721d0a12c7d549ecb2",
+      "bytes": 115032
+    },
+    {
+      "path": "reports/startup-debt/shots-report.html",
+      "sha": "4f902e2e73d8407392976b86fb1663d5082b6787",
+      "bytes": 832468
+    },
+    {
+      "path": "reports/startup-debt/shots.json",
+      "sha": "4e71b316d1563cc1a79bc4fb1dfb92ec600f6899",
+      "bytes": 573672
+    },
+    {
+      "path": "reports/startup-debt/shots.md",
+      "sha": "d3a51ec40a60f476f983d60141fcf874ec65931e",
+      "bytes": 198218
+    },
+    {
+      "path": "reports/startup-debt/source.json",
+      "sha": "78996a8ce33dc74490642dadbb32231fac438cd7",
+      "bytes": 490
+    },
+    {
+      "path": "reports/startup-debt/timed-camera-prompts.json",
+      "sha": "3a3ade85d649ed3c2db24c4118251ab9bb6f5ea5",
+      "bytes": 232807
+    },
+    {
+      "path": "reports/startup-debt/timed-camera-prompts.md",
+      "sha": "a51bd1f0d0b4904faa3ae22ee37f39d165f6a2b5",
+      "bytes": 105119
+    },
+    {
+      "path": "reports/startup-debt/track.json",
+      "sha": "36b752335f824de87e88de436a1d88eceda9db98",
+      "bytes": 115611
+    },
+    {
+      "path": "reports/startup-debt/validation.json",
+      "sha": "b330230b7853815ca5b10d148e5b3104a6ac237a",
+      "bytes": 1160
+    },
+    {
+      "path": "reports/startup-debt/validation.txt",
+      "sha": "88acd55facf16f206e623f0e8c1b572305ea235d",
+      "bytes": 1246
+    },
+    {
+      "path": "reports/startup-debt/visual-reference-cases.json",
+      "sha": "15aae6121a3ac0b156d2fa0ee3a07ba92492b4e9",
+      "bytes": 22609
+    },
+    {
+      "path": "reports/startup-debt/visual-reference-cases.md",
+      "sha": "a6c08477d5926f6a6e8cb72645660b91612e90e7",
+      "bytes": 16750
+    },
+    {
+      "path": "reports/startup-debt/visual-reference-report.html",
+      "sha": "d3387a8ab7a62c12e501b8f00c65606a92924dd0",
+      "bytes": 1852719
+    },
+    {
+      "path": "scripts/build-dimension-summary.mjs",
+      "sha": "6cf1373e13552cf65eed6796d00cb56dfc886653",
+      "bytes": 29236
+    },
+    {
+      "path": "tests/reading-index.test.mjs",
+      "sha": "8a6b27b1ebe89bdf903d38e41898a0f54445cfe8",
+      "bytes": 7011
+    },
+    {
+      "path": "tests/reference-search.test.mjs",
+      "sha": "25b31fd4b680fe10ba232798cae61885e4234fba",
+      "bytes": 3506
+    },
+    {
+      "path": "tests/startup-debt.test.mjs",
+      "sha": "4f654e2db443fed1e9673a61319dd6d4f5687e83",
+      "bytes": 2303
+    }
+  ],
+  "bytes": 48458138,
+  "sha256": "c8e9f738dbb6c6ba61ee996194ae3a8417487f93271866137f24ab71a7f65a1c",
+  "parts": [
+    {
+      "name": "large-000.part",
+      "bytes": 4194304,
+      "sha": "72fb5edab8d1593b626009827252175558065d12",
+      "sha256": "18795dbc5820f954612c99278f5ad838532359f57c4c873043dbd606a76bc15b"
+    },
+    {
+      "name": "large-001.part",
+      "bytes": 4194304,
+      "sha": "0cfa9ce9f0a01085529455746516e83d3686290a",
+      "sha256": "108a6a568b30773618eabc06ec421a618f381d2753c8032309a4c92a628ffa4d"
+    },
+    {
+      "name": "large-002.part",
+      "bytes": 4194304,
+      "sha": "029580509f0ea093e60e843c997c1e3e53044f9b",
+      "sha256": "9524074e71aa44d9c416d3d8b111eeb2997d99430ab69b6b4bc66e3431dc0254"
+    },
+    {
+      "name": "large-003.part",
+      "bytes": 4194304,
+      "sha": "6dbcbeb9a046e320b0d6fbbac74b706dbc068d2c",
+      "sha256": "b75ae0b77a99cc3b8f7c3dfac95d9a77c50bfa39cb7148ad3e08c0baf1bf1780"
+    },
+    {
+      "name": "large-004.part",
+      "bytes": 4194304,
+      "sha": "061f07b6d23002b2ce9d30d490eac57673b03a6a",
+      "sha256": "395cc06df9933bcaa1565ea863b4e7861361dbe58e67a5a8a2a044366f026711"
+    },
+    {
+      "name": "large-005.part",
+      "bytes": 4194304,
+      "sha": "69a8ce6a01d84191f456301f5eab2b24efad75db",
+      "sha256": "d3b1e46b588f70920a2b6ce37549436230b941aff00529fa6f152d75467865d4"
+    },
+    {
+      "name": "large-006.part",
+      "bytes": 4194304,
+      "sha": "611420cb4a14a9fcfdf73e7ab93cc0d33efde5ab",
+      "sha256": "f68debe40bd9007a553bea273f08f02c2fcaa91f93f55291358354973b5500f7"
+    },
+    {
+      "name": "large-007.part",
+      "bytes": 4194304,
+      "sha": "8f1093c0344403ac10f8a9894e0fad7074e736fc",
+      "sha256": "0b0e3f2ea39264b38ae7dcc783251d85807f588c928903e162d980ed1f81dbd2"
+    },
+    {
+      "name": "large-008.part",
+      "bytes": 4194304,
+      "sha": "7d50ac166ff604075d0935b71709bfe4789a55cc",
+      "sha256": "23cc686664a57c7665f40dfdf5b6e40f19b001348edd5df69baada639b87a8d4"
+    },
+    {
+      "name": "large-009.part",
+      "bytes": 4194304,
+      "sha": "b3bdefa2e287a9ebb001c5f6f09fb1c7e8241f3e",
+      "sha256": "96f9dc6c0012240f0bf72bfdae1f58b5835d6d0593fa6131b6b1aa5f63416f2d"
+    },
+    {
+      "name": "large-010.part",
+      "bytes": 4194304,
+      "sha": "5bc19354286dc864a55761aa5b6e3d325f764389",
+      "sha256": "3c47338fefa49cbec408c07655fc85ae746ac26738617862aea8db39736ba944"
+    },
+    {
+      "name": "large-011.part",
+      "bytes": 2320794,
+      "sha": "f24bc398bddf8fc809de62155e516057ff0a5f2a",
+      "sha256": "d5c6938e695744f4b3f7d14c16c73e46d2c9eb8a862cd2f9485324b719939e20"
+    }
+  ],
+  "scope": "User requested adding this analyzed film to the existing public film library. Include complete lightweight preview, source frames, analysis, prompts and search/dimension/reading integration. No production workflow changes.",
+  "approval": "User explicitly allowed public release of this full lightweight preview, frames, analysis and prompts to manman130696-dot/film-library."
+}

@@ -1,0 +1,93 @@
+name: Verify startup film library import
+on:
+  push:
+    branches: [codex/startup-debt-publication]
+    paths: ['.publication/startup-debt/**']
+permissions:
+  contents: write
+concurrency:
+  group: startup-debt-publication
+  cancel-in-progress: true
+jobs:
+  verify:
+    if: startsWith(github.event.head_commit.message, 'Stage startup film import')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Restore checked files into an isolated checkout
+        run: |
+          git worktree add --detach /tmp/startup-debt-check aef2d54330be271d26f6ff5e045578787b738cde
+          python3 - <<'PYCODE'
+          import json,hashlib,tarfile,io
+          from pathlib import Path
+          p=Path('.publication/startup-debt');m=json.load(open(p/'manifest.json'))
+          assert m['sha256']=='c8e9f738dbb6c6ba61ee996194ae3a8417487f93271866137f24ab71a7f65a1c'
+          assert m['bytes']==48458138
+          assert m['baseCommit']=='aef2d54330be271d26f6ff5e045578787b738cde'
+          chunks=[]
+          for part in m['parts']:
+              b=(p/part['name']).read_bytes();assert len(b)==part['bytes'];assert hashlib.sha256(b).hexdigest()==part['sha256'];chunks.append(b)
+          b=b''.join(chunks);assert len(b)==m['bytes'];assert hashlib.sha256(b).hexdigest()==m['sha256']
+          names=[f['path'] for f in m['files']];assert len(set(names))==len(names)
+          assert all(not x.startswith('/') and '..' not in Path(x).parts and not x.startswith('.github/workflows/') for x in names)
+          with tarfile.open(fileobj=io.BytesIO(b),mode='r:gz') as tar:
+              assert sorted(tar.getnames())==sorted(names);tar.extractall('/tmp/startup-debt-check',filter='data')
+          for f in m['files']:
+              data=(Path('/tmp/startup-debt-check')/f['path']).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==f['sha'],f['path']
+          Path('/tmp/startup-paths.json').write_text(json.dumps(names))
+          PYCODE
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check data and search integration
+        working-directory: /tmp/startup-debt-check
+        run: |
+          node --test tests/reading-index.test.mjs tests/legacy-clips.test.mjs tests/reference-search.test.mjs tests/startup-debt.test.mjs
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node .github/scripts/check_dimension_summary.mjs
+      - name: Install browser test dependencies
+        working-directory: /tmp/startup-debt-check
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+      - name: Check playback, report interactions and site navigation
+        working-directory: /tmp/startup-debt-check
+        run: |
+          node .github/scripts/check_startup_debt.cjs
+          node .github/scripts/check_categories.cjs
+          node .github/scripts/check_dimensions.cjs
+      - name: Record successful technical checks and prepare a clean source commit
+        working-directory: /tmp/startup-debt-check
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import json,subprocess
+          qa=json.load(open('/tmp/startup-debt-browser.json'))
+          Path('reports/startup-debt/frontend-qa.json').write_text(json.dumps(qa,ensure_ascii=False,indent=2)+'\n')
+          p=Path('reports/startup-debt/visual-reference-report.html');s=p.read_text();s=s.replace('未完成全片连续播放、真实声音听辨和浏览器交互验收。','已通过技术播放、搜索、片段回看和复制检查；人工连续审看、真实声音听辨仍未完成。');p.write_text(s)
+          names=json.load(open('/tmp/startup-paths.json'))+['reports/startup-debt/frontend-qa.json']
+          subprocess.run(['git','add','--',*names],check=True)
+          assert set(subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines())==set(names)
+          assert not subprocess.check_output(['git','diff','--cached','--name-only','--','.github/workflows'],text=True)
+          PYCODE
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Add startup film with 24 visual references, complete preview and search integration'
+          git push origin HEAD:refs/heads/codex/startup-debt-ready
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: startup-debt-browser-check
+          path: |
+            /tmp/startup-debt-browser.json
+            /tmp/startup-debt-focus.png
+            /tmp/startup-debt-report.png
+            /tmp/dimensions-desktop.png
+            /tmp/reference-search-desktop.png
+          if-no-files-found: ignore
