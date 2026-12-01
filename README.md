@@ -54,3 +54,11 @@ City Ride 已经用户确认公开：172 秒完整预览、原片、114 个镜�
 ## 作品档案与视觉标注
 
 作品档案保留播放器与原有拉片、包装案例、提示词及笔记，新增独立「视觉标注」入口、片段导航和标注检索。原片观察与新作建议分开展示；对已有案例补充 `visualAnnotations` 后，重建读取目录即可同步给检索与静态详情使用。视觉检索标签也用于作品与案例搜索。
+
+## 统一搜索与表达目的
+
+十二维首页新增跨作品片段搜索、八类表达目的筛选和可直接播放的结果卡片。同一片段跨维度归类只显示一次，配色按独立时间窗口展示。支持关键词组合和常见近义表达，不承诺理解任意自然语言；无匹配保留空结果。
+
+GPT 先读轻量的 `read/reference-index.json` 定位候选，再读条目指定的单片 JSON 核对原记录；网页与完整用途资料共用 `read/references.json`。无需运行 JavaScript 的全文入口为 `read/references.html`，总目录 `read/index.json` 的 `reference_index` 字段指向这两个入口。每条保留表达目的及判断依据、原有归档做法、适用场景、理解收益、新作素材建议、十二维归属、来源与原片时间，并分开记录播放器文件内时间。用途是基于归档的编辑判断，不代表本轮重新审看；素材条件属于新作建议。
+
+维护 `references/search-purpose-editorial.json` 中逐条用途与素材条件。源资料更新后，依次运行三个生成器：`node scripts/build-reading-index.mjs`、`node scripts/build-dimension-summary.mjs`、`node scripts/build-reference-search.mjs`。各生成器支持 `--check`；`node --test tests/reference-search.test.mjs` 核对组合搜索、近义表达、用途筛选与时间范围。

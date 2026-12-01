@@ -59,7 +59,9 @@ test('all generated internal destinations and original image files exist', async
     const urls = [...String(content).matchAll(/https:\/\/manman130696-dot\.github\.io\/film-library\/([^"\s<>]+)/g)].map(m => m[1].replaceAll('&amp;', '&'));
     for (const url of urls) {
       const relative = decodeURI(url.split(/[?#]/)[0]);
-      if (relative.startsWith('read/')) assert.ok(result.files.has(relative), p + ': ' + relative);
+      if (['read/reference-index.json','read/references.json','read/references.html'].includes(relative)) {
+        assert.ok((await readFile(new URL('../'+relative,import.meta.url))).length>0,p+': '+relative);
+      } else if (relative.startsWith('read/')) assert.ok(result.files.has(relative), p + ': ' + relative);
     }
   }
   for (const film of result.index.films) {

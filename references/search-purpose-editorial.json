@@ -1,0 +1,1334 @@
+{
+  "note": "用途依据沿用各条归档适用场景；素材条件是新作建议。未重新审看全部原片。",
+  "records": {
+    "travel-card": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "地点识别、旅行介绍、章节地点卡；新素材需与图标一一对应。",
+      "materials": "同一地点的真实照片、可识别的地标轮廓，以及准确地点与年份；本条用于静态外观参考。"
+    },
+    "amazonia-palette--1": {
+      "purposes": [
+        "emphasize"
+      ],
+      "basis": "适合概念成立后的停读页、地域片头、成果收束。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "amazonia-palette--2": {
+      "purposes": [
+        "emphasize"
+      ],
+      "basis": "适合突出一个关键词、展示提炼后的图形，作为短促强调页。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "amazonia-palette--3": {
+      "purposes": [
+        "explain",
+        "process"
+      ],
+      "basis": "适合解释路径、形状、可变规则；需要更强阅读时加粗线条。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "amazonia-palette--4": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "适合食品、材料、产地或产品系列的应用展示。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "amazonia-palette--5": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "适合文化主题片头、地方元素拼贴、系列欢迎页。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "amazon-outline": {
+      "purposes": [
+        "explain",
+        "process"
+      ],
+      "basis": "真实形状提炼为原创图形的来源说明。",
+      "materials": "有可识别轮廓的真实来源图和据此重新设计的原创图形；来源与提炼结果要有对应依据。"
+    },
+    "amazon-grid": {
+      "purposes": [
+        "process"
+      ],
+      "basis": "资料积累或样本覆盖范围展示。",
+      "materials": "足够数量的真实资料图、必要标签和统一卡片尺寸；资料数量需有真实依据。"
+    },
+    "amazon-split": {
+      "purposes": [
+        "explain",
+        "compare"
+      ],
+      "basis": "原型与提炼图形的对应解释。",
+      "materials": "成对的真实来源图和提炼图形，保留可对应的轮廓、朝向与比例。"
+    },
+    "amazon-variable": {
+      "purposes": [
+        "explain",
+        "process"
+      ],
+      "basis": "固定规则中的局部变量演示。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "amazonia-broll-05": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "名单中的人物与代表作品对应。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "amazonia-broll-06": {
+      "purposes": [
+        "compare",
+        "introduce"
+      ],
+      "basis": "同一设计系统的多主题海报比较。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "amazon-place": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "地域实景与明确地点识别。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "amazon-products": {
+      "purposes": [
+        "process",
+        "introduce"
+      ],
+      "basis": "同一标志在多种产品材料上的应用。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "amazonia-broll-09": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "多个主视觉主题的总览。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "amazon-outro": {
+      "purposes": [
+        "process",
+        "introduce"
+      ],
+      "basis": "由个体到群体、再到地域环境的收束。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "casetify-palette--1": {
+      "purposes": [
+        "explain",
+        "fun"
+      ],
+      "basis": "用于人物奇想、兴趣介绍的B镜；重点内容变成花朵或贴纸，花色只点亮关键词。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "casetify-palette--2": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "用于产品陈列、物品清单B镜；暖材质托住产品，强调色集中到产品本身。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "casetify-c01": {
+      "purposes": [
+        "explain",
+        "fun"
+      ],
+      "basis": "人物兴趣或想法的具象化开场。",
+      "materials": "可抠出的人物头部，以及能代表本次想法的图像元素；先为头顶留出空间，怪异程度按内容语气决定。",
+      "aliases": [
+        "脑子里的想法",
+        "脑海",
+        "灵感",
+        "想象",
+        "奇怪的想法"
+      ]
+    },
+    "casetify-c02": {
+      "purposes": [
+        "fun",
+        "reveal"
+      ],
+      "basis": "从拼贴画面进入真实工作场景。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "casetify-c03": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "快速介绍人物的多面生活。",
+      "materials": "与表达对应的真实照片或资料图、必要的准确标签，以及足够的画面留白；引用需保留来源。"
+    },
+    "casetify-c04": {
+      "purposes": [
+        "process",
+        "introduce"
+      ],
+      "basis": "日常记录从少量到集合的展示。",
+      "materials": "与表达对应的真实照片或资料图、必要的准确标签，以及足够的画面留白；引用需保留来源。"
+    },
+    "casetify-c05": {
+      "purposes": [
+        "explain",
+        "process"
+      ],
+      "basis": "把照片收纳关系做成视觉示意。",
+      "materials": "与表达对应的真实照片或资料图、必要的准确标签，以及足够的画面留白；引用需保留来源。"
+    },
+    "casetify-c06": {
+      "purposes": [
+        "process",
+        "fun"
+      ],
+      "basis": "操作触发后的愉快视觉反馈。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "casetify-c07": {
+      "purposes": [
+        "process",
+        "reveal"
+      ],
+      "basis": "同一产品正面到定制背面的揭示。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "casetify-c08": {
+      "purposes": [
+        "process",
+        "fun"
+      ],
+      "basis": "定制姓名、组件数量或步骤逐项完成。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "casetify-c09": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "多件产品的尾卡或陈列页。",
+      "materials": "与表达对应的真实照片或资料图、必要的准确标签，以及足够的画面留白；引用需保留来源。"
+    },
+    "casetify-c10": {
+      "purposes": [
+        "process",
+        "introduce"
+      ],
+      "basis": "把定制结果放回真实使用情境。",
+      "materials": "与表达对应的真实照片或资料图、必要的准确标签，以及足够的画面留白；引用需保留来源。"
+    },
+    "cognition-gap-c01": {
+      "purposes": [
+        "compare",
+        "emphasize"
+      ],
+      "basis": "两组立场与一个待否定观点的开场。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "cognition-gap-c02": {
+      "purposes": [
+        "explain"
+      ],
+      "basis": "三个同结构例子的并列说明。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "cognition-gap-c03": {
+      "purposes": [
+        "explain",
+        "emphasize"
+      ],
+      "basis": "实拍上解释两个并列因素。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "cognition-gap-c04": {
+      "purposes": [
+        "explain",
+        "introduce"
+      ],
+      "basis": "概念名称、来源与相关人物介绍。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "cognition-gap-c05": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "多个问题逐项列举后形成总览。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "cognition-gap-c06": {
+      "purposes": [
+        "emphasize"
+      ],
+      "basis": "实拍中的单个核心关键词。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "cognition-gap-c07": {
+      "purposes": [
+        "process",
+        "emphasize"
+      ],
+      "basis": "两项结果的递进说明。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "cognition-gap-c08": {
+      "purposes": [
+        "explain"
+      ],
+      "basis": "三个概念或状态并存。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "cognition-gap-c09": {
+      "purposes": [
+        "compare"
+      ],
+      "basis": "多个对象的时间跨度比较。",
+      "materials": "可核实的对象、起止时间与单位，统一比例的时间条，以及能区分对象的准确标签。",
+      "aliases": [
+        "时间差异",
+        "时间跨度",
+        "时长对比"
+      ]
+    },
+    "cognition-gap-c10": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "实拍上的三项分类标签。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "cognition-gap-c11": {
+      "purposes": [
+        "explain",
+        "introduce"
+      ],
+      "basis": "三种产业或类别的共同平台。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "cognition-gap-c12": {
+      "purposes": [
+        "process",
+        "emphasize"
+      ],
+      "basis": "阶段时间轴的首次建立与重点选择。",
+      "materials": "有依据的数据、时间或分类关系，准确标签与单位，以及一致的图表尺度。"
+    },
+    "cognition-gap-c13": {
+      "purposes": [
+        "explain",
+        "introduce"
+      ],
+      "basis": "人物处境与相关物件清单。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "cognition-gap-c14": {
+      "purposes": [
+        "process"
+      ],
+      "basis": "观点推进时的人物数量变化。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "cognition-gap-c15": {
+      "purposes": [
+        "process",
+        "emphasize"
+      ],
+      "basis": "固定阶段轴上的重点迁移。",
+      "materials": "有依据的数据、时间或分类关系，准确标签与单位，以及一致的图表尺度。"
+    },
+    "cognition-gap-c16": {
+      "purposes": [
+        "process",
+        "introduce"
+      ],
+      "basis": "跨多个实拍场景累积同一清单。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "cognition-gap-c17": {
+      "purposes": [
+        "compare",
+        "process"
+      ],
+      "basis": "人物身份与生活环境的成套变化。",
+      "materials": "与内容对应的人物或物件造型、可分层素材和明确的关系或动作；造型与材质按已选风格统一。"
+    },
+    "cognition-gap-c18": {
+      "purposes": [
+        "process",
+        "emphasize"
+      ],
+      "basis": "阶段重点推进到压力分类，再进入数据比较。",
+      "materials": "有依据的数据、时间或分类关系，准确标签与单位，以及一致的图表尺度。"
+    },
+    "cognition-gap-c19": {
+      "purposes": [
+        "compare",
+        "emphasize"
+      ],
+      "basis": "两个时间数量的上下比较。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "cognition-gap-c20": {
+      "purposes": [
+        "explain",
+        "process",
+        "emphasize"
+      ],
+      "basis": "回到人物关系并改写中心判断。",
+      "materials": "与内容对应的人物或物件造型、可分层素材和明确的关系或动作；造型与材质按已选风格统一。"
+    },
+    "cognition-gap-c21": {
+      "purposes": [
+        "emphasize",
+        "mood"
+      ],
+      "basis": "引文、观点收束或情绪落版。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "cognition-gap-c22": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "人物身份与关注信息的片尾。",
+      "materials": "与内容对应的人物或物件造型、可分层素材和明确的关系或动作；造型与材质按已选风格统一。"
+    },
+    "cityride-palette--1": {
+      "purposes": [
+        "introduce",
+        "process"
+      ],
+      "basis": "用于旅行成果、连续动作B镜；背景统一，照片错位变化即可。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "cityride-palette--2": {
+      "purposes": [
+        "introduce",
+        "compare"
+      ],
+      "basis": "用于产品功能、拍摄前后对照B镜；每次只替换样张和短标题。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "cityride-palette--3": {
+      "purposes": [
+        "introduce",
+        "process"
+      ],
+      "basis": "用于产品锁中、环境切换B镜；颜色围绕白色产品降饱和，不给产品加统一色偏。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "cityride-b01": {
+      "purposes": [
+        "process"
+      ],
+      "basis": "骑行、步行或出发过程的低位细节。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-b02": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "人物进入街巷的框景。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-b03": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "建筑空间与人物尺度介绍。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-b04": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "车身配件、纪念物或随行小物的近景。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-b05": {
+      "purposes": [
+        "introduce",
+        "mood"
+      ],
+      "basis": "城市漫游中抬头观察环境。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-b06": {
+      "purposes": [
+        "introduce",
+        "mood"
+      ],
+      "basis": "暖阳街景与人物进入环境。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-b07": {
+      "purposes": [
+        "process"
+      ],
+      "basis": "野餐准备、手作或布料整理。",
+      "materials": "能实际操作的布料或同类材料，以及完整的手部整理动作；按新场景选择机位与光线。"
+    },
+    "cityride-b08": {
+      "purposes": [
+        "process"
+      ],
+      "basis": "由人物行为转向行为产生的对象。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-b09": {
+      "purposes": [
+        "mood"
+      ],
+      "basis": "水面细节转为柔和视觉停顿。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-b10": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "以前景小物补充人物活动。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-b11": {
+      "purposes": [
+        "mood"
+      ],
+      "basis": "圆角相册或回忆窗口中的水面细节。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-b12": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "栈道、路线与环境尺度说明。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-b13": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "路径与行进位置的俯视介绍。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-b14": {
+      "purposes": [
+        "process",
+        "mood"
+      ],
+      "basis": "秋日地面细节与人物经过。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-b15": {
+      "purposes": [
+        "introduce",
+        "mood"
+      ],
+      "basis": "开阔环境中的缓慢收束。",
+      "materials": "与本次内容对应的真实场景、人物或物件；根据本条归档观察准备可拍动作与取景，未核实参数不照搬。"
+    },
+    "cityride-motion01": {
+      "purposes": [
+        "process",
+        "introduce"
+      ],
+      "basis": "连续动作或拍摄结果的照片展示。",
+      "materials": "与表达对应的真实照片或资料图、必要的准确标签，以及足够的画面留白；引用需保留来源。"
+    },
+    "cityride-motion02": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "人物相册与旅行成果总览。",
+      "materials": "与表达对应的真实照片或资料图、必要的准确标签，以及足够的画面留白；引用需保留来源。"
+    },
+    "cityride-motion03": {
+      "purposes": [
+        "process",
+        "introduce"
+      ],
+      "basis": "产品锁中与环境变化。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "cityride-motion04": {
+      "purposes": [
+        "compare",
+        "introduce"
+      ],
+      "basis": "产品功能与样张对照。",
+      "materials": "与表达对应的真实照片或资料图、必要的准确标签，以及足够的画面留白；引用需保留来源。"
+    },
+    "cityride-motion05": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "日常片段的统一相册窗口。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AU01": {
+      "purposes": [
+        "introduce",
+        "fun"
+      ],
+      "basis": "团综、出游或主题片头。",
+      "materials": "与内容对应的人物或物件造型、可分层素材和明确的关系或动作；造型与材质按已选风格统一。"
+    },
+    "AU02": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "多人到场、姓名与时间说明。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AU03": {
+      "purposes": [
+        "compare",
+        "fun"
+      ],
+      "basis": "实物大小差异与人物反应。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AU04": {
+      "purposes": [
+        "emphasize",
+        "mood",
+        "fun"
+      ],
+      "basis": "有画面依据的尴尬或落差反应。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD01": {
+      "purposes": [
+        "explain",
+        "introduce"
+      ],
+      "basis": "陌生人物案例与现场证据的联合介绍。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "AD02": {
+      "purposes": [
+        "introduce",
+        "reveal"
+      ],
+      "basis": "从调查目录进入其中一章。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "AD03": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "持续标记口播与资料素材所属小节。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD04": {
+      "purposes": [
+        "explain",
+        "process",
+        "fun"
+      ],
+      "basis": "软件规则、误操作或机制冲突的解释。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD05": {
+      "purposes": [
+        "compare",
+        "emphasize"
+      ],
+      "basis": "人物口播中的两项对举。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD06": {
+      "purposes": [
+        "explain",
+        "compare"
+      ],
+      "basis": "多个日常例子汇成共同结果。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD07": {
+      "purposes": [
+        "explain",
+        "compare",
+        "fun"
+      ],
+      "basis": "阈值、过量不足或两难关系的示意。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD08": {
+      "purposes": [
+        "explain",
+        "compare",
+        "emphasize"
+      ],
+      "basis": "把原始数字推进为计算与比较。",
+      "materials": "有依据的数据、时间或分类关系，准确标签与单位，以及一致的图表尺度。"
+    },
+    "AD09": {
+      "purposes": [
+        "process",
+        "fun"
+      ],
+      "basis": "流程阻拦、默认选项或反复弹窗。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD10": {
+      "purposes": [
+        "compare",
+        "process",
+        "fun"
+      ],
+      "basis": "加入与退出、办理与取消的路径比较。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD11": {
+      "purposes": [
+        "explain",
+        "emphasize"
+      ],
+      "basis": "从共同概念进入资料依据与摘要解释。",
+      "materials": "与表达对应的真实照片或资料图、必要的准确标签，以及足够的画面留白；引用需保留来源。"
+    },
+    "AD12": {
+      "purposes": [
+        "explain",
+        "process"
+      ],
+      "basis": "因素增加、工具演变或选择负担。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "AD13": {
+      "purposes": [
+        "introduce",
+        "reveal"
+      ],
+      "basis": "由资料目录切入正文示例。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "AD14": {
+      "purposes": [
+        "explain",
+        "process",
+        "fun",
+        "reveal"
+      ],
+      "basis": "接近完成却持续受阻的进度示意。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD15": {
+      "purposes": [
+        "explain"
+      ],
+      "basis": "把平台流程与个人承担的后果联系起来。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD16": {
+      "purposes": [
+        "explain",
+        "introduce"
+      ],
+      "basis": "用熟悉设备建立技术或时代前提。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD17": {
+      "purposes": [
+        "explain",
+        "fun"
+      ],
+      "basis": "解释链接限制或权限门槛。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD18": {
+      "purposes": [
+        "explain",
+        "process"
+      ],
+      "basis": "网页到应用的额外步骤说明。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD19": {
+      "purposes": [
+        "explain",
+        "process",
+        "emphasize"
+      ],
+      "basis": "从单个限制现象扩展到系统范围。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "AD20": {
+      "purposes": [
+        "explain",
+        "compare"
+      ],
+      "basis": "等级限制与多项实例逐一比较。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "AD21": {
+      "purposes": [
+        "explain",
+        "compare",
+        "process"
+      ],
+      "basis": "同一关系图的受阻、改善与再次受限。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "AD22": {
+      "purposes": [
+        "explain",
+        "introduce"
+      ],
+      "basis": "旧新闻出处与事件演示分工。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD23": {
+      "purposes": [
+        "compare",
+        "process",
+        "emphasize",
+        "reveal"
+      ],
+      "basis": "排名、版本或数值变化的结果揭示。",
+      "materials": "有依据的数据、时间或分类关系，准确标签与单位，以及一致的图表尺度。"
+    },
+    "AD24": {
+      "purposes": [
+        "explain",
+        "process",
+        "emphasize"
+      ],
+      "basis": "功能膨胀与多项内容累积。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD25": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "统一容器中的快速类别介绍。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD26": {
+      "purposes": [
+        "explain",
+        "process"
+      ],
+      "basis": "重复流程或循环机制的阶段展开。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD27": {
+      "purposes": [
+        "mood"
+      ],
+      "basis": "叙述层或引用材料之间的段落标点。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "AD28": {
+      "purposes": [
+        "explain"
+      ],
+      "basis": "影视或旧视频引用与主片评论并行。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "AD29": {
+      "purposes": [
+        "explain",
+        "fun"
+      ],
+      "basis": "多方牵引、控制或约束关系的比喻。",
+      "materials": "代表主体的人物造型、明确的牵引方及对应图标；新作中的控制关系需由内容支持。"
+    },
+    "songmont-palette--1": {
+      "purposes": [
+        "emphasize",
+        "mood"
+      ],
+      "basis": "用于人物气质、品牌关键词B镜；让标题承担颜色，人物画面保留自然肤色。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "songmont-palette--2": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "用于穿搭拆解、人物档案B镜；同色系分层，强调包袋时才加深棕。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "SO02": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "人物介绍、穿搭与局部细节同时呈现。",
+      "materials": "与内容对应的人物或物件造型、可分层素材和明确的关系或动作；造型与材质按已选风格统一。"
+    },
+    "SO01": {
+      "purposes": [
+        "emphasize",
+        "mood"
+      ],
+      "basis": "人物或品牌的核心关键词落版。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "SO03": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "多人群像的主题命名。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "SO04": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "人物、工艺或章节的竖排标题。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "SO05": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "同一系列的多章节命名。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "SO06": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "产品名称与局部细节说明。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "SO07": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "不同版式中的产品命名。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "SO08": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "工艺数量与材料细节说明。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "SO09": {
+      "purposes": [
+        "process",
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "设计投入、版本数量或过程成果。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "SO10": {
+      "purposes": [
+        "compare",
+        "emphasize"
+      ],
+      "basis": "两项工艺投入或两个层级信息。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "SO11": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "人物肖像、穿搭和细节的联合介绍。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "SO12": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "工坊、展览或制作细节的三图总览。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "SO13": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "人物照片与现场素材的册页切换。",
+      "materials": "与表达对应的真实照片或资料图、必要的准确标签，以及足够的画面留白；引用需保留来源。"
+    },
+    "SO14": {
+      "purposes": [
+        "introduce",
+        "mood"
+      ],
+      "basis": "突出人物的小动作与轮廓重复。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "whale-palette--1": {
+      "purposes": [
+        "mood",
+        "fun"
+      ],
+      "basis": "用于冲突引入、拟人对话B镜；背景烘托情绪，角色保持黑白识别。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "whale-palette--2": {
+      "purposes": [
+        "compare",
+        "explain"
+      ],
+      "basis": "用于能力比较、尺寸与结构B镜；先用明暗区分对象，再用标尺或标签传递信息。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "whale-palette--3": {
+      "purposes": [
+        "explain",
+        "mood"
+      ],
+      "basis": "用于争论、信息过载B镜；重点通过符号数量与橙色小面积强调。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "whale-palette--4": {
+      "purposes": [
+        "emphasize",
+        "mood"
+      ],
+      "basis": "用于忍耐结束、观点爆发B镜；强调色收在口腔或关键动作位置。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "WH01": {
+      "purposes": [
+        "introduce",
+        "mood",
+        "fun"
+      ],
+      "basis": "拟人冲突或角色立场引入。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "WH02": {
+      "purposes": [
+        "explain",
+        "compare"
+      ],
+      "basis": "角色体型、能力或结构比较。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "WH03": {
+      "purposes": [
+        "explain",
+        "compare"
+      ],
+      "basis": "可比较比例的纸艺图解。",
+      "materials": "有依据的数据、时间或分类关系，准确标签与单位，以及一致的图表尺度。"
+    },
+    "WH04": {
+      "purposes": [
+        "explain",
+        "mood",
+        "fun"
+      ],
+      "basis": "争论、信息过载或吵闹的视觉隐喻。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "WH05": {
+      "purposes": [
+        "emphasize",
+        "mood",
+        "fun"
+      ],
+      "basis": "忍耐结束或观点爆发的强调。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "SP01": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "分享版式中的固定前提与持续事件。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "SP02": {
+      "purposes": [
+        "introduce",
+        "emphasize",
+        "mood"
+      ],
+      "basis": "服装或人物主题的极简片名收尾。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "home-palette--1": {
+      "purposes": [
+        "introduce",
+        "process"
+      ],
+      "basis": "用于空间改造、家具清单B镜；用暖白标签承接信息，保留室内自然光。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "home-palette--2": {
+      "purposes": [
+        "emphasize"
+      ],
+      "basis": "用于风格命名、改造前后总结B镜；只让标题变绿，不给整个室内统一染绿。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "HO01": {
+      "purposes": [
+        "process",
+        "introduce",
+        "reveal"
+      ],
+      "basis": "空间改造或从无到有的组装开头。",
+      "materials": "同一空间的空房与布置后素材，或可对应的家具组件；保留固定空间关系。"
+    },
+    "HO03": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "空间中的物品名称与价格清单。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "CA01": {
+      "purposes": [
+        "emphasize"
+      ],
+      "basis": "口播中的两行核心观点。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "CA02": {
+      "purposes": [
+        "explain",
+        "emphasize"
+      ],
+      "basis": "以一个核心对象解释多项指标。",
+      "materials": "有依据的数据、时间或分类关系，准确标签与单位，以及一致的图表尺度。"
+    },
+    "CA03": {
+      "purposes": [
+        "explain"
+      ],
+      "basis": "定义、场域或多个条件的包含关系。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "SA01": {
+      "purposes": [
+        "explain",
+        "introduce"
+      ],
+      "basis": "海上行程与地理尺度说明。",
+      "materials": "可核实的地点、地图或分布资料，以及对应实景或对象图片；范围与标签需准确。"
+    },
+    "SA02": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "从宽泛主题收束为系列名称。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "SA04": {
+      "purposes": [
+        "introduce",
+        "emphasize",
+        "mood",
+        "reveal"
+      ],
+      "basis": "冒险章节或任务主题的海报揭晓。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "SA05": {
+      "purposes": [
+        "emphasize"
+      ],
+      "basis": "对谈中的引用观点与署名。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "SA06": {
+      "purposes": [
+        "introduce",
+        "emphasize",
+        "mood"
+      ],
+      "basis": "暗舱、夜间或安静日次提示。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "SA07": {
+      "purposes": [
+        "explain",
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "远处目的地的指向说明。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "SA08": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "作者介绍与现场对谈并行。",
+      "materials": "与表达对应的真实照片或资料图、必要的准确标签，以及足够的画面留白；引用需保留来源。"
+    },
+    "HA01": {
+      "purposes": [
+        "explain",
+        "introduce"
+      ],
+      "basis": "实景中的城市位置与尺度补充。",
+      "materials": "可核实的地点、地图或分布资料，以及对应实景或对象图片；范围与标签需准确。"
+    },
+    "HA02": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "列举与城市有关的影片或作品。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "HA03": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "行进过程中的章节命名。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "HA04": {
+      "purposes": [
+        "explain",
+        "introduce"
+      ],
+      "basis": "历史资料与当代地点的联合说明。",
+      "materials": "与表达对应的真实照片或资料图、必要的准确标签，以及足够的画面留白；引用需保留来源。"
+    },
+    "HA05": {
+      "purposes": [
+        "explain",
+        "compare"
+      ],
+      "basis": "现场模仿与影视引用的区分。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "HA06": {
+      "purposes": [
+        "emphasize"
+      ],
+      "basis": "多人或复杂实景中的局部指认。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "HA07": {
+      "purposes": [
+        "mood",
+        "fun"
+      ],
+      "basis": "现场等待、犹豫等可见阶段的轻量旁注。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "HA08": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "体验后形成的章节主题。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "HA09": {
+      "purposes": [
+        "introduce",
+        "mood"
+      ],
+      "basis": "场所介绍与讲述者即时状态并行。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "HA10": {
+      "purposes": [
+        "explain",
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "以具体劳动或生活动作承托章节概念。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "HA11": {
+      "purposes": [
+        "process",
+        "mood"
+      ],
+      "basis": "食物制作与体验反应同时呈现。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "HA12": {
+      "purposes": [
+        "compare",
+        "introduce"
+      ],
+      "basis": "旧照片与当前建筑的视觉比较。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "GO01": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "人物纪录片的双词标题。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "GO02": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "纪录片的章节与场景切换。",
+      "materials": "与本次表达对应的主体素材和清楚的起止状态；具体层级、动作和素材条件以本条来源分析核对。"
+    },
+    "africa-palette--1": {
+      "purposes": [
+        "introduce",
+        "compare"
+      ],
+      "basis": "用于旅行观察、物种对比B镜；照片承载细节，底色保持中性。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "africa-palette--2": {
+      "purposes": [
+        "introduce",
+        "explain"
+      ],
+      "basis": "用于动物档案、分布范围B镜；地图的灰粉只表达区域，不扩散到照片或整页。",
+      "materials": "与该色组用途对应的主画面和准确文字；按主底、主体与强调色分配颜色，保留素材必要的自然层次。"
+    },
+    "AF01": {
+      "purposes": [
+        "introduce"
+      ],
+      "basis": "旅行照片或物种状态的静态展示。",
+      "materials": "与表达对应的真实照片或资料图、必要的准确标签，以及足够的画面留白；引用需保留来源。"
+    },
+    "AF02": {
+      "purposes": [
+        "explain",
+        "introduce"
+      ],
+      "basis": "物种外观、状态与分布资料并列。",
+      "materials": "可核实的地点、地图或分布资料，以及对应实景或对象图片；范围与标签需准确。"
+    },
+    "AF03": {
+      "purposes": [
+        "introduce",
+        "emphasize"
+      ],
+      "basis": "系列物种或已完成项目的收集总览。",
+      "materials": "准确的标题、引文或标签文字，以及能为文字留出位置的主画面；字体与层级按新内容调整。"
+    },
+    "rhythm-editing": {
+      "purposes": [
+        "process",
+        "reveal"
+      ],
+      "basis": "多人挑战、重复尝试与结果悬念的剪辑。",
+      "materials": "多个可比较的尝试过程、玩法交代、关键结果与人物反应；仅借剪辑结构，不据此设计未分析的包装。"
+    }
+  }
+}

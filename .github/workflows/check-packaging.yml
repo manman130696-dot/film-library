@@ -1,10 +1,17 @@
 name: Check reference collections
 on:
   push:
-    branches: [main, codex/packaging-design]
+    branches: [main, codex/packaging-design, codex/reference-search]
     paths:
       - dimensions.html
       - dimensions-data.js
+      - 'reference-search*'
+      - references/search-purpose-editorial.json
+      - scripts/build-reference-search.mjs
+      - tests/reference-search.test.mjs
+      - read/references.json
+      - read/reference-index.json
+      - read/references.html
       - scripts/build-dimension-summary.mjs
       - references/dimension-editorial.tsv
       - read/films/**
@@ -32,6 +39,8 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --package-lock=false playwright
       - run: npx playwright install --with-deps chromium
+      - run: node --test tests/reference-search.test.mjs
+      - run: node scripts/build-reference-search.mjs --check
       - run: node .github/scripts/check_dimensions.cjs
       - run: node scripts/build-dimension-summary.mjs --check
       - run: node .github/scripts/check_dimension_summary.mjs
@@ -39,5 +48,7 @@ jobs:
         if: always()
         with:
           name: dimensions-desktop
-          path: /tmp/dimensions-desktop.png
+          path: |
+            /tmp/dimensions-desktop.png
+            /tmp/reference-search-desktop.png
           if-no-files-found: ignore

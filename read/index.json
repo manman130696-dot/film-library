@@ -27,6 +27,13 @@
     "preview_covers_range 为 false 时仍可看截图和记录，但不能声称站内视频覆盖该段。",
     "技巧资源中的 B 镜动作属于新作建议，不可当作原片动效证据。"
   ],
+  "reference_index": {
+    "index_json": "https://manman130696-dot.github.io/film-library/read/reference-index.json",
+    "details_json": "https://manman130696-dot.github.io/film-library/read/references.json",
+    "details_html": "https://manman130696-dot.github.io/film-library/read/references.html",
+    "search_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/search",
+    "scope": "按表达目的与十二维归属定位独立片段和色组；用途判断、新作素材建议与原片记录分开。"
+  },
   "film_count": 17,
   "case_count": 152,
   "resource_count": 1,
