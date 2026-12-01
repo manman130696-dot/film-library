@@ -21,7 +21,7 @@ try{
  await page.waitForFunction(()=>document.querySelector('#film').ended,{},{timeout:180000});
  assert.equal(await page.locator('#current-id').innerText(),'S71');
  await page.locator('#search').fill('爪部');assert((await page.locator('#shot-list .shot').count())>0);await page.locator('#clear-filters').click();
- await page.locator('#prompt-tab-1').click();assert((await page.locator('#prompt-text').innerText()).includes('原创包装设计'));
+ await page.locator('#prompt-tab-1').click();assert((await page.locator('#prompt-text').inputValue()).includes('原创包装设计'));
  await page.locator('#prompt-tab-0').click();
  await page.locator('#film').evaluate(v=>{v.currentTime=20;v.playbackRate=1;v.pause()});
  await page.screenshot({path:'/tmp/ai-birds-report-desktop.png'});
