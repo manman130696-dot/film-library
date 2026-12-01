@@ -19,6 +19,7 @@ jobs:
           fetch-depth: 2
       - name: Restore checked files into an isolated checkout
         run: |
+          git fetch --depth=1 origin aef2d54330be271d26f6ff5e045578787b738cde
           git worktree add --detach /tmp/startup-debt-check aef2d54330be271d26f6ff5e045578787b738cde
           python3 - <<'PYCODE'
           import json,hashlib,tarfile,io
