@@ -1,0 +1,91 @@
+name: Verify two-million film library import
+on:
+  push:
+    branches: [codex/two-million-publication]
+    paths: ['.publication/two-million/**']
+permissions:
+  contents: write
+concurrency:
+  group: two-million-publication
+  cancel-in-progress: true
+jobs:
+  verify:
+    if: startsWith(github.event.head_commit.message, 'Stage two-million film import')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Restore verified files into an isolated checkout
+        run: |
+          git worktree add --detach /tmp/two-million-check 3a0bc9c9cc9d2bfd26cf6a21fb2a355808065b40
+          python3 - <<'PYCODE'
+          import json,hashlib,tarfile,io
+          from pathlib import Path
+          p=Path('.publication/two-million');m=json.load(open(p/'manifest.json'))
+          assert m['baseCommit']=='3a0bc9c9cc9d2bfd26cf6a21fb2a355808065b40'
+          assert m['sha256']=='eda4ecb33b5601e89b39c1c1384b1d6792286cbfb53ee9e219f43f9bbc61a2e0'
+          assert m['bytes']==64007351 and len(m['files'])==434
+          parts=[]
+          for part in m['parts']:
+              b=(p/part['name']).read_bytes();assert len(b)==part['bytes'];assert hashlib.sha256(b).hexdigest()==part['sha256'];parts.append(b)
+          b=b''.join(parts);assert len(b)==m['bytes'];assert hashlib.sha256(b).hexdigest()==m['sha256']
+          names=[f['path'] for f in m['files']];assert len(set(names))==len(names)
+          assert all(not n.startswith('/') and '..' not in Path(n).parts and not n.startswith('.github/workflows/') and not n.endswith('source-original.mp4') for n in names)
+          with tarfile.open(fileobj=io.BytesIO(b),mode='r:gz') as tar:
+              assert sorted(tar.getnames())==sorted(names);assert all(x.isfile() for x in tar.getmembers());tar.extractall('/tmp/two-million-check',filter='data')
+          for f in m['files']:
+              data=(Path('/tmp/two-million-check')/f['path']).read_bytes();assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==f['sha'],f['path']
+          Path('/tmp/two-million-paths.json').write_text(json.dumps(names))
+          PYCODE
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check catalog, source times and retrieval
+        working-directory: /tmp/two-million-check
+        run: |
+          node --test tests/reading-index.test.mjs tests/legacy-clips.test.mjs tests/reference-search.test.mjs tests/startup-debt.test.mjs tests/two-million.test.mjs
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node .github/scripts/check_dimension_summary.mjs
+      - name: Install browser test dependencies
+        working-directory: /tmp/two-million-check
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+      - name: Check playback, clipboard and navigation
+        working-directory: /tmp/two-million-check
+        run: |
+          node .github/scripts/check_two_million.cjs
+          node .github/scripts/check_categories.cjs
+          node .github/scripts/check_dimensions.cjs
+      - name: Record technical checks and prepare clean source commit
+        working-directory: /tmp/two-million-check
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import json,subprocess
+          qa=json.load(open('/tmp/two-million-browser.json'));assert qa['status']=='passed'
+          Path('reports/two-million/frontend-qa.json').write_text(json.dumps(qa,ensure_ascii=False,indent=2)+'\n')
+          p=Path('reports/two-million/shots-report.html');s=p.read_text();s=s.replace('<body>','<body><p style="max-width:1200px;margin:16px auto;padding:0 24px">网页技术检查已通过：搜索、定位、片段停止、提示词复制、窄屏与全片加速技术播放。人工连续动态审看与声音听辨仍待核对。</p>',1);p.write_text(s)
+          names=json.load(open('/tmp/two-million-paths.json'))
+          subprocess.run(['git','add','--',*names],check=True)
+          assert set(subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines())==set(names)
+          assert not subprocess.check_output(['git','diff','--cached','--name-only','--','.github/workflows'],text=True)
+          PYCODE
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Add two-million film, 20 visual references and complete preview'
+          git push origin HEAD:refs/heads/codex/two-million-ready
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-million-browser-check
+          path: |
+            /tmp/two-million-browser.json
+            /tmp/two-million-report.png
+            /tmp/two-million-search.png
+            /tmp/two-million-mobile.png
+          if-no-files-found: ignore
