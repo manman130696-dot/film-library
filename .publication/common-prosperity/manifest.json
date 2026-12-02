@@ -1,0 +1,2877 @@
+{
+  "baseCommit": "1fe5ec7a9d572d8778916668a3890b2dd00d358f",
+  "baseTree": "ef1866bb4f705f8a88a62209bb073a33112db7c2",
+  "bytes": 68686276,
+  "sha256": "f4edd55642a6c4c3a536405510becd77099b5ba31fdc9c0ad99812902b86e154",
+  "files": [
+    {
+      "path": "archive-loader.js",
+      "sha": "ce8eb05a3755e4f2febfa0c9702205a0a5c86412",
+      "size": 5847
+    },
+    {
+      "path": "dimensions-data.js",
+      "sha": "cf2153cede2bfc5f3f834c92a6d4ab852b2fcacb",
+      "size": 1241932
+    },
+    {
+      "path": "reference-search-data.js",
+      "sha": "e0dfa750eee42caeabaf0ffbf8ef6e1ae3164e35",
+      "size": 718535
+    },
+    {
+      "path": "README.md",
+      "sha": "0a6fb28db1161b062e52b1184dbe216ef63c270a",
+      "size": 8465
+    },
+    {
+      "path": "entries/common-prosperity.json",
+      "sha": "6916a566a1c7ad6e1209d47335f2c7e5dee7bf79",
+      "size": 979099
+    },
+    {
+      "path": "references/common-prosperity-groups.json",
+      "sha": "9c5a00285e6551f1edc04011458f40a2a0a5656e",
+      "size": 21311
+    },
+    {
+      "path": "references/search-purpose-editorial.json",
+      "sha": "75135b5611b0d8c2948cd62c8d01e779ddb54122",
+      "size": 100231
+    },
+    {
+      "path": "references/dimension-editorial.tsv",
+      "sha": "201208107d41559643a90717fe7036a34042be90",
+      "size": 141991
+    },
+    {
+      "path": "read/references.json",
+      "sha": "9e368c80669c93910a667930006e9e00dbea3006",
+      "size": 858563
+    },
+    {
+      "path": "read/index.html",
+      "sha": "4b94cad4f754ce06c4bb6eb8f20f392bc40837ad",
+      "size": 60677
+    },
+    {
+      "path": "read/index.json",
+      "sha": "72477f5dbfd081f22add366fcf251bacc7b28832",
+      "size": 218567
+    },
+    {
+      "path": "read/references.html",
+      "sha": "47ef7cdde6a7257a51dc93626e37a25ecbab3956",
+      "size": 352252
+    },
+    {
+      "path": "read/reference-index.json",
+      "sha": "21d2d016e9623fcb566607c98e711b937a72b334",
+      "size": 140967
+    },
+    {
+      "path": "read/films/common-prosperity.json",
+      "sha": "7f1f72467a5ff71e47c59196208ebee34c0423c7",
+      "size": 132600
+    },
+    {
+      "path": "read/films/common-prosperity.html",
+      "sha": "d317fe9d8a45e19117106f72d74b134fdf186b38",
+      "size": 122468
+    },
+    {
+      "path": "tests/reference-search.test.mjs",
+      "sha": "2f877ef92075c18e3b3e75f673f8903678cdd2dd",
+      "size": 3506
+    },
+    {
+      "path": "tests/reading-index.test.mjs",
+      "sha": "19fe00d53bf75447531621b7a12beede371faca8",
+      "size": 7035
+    },
+    {
+      "path": "tests/common-prosperity.test.mjs",
+      "sha": "b32427c31b06325ff8581c46c57ca5e5f0e9d583",
+      "size": 2328
+    },
+    {
+      "path": "scripts/build-dimension-summary.mjs",
+      "sha": "59e00c385079cecc80ddeb5def3b1343e6b5e1ea",
+      "size": 29458
+    },
+    {
+      "path": ".github/workflows/check-reading.yml",
+      "sha": "562dffe605ad11da3bcfc3fd83a118e4a5b14091",
+      "size": 1327
+    },
+    {
+      "path": ".github/scripts/check_dimensions.cjs",
+      "sha": "1b32404f41575d00bcd2f6714f0ce892500e6079",
+      "size": 7859
+    },
+    {
+      "path": ".github/scripts/check_palettes.cjs",
+      "sha": "bbfbda503223cf59adcca2b2afe7a74efaa4a535",
+      "size": 2925
+    },
+    {
+      "path": ".github/scripts/check_dimension_summary.mjs",
+      "sha": "3a2851b27958e58a4c79e1fbea1e7c5a71faf2bb",
+      "size": 4512
+    },
+    {
+      "path": ".github/scripts/check_categories.cjs",
+      "sha": "b084c06efcec6431a51e3572be4ab714d391b502",
+      "size": 7290
+    },
+    {
+      "path": ".github/scripts/check_common_prosperity.cjs",
+      "sha": "54c1487dfed7fe6233dd6509add8fbfc8e847e31",
+      "size": 5036
+    },
+    {
+      "path": "reports/common-prosperity/reverse-prompts.md",
+      "sha": "1b7f6e3d0515608025a3571203a1bdd3c8a9f5d0",
+      "size": 103392
+    },
+    {
+      "path": "reports/common-prosperity/reverse-prompts.json",
+      "sha": "1ed67782475aac4927df203d95817aa9ebc3729d",
+      "size": 105056
+    },
+    {
+      "path": "reports/common-prosperity/source.json",
+      "sha": "490da3afeff8644f4aec99727be1277947e77ac1",
+      "size": 350
+    },
+    {
+      "path": "reports/common-prosperity/shots-report.html",
+      "sha": "15c25f93960f1a0d153dfb611c0c3b943519ccfc",
+      "size": 989281
+    },
+    {
+      "path": "reports/common-prosperity/common-prosperity-analysis.md",
+      "sha": "34c4c856cbd26908a92c2064b9832459cb7b720e",
+      "size": 21110
+    },
+    {
+      "path": "reports/common-prosperity/validation.txt",
+      "sha": "8961e32d03e293ad125bc082702ae0c3b22b8b69",
+      "size": 1441
+    },
+    {
+      "path": "reports/common-prosperity/analysis.md",
+      "sha": "109400ee3df506562cb8decd84836a7407154d39",
+      "size": 12230
+    },
+    {
+      "path": "reports/common-prosperity/frontend-qa.json",
+      "sha": "18ee482e16aa753f7409707b7694f2c994c07b8d",
+      "size": 468
+    },
+    {
+      "path": "reports/common-prosperity/timed-camera-prompts.json",
+      "sha": "7e050dca9db5aa4025420c4a3e2eb3c437dd64c4",
+      "size": 209087
+    },
+    {
+      "path": "reports/common-prosperity/shots.md",
+      "sha": "f67fe1667b8047a0e7df7d386d3be3b0664a3933",
+      "size": 253229
+    },
+    {
+      "path": "reports/common-prosperity/validation.json",
+      "sha": "74a920a861ab1c7de28ff7edfa3d12f8f5ca97ce",
+      "size": 1366
+    },
+    {
+      "path": "reports/common-prosperity/analysis.json",
+      "sha": "d17f803230e30105348af4db8a747becc75eda84",
+      "size": 15591
+    },
+    {
+      "path": "reports/common-prosperity/track.json",
+      "sha": "caca75565239eb1174b691903c4c7353b12395cf",
+      "size": 205376
+    },
+    {
+      "path": "reports/common-prosperity/preview-web.mp4",
+      "sha": "3a1f56a91027f1adbf6c974919e38fe6e10dd705",
+      "size": 44842056
+    },
+    {
+      "path": "reports/common-prosperity/extended-analysis.md",
+      "sha": "a447a71e7332f735bba967aebf83774dfbf5531f",
+      "size": 6968
+    },
+    {
+      "path": "reports/common-prosperity/visual-reference-cases.json",
+      "sha": "b654225232dc07049a6f1262e5757daf52d9db1f",
+      "size": 111285
+    },
+    {
+      "path": "reports/common-prosperity/timed-camera-prompts.md",
+      "sha": "246181895ff34cc9de37f1f813525db1b8bfe56a",
+      "size": 88086
+    },
+    {
+      "path": "reports/common-prosperity/shots.json",
+      "sha": "a8bfe877221c014734d9cf8f3637783da07b3480",
+      "size": 753162
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c12-1.jpg",
+      "sha": "1718382882fb40fa7b017c834ac7480cd50f5390",
+      "size": 75110
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c12-0.jpg",
+      "sha": "f58cbfbd46516f1715f135ca6ed75c9feee086fd",
+      "size": 74998
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c09-1.jpg",
+      "sha": "4f660275b3d03bb6ef3c436077aa925a53cfea63",
+      "size": 73272
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c10-0.jpg",
+      "sha": "af3f4b90ca8e42bf089fa2971fcd38721a6d7b48",
+      "size": 107115
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c10-1.jpg",
+      "sha": "ec00cf7a9638b72aee04d8cd5339e4465e5b1e42",
+      "size": 102955
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c09-0.jpg",
+      "sha": "840aed9c1e9657c5374522c729c14aaa9cf4bb56",
+      "size": 76303
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c14-1.jpg",
+      "sha": "fc77fd7c305edb5d32eeca3e85908c31b01e6848",
+      "size": 80579
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c14-0.jpg",
+      "sha": "d0dfa5ab63e298617d1d921c62580e1240a4c4b7",
+      "size": 87119
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c16-0.jpg",
+      "sha": "5210cf4f68af02e22b6e3dd1d38885beefb7c803",
+      "size": 51577
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c16-1.jpg",
+      "sha": "f478658366f38299095f4a02921e6566b64ae306",
+      "size": 58564
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c11-0.jpg",
+      "sha": "3e3a7faaae848a4a97bfce598a33215148dc09bd",
+      "size": 104032
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c08-1.jpg",
+      "sha": "0439f82842405fb8b54dc691edff260eeaaba5e7",
+      "size": 69679
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c08-0.jpg",
+      "sha": "8b56f19699c38a30b6bffbafde8d8eca34be94e9",
+      "size": 62496
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c11-1.jpg",
+      "sha": "81c92702560c90ba226ec62b0b4ea83ae5e8c1f7",
+      "size": 97737
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c13-1.jpg",
+      "sha": "5e16b55d106acac92764b4c2ac516d065eb0e5ce",
+      "size": 63272
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c13-0.jpg",
+      "sha": "07f4ad99e504a4d874f0edf4a19ce2f598520749",
+      "size": 61104
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c17-0.jpg",
+      "sha": "ed77ef83400106c232c86443ade564523cb14991",
+      "size": 53188
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c17-1.jpg",
+      "sha": "1b2153777e4b5d5d8108920366cbb84844d29f2c",
+      "size": 82915
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c15-1.jpg",
+      "sha": "69190b2727fff0e428f5ef7241d0131db70668d6",
+      "size": 86020
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c15-0.jpg",
+      "sha": "cb866746018eb910454b97509d7c7202ecdfeaae",
+      "size": 48634
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c02-0.jpg",
+      "sha": "18979116d17c3125a16eb306b66719203208b1e1",
+      "size": 80107
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c02-1.jpg",
+      "sha": "2b422b16de3b2cd8a0c9bb3102cab302b7518e64",
+      "size": 81040
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c06-1.jpg",
+      "sha": "3f5f31331b2def5cd747afb77fb8946f81bb928f",
+      "size": 108772
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c06-0.jpg",
+      "sha": "551caae761c7f6f5c45cbff82f4f93a1c9fa091a",
+      "size": 110773
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c04-0.jpg",
+      "sha": "91f712f13989e71cb0546f81f47ebbbb57f87d01",
+      "size": 54386
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c04-1.jpg",
+      "sha": "8e4227c59ad4aa59b23e9adc6ad0110eec9ea54c",
+      "size": 59998
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c03-0.jpg",
+      "sha": "f0b4ea0a8d09fe016b31292d5e7586e9f9b5894f",
+      "size": 75404
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c03-1.jpg",
+      "sha": "e9a929b73b846270b5e2af6723f3fe31ecee7156",
+      "size": 74416
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c18-0.jpg",
+      "sha": "4b705cf56fd023058f15417a5e5bbba8f0d51ace",
+      "size": 42545
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c01-1.jpg",
+      "sha": "6f47939b972a6353ca8e32d1e1b3991fe3010fd9",
+      "size": 96705
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c01-0.jpg",
+      "sha": "97c99b64fa3ab2e33da3d177713f170be7d8fa5d",
+      "size": 99092
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c18-1.jpg",
+      "sha": "5fa01e6077a3446bf319597f1cb9b902531c8aeb",
+      "size": 68292
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c05-0.jpg",
+      "sha": "1ea128090c33aed672c7115dd46295ca48ae52d6",
+      "size": 74471
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c05-1.jpg",
+      "sha": "b16e8e75bb4fff942d1b2173ca3c464b9a0ad5ac",
+      "size": 87822
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c07-1.jpg",
+      "sha": "09ed1ca65fcbb9b2eab94426f3e8315d7682b05f",
+      "size": 111529
+    },
+    {
+      "path": "reports/common-prosperity/evidence/common-prosperity-c07-0.jpg",
+      "sha": "da2559eb526340e42a008357937d9ac387530d72",
+      "size": 112653
+    },
+    {
+      "path": "reports/common-prosperity/frames/S187a.jpg",
+      "sha": "f15668ca8e595b3420bfeedea253a00964c1c89a",
+      "size": 32008
+    },
+    {
+      "path": "reports/common-prosperity/frames/S64b.jpg",
+      "sha": "b4d53e348c44399847982d6377e8067179ca06b7",
+      "size": 30641
+    },
+    {
+      "path": "reports/common-prosperity/frames/S168a.jpg",
+      "sha": "7f776a2cbdeb3bef25d70681ed1d2b5a5354a550",
+      "size": 74367
+    },
+    {
+      "path": "reports/common-prosperity/frames/S87a.jpg",
+      "sha": "3eadfbd461d2f6cad28b83a80944f5748b663722",
+      "size": 80647
+    },
+    {
+      "path": "reports/common-prosperity/frames/S68a.jpg",
+      "sha": "af54578ca340e447ea27e5f1d8fc83d650e82e24",
+      "size": 44003
+    },
+    {
+      "path": "reports/common-prosperity/frames/S164b.jpg",
+      "sha": "1a5e31236132f57da761895dbc57628b91e30859",
+      "size": 63879
+    },
+    {
+      "path": "reports/common-prosperity/frames/S33b.jpg",
+      "sha": "42887460bb046779b8b902dddf04fdfa3913f5ae",
+      "size": 40848
+    },
+    {
+      "path": "reports/common-prosperity/frames/S133b.jpg",
+      "sha": "05062e8d71d59295a366ee708aeff9ac5b8b3fcd",
+      "size": 69186
+    },
+    {
+      "path": "reports/common-prosperity/frames/S25b.jpg",
+      "sha": "552410bf193ff6ccfb92b92db071b4992fccb740",
+      "size": 27601
+    },
+    {
+      "path": "reports/common-prosperity/frames/S129a.jpg",
+      "sha": "e0db1997d8785ac34018fd6476daa6e4be1afbf9",
+      "size": 83633
+    },
+    {
+      "path": "reports/common-prosperity/frames/S29a.jpg",
+      "sha": "dca627f0282bb17d6ab7cd20a5b9e6caa4ee129f",
+      "size": 60920
+    },
+    {
+      "path": "reports/common-prosperity/frames/S125b.jpg",
+      "sha": "d2065295c8d8c215bf27757787338faa21412f0a",
+      "size": 42270
+    },
+    {
+      "path": "reports/common-prosperity/frames/S72b.jpg",
+      "sha": "30267ed66cb9e3675df9af575013a95176749ee5",
+      "size": 95563
+    },
+    {
+      "path": "reports/common-prosperity/frames/S91a.jpg",
+      "sha": "1b60388356dcd2a38fc2610741c4a2b2660fc415",
+      "size": 90833
+    },
+    {
+      "path": "reports/common-prosperity/frames/S172b.jpg",
+      "sha": "85227ab475b2241af78e79375ab929b3effd223e",
+      "size": 50597
+    },
+    {
+      "path": "reports/common-prosperity/frames/S105a.jpg",
+      "sha": "b26af1bab34e487a4c4035f78f67716ea08b07d5",
+      "size": 55350
+    },
+    {
+      "path": "reports/common-prosperity/frames/S09b.jpg",
+      "sha": "fd1c7f6be66015003c2bcb56669d80c41a7b6a25",
+      "size": 102715
+    },
+    {
+      "path": "reports/common-prosperity/frames/S109b.jpg",
+      "sha": "ccb1242aacc1b622b1cc59b56bfb6fee01f1dec2",
+      "size": 39025
+    },
+    {
+      "path": "reports/common-prosperity/frames/S05a.jpg",
+      "sha": "df0a1f89ca7233688a3c843e0b9f58bf8a0bd003",
+      "size": 83531
+    },
+    {
+      "path": "reports/common-prosperity/frames/S152a.jpg",
+      "sha": "03eafd22af39519818a9716bd7e96789572cb56f",
+      "size": 54010
+    },
+    {
+      "path": "reports/common-prosperity/frames/S52a.jpg",
+      "sha": "12ab654556c326c7aa45d71e20835e2a360ef659",
+      "size": 31291
+    },
+    {
+      "path": "reports/common-prosperity/frames/S144a.jpg",
+      "sha": "2221869345bb7da029ca814c4aaced46d54c188f",
+      "size": 54405
+    },
+    {
+      "path": "reports/common-prosperity/frames/S48b.jpg",
+      "sha": "ef1f42a04a5b6eec04b181ead261eabc3a5f37b7",
+      "size": 35170
+    },
+    {
+      "path": "reports/common-prosperity/frames/S148b.jpg",
+      "sha": "1cd103a08b3895fb4a794f7c946e551183ea7ae0",
+      "size": 47860
+    },
+    {
+      "path": "reports/common-prosperity/frames/S44a.jpg",
+      "sha": "8f8f683f4db7f2fd4db16bb01cc9f36ff20af590",
+      "size": 28861
+    },
+    {
+      "path": "reports/common-prosperity/frames/S113a.jpg",
+      "sha": "243adebc90ef38240fc154c9910e20dfc0d99831",
+      "size": 60865
+    },
+    {
+      "path": "reports/common-prosperity/frames/S13a.jpg",
+      "sha": "bf1f2a7f3261eae04444ba45d7d48f71a8a3f54b",
+      "size": 59834
+    },
+    {
+      "path": "reports/common-prosperity/frames/S187b.jpg",
+      "sha": "01c4b29a7b66b94eba7576bcb7afc451e24d97e4",
+      "size": 34507
+    },
+    {
+      "path": "reports/common-prosperity/frames/S168b.jpg",
+      "sha": "20dab134f9bf1363738f285f26da39d621b89cfa",
+      "size": 73359
+    },
+    {
+      "path": "reports/common-prosperity/frames/S64a.jpg",
+      "sha": "b8e401cb0e1ba50df75814a8665e6091ea3b9e4b",
+      "size": 37319
+    },
+    {
+      "path": "reports/common-prosperity/frames/S87b.jpg",
+      "sha": "fc485ab023bcdc5f346a6a71e23e73c1b95f51f4",
+      "size": 81478
+    },
+    {
+      "path": "reports/common-prosperity/frames/S164a.jpg",
+      "sha": "c54a6cd397ddec97cf7ba7d036e279fcee4f493c",
+      "size": 42816
+    },
+    {
+      "path": "reports/common-prosperity/frames/S68b.jpg",
+      "sha": "076b94d87d9679327e7522f8ee676cc92cf63205",
+      "size": 37416
+    },
+    {
+      "path": "reports/common-prosperity/frames/S33a.jpg",
+      "sha": "314c25c8a6e83eecb95faf4b51f31a11864751bf",
+      "size": 40747
+    },
+    {
+      "path": "reports/common-prosperity/frames/S133a.jpg",
+      "sha": "6bbceb7955779c88ff710dc7ae9658577f714fcf",
+      "size": 69396
+    },
+    {
+      "path": "reports/common-prosperity/frames/S129b.jpg",
+      "sha": "118af1d9c34be97b9492ad82ede4155b80bd34c7",
+      "size": 87270
+    },
+    {
+      "path": "reports/common-prosperity/frames/S25a.jpg",
+      "sha": "f67ac2d80c54d0aa2655ad99a72c06cb9dfcbaa5",
+      "size": 22429
+    },
+    {
+      "path": "reports/common-prosperity/frames/S125a.jpg",
+      "sha": "523b275d676242785f7144f7ea6c384e16da2bed",
+      "size": 39853
+    },
+    {
+      "path": "reports/common-prosperity/frames/S29b.jpg",
+      "sha": "a9b02d5806101085dbd80d5ff4cdc2d3fe6097bf",
+      "size": 61196
+    },
+    {
+      "path": "reports/common-prosperity/frames/S72a.jpg",
+      "sha": "978ad01da69e40da32e74240e725a645d893cbb5",
+      "size": 93778
+    },
+    {
+      "path": "reports/common-prosperity/frames/S91b.jpg",
+      "sha": "586903048715e240ef2ff0a53e66eb899edb3f84",
+      "size": 88404
+    },
+    {
+      "path": "reports/common-prosperity/frames/S172a.jpg",
+      "sha": "cd9cd9930e40900870799d4ed8c71f6d8a345f55",
+      "size": 35231
+    },
+    {
+      "path": "reports/common-prosperity/frames/S09a.jpg",
+      "sha": "6f26ffc6abf5cb9d125bcb1b4d0ae4c12ce9a467",
+      "size": 88792
+    },
+    {
+      "path": "reports/common-prosperity/frames/S105b.jpg",
+      "sha": "f276793f89c955ff85348f322363150b7ac10608",
+      "size": 54230
+    },
+    {
+      "path": "reports/common-prosperity/frames/S05b.jpg",
+      "sha": "1e2e45eb6965891a367b3f82ef6cbe45e652afbb",
+      "size": 84821
+    },
+    {
+      "path": "reports/common-prosperity/frames/S109a.jpg",
+      "sha": "bbe23127285c80380d420e58fccc1a7f33a0062f",
+      "size": 33813
+    },
+    {
+      "path": "reports/common-prosperity/frames/S152b.jpg",
+      "sha": "ddb4e17a9f277be40243c8aafd24cbd063a3218f",
+      "size": 57867
+    },
+    {
+      "path": "reports/common-prosperity/frames/S52b.jpg",
+      "sha": "829a8f2e4887900ff2dcbd5ab8745b927680d3db",
+      "size": 26112
+    },
+    {
+      "path": "reports/common-prosperity/frames/S48a.jpg",
+      "sha": "dbbbb52db8be9cfe52fd7f275371ba6eeaad423f",
+      "size": 28184
+    },
+    {
+      "path": "reports/common-prosperity/frames/S144b.jpg",
+      "sha": "f99f4a44739773ae505b7292356be1a538175279",
+      "size": 54845
+    },
+    {
+      "path": "reports/common-prosperity/frames/S44b.jpg",
+      "sha": "679c20650e261be9c5c99661d8c4cf77635c3efc",
+      "size": 29413
+    },
+    {
+      "path": "reports/common-prosperity/frames/S148a.jpg",
+      "sha": "84b78d88b698b2f6375915da0905746d3390401c",
+      "size": 42206
+    },
+    {
+      "path": "reports/common-prosperity/frames/S113b.jpg",
+      "sha": "33cda4dd407434d10c0cd1cfcd86f0a2a8324104",
+      "size": 63881
+    },
+    {
+      "path": "reports/common-prosperity/frames/S13b.jpg",
+      "sha": "cdceeefc2872ef07e4d68295735678860c6f1535",
+      "size": 62518
+    },
+    {
+      "path": "reports/common-prosperity/frames/S12b.jpg",
+      "sha": "34b6aa77a0c8e472b1433b7cfd4fc16504dc2753",
+      "size": 36363
+    },
+    {
+      "path": "reports/common-prosperity/frames/S112b.jpg",
+      "sha": "e6b4d5123926187264f5fec110ee0a4471f5b198",
+      "size": 56780
+    },
+    {
+      "path": "reports/common-prosperity/frames/S45b.jpg",
+      "sha": "064df82c06977a3ec95289849358cca4d310405d",
+      "size": 51022
+    },
+    {
+      "path": "reports/common-prosperity/frames/S149a.jpg",
+      "sha": "ebd2bffb6bd6e0df54acb57921ed6a02483aeeff",
+      "size": 56526
+    },
+    {
+      "path": "reports/common-prosperity/frames/S49a.jpg",
+      "sha": "5d617149bfe6d56cff0e96cdc71b79c7069f213a",
+      "size": 33063
+    },
+    {
+      "path": "reports/common-prosperity/frames/S145b.jpg",
+      "sha": "5f090280c92df467df5642c350f86e4ddb5c3dfd",
+      "size": 27299
+    },
+    {
+      "path": "reports/common-prosperity/frames/S53b.jpg",
+      "sha": "a5f021c2d7784a40b0a54d6d6b1abfcad3850d73",
+      "size": 77630
+    },
+    {
+      "path": "reports/common-prosperity/frames/S153b.jpg",
+      "sha": "13504b9e50de7a470bbdb49f2dd00ee70b4cd838",
+      "size": 70600
+    },
+    {
+      "path": "reports/common-prosperity/frames/S04b.jpg",
+      "sha": "16613d2ba3653d1b039092f83ea158de281bb3b2",
+      "size": 54844
+    },
+    {
+      "path": "reports/common-prosperity/frames/S108a.jpg",
+      "sha": "c1f02fe7bf1f66f0488d74c92f41a6b002e70be5",
+      "size": 117098
+    },
+    {
+      "path": "reports/common-prosperity/frames/S08a.jpg",
+      "sha": "c2f33240030ae8f645d61981bfc215535e2642f2",
+      "size": 39830
+    },
+    {
+      "path": "reports/common-prosperity/frames/S104b.jpg",
+      "sha": "7596eb4799cd02353bb07a61eeaa570418be3ecb",
+      "size": 30499
+    },
+    {
+      "path": "reports/common-prosperity/frames/S90b.jpg",
+      "sha": "2215126824b20815d95f60a3c51a42971c4aafd0",
+      "size": 43874
+    },
+    {
+      "path": "reports/common-prosperity/frames/S173a.jpg",
+      "sha": "063a88f809273316e1383532e011e65c0f811fd2",
+      "size": 27041
+    },
+    {
+      "path": "reports/common-prosperity/frames/S73a.jpg",
+      "sha": "b5036f9daff1577d7c218cf18cd29c137a164e0d",
+      "size": 34657
+    },
+    {
+      "path": "reports/common-prosperity/frames/S124a.jpg",
+      "sha": "02981a3fa9235038bd1b98cbccedd60f691997c1",
+      "size": 53764
+    },
+    {
+      "path": "reports/common-prosperity/frames/S28b.jpg",
+      "sha": "56232be94497740bb84a0cbaf746cd601b7790cd",
+      "size": 64235
+    },
+    {
+      "path": "reports/common-prosperity/frames/S128b.jpg",
+      "sha": "96f9a237b24e26f30c7fffb08df779240ed8fa5e",
+      "size": 54005
+    },
+    {
+      "path": "reports/common-prosperity/frames/S24a.jpg",
+      "sha": "1a0466e9917899c0818fd004bbd15be41c1d3ac2",
+      "size": 69968
+    },
+    {
+      "path": "reports/common-prosperity/frames/S132a.jpg",
+      "sha": "e37f62aeb8b59c3cbbe2a73c9e2c60a1b11ba68e",
+      "size": 43714
+    },
+    {
+      "path": "reports/common-prosperity/frames/S32a.jpg",
+      "sha": "2f6485bdabbe9af1440ac679494663c5a54aca43",
+      "size": 42000
+    },
+    {
+      "path": "reports/common-prosperity/frames/S86b.jpg",
+      "sha": "e15ab4578d5cf825753019a3e573202b70f158a7",
+      "size": 62481
+    },
+    {
+      "path": "reports/common-prosperity/frames/S165a.jpg",
+      "sha": "fc5d1fdf7e56ee6efba2a7698fb881d049968206",
+      "size": 58363
+    },
+    {
+      "path": "reports/common-prosperity/frames/S69b.jpg",
+      "sha": "c7e36cad4cbf8d98c3b01ff04463baae14653c36",
+      "size": 35842
+    },
+    {
+      "path": "reports/common-prosperity/frames/S186b.jpg",
+      "sha": "cc5434ab11a719e094e142e9a4555803b7b7f8dd",
+      "size": 57930
+    },
+    {
+      "path": "reports/common-prosperity/frames/S169b.jpg",
+      "sha": "1849bba939e29c1e1d5c76a76959e866b489ea74",
+      "size": 63376
+    },
+    {
+      "path": "reports/common-prosperity/frames/S65a.jpg",
+      "sha": "de749d029b55ee1612c5dd2d1d2cbde967d77ef5",
+      "size": 54905
+    },
+    {
+      "path": "reports/common-prosperity/frames/S12a.jpg",
+      "sha": "19cf2ecaf87e1b0810698f8ce7c393cb6ca27580",
+      "size": 29701
+    },
+    {
+      "path": "reports/common-prosperity/frames/S112a.jpg",
+      "sha": "443ec1667e90ed4a9352d819c7619bc45c75e994",
+      "size": 56093
+    },
+    {
+      "path": "reports/common-prosperity/frames/S149b.jpg",
+      "sha": "c2e64bdf244a897dc9cfd64d460e24b0ea715ed9",
+      "size": 53208
+    },
+    {
+      "path": "reports/common-prosperity/frames/S45a.jpg",
+      "sha": "1b27b46332559544c3f1dfb4817bdc1e3cb8ddb1",
+      "size": 49808
+    },
+    {
+      "path": "reports/common-prosperity/frames/S145a.jpg",
+      "sha": "9f9a45cd53c2a8d94d5116a4363c9949aff2f8b3",
+      "size": 27420
+    },
+    {
+      "path": "reports/common-prosperity/frames/S49b.jpg",
+      "sha": "28b5ff099526c13bbf0be9764c19c5088a1dce77",
+      "size": 28532
+    },
+    {
+      "path": "reports/common-prosperity/frames/S53a.jpg",
+      "sha": "4cccff42150a4181bad6ed4261f183eac52d93d7",
+      "size": 85050
+    },
+    {
+      "path": "reports/common-prosperity/frames/S153a.jpg",
+      "sha": "5fa4a336dba8201c51d84b60fd4373c4222111ef",
+      "size": 71390
+    },
+    {
+      "path": "reports/common-prosperity/frames/S108b.jpg",
+      "sha": "83386b29ff98dfb953e4f733ed3d33cd5f2e72e2",
+      "size": 115270
+    },
+    {
+      "path": "reports/common-prosperity/frames/S04a.jpg",
+      "sha": "79f9426d06fe924c93043ac72338d4f820ec1376",
+      "size": 56353
+    },
+    {
+      "path": "reports/common-prosperity/frames/S104a.jpg",
+      "sha": "cb2ad0939fb808efa43c14bab28cdaae8cc0c2fe",
+      "size": 31035
+    },
+    {
+      "path": "reports/common-prosperity/frames/S08b.jpg",
+      "sha": "7a5dca1f0b368a3a49bb7ef42b914f7ea8f4a1ec",
+      "size": 40468
+    },
+    {
+      "path": "reports/common-prosperity/frames/S90a.jpg",
+      "sha": "ea7d8f6e8b77855182de8b93516a2a51b3c35f84",
+      "size": 51168
+    },
+    {
+      "path": "reports/common-prosperity/frames/S173b.jpg",
+      "sha": "336f176acd12dc356bb23bcfd77bcfe2201cb9fd",
+      "size": 27510
+    },
+    {
+      "path": "reports/common-prosperity/frames/S73b.jpg",
+      "sha": "cb6b4fff3db921e7355f135dd29cf8548e0ed361",
+      "size": 33306
+    },
+    {
+      "path": "reports/common-prosperity/frames/S28a.jpg",
+      "sha": "c293d6e26b873a94e3f026297ef09d06f138c5ab",
+      "size": 23063
+    },
+    {
+      "path": "reports/common-prosperity/frames/S124b.jpg",
+      "sha": "058151bd427e45f6189bd9a5851d0b48a3a18c81",
+      "size": 54545
+    },
+    {
+      "path": "reports/common-prosperity/frames/S24b.jpg",
+      "sha": "ac04154def62df93d82d35daf08c70ddcaae0a4d",
+      "size": 70669
+    },
+    {
+      "path": "reports/common-prosperity/frames/S128a.jpg",
+      "sha": "40ac5ce07dfc93215b9805825844832dfec91a55",
+      "size": 49032
+    },
+    {
+      "path": "reports/common-prosperity/frames/S132b.jpg",
+      "sha": "0b561e65e72fed3c06ade37ccfc179092c9ed57a",
+      "size": 45378
+    },
+    {
+      "path": "reports/common-prosperity/frames/S32b.jpg",
+      "sha": "96a62b7f14c5f0dfa53bbdeefbe9a016cb30848f",
+      "size": 45526
+    },
+    {
+      "path": "reports/common-prosperity/frames/S86a.jpg",
+      "sha": "e0994b0adaa1aed841b380d0ddecadea9342ace0",
+      "size": 59083
+    },
+    {
+      "path": "reports/common-prosperity/frames/S69a.jpg",
+      "sha": "98ded6cdc3dc3983340b27de472e795c8b5d953c",
+      "size": 41731
+    },
+    {
+      "path": "reports/common-prosperity/frames/S165b.jpg",
+      "sha": "ffb968aed96f90c09bb025e009cf8581aeca3697",
+      "size": 57187
+    },
+    {
+      "path": "reports/common-prosperity/frames/S186a.jpg",
+      "sha": "6e16a12be37d940c10f906c2dbb998f9e162e11e",
+      "size": 55498
+    },
+    {
+      "path": "reports/common-prosperity/frames/S65b.jpg",
+      "sha": "b672d7c2aa11e36c011825866782a0bc6b4db42d",
+      "size": 58018
+    },
+    {
+      "path": "reports/common-prosperity/frames/S169a.jpg",
+      "sha": "ee069c96ad1e5f3cecc29cbdd7c9d656a0255844",
+      "size": 20285
+    },
+    {
+      "path": "reports/common-prosperity/frames/S181b.jpg",
+      "sha": "f58947a753877f6640c2b864602102454e3049fb",
+      "size": 57045
+    },
+    {
+      "path": "reports/common-prosperity/frames/S62a.jpg",
+      "sha": "afed0221d4ca5d98745440e3e1530bbd6253fd20",
+      "size": 72928
+    },
+    {
+      "path": "reports/common-prosperity/frames/S81b.jpg",
+      "sha": "ebaa999547057809b7820d09bd67a24c0f4da975",
+      "size": 53768
+    },
+    {
+      "path": "reports/common-prosperity/frames/S162a.jpg",
+      "sha": "03eed7c6474e751c9d3bd1899d10a126e93ff868",
+      "size": 34785
+    },
+    {
+      "path": "reports/common-prosperity/frames/S139b.jpg",
+      "sha": "8189f35341a64729b60b4415c47dd0a269272cb2",
+      "size": 31877
+    },
+    {
+      "path": "reports/common-prosperity/frames/S35a.jpg",
+      "sha": "d95fd5f9cc41a3574878f1ac37356a66ff3906d9",
+      "size": 89636
+    },
+    {
+      "path": "reports/common-prosperity/frames/S135a.jpg",
+      "sha": "847fcb2df6ca9dd70dfe8613c695246650979e35",
+      "size": 60210
+    },
+    {
+      "path": "reports/common-prosperity/frames/S39b.jpg",
+      "sha": "0d96d7da0449713529f4bf0a9fabf1731cba6c7c",
+      "size": 71938
+    },
+    {
+      "path": "reports/common-prosperity/frames/S23a.jpg",
+      "sha": "6021f18550c4e8262785b9529e8b8d46896f73e8",
+      "size": 58644
+    },
+    {
+      "path": "reports/common-prosperity/frames/S123a.jpg",
+      "sha": "eb8894b455406eaac2515c7bb217115ebee49327",
+      "size": 44632
+    },
+    {
+      "path": "reports/common-prosperity/frames/S178b.jpg",
+      "sha": "a9a6f134effd6d821cae10b59fa687170b83b086",
+      "size": 27498
+    },
+    {
+      "path": "reports/common-prosperity/frames/S74a.jpg",
+      "sha": "2e2273bd185a9f77170a9b8297d85acffa34e834",
+      "size": 28260
+    },
+    {
+      "path": "reports/common-prosperity/frames/S97b.jpg",
+      "sha": "cf4f269a1c6c47c663cad3e6a3b9adafbd023322",
+      "size": 77202
+    },
+    {
+      "path": "reports/common-prosperity/frames/S174a.jpg",
+      "sha": "aee5eca753f36236d9e60df6f6a4bf914a55f318",
+      "size": 70240
+    },
+    {
+      "path": "reports/common-prosperity/frames/S78b.jpg",
+      "sha": "1435e507964dd10ddb527253a3d1eb1f8c834668",
+      "size": 46041
+    },
+    {
+      "path": "reports/common-prosperity/frames/S103b.jpg",
+      "sha": "cc9bc31a5e8f69eee43d3576497c5f0fcafb429f",
+      "size": 44935
+    },
+    {
+      "path": "reports/common-prosperity/frames/S03b.jpg",
+      "sha": "a0497b0626e1e93002b5ab6e1bda114ef314d673",
+      "size": 30674
+    },
+    {
+      "path": "reports/common-prosperity/frames/S58a.jpg",
+      "sha": "a7340c0c5a9337af0bed6666bb653df87620ece2",
+      "size": 94791
+    },
+    {
+      "path": "reports/common-prosperity/frames/S154b.jpg",
+      "sha": "70f0f8d33eb93357b93b3ff17ae93950b7919582",
+      "size": 75620
+    },
+    {
+      "path": "reports/common-prosperity/frames/S54b.jpg",
+      "sha": "3cd49d4b3ea0e0f46b07e3c7f63674097fc92798",
+      "size": 66810
+    },
+    {
+      "path": "reports/common-prosperity/frames/S158a.jpg",
+      "sha": "9efedc6949b47383ac1dd3b48371143c834aac9d",
+      "size": 29132
+    },
+    {
+      "path": "reports/common-prosperity/frames/S142b.jpg",
+      "sha": "fcbf3f297be824ec43a164e5566ce17b59b877b0",
+      "size": 51573
+    },
+    {
+      "path": "reports/common-prosperity/frames/S42b.jpg",
+      "sha": "7d6dbce0447065e3ecb977685df69ee7d8ae364c",
+      "size": 52873
+    },
+    {
+      "path": "reports/common-prosperity/frames/S19a.jpg",
+      "sha": "a7911ee143da57a8f5d846a491a5f217b0c6d99e",
+      "size": 61915
+    },
+    {
+      "path": "reports/common-prosperity/frames/S115b.jpg",
+      "sha": "400ac52ceaee5d29160638001ea95ea28504dea4",
+      "size": 24128
+    },
+    {
+      "path": "reports/common-prosperity/frames/S15b.jpg",
+      "sha": "14c1c5aab0a7f4e9324d270ebbd4840072bc6320",
+      "size": 78166
+    },
+    {
+      "path": "reports/common-prosperity/frames/S119a.jpg",
+      "sha": "f5e8ad9fea173f2a2865857e8df7af1a0414261f",
+      "size": 51246
+    },
+    {
+      "path": "reports/common-prosperity/frames/S181a.jpg",
+      "sha": "6cdde504dabb602c5f203ba0b9500d4d16201063",
+      "size": 57483
+    },
+    {
+      "path": "reports/common-prosperity/frames/S62b.jpg",
+      "sha": "f2d5643e6ec16c63972089a85408d5e612d54509",
+      "size": 71469
+    },
+    {
+      "path": "reports/common-prosperity/frames/S81a.jpg",
+      "sha": "1fcca2b47b631f12837ccb3f06e668bdd3a667e6",
+      "size": 53918
+    },
+    {
+      "path": "reports/common-prosperity/frames/S162b.jpg",
+      "sha": "5d31e96d156fe3590479c16a8947f4af5a49bafe",
+      "size": 33896
+    },
+    {
+      "path": "reports/common-prosperity/frames/S35b.jpg",
+      "sha": "c708bf2daeb5798b0cb90c4ec1551e522769b5f3",
+      "size": 91005
+    },
+    {
+      "path": "reports/common-prosperity/frames/S139a.jpg",
+      "sha": "52896c1b23cf9aa5bffe70645fd929150ba1dade",
+      "size": 32746
+    },
+    {
+      "path": "reports/common-prosperity/frames/S39a.jpg",
+      "sha": "7712383c3271ae633902a6eaaa6770e21dc3bcef",
+      "size": 71326
+    },
+    {
+      "path": "reports/common-prosperity/frames/S135b.jpg",
+      "sha": "39ac55adfd26ee8dc3d520caade169261c6303bf",
+      "size": 59887
+    },
+    {
+      "path": "reports/common-prosperity/frames/S23b.jpg",
+      "sha": "f2b502e53aa5d1db78ea6990d049785d48ad6e32",
+      "size": 58252
+    },
+    {
+      "path": "reports/common-prosperity/frames/S123b.jpg",
+      "sha": "98d77d8058b620a6f540b3cffd5f979b19747a56",
+      "size": 42680
+    },
+    {
+      "path": "reports/common-prosperity/frames/S74b.jpg",
+      "sha": "98ffec602906a022a5172c1c75983b6f36486cf4",
+      "size": 31127
+    },
+    {
+      "path": "reports/common-prosperity/frames/S178a.jpg",
+      "sha": "e3ed3508b410ac792230350c3aafe0ae02e9cc05",
+      "size": 25046
+    },
+    {
+      "path": "reports/common-prosperity/frames/S97a.jpg",
+      "sha": "8909398fdec3b00672ce720689790084c911edc9",
+      "size": 80491
+    },
+    {
+      "path": "reports/common-prosperity/frames/S78a.jpg",
+      "sha": "5b3e5a2a45a85b47372c5cd312f0e4415cc20415",
+      "size": 43683
+    },
+    {
+      "path": "reports/common-prosperity/frames/S174b.jpg",
+      "sha": "05b36a4b35355cda7121d45cf286e75b516b9cda",
+      "size": 71153
+    },
+    {
+      "path": "reports/common-prosperity/frames/S103a.jpg",
+      "sha": "09c24d0d17544a0f08c10fddf77240e8fe81f84c",
+      "size": 48080
+    },
+    {
+      "path": "reports/common-prosperity/frames/S03a.jpg",
+      "sha": "c1ee1e226914b22e22bba1d2fedc5073061ffde0",
+      "size": 38073
+    },
+    {
+      "path": "reports/common-prosperity/frames/S154a.jpg",
+      "sha": "24fb081e8600f32e2a6cc40a007eeff912c419e1",
+      "size": 44548
+    },
+    {
+      "path": "reports/common-prosperity/frames/S58b.jpg",
+      "sha": "502f8654142e8d86ea23e7f8fa96b236f594eb73",
+      "size": 92237
+    },
+    {
+      "path": "reports/common-prosperity/frames/S158b.jpg",
+      "sha": "16c0d8f013ee1437fa20228df15386a6cb8593b1",
+      "size": 31441
+    },
+    {
+      "path": "reports/common-prosperity/frames/S54a.jpg",
+      "sha": "c31bd8e1a9375cdb9be347a0e01b3087a46d72ca",
+      "size": 66721
+    },
+    {
+      "path": "reports/common-prosperity/frames/S142a.jpg",
+      "sha": "ad53b1bf2452970e76f76e9eb3108f1228a198ba",
+      "size": 50733
+    },
+    {
+      "path": "reports/common-prosperity/frames/S42a.jpg",
+      "sha": "afe5b66eed90d4fb1b03f67296ee835f475a0cbf",
+      "size": 54178
+    },
+    {
+      "path": "reports/common-prosperity/frames/S115a.jpg",
+      "sha": "380c1a721d8eef722bae7706d3eb76b870186a16",
+      "size": 22422
+    },
+    {
+      "path": "reports/common-prosperity/frames/S19b.jpg",
+      "sha": "bface775fe7d5b4f42a8b5c7800c3860b5cdff56",
+      "size": 61910
+    },
+    {
+      "path": "reports/common-prosperity/frames/S119b.jpg",
+      "sha": "ce75e4ff7bbb5c23f3c57a2f2626f2883c6c0abe",
+      "size": 50124
+    },
+    {
+      "path": "reports/common-prosperity/frames/S15a.jpg",
+      "sha": "8bab9ceea0b4c4bd8956173fb82ebefe016846e9",
+      "size": 73972
+    },
+    {
+      "path": "reports/common-prosperity/frames/S118b.jpg",
+      "sha": "609e7018ddca8fd9e3aba7cb3e4149b819ccdfec",
+      "size": 60745
+    },
+    {
+      "path": "reports/common-prosperity/frames/S14a.jpg",
+      "sha": "db39fcb50b4bc7116d655bf82746875dd3b753a8",
+      "size": 48240
+    },
+    {
+      "path": "reports/common-prosperity/frames/S114a.jpg",
+      "sha": "3e9c7300fadeb8d5b05178cdba477ee649a72533",
+      "size": 63344
+    },
+    {
+      "path": "reports/common-prosperity/frames/S18b.jpg",
+      "sha": "5b99130e4b9332438e3a4cc5554306a6df4a4f59",
+      "size": 52090
+    },
+    {
+      "path": "reports/common-prosperity/frames/S43a.jpg",
+      "sha": "d9218e7f3492b633b8a1a382b685efb6aac4e5cd",
+      "size": 48173
+    },
+    {
+      "path": "reports/common-prosperity/frames/S143a.jpg",
+      "sha": "6685893592711287de349794d26c84e43c4db491",
+      "size": 71466
+    },
+    {
+      "path": "reports/common-prosperity/frames/S159b.jpg",
+      "sha": "62ade1d004c9f9fa0e6c54bcde2d01394f42dd04",
+      "size": 59067
+    },
+    {
+      "path": "reports/common-prosperity/frames/S55a.jpg",
+      "sha": "750d1fdb0e796d4d02337b90fea7c43d77592d2e",
+      "size": 63158
+    },
+    {
+      "path": "reports/common-prosperity/frames/S155a.jpg",
+      "sha": "a6e35096c390c00c3493a31105e413ceed18cba1",
+      "size": 99696
+    },
+    {
+      "path": "reports/common-prosperity/frames/S59b.jpg",
+      "sha": "ac6cbb50b5d3846deda4c65a0ac70ec02cac9ee7",
+      "size": 55754
+    },
+    {
+      "path": "reports/common-prosperity/frames/S02a.jpg",
+      "sha": "a2190a03570817b04f407cb814b46eed25f200f3",
+      "size": 47044
+    },
+    {
+      "path": "reports/common-prosperity/frames/S102a.jpg",
+      "sha": "ca0c7f0b862a6fe0818cc414dfd8fc257da6c7c4",
+      "size": 38299
+    },
+    {
+      "path": "reports/common-prosperity/frames/S96a.jpg",
+      "sha": "1b909037ed54a5f6307865ecf06b4eb0377184ce",
+      "size": 67707
+    },
+    {
+      "path": "reports/common-prosperity/frames/S79a.jpg",
+      "sha": "b76391366f46861a1bf1fcc88172f6f86f3c44cc",
+      "size": 29480
+    },
+    {
+      "path": "reports/common-prosperity/frames/S175b.jpg",
+      "sha": "cba6090a4d46305ab6b83e499459b37c66a0a421",
+      "size": 40862
+    },
+    {
+      "path": "reports/common-prosperity/frames/S75b.jpg",
+      "sha": "f570bc6813c1b5262a1566978b746101e4ed5a7a",
+      "size": 32891
+    },
+    {
+      "path": "reports/common-prosperity/frames/S179a.jpg",
+      "sha": "cc53e00e2f7bfe0c01b691adc159c504e2f84d0f",
+      "size": 78181
+    },
+    {
+      "path": "reports/common-prosperity/frames/S122b.jpg",
+      "sha": "cb10a57194160330408e1a9424ca7352a6b0f6d2",
+      "size": 53824
+    },
+    {
+      "path": "reports/common-prosperity/frames/S22b.jpg",
+      "sha": "f02e421442ea858f76edb2399397b32baee260f5",
+      "size": 59152
+    },
+    {
+      "path": "reports/common-prosperity/frames/S38a.jpg",
+      "sha": "a3f741444c26cdb7df5618f24a4866b051e9df96",
+      "size": 82924
+    },
+    {
+      "path": "reports/common-prosperity/frames/S134b.jpg",
+      "sha": "913ff560041283660f332bb12e808b8d0b361d0d",
+      "size": 79648
+    },
+    {
+      "path": "reports/common-prosperity/frames/S34b.jpg",
+      "sha": "653cb07a5ab7b2b3872f7824d5c40ec2985a2b49",
+      "size": 101549
+    },
+    {
+      "path": "reports/common-prosperity/frames/S138a.jpg",
+      "sha": "32cfd47862d69578692c60f2006b467ce36fd9ee",
+      "size": 64948
+    },
+    {
+      "path": "reports/common-prosperity/frames/S80a.jpg",
+      "sha": "9f4a5c495e07d5207a5bacb572bfa199e0fd9eed",
+      "size": 32419
+    },
+    {
+      "path": "reports/common-prosperity/frames/S163b.jpg",
+      "sha": "bedbda811a700bacbc395a58954bd54c1b35cf42",
+      "size": 63402
+    },
+    {
+      "path": "reports/common-prosperity/frames/S180a.jpg",
+      "sha": "23225b596763ce208357b65ac9a3f169ebe98f42",
+      "size": 69085
+    },
+    {
+      "path": "reports/common-prosperity/frames/S63b.jpg",
+      "sha": "99644a59673576f95fd7302d8e6fc8b973191e30",
+      "size": 38593
+    },
+    {
+      "path": "reports/common-prosperity/frames/S14b.jpg",
+      "sha": "9fdede531bf5cd259e556a44abceb4a84bcaffc7",
+      "size": 50681
+    },
+    {
+      "path": "reports/common-prosperity/frames/S118a.jpg",
+      "sha": "9c50d631dcda3d02137b7854cbfa04f78eb5f667",
+      "size": 57627
+    },
+    {
+      "path": "reports/common-prosperity/frames/S18a.jpg",
+      "sha": "bdc472e591a63ff91e67fd4c9bff153be349f869",
+      "size": 26737
+    },
+    {
+      "path": "reports/common-prosperity/frames/S114b.jpg",
+      "sha": "bb810eac97c930c261ecd96a865bc55350ae0aca",
+      "size": 60486
+    },
+    {
+      "path": "reports/common-prosperity/frames/S43b.jpg",
+      "sha": "5723a185aa898a676edd1c259bc9809bbace7309",
+      "size": 47424
+    },
+    {
+      "path": "reports/common-prosperity/frames/S143b.jpg",
+      "sha": "090b03b7804ba19b4106fcd907deca3d3991690c",
+      "size": 66934
+    },
+    {
+      "path": "reports/common-prosperity/frames/S55b.jpg",
+      "sha": "bbfc88353499e9c8321dc75620aa615e9e4bdafb",
+      "size": 69518
+    },
+    {
+      "path": "reports/common-prosperity/frames/S159a.jpg",
+      "sha": "42a93f1afa5e1e1334b2d7469728d82420bf4160",
+      "size": 104604
+    },
+    {
+      "path": "reports/common-prosperity/frames/S59a.jpg",
+      "sha": "fafba8e56d0323b18dbd0b2589011296cb1662e7",
+      "size": 46317
+    },
+    {
+      "path": "reports/common-prosperity/frames/S155b.jpg",
+      "sha": "aeaa5e45f8fc35ce49deb70e6f3093f3714876e4",
+      "size": 77399
+    },
+    {
+      "path": "reports/common-prosperity/frames/S02b.jpg",
+      "sha": "17da0b152650af09c32b58ef555c89f2195b35fa",
+      "size": 51741
+    },
+    {
+      "path": "reports/common-prosperity/frames/S102b.jpg",
+      "sha": "776edc907a0e78813efbc97461e7ea4dda246042",
+      "size": 37230
+    },
+    {
+      "path": "reports/common-prosperity/frames/S96b.jpg",
+      "sha": "cbcc80eea8d03b4edbe5081877b7cfeca8762d42",
+      "size": 67977
+    },
+    {
+      "path": "reports/common-prosperity/frames/S175a.jpg",
+      "sha": "224023f55f5855b9c8c4948a01b12a1d1ff681f6",
+      "size": 35292
+    },
+    {
+      "path": "reports/common-prosperity/frames/S79b.jpg",
+      "sha": "0670bcf51003a9ffbf87fce78b23dae9e37e8dd9",
+      "size": 29767
+    },
+    {
+      "path": "reports/common-prosperity/frames/S179b.jpg",
+      "sha": "7250cf9362f035d2489b9dceea481f78ebee30aa",
+      "size": 82429
+    },
+    {
+      "path": "reports/common-prosperity/frames/S75a.jpg",
+      "sha": "bc109a9ce323a94358740685a6b9ffff3d5af86a",
+      "size": 46847
+    },
+    {
+      "path": "reports/common-prosperity/frames/S122a.jpg",
+      "sha": "4cb454823e4ad13d6889c052e15e4aaa1608bc69",
+      "size": 51878
+    },
+    {
+      "path": "reports/common-prosperity/frames/S22a.jpg",
+      "sha": "08271961935911e04d4dec29ecaa0e69962ab182",
+      "size": 65292
+    },
+    {
+      "path": "reports/common-prosperity/frames/S134a.jpg",
+      "sha": "ca2fb66363f9e325a6f0da1bd23766bbfec983df",
+      "size": 87085
+    },
+    {
+      "path": "reports/common-prosperity/frames/S38b.jpg",
+      "sha": "e803985cee6a7870d0e4b51219f80206bb06ddce",
+      "size": 78340
+    },
+    {
+      "path": "reports/common-prosperity/frames/S138b.jpg",
+      "sha": "5e091bf7046758b75eef454eca4297cb79b8796d",
+      "size": 62530
+    },
+    {
+      "path": "reports/common-prosperity/frames/S34a.jpg",
+      "sha": "c08139b8d0467274773f1facbc8e79ca2844c2e2",
+      "size": 99996
+    },
+    {
+      "path": "reports/common-prosperity/frames/S80b.jpg",
+      "sha": "b830631558441963c97c9832d12b38967926ae76",
+      "size": 32967
+    },
+    {
+      "path": "reports/common-prosperity/frames/S163a.jpg",
+      "sha": "120a3676b11bf39404ebd3ffe2474dd5e5fbf387",
+      "size": 62830
+    },
+    {
+      "path": "reports/common-prosperity/frames/S180b.jpg",
+      "sha": "9551449c65ca93b2cf4a1bd7a6fa1612ef44730b",
+      "size": 63319
+    },
+    {
+      "path": "reports/common-prosperity/frames/S63a.jpg",
+      "sha": "3166db1670a38615e9e6a8a2a8ca6f57db3b2bc8",
+      "size": 39048
+    },
+    {
+      "path": "reports/common-prosperity/frames/S17b.jpg",
+      "sha": "19d6089ce7ff2b4a498a1fdb010b42b1073f9c66",
+      "size": 71791
+    },
+    {
+      "path": "reports/common-prosperity/frames/S117b.jpg",
+      "sha": "e9330611a5e17b269ecca5da564cddbf961a8ba0",
+      "size": 73162
+    },
+    {
+      "path": "reports/common-prosperity/frames/S40b.jpg",
+      "sha": "97c0b44e07e540ba4881494e7e89bcd570e8b13f",
+      "size": 70284
+    },
+    {
+      "path": "reports/common-prosperity/frames/S140b.jpg",
+      "sha": "4efb01f68f67d7432ca8f9a27714d452c0f37c9b",
+      "size": 80361
+    },
+    {
+      "path": "reports/common-prosperity/frames/S56b.jpg",
+      "sha": "9eb045c1b0de99a0e6870d1fa2501235aa19c3c7",
+      "size": 68931
+    },
+    {
+      "path": "reports/common-prosperity/frames/S156b.jpg",
+      "sha": "57d44e3bdf4b7c4d68acbe43325bf6ce2ccf279d",
+      "size": 61758
+    },
+    {
+      "path": "reports/common-prosperity/frames/S01b.jpg",
+      "sha": "8328b15510e6293f8fc9e86397d8de2d218a18ee",
+      "size": 79914
+    },
+    {
+      "path": "reports/common-prosperity/frames/S101b.jpg",
+      "sha": "d0541600f2f75b0651d667d5574c9aafab1bea91",
+      "size": 83401
+    },
+    {
+      "path": "reports/common-prosperity/frames/S176a.jpg",
+      "sha": "5f17cae107d009cc81460661b660f7f8b1119470",
+      "size": 22073
+    },
+    {
+      "path": "reports/common-prosperity/frames/S95b.jpg",
+      "sha": "5c6adf73ef930763a76469f92782ccdc37fdc916",
+      "size": 23995
+    },
+    {
+      "path": "reports/common-prosperity/frames/S76a.jpg",
+      "sha": "5256775185fdca2d6fb246839f0d78cc7c96f4e0",
+      "size": 28987
+    },
+    {
+      "path": "reports/common-prosperity/frames/S99a.jpg",
+      "sha": "aacf3092dae3757f7ec503367ad36078f7615b8e",
+      "size": 47321
+    },
+    {
+      "path": "reports/common-prosperity/frames/S121a.jpg",
+      "sha": "ed8ddb273721a3fe2b6a2d9493855c6d4f682e55",
+      "size": 63116
+    },
+    {
+      "path": "reports/common-prosperity/frames/S21a.jpg",
+      "sha": "e1ccf88c27840cf7e41bde0436fedb2d9e954e4c",
+      "size": 53861
+    },
+    {
+      "path": "reports/common-prosperity/frames/S137a.jpg",
+      "sha": "d2d4554020b9be529e20eaeb5b455ac00bf96fab",
+      "size": 33416
+    },
+    {
+      "path": "reports/common-prosperity/frames/S37a.jpg",
+      "sha": "b43ea8afa1a3ca4e315ae3db44632ebb89ef4668",
+      "size": 82676
+    },
+    {
+      "path": "reports/common-prosperity/frames/S160a.jpg",
+      "sha": "abfa98881e7c3b2158bda276b05ca01feef6f6fe",
+      "size": 61576
+    },
+    {
+      "path": "reports/common-prosperity/frames/S83b.jpg",
+      "sha": "c56ba5bc87a28d753fec32f858f3e32c771895ae",
+      "size": 46666
+    },
+    {
+      "path": "reports/common-prosperity/frames/S60a.jpg",
+      "sha": "19ad818c618c9e250082ddd10ddfd36b079b374b",
+      "size": 91137
+    },
+    {
+      "path": "reports/common-prosperity/frames/S183b.jpg",
+      "sha": "ab9f2d1de49ab3cf736b328428891a161b0b985f",
+      "size": 57660
+    },
+    {
+      "path": "reports/common-prosperity/frames/S17a.jpg",
+      "sha": "c19b444fa014f50a0f1b36c1ea42d4966cf0214e",
+      "size": 73800
+    },
+    {
+      "path": "reports/common-prosperity/frames/S117a.jpg",
+      "sha": "ceec115c0fe3a532e2ea1f08f729612aa2e0c004",
+      "size": 75466
+    },
+    {
+      "path": "reports/common-prosperity/frames/S40a.jpg",
+      "sha": "7906f26da416e661c6c56ded00cffa6c2ac66fcf",
+      "size": 69736
+    },
+    {
+      "path": "reports/common-prosperity/frames/S140a.jpg",
+      "sha": "96facfc3b32d37374610e8654549354ed1da1ad2",
+      "size": 81635
+    },
+    {
+      "path": "reports/common-prosperity/frames/S56a.jpg",
+      "sha": "cd0c2d15021f2b1eae247c6bfdb0a711789b4f82",
+      "size": 34343
+    },
+    {
+      "path": "reports/common-prosperity/frames/S156a.jpg",
+      "sha": "9765491ef39dc2215b379de07fffcd15faaa8bd5",
+      "size": 61058
+    },
+    {
+      "path": "reports/common-prosperity/frames/S01a.jpg",
+      "sha": "ef465abc01901e971b448dfb4ccbc9d3fdc75100",
+      "size": 82151
+    },
+    {
+      "path": "reports/common-prosperity/frames/S101a.jpg",
+      "sha": "e62af05e43c691708888af245901244ea4c74290",
+      "size": 82592
+    },
+    {
+      "path": "reports/common-prosperity/frames/S176b.jpg",
+      "sha": "6d773db5b822e1d4a30a94f676d99c7d86e81431",
+      "size": 54598
+    },
+    {
+      "path": "reports/common-prosperity/frames/S95a.jpg",
+      "sha": "36b2d0366176ab960304acfaaad854ae1569e531",
+      "size": 41759
+    },
+    {
+      "path": "reports/common-prosperity/frames/S76b.jpg",
+      "sha": "f60dcd127ebda7e6380e332990d46b71f0d77587",
+      "size": 23271
+    },
+    {
+      "path": "reports/common-prosperity/frames/S99b.jpg",
+      "sha": "98140e4965e85647c75a5d8dc7ec4757d81270dd",
+      "size": 54068
+    },
+    {
+      "path": "reports/common-prosperity/frames/S121b.jpg",
+      "sha": "9e7d535110fcc28c0d4047e26e6070a50a3c5e7f",
+      "size": 61758
+    },
+    {
+      "path": "reports/common-prosperity/frames/S21b.jpg",
+      "sha": "b88c66a25cb0a025f1a9a2ee28cde39354e9d751",
+      "size": 52472
+    },
+    {
+      "path": "reports/common-prosperity/frames/S137b.jpg",
+      "sha": "76d3a0f5b297bb2c37342eb9cf6dd8875e880084",
+      "size": 28816
+    },
+    {
+      "path": "reports/common-prosperity/frames/S37b.jpg",
+      "sha": "12a8b40f4da2e29037b274ba006395b4907347db",
+      "size": 83878
+    },
+    {
+      "path": "reports/common-prosperity/frames/S160b.jpg",
+      "sha": "dd45f6974d69af1b584c014d05e7d000385dc102",
+      "size": 66618
+    },
+    {
+      "path": "reports/common-prosperity/frames/S83a.jpg",
+      "sha": "434d06d630b207b4134ea5f1ce3ee620ae20ad94",
+      "size": 47399
+    },
+    {
+      "path": "reports/common-prosperity/frames/S60b.jpg",
+      "sha": "11491a7e3994dc9a9e39b62a5bfdd6840224915d",
+      "size": 89384
+    },
+    {
+      "path": "reports/common-prosperity/frames/S183a.jpg",
+      "sha": "17fc5077089e5d75ea7958b927bb5bd10179abbc",
+      "size": 58551
+    },
+    {
+      "path": "reports/common-prosperity/frames/S61b.jpg",
+      "sha": "9c366cf9f8d79841d8c867fe7483cb7538fa712e",
+      "size": 43153
+    },
+    {
+      "path": "reports/common-prosperity/frames/S182a.jpg",
+      "sha": "47c569b1085bcc344d5ca9bd352e286f5ac393a6",
+      "size": 70660
+    },
+    {
+      "path": "reports/common-prosperity/frames/S161b.jpg",
+      "sha": "f124603fa57de1b8ba74a04b2e08b12438446f38",
+      "size": 23545
+    },
+    {
+      "path": "reports/common-prosperity/frames/S82a.jpg",
+      "sha": "a2d2a92901af53306510a22d6352632e5bf3b724",
+      "size": 56068
+    },
+    {
+      "path": "reports/common-prosperity/frames/S36b.jpg",
+      "sha": "6a42bbba1ca9b480ad0cd8ddc35609dcf67470d9",
+      "size": 49720
+    },
+    {
+      "path": "reports/common-prosperity/frames/S136b.jpg",
+      "sha": "10e5e501c11afb32d6de54c688cdacfdcc4b7108",
+      "size": 43022
+    },
+    {
+      "path": "reports/common-prosperity/frames/S20b.jpg",
+      "sha": "c71adf60671999fd1d5e514112bc533beb935fd4",
+      "size": 65860
+    },
+    {
+      "path": "reports/common-prosperity/frames/S120b.jpg",
+      "sha": "f2fba9af3007d9e3340fe70438c6870b98a3b6fb",
+      "size": 68730
+    },
+    {
+      "path": "reports/common-prosperity/frames/S77b.jpg",
+      "sha": "ea6f581b36ec0c5d98243a769a7f8eefc2ef8650",
+      "size": 76287
+    },
+    {
+      "path": "reports/common-prosperity/frames/S98b.jpg",
+      "sha": "2ad9b8e0ef18ce446c367eb721dafc92530132a7",
+      "size": 84257
+    },
+    {
+      "path": "reports/common-prosperity/frames/S177b.jpg",
+      "sha": "c80711b24c20686691ab923ec54d620fe75446ed",
+      "size": 75686
+    },
+    {
+      "path": "reports/common-prosperity/frames/S94a.jpg",
+      "sha": "db54078ca0f63db16327bbe5599a43ed415096ea",
+      "size": 25895
+    },
+    {
+      "path": "reports/common-prosperity/frames/S100a.jpg",
+      "sha": "8e441c134a4e4038875fa8adcf841ecaeabab51e",
+      "size": 85656
+    },
+    {
+      "path": "reports/common-prosperity/frames/S157a.jpg",
+      "sha": "c523c8bf2130b7a455fe937b5cf1ad245cca3b1e",
+      "size": 49991
+    },
+    {
+      "path": "reports/common-prosperity/frames/S57a.jpg",
+      "sha": "714ef069a2dcc7796805f0bd8c33fa7e20d03bd8",
+      "size": 76306
+    },
+    {
+      "path": "reports/common-prosperity/frames/S141a.jpg",
+      "sha": "6be68e1d555304af8350e3484341c1b1a408af6a",
+      "size": 51670
+    },
+    {
+      "path": "reports/common-prosperity/frames/S41a.jpg",
+      "sha": "15512688f9c98519ddbae890de2e3b340f0f39fb",
+      "size": 57126
+    },
+    {
+      "path": "reports/common-prosperity/frames/S116a.jpg",
+      "sha": "1965ef32573a3d55b8f4834c0e00c543dba55079",
+      "size": 81635
+    },
+    {
+      "path": "reports/common-prosperity/frames/S16a.jpg",
+      "sha": "816905fedbdb11f0512fd1a1430a7a4323ba0f0b",
+      "size": 85763
+    },
+    {
+      "path": "reports/common-prosperity/frames/S61a.jpg",
+      "sha": "720c06cfdab6f90c7ec1569dcdf0744f06812bd1",
+      "size": 39567
+    },
+    {
+      "path": "reports/common-prosperity/frames/S182b.jpg",
+      "sha": "8e4f73b6f3d77caf78d2cfe6557549833fddbd1c",
+      "size": 69309
+    },
+    {
+      "path": "reports/common-prosperity/frames/S161a.jpg",
+      "sha": "150cc8d76f9ca4fbf153a23c0f7a301c992f0eb6",
+      "size": 18949
+    },
+    {
+      "path": "reports/common-prosperity/frames/S82b.jpg",
+      "sha": "5987663157dea0d5868484fc903d932b542c592b",
+      "size": 60399
+    },
+    {
+      "path": "reports/common-prosperity/frames/S36a.jpg",
+      "sha": "244701f97a5a5630907e2cc10d624e2a1426e390",
+      "size": 44260
+    },
+    {
+      "path": "reports/common-prosperity/frames/S136a.jpg",
+      "sha": "eefb279462cab46ac772a41859c38167c9cfdb12",
+      "size": 41887
+    },
+    {
+      "path": "reports/common-prosperity/frames/S20a.jpg",
+      "sha": "dbbe7c8c1299183039811526de936841306e798c",
+      "size": 65304
+    },
+    {
+      "path": "reports/common-prosperity/frames/S120a.jpg",
+      "sha": "4ef8e369a2e288a842128db11aaec705cf947def",
+      "size": 65276
+    },
+    {
+      "path": "reports/common-prosperity/frames/S77a.jpg",
+      "sha": "34cf1d68409acfaa73d51c2b6c3355a1c4587523",
+      "size": 81789
+    },
+    {
+      "path": "reports/common-prosperity/frames/S98a.jpg",
+      "sha": "ec07a9221301d23442dad64b272c0496a40de2bb",
+      "size": 80290
+    },
+    {
+      "path": "reports/common-prosperity/frames/S177a.jpg",
+      "sha": "1ca52aba9ec4a223c29feea62b06250caec1b5c2",
+      "size": 74417
+    },
+    {
+      "path": "reports/common-prosperity/frames/S94b.jpg",
+      "sha": "02154f3564047b548bc70df008460c97d4afefe3",
+      "size": 27099
+    },
+    {
+      "path": "reports/common-prosperity/frames/S100b.jpg",
+      "sha": "fef4708104a7792941c9e392e24596f54c95b234",
+      "size": 80653
+    },
+    {
+      "path": "reports/common-prosperity/frames/S157b.jpg",
+      "sha": "70d9b0c8dc5d8bb218f637c4e13683599f8bc7b2",
+      "size": 52448
+    },
+    {
+      "path": "reports/common-prosperity/frames/S57b.jpg",
+      "sha": "8c4a7b7b679fff3105ac9c2954a3fb19518ab09b",
+      "size": 58299
+    },
+    {
+      "path": "reports/common-prosperity/frames/S141b.jpg",
+      "sha": "f47de289d14ad768e7a253ac783e187a05b9af7f",
+      "size": 49070
+    },
+    {
+      "path": "reports/common-prosperity/frames/S41b.jpg",
+      "sha": "07017b13510d277ef383f8d89e9859c3621ca2cf",
+      "size": 62153
+    },
+    {
+      "path": "reports/common-prosperity/frames/S116b.jpg",
+      "sha": "ebeee8430736a274f933c13446e8f45dacb6579a",
+      "size": 84861
+    },
+    {
+      "path": "reports/common-prosperity/frames/S16b.jpg",
+      "sha": "c7141d9fdafb95f9d6bf9b1a6fc60821938b422c",
+      "size": 80771
+    },
+    {
+      "path": "reports/common-prosperity/frames/S11a.jpg",
+      "sha": "9736c33a3925e119bb488e4944beef7073b5056c",
+      "size": 26739
+    },
+    {
+      "path": "reports/common-prosperity/frames/S111a.jpg",
+      "sha": "9a610091a9793d77fd66aee26260e57199454606",
+      "size": 73886
+    },
+    {
+      "path": "reports/common-prosperity/frames/S46a.jpg",
+      "sha": "c99f5c98870ea1a5c4b9fcf13f5720b082d1fd9d",
+      "size": 36105
+    },
+    {
+      "path": "reports/common-prosperity/frames/S146a.jpg",
+      "sha": "ee65aed4aaae45bed0a272048c4aa331d79b7b45",
+      "size": 48014
+    },
+    {
+      "path": "reports/common-prosperity/frames/S50a.jpg",
+      "sha": "7d90da1825ee5f6d08d79971d359b470f70c9a12",
+      "size": 21421
+    },
+    {
+      "path": "reports/common-prosperity/frames/S150a.jpg",
+      "sha": "e513b55100deb041cf4bf0569e057e9171c306a6",
+      "size": 82899
+    },
+    {
+      "path": "reports/common-prosperity/frames/S07a.jpg",
+      "sha": "d411b9364b7f63edeb7f4decc318bf1d33a13e03",
+      "size": 62391
+    },
+    {
+      "path": "reports/common-prosperity/frames/S107a.jpg",
+      "sha": "2f25c13de56aa42c0ac10e25ec1f16bdf9bf74b0",
+      "size": 54077
+    },
+    {
+      "path": "reports/common-prosperity/frames/S170b.jpg",
+      "sha": "db2b02f43498cfdd9da9d4f62943941a9a900d51",
+      "size": 83865
+    },
+    {
+      "path": "reports/common-prosperity/frames/S93a.jpg",
+      "sha": "4cb0a6c19892f31d28e72e5f506fce0d6f487de7",
+      "size": 50927
+    },
+    {
+      "path": "reports/common-prosperity/frames/S70b.jpg",
+      "sha": "476671b1cdf33676f9e23032dde91c0c227d06b2",
+      "size": 46773
+    },
+    {
+      "path": "reports/common-prosperity/frames/S127b.jpg",
+      "sha": "bf232a94a0e9ef3117c0b9361487f0fcd867f303",
+      "size": 65284
+    },
+    {
+      "path": "reports/common-prosperity/frames/S27b.jpg",
+      "sha": "2effbdc0dea68db8cada87415ba108fa1794fc40",
+      "size": 86750
+    },
+    {
+      "path": "reports/common-prosperity/frames/S131b.jpg",
+      "sha": "e5a544ef597d255499db5401404f25c201814874",
+      "size": 42690
+    },
+    {
+      "path": "reports/common-prosperity/frames/S31b.jpg",
+      "sha": "50f940e0ba73a9afb07101b29a3e90f95f43ef62",
+      "size": 76144
+    },
+    {
+      "path": "reports/common-prosperity/frames/S166b.jpg",
+      "sha": "987b93d7e2f317b75300eb3b2a0f96f20fe3911a",
+      "size": 60074
+    },
+    {
+      "path": "reports/common-prosperity/frames/S85a.jpg",
+      "sha": "6bc8ca5ad20d69fe3813793ad79f8831a9f5521b",
+      "size": 47163
+    },
+    {
+      "path": "reports/common-prosperity/frames/S66b.jpg",
+      "sha": "5a48608d1f8f24643f495ad4734dacf0ca5e4118",
+      "size": 49260
+    },
+    {
+      "path": "reports/common-prosperity/frames/S89b.jpg",
+      "sha": "222a77f62b361147290608f46a80ae2cd6540661",
+      "size": 57797
+    },
+    {
+      "path": "reports/common-prosperity/frames/S185a.jpg",
+      "sha": "7d8f59bde5e2c3019381701b5a7161b5d821ae3b",
+      "size": 47495
+    },
+    {
+      "path": "reports/common-prosperity/frames/S11b.jpg",
+      "sha": "33d6ebc4fc55c1b7eab240c3d8996331b1967025",
+      "size": 28054
+    },
+    {
+      "path": "reports/common-prosperity/frames/S111b.jpg",
+      "sha": "035a0c42125631d9c2c999b0f461a631b5edc756",
+      "size": 77257
+    },
+    {
+      "path": "reports/common-prosperity/frames/S46b.jpg",
+      "sha": "f9b91d75c0653af509276889962ef61de81fa9c3",
+      "size": 38522
+    },
+    {
+      "path": "reports/common-prosperity/frames/S146b.jpg",
+      "sha": "48858528d11b3ca3af86a41303529dd112e113a8",
+      "size": 47094
+    },
+    {
+      "path": "reports/common-prosperity/frames/S50b.jpg",
+      "sha": "1bcb5be567b31b8009445a3755bc658bba54159e",
+      "size": 59297
+    },
+    {
+      "path": "reports/common-prosperity/frames/S150b.jpg",
+      "sha": "e19adba846100279a9e00e91b96fb19af8a15d23",
+      "size": 86166
+    },
+    {
+      "path": "reports/common-prosperity/frames/S07b.jpg",
+      "sha": "8b8ada1d0a7ac0197e001d0a0627175951e77ac1",
+      "size": 66821
+    },
+    {
+      "path": "reports/common-prosperity/frames/S107b.jpg",
+      "sha": "dffddd035db39c50dbeaa078c08fbfe03b209f28",
+      "size": 50540
+    },
+    {
+      "path": "reports/common-prosperity/frames/S170a.jpg",
+      "sha": "686852649bbb549457be45e411f0472edc655812",
+      "size": 83884
+    },
+    {
+      "path": "reports/common-prosperity/frames/S93b.jpg",
+      "sha": "42477aabffcb0cd8b8140fd754d63f33c007a67e",
+      "size": 60963
+    },
+    {
+      "path": "reports/common-prosperity/frames/S70a.jpg",
+      "sha": "454967df3b0abdfa9d847fb89b66af597254e538",
+      "size": 49076
+    },
+    {
+      "path": "reports/common-prosperity/frames/S127a.jpg",
+      "sha": "361a451f692c809714505ff1016c61182d202f99",
+      "size": 61432
+    },
+    {
+      "path": "reports/common-prosperity/frames/S27a.jpg",
+      "sha": "48332bf6287c5238746f8729e99ce1d2efc35f8f",
+      "size": 81332
+    },
+    {
+      "path": "reports/common-prosperity/frames/S131a.jpg",
+      "sha": "b2676ad71aae8f3fce0b76a7f4d35e777372573f",
+      "size": 30517
+    },
+    {
+      "path": "reports/common-prosperity/frames/S31a.jpg",
+      "sha": "bedd7dc25fe5635eb61697865a37eee04a8747d2",
+      "size": 78814
+    },
+    {
+      "path": "reports/common-prosperity/frames/S166a.jpg",
+      "sha": "0274266ee45e581d152ccc3ad11dadcb979fcc59",
+      "size": 58132
+    },
+    {
+      "path": "reports/common-prosperity/frames/S85b.jpg",
+      "sha": "55999e163071d0622842740d68638c9a1211fecc",
+      "size": 45384
+    },
+    {
+      "path": "reports/common-prosperity/frames/S66a.jpg",
+      "sha": "484b240caeeddd685060acdb86ea155867226ced",
+      "size": 49166
+    },
+    {
+      "path": "reports/common-prosperity/frames/S185b.jpg",
+      "sha": "238096643192e0d72a11f8ed497ebb3b3e9f8b69",
+      "size": 47951
+    },
+    {
+      "path": "reports/common-prosperity/frames/S89a.jpg",
+      "sha": "f8b18af69afc0eeb264182dfd8692ce91182ac55",
+      "size": 75918
+    },
+    {
+      "path": "reports/common-prosperity/frames/S67a.jpg",
+      "sha": "4a4b36d7d354c5407cde932f8c044f76c34860bc",
+      "size": 42485
+    },
+    {
+      "path": "reports/common-prosperity/frames/S184b.jpg",
+      "sha": "5be845e4d097687123fb638983e2b978a6a5109d",
+      "size": 55049
+    },
+    {
+      "path": "reports/common-prosperity/frames/S88a.jpg",
+      "sha": "6969114f7b2d9ad92d7e1f2821cb1c423d009e3a",
+      "size": 60923
+    },
+    {
+      "path": "reports/common-prosperity/frames/S167a.jpg",
+      "sha": "fd5a86d445d365c095d9d1a7279cd817ad865b6d",
+      "size": 19586
+    },
+    {
+      "path": "reports/common-prosperity/frames/S84b.jpg",
+      "sha": "c9befb3b93b0ccaf7ee1637fe8af705fa20d8c9e",
+      "size": 62219
+    },
+    {
+      "path": "reports/common-prosperity/frames/S30a.jpg",
+      "sha": "8507fca81e101975e59d4a115bc0eca8d9c8bbe9",
+      "size": 55034
+    },
+    {
+      "path": "reports/common-prosperity/frames/S130a.jpg",
+      "sha": "5abd8fd0094ac60c4f874f64ed8730dffb1177cd",
+      "size": 48614
+    },
+    {
+      "path": "reports/common-prosperity/frames/S26a.jpg",
+      "sha": "c20bdbeafd08b098c5be66a77ca04027b6b443e3",
+      "size": 33434
+    },
+    {
+      "path": "reports/common-prosperity/frames/S126a.jpg",
+      "sha": "2b8d8e17b185d49aca5b5e89ab8db67b39dd89a3",
+      "size": 46145
+    },
+    {
+      "path": "reports/common-prosperity/frames/S71a.jpg",
+      "sha": "c4d93046042372b3c2ea6a47925858fad0636b4d",
+      "size": 69902
+    },
+    {
+      "path": "reports/common-prosperity/frames/S171a.jpg",
+      "sha": "f4015686a3f13762fa1a7b74f17c4df5bf27ff96",
+      "size": 46337
+    },
+    {
+      "path": "reports/common-prosperity/frames/S92b.jpg",
+      "sha": "03de86d99adc19892d0e2d2e990df78654d2338c",
+      "size": 66561
+    },
+    {
+      "path": "reports/common-prosperity/frames/S106b.jpg",
+      "sha": "115985f790708ad0121eda010449e3885c268d45",
+      "size": 46597
+    },
+    {
+      "path": "reports/common-prosperity/frames/S06b.jpg",
+      "sha": "874bff6e51e9b86cd35e13509939f4a8c1576837",
+      "size": 67122
+    },
+    {
+      "path": "reports/common-prosperity/frames/S151b.jpg",
+      "sha": "f12c04541a187de9301210fb911c12d4fbaa24df",
+      "size": 58702
+    },
+    {
+      "path": "reports/common-prosperity/frames/S51b.jpg",
+      "sha": "4d0938901a0aac4c31fb4ecd878c1d4b0647ad59",
+      "size": 28605
+    },
+    {
+      "path": "reports/common-prosperity/frames/S147b.jpg",
+      "sha": "f9e24f8fd03423d6dcd361a628cdb7998950e00b",
+      "size": 41873
+    },
+    {
+      "path": "reports/common-prosperity/frames/S47b.jpg",
+      "sha": "a3227141b5718937c568d852f159d0e2d666fe37",
+      "size": 27768
+    },
+    {
+      "path": "reports/common-prosperity/frames/S110b.jpg",
+      "sha": "6212da202df618b56b26336309410293e7541bb8",
+      "size": 89824
+    },
+    {
+      "path": "reports/common-prosperity/frames/S10b.jpg",
+      "sha": "b501ccf9b7cf0585fbfbbfe2e53064a3a3083021",
+      "size": 94226
+    },
+    {
+      "path": "reports/common-prosperity/frames/S67b.jpg",
+      "sha": "dc2be3a480434db6c07f84536502515bb75515f5",
+      "size": 39886
+    },
+    {
+      "path": "reports/common-prosperity/frames/S88b.jpg",
+      "sha": "9319dfabe955cba5ece298651ddf4b97ee76b61e",
+      "size": 58752
+    },
+    {
+      "path": "reports/common-prosperity/frames/S184a.jpg",
+      "sha": "cca6f38ab1db9b6ad45fb08d186cf84e301ba760",
+      "size": 54989
+    },
+    {
+      "path": "reports/common-prosperity/frames/S167b.jpg",
+      "sha": "53178561ecd3efd89f22b717e5464eba25794aa9",
+      "size": 25381
+    },
+    {
+      "path": "reports/common-prosperity/frames/S84a.jpg",
+      "sha": "bea771760d11889501320e9ab9454b98a317c736",
+      "size": 63245
+    },
+    {
+      "path": "reports/common-prosperity/frames/S30b.jpg",
+      "sha": "5a0ceb67a5f6559e3fec138aa8cf5e92b9982c84",
+      "size": 56540
+    },
+    {
+      "path": "reports/common-prosperity/frames/S130b.jpg",
+      "sha": "045cd00a81040a51f3cbdc04d0da4dcda4fd0c06",
+      "size": 49352
+    },
+    {
+      "path": "reports/common-prosperity/frames/S26b.jpg",
+      "sha": "4e64d3f6a2cbd8cc680ff20f404652ce7865e2d2",
+      "size": 32441
+    },
+    {
+      "path": "reports/common-prosperity/frames/S126b.jpg",
+      "sha": "54714cfe020ee15019464a7ca7fa55cd3a197cd3",
+      "size": 46362
+    },
+    {
+      "path": "reports/common-prosperity/frames/S71b.jpg",
+      "sha": "37f8ef0cfd982315a1347ffaaf7d849dceda098e",
+      "size": 67778
+    },
+    {
+      "path": "reports/common-prosperity/frames/S171b.jpg",
+      "sha": "12d6527d55cae1631880d5bb964825d8c4fd8741",
+      "size": 47165
+    },
+    {
+      "path": "reports/common-prosperity/frames/S92a.jpg",
+      "sha": "4ec8401ea94d361864c4e0b9dd246ef94a9e4e82",
+      "size": 65065
+    },
+    {
+      "path": "reports/common-prosperity/frames/S106a.jpg",
+      "sha": "7b60b2a2c4b03e103a80658a86ca7ee92fff8d05",
+      "size": 48316
+    },
+    {
+      "path": "reports/common-prosperity/frames/S06a.jpg",
+      "sha": "b4776ff5fe96597c899f061ed543d7434148e089",
+      "size": 65880
+    },
+    {
+      "path": "reports/common-prosperity/frames/S151a.jpg",
+      "sha": "75503374c5438db21feae975f127a0ef65078447",
+      "size": 47056
+    },
+    {
+      "path": "reports/common-prosperity/frames/S51a.jpg",
+      "sha": "843587329952ad9270546285295811903197835b",
+      "size": 27536
+    },
+    {
+      "path": "reports/common-prosperity/frames/S147a.jpg",
+      "sha": "295168bd9e51358cef79a4e6f17ba80268d086bb",
+      "size": 41413
+    },
+    {
+      "path": "reports/common-prosperity/frames/S47a.jpg",
+      "sha": "582debf28fcf75220184bb620f0e5c754db7e8cc",
+      "size": 25937
+    },
+    {
+      "path": "reports/common-prosperity/frames/S110a.jpg",
+      "sha": "603f99502545962a677e9271a705e2c74d18bad3",
+      "size": 87646
+    },
+    {
+      "path": "reports/common-prosperity/frames/S10a.jpg",
+      "sha": "1a35636af6c3b739dfb0caf04ec81c092f1774bc",
+      "size": 103341
+    },
+    {
+      "path": "reports/common-prosperity/portraits/H.jpg",
+      "sha": "a72d0c5ee2f6dfaeae24f2101ab54697ffcff86d",
+      "size": 24460
+    },
+    {
+      "path": "reports/common-prosperity/portraits/L.jpg",
+      "sha": "b433978e6a39feea414b8d44e2606694bcc5b55e",
+      "size": 36973
+    },
+    {
+      "path": "reports/common-prosperity/portraits/D.jpg",
+      "sha": "88a3c9b5b1e2dd0256a8de2a760c5f001e645551",
+      "size": 31231
+    },
+    {
+      "path": "reports/common-prosperity/portraits/P.jpg",
+      "sha": "a903d465bc50b846e2071d81c83b41c8914f2d41",
+      "size": 46247
+    },
+    {
+      "path": "reports/common-prosperity/portraits/F.jpg",
+      "sha": "41be38f8a68c1b073ecb4c0662f8711eb86dc008",
+      "size": 31619
+    }
+  ],
+  "parts": [
+    {
+      "name": "payload-000.part",
+      "bytes": 716800,
+      "sha256": "0ff2e5caf3380ee8c3e4eaf38e4b9c9a3062ec6eb96a911c35a6c10213d0577a",
+      "blob_sha": "5eadc25a2781ad13aaeece09b8fd22421ee1187d"
+    },
+    {
+      "name": "payload-001.part",
+      "bytes": 716800,
+      "sha256": "b17de6b65729c2eec155cc1270d2a31e0ab8091f5855d5bce8e9052f645eed77",
+      "blob_sha": "687badc08d23102e4d072b0234ed9ace8c56a918"
+    },
+    {
+      "name": "payload-002.part",
+      "bytes": 716800,
+      "sha256": "4738f215fbbbd2116123e03efbe6a8c9ba1ccad9445c0ad8152122566f75b739",
+      "blob_sha": "e64dcca73f1e50bd3eddf48fda6177abe9977a3b"
+    },
+    {
+      "name": "payload-003.part",
+      "bytes": 716800,
+      "sha256": "4685195de11a88dc86a671145b8c978a1cac48beb998c3a91c64cdba301ebecb",
+      "blob_sha": "6d843d91b33047fd37267de52521cc0ebec40ff1"
+    },
+    {
+      "name": "payload-004.part",
+      "bytes": 716800,
+      "sha256": "6f41ceaecb2d864c8ac687977da6bb2c19bc0149a6a52087e784692c4a2b4096",
+      "blob_sha": "5a79df7c502df8acc6faa31cff247c33a9192253"
+    },
+    {
+      "name": "payload-005.part",
+      "bytes": 716800,
+      "sha256": "6fd618f917305469c25528641331379041b3839249f180169a54d4cb95b626ca",
+      "blob_sha": "0a6b9658512f89e25f5524803c4701f5d15e0fb4"
+    },
+    {
+      "name": "payload-006.part",
+      "bytes": 716800,
+      "sha256": "9999735f339a7d523e3de4d0625cdc765fe919b0e761f7a7aba449c4887d4850",
+      "blob_sha": "1b8c2715124976976b7f858b98a85b02817609c8"
+    },
+    {
+      "name": "payload-007.part",
+      "bytes": 716800,
+      "sha256": "5d8619ca439df48dd63a999214089df684d92a72c6660c5fa16e2638b83c1a93",
+      "blob_sha": "664ca19faaec17a9c78b1dc945d55bac07dd89ed"
+    },
+    {
+      "name": "payload-008.part",
+      "bytes": 716800,
+      "sha256": "7fd6f924dc32dd56789836338d733f05fb638f9b4669236113fbfdc0599aaf62",
+      "blob_sha": "a9ba9517e0746270ee2aae3d38518d688519fc71"
+    },
+    {
+      "name": "payload-009.part",
+      "bytes": 716800,
+      "sha256": "78a446be884ebab77e0978256d4b739eecbb7e6924d7b176e1cdd216b78a1b35",
+      "blob_sha": "55530e719acd6d67cff4833dcb47470e7c68bca9"
+    },
+    {
+      "name": "payload-010.part",
+      "bytes": 716800,
+      "sha256": "4188cf658d47568a7b5808c9fa93a3969bb2933d19a605fdca1aa8d042586d0b",
+      "blob_sha": "26e9de08e909f4b113e81752e9c8ed3050ec20c4"
+    },
+    {
+      "name": "payload-011.part",
+      "bytes": 716800,
+      "sha256": "efbab2c558dee35ba6e136d7d4f71a9a5a9ed0ccaf4572132fd4009906aa9925",
+      "blob_sha": "75a54936337bc8b037bcd0532b489b40d05cce9e"
+    },
+    {
+      "name": "payload-012.part",
+      "bytes": 716800,
+      "sha256": "a56e999950cf30db6cba969785e076290b3c445fa2087f6e66f12e71730027b1",
+      "blob_sha": "fa61a2165e17cb993fcb1422186e3f766ca2fe7f"
+    },
+    {
+      "name": "payload-013.part",
+      "bytes": 716800,
+      "sha256": "13c3ab9791e5e4ec9d033fb9088d9d4e78aea5bc40c923ca2009fb7ec4d25de5",
+      "blob_sha": "69b0780f22fb075f2cf4f01acec94cb8077a05fc"
+    },
+    {
+      "name": "payload-014.part",
+      "bytes": 716800,
+      "sha256": "27fa8c01eef930d041189d177df35fb3ba144742d2fd8b8c79d897338a563945",
+      "blob_sha": "d1b27dbf434848249d3b08188d47c814f28ec80a"
+    },
+    {
+      "name": "payload-015.part",
+      "bytes": 716800,
+      "sha256": "cdfb0f8b9103eed38f48b81f1acefc31408cf0dc5a0fec3a7a250d21895f7d06",
+      "blob_sha": "5237bb30621ab4bcbd42d994ace0316a3e210453"
+    },
+    {
+      "name": "payload-016.part",
+      "bytes": 716800,
+      "sha256": "fa1e7264d313402d21ec5a645f6cf8aa5f80bae1fd50a859ccb7971d0edb2283",
+      "blob_sha": "c6eaa7270fce357151ee945bc85b0c7e659a4887"
+    },
+    {
+      "name": "payload-017.part",
+      "bytes": 716800,
+      "sha256": "d1ea0c1938983293139d6664c48851da1878788b99a69c0c12c7fe8541987d3c",
+      "blob_sha": "be1434d75b987044d33397ea1f7dbf8d5e98f03c"
+    },
+    {
+      "name": "payload-018.part",
+      "bytes": 716800,
+      "sha256": "1ac73922cdea7cf70877da4bf344100ad5a1f11471361f1394c3a75cb08d097b",
+      "blob_sha": "dbd4e21cb815bf06d81966600913d2b19dc1a312"
+    },
+    {
+      "name": "payload-019.part",
+      "bytes": 716800,
+      "sha256": "7a406b9905c4857d064ab3b700edee3349820c50ed18d8dba2465beaa61db764",
+      "blob_sha": "9f9e50af8f5cd13a9e1976805f25f2a0ed3fd62d"
+    },
+    {
+      "name": "payload-020.part",
+      "bytes": 716800,
+      "sha256": "a0214381519530b28a2ddbb20724e82714a65757b8e9aea0ce16356a20fd0d3a",
+      "blob_sha": "5653b125a99166492b93902592305cf3f8f72f51"
+    },
+    {
+      "name": "payload-021.part",
+      "bytes": 716800,
+      "sha256": "69a0c6b4d46482048525d99a4721769f6aa02aeac4340cd51b7cf884b88a94cd",
+      "blob_sha": "0098afe231a04e7087c8d8c9e4eac87214ffc413"
+    },
+    {
+      "name": "payload-022.part",
+      "bytes": 716800,
+      "sha256": "910659315df6f582659fa251c73186de59bb020561af703d9f38e00b0f401fe3",
+      "blob_sha": "af6b0325b31558802c3d339cded8fb5daee755ec"
+    },
+    {
+      "name": "payload-023.part",
+      "bytes": 716800,
+      "sha256": "f95c174e3dc9879f9d48a1c67b5962d21969010d2872c6e724a81061b357a9d3",
+      "blob_sha": "5fe1c6fab216da19d4d68992b25a77cf7983b7a3"
+    },
+    {
+      "name": "payload-024.part",
+      "bytes": 716800,
+      "sha256": "4bade69b2fd86ff3c0db91d0cf13ab92302743828d3d711ad36cc9903ab06119",
+      "blob_sha": "8b45e93659a486996ec81078fb1dce17dd87b831"
+    },
+    {
+      "name": "payload-025.part",
+      "bytes": 716800,
+      "sha256": "dea5bc8875326b1996a2404291612f913790360f0c9afa82cf5673559fb627bd",
+      "blob_sha": "33cfd6102bfeb819d37c4a9181cd16216a4ffa83"
+    },
+    {
+      "name": "payload-026.part",
+      "bytes": 716800,
+      "sha256": "c16cca7820e9f8df8d668d1d0cba49a205d8a89a94ddcba9f041187399792c41",
+      "blob_sha": "f8c7e8542a08844330347bc8cb7c1b5694ae0e23"
+    },
+    {
+      "name": "payload-027.part",
+      "bytes": 716800,
+      "sha256": "853df3ac0fd83127293d77933c5a8986a36501e4171889b342b64de512fbc8fb",
+      "blob_sha": "6e5d27e24dad2c4602234ef3fb115c6242e6070d"
+    },
+    {
+      "name": "payload-028.part",
+      "bytes": 716800,
+      "sha256": "a7453470af72a313890cad7c2366deeb45b6ab74b29da9d666762f07ded682cd",
+      "blob_sha": "dee3ce76bf5ae966c2d596c1f5adcfe36bb16e42"
+    },
+    {
+      "name": "payload-029.part",
+      "bytes": 716800,
+      "sha256": "167877bffe1239991ee2dac05625146b64cb8297466c3634d6eabf99d8f42b4d",
+      "blob_sha": "22ad8c651e1cadbe67c780b7096e4d74b9ed8b48"
+    },
+    {
+      "name": "payload-030.part",
+      "bytes": 716800,
+      "sha256": "92655258df4a6fca87c0d34dba1b47a9219254936db8fe00127c6ef6ce6e26ea",
+      "blob_sha": "211fa9f4638eb0f0c3b86eee9c73acb396abfb17"
+    },
+    {
+      "name": "payload-031.part",
+      "bytes": 716800,
+      "sha256": "3d2b649e133c6bd4d9eea67d88c7604f972ce72c87b739ead9df231d4ba94bc3",
+      "blob_sha": "6327c8a2765f1f9835f96141403dc146771644a0"
+    },
+    {
+      "name": "payload-032.part",
+      "bytes": 716800,
+      "sha256": "bc35a1ed5937861a79394f4ea708023a48f97d1a06576773468873d0a993356a",
+      "blob_sha": "f4b521df9d4933725ccd903561a74f1476951a60"
+    },
+    {
+      "name": "payload-033.part",
+      "bytes": 716800,
+      "sha256": "5104bb23c8f8c0f925490355731066dd1827ff42bfc36535e8cc3ee2df72b842",
+      "blob_sha": "94e0de083a122fc622312267100e653dc803dd68"
+    },
+    {
+      "name": "payload-034.part",
+      "bytes": 716800,
+      "sha256": "1fed51f4b9428da6c305c7b7c64ff5b86fb6c043222c1f631b8871ab72ff9b61",
+      "blob_sha": "1791065659b5a9b3a0df04da93772f3df3c9f15b"
+    },
+    {
+      "name": "payload-035.part",
+      "bytes": 716800,
+      "sha256": "f4813646e20aaa53235574b88789ce0a3b6f343af703b40147195bf2c7ef4b29",
+      "blob_sha": "52ad586969ad7c7d668c6bdee5b27ef044d9f070"
+    },
+    {
+      "name": "payload-036.part",
+      "bytes": 716800,
+      "sha256": "e6baa4bf5537f49a02855456470cbfa5ad87d940552148e01a8a20c3d05731c9",
+      "blob_sha": "00ac7a816f8dd413e92c72f1d02957cc89645996"
+    },
+    {
+      "name": "payload-037.part",
+      "bytes": 716800,
+      "sha256": "233b41ece5c179ada25dc83d9f8702c11e76bb5533beaa428a71f6fb6e4878f2",
+      "blob_sha": "22d3e814d1c63d24257c275af66d43e6907637d5"
+    },
+    {
+      "name": "payload-038.part",
+      "bytes": 716800,
+      "sha256": "33161e612934415c2538ccda27dc154ba65e5fa99bbff70c42d28ed1f31ad718",
+      "blob_sha": "833f728643b37550faab6857f9ea2526c9e6742e"
+    },
+    {
+      "name": "payload-039.part",
+      "bytes": 716800,
+      "sha256": "20d6a8669316521256c4620cd2362e9006e93269d05f4152e6c074b89e5d10c5",
+      "blob_sha": "c2b745a59a9efe68f43b2a73d057ebf7596652b0"
+    },
+    {
+      "name": "payload-040.part",
+      "bytes": 716800,
+      "sha256": "ff847d0b9f3f974791b16241571d033818f1f2931056738ed8310834c5247b59",
+      "blob_sha": "ba16acc3bf543cfed210361628cb23d4b16d5071"
+    },
+    {
+      "name": "payload-041.part",
+      "bytes": 716800,
+      "sha256": "5416c5d83dc61a6860f8afef0812617edfde4b12dadcc5c48e5b43c241787daf",
+      "blob_sha": "7472a80f50aac46d3068f0d183e47d81e0b9c2e2"
+    },
+    {
+      "name": "payload-042.part",
+      "bytes": 716800,
+      "sha256": "90fe783f7456b20cf2cb68c1f77d5f59be38010a261ade6708fa2c3380870e2b",
+      "blob_sha": "ea3c87b116748c6780b4dad490b07140bdc100fe"
+    },
+    {
+      "name": "payload-043.part",
+      "bytes": 716800,
+      "sha256": "c1b8cf7a6535a066a3eac5d8ae482df457820094aebb96dda6abfb50938d5f46",
+      "blob_sha": "ff7d1250a315c7f02153d4d753f3a3ace23338ae"
+    },
+    {
+      "name": "payload-044.part",
+      "bytes": 716800,
+      "sha256": "ff330e766cb824062b6822bde0addbafdc96190ae2894d00939cc4be59aeb481",
+      "blob_sha": "6841bbed55b4834fb748f234639c4e67b372e2fd"
+    },
+    {
+      "name": "payload-045.part",
+      "bytes": 716800,
+      "sha256": "7ab3463af6e94ea9005df7358bfda793c4d8467eeace74378d5e0e52b0890749",
+      "blob_sha": "f794db71dbd2818a8a8fbbc0ddef89beaf7d80da"
+    },
+    {
+      "name": "payload-046.part",
+      "bytes": 716800,
+      "sha256": "2f034515e592244bcc5cb0062733448bd8261ae057ed5a2c683c37b2ac15c5dd",
+      "blob_sha": "8405aa488760cff4102df01c22315b9994790c67"
+    },
+    {
+      "name": "payload-047.part",
+      "bytes": 716800,
+      "sha256": "fdb29b020a38ceb64e54d53aad49a33b59b27e5637c39837367cb46dc533f892",
+      "blob_sha": "3828621dab1e2ee0e0e7d17edd809ccce3df3c63"
+    },
+    {
+      "name": "payload-048.part",
+      "bytes": 716800,
+      "sha256": "adda324bc1e518f7d159eb40e48ca527f032da4765f822e4f9ed8d20435e10aa",
+      "blob_sha": "8182d07936c2846dc9c514fa9440661e2875418f"
+    },
+    {
+      "name": "payload-049.part",
+      "bytes": 716800,
+      "sha256": "f92026affd020977fde048b29789a1551a26c17f32365a01284380a755ea1771",
+      "blob_sha": "72a055da3167f50428ff1392ecc88f2e3e10a00c"
+    },
+    {
+      "name": "payload-050.part",
+      "bytes": 716800,
+      "sha256": "adc32a40b1250826dccf880f559d4a5c1c474bc46e20ae78eea2bcbcc7c20a7e",
+      "blob_sha": "6e4685fad131b9e17463124e7e03e011acf39091"
+    },
+    {
+      "name": "payload-051.part",
+      "bytes": 716800,
+      "sha256": "c37c33e7b49d06c42fbf53c293b59aec31a8dce9aef8fb584468f0666e0dd66e",
+      "blob_sha": "c8e66b885fd82dc407914c98bc434533af888d08"
+    },
+    {
+      "name": "payload-052.part",
+      "bytes": 716800,
+      "sha256": "80076fc4c6211c5b3e8e0ae1b95489ed282c31c8d77c4d478bd70e95a6487b0b",
+      "blob_sha": "c31d377bc0b94a75f601398f68f3ae6916036efe"
+    },
+    {
+      "name": "payload-053.part",
+      "bytes": 716800,
+      "sha256": "69b8f8382efff2bb04d74657b36e33f668ff5b67c2cd6eb251a26395433bb8ef",
+      "blob_sha": "af4ad852a6ebe88e0d9cbf346225b3b9353cc229"
+    },
+    {
+      "name": "payload-054.part",
+      "bytes": 716800,
+      "sha256": "6eff7f20f5f19e8f715456f906002035eda0bcebd3c9f84c801ebf87d4750bd7",
+      "blob_sha": "0cead9a3e83b20efc7e5d8c2f11a4112aae27c5e"
+    },
+    {
+      "name": "payload-055.part",
+      "bytes": 716800,
+      "sha256": "c6efc4a5b21b0b998f34b2e3552bddf19dfc269a345e11a3126d2d62aec4b1f8",
+      "blob_sha": "2c42583d07a6cc5e5d544ebb793d4fcc29eaf661"
+    },
+    {
+      "name": "payload-056.part",
+      "bytes": 716800,
+      "sha256": "46ec7a445bc12028c4fbc02a330333cc9fa760984fe2142890500ac1edc99e1b",
+      "blob_sha": "307ab3892165450d49dd5aee161aa7473e9f04f0"
+    },
+    {
+      "name": "payload-057.part",
+      "bytes": 716800,
+      "sha256": "199cd9ccb87101c5cb2728aa152811a0fc4a87f3ca744a632faa3196226722be",
+      "blob_sha": "27a6b9d811ce12932e9207efb3adfb9dc40dec37"
+    },
+    {
+      "name": "payload-058.part",
+      "bytes": 716800,
+      "sha256": "37006c69ed0ed5004325147416afd5024597e21a6b48767b81dbe1d87e2f024f",
+      "blob_sha": "755d420ce214b9b41ad1046ea412109f93e518ca"
+    },
+    {
+      "name": "payload-059.part",
+      "bytes": 716800,
+      "sha256": "3c8736bcdbeef61c3e816ffd1f4d2ee77ceb9cd4ad3f1d0afeb7bbdd2f993583",
+      "blob_sha": "6f83e3cdf6adfe8fb751825f4d6d05d42dd3473b"
+    },
+    {
+      "name": "payload-060.part",
+      "bytes": 716800,
+      "sha256": "9f0fbbe6828e0a1b858f7eae21c12d215830fa6674f91286e6c43e3fa09e1aab",
+      "blob_sha": "eb27efdfa560d60ff579a8aa98b82e59f0b4aaa5"
+    },
+    {
+      "name": "payload-061.part",
+      "bytes": 716800,
+      "sha256": "33fa7e799989996a82f60f8c3b3e53f2cc1c28085c750c31e29d4aaaee164031",
+      "blob_sha": "263d5262351d2e8ed4be77532e734595c6a83965"
+    },
+    {
+      "name": "payload-062.part",
+      "bytes": 716800,
+      "sha256": "11696b2413145d6bb5b90ec20da2dc3ed545055d12e5e01afd5d302ea27176cf",
+      "blob_sha": "002b15a11a71ca22045b116a0a08818b331b607a"
+    },
+    {
+      "name": "payload-063.part",
+      "bytes": 716800,
+      "sha256": "85ba0e43024b11d629aa2e31953d53326cd1198606f86a28225a1b47bebc0e17",
+      "blob_sha": "4d1d73a3510a3c83e0603018d3c37519349f8752"
+    },
+    {
+      "name": "payload-064.part",
+      "bytes": 716800,
+      "sha256": "b7d57455826826a1f06cccc35a4167806349a66af947f6e97b13e19e9b874b7f",
+      "blob_sha": "d57870de38991f146e425bc5bfc4ae13509e293b"
+    },
+    {
+      "name": "payload-065.part",
+      "bytes": 716800,
+      "sha256": "f3830dfbabdbc4cdfa2405646c4403e1cc62c0ab7155abf703beedc8019f6311",
+      "blob_sha": "b4e78978c87685b0510bc6489af602b6c7e350a2"
+    },
+    {
+      "name": "payload-066.part",
+      "bytes": 716800,
+      "sha256": "413635f038e859d936b393a7b19f6d2af466b7c045b9ddf6877364d19f43e285",
+      "blob_sha": "a5c03ec21b2d15298f75e47952f05f459fcbde08"
+    },
+    {
+      "name": "payload-067.part",
+      "bytes": 716800,
+      "sha256": "efc302ebe5adcc91be916dda8cdce5019005129294ef9fd9f0e3fade5bcd6030",
+      "blob_sha": "bdfa52e03005380a5a33805cfe312189f963419e"
+    },
+    {
+      "name": "payload-068.part",
+      "bytes": 716800,
+      "sha256": "5587601cdfc2038f5705059ee3c541707e1a3a82cbef0f8e3cca8361bd016a56",
+      "blob_sha": "3b92b8aa522bda8378f85ca0bf3ae97ecde825a2"
+    },
+    {
+      "name": "payload-069.part",
+      "bytes": 716800,
+      "sha256": "9f639e11268736932585514632b290f4a6d2ab346a57703d11e7e52ce90dba6e",
+      "blob_sha": "3da0f2546c6e3f203b2508ad01c61190c6d039f4"
+    },
+    {
+      "name": "payload-070.part",
+      "bytes": 716800,
+      "sha256": "7d3d47a7ebdc18ebb7533d0c2ce3c9a285b31d22af9705228b0018686766beaf",
+      "blob_sha": "23c294ef3ffe7f7d93260706477e8283b0117542"
+    },
+    {
+      "name": "payload-071.part",
+      "bytes": 716800,
+      "sha256": "8c1c4c82d209318ef0006ba3f5bec58e3dc2ce8c91ee3526fd0a5a585ae0f616",
+      "blob_sha": "3925a390412c86df7aebdfe7a699b7d921a6d50e"
+    },
+    {
+      "name": "payload-072.part",
+      "bytes": 716800,
+      "sha256": "5331a2f0b2ab9cda6081ca01ad5bda3060a78e61e7c341f40fe158ce6efca1e6",
+      "blob_sha": "c2e5c82fd4d610b3efe43d0ffbaa0df707eb4680"
+    },
+    {
+      "name": "payload-073.part",
+      "bytes": 716800,
+      "sha256": "c7e9b881b21bd465e3f52569bc32d964f743d21224e20d76d454121e2b528f8a",
+      "blob_sha": "adcbc719bbcbd60a685f4f45cc55e6ea4d39f107"
+    },
+    {
+      "name": "payload-074.part",
+      "bytes": 716800,
+      "sha256": "43ed80473c308bec4a8790d5d0c7e9729947573f875efc0862337a2b82d0afd0",
+      "blob_sha": "f9833b182438d27b47925eee0d234338bcbd1829"
+    },
+    {
+      "name": "payload-075.part",
+      "bytes": 716800,
+      "sha256": "23ac4023b7330ac769fcaee6dbd025c8ef380f7722b71643f5d54ae14b36f297",
+      "blob_sha": "7a38ac276d51d4bb50e8de69961dd03bc146c3f9"
+    },
+    {
+      "name": "payload-076.part",
+      "bytes": 716800,
+      "sha256": "182707a863dd92b6104930509275bd9e998c2b43f4b1ae1bb35ef8882dc482c2",
+      "blob_sha": "295a09818dcdb2f2a8f1432618328bae99a8a69e"
+    },
+    {
+      "name": "payload-077.part",
+      "bytes": 716800,
+      "sha256": "33fe7f0e11d2ae70b683257dfa7d1fa24526b0ee3628ed83dce7e99a67f1eb1c",
+      "blob_sha": "2bda07521651d137d5fc7eb84749c4c48bc6cd95"
+    },
+    {
+      "name": "payload-078.part",
+      "bytes": 716800,
+      "sha256": "b7ca59ac9bb54c2b75306bf077e235185e4938dc453091cc4a8a7880338265c1",
+      "blob_sha": "9a252650f616609d82ab847198e70128fbc706ba"
+    },
+    {
+      "name": "payload-079.part",
+      "bytes": 716800,
+      "sha256": "1d8365ea31b526222360b60199daf80b35606531a96bfe6ab6f37899e7e72abb",
+      "blob_sha": "4bfbfabb658154bd99b11d25b112d7373318fd24"
+    },
+    {
+      "name": "payload-080.part",
+      "bytes": 716800,
+      "sha256": "2da2983d9314383edc4ab99fc63d769d1f7a5a3f454994fa6682df124394c70d",
+      "blob_sha": "35096d82755f3a5751bb6ac639575334caed23bc"
+    },
+    {
+      "name": "payload-081.part",
+      "bytes": 716800,
+      "sha256": "5b86c1288debd6ce7ac95daa7040898fa1bed9f69bf52fa954cfaaeea52d6a3a",
+      "blob_sha": "01b448d7233a650e1285cffb401147ee37b567f1"
+    },
+    {
+      "name": "payload-082.part",
+      "bytes": 716800,
+      "sha256": "b56698d2352a60e78ceecd7e5215dde56d37743da919f271ea04d1146b021532",
+      "blob_sha": "7cbe07b53094adab631ac185b3f5bce520aa8378"
+    },
+    {
+      "name": "payload-083.part",
+      "bytes": 716800,
+      "sha256": "9acde83e640bb53ccc1f91f8fca8bd3aa8cb779d1d2f60369ce0a8676f19bc93",
+      "blob_sha": "808429e46ba6f1f89ac2e97b36afbc8f6cd0fe92"
+    },
+    {
+      "name": "payload-084.part",
+      "bytes": 716800,
+      "sha256": "61102575adb625a9c669c31167edef3184e87e50d5b4b9a742494484e1361fc4",
+      "blob_sha": "566f09bf5a093326f3cb0269ac7ce1170bd781dc"
+    },
+    {
+      "name": "payload-085.part",
+      "bytes": 716800,
+      "sha256": "b337858715085e6805339f1bd28312759d984be8e5298ec65bbbae56eb9cc1b0",
+      "blob_sha": "088d7c3e2d72e38f47ff1a06b9df8be07ce53f74"
+    },
+    {
+      "name": "payload-086.part",
+      "bytes": 716800,
+      "sha256": "e0c1db5692474d01f84619becd9c3b24039393701924297a60720ae66168335f",
+      "blob_sha": "af95839cc49705e262fdfd27e660d6fd2415429a"
+    },
+    {
+      "name": "payload-087.part",
+      "bytes": 716800,
+      "sha256": "25dfc51d8ecdc32d1b708611e5f8452ca18000ad891bf2b11cfd20dbea6f951e",
+      "blob_sha": "1f745d2d9e9b98e9a0d1f1dbb6f78c58e8ef2e5b"
+    },
+    {
+      "name": "payload-088.part",
+      "bytes": 716800,
+      "sha256": "e16677a16e77f6c3029447de2273f0f6c04413f41d08442fa86c3bd2df848d2a",
+      "blob_sha": "9050a1bc33b71a179486b35c97f3907a0d5c39a3"
+    },
+    {
+      "name": "payload-089.part",
+      "bytes": 716800,
+      "sha256": "5ae8b61e362a4d1ed98c943dec4aae62f2a9a350035bbed2e041abc8be11da74",
+      "blob_sha": "54b64b16a2b286e89b162cf89eb1b8cfae56029a"
+    },
+    {
+      "name": "payload-090.part",
+      "bytes": 716800,
+      "sha256": "719446b563a21c83d502d4c4ca7027cd79d59641c514a97e24fb0de4769290ac",
+      "blob_sha": "771858c9d77496e15d537f4ef90ce061d6b7f9b0"
+    },
+    {
+      "name": "payload-091.part",
+      "bytes": 716800,
+      "sha256": "c990c01414341b6cbaadaeb0fb68a7a4bbdc7165ba32ed70762227989bc1d970",
+      "blob_sha": "6d4033531591a0385e92d85d51b13e5b43931137"
+    },
+    {
+      "name": "payload-092.part",
+      "bytes": 716800,
+      "sha256": "5406346c5194fbe3787730e54abb0c9101839bcd396618b31cfe1f0db400e71f",
+      "blob_sha": "00196d724679c7e01ba8e5f21c58b59474b29304"
+    },
+    {
+      "name": "payload-093.part",
+      "bytes": 716800,
+      "sha256": "68469c9086b26c30053a7f9e7beddfcb903344d7e2229d883dda2dec9dc86064",
+      "blob_sha": "2d2151159d2f37e2edb21a96dec6a664ec3afab6"
+    },
+    {
+      "name": "payload-094.part",
+      "bytes": 716800,
+      "sha256": "cb81f21777e4a126608995d07271c9698986166b9b953902472236af0bae2065",
+      "blob_sha": "b7fb656107af3d196ff4d6398debd55868c3b950"
+    },
+    {
+      "name": "payload-095.part",
+      "bytes": 590276,
+      "sha256": "4250cba0f99c4758d89e4763f48f614b9112fbe9695407c70a3eb10187ef901d",
+      "blob_sha": "1e48e7ad9572cb4bcf1bb0734f3b52c7fa37334f"
+    }
+  ],
+  "authorization": "用户于2026-12-02明确选择允许公开发布：《共同富裕 or 共同毁灭？》的完整轻量预览、截图、拉片分析和提示词可公开至 manman130696-dot/film-library；不上传本机高清原片。"
+}
