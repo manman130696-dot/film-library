@@ -1,0 +1,90 @@
+name: Verify common prosperity import
+on:
+  push:
+    branches: [codex/common-prosperity-publication]
+    paths: ['.publication/common-prosperity/**']
+permissions:
+  contents: write
+concurrency:
+  group: common-prosperity-publication
+  cancel-in-progress: true
+jobs:
+  verify:
+    if: startsWith(github.event.head_commit.message, 'Stage common prosperity film import')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Restore checked files in an isolated checkout
+        run: |
+          git worktree add --detach /tmp/common-prosperity-check 1fe5ec7a9d572d8778916668a3890b2dd00d358f
+          python3 - <<'PYCODE'
+          import json,hashlib,tarfile,io
+          from pathlib import Path
+          p=Path('.publication/common-prosperity');m=json.load(open(p/'manifest.json'))
+          assert m['baseCommit']=='1fe5ec7a9d572d8778916668a3890b2dd00d358f'
+          assert m['sha256']=='f4edd55642a6c4c3a536405510becd77099b5ba31fdc9c0ad99812902b86e154'
+          assert m['bytes']==68686276 and len(m['files'])==458
+          parts=[]
+          for part in m['parts']:
+              b=(p/part['name']).read_bytes();assert len(b)==part['bytes'];assert hashlib.sha256(b).hexdigest()==part['sha256'];parts.append(b)
+          b=b''.join(parts);assert len(b)==m['bytes'];assert hashlib.sha256(b).hexdigest()==m['sha256']
+          names=[f['path'] for f in m['files']];assert len(set(names))==len(names)
+          assert all(not n.startswith('/') and '..' not in Path(n).parts and not n.endswith(('source-original.mp4','preview-h264.mp4')) for n in names)
+          assert [n for n in names if n.startswith('.github/workflows/')]==['.github/workflows/check-reading.yml']
+          with tarfile.open(fileobj=io.BytesIO(b),mode='r:gz') as tar:
+              assert sorted(tar.getnames())==sorted(names);assert all(x.isfile() for x in tar.getmembers());tar.extractall('/tmp/common-prosperity-check',filter='data')
+          for f in m['files']:
+              data=(Path('/tmp/common-prosperity-check')/f['path']).read_bytes();assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==f['sha'],f['path']
+          Path('/tmp/common-prosperity-paths.json').write_text(json.dumps(names))
+          PYCODE
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check catalog, source times and retrieval
+        working-directory: /tmp/common-prosperity-check
+        run: |
+          node --test tests/reading-index.test.mjs tests/legacy-clips.test.mjs tests/reference-search.test.mjs tests/startup-debt.test.mjs tests/two-million.test.mjs tests/common-prosperity.test.mjs
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node .github/scripts/check_dimension_summary.mjs
+      - name: Install browser test dependencies
+        working-directory: /tmp/common-prosperity-check
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+      - name: Check playback, copying and navigation
+        working-directory: /tmp/common-prosperity-check
+        run: |
+          node .github/scripts/check_common_prosperity.cjs
+          node .github/scripts/check_categories.cjs
+          node .github/scripts/check_dimensions.cjs
+      - name: Record checks and prepare clean source commit
+        working-directory: /tmp/common-prosperity-check
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import json,subprocess
+          qa=json.load(open('/tmp/common-prosperity-browser.json'));assert qa['status']=='passed'
+          Path('reports/common-prosperity/frontend-qa.json').write_text(json.dumps(qa,ensure_ascii=False,indent=2)+'\n')
+          names=json.load(open('/tmp/common-prosperity-paths.json'))
+          subprocess.run(['git','add','--',*names],check=True)
+          assert set(subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines())==set(names)
+          PYCODE
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Add common prosperity film, 18 references and complete preview'
+          git push origin HEAD:refs/heads/codex/common-prosperity-ready
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: common-prosperity-browser-check
+          path: |
+            /tmp/common-prosperity-browser.json
+            /tmp/common-prosperity-report.png
+            /tmp/common-prosperity-search.png
+            /tmp/common-prosperity-mobile.png
+          if-no-files-found: ignore
