@@ -70,7 +70,8 @@ jobs:
           import json,subprocess
           qa=json.load(open('/tmp/common-prosperity-browser.json'));assert qa['status']=='passed'
           Path('reports/common-prosperity/frontend-qa.json').write_text(json.dumps(qa,ensure_ascii=False,indent=2)+'\n')
-          names=json.load(open('/tmp/common-prosperity-paths.json'))
+          names=[n for n in json.load(open('/tmp/common-prosperity-paths.json')) if not n.startswith('.github/workflows/')]
+          p=Path('reports/common-prosperity/shots-report.html');s=p.read_text();s=s.replace('返回满的片库</a></p>','返回满的片库</a> · <a href="extended-analysis.md">补充分析</a></p>',1);p.write_text(s)
           subprocess.run(['git','add','--',*names],check=True)
           assert set(subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines())==set(names)
           PYCODE
