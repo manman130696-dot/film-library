@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "0542b4d4c03388c1361b10b96058a2b6f910bd1c4bee66da8874ed682f2603b6",
+  "source_digest": "550ec99a3ad26104dcfec17b5b1660eb0338e6c8718552232fc807bca5ac9756",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 215,
+  "entry_count": 235,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1438 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c01",
+      "film_id": "two-million",
+      "case_id": "two-million-c01",
+      "title": "大数字逐位补齐的里程碑开场",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "00:00.000–00:04.017",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 0,
+        "end": 4.016667
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "粉丝里程碑、项目成果、体量介绍。 说明交代口径，数字分位出现后完整停读。"
+      },
+      "observation": "黄色弧形日期与账号说明在上方，白色2734999约0.6–1.8秒逐位进入，完整后停留。",
+      "understanding": "说明交代口径，数字分位出现后完整停读。",
+      "scene": "粉丝里程碑、项目成果、体量介绍。",
+      "fun": "巨大数字与五人总景形成尺度反差。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "弧形说明在上，巨大数字在人物头顶，底部对白字幕另占一层。",
+        "动效方式": "先保留说明，再逐位补数字，约1.8秒后整组保持。",
+        "文字与图形设计": "黄绿说明与白色粗数字分两级；屏显2734999，不能改写为2000000。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "大数字逐位补齐的里程碑开场｜构图与空间",
+        "大数字逐位补齐的里程碑开场｜动效方式",
+        "大数字逐位补齐的里程碑开场｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "大数字逐位补齐的里程碑开场",
+        "粉丝里程碑、项目成果、体量介绍。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c01-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 0,
+        "end": 4.016667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c02",
+      "film_id": "two-million",
+      "case_id": "two-million-c02",
+      "title": "同类评论逐张叠上来",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "00:35.483–00:41.667",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 35.483333,
+        "end": 41.666667
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "多个观众提出同类疑问、刻板印象或FAQ。 新卡保持最清楚，旧卡仍构成提问累积；不必重复读所有评论。"
+      },
+      "observation": "两位人物看手机，Q2固定在左下；白色评论卡约35.6、37、38.8秒先后叠加，旧卡退后。",
+      "understanding": "新卡保持最清楚，旧卡仍构成提问累积；不必重复读所有评论。",
+      "scene": "多个观众提出同类疑问、刻板印象或FAQ。",
+      "fun": "问题越来越多的叠层形成轻量压力和吐槽感。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "人物在后，白色卡片在桌前错位叠放，Q编号不随卡片乱移。",
+        "动效方式": "每次只加一张，前一卡片降低清晰度并退层，整组随切镜退出。",
+        "文字与图形设计": "小账号、大问题与黄色Q2分开。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "同类评论逐张叠上来｜构图与空间",
+        "同类评论逐张叠上来｜动效方式",
+        "同类评论逐张叠上来｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "同类评论逐张叠上来",
+        "多个观众提出同类疑问、刻板印象或FAQ。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c02-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 35.483333,
+        "end": 41.666667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c03",
+      "film_id": "two-million",
+      "case_id": "two-million-c03",
+      "title": "人物年收入标签逐次比较",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "01:00.217–01:03.867",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 60.216667,
+        "end": 63.866667
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "两个人或两个方案的数据比较。 同一单位与字号让差别直接可比，标签归属不能串人。"
+      },
+      "observation": "黑衣人物先标15000，约61.4秒白T恤人物补20000；换到三人近景时金额仍对应原人物。",
+      "understanding": "同一单位与字号让差别直接可比，标签归属不能串人。",
+      "scene": "两个人或两个方案的数据比较。",
+      "fun": "日常对谈配上正式数据标签产生轻微反差。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "两组标签分别贴近其主体，转近景后仍保持归属。",
+        "动效方式": "第一个数先出现，第二个数后加，比较完成后停留。",
+        "文字与图形设计": "家庭年收入小标题在上，金额更大；画面数值未作外部事实核验。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "人物年收入标签逐次比较｜构图与空间",
+        "人物年收入标签逐次比较｜动效方式",
+        "人物年收入标签逐次比较｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "人物年收入标签逐次比较",
+        "两个人或两个方案的数据比较。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c03-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 60.216667,
+        "end": 63.866667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c04",
+      "film_id": "two-million",
+      "case_id": "two-million-c04",
+      "title": "创作分类接真实作品B镜",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "01:57.883–02:29.717",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 117.883333,
+        "end": 149.716667
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "介绍两种抽象概念并给具体案例。 先建分类，再让各自的真实对象成为解释证据。"
+      },
+      "observation": "先用黄绿“命题作业”“自发创作”并列；后看人物持年画、作品细部和黑色圆形作品，叠化衔接。",
+      "understanding": "先建分类，再让各自的真实对象成为解释证据。",
+      "scene": "介绍两种抽象概念并给具体案例。",
+      "fun": "色彩复杂的年画与简洁黑圆作品形成可见差异，不能据此推断艺术价值高低。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "抽象分类在总景并列；作品B镜改用人物持物、全貌与局部三种尺度。",
+        "文字与图形设计": "两个黄绿分类词同等级出现，不暗示高低。",
+        "转场与画面衔接": "实拍人物与作品之间多处叠化，资料镜头不改写成连续摄影。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "创作分类接真实作品B镜｜构图与空间",
+        "创作分类接真实作品B镜｜文字与图形设计",
+        "创作分类接真实作品B镜｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "创作分类接真实作品B镜",
+        "介绍两种抽象概念并给具体案例。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c04-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 117.883333,
+        "end": 149.716667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c05",
+      "film_id": "two-million",
+      "case_id": "two-million-c05",
+      "title": "工作室内外与储物B镜",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "02:37.550–02:49.967",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 157.55,
+        "end": 169.966667
+      },
+      "purpose_ids": [
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "说明空间规模、用途、储物条件和实际尴尬。 全景给尺度，库存给具体物，箭头只指出容易忽略的对象。"
+      },
+      "observation": "台球桌内景、两幢建筑外观、工作区与库存依次出现；竖放的乒乓球桌加白色弯箭头。",
+      "understanding": "全景给尺度，库存给具体物，箭头只指出容易忽略的对象。",
+      "scene": "说明空间规模、用途、储物条件和实际尴尬。",
+      "fun": "宣称空间很大后，球桌仍无处安放，产生反差。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "建筑外观、室内全景和货架细节交替，空间信息从整体到局部。",
+        "文字与图形设计": "白弯箭头与黄色短句指向竖放球桌；普通空间实拍不进入生成提示词。",
+        "转场与画面衔接": "环境资料后回到同桌回答，场所镜头由剪辑组织。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "工作室内外与储物B镜｜构图与空间",
+        "工作室内外与储物B镜｜文字与图形设计",
+        "工作室内外与储物B镜｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "工作室内外与储物B镜",
+        "说明空间规模、用途、储物条件和实际尴尬。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c05-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 157.55,
+        "end": 169.966667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c06",
+      "film_id": "two-million",
+      "case_id": "two-million-c06",
+      "title": "办公室与别墅租金拆解和对比",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "03:30.750–03:39.250",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 210.75,
+        "end": 219.25
+      },
+      "purpose_ids": [
+        "explain",
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "成本构成、预算解释、地点与价格比较。 对象—月租—总额—对照逐层建立，观众不用一边听一边心算。"
+      },
+      "observation": "左下办公室图先落定并补2w/月，右下别墅补3w/月，上方60w/年汇总；再用大房屋和人物抠像对照杭州郊区24w/年。",
+      "understanding": "对象—月租—总额—对照逐层建立，观众不用一边听一边心算。",
+      "scene": "成本构成、预算解释、地点与价格比较。",
+      "fun": "涂鸦房屋让大笔租金的解释更轻松，反差来自统一口径的数值比较。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "暖实拍叠低饱和灰绿房屋涂鸦。",
+        "人物与物件造型": "办公室与别墅造型不同，窗口和屋顶保留识别特征。",
+        "配色": "灰绿房屋、米白描边、黄色窗户，年租总额白字更强。",
+        "构图与空间": "办公室和别墅分占桌前左右，合计在上方；地区对照另起大房屋版式。",
+        "动效方式": "办公室→2w/月→别墅→3w/月→60w/年→24w/年对照。",
+        "运动节奏": "每个新增信息落定后再补下一层，约215.4秒才汇总年租。",
+        "文字与图形设计": "数字和月/年单位分清；金额仅为画面记录，未外部核验。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "办公室与别墅租金拆解和对比｜视觉风格",
+        "办公室与别墅租金拆解和对比｜人物与物件造型",
+        "办公室与别墅租金拆解和对比｜配色",
+        "办公室与别墅租金拆解和对比｜构图与空间",
+        "办公室与别墅租金拆解和对比｜动效方式",
+        "办公室与别墅租金拆解和对比｜运动节奏",
+        "办公室与别墅租金拆解和对比｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "办公室与别墅租金拆解和对比",
+        "成本构成、预算解释、地点与价格比较。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c06-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 210.75,
+        "end": 219.25,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c07",
+      "film_id": "two-million",
+      "case_id": "two-million-c07",
+      "title": "多位创作者的外访与作品串联",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "04:05.233–04:48.467",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 245.233333,
+        "end": 288.466667
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "多人物职业案例、工作内容与成果介绍。 身份字提供索引，真实作品和操作B镜补充具体做什么。"
+      },
+      "observation": "不同受访者和工作环境用白色录制框、REC、技术字与黄色身份标签统一；人物讲述后切服装、木作和工作台细节。",
+      "understanding": "身份字提供索引，真实作品和操作B镜补充具体做什么。",
+      "scene": "多人物职业案例、工作内容与成果介绍。",
+      "fun": "工种跨越广，系列标识维持共同观看语境。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "人物中景交代环境，作品近景看材料与成品；框线固定在画框安全区。",
+        "文字与图形设计": "姓名与工种黄色，REC和角线白色；模拟技术字不能证明真实器材规格。",
+        "转场与画面衔接": "不同人物和作品由资料剪辑接续，源场所并非同一房间。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "多位创作者的外访与作品串联｜构图与空间",
+        "多位创作者的外访与作品串联｜文字与图形设计",
+        "多位创作者的外访与作品串联｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "多位创作者的外访与作品串联",
+        "多人物职业案例、工作内容与成果介绍。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c07-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 245.233333,
+        "end": 288.466667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c08",
+      "film_id": "two-million",
+      "case_id": "two-million-c08",
+      "title": "圆头像与赚钱关键词归纳",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "04:48.467–04:51.000",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 288.466667,
+        "end": 291
+      },
+      "purpose_ids": [
+        "emphasize",
+        "explain"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "多案例之后提炼共同结论。 头像提示刚看过的人，右侧短词把长访谈归成少量类别。"
+      },
+      "observation": "暗纸感底左侧排列五个圆头像，右侧黄色标题“赚钱关键词”与白色“传道、授业、卖货 / 有啥干啥”。",
+      "understanding": "头像提示刚看过的人，右侧短词把长访谈归成少量类别。",
+      "scene": "多案例之后提炼共同结论。",
+      "fun": "“有啥干啥”的总结与完整案例形成轻松收口。（设计作用归纳）",
+      "visual_observations": {
+        "材质与纹理": "暗纸感颗粒底承托清晰头像与字。",
+        "构图与空间": "左头像组、右文字区，留白分开信息。",
+        "文字与图形设计": "黄色标题和白色短词分两级。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "圆头像与赚钱关键词归纳｜材质与纹理",
+        "圆头像与赚钱关键词归纳｜构图与空间",
+        "圆头像与赚钱关键词归纳｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "圆头像与赚钱关键词归纳",
+        "多案例之后提炼共同结论。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c08-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 288.466667,
+        "end": 291,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c09",
+      "film_id": "two-million",
+      "case_id": "two-million-c09",
+      "title": "一人四岗的手绘连线标注",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "05:17.783–05:21.150",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 317.783333,
+        "end": 321.15
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一人多岗、复杂职责、工具功能介绍。 先识别人和设备，再读职责，连线对应可见区域。"
+      },
+      "observation": "人物背着设备张开双臂，先展示人和道具，约319.4秒补灯光、摄影、编导、后期四组手绘标签和连线。",
+      "understanding": "先识别人和设备，再读职责，连线对应可见区域。",
+      "scene": "一人多岗、复杂职责、工具功能介绍。",
+      "fun": "一个人像移动工作室的造型与四岗标签互相加强。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "人物居中，四个标签绕四周留白，避免挡脸和手。",
+        "动效方式": "人物装备先成立，工种及连线随后补齐，切真实举灯操作。",
+        "文字与图形设计": "白色手绘线与字比黄色姓名牌弱一层。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "一人四岗的手绘连线标注｜构图与空间",
+        "一人四岗的手绘连线标注｜动效方式",
+        "一人四岗的手绘连线标注｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "一人四岗的手绘连线标注",
+        "一人多岗、复杂职责、工具功能介绍。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c09-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 317.783333,
+        "end": 321.15,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c10",
+      "film_id": "two-million",
+      "case_id": "two-million-c10",
+      "title": "工作成果到急活聊天的截图递进",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "05:24.700–05:29.133",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 324.7,
+        "end": 329.133333
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "讲需求多、赶工与工作压力。 先看做过什么，再看具体需求；最后用一个准确例子代替抽象说忙。"
+      },
+      "observation": "账号作品列表先证明成果，多张绿色聊天截图快速切入，最后收束到“有个急急急急急活”“昨天接的明天发”两句。",
+      "understanding": "先看做过什么，再看具体需求；最后用一个准确例子代替抽象说忙。",
+      "scene": "讲需求多、赶工与工作压力。",
+      "fun": "昨天接明天发的时间反差成为笑点。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "从多张密集聊天卡收束为两行大气泡。",
+        "动效方式": "多卡倾斜模糊进场后趋稳，再放大最关键两句。",
+        "文字与图形设计": "账号成果、聊天截图与关键气泡具有不同阅读层级。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "工作成果到急活聊天的截图递进｜构图与空间",
+        "工作成果到急活聊天的截图递进｜动效方式",
+        "工作成果到急活聊天的截图递进｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "工作成果到急活聊天的截图递进",
+        "讲需求多、赶工与工作压力。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c10-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 324.7,
+        "end": 329.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c11",
+      "film_id": "two-million",
+      "case_id": "two-million-c11",
+      "title": "剪辑者、手部、数位板与界面B镜",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "05:29.133–05:40.800",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 329.133333,
+        "end": 340.8
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "说明软件工作与工具怎么配合。 人和环境建立工作状态，手与界面近景证明实际操作。"
+      },
+      "observation": "从剪辑者在笔记本前的工作姿态，依次看手、数位板、触控与剪辑时间轴，再看具体操作。",
+      "understanding": "人和环境建立工作状态，手与界面近景证明实际操作。",
+      "scene": "说明软件工作与工具怎么配合。",
+      "fun": "数位板用于视频工作，与观众对工种的预期形成反差。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "人物与电脑同框，手与数位板、时间轴另给近景。",
+        "运动节奏": "操作证据分层剪辑；不把切镜节奏当作已确认音乐卡点。",
+        "转场与画面衔接": "多角度工作细节由剪辑接续，普通实拍不反推生成提示词。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "剪辑者、手部、数位板与界面B镜｜构图与空间",
+        "剪辑者、手部、数位板与界面B镜｜运动节奏",
+        "剪辑者、手部、数位板与界面B镜｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：真实操作画面、可读界面与对应成片，不能只用生成截图。"
+      },
+      "search_aliases": [
+        "剪辑者、手部、数位板与界面B镜",
+        "说明软件工作与工具怎么配合。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c11-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 329.133333,
+        "end": 340.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c12",
+      "film_id": "two-million",
+      "case_id": "two-million-c12",
+      "title": "紫色金句卡放大工作二字",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "06:10.817–06:14.267",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 370.816667,
+        "end": 374.266667
+      },
+      "purpose_ids": [
+        "emphasize",
+        "explain"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一句反直觉结论、观点提炼。 长回答先被压成一句可停读的结论，随后继续说明实际经历。"
+      },
+      "observation": "先保留白T恤回答和署名，紫色层覆盖实拍；白字“成立工作室的第一要素：先有一份工作”居中，工作二字更大。",
+      "understanding": "长回答先被压成一句可停读的结论，随后继续说明实际经历。",
+      "scene": "一句反直觉结论、观点提炼。",
+      "fun": "工作室的前提是先有工作，文字重音强化语义反差。（设计作用归纳）",
+      "visual_observations": {
+        "材质与纹理": "紫色纸感或颗粒底，质地为可见外观，不反推工程软件。",
+        "配色": "紫底白字，局部关键词靠尺度突出。",
+        "构图与空间": "主句在中，署名在右下。",
+        "动效方式": "由实拍叠入纯字卡，保持后切回对谈。",
+        "文字与图形设计": "工作二字独立放大，其余句子维持次级字阶。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "紫色金句卡放大工作二字｜材质与纹理",
+        "紫色金句卡放大工作二字｜配色",
+        "紫色金句卡放大工作二字｜构图与空间",
+        "紫色金句卡放大工作二字｜动效方式",
+        "紫色金句卡放大工作二字｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "紫色金句卡放大工作二字",
+        "一句反直觉结论、观点提炼。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c12-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 370.816667,
+        "end": 374.266667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c13",
+      "film_id": "two-million",
+      "case_id": "two-million-c13",
+      "title": "五个方向同屏再公布取舍",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "06:27.817–06:33.933",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 387.816667,
+        "end": 393.933333
+      },
+      "purpose_ids": [
+        "compare",
+        "process",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "展示过程与变化",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "方案筛选、试错过程、结果对比。 先认识候选，再读筛选结果；窗口位置保持使对应关系稳定。"
+      },
+      "observation": "虚化同桌上方三窗、下方两窗展示旧视频；先看尝试，约393秒上排三格加红叉、下排两格加绿勾。",
+      "understanding": "先认识候选，再读筛选结果；窗口位置保持使对应关系稳定。",
+      "scene": "方案筛选、试错过程、结果对比。",
+      "fun": "红叉与绿勾将复杂尝试变成直观且有反差的结果。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "三上二下固定网格，模糊底层退后，旧视频窗口为主。",
+        "动效方式": "窗口先成组出现，内部内容可变，红叉绿勾后加。",
+        "运动节奏": "先展示后判断，结果落定后保留短暂停读。",
+        "文字与图形设计": "红叉与绿勾比窗口内部字幕更强。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "五个方向同屏再公布取舍｜构图与空间",
+        "五个方向同屏再公布取舍｜动效方式",
+        "五个方向同屏再公布取舍｜运动节奏",
+        "五个方向同屏再公布取舍｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "五个方向同屏再公布取舍",
+        "方案筛选、试错过程、结果对比。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c13-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 387.816667,
+        "end": 393.933333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c14",
+      "film_id": "two-million",
+      "case_id": "two-million-c14",
+      "title": "双时间卡讲开始到第一笔收入",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "06:33.933–06:40.867",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 393.933333,
+        "end": 400.866667
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "等待、成长、项目周期与回报延迟。 起点、间隔、终点先后出现，避免只说过了几个月。"
+      },
+      "observation": "黑底左侧先显2021年4月资料卡，白色波浪线向右延伸；右侧2021年6月资料翻转出现，内部真实片段继续。",
+      "understanding": "起点、间隔、终点先后出现，避免只说过了几个月。",
+      "scene": "等待、成长、项目周期与回报延迟。",
+      "fun": "小资料卡与大留白把漫长等待变得直观。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "两张竖屏资料左右分开，波浪连线居中，日期在卡下。",
+        "动效方式": "左卡展开→连线延伸→右卡翻转展开→两卡保持。",
+        "运动节奏": "每个节点先可读，再交给下一个节点。",
+        "文字与图形设计": "日期与收入节点说明独立排版；日期来自画面。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "双时间卡讲开始到第一笔收入｜构图与空间",
+        "双时间卡讲开始到第一笔收入｜动效方式",
+        "双时间卡讲开始到第一笔收入｜运动节奏",
+        "双时间卡讲开始到第一笔收入｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "双时间卡讲开始到第一笔收入",
+        "等待、成长、项目周期与回报延迟。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c14-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 393.933333,
+        "end": 400.866667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c15",
+      "film_id": "two-million",
+      "case_id": "two-million-c15",
+      "title": "同一人照片轮换成三种幕后岗位",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "06:55.200–07:06.783",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 415.2,
+        "end": 426.783333
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一人多岗、幕后成员介绍。 同一身份持续，照片和职责变化，不让观众误以为三位新人。"
+      },
+      "observation": "虚化同桌背景，中央圆头像依次换照片，白色职责分别写商务老王、摄像老王、司机老王。",
+      "understanding": "同一身份持续，照片和职责变化，不让观众误以为三位新人。",
+      "scene": "一人多岗、幕后成员介绍。",
+      "fun": "同一个老王承担多种岗位的重复产生趣味。（设计作用归纳）",
+      "visual_observations": {
+        "人物与物件造型": "同一人物的不同真实照片裁成圆形。",
+        "构图与空间": "头像居中，职责在下，背景实拍降清晰度。",
+        "动效方式": "照片与职责按工作状态逐次替换，切工作间时整组退出。",
+        "文字与图形设计": "同一姓名保留，只更换职责前缀。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "同一人照片轮换成三种幕后岗位｜人物与物件造型",
+        "同一人照片轮换成三种幕后岗位｜构图与空间",
+        "同一人照片轮换成三种幕后岗位｜动效方式",
+        "同一人照片轮换成三种幕后岗位｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "同一人照片轮换成三种幕后岗位",
+        "一人多岗、幕后成员介绍。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c15-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 415.2,
+        "end": 426.783333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c16",
+      "film_id": "two-million",
+      "case_id": "two-million-c16",
+      "title": "找对人三个大字的观点重音",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "07:31.183–07:38.083",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 451.183333,
+        "end": 458.083333
+      },
+      "purpose_ids": [
+        "emphasize",
+        "fun"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "简短结论、关键建议与一句话收口。 文字只提炼已解释过的主张，读完交回群体反应。"
+      },
+      "observation": "先保留白T恤解释，随后巨大黄绿色“找对人”横排胸前，接真实笑容与手势。",
+      "understanding": "文字只提炼已解释过的主张，读完交回群体反应。",
+      "scene": "简短结论、关键建议与一句话收口。",
+      "fun": "过大的短词与现场笑意共同放大强调。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "三个字横排在胸前，主要人脸仍清楚。",
+        "动效方式": "解释在前，大字短促出现与停留在后。",
+        "文字与图形设计": "黄绿粗短词由尺度而非长句争夺注意力。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "找对人三个大字的观点重音｜构图与空间",
+        "找对人三个大字的观点重音｜动效方式",
+        "找对人三个大字的观点重音｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "找对人三个大字的观点重音",
+        "简短结论、关键建议与一句话收口。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c16-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 451.183333,
+        "end": 458.083333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c17",
+      "film_id": "two-million",
+      "case_id": "two-million-c17",
+      "title": "平板逐帧界面与成片并排",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "07:51.517–08:01.117",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 471.516667,
+        "end": 481.116667
+      },
+      "purpose_ids": [
+        "process",
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "解释工艺、幕后劳动与制作复杂度。 密集帧格展示过程，成片提供对应结果；两者同屏无需靠夸张形容词证明工作量。"
+      },
+      "observation": "人物举平板后切真实设备近景，右侧白边竖屏成片播放；一帧短字跟着手部操作反复出现。",
+      "understanding": "密集帧格展示过程，成片提供对应结果；两者同屏无需靠夸张形容词证明工作量。",
+      "scene": "解释工艺、幕后劳动与制作复杂度。",
+      "fun": "真实密集劳动与轻松聊天形成反差，重点是证据对应。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "平板操作占大区，右侧竖屏结果另成一窗。",
+        "动效方式": "举设备→展示大字→切近景→插入成片→一帧短词随操作点示。",
+        "文字与图形设计": "短词不遮帧格，插入片白边区分两层资料。",
+        "转场与画面衔接": "举设备起势和设备近景由切镜承接，不能误说成连续推镜。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "平板逐帧界面与成片并排｜构图与空间",
+        "平板逐帧界面与成片并排｜动效方式",
+        "平板逐帧界面与成片并排｜文字与图形设计",
+        "平板逐帧界面与成片并排｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：真实操作画面、可读界面与对应成片，不能只用生成截图。"
+      },
+      "search_aliases": [
+        "平板逐帧界面与成片并排",
+        "解释工艺、幕后劳动与制作复杂度。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c17-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 471.516667,
+        "end": 481.116667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c18",
+      "film_id": "two-million",
+      "case_id": "two-million-c18",
+      "title": "动作接花字再以变脸汗滴收尾",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "08:04.117–08:20.583",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 484.116667,
+        "end": 500.583333
+      },
+      "purpose_ids": [
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "已经成立的笑点、夸张自述、尴尬反应。 文字跟随当前发言与动作轮换，旧词退出，避免整屏重复对白。"
+      },
+      "observation": "黑衣人物起身举手再俯身，关键词分块放大；白T恤接话后转蓝条纹回应，末尾两人嘴部局部变形并加汗滴。",
+      "understanding": "文字跟随当前发言与动作轮换，旧词退出，避免整屏重复对白。",
+      "scene": "已经成立的笑点、夸张自述、尴尬反应。",
+      "fun": "尺度、倾斜、局部表情变化只放大真实反应，不代替笑点。（设计作用归纳）",
+      "visual_observations": {
+        "人物与物件造型": "末尾只变形嘴部，眼镜、发型和座次仍可辨；效果退出恢复正常。",
+        "构图与空间": "花字避开主脸，随说话者转移注意力。",
+        "动效方式": "哎呀/工作室→多少个日夜→老手艺人/坚持手搓→点赞多呀→变脸与汗滴。",
+        "运动节奏": "接话与反应密集，文字按语义块短促交替；原声卡点未听辨。",
+        "文字与图形设计": "黄绿手写感花字，浅蓝汗滴作为末尾反应符号。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "动作接花字再以变脸汗滴收尾｜人物与物件造型",
+        "动作接花字再以变脸汗滴收尾｜构图与空间",
+        "动作接花字再以变脸汗滴收尾｜动效方式",
+        "动作接花字再以变脸汗滴收尾｜运动节奏",
+        "动作接花字再以变脸汗滴收尾｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "动作接花字再以变脸汗滴收尾",
+        "已经成立的笑点、夸张自述、尴尬反应。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c18-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 484.116667,
+        "end": 500.583333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c19",
+      "film_id": "two-million",
+      "case_id": "two-million-c19",
+      "title": "历史主窗与资料缩略图列",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "09:15.183–09:25.833",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 555.183333,
+        "end": 565.833333
+      },
+      "purpose_ids": [
+        "explain",
+        "compare",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "经历回顾、旧观点与当前解释、多资料证据。 主窗负责当前材料，缩略图列提示资料集合，当前对谈恢复后两层明确分区。"
+      },
+      "observation": "黑底左侧较大竖屏资料轮换，右侧白边缩略图列保持；后半把历史竖屏并置在暗化的当前对谈旁。",
+      "understanding": "主窗负责当前材料，缩略图列提示资料集合，当前对谈恢复后两层明确分区。",
+      "scene": "经历回顾、旧观点与当前解释、多资料证据。",
+      "fun": "从过去内容看现在回答，反差来自真实资料。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "左大窗、右竖列，后半历史与当前画面并置，主次不混。",
+        "动效方式": "先轮换主窗资料，再让当前对谈恢复底层，最后退出历史层。",
+        "文字与图形设计": "引用字幕和主片字幕分层保留，不能合并成一句新台词。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "历史主窗与资料缩略图列｜构图与空间",
+        "历史主窗与资料缩略图列｜动效方式",
+        "历史主窗与资料缩略图列｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "历史主窗与资料缩略图列",
+        "经历回顾、旧观点与当前解释、多资料证据。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c19-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 555.183333,
+        "end": 565.833333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "two-million-c20",
+      "film_id": "two-million",
+      "case_id": "two-million-c20",
+      "title": "账号标签替换后带回实拍",
+      "work": "200万粉｜B镜与综艺包装参考",
+      "source_range": {
+        "label": "09:38.400–09:48.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 578.4,
+        "end": 588.5
+      },
+      "purpose_ids": [
+        "process",
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "账号定位、命名更新、界面状态变化。 先看到旧状态，再只改变关键字段，更新的结果清楚。"
+      },
+      "observation": "白色圆角互动卡进入并落定，背景虚化；新标签“艺术家的快乐日常”带模糊滑入替换旧字段，随后小标签带回同桌。",
+      "understanding": "先看到旧状态，再只改变关键字段，更新的结果清楚。",
+      "scene": "账号定位、命名更新、界面状态变化。",
+      "fun": "抽象的自我定位落到一个具体界面动作上。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "互动卡居中，数字与底部标签分开；回实拍后只留较小标签。",
+        "动效方式": "卡片进入→旧字段可读→新标签滑入并变清晰→保持→带回实拍。",
+        "文字与图形设计": "新旧标签替换，不让无关互动数字同时跳动。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "账号标签替换后带回实拍｜构图与空间",
+        "账号标签替换后带回实拍｜动效方式",
+        "账号标签替换后带回实拍｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与本段机制对应的真实人物或已授权资料，准确文字、数字、时间和字段；图文独立后期排版。"
+      },
+      "search_aliases": [
+        "账号标签替换后带回实拍",
+        "账号定位、命名更新、界面状态变化。",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/two-million/evidence/two-million-c20-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/two-million-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/two-million.html#two-million-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=two-million&case=two-million-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/two-million/preview-web.mp4",
+        "start": 578.4,
+        "end": 588.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
       "prompt_available": true
     },
     {

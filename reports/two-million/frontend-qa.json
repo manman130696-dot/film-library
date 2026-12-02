@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "playback": {
+    "duration": 615.5,
+    "ended": true,
+    "frames": 18751
+  },
+  "checks": [
+    "film deep link",
+    "20 visual annotations",
+    "13 prompt variants and exact clipboard equality",
+    "search and expression-purpose filter",
+    "fragment playback and stop",
+    "report search and cast filter",
+    "a/b frame dialog",
+    "no time/title overlaps",
+    "390px width",
+    "full accelerated technical playback"
+  ],
+  "humanContinuousReview": false,
+  "audioListening": false
+}

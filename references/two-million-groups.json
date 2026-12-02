@@ -1,0 +1,579 @@
+[
+  {
+    "dimension": 4,
+    "name": "大数字逐位补齐的里程碑开场｜构图与空间",
+    "description": "弧形说明在上，巨大数字在人物头顶，底部对白字幕另占一层。",
+    "ids": [
+      "two-million-c01"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "大数字逐位补齐的里程碑开场｜动效方式",
+    "description": "先保留说明，再逐位补数字，约1.8秒后整组保持。",
+    "ids": [
+      "two-million-c01"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "大数字逐位补齐的里程碑开场｜文字与图形设计",
+    "description": "黄绿说明与白色粗数字分两级；屏显2734999，不能改写为2000000。",
+    "ids": [
+      "two-million-c01"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "同类评论逐张叠上来｜构图与空间",
+    "description": "人物在后，白色卡片在桌前错位叠放，Q编号不随卡片乱移。",
+    "ids": [
+      "two-million-c02"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "同类评论逐张叠上来｜动效方式",
+    "description": "每次只加一张，前一卡片降低清晰度并退层，整组随切镜退出。",
+    "ids": [
+      "two-million-c02"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "同类评论逐张叠上来｜文字与图形设计",
+    "description": "小账号、大问题与黄色Q2分开。",
+    "ids": [
+      "two-million-c02"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "人物年收入标签逐次比较｜构图与空间",
+    "description": "两组标签分别贴近其主体，转近景后仍保持归属。",
+    "ids": [
+      "two-million-c03"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "人物年收入标签逐次比较｜动效方式",
+    "description": "第一个数先出现，第二个数后加，比较完成后停留。",
+    "ids": [
+      "two-million-c03"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "人物年收入标签逐次比较｜文字与图形设计",
+    "description": "家庭年收入小标题在上，金额更大；画面数值未作外部事实核验。",
+    "ids": [
+      "two-million-c03"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "创作分类接真实作品B镜｜构图与空间",
+    "description": "抽象分类在总景并列；作品B镜改用人物持物、全貌与局部三种尺度。",
+    "ids": [
+      "two-million-c04"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "创作分类接真实作品B镜｜文字与图形设计",
+    "description": "两个黄绿分类词同等级出现，不暗示高低。",
+    "ids": [
+      "two-million-c04"
+    ]
+  },
+  {
+    "dimension": 11,
+    "name": "创作分类接真实作品B镜｜转场与画面衔接",
+    "description": "实拍人物与作品之间多处叠化，资料镜头不改写成连续摄影。",
+    "ids": [
+      "two-million-c04"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "工作室内外与储物B镜｜构图与空间",
+    "description": "建筑外观、室内全景和货架细节交替，空间信息从整体到局部。",
+    "ids": [
+      "two-million-c05"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "工作室内外与储物B镜｜文字与图形设计",
+    "description": "白弯箭头与黄色短句指向竖放球桌；普通空间实拍不进入生成提示词。",
+    "ids": [
+      "two-million-c05"
+    ]
+  },
+  {
+    "dimension": 11,
+    "name": "工作室内外与储物B镜｜转场与画面衔接",
+    "description": "环境资料后回到同桌回答，场所镜头由剪辑组织。",
+    "ids": [
+      "two-million-c05"
+    ]
+  },
+  {
+    "dimension": 0,
+    "name": "办公室与别墅租金拆解和对比｜视觉风格",
+    "description": "暖实拍叠低饱和灰绿房屋涂鸦。",
+    "ids": [
+      "two-million-c06"
+    ]
+  },
+  {
+    "dimension": 1,
+    "name": "办公室与别墅租金拆解和对比｜人物与物件造型",
+    "description": "办公室与别墅造型不同，窗口和屋顶保留识别特征。",
+    "ids": [
+      "two-million-c06"
+    ]
+  },
+  {
+    "dimension": 3,
+    "name": "办公室与别墅租金拆解和对比｜配色",
+    "description": "灰绿房屋、米白描边、黄色窗户，年租总额白字更强。",
+    "ids": [
+      "two-million-c06"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "办公室与别墅租金拆解和对比｜构图与空间",
+    "description": "办公室和别墅分占桌前左右，合计在上方；地区对照另起大房屋版式。",
+    "ids": [
+      "two-million-c06"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "办公室与别墅租金拆解和对比｜动效方式",
+    "description": "办公室→2w/月→别墅→3w/月→60w/年→24w/年对照。",
+    "ids": [
+      "two-million-c06"
+    ]
+  },
+  {
+    "dimension": 6,
+    "name": "办公室与别墅租金拆解和对比｜运动节奏",
+    "description": "每个新增信息落定后再补下一层，约215.4秒才汇总年租。",
+    "ids": [
+      "two-million-c06"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "办公室与别墅租金拆解和对比｜文字与图形设计",
+    "description": "数字和月/年单位分清；金额仅为画面记录，未外部核验。",
+    "ids": [
+      "two-million-c06"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "多位创作者的外访与作品串联｜构图与空间",
+    "description": "人物中景交代环境，作品近景看材料与成品；框线固定在画框安全区。",
+    "ids": [
+      "two-million-c07"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "多位创作者的外访与作品串联｜文字与图形设计",
+    "description": "姓名与工种黄色，REC和角线白色；模拟技术字不能证明真实器材规格。",
+    "ids": [
+      "two-million-c07"
+    ]
+  },
+  {
+    "dimension": 11,
+    "name": "多位创作者的外访与作品串联｜转场与画面衔接",
+    "description": "不同人物和作品由资料剪辑接续，源场所并非同一房间。",
+    "ids": [
+      "two-million-c07"
+    ]
+  },
+  {
+    "dimension": 2,
+    "name": "圆头像与赚钱关键词归纳｜材质与纹理",
+    "description": "暗纸感颗粒底承托清晰头像与字。",
+    "ids": [
+      "two-million-c08"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "圆头像与赚钱关键词归纳｜构图与空间",
+    "description": "左头像组、右文字区，留白分开信息。",
+    "ids": [
+      "two-million-c08"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "圆头像与赚钱关键词归纳｜文字与图形设计",
+    "description": "黄色标题和白色短词分两级。",
+    "ids": [
+      "two-million-c08"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "一人四岗的手绘连线标注｜构图与空间",
+    "description": "人物居中，四个标签绕四周留白，避免挡脸和手。",
+    "ids": [
+      "two-million-c09"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "一人四岗的手绘连线标注｜动效方式",
+    "description": "人物装备先成立，工种及连线随后补齐，切真实举灯操作。",
+    "ids": [
+      "two-million-c09"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "一人四岗的手绘连线标注｜文字与图形设计",
+    "description": "白色手绘线与字比黄色姓名牌弱一层。",
+    "ids": [
+      "two-million-c09"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "工作成果到急活聊天的截图递进｜构图与空间",
+    "description": "从多张密集聊天卡收束为两行大气泡。",
+    "ids": [
+      "two-million-c10"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "工作成果到急活聊天的截图递进｜动效方式",
+    "description": "多卡倾斜模糊进场后趋稳，再放大最关键两句。",
+    "ids": [
+      "two-million-c10"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "工作成果到急活聊天的截图递进｜文字与图形设计",
+    "description": "账号成果、聊天截图与关键气泡具有不同阅读层级。",
+    "ids": [
+      "two-million-c10"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "剪辑者、手部、数位板与界面B镜｜构图与空间",
+    "description": "人物与电脑同框，手与数位板、时间轴另给近景。",
+    "ids": [
+      "two-million-c11"
+    ]
+  },
+  {
+    "dimension": 6,
+    "name": "剪辑者、手部、数位板与界面B镜｜运动节奏",
+    "description": "操作证据分层剪辑；不把切镜节奏当作已确认音乐卡点。",
+    "ids": [
+      "two-million-c11"
+    ],
+    "kind": "editing"
+  },
+  {
+    "dimension": 11,
+    "name": "剪辑者、手部、数位板与界面B镜｜转场与画面衔接",
+    "description": "多角度工作细节由剪辑接续，普通实拍不反推生成提示词。",
+    "ids": [
+      "two-million-c11"
+    ]
+  },
+  {
+    "dimension": 2,
+    "name": "紫色金句卡放大工作二字｜材质与纹理",
+    "description": "紫色纸感或颗粒底，质地为可见外观，不反推工程软件。",
+    "ids": [
+      "two-million-c12"
+    ]
+  },
+  {
+    "dimension": 3,
+    "name": "紫色金句卡放大工作二字｜配色",
+    "description": "紫底白字，局部关键词靠尺度突出。",
+    "ids": [
+      "two-million-c12"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "紫色金句卡放大工作二字｜构图与空间",
+    "description": "主句在中，署名在右下。",
+    "ids": [
+      "two-million-c12"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "紫色金句卡放大工作二字｜动效方式",
+    "description": "由实拍叠入纯字卡，保持后切回对谈。",
+    "ids": [
+      "two-million-c12"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "紫色金句卡放大工作二字｜文字与图形设计",
+    "description": "工作二字独立放大，其余句子维持次级字阶。",
+    "ids": [
+      "two-million-c12"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "五个方向同屏再公布取舍｜构图与空间",
+    "description": "三上二下固定网格，模糊底层退后，旧视频窗口为主。",
+    "ids": [
+      "two-million-c13"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "五个方向同屏再公布取舍｜动效方式",
+    "description": "窗口先成组出现，内部内容可变，红叉绿勾后加。",
+    "ids": [
+      "two-million-c13"
+    ]
+  },
+  {
+    "dimension": 6,
+    "name": "五个方向同屏再公布取舍｜运动节奏",
+    "description": "先展示后判断，结果落定后保留短暂停读。",
+    "ids": [
+      "two-million-c13"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "五个方向同屏再公布取舍｜文字与图形设计",
+    "description": "红叉与绿勾比窗口内部字幕更强。",
+    "ids": [
+      "two-million-c13"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "双时间卡讲开始到第一笔收入｜构图与空间",
+    "description": "两张竖屏资料左右分开，波浪连线居中，日期在卡下。",
+    "ids": [
+      "two-million-c14"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "双时间卡讲开始到第一笔收入｜动效方式",
+    "description": "左卡展开→连线延伸→右卡翻转展开→两卡保持。",
+    "ids": [
+      "two-million-c14"
+    ]
+  },
+  {
+    "dimension": 6,
+    "name": "双时间卡讲开始到第一笔收入｜运动节奏",
+    "description": "每个节点先可读，再交给下一个节点。",
+    "ids": [
+      "two-million-c14"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "双时间卡讲开始到第一笔收入｜文字与图形设计",
+    "description": "日期与收入节点说明独立排版；日期来自画面。",
+    "ids": [
+      "two-million-c14"
+    ]
+  },
+  {
+    "dimension": 1,
+    "name": "同一人照片轮换成三种幕后岗位｜人物与物件造型",
+    "description": "同一人物的不同真实照片裁成圆形。",
+    "ids": [
+      "two-million-c15"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "同一人照片轮换成三种幕后岗位｜构图与空间",
+    "description": "头像居中，职责在下，背景实拍降清晰度。",
+    "ids": [
+      "two-million-c15"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "同一人照片轮换成三种幕后岗位｜动效方式",
+    "description": "照片与职责按工作状态逐次替换，切工作间时整组退出。",
+    "ids": [
+      "two-million-c15"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "同一人照片轮换成三种幕后岗位｜文字与图形设计",
+    "description": "同一姓名保留，只更换职责前缀。",
+    "ids": [
+      "two-million-c15"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "找对人三个大字的观点重音｜构图与空间",
+    "description": "三个字横排在胸前，主要人脸仍清楚。",
+    "ids": [
+      "two-million-c16"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "找对人三个大字的观点重音｜动效方式",
+    "description": "解释在前，大字短促出现与停留在后。",
+    "ids": [
+      "two-million-c16"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "找对人三个大字的观点重音｜文字与图形设计",
+    "description": "黄绿粗短词由尺度而非长句争夺注意力。",
+    "ids": [
+      "two-million-c16"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "平板逐帧界面与成片并排｜构图与空间",
+    "description": "平板操作占大区，右侧竖屏结果另成一窗。",
+    "ids": [
+      "two-million-c17"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "平板逐帧界面与成片并排｜动效方式",
+    "description": "举设备→展示大字→切近景→插入成片→一帧短词随操作点示。",
+    "ids": [
+      "two-million-c17"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "平板逐帧界面与成片并排｜文字与图形设计",
+    "description": "短词不遮帧格，插入片白边区分两层资料。",
+    "ids": [
+      "two-million-c17"
+    ]
+  },
+  {
+    "dimension": 11,
+    "name": "平板逐帧界面与成片并排｜转场与画面衔接",
+    "description": "举设备起势和设备近景由切镜承接，不能误说成连续推镜。",
+    "ids": [
+      "two-million-c17"
+    ]
+  },
+  {
+    "dimension": 1,
+    "name": "动作接花字再以变脸汗滴收尾｜人物与物件造型",
+    "description": "末尾只变形嘴部，眼镜、发型和座次仍可辨；效果退出恢复正常。",
+    "ids": [
+      "two-million-c18"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "动作接花字再以变脸汗滴收尾｜构图与空间",
+    "description": "花字避开主脸，随说话者转移注意力。",
+    "ids": [
+      "two-million-c18"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "动作接花字再以变脸汗滴收尾｜动效方式",
+    "description": "哎呀/工作室→多少个日夜→老手艺人/坚持手搓→点赞多呀→变脸与汗滴。",
+    "ids": [
+      "two-million-c18"
+    ]
+  },
+  {
+    "dimension": 6,
+    "name": "动作接花字再以变脸汗滴收尾｜运动节奏",
+    "description": "接话与反应密集，文字按语义块短促交替；原声卡点未听辨。",
+    "ids": [
+      "two-million-c18"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "动作接花字再以变脸汗滴收尾｜文字与图形设计",
+    "description": "黄绿手写感花字，浅蓝汗滴作为末尾反应符号。",
+    "ids": [
+      "two-million-c18"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "历史主窗与资料缩略图列｜构图与空间",
+    "description": "左大窗、右竖列，后半历史与当前画面并置，主次不混。",
+    "ids": [
+      "two-million-c19"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "历史主窗与资料缩略图列｜动效方式",
+    "description": "先轮换主窗资料，再让当前对谈恢复底层，最后退出历史层。",
+    "ids": [
+      "two-million-c19"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "历史主窗与资料缩略图列｜文字与图形设计",
+    "description": "引用字幕和主片字幕分层保留，不能合并成一句新台词。",
+    "ids": [
+      "two-million-c19"
+    ]
+  },
+  {
+    "dimension": 4,
+    "name": "账号标签替换后带回实拍｜构图与空间",
+    "description": "互动卡居中，数字与底部标签分开；回实拍后只留较小标签。",
+    "ids": [
+      "two-million-c20"
+    ]
+  },
+  {
+    "dimension": 5,
+    "name": "账号标签替换后带回实拍｜动效方式",
+    "description": "卡片进入→旧字段可读→新标签滑入并变清晰→保持→带回实拍。",
+    "ids": [
+      "two-million-c20"
+    ]
+  },
+  {
+    "dimension": 8,
+    "name": "账号标签替换后带回实拍｜文字与图形设计",
+    "description": "新旧标签替换，不让无关互动数字同时跳动。",
+    "ids": [
+      "two-million-c20"
+    ]
+  }
+]

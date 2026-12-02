@@ -152,7 +152,7 @@ export function makeReadingFiles({ data, assets, resources, sources }) {
     film_count: films.length, case_count: data.cases.length, resource_count: resourceRecords.length,
     films: films.map(({ cases, ...v }) => ({ ...v, case_count: cases.length,
       cases: cases.map(c => ({ id: c.id, title: c.title, tags: c.tags, start: c.start, end: c.end, kind: c.kind || 'case',
-        details_url: c.details_url, visual_annotation_available: !!c.visual_annotations, visual_tags: c.visual_annotations?.searchTags || [], search_excerpt: [annotationSearchText(c.visual_annotations), c.existing_record.structure, c.existing_record.typography].filter(Boolean).join(' ').slice(0, 240) })) })),
+        details_url: c.details_url, visual_annotation_available: !!c.visual_annotations, visual_tags: c.visual_annotations?.searchTags || [], search_excerpt: [annotationSearchText(c.visual_annotations), c.existing_record.structure, c.existing_record.typography].filter(Boolean).join(' ').slice(0, 160) })) })),
     resources: resourceRecords
   };
   files.set('read/index.json', JSON.stringify(index) + '\n');
