@@ -2,7 +2,7 @@ name: Verify common prosperity import
 on:
   push:
     branches: [codex/common-prosperity-publication]
-    paths: ['.publication/common-prosperity/**']
+    paths: ['.publication/common-prosperity/**', '.github/workflows/publish-common-prosperity.yml']
 permissions:
   contents: write
 concurrency:
@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
       - name: Restore checked files in an isolated checkout
         run: |
           git worktree add --detach /tmp/common-prosperity-check 1fe5ec7a9d572d8778916668a3890b2dd00d358f
