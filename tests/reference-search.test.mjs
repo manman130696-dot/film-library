@@ -24,8 +24,8 @@ test('incompatible conditions return no matches, and clearing shows all unique e
   assert.equal(Search.search(data.entries,{query:'这个人脑子里总有很多奇怪的想法',purpose:'compare'}).length,0);
   assert.equal(Search.search(data.entries,{query:'想法'}).some(x=>x.entry.id==='AU03'),false);
   const all=Search.search(data.entries);
-  assert.equal(all.length,235);
-  assert.equal(new Set(all.map(x=>x.entry.id)).size,235);
+  assert.equal(all.length,253);
+  assert.equal(new Set(all.map(x=>x.entry.id)).size,253);
 });
 test('strangeness alone is not automatically classified as comedy',()=>{
   assert.equal(Search.search(data.entries,{query:'奇怪'}).some(x=>x.entry.id==='AU04'),false);

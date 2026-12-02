@@ -44,7 +44,7 @@ test('a reference beyond the opening preview plays its own clip with original ti
 });
 
 test('machine output is compact and contains no embedded video, image data or local paths', () => {
-  assert.ok(Buffer.byteLength(text('read/index.json')) < 200_000);
+  assert.ok(Buffer.byteLength(text('read/index.json')) < result.index.case_count * 1_000);
   for (const [p, content] of result.files) {
     if (!/\.(json|html)$/.test(p)) continue;
     assert.doesNotMatch(String(content), /data:(?:video|image)\//, p);
@@ -87,7 +87,7 @@ test('the selected river-to-logo reference keeps all dimensions, evidence and un
   const film = JSON.parse(text('read/films/amazonia.json'));
   const c = film.cases.find(c => c.id === 'amazonia-broll-01');
   const annotation = c.visual_annotations;
-  assert.equal(result.index.visual_annotation_count, 69);
+  assert.equal(result.index.visual_annotation_count, 87);
   assert.equal(film.visual_annotation_count, 1);
   assert.equal(annotation.source.caseId, c.id);
   assert.equal(annotation.source.start, c.start);

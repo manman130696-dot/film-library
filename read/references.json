@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "550ec99a3ad26104dcfec17b5b1660eb0338e6c8718552232fc807bca5ac9756",
+  "source_digest": "ca5907c3415b688bd8abbbc311930ee796d9b64115b40d0ee22c95a614b7bce0",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 235,
+  "entry_count": 253,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1378 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c01",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c01",
+      "title": "键盘、芯片与工牌的概念开场",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "00:00.000–00:06.900",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 0,
+        "end": 6.9
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "科技议题、岗位变化、抽象命题开场。 用劳动工具、身份凭证和芯片把一个抽象命题建立为同一画面。"
+      },
+      "observation": "打字双手、芯片、工牌与粉色二进制纸带层叠，红色主题句置于蓝灰横条。",
+      "understanding": "用劳动工具、身份凭证和芯片把一个抽象命题建立为同一画面。",
+      "scene": "科技议题、岗位变化、抽象命题开场。",
+      "fun": "旧打字机和数字芯片的跨年代混搭有荒诞感。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑白照片抠像与旧物件的复古编辑拼贴。",
+        "材质与纹理": "纸带、撕边、白色剪贴轮廓和细颗粒统一来源。",
+        "配色": "灰黑白主体，粉色纸带与红色文字强调。",
+        "构图与空间": "双手在左下，芯片居中，工牌在右上，标题横穿主体。",
+        "文字与图形设计": "中文命题高于装饰数字，底部字幕独立。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "键盘、芯片与工牌的概念开场｜视觉风格",
+        "键盘、芯片与工牌的概念开场｜材质与纹理",
+        "键盘、芯片与工牌的概念开场｜配色",
+        "键盘、芯片与工牌的概念开场｜构图与空间",
+        "键盘、芯片与工牌的概念开场｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "键盘、芯片与工牌的概念开场",
+        "科技议题、岗位变化、抽象命题开场。",
+        "剪纸拼贴",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c01-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 0,
+        "end": 6.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c02",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c02",
+      "title": "电脑头人物与 TOKEN 劳动",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "00:26.200–00:31.233",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 26.2,
+        "end": 31.233333
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "劳动方式变化、人与机器融合、数字身份。 身体保留人的行为，头部替换成工具，让角色变化一眼可辨。"
+      },
+      "observation": "西装人体敲键盘，头部被旧显示器替代，屏幕内人物面部状态变化，红色TOKEN劳动叠在中间。",
+      "understanding": "身体保留人的行为，头部替换成工具，让角色变化一眼可辨。",
+      "scene": "劳动方式变化、人与机器融合、数字身份。",
+      "fun": "人脸在电脑屏幕里仍有表情，避免静止海报感。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "复古照片剪贴与显示器内部视频混合。",
+        "人物与物件造型": "西装躯干与显示器头部组成同一角色轮廓。",
+        "构图与空间": "主体在中，背景斑马纹铺满，键盘位于下方。",
+        "动效方式": "屏幕内人物状态变化；人物素材运动和外层图层运动分开记录。",
+        "文字与图形设计": "红色命名标题覆盖中部但保留脸部识别。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "电脑头人物与 TOKEN 劳动｜视觉风格",
+        "电脑头人物与 TOKEN 劳动｜人物与物件造型",
+        "电脑头人物与 TOKEN 劳动｜构图与空间",
+        "电脑头人物与 TOKEN 劳动｜动效方式",
+        "电脑头人物与 TOKEN 劳动｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "电脑头人物与 TOKEN 劳动",
+        "劳动方式变化、人与机器融合、数字身份。",
+        "剪纸拼贴",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c02-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 26.2,
+        "end": 31.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c03",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c03",
+      "title": "半脸、账单与饼图解释分配",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "01:14.933–01:18.833",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 74.933333,
+        "end": 78.833333
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "利益分配、份额差异、个人与系统关系。 人代表受影响者，份额图与账目代表资源关系。"
+      },
+      "observation": "人物半脸在左，右侧是票据、硬币与饼图，红色分配问题覆盖组合中部。",
+      "understanding": "人代表受影响者，份额图与账目代表资源关系。",
+      "scene": "利益分配、份额差异、个人与系统关系。",
+      "fun": "半张脸被概念物件替换，制造直观且易记的视觉反差。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑白半脸与经济符号的剪纸拼贴。",
+        "人物与物件造型": "照片人物与扁平饼图、票据同框。",
+        "材质与纹理": "票据纸感、白边和粗糙撕口。",
+        "配色": "灰阶主体与少量低饱和彩色份额，红字为重点。",
+        "构图与空间": "左右分区，竖向接缝对应面部轴线。",
+        "文字与图形设计": "短红标题只命名，模型负责关系。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "半脸、账单与饼图解释分配｜视觉风格",
+        "半脸、账单与饼图解释分配｜人物与物件造型",
+        "半脸、账单与饼图解释分配｜材质与纹理",
+        "半脸、账单与饼图解释分配｜配色",
+        "半脸、账单与饼图解释分配｜构图与空间",
+        "半脸、账单与饼图解释分配｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "半脸、账单与饼图解释分配",
+        "利益分配、份额差异、个人与系统关系。",
+        "剪纸拼贴",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c03-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 74.933333,
+        "end": 78.833333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c04",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c04",
+      "title": "发光节点拼出关系地图",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "02:23.067–02:29.333",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 143.066667,
+        "end": 149.333333
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "跨学科关联、系统结构、多个概念建立联系。 节点和连线把离散信息组织成可整体查看的图谱。"
+      },
+      "observation": "透明平台上黄绿色节点与连接线形成网络，小人站在边角，白色地图标题位于上部。",
+      "understanding": "节点和连线把离散信息组织成可整体查看的图谱。",
+      "scene": "跨学科关联、系统结构、多个概念建立联系。",
+      "fun": "小人物与巨大图谱的尺度反差提供探索感。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "灰色等距平台与发光关系网络。",
+        "配色": "灰底配黄绿色节点，标题白色。",
+        "构图与空间": "关系网平铺平台，小人只提供尺度。",
+        "动效方式": "采样可见节点与连线的状态变化，精确点亮顺序待播放。",
+        "文字与图形设计": "主标题与底部字幕保持分层。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "发光节点拼出关系地图｜视觉风格",
+        "发光节点拼出关系地图｜配色",
+        "发光节点拼出关系地图｜构图与空间",
+        "发光节点拼出关系地图｜动效方式",
+        "发光节点拼出关系地图｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "发光节点拼出关系地图",
+        "跨学科关联、系统结构、多个概念建立联系。",
+        "关系图解",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c04-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 143.066667,
+        "end": 149.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c05",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c05",
+      "title": "剩余价值算例逐项补齐",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "04:11.267–04:33.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 251.266667,
+        "end": 273.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "计算过程、成本拆解、结果归属。 把口头心算变成有固定位置的计算链，结果能沿前面的步骤复核。"
+      },
+      "observation": "黑底下先给小A收入，再在右侧补产出、扣减成本、结果与剩余价值标签；关键数值用黄色。",
+      "understanding": "把口头心算变成有固定位置的计算链，结果能沿前面的步骤复核。",
+      "scene": "计算过程、成本拆解、结果归属。",
+      "fun": "逐项揭示比一屏塞满公式更有发现过程。（设计作用归纳）",
+      "visual_observations": {
+        "配色": "黑底白字，黄色数值和结果形成重点。",
+        "构图与空间": "人物收入在左，产出扣减与结果沿右侧纵向展开。",
+        "动效方式": "全片2秒采样可见信息分项补齐；不反推逐帧参数。",
+        "文字与图形设计": "数字、运算符和结果标签采用明确层级，金额仅为片内算例。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "剩余价值算例逐项补齐｜配色",
+        "剩余价值算例逐项补齐｜构图与空间",
+        "剩余价值算例逐项补齐｜动效方式",
+        "剩余价值算例逐项补齐｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "剩余价值算例逐项补齐",
+        "计算过程、成本拆解、结果归属。",
+        "关系图解",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c05-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 251.266667,
+        "end": 273.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c06",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c06",
+      "title": "双手持住撕裂硬币的分配冲突",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "04:44.167–04:48.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 284.166667,
+        "end": 288.2
+      },
+      "purpose_ids": [
+        "explain",
+        "compare",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "有限资源、利益争夺、此消彼长。 同一枚硬币的两半代表总量有限，两侧持握代表利益对立。"
+      },
+      "observation": "两手分别握硬币两半，裂缝竖直居中；组合进入后保持，再收小退场，标题细条消散。",
+      "understanding": "同一枚硬币的两半代表总量有限，两侧持握代表利益对立。",
+      "scene": "有限资源、利益争夺、此消彼长。",
+      "fun": "用手争夺一枚硬币，比抽象箭头更有动作张力。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶双手、硬币剪贴与斑马纹纸底。",
+        "人物与物件造型": "硬币两半需保留同一轮廓与裂口对应。",
+        "构图与空间": "两手从左右进入，中缝是注意中心。",
+        "动效方式": "0.2秒采样确认由下方进场、落定保持、收小退出。",
+        "运动节奏": "进入后停留的时间明显多于退场，供关系被读出。",
+        "文字与图形设计": "顶部命名文字与底部字幕分离。",
+        "转场与画面衔接": "组合退场后切管理者实拍；文字退场不等于另切一镜。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "双手持住撕裂硬币的分配冲突｜视觉风格",
+        "双手持住撕裂硬币的分配冲突｜人物与物件造型",
+        "双手持住撕裂硬币的分配冲突｜构图与空间",
+        "双手持住撕裂硬币的分配冲突｜动效方式",
+        "双手持住撕裂硬币的分配冲突｜运动节奏",
+        "双手持住撕裂硬币的分配冲突｜文字与图形设计",
+        "双手持住撕裂硬币的分配冲突｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "双手持住撕裂硬币的分配冲突",
+        "有限资源、利益争夺、此消彼长。",
+        "剪纸拼贴",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c06-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 284.166667,
+        "end": 288.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c07",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c07",
+      "title": "硬币裂缝扩大与绳索拉扯",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "05:53.967–05:59.333",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 353.966667,
+        "end": 359.333333
+      },
+      "purpose_ids": [
+        "explain",
+        "mood"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "结构矛盾、关系撕裂、难以弥合的分歧。 保留同一硬币隐喻，用裂口扩大表达问题加剧。"
+      },
+      "observation": "较大的硬币被双手向两侧持住，绳索贯穿裂口；抽帧可见中间空隙扩大、后景显露。",
+      "understanding": "保留同一硬币隐喻，用裂口扩大表达问题加剧。",
+      "scene": "结构矛盾、关系撕裂、难以弥合的分歧。",
+      "fun": "硬币与绳索材料混搭强化紧张感。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "照片剪贴与高反差纹理的冲突构图。",
+        "材质与纹理": "粗糙撕口和绳索纹理形成可触摸的张力。",
+        "构图与空间": "两侧向外，中心裂缝与露出的背景最醒目。",
+        "动效方式": "2秒采样可见裂缝状态变化；精确拉扯节奏待播放。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "硬币裂缝扩大与绳索拉扯｜视觉风格",
+        "硬币裂缝扩大与绳索拉扯｜材质与纹理",
+        "硬币裂缝扩大与绳索拉扯｜构图与空间",
+        "硬币裂缝扩大与绳索拉扯｜动效方式"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "硬币裂缝扩大与绳索拉扯",
+        "结构矛盾、关系撕裂、难以弥合的分歧。",
+        "剪纸拼贴",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c07-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 353.966667,
+        "end": 359.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c08",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c08",
+      "title": "工厂到购物手机的八字闭环",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "06:38.833–06:45.967",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 398.833333,
+        "end": 405.966667
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "反馈回路、生产消费循环、互相促进。 路径让生产端、消费端和回流处于同一关系中，观众可沿线追踪。"
+      },
+      "observation": "工厂在左、购物手机在右，八字道路连接两端；小人在右侧行走，标题随后出现，手机界面展开。",
+      "understanding": "路径让生产端、消费端和回流处于同一关系中，观众可沿线追踪。",
+      "scene": "反馈回路、生产消费循环、互相促进。",
+      "fun": "一个微缩世界把宏观关系缩成可俯瞰的模型。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "等距微缩模型与低饱和灰白纸底。",
+        "人物与物件造型": "工厂、道路、手机和小人各有明确职责。",
+        "配色": "灰白基底，粉色购物端和红色标题突出。",
+        "构图与空间": "左右双节点、中央八字交叉点，前后遮挡清楚。",
+        "动效方式": "0.2秒序列可见人物移动、标题显现、手机界面展开。",
+        "运动节奏": "先建立路径和两端，再命名并保留完整关系。",
+        "文字与图形设计": "工资等于利润为片内命名，未外部核验观点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "工厂到购物手机的八字闭环｜视觉风格",
+        "工厂到购物手机的八字闭环｜人物与物件造型",
+        "工厂到购物手机的八字闭环｜配色",
+        "工厂到购物手机的八字闭环｜构图与空间",
+        "工厂到购物手机的八字闭环｜动效方式",
+        "工厂到购物手机的八字闭环｜运动节奏",
+        "工厂到购物手机的八字闭环｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "工厂到购物手机的八字闭环",
+        "反馈回路、生产消费循环、互相促进。",
+        "关系图解",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c08-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 398.833333,
+        "end": 405.966667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c09",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c09",
+      "title": "汽车高塔与小人物的购买力跷跷板",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "06:52.033–06:59.100",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 412.033333,
+        "end": 419.1
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "供需失衡、数量与购买能力不匹配、比例悬殊。 汽车数量与小人的落差直接体现两个变量不在同一量级。"
+      },
+      "observation": "左端堆叠很多汽车，右端只有小人，青色长板和三角支点连接两端。",
+      "understanding": "汽车数量与小人的落差直接体现两个变量不在同一量级。",
+      "scene": "供需失衡、数量与购买能力不匹配、比例悬殊。",
+      "fun": "把宏观失衡变成日常可认识的跷跷板。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "简化等距物体组成的关系图解。",
+        "人物与物件造型": "重复汽车形成数量，小人承担购买方。",
+        "配色": "灰白汽车与青色板面对照。",
+        "构图与空间": "两端分列，支点让比较关系一眼可读。",
+        "动效方式": "只确认物体与位置；精确倾斜摆动未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "汽车高塔与小人物的购买力跷跷板｜视觉风格",
+        "汽车高塔与小人物的购买力跷跷板｜人物与物件造型",
+        "汽车高塔与小人物的购买力跷跷板｜配色",
+        "汽车高塔与小人物的购买力跷跷板｜构图与空间",
+        "汽车高塔与小人物的购买力跷跷板｜动效方式"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "汽车高塔与小人物的购买力跷跷板",
+        "供需失衡、数量与购买能力不匹配、比例悬殊。",
+        "关系图解",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c09-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 412.033333,
+        "end": 419.1,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c10",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c10",
+      "title": "报纸、工人与商品组成八字循环带",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "08:01.767–08:06.800",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 481.766667,
+        "end": 486.8
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "良性循环、工作流程、多个环节协作。 同一路径反复回流，带面上的资料分别代表流程节点。"
+      },
+      "observation": "报纸和工人图片形成横向八字带，纸箱与商品沿带分布；0.2秒采样可见整体转动和前后遮挡改变。",
+      "understanding": "同一路径反复回流，带面上的资料分别代表流程节点。",
+      "scene": "良性循环、工作流程、多个环节协作。",
+      "fun": "纸张内容成为运动轨道，形式与内容共用一个物件。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "复古报纸拼贴与立体路径混合。",
+        "材质与纹理": "纸张、印刷图像与胶带贴片保留手作外观。",
+        "构图与空间": "八字带在中心，前后穿插关系可见。",
+        "动效方式": "循环带整体转动，纸箱与带面遮挡依次改变。",
+        "运动节奏": "同一路径连续回流；精确周期与音乐节拍待核对。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "methods": [
+        "报纸、工人与商品组成八字循环带｜视觉风格",
+        "报纸、工人与商品组成八字循环带｜材质与纹理",
+        "报纸、工人与商品组成八字循环带｜构图与空间",
+        "报纸、工人与商品组成八字循环带｜动效方式",
+        "报纸、工人与商品组成八字循环带｜运动节奏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "报纸、工人与商品组成八字循环带",
+        "良性循环、工作流程、多个环节协作。",
+        "剪纸拼贴",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c10-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 481.766667,
+        "end": 486.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c11",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c11",
+      "title": "消费品皇冠与价格吊牌",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "08:37.667–08:44.133",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 517.666667,
+        "end": 524.133333
+      },
+      "purpose_ids": [
+        "explain",
+        "fun",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "消费身份、欲望堆积、被物品定义的人。 把抽象身份直接表现为戴在头上的商品集合。"
+      },
+      "observation": "女性头顶由电视、汽车、瓶罐组成皇冠，右侧粉色吊牌，红色消费主义出现在皇冠上。",
+      "understanding": "把抽象身份直接表现为戴在头上的商品集合。",
+      "scene": "消费身份、欲望堆积、被物品定义的人。",
+      "fun": "不寻常的巨大商品皇冠有荒诞和反讽感。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑白女性、旧消费品与吊牌的复古拼贴。",
+        "人物与物件造型": "商品代替皇冠，保留人脸的可辨认轮廓。",
+        "材质与纹理": "纸张剪贴白边与旧照片颗粒。",
+        "配色": "灰阶商品和粉色吊牌、红标题。",
+        "构图与空间": "皇冠在头顶，人物较小，吊牌占右侧留白。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间"
+      ],
+      "methods": [
+        "消费品皇冠与价格吊牌｜视觉风格",
+        "消费品皇冠与价格吊牌｜人物与物件造型",
+        "消费品皇冠与价格吊牌｜材质与纹理",
+        "消费品皇冠与价格吊牌｜配色",
+        "消费品皇冠与价格吊牌｜构图与空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "消费品皇冠与价格吊牌",
+        "消费身份、欲望堆积、被物品定义的人。",
+        "剪纸拼贴",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c11-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 517.666667,
+        "end": 524.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c12",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c12",
+      "title": "USB 接口接入头脑的输入隐喻",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "10:07.167–10:11.233",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 607.166667,
+        "end": 611.233333
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "训练输入、规则灌输、人与系统接口。 把看不见的信息输入转成可插拔的物理接口。"
+      },
+      "observation": "女性侧脸居中，USB线接向后脑，黄色闪电贴纸分布周围；线头与头部间距发生变化。",
+      "understanding": "把看不见的信息输入转成可插拔的物理接口。",
+      "scene": "训练输入、规则灌输、人与系统接口。",
+      "fun": "人像与电脑接口的错配带来轻微荒诞感。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑白侧脸与数码物件拼贴。",
+        "人物与物件造型": "侧面头部与USB线头建立对应。",
+        "配色": "灰阶纸底配黄色闪电。",
+        "构图与空间": "头部是主体，线缆从右侧伸入。",
+        "动效方式": "2秒采样确认线头位置改变；实际插拔触发点待播放。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "USB 接口接入头脑的输入隐喻｜视觉风格",
+        "USB 接口接入头脑的输入隐喻｜人物与物件造型",
+        "USB 接口接入头脑的输入隐喻｜配色",
+        "USB 接口接入头脑的输入隐喻｜构图与空间",
+        "USB 接口接入头脑的输入隐喻｜动效方式"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "USB 接口接入头脑的输入隐喻",
+        "训练输入、规则灌输、人与系统接口。",
+        "剪纸拼贴",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c12-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 607.166667,
+        "end": 611.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c13",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c13",
+      "title": "压机生产标准小人的流水线",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "10:11.233–10:14.533",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 611.233333,
+        "end": 614.533333
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "标准化培养、统一规格、批量流程。 把培养合格个体直译为生产线上重复制造的关系。"
+      },
+      "observation": "白色方块与小人沿传送带排列，上方灰色压机带橙色灯，压头和小人队列状态改变。",
+      "understanding": "把培养合格个体直译为生产线上重复制造的关系。",
+      "scene": "标准化培养、统一规格、批量流程。",
+      "fun": "人的培养被当作商品加工，构成具象反讽。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "灰白等距微缩机器与小人。",
+        "人物与物件造型": "同样外观的人形对应标准化结果。",
+        "构图与空间": "压机在上，传送带贯穿下方，输入输出可读。",
+        "动效方式": "采样可见压头高度与队列位置变化；完整接触过程待连续回看。",
+        "镜头运动": "固定斜俯视展示模型，不认定真实三维软件。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "镜头运动"
+      ],
+      "methods": [
+        "压机生产标准小人的流水线｜视觉风格",
+        "压机生产标准小人的流水线｜人物与物件造型",
+        "压机生产标准小人的流水线｜构图与空间",
+        "压机生产标准小人的流水线｜动效方式",
+        "压机生产标准小人的流水线｜镜头运动"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "压机生产标准小人的流水线",
+        "标准化培养、统一规格、批量流程。",
+        "关系图解",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c13-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 611.233333,
+        "end": 614.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c14",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c14",
+      "title": "长账单围住牢笼的长期债务",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "10:59.367–11:04.567",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 659.366667,
+        "end": 664.566667
+      },
+      "purpose_ids": [
+        "explain",
+        "mood"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "债务绑定、长期承诺、路径依赖、退出成本。 账单指向债务，长度联想到长期，包围和笼子表示束缚。"
+      },
+      "observation": "长账单卷成多层圆环，中心有笼子与小人；左侧债务、右侧未来错峰显现，结尾文字消散并变暗。",
+      "understanding": "账单指向债务，长度联想到长期，包围和笼子表示束缚。",
+      "scene": "债务绑定、长期承诺、路径依赖、退出成本。",
+      "fun": "日常小票被放大为围墙，物体尺度转化带来记忆点。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底上的粉白立体纸艺图解。",
+        "人物与物件造型": "账单围墙与中心笼子、小人形成控制关系。",
+        "材质与纹理": "纸尾卷曲与层叠边缘；未证明实际手工拍摄。",
+        "配色": "黑底、粉白账单、红色债务与白色未来。",
+        "构图与空间": "同心围墙包围中心，人物始终在内。",
+        "动效方式": "0.2秒采样确认两侧词语错峰显现；未展示从平纸卷成圆环的全过程。",
+        "运动节奏": "主体先可读，再分两侧命名，最后退出。",
+        "文字与图形设计": "左右概念分区，保留下方字幕。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "长账单围住牢笼的长期债务｜视觉风格",
+        "长账单围住牢笼的长期债务｜人物与物件造型",
+        "长账单围住牢笼的长期债务｜材质与纹理",
+        "长账单围住牢笼的长期债务｜配色",
+        "长账单围住牢笼的长期债务｜构图与空间",
+        "长账单围住牢笼的长期债务｜动效方式",
+        "长账单围住牢笼的长期债务｜运动节奏",
+        "长账单围住牢笼的长期债务｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "长账单围住牢笼的长期债务",
+        "债务绑定、长期承诺、路径依赖、退出成本。",
+        "关系图解",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c14-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 659.366667,
+        "end": 664.566667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c15",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c15",
+      "title": "城市蓝图翻页露出新结构",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "13:07.900–13:10.900",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 787.9,
+        "end": 790.9
+      },
+      "purpose_ids": [
+        "process",
+        "compare",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "比较差异",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "版本更替、体系重构、揭示底层、旧新对照。 前后共享图板、透视与纸面，重构成为连续可读的过程。"
+      },
+      "observation": "右侧纸边卷起，绿色网格露出，新布局沿同一图板铺回，纸边落到右下。",
+      "understanding": "前后共享图板、透视与纸面，重构成为连续可读的过程。",
+      "scene": "版本更替、体系重构、揭示底层、旧新对照。",
+      "fun": "把巨大社会体系缩成可翻阅的一页蓝图。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "等距城市模型与局部卷纸的混合图解。",
+        "材质与纹理": "纸面卷边、图纸网格与微缩建筑形成层次。",
+        "配色": "深灰图板、灰白建筑、绿色底图。",
+        "构图与空间": "同一斜俯视图板保持稳定，纸面控制前后显露。",
+        "动效方式": "0.2秒序列确认卷边、露底与铺回的状态交接。",
+        "镜头运动": "观察角度基本保持，主要变化来自纸页与布局。",
+        "转场与画面衔接": "翻页在同一画面内部完成，不把纸面变化记成实拍切镜。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "城市蓝图翻页露出新结构｜视觉风格",
+        "城市蓝图翻页露出新结构｜材质与纹理",
+        "城市蓝图翻页露出新结构｜配色",
+        "城市蓝图翻页露出新结构｜构图与空间",
+        "城市蓝图翻页露出新结构｜动效方式",
+        "城市蓝图翻页露出新结构｜镜头运动",
+        "城市蓝图翻页露出新结构｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "城市蓝图翻页露出新结构",
+        "版本更替、体系重构、揭示底层、旧新对照。",
+        "关系图解",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c15-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 787.9,
+        "end": 790.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c16",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c16",
+      "title": "削木手部作为劳动的具体证据",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "12:31.433–12:38.233",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 751.433333,
+        "end": 758.233333
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "劳动过程、材料接触、抽象价值落地。 让劳动具体到手、工具、材料与反馈，不只展示符号。"
+      },
+      "observation": "极近景中一手握木料，一手持刀沿表面削切，接触区域与木屑清楚。",
+      "understanding": "让劳动具体到手、工具、材料与反馈，不只展示符号。",
+      "scene": "劳动过程、材料接触、抽象价值落地。",
+      "fun": "工具与木纹的近距离材料感，使抽象讨论有触感。（设计作用归纳）",
+      "visual_observations": {
+        "人物与物件造型": "双手、刀具与木料为主要对象。",
+        "材质与纹理": "真实木纹、木屑和工具表面的质感。",
+        "构图与空间": "局部取景集中在接触点，环境信息被裁去。",
+        "运动节奏": "动作沿材料处理过程展开，未确认声音卡点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "材质与纹理",
+        "构图与空间",
+        "运动节奏"
+      ],
+      "methods": [
+        "削木手部作为劳动的具体证据｜人物与物件造型",
+        "削木手部作为劳动的具体证据｜材质与纹理",
+        "削木手部作为劳动的具体证据｜构图与空间",
+        "削木手部作为劳动的具体证据｜运动节奏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：真实工具与材料接触过程，或与本句主题相关的真实人物行动；普通实拍不生成。"
+      },
+      "search_aliases": [
+        "削木手部作为劳动的具体证据",
+        "劳动过程、材料接触、抽象价值落地。",
+        "关系图解",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c16-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 751.433333,
+        "end": 758.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c17",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c17",
+      "title": "温暖休闲 B 镜接债务账单图解",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "10:54.333–11:04.567",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 654.333333,
+        "end": 664.566667
+      },
+      "purpose_ids": [
+        "compare",
+        "mood",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "表现情绪与氛围",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "生活向往与长期代价对照、从体验进入机制。 先让向往的生活可感，再用结构图解释日常场面看不见的长期关系。"
+      },
+      "observation": "篝火在虚化前景、车内人物处在暖光后景，随后切黑底账单和中心牢笼。",
+      "understanding": "先让向往的生活可感，再用结构图解释日常场面看不见的长期关系。",
+      "scene": "生活向往与长期代价对照、从体验进入机制。",
+      "fun": "暖色生活与冷静黑底图解形成情绪反差。（设计作用归纳）",
+      "visual_observations": {
+        "配色": "生活段保留橙暖色，图解段转黑粉白。",
+        "构图与空间": "前景火焰与后景车内人物形成层次，图解改成中心包围。",
+        "光影处理": "篝火前景较亮、车内有暖色局部照明，不推断具体灯位。",
+        "转场与画面衔接": "实拍硬切到概念图解，靠语义和情绪交接。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "温暖休闲 B 镜接债务账单图解｜配色",
+        "温暖休闲 B 镜接债务账单图解｜构图与空间",
+        "温暖休闲 B 镜接债务账单图解｜光影处理",
+        "温暖休闲 B 镜接债务账单图解｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：与表达关系对应且有使用权的人物、物件和准确标题；图层与文字独立排版；原片观点不能代替自己的论据。"
+      },
+      "search_aliases": [
+        "温暖休闲 B 镜接债务账单图解",
+        "生活向往与长期代价对照、从体验进入机制。",
+        "关系图解",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c17-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 654.333333,
+        "end": 664.566667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "common-prosperity-c18",
+      "film_id": "common-prosperity",
+      "case_id": "common-prosperity-c18",
+      "title": "徒步前行与勇敢行动标题",
+      "work": "共同富裕 or 共同毁灭？｜拼贴图解与 B 镜",
+      "source_range": {
+        "label": "14:47.500–14:55.667",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 887.5,
+        "end": 895.666667
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "行动建议、寻找方向、从解释转向个人选择。 让抽象行动建议对应已经发生的前进行为。"
+      },
+      "observation": "多人背向镜头沿山谷前行，背包手杖提供行动细节，勇敢决策大胆行动白字位于上方。",
+      "understanding": "让抽象行动建议对应已经发生的前进行为。",
+      "scene": "行动建议、寻找方向、从解释转向个人选择。",
+      "fun": "开阔山谷与人群前行给长篇解释留出呼吸。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "人物位于下方，山谷与路径引向纵深，标题留在上方。",
+        "文字与图形设计": "短白标题与底部连续字幕保持分层。",
+        "转场与画面衔接": "行动 B 镜承接工具能力图解，后续接熟睡人物形成对照。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "徒步前行与勇敢行动标题｜构图与空间",
+        "徒步前行与勇敢行动标题｜文字与图形设计",
+        "徒步前行与勇敢行动标题｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：真实工具与材料接触过程，或与本句主题相关的真实人物行动；普通实拍不生成。"
+      },
+      "search_aliases": [
+        "徒步前行与勇敢行动标题",
+        "行动建议、寻找方向、从解释转向个人选择。",
+        "关系图解",
+        "包装辅助理解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/evidence/common-prosperity-c18-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/common-prosperity-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/common-prosperity.html#common-prosperity-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=common-prosperity&case=common-prosperity-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/common-prosperity/preview-web.mp4",
+        "start": 887.5,
+        "end": 895.666667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
       "prompt_available": true
     },
     {
