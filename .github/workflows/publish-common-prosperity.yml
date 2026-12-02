@@ -56,6 +56,14 @@ jobs:
         run: |
           npm install --no-save --package-lock=false playwright
           npx playwright install --with-deps chromium
+      - name: Match the report subject filter to this film
+        working-directory: /tmp/common-prosperity-check
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          p=Path('.github/scripts/check_common_prosperity.cjs')
+          p.write_text(p.read_text().replace('data-cast="B"','data-cast="P"'))
+          PYCODE
       - name: Check playback, copying and navigation
         working-directory: /tmp/common-prosperity-check
         run: |
