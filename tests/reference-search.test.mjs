@@ -24,8 +24,8 @@ test('incompatible conditions return no matches, and clearing shows all unique e
   assert.equal(Search.search(data.entries,{query:'这个人脑子里总有很多奇怪的想法',purpose:'compare'}).length,0);
   assert.equal(Search.search(data.entries,{query:'想法'}).some(x=>x.entry.id==='AU03'),false);
   const all=Search.search(data.entries);
-  assert.equal(all.length,253);
-  assert.equal(new Set(all.map(x=>x.entry.id)).size,253);
+  assert.equal(all.length,278);
+  assert.equal(new Set(all.map(x=>x.entry.id)).size,278);
 });
 test('strangeness alone is not automatically classified as comedy',()=>{
   assert.equal(Search.search(data.entries,{query:'奇怪'}).some(x=>x.entry.id==='AU04'),false);
@@ -52,6 +52,6 @@ test('website and plain reading entries use identical generated information',asy
   assert.equal(compact.entry_count,data.entry_count);
   assert.equal(compact.source_digest,data.source_digest);
   assert.deepEqual(compact.entries.map(x=>x.id),data.entries.map(x=>x.id));
-  assert((await readFile(new URL('../read/reference-index.json',import.meta.url))).length<160000);
+  assert((await readFile(new URL('../read/reference-index.json',import.meta.url))).length<data.entry_count*700);
   for(const e of compact.entries)assert((await readFile(new URL('../'+new URL(e.source_details_json).pathname.split('/film-library/')[1],import.meta.url))).length>0);
 });

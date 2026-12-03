@@ -44,7 +44,7 @@ const assert=require('node:assert/strict');
     await page.locator('#referenceQuery').fill('no-such-reference-xyz');
     assert.equal(await page.locator('#referenceEmpty').isVisible(),true);
     await page.goto(origin+'read/references.html');
-    assert.equal(await page.locator('article').count(),253);
+    assert.equal(await page.locator('article').count(),278);
     await page.goto(origin+'dimensions.html');
     await page.locator('.dimcard a').first().click();
     await page.locator('.groupcard').first().waitFor();

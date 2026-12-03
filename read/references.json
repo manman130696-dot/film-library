@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "ca5907c3415b688bd8abbbc311930ee796d9b64115b40d0ee22c95a614b7bce0",
+  "source_digest": "3d9165f12f8020b4abc0e2dbfc48ac471be741bfb5466cce9205a7626faa08e0",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 253,
+  "entry_count": 278,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,2034 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c01",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c01",
+      "title": "作品先行的多图提问开场",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "00:00.000–00:13.300",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 0,
+        "end": 13.3
+      },
+      "purpose_ids": [
+        "introduce",
+        "compare"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让观众看到被讨论的审美对象，再建立“为什么形成、为什么消失”的问题。"
+      },
+      "observation": "星光黑底上先放作品分享卡，再切绘本、包装和壁画图组；白字问题覆盖局部作品，随后多张评论截图错峰增加。",
+      "understanding": "先让观众看到被讨论的审美对象，再建立“为什么形成、为什么消失”的问题。",
+      "scene": "作品先行的多图提问开场：先让观众看到被讨论的审美对象，再建立“为什么形成、为什么消失”的问题。",
+      "fun": "作品色彩很丰富，评论纸片与星光底形成网络讨论的视觉感。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：星光黑底上先放作品分享卡，再切绘本、包装和壁画图组；白字问题覆盖局部作品，随后多张评论截图错峰增加。",
+        "材质与纹理": "星点背景、纸面作品与网络截图保留不同材质来源。",
+        "配色": "高彩作品与黑色星点底分离，白字负责问题。",
+        "构图与空间": "构图关系：星光黑底上先放作品分享卡，再切绘本、包装和壁画图组；白字问题覆盖局部作品，随后多张评论截图错峰增加。",
+        "动效方式": "0.2秒序列可见作品图组切换、评论逐张累积；这是合成版面变化，不是摄影机绕作品运动。",
+        "运动节奏": "运动与阅读次序：0.2秒序列可见作品图组切换、评论逐张累积；这是合成版面变化，不是摄影机绕作品运动。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：星光黑底上先放作品分享卡，再切绘本、包装和壁画图组；白字问题覆盖局部作品，随后多张评论截图错峰增加。",
+        "转场与画面衔接": "本片段内部衔接：0.2秒序列可见作品图组切换、评论逐张累积；这是合成版面变化，不是摄影机绕作品运动。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "作品先行的多图提问开场｜视觉风格",
+        "作品先行的多图提问开场｜材质与纹理",
+        "作品先行的多图提问开场｜配色",
+        "作品先行的多图提问开场｜构图与空间",
+        "作品先行的多图提问开场｜动效方式",
+        "作品先行的多图提问开场｜运动节奏",
+        "作品先行的多图提问开场｜文字与图形设计",
+        "作品先行的多图提问开场｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "作品先行的多图提问开场",
+        "美育",
+        "知识解说",
+        "动效B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c01-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 0,
+        "end": 13.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c02",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c02",
+      "title": "文献围住解说者的资料拼贴",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "00:13.300–00:15.300",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 13.3,
+        "end": 15.3
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把“查阅了文献”转成可见的资料类型和数量，展示研究过程的存在；图片本身不证明文献结论正确。"
+      },
+      "observation": "白领解说者居中，书封、论文页在左右及下方错位环绕，脸部保持无遮挡，随后资料撤去。",
+      "understanding": "把“查阅了文献”转成可见的资料类型和数量，展示研究过程的存在；图片本身不证明文献结论正确。",
+      "scene": "文献围住解说者的资料拼贴：把“查阅了文献”转成可见的资料类型和数量，展示研究过程的存在；图片本身不证明文献结论正确。",
+      "fun": "整齐口播突然被纸页围住，形成“做了很多功课”的轻微夸张。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：白领解说者居中，书封、论文页在左右及下方错位环绕，脸部保持无遮挡，随后资料撤去。",
+        "材质与纹理": "论文页和书封的纸边与轻微倾斜区分前后层。",
+        "构图与空间": "构图关系：白领解说者居中，书封、论文页在左右及下方错位环绕，脸部保持无遮挡，随后资料撤去。",
+        "动效方式": "13.6秒只见人物，14.4秒资料已围住，15.2秒人物重新单独出现；入退速度曲线未实测。",
+        "运动节奏": "运动与阅读次序：13.6秒只见人物，14.4秒资料已围住，15.2秒人物重新单独出现；入退速度曲线未实测。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：白领解说者居中，书封、论文页在左右及下方错位环绕，脸部保持无遮挡，随后资料撤去。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "文献围住解说者的资料拼贴｜视觉风格",
+        "文献围住解说者的资料拼贴｜材质与纹理",
+        "文献围住解说者的资料拼贴｜构图与空间",
+        "文献围住解说者的资料拼贴｜动效方式",
+        "文献围住解说者的资料拼贴｜运动节奏",
+        "文献围住解说者的资料拼贴｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "文献围住解说者的资料拼贴",
+        "美育",
+        "知识解说",
+        "动效B镜",
+        "图卡",
+        "错峰",
+        "资料拼贴"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c02-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 13.3,
+        "end": 15.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c03",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c03",
+      "title": "作品底图与红线章节标题",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "00:16.700–00:19.100",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 16.7,
+        "end": 19.1
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把开场问题收束为本片要追踪的主题。"
+      },
+      "observation": "报纸质感过渡后，以青绿作品铺底，居中白色“消失的80年代审美”，下方红色划线出现。",
+      "understanding": "把开场问题收束为本片要追踪的主题。",
+      "scene": "作品底图与红线章节标题：把开场问题收束为本片要追踪的主题。",
+      "fun": "用原有作品而非无关片头做标题底，主题与形式有联系。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：报纸质感过渡后，以青绿作品铺底，居中白色“消失的80年代审美”，下方红色划线出现。",
+        "材质与纹理": "报纸纹理过渡与绘画纸面衔接。",
+        "配色": "青绿作品底、白色标题、红色下划线分工。",
+        "构图与空间": "构图关系：报纸质感过渡后，以青绿作品铺底，居中白色“消失的80年代审美”，下方红色划线出现。",
+        "动效方式": "17.6秒标题已成立，18.4秒重点下方红线已出现；背景作品继续可辨。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：报纸质感过渡后，以青绿作品铺底，居中白色“消失的80年代审美”，下方红色划线出现。",
+        "转场与画面衔接": "本片段内部衔接：17.6秒标题已成立，18.4秒重点下方红线已出现；背景作品继续可辨。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "作品底图与红线章节标题｜视觉风格",
+        "作品底图与红线章节标题｜材质与纹理",
+        "作品底图与红线章节标题｜配色",
+        "作品底图与红线章节标题｜构图与空间",
+        "作品底图与红线章节标题｜动效方式",
+        "作品底图与红线章节标题｜文字与图形设计",
+        "作品底图与红线章节标题｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "作品底图与红线章节标题",
+        "美育",
+        "知识解说",
+        "动效B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c03-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 16.7,
+        "end": 19.1,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c04",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c04",
+      "title": "假胡子讲师与作品换景",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "00:38.900–01:11.300",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 38.9,
+        "end": 71.3
+      },
+      "purpose_ids": [
+        "explain",
+        "fun",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物负责立场和表演，背景实例负责说明艺术从画作走向生活物件。"
+      },
+      "observation": "黑礼帽、长白胡子角色置于圆角旧电视框；身后依次换建筑、火车、室内和画作，广告／海报／包装三项并列标名，末段桌椅灯具叠在人物旁。",
+      "understanding": "人物负责立场和表演，背景实例负责说明艺术从画作走向生活物件。",
+      "scene": "假胡子讲师与作品换景：人物负责立场和表演，背景实例负责说明艺术从画作走向生活物件。",
+      "fun": "夸装角色与现代设计图片混搭，让历史概念像一场小课堂。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：黑礼帽、长白胡子角色置于圆角旧电视框；身后依次换建筑、火车、室内和画作，广告／海报／包装三项并列标名，末段桌椅灯具叠在人物旁。",
+        "人物与物件造型": "人物与物件：黑礼帽、长白胡子角色置于圆角旧电视框；身后依次换建筑、火车、室内和画作，广告／海报／包装三项并列标名，末段桌椅灯具叠在人物旁。",
+        "材质与纹理": "真人抠像与圆角旧电视框、纸面资料混合。",
+        "构图与空间": "构图关系：黑礼帽、长白胡子角色置于圆角旧电视框；身后依次换建筑、火车、室内和画作，广告／海报／包装三项并列标名，末段桌椅灯具叠在人物旁。",
+        "动效方式": "0.2秒序列确认人物手势持续变化、背景硬切；广告海报包装由单项扩成三列，工艺物件逐个补入。不能把整段记成一镜。",
+        "运动节奏": "运动与阅读次序：0.2秒序列确认人物手势持续变化、背景硬切；广告海报包装由单项扩成三列，工艺物件逐个补入。不能把整段记成一镜。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：黑礼帽、长白胡子角色置于圆角旧电视框；身后依次换建筑、火车、室内和画作，广告／海报／包装三项并列标名，末段桌椅灯具叠在人物旁。",
+        "转场与画面衔接": "本片段内部衔接：0.2秒序列确认人物手势持续变化、背景硬切；广告海报包装由单项扩成三列，工艺物件逐个补入。不能把整段记成一镜。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "假胡子讲师与作品换景｜视觉风格",
+        "假胡子讲师与作品换景｜人物与物件造型",
+        "假胡子讲师与作品换景｜材质与纹理",
+        "假胡子讲师与作品换景｜构图与空间",
+        "假胡子讲师与作品换景｜动效方式",
+        "假胡子讲师与作品换景｜运动节奏",
+        "假胡子讲师与作品换景｜文字与图形设计",
+        "假胡子讲师与作品换景｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "假胡子讲师与作品换景",
+        "美育",
+        "知识解说",
+        "动效B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c04-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 38.9,
+        "end": 71.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c05",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c05",
+      "title": "桌前人物把学习变成行为",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "01:18.000–01:23.600",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 78,
+        "end": 83.6
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "将学习新方法落实为看书、拿书、停留观察的行为。"
+      },
+      "observation": "偶动画质感的深色衣人物坐在庭院书桌前，低头处理纸页，再把书举到面前，身后是庭院与挂画。",
+      "understanding": "将学习新方法落实为看书、拿书、停留观察的行为。",
+      "scene": "桌前人物把学习变成行为：将学习新方法落实为看书、拿书、停留观察的行为。",
+      "fun": "细长脸和略夸张比例使严肃学习带一点喜剧感。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：偶动画质感的深色衣人物坐在庭院书桌前，低头处理纸页，再把书举到面前，身后是庭院与挂画。",
+        "人物与物件造型": "人物与物件：偶动画质感的深色衣人物坐在庭院书桌前，低头处理纸页，再把书举到面前，身后是庭院与挂画。",
+        "材质与纹理": "偶动画质感的脸部、衣服和木质书桌；未认定具体制作工艺。",
+        "构图与空间": "构图关系：偶动画质感的深色衣人物坐在庭院书桌前，低头处理纸页，再把书举到面前，身后是庭院与挂画。",
+        "整体审美气质": "细长脸和略夸张比例使严肃学习带一点喜剧感。（审美归纳，不是用户已确认偏好）"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "构图与空间",
+        "整体审美气质"
+      ],
+      "methods": [
+        "桌前人物把学习变成行为｜视觉风格",
+        "桌前人物把学习变成行为｜人物与物件造型",
+        "桌前人物把学习变成行为｜材质与纹理",
+        "桌前人物把学习变成行为｜构图与空间",
+        "桌前人物把学习变成行为｜整体审美气质"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "桌前人物把学习变成行为",
+        "美育",
+        "知识解说",
+        "动效B镜",
+        "定格感",
+        "偶动画",
+        "黏土感",
+        "表情反应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c05-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 78,
+        "end": 83.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c06",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c06",
+      "title": "心形漂浮给兴奋情绪可视化",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "01:34.600–01:42.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 94.6,
+        "end": 102.2
+      },
+      "purpose_ids": [
+        "mood",
+        "fun",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "制造趣味与反差",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "地点字给位置，心形给主观兴奋，街景与物件给他看到了什么。"
+      },
+      "observation": "白西装偶动画质感人物站在装饰丰富的街道；左上红色“到巴黎了。”，彩色心形在前景漂浮，人物转头、张口并摊开手臂，中间插餐桌和装饰细节。",
+      "understanding": "地点字给位置，心形给主观兴奋，街景与物件给他看到了什么。",
+      "scene": "心形漂浮给兴奋情绪可视化：地点字给位置，心形给主观兴奋，街景与物件给他看到了什么。",
+      "fun": "理性历史讲解突然变成“看什么都喜欢”的人物主观世界。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：白西装偶动画质感人物站在装饰丰富的街道；左上红色“到巴黎了。”，彩色心形在前景漂浮，人物转头、张口并摊开手臂，中间插餐桌和装饰细节。",
+        "人物与物件造型": "人物与物件：白西装偶动画质感人物站在装饰丰富的街道；左上红色“到巴黎了。”，彩色心形在前景漂浮，人物转头、张口并摊开手臂，中间插餐桌和装饰细节。",
+        "配色": "暖色街景与彩色发光心形，红色地点签稳定在左上。",
+        "构图与空间": "构图关系：白西装偶动画质感人物站在装饰丰富的街道；左上红色“到巴黎了。”，彩色心形在前景漂浮，人物转头、张口并摊开手臂，中间插餐桌和装饰细节。",
+        "动效方式": "0.2秒序列可见心形位置持续改变；街景→餐桌→装饰→街景是多个画面，人物面部和双臂状态随之变化。",
+        "运动节奏": "运动与阅读次序：0.2秒序列可见心形位置持续改变；街景→餐桌→装饰→街景是多个画面，人物面部和双臂状态随之变化。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：白西装偶动画质感人物站在装饰丰富的街道；左上红色“到巴黎了。”，彩色心形在前景漂浮，人物转头、张口并摊开手臂，中间插餐桌和装饰细节。",
+        "转场与画面衔接": "本片段内部衔接：0.2秒序列可见心形位置持续改变；街景→餐桌→装饰→街景是多个画面，人物面部和双臂状态随之变化。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "心形漂浮给兴奋情绪可视化｜视觉风格",
+        "心形漂浮给兴奋情绪可视化｜人物与物件造型",
+        "心形漂浮给兴奋情绪可视化｜配色",
+        "心形漂浮给兴奋情绪可视化｜构图与空间",
+        "心形漂浮给兴奋情绪可视化｜动效方式",
+        "心形漂浮给兴奋情绪可视化｜运动节奏",
+        "心形漂浮给兴奋情绪可视化｜文字与图形设计",
+        "心形漂浮给兴奋情绪可视化｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "心形漂浮给兴奋情绪可视化",
+        "美育",
+        "知识解说",
+        "动效B镜",
+        "定格感",
+        "偶动画",
+        "黏土感",
+        "表情反应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c06-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 94.6,
+        "end": 102.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c07",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c07",
+      "title": "咖啡换水龙头的处境反差",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "01:53.100–01:56.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 113.1,
+        "end": 116.2
+      },
+      "purpose_ids": [
+        "compare",
+        "fun",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "制造趣味与反差",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一左右位置和相似尺度使前后生活条件能直接比较。"
+      },
+      "observation": "人物左右抬手；咖啡杯、可颂先分别悬在两掌附近，随后杯子所在位置改成水龙头，另一侧改成方形吐司。",
+      "understanding": "同一左右位置和相似尺度使前后生活条件能直接比较。",
+      "scene": "咖啡换水龙头的处境反差：同一左右位置和相似尺度使前后生活条件能直接比较。",
+      "fun": "变化落在熟悉食物上，比另写一长句更有落差。（设计作用归纳）",
+      "visual_observations": {
+        "人物与物件造型": "人物与物件：人物左右抬手；咖啡杯、可颂先分别悬在两掌附近，随后杯子所在位置改成水龙头，另一侧改成方形吐司。",
+        "构图与空间": "构图关系：人物左右抬手；咖啡杯、可颂先分别悬在两掌附近，随后杯子所在位置改成水龙头，另一侧改成方形吐司。",
+        "动效方式": "0.2秒序列确认咖啡先出现、可颂随后出现；114.8秒水龙头已经接替左侧，约115秒方吐司接替右侧。未确认形变，仅确认替换。",
+        "运动节奏": "运动与阅读次序：0.2秒序列确认咖啡先出现、可颂随后出现；114.8秒水龙头已经接替左侧，约115秒方吐司接替右侧。未确认形变，仅确认替换。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：人物左右抬手；咖啡杯、可颂先分别悬在两掌附近，随后杯子所在位置改成水龙头，另一侧改成方形吐司。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "咖啡换水龙头的处境反差｜人物与物件造型",
+        "咖啡换水龙头的处境反差｜构图与空间",
+        "咖啡换水龙头的处境反差｜动效方式",
+        "咖啡换水龙头的处境反差｜运动节奏",
+        "咖啡换水龙头的处境反差｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "咖啡换水龙头的处境反差",
+        "美育",
+        "知识解说",
+        "动效B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c07-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 113.1,
+        "end": 116.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c08",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c08",
+      "title": "流派作品逐张增加再散开",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "02:34.600–02:39.600",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 154.6,
+        "end": 159.6
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "图片实例先解释抽象流派名，最后用短句归纳做法。"
+      },
+      "observation": "解说者左右先后增加雕塑、海报和绘画四张图，后面各图倾斜移向画外，中央出现白色“乱套西方技法”。",
+      "understanding": "图片实例先解释抽象流派名，最后用短句归纳做法。",
+      "scene": "流派作品逐张增加再散开：图片实例先解释抽象流派名，最后用短句归纳做法。",
+      "fun": "开始像资料展示，随后散乱退去，形式呼应概念中的“乱套”。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：解说者左右先后增加雕塑、海报和绘画四张图，后面各图倾斜移向画外，中央出现白色“乱套西方技法”。",
+        "构图与空间": "构图关系：解说者左右先后增加雕塑、海报和绘画四张图，后面各图倾斜移向画外，中央出现白色“乱套西方技法”。",
+        "动效方式": "0.2秒序列确认左上、右上、下方图卡错峰增加；157.6秒开始向外倾斜分离，158.4秒仅剩人物与短标题。",
+        "运动节奏": "运动与阅读次序：0.2秒序列确认左上、右上、下方图卡错峰增加；157.6秒开始向外倾斜分离，158.4秒仅剩人物与短标题。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：解说者左右先后增加雕塑、海报和绘画四张图，后面各图倾斜移向画外，中央出现白色“乱套西方技法”。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "流派作品逐张增加再散开｜视觉风格",
+        "流派作品逐张增加再散开｜构图与空间",
+        "流派作品逐张增加再散开｜动效方式",
+        "流派作品逐张增加再散开｜运动节奏",
+        "流派作品逐张增加再散开｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "流派作品逐张增加再散开",
+        "美育",
+        "知识解说",
+        "动效B镜",
+        "图卡",
+        "错峰",
+        "资料拼贴"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c08-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 154.6,
+        "end": 159.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c09",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c09",
+      "title": "作品成对与问号的比较页",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "02:39.600–02:43.600",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 159.6,
+        "end": 163.6
+      },
+      "purpose_ids": [
+        "compare",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "明确告诉观众需要比较两边，而非把两张图当成先后事件。"
+      },
+      "observation": "黑底先放左侧画作和右侧问号，再补右图；随后换成另一对人物绘画，中间保留问号。",
+      "understanding": "明确告诉观众需要比较两边，而非把两张图当成先后事件。",
+      "scene": "作品成对与问号的比较页：明确告诉观众需要比较两边，而非把两张图当成先后事件。",
+      "fun": "右侧空位与问号先制造一点等待，补图后形成视觉回答。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：黑底先放左侧画作和右侧问号，再补右图；随后换成另一对人物绘画，中间保留问号。",
+        "配色": "以本条实际原帧为准：黑底先放左侧画作和右侧问号，再补右图；随后换成另一对人物绘画，中间保留问号。",
+        "构图与空间": "构图关系：黑底先放左侧画作和右侧问号，再补右图；随后换成另一对人物绘画，中间保留问号。",
+        "动效方式": "0.2秒序列确认第二张图后进入；图组整体替换为另一对，问号是比较标记，不是测量结果。",
+        "运动节奏": "运动与阅读次序：0.2秒序列确认第二张图后进入；图组整体替换为另一对，问号是比较标记，不是测量结果。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：黑底先放左侧画作和右侧问号，再补右图；随后换成另一对人物绘画，中间保留问号。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "作品成对与问号的比较页｜视觉风格",
+        "作品成对与问号的比较页｜配色",
+        "作品成对与问号的比较页｜构图与空间",
+        "作品成对与问号的比较页｜动效方式",
+        "作品成对与问号的比较页｜运动节奏",
+        "作品成对与问号的比较页｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "作品成对与问号的比较页",
+        "美育",
+        "知识解说",
+        "动效B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c09-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 159.6,
+        "end": 163.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c10",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c10",
+      "title": "群像讨论与反差花字",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "02:45.800–02:49.600",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 165.8,
+        "end": 169.6
+      },
+      "purpose_ids": [
+        "mood",
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让集体追求变成众人围观讨论，文字负责将态度提炼成一句。"
+      },
+      "observation": "多人围在画板附近，主体在中心讲话，周围人视线集中；下方大字先是白色的自我期待，随后黄色“带来全新的活力！”更醒目。",
+      "understanding": "让集体追求变成众人围观讨论，文字负责将态度提炼成一句。",
+      "scene": "群像讨论与反差花字：让集体追求变成众人围观讨论，文字负责将态度提炼成一句。",
+      "fun": "人物郑重讨论配带星号的夸张句，有轻度自嘲感。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：多人围在画板附近，主体在中心讲话，周围人视线集中；下方大字先是白色的自我期待，随后黄色“带来全新的活力！”更醒目。",
+        "人物与物件造型": "人物与物件：多人围在画板附近，主体在中心讲话，周围人视线集中；下方大字先是白色的自我期待，随后黄色“带来全新的活力！”更醒目。",
+        "构图与空间": "构图关系：多人围在画板附近，主体在中心讲话，周围人视线集中；下方大字先是白色的自我期待，随后黄色“带来全新的活力！”更醒目。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：多人围在画板附近，主体在中心讲话，周围人视线集中；下方大字先是白色的自我期待，随后黄色“带来全新的活力！”更醒目。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "群像讨论与反差花字｜视觉风格",
+        "群像讨论与反差花字｜人物与物件造型",
+        "群像讨论与反差花字｜构图与空间",
+        "群像讨论与反差花字｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "群像讨论与反差花字",
+        "美育",
+        "知识解说",
+        "动效B镜",
+        "定格感",
+        "偶动画",
+        "黏土感",
+        "表情反应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c10-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 165.8,
+        "end": 169.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c11",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c11",
+      "title": "受挫情绪用脸和身体接力",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "02:54.000–03:08.000",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 174,
+        "end": 188
+      },
+      "purpose_ids": [
+        "mood",
+        "process"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "由外部冲突到结果物，再到独处身体反应，建立受挫过程。"
+      },
+      "observation": "画廊里人物愤怒特写，随后给脚边纸张，再切破损室内人物坐地、抬手后低头抱住头部。",
+      "understanding": "由外部冲突到结果物，再到独处身体反应，建立受挫过程。",
+      "scene": "受挫情绪用脸和身体接力：由外部冲突到结果物，再到独处身体反应，建立受挫过程。",
+      "fun": "夸张面部和姿势增强情绪可读性；不能据画面推断真实历史人物心理。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：画廊里人物愤怒特写，随后给脚边纸张，再切破损室内人物坐地、抬手后低头抱住头部。",
+        "人物与物件造型": "人物与物件：画廊里人物愤怒特写，随后给脚边纸张，再切破损室内人物坐地、抬手后低头抱住头部。",
+        "材质与纹理": "夸张模型脸与破损墙面、散落纸张形成材质对照。",
+        "构图与空间": "构图关系：画廊里人物愤怒特写，随后给脚边纸张，再切破损室内人物坐地、抬手后低头抱住头部。",
+        "整体审美气质": "夸张面部和姿势增强情绪可读性；不能据画面推断真实历史人物心理。（审美归纳，不是用户已确认偏好）",
+        "转场与画面衔接": "本片段内部衔接：2秒采样确认面部怒态、纸张、坐地与抱头；不同场景有剪辑省略，未展示连续从画廊走回室内。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "构图与空间",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "受挫情绪用脸和身体接力｜视觉风格",
+        "受挫情绪用脸和身体接力｜人物与物件造型",
+        "受挫情绪用脸和身体接力｜材质与纹理",
+        "受挫情绪用脸和身体接力｜构图与空间",
+        "受挫情绪用脸和身体接力｜整体审美气质",
+        "受挫情绪用脸和身体接力｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "受挫情绪用脸和身体接力",
+        "美育",
+        "知识解说",
+        "动效B镜",
+        "定格感",
+        "偶动画",
+        "黏土感",
+        "表情反应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c11-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 174,
+        "end": 188,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c12",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c12",
+      "title": "民艺四角举例与观点标签",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "03:30.400–03:35.800",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 210.4,
+        "end": 215.8
+      },
+      "purpose_ids": [
+        "explain",
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "多种具体实例解释民间工艺范围；黄色语句是片中转述的旧评价，不是本次分析结论。"
+      },
+      "observation": "白领解说者居中，刺绣、木雕、年画和剪纸图像依次占据四周，随后黄色“是乡下人才生活的落后民俗”出现。",
+      "understanding": "多种具体实例解释民间工艺范围；黄色语句是片中转述的旧评价，不是本次分析结论。",
+      "scene": "民艺四角举例与观点标签：多种具体实例解释民间工艺范围；黄色语句是片中转述的旧评价，不是本次分析结论。",
+      "fun": "四周丰富作品与贬低它们的文字形成图文张力。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：白领解说者居中，刺绣、木雕、年画和剪纸图像依次占据四周，随后黄色“是乡下人才生活的落后民俗”出现。",
+        "人物与物件造型": "人物与物件：白领解说者居中，刺绣、木雕、年画和剪纸图像依次占据四周，随后黄色“是乡下人才生活的落后民俗”出现。",
+        "材质与纹理": "刺绣布面、木雕立体细节、年画与剪纸的纸面轮廓各不相同。",
+        "配色": "作品高彩保留，黄色引述标签与白色口播字幕分层。",
+        "构图与空间": "构图关系：白领解说者居中，刺绣、木雕、年画和剪纸图像依次占据四周，随后黄色“是乡下人才生活的落后民俗”出现。",
+        "动效方式": "0.2秒序列确认左上服饰、右上木雕、左下年画、右下剪纸错峰出现，约212.8秒黄色长句出现。",
+        "运动节奏": "运动与阅读次序：0.2秒序列确认左上服饰、右上木雕、左下年画、右下剪纸错峰出现，约212.8秒黄色长句出现。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：白领解说者居中，刺绣、木雕、年画和剪纸图像依次占据四周，随后黄色“是乡下人才生活的落后民俗”出现。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "民艺四角举例与观点标签｜视觉风格",
+        "民艺四角举例与观点标签｜人物与物件造型",
+        "民艺四角举例与观点标签｜材质与纹理",
+        "民艺四角举例与观点标签｜配色",
+        "民艺四角举例与观点标签｜构图与空间",
+        "民艺四角举例与观点标签｜动效方式",
+        "民艺四角举例与观点标签｜运动节奏",
+        "民艺四角举例与观点标签｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "民艺四角举例与观点标签",
+        "美育",
+        "知识解说",
+        "动效B镜",
+        "图卡",
+        "错峰",
+        "资料拼贴"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c12-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 210.4,
+        "end": 215.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c13",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c13",
+      "title": "刺绣手部与成品对应",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "03:58.800–04:02.100",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 238.8,
+        "end": 242.1
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "由具体制作接到结果，材料和工艺不再只是一个名字。"
+      },
+      "observation": "近景呈现手握绣布、针线贴近绣面，随后接两个高彩刺绣图案并列。",
+      "understanding": "由具体制作接到结果，材料和工艺不再只是一个名字。",
+      "scene": "刺绣手部与成品对应：由具体制作接到结果，材料和工艺不再只是一个名字。",
+      "fun": "手部细节的触感与完整纹样的高彩密度构成尺度变化。（设计作用归纳）",
+      "visual_observations": {
+        "人物与物件造型": "人物与物件：近景呈现手握绣布、针线贴近绣面，随后接两个高彩刺绣图案并列。",
+        "材质与纹理": "绣线、绣布和手部的真实接触区域可见。",
+        "配色": "深色绣布衬托红粉绿等高彩线条。",
+        "构图与空间": "构图关系：近景呈现手握绣布、针线贴近绣面，随后接两个高彩刺绣图案并列。",
+        "转场与画面衔接": "本片段内部衔接：2秒采样见手部与成品；针穿透布料的完整动作与声音未核验。普通实拍不反推视频生成提示词。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "刺绣手部与成品对应｜人物与物件造型",
+        "刺绣手部与成品对应｜材质与纹理",
+        "刺绣手部与成品对应｜配色",
+        "刺绣手部与成品对应｜构图与空间",
+        "刺绣手部与成品对应｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：真实工艺、资料来源与过程对应；普通实拍不生成。"
+      },
+      "search_aliases": [
+        "刺绣手部与成品对应",
+        "美育",
+        "知识解说",
+        "动效B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c13-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 238.8,
+        "end": 242.1,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c14",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c14",
+      "title": "“理论掉进水里”被演成落水困境",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "04:40.000–04:45.800",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 280,
+        "end": 285.8
+      },
+      "purpose_ids": [
+        "explain",
+        "fun",
+        "mood"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用身体被水包围、无法从容工作的处境，承接理论难以直接解决现实的问题；是修辞B镜。"
+      },
+      "observation": "街景水灾画面后，人物在河谷水中扶住箱边，接更近的脸部，双手抓头、眼睛放大，画面有“大哥别比”。",
+      "understanding": "用身体被水包围、无法从容工作的处境，承接理论难以直接解决现实的问题；是修辞B镜。",
+      "scene": "“理论掉进水里”被演成落水困境：用身体被水包围、无法从容工作的处境，承接理论难以直接解决现实的问题；是修辞B镜。",
+      "fun": "原本抽象的一句话被夸张演成狼狈情景。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：街景水灾画面后，人物在河谷水中扶住箱边，接更近的脸部，双手抓头、眼睛放大，画面有“大哥别比”。",
+        "人物与物件造型": "人物与物件：街景水灾画面后，人物在河谷水中扶住箱边，接更近的脸部，双手抓头、眼睛放大，画面有“大哥别比”。",
+        "材质与纹理": "模型人物与河水、木箱相接；材质观感不证明实际拍摄。",
+        "构图与空间": "构图关系：街景水灾画面后，人物在河谷水中扶住箱边，接更近的脸部，双手抓头、眼睛放大，画面有“大哥别比”。",
+        "整体审美气质": "原本抽象的一句话被夸张演成狼狈情景。（审美归纳，不是用户已确认偏好）",
+        "转场与画面衔接": "本片段内部衔接：2秒采样确认水中、箱边、近脸与抓头状态，具体落水发起未展示，不补写跳河或被推。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "构图与空间",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "“理论掉进水里”被演成落水困境｜视觉风格",
+        "“理论掉进水里”被演成落水困境｜人物与物件造型",
+        "“理论掉进水里”被演成落水困境｜材质与纹理",
+        "“理论掉进水里”被演成落水困境｜构图与空间",
+        "“理论掉进水里”被演成落水困境｜整体审美气质",
+        "“理论掉进水里”被演成落水困境｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "“理论掉进水里”被演成落水困境",
+        "美育",
+        "知识解说",
+        "动效B镜",
+        "定格感",
+        "偶动画",
+        "黏土感",
+        "表情反应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c14-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 280,
+        "end": 285.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c15",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c15",
+      "title": "三路人物并行研究的分屏",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "05:13.900–05:17.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 313.9,
+        "end": 317.5
+      },
+      "purpose_ids": [
+        "compare",
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一屏保留多个独立行动，又让共同主题落在同一时间，观众直接理解“不同路径、共同问题”。"
+      },
+      "observation": "三列分别呈现桌面研究、室内人物与田野写生；左列后来换成临摹壁画。白色“没有人约好”接黄色“但却在回答时代的同一个问题”。",
+      "understanding": "一屏保留多个独立行动，又让共同主题落在同一时间，观众直接理解“不同路径、共同问题”。",
+      "scene": "三路人物并行研究的分屏：一屏保留多个独立行动，又让共同主题落在同一时间，观众直接理解“不同路径、共同问题”。",
+      "fun": "没有约好的平行行动被拼到一处，产生会合感。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：三列分别呈现桌面研究、室内人物与田野写生；左列后来换成临摹壁画。白色“没有人约好”接黄色“但却在回答时代的同一个问题”。",
+        "人物与物件造型": "人物与物件：三列分别呈现桌面研究、室内人物与田野写生；左列后来换成临摹壁画。白色“没有人约好”接黄色“但却在回答时代的同一个问题”。",
+        "构图与空间": "构图关系：三列分别呈现桌面研究、室内人物与田野写生；左列后来换成临摹壁画。白色“没有人约好”接黄色“但却在回答时代的同一个问题”。",
+        "动效方式": "0.2秒序列确认三列保持、各人物独立动作，左列单独替换；不能把全屏视为单个真实空间。",
+        "运动节奏": "运动与阅读次序：0.2秒序列确认三列保持、各人物独立动作，左列单独替换；不能把全屏视为单个真实空间。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：三列分别呈现桌面研究、室内人物与田野写生；左列后来换成临摹壁画。白色“没有人约好”接黄色“但却在回答时代的同一个问题”。",
+        "转场与画面衔接": "本片段内部衔接：0.2秒序列确认三列保持、各人物独立动作，左列单独替换；不能把全屏视为单个真实空间。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "三路人物并行研究的分屏｜视觉风格",
+        "三路人物并行研究的分屏｜人物与物件造型",
+        "三路人物并行研究的分屏｜构图与空间",
+        "三路人物并行研究的分屏｜动效方式",
+        "三路人物并行研究的分屏｜运动节奏",
+        "三路人物并行研究的分屏｜文字与图形设计",
+        "三路人物并行研究的分屏｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "三路人物并行研究的分屏",
+        "美育",
+        "知识解说",
+        "动效B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c15-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 313.9,
+        "end": 317.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c16",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c16",
+      "title": "历史资料与情景重建分层",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "05:24.000–05:38.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 324,
+        "end": 338.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "黑白资料交代来源质感，彩色情景画面帮助代入人物行动；二者证据等级应分开。"
+      },
+      "observation": "黑白校舍、合影、街道资料之间插入彩色背影人物走入校园与一组城市人物。",
+      "understanding": "黑白资料交代来源质感，彩色情景画面帮助代入人物行动；二者证据等级应分开。",
+      "scene": "历史资料与情景重建分层：黑白资料交代来源质感，彩色情景画面帮助代入人物行动；二者证据等级应分开。",
+      "fun": "资料与场景交替，避免整段只看静态旧照片。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：黑白校舍、合影、街道资料之间插入彩色背影人物走入校园与一组城市人物。",
+        "材质与纹理": "此条只借鉴原帧中可见的表面与边界，不据质感推断制作工具。",
+        "配色": "黑白资料与彩色情景示意交替，不等同真实性判断。",
+        "构图与空间": "构图关系：黑白校舍、合影、街道资料之间插入彩色背影人物走入校园与一组城市人物。",
+        "转场与画面衔接": "本片段内部衔接：2秒采样可见黑白照片与彩色情景交替；未核实每张资料来源、年份及生成方法。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "历史资料与情景重建分层｜视觉风格",
+        "历史资料与情景重建分层｜材质与纹理",
+        "历史资料与情景重建分层｜配色",
+        "历史资料与情景重建分层｜构图与空间",
+        "历史资料与情景重建分层｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "历史资料与情景重建分层",
+        "美育",
+        "知识解说",
+        "动效B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c16-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 324,
+        "end": 338.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c17",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c17",
+      "title": "传统作品到设计图谱的转译",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "05:50.500–05:58.700",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 350.5,
+        "end": 358.7
+      },
+      "purpose_ids": [
+        "process",
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "将“整理传统形式”拆成看规律、提取样本、整理图谱、得到可用系统。"
+      },
+      "observation": "先以作品并排和“留白”箭头标出形式规律；书桌人物旁浮起圆形纹样，再切黑底上圆形纹样组，白箭头指向右侧线描图谱，最后只看整理后的图案集合。",
+      "understanding": "将“整理传统形式”拆成看规律、提取样本、整理图谱、得到可用系统。",
+      "scene": "传统作品到设计图谱的转译：将“整理传统形式”拆成看规律、提取样本、整理图谱、得到可用系统。",
+      "fun": "纹样从研究对象变成围在人物旁的可操作材料，抽象整理过程有可见结果。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：先以作品并排和“留白”箭头标出形式规律；书桌人物旁浮起圆形纹样，再切黑底上圆形纹样组，白箭头指向右侧线描图谱，最后只看整理后的图案集合。",
+        "人物与物件造型": "人物与物件：先以作品并排和“留白”箭头标出形式规律；书桌人物旁浮起圆形纹样，再切黑底上圆形纹样组，白箭头指向右侧线描图谱，最后只看整理后的图案集合。",
+        "构图与空间": "构图关系：先以作品并排和“留白”箭头标出形式规律；书桌人物旁浮起圆形纹样，再切黑底上圆形纹样组，白箭头指向右侧线描图谱，最后只看整理后的图案集合。",
+        "动效方式": "0.2秒序列确认352.8秒后纹样在人物旁逐个增加并移位；355.8秒转左右图解，357.6秒整理后图案集合出现。未展示每个纹样精确变成哪一线稿。",
+        "运动节奏": "运动与阅读次序：0.2秒序列确认352.8秒后纹样在人物旁逐个增加并移位；355.8秒转左右图解，357.6秒整理后图案集合出现。未展示每个纹样精确变成哪一线稿。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：先以作品并排和“留白”箭头标出形式规律；书桌人物旁浮起圆形纹样，再切黑底上圆形纹样组，白箭头指向右侧线描图谱，最后只看整理后的图案集合。",
+        "转场与画面衔接": "本片段内部衔接：0.2秒序列确认352.8秒后纹样在人物旁逐个增加并移位；355.8秒转左右图解，357.6秒整理后图案集合出现。未展示每个纹样精确变成哪一线稿。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "传统作品到设计图谱的转译｜视觉风格",
+        "传统作品到设计图谱的转译｜人物与物件造型",
+        "传统作品到设计图谱的转译｜构图与空间",
+        "传统作品到设计图谱的转译｜动效方式",
+        "传统作品到设计图谱的转译｜运动节奏",
+        "传统作品到设计图谱的转译｜文字与图形设计",
+        "传统作品到设计图谱的转译｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "传统作品到设计图谱的转译",
+        "美育",
+        "知识解说",
+        "动效B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c17-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 350.5,
+        "end": 358.7,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c18",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c18",
+      "title": "从作品提取圆形色彩样本",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "06:16.800–06:22.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 376.8,
+        "end": 382.5
+      },
+      "purpose_ids": [
+        "compare",
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把复杂作品压缩成便于比较的样本，并把图像与颜色命名连接。"
+      },
+      "observation": "壁画中央先有黑白旋转状图形，随后出现有色节点与连线的圆形关系图；下一屏黑底上圆形作品裁片从一枚扩到三枚，下方各有颜色组合文字。",
+      "understanding": "把复杂作品压缩成便于比较的样本，并把图像与颜色命名连接。",
+      "scene": "从作品提取圆形色彩样本：把复杂作品压缩成便于比较的样本，并把图像与颜色命名连接。",
+      "fun": "圆形裁片像三个可收集的色彩标本。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：壁画中央先有黑白旋转状图形，随后出现有色节点与连线的圆形关系图；下一屏黑底上圆形作品裁片从一枚扩到三枚，下方各有颜色组合文字。",
+        "配色": "作品本色保留，圆形样本在黑底对齐便于比较。",
+        "构图与空间": "构图关系：壁画中央先有黑白旋转状图形，随后出现有色节点与连线的圆形关系图；下一屏黑底上圆形作品裁片从一枚扩到三枚，下方各有颜色组合文字。",
+        "动效方式": "0.2秒序列确认中央旋转状状态→关系图、继而黑底圆形样本依次加入；颜色理论是片内主张，未外部验证。",
+        "运动节奏": "运动与阅读次序：0.2秒序列确认中央旋转状状态→关系图、继而黑底圆形样本依次加入；颜色理论是片内主张，未外部验证。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：壁画中央先有黑白旋转状图形，随后出现有色节点与连线的圆形关系图；下一屏黑底上圆形作品裁片从一枚扩到三枚，下方各有颜色组合文字。",
+        "转场与画面衔接": "本片段内部衔接：0.2秒序列确认中央旋转状状态→关系图、继而黑底圆形样本依次加入；颜色理论是片内主张，未外部验证。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "从作品提取圆形色彩样本｜视觉风格",
+        "从作品提取圆形色彩样本｜配色",
+        "从作品提取圆形色彩样本｜构图与空间",
+        "从作品提取圆形色彩样本｜动效方式",
+        "从作品提取圆形色彩样本｜运动节奏",
+        "从作品提取圆形色彩样本｜文字与图形设计",
+        "从作品提取圆形色彩样本｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "从作品提取圆形色彩样本",
+        "美育",
+        "知识解说",
+        "动效B镜",
+        "颜色角色",
+        "配色对比"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c18-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 376.8,
+        "end": 382.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c19",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c19",
+      "title": "作品与糖纸的色彩角色对照",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "06:22.500–06:27.700",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 382.5,
+        "end": 387.7
+      },
+      "purpose_ids": [
+        "compare",
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让“同样几种颜色、角色比例不同”落到具体图像和指向位置，避免只报色号。"
+      },
+      "observation": "黑底上蓝色人物画和大白兔糖纸并排，蓝（多）、红（少）等文字标记颜色；随后换红底作品，向右拉出细线并标灰、黑、白。",
+      "understanding": "让“同样几种颜色、角色比例不同”落到具体图像和指向位置，避免只报色号。",
+      "scene": "作品与糖纸的色彩角色对照：让“同样几种颜色、角色比例不同”落到具体图像和指向位置，避免只报色号。",
+      "fun": "传统画作与熟悉包装并置，产生跨用途的发现感。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：黑底上蓝色人物画和大白兔糖纸并排，蓝（多）、红（少）等文字标记颜色；随后换红底作品，向右拉出细线并标灰、黑、白。",
+        "配色": "蓝色为大面积、红色为少量强调是片内标签；后续灰黑白指示亦为视觉解释，未测百分比。",
+        "构图与空间": "构图关系：黑底上蓝色人物画和大白兔糖纸并排，蓝（多）、红（少）等文字标记颜色；随后换红底作品，向右拉出细线并标灰、黑、白。",
+        "动效方式": "0.2秒序列见比较图组后切局部颜色指示，右侧线和标签分步补齐；“多/少”是片中文字，不是本次像素统计。",
+        "运动节奏": "运动与阅读次序：0.2秒序列见比较图组后切局部颜色指示，右侧线和标签分步补齐；“多/少”是片中文字，不是本次像素统计。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：黑底上蓝色人物画和大白兔糖纸并排，蓝（多）、红（少）等文字标记颜色；随后换红底作品，向右拉出细线并标灰、黑、白。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "作品与糖纸的色彩角色对照｜视觉风格",
+        "作品与糖纸的色彩角色对照｜配色",
+        "作品与糖纸的色彩角色对照｜构图与空间",
+        "作品与糖纸的色彩角色对照｜动效方式",
+        "作品与糖纸的色彩角色对照｜运动节奏",
+        "作品与糖纸的色彩角色对照｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "作品与糖纸的色彩角色对照",
+        "美育",
+        "知识解说",
+        "动效B镜",
+        "颜色角色",
+        "配色对比"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c19-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 382.5,
+        "end": 387.7,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c20",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c20",
+      "title": "两掌关键词合成一页结论",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "06:38.000–06:47.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 398,
+        "end": 407.2
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先用左右结构建立两个来源，再以多作品结果与加号给出归纳。"
+      },
+      "observation": "解说者左掌上先出现黄色“本土民间”，右掌上出现白色“西方现代”，随后换满屏作品拼贴，中央黄色“中国味+现代感”。",
+      "understanding": "先用左右结构建立两个来源，再以多作品结果与加号给出归纳。",
+      "scene": "两掌关键词合成一页结论：先用左右结构建立两个来源，再以多作品结果与加号给出归纳。",
+      "fun": "真人像在用两只手托住两个设计来源，接成品图组后答案可见。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：解说者左掌上先出现黄色“本土民间”，右掌上出现白色“西方现代”，随后换满屏作品拼贴，中央黄色“中国味+现代感”。",
+        "配色": "左侧黄色、右侧白色对举短词；结果页用黄色结论。",
+        "构图与空间": "构图关系：解说者左掌上先出现黄色“本土民间”，右掌上出现白色“西方现代”，随后换满屏作品拼贴，中央黄色“中国味+现代感”。",
+        "动效方式": "0.2秒序列确认两词错峰出现，402.4秒切作品拼贴与结果短句。并非两个文字真的在同镜中物理合并。",
+        "运动节奏": "运动与阅读次序：0.2秒序列确认两词错峰出现，402.4秒切作品拼贴与结果短句。并非两个文字真的在同镜中物理合并。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：解说者左掌上先出现黄色“本土民间”，右掌上出现白色“西方现代”，随后换满屏作品拼贴，中央黄色“中国味+现代感”。",
+        "转场与画面衔接": "本片段内部衔接：0.2秒序列确认两词错峰出现，402.4秒切作品拼贴与结果短句。并非两个文字真的在同镜中物理合并。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "两掌关键词合成一页结论｜视觉风格",
+        "两掌关键词合成一页结论｜配色",
+        "两掌关键词合成一页结论｜构图与空间",
+        "两掌关键词合成一页结论｜动效方式",
+        "两掌关键词合成一页结论｜运动节奏",
+        "两掌关键词合成一页结论｜文字与图形设计",
+        "两掌关键词合成一页结论｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "两掌关键词合成一页结论",
+        "美育",
+        "知识解说",
+        "动效B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c20-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 398,
+        "end": 407.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c21",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c21",
+      "title": "原型资料接动画成果",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "07:10.000–07:19.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 430,
+        "end": 439.5
+      },
+      "purpose_ids": [
+        "process",
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把参考来源和成品形象放在相邻片段，帮助理解形象转译；具体创作史仍待核实。"
+      },
+      "observation": "人物旁出现黑白照片，接戏曲形象与角色画、再到彩色动画人物画面。",
+      "understanding": "把参考来源和成品形象放在相邻片段，帮助理解形象转译；具体创作史仍待核实。",
+      "scene": "原型资料接动画成果：把参考来源和成品形象放在相邻片段，帮助理解形象转译；具体创作史仍待核实。",
+      "fun": "从平面、传统形象走到活动角色，结果更有辨识度。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：人物旁出现黑白照片，接戏曲形象与角色画、再到彩色动画人物画面。",
+        "人物与物件造型": "人物与物件：人物旁出现黑白照片，接戏曲形象与角色画、再到彩色动画人物画面。",
+        "配色": "资料的灰阶与成品动画高彩区分来源和结果。",
+        "构图与空间": "构图关系：人物旁出现黑白照片，接戏曲形象与角色画、再到彩色动画人物画面。",
+        "转场与画面衔接": "本片段内部衔接：全片2秒采样见资料、戏曲图像和动画片段接续；本轮未认证逐角色的造型来源关系。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "原型资料接动画成果｜视觉风格",
+        "原型资料接动画成果｜人物与物件造型",
+        "原型资料接动画成果｜配色",
+        "原型资料接动画成果｜构图与空间",
+        "原型资料接动画成果｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：真实工艺、资料来源与过程对应；普通实拍不生成。"
+      },
+      "search_aliases": [
+        "原型资料接动画成果",
+        "美育",
+        "知识解说",
+        "动效B镜",
+        "定格感",
+        "偶动画",
+        "黏土感",
+        "表情反应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c21-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 430,
+        "end": 439.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c22",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c22",
+      "title": "冷色空景承接受挫段落",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "07:58.000–08:03.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 478,
+        "end": 483.5
+      },
+      "purpose_ids": [
+        "mood"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把密集讲解暂时放慢，让情绪通过距离、背影与空景被感受。"
+      },
+      "observation": "雪地长椅上黑帽人物背对镜头，天空低暗、远景灰白，随后枝条横过前景而人物仍在远处。",
+      "understanding": "把密集讲解暂时放慢，让情绪通过距离、背影与空景被感受。",
+      "scene": "冷色空景承接受挫段落：把密集讲解暂时放慢，让情绪通过距离、背影与空景被感受。",
+      "fun": "大量留白与前面高彩作品形成明显节奏落差。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：雪地长椅上黑帽人物背对镜头，天空低暗、远景灰白，随后枝条横过前景而人物仍在远处。",
+        "人物与物件造型": "人物与物件：雪地长椅上黑帽人物背对镜头，天空低暗、远景灰白，随后枝条横过前景而人物仍在远处。",
+        "配色": "冷灰环境与深色背影，天空和雪地留白共同建立情绪。",
+        "构图与空间": "构图关系：雪地长椅上黑帽人物背对镜头，天空低暗、远景灰白，随后枝条横过前景而人物仍在远处。",
+        "整体审美气质": "大量留白与前面高彩作品形成明显节奏落差。（审美归纳，不是用户已确认偏好）",
+        "光影处理": "可见光影：雪地、阴天低亮天空与深色背影形成明暗层次；未知实际灯位。",
+        "转场与画面衔接": "本片段内部衔接：2秒采样确认背影、长椅、树枝前景；摄影机精确路径未确认，不把景别差异直接写成一镜拉远。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "冷色空景承接受挫段落｜视觉风格",
+        "冷色空景承接受挫段落｜人物与物件造型",
+        "冷色空景承接受挫段落｜配色",
+        "冷色空景承接受挫段落｜构图与空间",
+        "冷色空景承接受挫段落｜整体审美气质",
+        "冷色空景承接受挫段落｜光影处理",
+        "冷色空景承接受挫段落｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "冷色空景承接受挫段落",
+        "美育",
+        "知识解说",
+        "动效B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c22-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 478,
+        "end": 483.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c23",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c23",
+      "title": "印刷操作解释分色成本",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "08:35.500–08:39.800",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 515.5,
+        "end": 519.8
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "真实设备与操作把抽象印刷成本拉回具体环节。"
+      },
+      "observation": "手套手拿起黄色印版或纸张，平台和滚轮可见，随后把材料放在台面处理，底部字幕谈到按颜色分层。",
+      "understanding": "真实设备与操作把抽象印刷成本拉回具体环节。",
+      "scene": "印刷操作解释分色成本：真实设备与操作把抽象印刷成本拉回具体环节。",
+      "fun": "图案展示转成工作台近景，观看尺度变得可触摸。（设计作用归纳）",
+      "visual_observations": {
+        "人物与物件造型": "人物与物件：手套手拿起黄色印版或纸张，平台和滚轮可见，随后把材料放在台面处理，底部字幕谈到按颜色分层。",
+        "材质与纹理": "此条只借鉴原帧中可见的表面与边界，不据质感推断制作工具。",
+        "配色": "黄色材料对深色滚轮与工作台，保留设备颜色。",
+        "构图与空间": "构图关系：手套手拿起黄色印版或纸张，平台和滚轮可见，随后把材料放在台面处理，底部字幕谈到按颜色分层。",
+        "转场与画面衔接": "本片段内部衔接：2秒采样确认手、黄色材料、滚轮与台面；具体设备工艺和完整分色过程未核实。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "印刷操作解释分色成本｜人物与物件造型",
+        "印刷操作解释分色成本｜材质与纹理",
+        "印刷操作解释分色成本｜配色",
+        "印刷操作解释分色成本｜构图与空间",
+        "印刷操作解释分色成本｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：真实工艺、资料来源与过程对应；普通实拍不生成。"
+      },
+      "search_aliases": [
+        "印刷操作解释分色成本",
+        "美育",
+        "知识解说",
+        "动效B镜",
+        "颜色角色",
+        "配色对比"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c23-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 515.5,
+        "end": 519.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c24",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c24",
+      "title": "克制旧包装与高密度当代广告",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "08:44.000–09:04.800",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 524,
+        "end": 544.8
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "通过样本密度、主色面积与文字数量的差异呈现审美比较；选择样本不代表所有年代设计。"
+      },
+      "observation": "先看糖纸、绘本和经典动画作品，文字“克制”；后接当代卖场、红色广告空间、教材与公交广告拼贴。",
+      "understanding": "通过样本密度、主色面积与文字数量的差异呈现审美比较；选择样本不代表所有年代设计。",
+      "scene": "克制旧包装与高密度当代广告：通过样本密度、主色面积与文字数量的差异呈现审美比较；选择样本不代表所有年代设计。",
+      "fun": "从有留白的图组突然切到高密度商业信息，视觉差异很直接。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：先看糖纸、绘本和经典动画作品，文字“克制”；后接当代卖场、红色广告空间、教材与公交广告拼贴。",
+        "配色": "低密度作品与高密度红黄商业样本作比较，不推广为年代普遍结论。",
+        "构图与空间": "构图关系：先看糖纸、绘本和经典动画作品，文字“克制”；后接当代卖场、红色广告空间、教材与公交广告拼贴。",
+        "整体审美气质": "从有留白的图组突然切到高密度商业信息，视觉差异很直接。（审美归纳，不是用户已确认偏好）",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：先看糖纸、绘本和经典动画作品，文字“克制”；后接当代卖场、红色广告空间、教材与公交广告拼贴。",
+        "转场与画面衔接": "本片段内部衔接：全片2秒采样见两组素材的差异；未测字数、面积或全部转场，不能推广为旧设计都好、新设计都差。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "克制旧包装与高密度当代广告｜视觉风格",
+        "克制旧包装与高密度当代广告｜配色",
+        "克制旧包装与高密度当代广告｜构图与空间",
+        "克制旧包装与高密度当代广告｜整体审美气质",
+        "克制旧包装与高密度当代广告｜文字与图形设计",
+        "克制旧包装与高密度当代广告｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "克制旧包装与高密度当代广告",
+        "美育",
+        "知识解说",
+        "动效B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c24-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 524,
+        "end": 544.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "aesthetic-education-c25",
+      "film_id": "aesthetic-education",
+      "case_id": "aesthetic-education-c25",
+      "title": "评论卡置前与背景虚化",
+      "work": "我国上世纪的美育有多牛？｜动效与 B 镜",
+      "source_range": {
+        "label": "09:25.500–09:31.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 565.5,
+        "end": 571.5
+      },
+      "purpose_ids": [
+        "emphasize",
+        "explain"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把注意力从人物移到一段完整引文，不让真实布景与文字争读。"
+      },
+      "observation": "口播画面被整体虚化，居中白底评论卡承载文字，底部原字幕仍可读；卡片基本停留供阅读。",
+      "understanding": "把注意力从人物移到一段完整引文，不让真实布景与文字争读。",
+      "scene": "评论卡置前与背景虚化：把注意力从人物移到一段完整引文，不让真实布景与文字争读。",
+      "fun": "热闹画面短暂降噪，为最后观点留下阅读空间。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "风格观察：口播画面被整体虚化，居中白底评论卡承载文字，底部原字幕仍可读；卡片基本停留供阅读。",
+        "配色": "白底黑字评论卡位于降清晰度的口播画面之前。",
+        "构图与空间": "构图关系：口播画面被整体虚化，居中白底评论卡承载文字，底部原字幕仍可读；卡片基本停留供阅读。",
+        "动效方式": "0.2秒序列确认清晰人物→模糊背景加评论卡，卡片保持；入场瞬间需局部源帧进一步核对。",
+        "运动节奏": "运动与阅读次序：0.2秒序列确认清晰人物→模糊背景加评论卡，卡片保持；入场瞬间需局部源帧进一步核对。",
+        "文字与图形设计": "图像承担对象与关系，短词负责命名：口播画面被整体虚化，居中白底评论卡承载文字，底部原字幕仍可读；卡片基本停留供阅读。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "评论卡置前与背景虚化｜视觉风格",
+        "评论卡置前与背景虚化｜配色",
+        "评论卡置前与背景虚化｜构图与空间",
+        "评论卡置前与背景虚化｜动效方式",
+        "评论卡置前与背景虚化｜运动节奏",
+        "评论卡置前与背景虚化｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作素材条件：自己的准确短句、有对应关系的作品或物件、留有脸与字幕空位的底片；人物B镜须有稳定角色参考。"
+      },
+      "search_aliases": [
+        "评论卡置前与背景虚化",
+        "美育",
+        "知识解说",
+        "动效B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/evidence/aesthetic-education-c25-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aesthetic-education-c25",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aesthetic-education.html#aesthetic-education-c25",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aesthetic-education&case=aesthetic-education-c25",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aesthetic-education/preview-web.mp4",
+        "start": 565.5,
+        "end": 571.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
       "prompt_available": true
     },
     {
