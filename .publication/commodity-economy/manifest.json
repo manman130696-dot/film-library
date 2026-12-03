@@ -1,0 +1,1814 @@
+{
+  "baseCommit": "183822213a7c70be4b91266722552de536bc3af8",
+  "bytes": 47475310,
+  "sha256": "89c0a824eaa659679bfcd6939d422c92c4c7679c6a167b126015074271dd0c53",
+  "files": [
+    {
+      "path": "archive-loader.js",
+      "sha": "bec2971c0b16ad38e06a281026fc510327d1ed7c",
+      "bytes": 5917
+    },
+    {
+      "path": "index.html",
+      "sha": "ab9105ca432c0056331cb8ea28bfc784b9c873c8",
+      "bytes": 76313
+    },
+    {
+      "path": "dimensions-data.js",
+      "sha": "2c2f8081198992098cb62fc3114140b295e8423b",
+      "bytes": 1607116
+    },
+    {
+      "path": "reference-search-data.js",
+      "sha": "aad0af402f1ae11dcc9a069f14f677e4b740427b",
+      "bytes": 926344
+    },
+    {
+      "path": "dimensions.html",
+      "sha": "e23db8639a440ec7c056e84f128f211ad9f7e796",
+      "bytes": 81260
+    },
+    {
+      "path": "README.md",
+      "sha": "ec5880ed1ed8040d3e36954aaf4ccf8d1baed4a1",
+      "bytes": 9448
+    },
+    {
+      "path": "entries/commodity-economy.json",
+      "sha": "307407ccabb11a1273e06cd332cfa9d0843e1c71",
+      "bytes": 820058
+    },
+    {
+      "path": "references/commodity-economy-groups.json",
+      "sha": "de992524af811b83821db2ea0d6d0677d419d059",
+      "bytes": 55764
+    },
+    {
+      "path": "references/search-purpose-editorial.json",
+      "sha": "caf7ed66d7807d1a8c5e3f0eb0be6c56624d2710",
+      "bytes": 130509
+    },
+    {
+      "path": "references/dimension-editorial.tsv",
+      "sha": "451c3f29fe4ddc9a088b8e74f5dd21806b57e0bf",
+      "bytes": 183368
+    },
+    {
+      "path": "read/references.json",
+      "sha": "101cb0e145c6c0b90a934eee8cee04d1c3a4c9e3",
+      "bytes": 1104040
+    },
+    {
+      "path": "read/index.html",
+      "sha": "d82be692697826b72aa5a7964031d7b579e2c285",
+      "bytes": 79097
+    },
+    {
+      "path": "read/index.json",
+      "sha": "71e99ebdc7f166fb2daf4b13b1f20cae4e39f433",
+      "bytes": 280740
+    },
+    {
+      "path": "read/references.html",
+      "sha": "1e3428a2e4314fc5de0dc5a8e87cbfec914a1699",
+      "bytes": 435704
+    },
+    {
+      "path": "read/reference-index.json",
+      "sha": "f5f61b7e865efcd29c4542e6b8cf39619b3869fc",
+      "bytes": 184039
+    },
+    {
+      "path": "tests/commodity-economy.test.mjs",
+      "sha": "85ab6c90cad707c4e4beade016965d09faa55246",
+      "bytes": 2051
+    },
+    {
+      "path": "tests/reference-search.test.mjs",
+      "sha": "cf7aad361c3668b4d6e83048f9d405285fc4b5de",
+      "bytes": 3520
+    },
+    {
+      "path": "tests/reading-index.test.mjs",
+      "sha": "5e20e3cd5b4f0a6c63d675bf51a91c18015ff2ef",
+      "bytes": 7036
+    },
+    {
+      "path": "scripts/build-dimension-summary.mjs",
+      "sha": "3b3df909c0f1699c43729096100cbf8cf28dffbf",
+      "bytes": 29676
+    },
+    {
+      "path": "read/films/commodity-economy.html",
+      "sha": "d045f408e649d39f8a6e087b9ebdb64f278f9b18",
+      "bytes": 185086
+    },
+    {
+      "path": "read/films/commodity-economy.json",
+      "sha": "82512bca23b3e9c37916cc6bf9dd6fe2616751ec",
+      "bytes": 217146
+    },
+    {
+      "path": ".github/scripts/check_dimensions.cjs",
+      "sha": "18db0340b160ad591ed29ba3cc7e4615d04a16fb",
+      "bytes": 7859
+    },
+    {
+      "path": ".github/scripts/check_palettes.cjs",
+      "sha": "25d76fb8103c1c636e211b631bcd5bd74f8609c4",
+      "bytes": 2925
+    },
+    {
+      "path": ".github/scripts/check_dimension_summary.mjs",
+      "sha": "91736bee16ee538a8cfd9cfd35fa41c4013e294c",
+      "bytes": 4512
+    },
+    {
+      "path": ".github/scripts/check_commodity_economy.cjs",
+      "sha": "5a110e13392ce12432d000f3939f8729681e57dd",
+      "bytes": 4850
+    },
+    {
+      "path": ".github/scripts/check_categories.cjs",
+      "sha": "22065162e234b2c215dc0e87e50ffc588afd18e0",
+      "bytes": 7290
+    },
+    {
+      "path": "reports/commodity-economy/reverse-prompts.md",
+      "sha": "2dd0096aabb9e1e4ed21332206f777632989f03b",
+      "bytes": 99208
+    },
+    {
+      "path": "reports/commodity-economy/reverse-prompts.json",
+      "sha": "5b308b22e427517b0b82dc67b1739efb37e5cd46",
+      "bytes": 101794
+    },
+    {
+      "path": "reports/commodity-economy/source.json",
+      "sha": "1cefef5fb32e1ebbea72cde214448fd7bca25477",
+      "bytes": 337
+    },
+    {
+      "path": "reports/commodity-economy/shots-report.html",
+      "sha": "c3960f01690a813beda6dfb9d636d6638a881c0c",
+      "bytes": 737425
+    },
+    {
+      "path": "reports/commodity-economy/validation.txt",
+      "sha": "b5627da95da31fefa0856680551de98364274690",
+      "bytes": 862
+    },
+    {
+      "path": "reports/commodity-economy/analysis.md",
+      "sha": "68f83f810c0a1bac05aed18edb35274812aebee9",
+      "bytes": 9349
+    },
+    {
+      "path": "reports/commodity-economy/timed-camera-prompts.json",
+      "sha": "791eef4a630c1cf704e2ca5e84bb876d2425d33e",
+      "bytes": 155392
+    },
+    {
+      "path": "reports/commodity-economy/shots.md",
+      "sha": "e001485a08db6ba11ffa7a08c34d6ab28b5b0f8f",
+      "bytes": 215370
+    },
+    {
+      "path": "reports/commodity-economy/validation.json",
+      "sha": "a567edd090f2ec37b16e29584e007aa54dea3441",
+      "bytes": 765
+    },
+    {
+      "path": "reports/commodity-economy/analysis.json",
+      "sha": "21e30ff5bb57eed829f95696006ecc3b98f7989b",
+      "bytes": 12324
+    },
+    {
+      "path": "reports/commodity-economy/track.json",
+      "sha": "7192ee49a8def8da6701bd6fa585b1c21f5ab219",
+      "bytes": 83283
+    },
+    {
+      "path": "reports/commodity-economy/preview-web.mp4",
+      "sha": "7e0f64809006613a0d508d5b5204aaf755bfcba7",
+      "bytes": 26684283
+    },
+    {
+      "path": "reports/commodity-economy/extended-analysis.md",
+      "sha": "433d6f4495f3adc0a01b015d3c29c779866bb57f",
+      "bytes": 24423
+    },
+    {
+      "path": "reports/commodity-economy/visual-reference-cases.json",
+      "sha": "66756ecd6d0cb78f849e6813bc469435bcea36aa",
+      "bytes": 183982
+    },
+    {
+      "path": "reports/commodity-economy/timed-camera-prompts.md",
+      "sha": "5094d2bfb45655810c0f1fadfbcf000d5b8ddf96",
+      "bytes": 67061
+    },
+    {
+      "path": "reports/commodity-economy/shots.json",
+      "sha": "60552cb198e5497238bba95fa352a74d98dfad52",
+      "bytes": 522557
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c16-1.jpg",
+      "sha": "21cbe4b1a99615792d376879e650b21a09266fca",
+      "bytes": 79352
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c16-0.jpg",
+      "sha": "3f943de1d4a8fe5e3cf8b5ef607ca8b57b48b9bc",
+      "bytes": 76683
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c14-0.jpg",
+      "sha": "733ae8a352e65771b598310fbc5f1851cbe7d63e",
+      "bytes": 73828
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c14-1.jpg",
+      "sha": "226aae7d286e7117875242ecf7cf5bf5dc259d31",
+      "bytes": 57925
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c10-1.jpg",
+      "sha": "b1dacea40e39849266140a3de4565e4fccf7529c",
+      "bytes": 95150
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c09-0.jpg",
+      "sha": "442b1ebf775a737ecf42ab0fc34b90097e995057",
+      "bytes": 69513
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c09-1.jpg",
+      "sha": "c0ac20d736c0e19828b403327c32385509c9aace",
+      "bytes": 91935
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c10-0.jpg",
+      "sha": "8fe2a84fb1d089177c3438a31eead95cbd2941be",
+      "bytes": 108095
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c12-0.jpg",
+      "sha": "99b1047363e087fb64f87ba95ae2e19844e13960",
+      "bytes": 65012
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c12-1.jpg",
+      "sha": "89a1971f34a7959f78685b2b59b0e6790328850e",
+      "bytes": 74504
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c15-0.jpg",
+      "sha": "a931db852374789d4be77c540ddfc42c64bc1cd9",
+      "bytes": 110611
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c28-0.jpg",
+      "sha": "62d43b9f2371605b682d8b0f8e5aad31cf91ed9c",
+      "bytes": 54327
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c28-1.jpg",
+      "sha": "ccc31f09075a072fca2d910cf4a228601612a239",
+      "bytes": 80220
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c15-1.jpg",
+      "sha": "1a5d08960cef77a4e8b414a644d246e43ddef6f8",
+      "bytes": 78321
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c17-1.jpg",
+      "sha": "16ce5f887da8510db61e8e0ee05b9c94c7bc6b52",
+      "bytes": 61918
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c17-0.jpg",
+      "sha": "ca5da285e40e00667816dbb28925e95352a3aa37",
+      "bytes": 103031
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c13-0.jpg",
+      "sha": "39f28c0a7dcc58c71eb34fa2fa8314f9c2637c94",
+      "bytes": 74713
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c13-1.jpg",
+      "sha": "a5004194c87d0cd44313bc42d225203c77e18b80",
+      "bytes": 84007
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c08-0.jpg",
+      "sha": "6587b1a74f070723999c6915c561bac2b9317235",
+      "bytes": 104777
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c11-1.jpg",
+      "sha": "7f34336a65a56f7880f61f57660ab22bade3ccb4",
+      "bytes": 64678
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c11-0.jpg",
+      "sha": "0bc6a75cd25b2b0240fea15897fe341b9495d95c",
+      "bytes": 87217
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c08-1.jpg",
+      "sha": "9c379df9bba285641251f3df6b659976045edc5d",
+      "bytes": 123387
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c20-0.jpg",
+      "sha": "4e7fe5d4beea4e9dd573080734148c90c2c247cc",
+      "bytes": 99375
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c04-1.jpg",
+      "sha": "bae6a66b03e5aeee5edca8d6552d17d4472cbd54",
+      "bytes": 68921
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c04-0.jpg",
+      "sha": "bdda40abae95021302efdc2445a8b635e44a401c",
+      "bytes": 69375
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c20-1.jpg",
+      "sha": "329b7a5f78d91e88a90d291be7bfbc5175d7dbbb",
+      "bytes": 113932
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c06-0.jpg",
+      "sha": "0d92acaaad210234bb7fe38280c659a27b24aa1b",
+      "bytes": 102821
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c22-1.jpg",
+      "sha": "bc80293ec08bd8ebced6216edc3e88b31fde7684",
+      "bytes": 113072
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c22-0.jpg",
+      "sha": "ad0bc3b264a6c5c9f2374308e0e31666ef67d735",
+      "bytes": 98653
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c06-1.jpg",
+      "sha": "5f5c85e9531a306acd880867eb78306ae44655bf",
+      "bytes": 68366
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c02-1.jpg",
+      "sha": "d17668e09c3131c1b7eba529b555459e93693da5",
+      "bytes": 57402
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c26-0.jpg",
+      "sha": "37322d4f52c69430843e9c257fecc80664f99a7b",
+      "bytes": 92795
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c26-1.jpg",
+      "sha": "cc1108bf364dfa1a07dba14c654166b1e206aea2",
+      "bytes": 84930
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c02-0.jpg",
+      "sha": "4e593a112a89f5487700edf764cd6c2d6932bfeb",
+      "bytes": 79492
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c19-1.jpg",
+      "sha": "85c4b1aef39cbff6c69c9c67a94e2aacc3aa8a1e",
+      "bytes": 72382
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c24-1.jpg",
+      "sha": "89b81383a3b5aa04e19aa078b3ab90bb8f19a445",
+      "bytes": 84477
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c24-0.jpg",
+      "sha": "36ea89a05cedd81ecec230729f45bd1163c6a66c",
+      "bytes": 69494
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c19-0.jpg",
+      "sha": "e1d96212f72d9cb4b7a6c070d9b4221774e87a25",
+      "bytes": 73999
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c23-1.jpg",
+      "sha": "12d1e9845159fc4bcc1f6f1bbf8209bc0b32ed8b",
+      "bytes": 102194
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c07-0.jpg",
+      "sha": "bc84fe2b3282e8118d3560f5e19aa42f766a9077",
+      "bytes": 75690
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c07-1.jpg",
+      "sha": "0149e3d929b466644535cb4b89b2870a1b6c4034",
+      "bytes": 55210
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c23-0.jpg",
+      "sha": "323781bbd5be62c16fdaeb7c8fba5141d0c3e93a",
+      "bytes": 60308
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c05-1.jpg",
+      "sha": "99141894a3c547856a693e3fcd92391b44581302",
+      "bytes": 46168
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c21-0.jpg",
+      "sha": "4cb7acb255a81a74928d3bf2dbd4b075e499b12a",
+      "bytes": 66919
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c21-1.jpg",
+      "sha": "8c5ee173829243a34ff4076156514ab348e94c57",
+      "bytes": 75308
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c05-0.jpg",
+      "sha": "26d08723b23dd5fea785a899e5f70329474266ef",
+      "bytes": 64495
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c01-0.jpg",
+      "sha": "690470b997ce3ebb0e604c90d8ac09880759e9c4",
+      "bytes": 59180
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c25-1.jpg",
+      "sha": "fd6993ece9b56e46aee95607e3be49e829982f74",
+      "bytes": 76120
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c18-1.jpg",
+      "sha": "f3c1fe1d1aca6466cd9af896064205d2ebcadf5b",
+      "bytes": 86196
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c18-0.jpg",
+      "sha": "28654ffe353858bab355ddca199619db8725da86",
+      "bytes": 57174
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c25-0.jpg",
+      "sha": "f35b33085479581f1ed2065b0547c377510beef0",
+      "bytes": 68231
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c01-1.jpg",
+      "sha": "fa483be3cfeaabef3cddb9470e161ceafd0286f5",
+      "bytes": 90425
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c27-0.jpg",
+      "sha": "ce2d77b109ebbf92276ffe1ac9f7d94ea0833220",
+      "bytes": 57156
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c03-1.jpg",
+      "sha": "9407d2e372baa9811089529053789dfc26a4d7b6",
+      "bytes": 56238
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c03-0.jpg",
+      "sha": "409d7e0c513afbd146cd1c170bca105322429950",
+      "bytes": 74464
+    },
+    {
+      "path": "reports/commodity-economy/evidence/commodity-economy-c27-1.jpg",
+      "sha": "b262c5aae206f43751d124f3559c619d4c303e99",
+      "bytes": 54103
+    },
+    {
+      "path": "reports/commodity-economy/frames/S64b.jpg",
+      "sha": "dbf3fa4d150941195be98f7ed39c238b26e9ce27",
+      "bytes": 59145
+    },
+    {
+      "path": "reports/commodity-economy/frames/S87a.jpg",
+      "sha": "91f1f269367f109ba6e458d8db3452f0f3dd7eac",
+      "bytes": 66255
+    },
+    {
+      "path": "reports/commodity-economy/frames/S68a.jpg",
+      "sha": "8bfbd4a6e219d84a1395d1e506f20643b307b1ab",
+      "bytes": 44975
+    },
+    {
+      "path": "reports/commodity-economy/frames/S33b.jpg",
+      "sha": "eb009ec1b279ec42df7c1782abd8bf2b7d579712",
+      "bytes": 42438
+    },
+    {
+      "path": "reports/commodity-economy/frames/S25b.jpg",
+      "sha": "2e52738c0f3dfe99df77bed71c9fffda0aa35c17",
+      "bytes": 81785
+    },
+    {
+      "path": "reports/commodity-economy/frames/S29a.jpg",
+      "sha": "059783a1ff9cdb08d8aab267be43a1cb7ecb6b76",
+      "bytes": 58507
+    },
+    {
+      "path": "reports/commodity-economy/frames/S72b.jpg",
+      "sha": "5504ae75457f8a1ea2af500d5e9c53e77f36b8a1",
+      "bytes": 72176
+    },
+    {
+      "path": "reports/commodity-economy/frames/S91a.jpg",
+      "sha": "6003b60be4e24b73f28a3906edc9d41b92c022cb",
+      "bytes": 67574
+    },
+    {
+      "path": "reports/commodity-economy/frames/S105a.jpg",
+      "sha": "7e13a0d91627d1c2b22761a7bf19e153c0a1540b",
+      "bytes": 60235
+    },
+    {
+      "path": "reports/commodity-economy/frames/S09b.jpg",
+      "sha": "4266eda56613c1cec08894c97e571373bf2e1a5e",
+      "bytes": 56348
+    },
+    {
+      "path": "reports/commodity-economy/frames/S109b.jpg",
+      "sha": "7e9a24b8cf2b7408bbac6d982c7d76534c919666",
+      "bytes": 60718
+    },
+    {
+      "path": "reports/commodity-economy/frames/S05a.jpg",
+      "sha": "4f687c1526298e3d485a3df98f39ba83f663068c",
+      "bytes": 60430
+    },
+    {
+      "path": "reports/commodity-economy/frames/S52a.jpg",
+      "sha": "ffa9d1945cc72d385ef0b78979eb5deeba274404",
+      "bytes": 58059
+    },
+    {
+      "path": "reports/commodity-economy/frames/S48b.jpg",
+      "sha": "2c90fa6db8b4299dc263213baf86d371f417cbf0",
+      "bytes": 58685
+    },
+    {
+      "path": "reports/commodity-economy/frames/S44a.jpg",
+      "sha": "6e39d1b1ad8b7b7fcec3fb332020fa92b7de79da",
+      "bytes": 63087
+    },
+    {
+      "path": "reports/commodity-economy/frames/S113a.jpg",
+      "sha": "ddb12f21226578b6c4aef95e6bbdf2ed07fa0bae",
+      "bytes": 46196
+    },
+    {
+      "path": "reports/commodity-economy/frames/S13a.jpg",
+      "sha": "af2a26d704d460cff44f66facf1398baf739d360",
+      "bytes": 49500
+    },
+    {
+      "path": "reports/commodity-economy/frames/S64a.jpg",
+      "sha": "3d11e1e698115bf169fa93743c745d83407288b9",
+      "bytes": 58766
+    },
+    {
+      "path": "reports/commodity-economy/frames/S87b.jpg",
+      "sha": "bfeaee02e13e822f4e7a46e428007c78ca111ebc",
+      "bytes": 65000
+    },
+    {
+      "path": "reports/commodity-economy/frames/S68b.jpg",
+      "sha": "a55c3b65e4dfcff229f65493b654d19f8bbab71b",
+      "bytes": 44247
+    },
+    {
+      "path": "reports/commodity-economy/frames/S33a.jpg",
+      "sha": "34a69798589e011e2f34268c856ada0d33f9b10c",
+      "bytes": 42181
+    },
+    {
+      "path": "reports/commodity-economy/frames/S25a.jpg",
+      "sha": "b7b4259ad7997cf285819e357ee56ccf85fba9af",
+      "bytes": 63477
+    },
+    {
+      "path": "reports/commodity-economy/frames/S29b.jpg",
+      "sha": "3bbf6102351d1b06ce2f2b501c6ff22e62746cb1",
+      "bytes": 56740
+    },
+    {
+      "path": "reports/commodity-economy/frames/S72a.jpg",
+      "sha": "b13c010d51071d90fccf5938d760d02fa16375ff",
+      "bytes": 68762
+    },
+    {
+      "path": "reports/commodity-economy/frames/S91b.jpg",
+      "sha": "fe8b6c57639238e538df0a68dd37e6221ffa2dc5",
+      "bytes": 77741
+    },
+    {
+      "path": "reports/commodity-economy/frames/S09a.jpg",
+      "sha": "ac2ea913fed0d48281dc528402e0a4c5e53119a3",
+      "bytes": 60324
+    },
+    {
+      "path": "reports/commodity-economy/frames/S105b.jpg",
+      "sha": "2646e528045628361a3deddff57f5ed06c84b5d7",
+      "bytes": 66048
+    },
+    {
+      "path": "reports/commodity-economy/frames/S05b.jpg",
+      "sha": "5190b55f8a6412888ebd8749ac22a21b0998db68",
+      "bytes": 58532
+    },
+    {
+      "path": "reports/commodity-economy/frames/S109a.jpg",
+      "sha": "5950bbbc69a565690870adec989c3b3a7e769993",
+      "bytes": 62646
+    },
+    {
+      "path": "reports/commodity-economy/frames/S52b.jpg",
+      "sha": "f73b9c39c883b6bc9ccbefc2117324aa47a89d82",
+      "bytes": 66000
+    },
+    {
+      "path": "reports/commodity-economy/frames/S48a.jpg",
+      "sha": "7d04820adf8531636c475b60080b85ebb1eb3c8c",
+      "bytes": 62488
+    },
+    {
+      "path": "reports/commodity-economy/frames/S44b.jpg",
+      "sha": "c73bc0e7a8afbdcb0003968a314f5611786efb41",
+      "bytes": 63572
+    },
+    {
+      "path": "reports/commodity-economy/frames/S113b.jpg",
+      "sha": "2cfaf78dbe7825f5a0d98344450dc09abdaa46fb",
+      "bytes": 39329
+    },
+    {
+      "path": "reports/commodity-economy/frames/S13b.jpg",
+      "sha": "6a219028fe88ac8236d5fbd823ff93fe80da430c",
+      "bytes": 48980
+    },
+    {
+      "path": "reports/commodity-economy/frames/S12b.jpg",
+      "sha": "553128184ea73a8519914ff5fae952b645dff5a8",
+      "bytes": 56916
+    },
+    {
+      "path": "reports/commodity-economy/frames/S112b.jpg",
+      "sha": "2d96fa1326e0631fe7bf40631355a299fce27e52",
+      "bytes": 50659
+    },
+    {
+      "path": "reports/commodity-economy/frames/S45b.jpg",
+      "sha": "ec1ef94e91ed2f9ef011b40919fc9bacf1a0d989",
+      "bytes": 50688
+    },
+    {
+      "path": "reports/commodity-economy/frames/S49a.jpg",
+      "sha": "6e64f2cd5773546fcdda756bd19160b5ce67d761",
+      "bytes": 66420
+    },
+    {
+      "path": "reports/commodity-economy/frames/S53b.jpg",
+      "sha": "a7332d7ae18eb941aa65f341f284732cce513fd9",
+      "bytes": 67270
+    },
+    {
+      "path": "reports/commodity-economy/frames/S04b.jpg",
+      "sha": "329eb51cbe29797ab51fcf466eacf26025ef2b36",
+      "bytes": 52440
+    },
+    {
+      "path": "reports/commodity-economy/frames/S108a.jpg",
+      "sha": "be9dab3b6fb12d66e8aac532f0f8dbbb5f81c789",
+      "bytes": 76764
+    },
+    {
+      "path": "reports/commodity-economy/frames/S08a.jpg",
+      "sha": "59c0721fd08b597788f9c09fb35ff03095f03083",
+      "bytes": 57033
+    },
+    {
+      "path": "reports/commodity-economy/frames/S104b.jpg",
+      "sha": "dd15b9a16f6619b2c75d4e0af4d4c3f6f4508c1f",
+      "bytes": 65100
+    },
+    {
+      "path": "reports/commodity-economy/frames/S90b.jpg",
+      "sha": "7be02899aab32c856fad72194ba13dc6d092f969",
+      "bytes": 66656
+    },
+    {
+      "path": "reports/commodity-economy/frames/S73a.jpg",
+      "sha": "67ffcd2881c447a81c08c16caf596d0582e0ead2",
+      "bytes": 51795
+    },
+    {
+      "path": "reports/commodity-economy/frames/S28b.jpg",
+      "sha": "e62b2d940771e3587a216b846d9aa9775d01c676",
+      "bytes": 86144
+    },
+    {
+      "path": "reports/commodity-economy/frames/S24a.jpg",
+      "sha": "4f1c0b0a3dff01c725827268b065a26fbb658f90",
+      "bytes": 98070
+    },
+    {
+      "path": "reports/commodity-economy/frames/S32a.jpg",
+      "sha": "df415ac29d7f5de97048b514930a7527d93ac5fa",
+      "bytes": 60336
+    },
+    {
+      "path": "reports/commodity-economy/frames/S86b.jpg",
+      "sha": "458efc80e1621018e8a2acb73178eeb2d09b5c11",
+      "bytes": 66082
+    },
+    {
+      "path": "reports/commodity-economy/frames/S69b.jpg",
+      "sha": "58efbe44364f417f02cd0691b3a1190defd9d2a0",
+      "bytes": 81293
+    },
+    {
+      "path": "reports/commodity-economy/frames/S65a.jpg",
+      "sha": "19b198c7939679814ae3901ca1f9e28e0d108305",
+      "bytes": 86633
+    },
+    {
+      "path": "reports/commodity-economy/frames/S12a.jpg",
+      "sha": "a3a02a0b649089b06db68764c12a4091e9346a05",
+      "bytes": 55748
+    },
+    {
+      "path": "reports/commodity-economy/frames/S112a.jpg",
+      "sha": "a063c489f8522a75d5ccf9850e1d9bfdf04fc73f",
+      "bytes": 51955
+    },
+    {
+      "path": "reports/commodity-economy/frames/S45a.jpg",
+      "sha": "7aa433a76bf3a26507c9b4c4a450c9f033bf40f0",
+      "bytes": 48831
+    },
+    {
+      "path": "reports/commodity-economy/frames/S49b.jpg",
+      "sha": "1fea131a9070ebf04fc18c0580587a25b4c70ae4",
+      "bytes": 66061
+    },
+    {
+      "path": "reports/commodity-economy/frames/S53a.jpg",
+      "sha": "1833b3d2c3193af8ae7bb6ce907ef776e7d398ef",
+      "bytes": 66664
+    },
+    {
+      "path": "reports/commodity-economy/frames/S108b.jpg",
+      "sha": "ba4fec2164264719ca70c0c0135ce1eebd761dcf",
+      "bytes": 78067
+    },
+    {
+      "path": "reports/commodity-economy/frames/S04a.jpg",
+      "sha": "8663fe91e06f587057a756552332762a66e3cb5b",
+      "bytes": 49126
+    },
+    {
+      "path": "reports/commodity-economy/frames/S104a.jpg",
+      "sha": "67a02cb1bc31370805bb26e041a122718a7e8d29",
+      "bytes": 55680
+    },
+    {
+      "path": "reports/commodity-economy/frames/S08b.jpg",
+      "sha": "92d0b19d48a354de33a01a8992f481aa3c4358e1",
+      "bytes": 60689
+    },
+    {
+      "path": "reports/commodity-economy/frames/S90a.jpg",
+      "sha": "e6ffa1f016c865bbd193914943779632062872ac",
+      "bytes": 69675
+    },
+    {
+      "path": "reports/commodity-economy/frames/S73b.jpg",
+      "sha": "77a3b3580f4ba0d3b17ba365516258836209f4a9",
+      "bytes": 72639
+    },
+    {
+      "path": "reports/commodity-economy/frames/S28a.jpg",
+      "sha": "3940f20997e3ff7b7f86c7c668c5e61996246fe3",
+      "bytes": 62571
+    },
+    {
+      "path": "reports/commodity-economy/frames/S24b.jpg",
+      "sha": "feaed46f76113b0b32879205f95bcd52d674bc5b",
+      "bytes": 101889
+    },
+    {
+      "path": "reports/commodity-economy/frames/S32b.jpg",
+      "sha": "78da552b743b97113fb8c8307c2a63ebb578deee",
+      "bytes": 59788
+    },
+    {
+      "path": "reports/commodity-economy/frames/S86a.jpg",
+      "sha": "2dfec844546c7ae482defc0f9643aeb9d2f5a6f2",
+      "bytes": 61046
+    },
+    {
+      "path": "reports/commodity-economy/frames/S69a.jpg",
+      "sha": "1fc20409838a87303c78c8bd540615e1087199af",
+      "bytes": 80227
+    },
+    {
+      "path": "reports/commodity-economy/frames/S65b.jpg",
+      "sha": "c733274d1d44f61babc812d07712e1229b8daa79",
+      "bytes": 86952
+    },
+    {
+      "path": "reports/commodity-economy/frames/S62a.jpg",
+      "sha": "d4b077f767ceeb7129cff7e455ff8e8622ae3b2f",
+      "bytes": 66132
+    },
+    {
+      "path": "reports/commodity-economy/frames/S81b.jpg",
+      "sha": "c2ae0689cb7ba1c12128378742dc729466b9977d",
+      "bytes": 84338
+    },
+    {
+      "path": "reports/commodity-economy/frames/S35a.jpg",
+      "sha": "24297377cd13af4aa63529ebca13ce89914f9a2e",
+      "bytes": 67029
+    },
+    {
+      "path": "reports/commodity-economy/frames/S39b.jpg",
+      "sha": "ae09a9f9e70a11a536cd77ee0818c5d115eee2fe",
+      "bytes": 42735
+    },
+    {
+      "path": "reports/commodity-economy/frames/S23a.jpg",
+      "sha": "047178984d4728d8ab74dafc32c4b3f788c5328d",
+      "bytes": 91391
+    },
+    {
+      "path": "reports/commodity-economy/frames/S74a.jpg",
+      "sha": "5dd3dfaf1ad0afba2e1c94921182a346bbf7d73a",
+      "bytes": 82216
+    },
+    {
+      "path": "reports/commodity-economy/frames/S97b.jpg",
+      "sha": "e7e98f7c7049de59ef88f9b97108bbcacf466cf6",
+      "bytes": 59582
+    },
+    {
+      "path": "reports/commodity-economy/frames/S78b.jpg",
+      "sha": "cc5123c951fd237ed4ac7c7b8107f98d4c65ffb3",
+      "bytes": 61969
+    },
+    {
+      "path": "reports/commodity-economy/frames/S103b.jpg",
+      "sha": "d3090b069f1f76c245f8dd17f53aec835a4a81ad",
+      "bytes": 54106
+    },
+    {
+      "path": "reports/commodity-economy/frames/S03b.jpg",
+      "sha": "8990aa64ac822ef65e1f6ca4fac87104cc37963d",
+      "bytes": 51644
+    },
+    {
+      "path": "reports/commodity-economy/frames/S58a.jpg",
+      "sha": "da441c6944bb2d042d8a9c48f66231ae6b7f991e",
+      "bytes": 68298
+    },
+    {
+      "path": "reports/commodity-economy/frames/S54b.jpg",
+      "sha": "095959688df5685b61e4b156ae6a04ba44b4da49",
+      "bytes": 52981
+    },
+    {
+      "path": "reports/commodity-economy/frames/S42b.jpg",
+      "sha": "f159958a7b923d211383b85f62b4a0ef726745e0",
+      "bytes": 63764
+    },
+    {
+      "path": "reports/commodity-economy/frames/S19a.jpg",
+      "sha": "4e1dcad4a9d2834a3b3086a86387611997b827f4",
+      "bytes": 53047
+    },
+    {
+      "path": "reports/commodity-economy/frames/S115b.jpg",
+      "sha": "3544f924108c00b9a847c53ac063a8bfaecaf736",
+      "bytes": 67558
+    },
+    {
+      "path": "reports/commodity-economy/frames/S15b.jpg",
+      "sha": "a17cbc284f644b88a4bb8a4bcda59192aed5a4f4",
+      "bytes": 80432
+    },
+    {
+      "path": "reports/commodity-economy/frames/S119a.jpg",
+      "sha": "d8bb700d44cc5a49eddc699f1b810c1ca1ed873d",
+      "bytes": 45372
+    },
+    {
+      "path": "reports/commodity-economy/frames/S62b.jpg",
+      "sha": "d44c0989775002a5c6a045c0f62e34fafe845e76",
+      "bytes": 77889
+    },
+    {
+      "path": "reports/commodity-economy/frames/S81a.jpg",
+      "sha": "9f9a6c533a2c9c901f7342e738379d2b4662b6f3",
+      "bytes": 72639
+    },
+    {
+      "path": "reports/commodity-economy/frames/S35b.jpg",
+      "sha": "f03520e7933b185d7458335b790b58e98b0ab005",
+      "bytes": 67176
+    },
+    {
+      "path": "reports/commodity-economy/frames/S39a.jpg",
+      "sha": "8c442c5da7777207b0922f8a5879b5c6cf8f27ac",
+      "bytes": 43411
+    },
+    {
+      "path": "reports/commodity-economy/frames/S23b.jpg",
+      "sha": "3a419515e8c966b7ebea787d3fee893267d5cace",
+      "bytes": 91241
+    },
+    {
+      "path": "reports/commodity-economy/frames/S74b.jpg",
+      "sha": "93e30222119309f5bf1f70a9f2c1510d3f49e87f",
+      "bytes": 82673
+    },
+    {
+      "path": "reports/commodity-economy/frames/S97a.jpg",
+      "sha": "36c77b0868b22b2a0974fb326a18fd9489e520f9",
+      "bytes": 48163
+    },
+    {
+      "path": "reports/commodity-economy/frames/S78a.jpg",
+      "sha": "60bd8e54bfcbeceab2c89f99bd2a4b51e848c2e5",
+      "bytes": 61631
+    },
+    {
+      "path": "reports/commodity-economy/frames/S103a.jpg",
+      "sha": "fee8c281aa84f2d8e57f8e5dc175b5d6b759f2c5",
+      "bytes": 56736
+    },
+    {
+      "path": "reports/commodity-economy/frames/S03a.jpg",
+      "sha": "bc929c9700fd32d056823d8e08aaca1837f06189",
+      "bytes": 55133
+    },
+    {
+      "path": "reports/commodity-economy/frames/S58b.jpg",
+      "sha": "d5f1a929d5da1237f36e5ed7e4de08450d976c4a",
+      "bytes": 67862
+    },
+    {
+      "path": "reports/commodity-economy/frames/S54a.jpg",
+      "sha": "d5a28bde4356f96fb2f7ed4cdd4c1fa8e918b2f1",
+      "bytes": 56967
+    },
+    {
+      "path": "reports/commodity-economy/frames/S42a.jpg",
+      "sha": "38b2f177742b40ee5adc8ddabb415b2b17fa46a7",
+      "bytes": 54114
+    },
+    {
+      "path": "reports/commodity-economy/frames/S115a.jpg",
+      "sha": "44824948bb9482ecae072c24f8d0d4870f3095af",
+      "bytes": 44372
+    },
+    {
+      "path": "reports/commodity-economy/frames/S19b.jpg",
+      "sha": "f6beeaf49d97adcbbe8a7d48778ba8965f95554a",
+      "bytes": 38117
+    },
+    {
+      "path": "reports/commodity-economy/frames/S119b.jpg",
+      "sha": "7393a8df392587cb1170d855f386477d85116508",
+      "bytes": 69856
+    },
+    {
+      "path": "reports/commodity-economy/frames/S15a.jpg",
+      "sha": "ffea012ec7b2ab710557ac19a1ce521e60314064",
+      "bytes": 55950
+    },
+    {
+      "path": "reports/commodity-economy/frames/S118b.jpg",
+      "sha": "13c5bfad39b438c83d96828c91f370efd465c39c",
+      "bytes": 46192
+    },
+    {
+      "path": "reports/commodity-economy/frames/S14a.jpg",
+      "sha": "a520aaf37a203bd65606586c86fee933360e1b3b",
+      "bytes": 45087
+    },
+    {
+      "path": "reports/commodity-economy/frames/S114a.jpg",
+      "sha": "e81e2d09c08ff498fabce51452473cee8800f044",
+      "bytes": 63507
+    },
+    {
+      "path": "reports/commodity-economy/frames/S18b.jpg",
+      "sha": "25ff25990631e31f96084ce141773e49db54d7de",
+      "bytes": 70998
+    },
+    {
+      "path": "reports/commodity-economy/frames/S43a.jpg",
+      "sha": "7974b0f2f66a9f834ed318b0af7891a3ddc93c12",
+      "bytes": 48892
+    },
+    {
+      "path": "reports/commodity-economy/frames/S55a.jpg",
+      "sha": "05ec13f724a5cb44c56695f3b2e7fc0dc23ff02b",
+      "bytes": 64305
+    },
+    {
+      "path": "reports/commodity-economy/frames/S59b.jpg",
+      "sha": "3c4018dfb201e748ace6a24dbc234f0901a57e16",
+      "bytes": 79298
+    },
+    {
+      "path": "reports/commodity-economy/frames/S02a.jpg",
+      "sha": "bd5cec7f8bdb5ab08b7755f6b7fda0180efb6551",
+      "bytes": 56451
+    },
+    {
+      "path": "reports/commodity-economy/frames/S102a.jpg",
+      "sha": "91b0a28c5fe1c777aa9d9f9e7e71fb27644eb83a",
+      "bytes": 61677
+    },
+    {
+      "path": "reports/commodity-economy/frames/S96a.jpg",
+      "sha": "94a104f0df41355b33bda75be327083e811d28f7",
+      "bytes": 49303
+    },
+    {
+      "path": "reports/commodity-economy/frames/S79a.jpg",
+      "sha": "424b745832fc786c4032430f6ac4599f2eb115fe",
+      "bytes": 84669
+    },
+    {
+      "path": "reports/commodity-economy/frames/S75b.jpg",
+      "sha": "2c7d3be1e2d1695a95333b05af1f240677ad4330",
+      "bytes": 82015
+    },
+    {
+      "path": "reports/commodity-economy/frames/S122b.jpg",
+      "sha": "d578026e2eadbf6ee95170f32c022ea38e5bf0e3",
+      "bytes": 14330
+    },
+    {
+      "path": "reports/commodity-economy/frames/S22b.jpg",
+      "sha": "22ac205f25993b1b8abfb1466c43dcb9c14acc16",
+      "bytes": 55870
+    },
+    {
+      "path": "reports/commodity-economy/frames/S38a.jpg",
+      "sha": "ec23361f90c3bd4a82dde1d632b1ca7cbd0f8f35",
+      "bytes": 63367
+    },
+    {
+      "path": "reports/commodity-economy/frames/S34b.jpg",
+      "sha": "c0fe44b914064534cc49d3787f33caa39f7fcc8b",
+      "bytes": 61640
+    },
+    {
+      "path": "reports/commodity-economy/frames/S80a.jpg",
+      "sha": "633da28729f76eedb987217f15f7bf47775a52f0",
+      "bytes": 57736
+    },
+    {
+      "path": "reports/commodity-economy/frames/S63b.jpg",
+      "sha": "c982e6dccc0afbc8a1913a07e8b0e90f4f686d46",
+      "bytes": 56929
+    },
+    {
+      "path": "reports/commodity-economy/frames/S14b.jpg",
+      "sha": "3e1e043f0a1577947fa352de8f2e8955f2f723b7",
+      "bytes": 54713
+    },
+    {
+      "path": "reports/commodity-economy/frames/S118a.jpg",
+      "sha": "7c7a7a60b7bc5d47830b2fbcbe9c78c108dfd7d2",
+      "bytes": 75116
+    },
+    {
+      "path": "reports/commodity-economy/frames/S18a.jpg",
+      "sha": "406db9d0aa94685c99a26dd6e7833915fe27022d",
+      "bytes": 64598
+    },
+    {
+      "path": "reports/commodity-economy/frames/S114b.jpg",
+      "sha": "c000a92d57d36986780c31c33cefeb0003d2658b",
+      "bytes": 63189
+    },
+    {
+      "path": "reports/commodity-economy/frames/S43b.jpg",
+      "sha": "42c6df129aa727197dc31ce5ec054670af04e4d8",
+      "bytes": 49073
+    },
+    {
+      "path": "reports/commodity-economy/frames/S55b.jpg",
+      "sha": "5cf8eee3b2cd3818beb50a0d4b41c5c84babd2d2",
+      "bytes": 63489
+    },
+    {
+      "path": "reports/commodity-economy/frames/S59a.jpg",
+      "sha": "15b0007ddfdeef7b9a504515c42c1c0dcfbff254",
+      "bytes": 79653
+    },
+    {
+      "path": "reports/commodity-economy/frames/S02b.jpg",
+      "sha": "7cb22216cdcb33d033628ef4ee36b562d4d82678",
+      "bytes": 65559
+    },
+    {
+      "path": "reports/commodity-economy/frames/S102b.jpg",
+      "sha": "d829d999d81983b1de89d2252054cb3ad0c34938",
+      "bytes": 82312
+    },
+    {
+      "path": "reports/commodity-economy/frames/S96b.jpg",
+      "sha": "c5acf0af9469a35e99373cee3093329bf17cfec2",
+      "bytes": 49427
+    },
+    {
+      "path": "reports/commodity-economy/frames/S79b.jpg",
+      "sha": "a26a72544f9e7d6458d4e8a90bedc59b189cb39b",
+      "bytes": 84259
+    },
+    {
+      "path": "reports/commodity-economy/frames/S75a.jpg",
+      "sha": "fa127f4785e9f0e15d58f7542e4a6bfc386260d7",
+      "bytes": 53920
+    },
+    {
+      "path": "reports/commodity-economy/frames/S122a.jpg",
+      "sha": "d578026e2eadbf6ee95170f32c022ea38e5bf0e3",
+      "bytes": 14330
+    },
+    {
+      "path": "reports/commodity-economy/frames/S22a.jpg",
+      "sha": "81ebb51ca216fee8d7757212bfe5f31218ca8ae0",
+      "bytes": 87986
+    },
+    {
+      "path": "reports/commodity-economy/frames/S38b.jpg",
+      "sha": "70f6b5829e9a09af51be66f95805117bd75f6de0",
+      "bytes": 58312
+    },
+    {
+      "path": "reports/commodity-economy/frames/S34a.jpg",
+      "sha": "15ed9340a9bbfd9f67fb550dcf0733be7e01af79",
+      "bytes": 53447
+    },
+    {
+      "path": "reports/commodity-economy/frames/S80b.jpg",
+      "sha": "161ad6e37941f0875bb1c1221edb8d3f9a92c96a",
+      "bytes": 52519
+    },
+    {
+      "path": "reports/commodity-economy/frames/S63a.jpg",
+      "sha": "1a9e0db7ca54ccfba023e4e86257974e1c726923",
+      "bytes": 58933
+    },
+    {
+      "path": "reports/commodity-economy/frames/S17b.jpg",
+      "sha": "b0a328193e896d4c2dda8773ec7a417f1a859499",
+      "bytes": 58216
+    },
+    {
+      "path": "reports/commodity-economy/frames/S117b.jpg",
+      "sha": "7049f9d7e09b241eab3f8285b461e0de80afa623",
+      "bytes": 43065
+    },
+    {
+      "path": "reports/commodity-economy/frames/S40b.jpg",
+      "sha": "368e00bad4d97af396b7cc16894114e3e0bdfc02",
+      "bytes": 88981
+    },
+    {
+      "path": "reports/commodity-economy/frames/S56b.jpg",
+      "sha": "c5291b4b57471735272cd5b4d72a72757a5be34a",
+      "bytes": 56841
+    },
+    {
+      "path": "reports/commodity-economy/frames/S01b.jpg",
+      "sha": "de85cec5d66be1711978573fa70a752fb378b526",
+      "bytes": 77709
+    },
+    {
+      "path": "reports/commodity-economy/frames/S101b.jpg",
+      "sha": "15103779a9399b22a186733335aea76bf40baaf0",
+      "bytes": 41960
+    },
+    {
+      "path": "reports/commodity-economy/frames/S95b.jpg",
+      "sha": "10dd18bbf5996d76f81ed886ee5c66f38c7adf30",
+      "bytes": 48037
+    },
+    {
+      "path": "reports/commodity-economy/frames/S76a.jpg",
+      "sha": "8177cddd978291f3c0ceb034a58a67299ee0552a",
+      "bytes": 61132
+    },
+    {
+      "path": "reports/commodity-economy/frames/S99a.jpg",
+      "sha": "780c657d6da51c4741139f0f7bc8567ec11b5144",
+      "bytes": 64309
+    },
+    {
+      "path": "reports/commodity-economy/frames/S121a.jpg",
+      "sha": "553303c8d63893ab12c50c071fabc4b49f017408",
+      "bytes": 59652
+    },
+    {
+      "path": "reports/commodity-economy/frames/S21a.jpg",
+      "sha": "ba8866918e8e169beb825d70357cb6cde5c5354c",
+      "bytes": 63455
+    },
+    {
+      "path": "reports/commodity-economy/frames/S37a.jpg",
+      "sha": "4fa92fbe6bb6955d43c87f05b915ed4322fd9454",
+      "bytes": 50401
+    },
+    {
+      "path": "reports/commodity-economy/frames/S83b.jpg",
+      "sha": "588195c464431af874358f9df5bd789b40aeea18",
+      "bytes": 68710
+    },
+    {
+      "path": "reports/commodity-economy/frames/S60a.jpg",
+      "sha": "97e374144a9703d215921caa44c333c10005a71a",
+      "bytes": 80488
+    },
+    {
+      "path": "reports/commodity-economy/frames/S17a.jpg",
+      "sha": "303ddadc41132cfe0f54c7147b5693ee69a33a6f",
+      "bytes": 58663
+    },
+    {
+      "path": "reports/commodity-economy/frames/S117a.jpg",
+      "sha": "d8f2fcf70e7fb5db9d045538984c8a67b3cb2158",
+      "bytes": 43761
+    },
+    {
+      "path": "reports/commodity-economy/frames/S40a.jpg",
+      "sha": "f9dd75b6ee6f77edb5f88366d22ccb5814e4b34f",
+      "bytes": 86474
+    },
+    {
+      "path": "reports/commodity-economy/frames/S56a.jpg",
+      "sha": "73aa4918cb268d6c7b37a59feab3e3fb0d702272",
+      "bytes": 60935
+    },
+    {
+      "path": "reports/commodity-economy/frames/S01a.jpg",
+      "sha": "609a926773ba1bb26c987c9c5ff101f8a2fa4c5c",
+      "bytes": 49089
+    },
+    {
+      "path": "reports/commodity-economy/frames/S101a.jpg",
+      "sha": "81a1719d37b74b31e41f5ff8adc82333ccbbae04",
+      "bytes": 65368
+    },
+    {
+      "path": "reports/commodity-economy/frames/S95a.jpg",
+      "sha": "5cc6162e34f5663ef4a543315d0004bde2e347c6",
+      "bytes": 46939
+    },
+    {
+      "path": "reports/commodity-economy/frames/S76b.jpg",
+      "sha": "1a2a08b780caddc248fc37cfe8ff35e8b6148658",
+      "bytes": 53221
+    },
+    {
+      "path": "reports/commodity-economy/frames/S99b.jpg",
+      "sha": "07d6059cd6c39c9ba2f3bf301e307f77ae561237",
+      "bytes": 60677
+    },
+    {
+      "path": "reports/commodity-economy/frames/S121b.jpg",
+      "sha": "b4d0411f6c34210026e7e416a8b995b06379b220",
+      "bytes": 59858
+    },
+    {
+      "path": "reports/commodity-economy/frames/S21b.jpg",
+      "sha": "4d8ae1850eaadd0179866891ac68512c1e7b452b",
+      "bytes": 62484
+    },
+    {
+      "path": "reports/commodity-economy/frames/S37b.jpg",
+      "sha": "86e41bbcb9dffd69af14a93f9318d06757483362",
+      "bytes": 59032
+    },
+    {
+      "path": "reports/commodity-economy/frames/S83a.jpg",
+      "sha": "57acdedbae02e76b78f7877de39cf49deac40b0d",
+      "bytes": 61919
+    },
+    {
+      "path": "reports/commodity-economy/frames/S60b.jpg",
+      "sha": "aa1720a4c4dd702f202515122fdadfb3fbe454cb",
+      "bytes": 91893
+    },
+    {
+      "path": "reports/commodity-economy/frames/S61b.jpg",
+      "sha": "d0261e4919225901d3048097dd0f8c0057585cb3",
+      "bytes": 76086
+    },
+    {
+      "path": "reports/commodity-economy/frames/S82a.jpg",
+      "sha": "85383818e24e958a4168622048bb3496d995445b",
+      "bytes": 44315
+    },
+    {
+      "path": "reports/commodity-economy/frames/S36b.jpg",
+      "sha": "496184cb5eab6c71ccc2f5b7b949887569d896eb",
+      "bytes": 64719
+    },
+    {
+      "path": "reports/commodity-economy/frames/S20b.jpg",
+      "sha": "814b62b566d194419a99c5c7b1b39a7f89cf874d",
+      "bytes": 56692
+    },
+    {
+      "path": "reports/commodity-economy/frames/S120b.jpg",
+      "sha": "b883066f92b123679e9b8f2e2e03d14d5dd2ef45",
+      "bytes": 57423
+    },
+    {
+      "path": "reports/commodity-economy/frames/S77b.jpg",
+      "sha": "fcefbe24c45dc3c4e4bf62b7bf6c4e5ee239b986",
+      "bytes": 63139
+    },
+    {
+      "path": "reports/commodity-economy/frames/S98b.jpg",
+      "sha": "d46f40c5e966c9f64583c8dad9575c8408ef3c91",
+      "bytes": 87517
+    },
+    {
+      "path": "reports/commodity-economy/frames/S94a.jpg",
+      "sha": "16c892966850d668e0004eb98dfc3f817c3db863",
+      "bytes": 64290
+    },
+    {
+      "path": "reports/commodity-economy/frames/S100a.jpg",
+      "sha": "8661e6e03d819119240190a75598a7d2ba20d40a",
+      "bytes": 58276
+    },
+    {
+      "path": "reports/commodity-economy/frames/S57a.jpg",
+      "sha": "4abceada14ecb42cdd0bdf14998e649c8f738a28",
+      "bytes": 62353
+    },
+    {
+      "path": "reports/commodity-economy/frames/S41a.jpg",
+      "sha": "1f528a889898957a4f193aa05a0b1085f6317db2",
+      "bytes": 88539
+    },
+    {
+      "path": "reports/commodity-economy/frames/S116a.jpg",
+      "sha": "50adbb38014484aa80b1215bfa6574e48c9667f7",
+      "bytes": 46796
+    },
+    {
+      "path": "reports/commodity-economy/frames/S16a.jpg",
+      "sha": "d73d98b3e0354f585649c9246c3957026f8cbb97",
+      "bytes": 56689
+    },
+    {
+      "path": "reports/commodity-economy/frames/S61a.jpg",
+      "sha": "e625d368925b444f0501192d9adb49a101961f4b",
+      "bytes": 64598
+    },
+    {
+      "path": "reports/commodity-economy/frames/S82b.jpg",
+      "sha": "2336745c8f2958549737e247a9824bc313634619",
+      "bytes": 44783
+    },
+    {
+      "path": "reports/commodity-economy/frames/S36a.jpg",
+      "sha": "3d332ad2b0b4b34dd1cf61e1fb86bce49081ca72",
+      "bytes": 65244
+    },
+    {
+      "path": "reports/commodity-economy/frames/S20a.jpg",
+      "sha": "5b0ec101b04ab4282142738ffe1c6702f0689b1d",
+      "bytes": 86538
+    },
+    {
+      "path": "reports/commodity-economy/frames/S120a.jpg",
+      "sha": "e0be4a3ea975df6382fc0d894a602adaff7029d5",
+      "bytes": 64021
+    },
+    {
+      "path": "reports/commodity-economy/frames/S77a.jpg",
+      "sha": "73961ae62bfe16cba7803ae2147c1adc78f824c0",
+      "bytes": 62750
+    },
+    {
+      "path": "reports/commodity-economy/frames/S98a.jpg",
+      "sha": "daf198ad37f27de1c3c85dbd42feaad2e56494eb",
+      "bytes": 84140
+    },
+    {
+      "path": "reports/commodity-economy/frames/S94b.jpg",
+      "sha": "394b21105031031ad3153b2db78931a0f209ce9d",
+      "bytes": 70814
+    },
+    {
+      "path": "reports/commodity-economy/frames/S100b.jpg",
+      "sha": "8237f27880356c24fbd719cc44c68366afca43db",
+      "bytes": 69554
+    },
+    {
+      "path": "reports/commodity-economy/frames/S57b.jpg",
+      "sha": "1ae1e0c894dbaacb3b0d3bfdd7fbdfc025596bbf",
+      "bytes": 62571
+    },
+    {
+      "path": "reports/commodity-economy/frames/S41b.jpg",
+      "sha": "745ce70e13f4de65e6a7179e02ef1004cd4d6c51",
+      "bytes": 86558
+    },
+    {
+      "path": "reports/commodity-economy/frames/S116b.jpg",
+      "sha": "245a9270033632b09b65baa5557d905c409f7acd",
+      "bytes": 47704
+    },
+    {
+      "path": "reports/commodity-economy/frames/S16b.jpg",
+      "sha": "a6f8f8d49507fae064f86707e91b2cedca33d4fe",
+      "bytes": 61038
+    },
+    {
+      "path": "reports/commodity-economy/frames/S11a.jpg",
+      "sha": "6de87084f4f4d8c78ad36dc948348fecafc21634",
+      "bytes": 71941
+    },
+    {
+      "path": "reports/commodity-economy/frames/S111a.jpg",
+      "sha": "ead884b653d6c73c80738271f59bdc5c345a3a8e",
+      "bytes": 49899
+    },
+    {
+      "path": "reports/commodity-economy/frames/S46a.jpg",
+      "sha": "88f0d2d1d97f6345e4e621a84821ccd40791b0f4",
+      "bytes": 84038
+    },
+    {
+      "path": "reports/commodity-economy/frames/S50a.jpg",
+      "sha": "75f208208c5eca18796dfafafef4e57781af042c",
+      "bytes": 59858
+    },
+    {
+      "path": "reports/commodity-economy/frames/S07a.jpg",
+      "sha": "d41f26748c923fe9e4e99ae8cd17fda55b4d6126",
+      "bytes": 54370
+    },
+    {
+      "path": "reports/commodity-economy/frames/S107a.jpg",
+      "sha": "f2b0cf55120758e88c40a61f74bcfca7427bb2dd",
+      "bytes": 51209
+    },
+    {
+      "path": "reports/commodity-economy/frames/S93a.jpg",
+      "sha": "e6c110e3c20684799fbcf01183fdd38d1a4ea073",
+      "bytes": 87158
+    },
+    {
+      "path": "reports/commodity-economy/frames/S70b.jpg",
+      "sha": "f32f65e880ad7a4cb08f709a5e4b85cbd9343204",
+      "bytes": 49310
+    },
+    {
+      "path": "reports/commodity-economy/frames/S27b.jpg",
+      "sha": "c9674875f09f58159494cde55d5184dce84f746c",
+      "bytes": 80726
+    },
+    {
+      "path": "reports/commodity-economy/frames/S31b.jpg",
+      "sha": "f433a96575f0ddf9d0faf3b67bfe19347050c279",
+      "bytes": 54617
+    },
+    {
+      "path": "reports/commodity-economy/frames/S85a.jpg",
+      "sha": "4ca59e21e3e1275ed35291f7ae7faded83df8a9f",
+      "bytes": 86671
+    },
+    {
+      "path": "reports/commodity-economy/frames/S66b.jpg",
+      "sha": "8ed3c73d9e833cf0c9f6edc6786e4be2994bb8c7",
+      "bytes": 69466
+    },
+    {
+      "path": "reports/commodity-economy/frames/S89b.jpg",
+      "sha": "f46f04709107e8fc296124936f3db7b9cd8c0614",
+      "bytes": 57991
+    },
+    {
+      "path": "reports/commodity-economy/frames/S11b.jpg",
+      "sha": "88ba43668a70475db2a1807c0362948a250032c2",
+      "bytes": 59875
+    },
+    {
+      "path": "reports/commodity-economy/frames/S111b.jpg",
+      "sha": "1c2b172d2e86fe3ab91d15ef891977825c5d5975",
+      "bytes": 45362
+    },
+    {
+      "path": "reports/commodity-economy/frames/S46b.jpg",
+      "sha": "5e2519413952016881fab857c317e4a7997bfaf8",
+      "bytes": 83628
+    },
+    {
+      "path": "reports/commodity-economy/frames/S50b.jpg",
+      "sha": "c81f20446bbe96c5c67bcf4e0e6936939ecd7aa9",
+      "bytes": 59646
+    },
+    {
+      "path": "reports/commodity-economy/frames/S07b.jpg",
+      "sha": "bc5221aa69257c6198ec4b2bb6d6425c942f8110",
+      "bytes": 61284
+    },
+    {
+      "path": "reports/commodity-economy/frames/S107b.jpg",
+      "sha": "3b9c547ae57b82ef1d83fdf9832fe68b0f8201e2",
+      "bytes": 48979
+    },
+    {
+      "path": "reports/commodity-economy/frames/S93b.jpg",
+      "sha": "8cd63941a94c9da0b33f51a9262c2db79f9c62f5",
+      "bytes": 96665
+    },
+    {
+      "path": "reports/commodity-economy/frames/S70a.jpg",
+      "sha": "42b47529de43784e7fbb82e1edf4c75efd1739f2",
+      "bytes": 49028
+    },
+    {
+      "path": "reports/commodity-economy/frames/S27a.jpg",
+      "sha": "74c180782b6c5f5aff7b4017cfe1ebb514993efd",
+      "bytes": 79234
+    },
+    {
+      "path": "reports/commodity-economy/frames/S31a.jpg",
+      "sha": "3ea5adc97040278f6d6ebfe3f92c64122fb123e9",
+      "bytes": 48107
+    },
+    {
+      "path": "reports/commodity-economy/frames/S85b.jpg",
+      "sha": "9b944ec74325ee7b7eaf1f4b0aabe6608b8d1415",
+      "bytes": 97193
+    },
+    {
+      "path": "reports/commodity-economy/frames/S66a.jpg",
+      "sha": "5d6a59d26677b66c6c3b3dbb834459e8131ac25e",
+      "bytes": 70896
+    },
+    {
+      "path": "reports/commodity-economy/frames/S89a.jpg",
+      "sha": "28560b6b22e60cc24a908ac965e27e3c3ce96aec",
+      "bytes": 49971
+    },
+    {
+      "path": "reports/commodity-economy/frames/S67a.jpg",
+      "sha": "5674350ac49475e700492ccea36d8aab7af64b84",
+      "bytes": 45255
+    },
+    {
+      "path": "reports/commodity-economy/frames/S88a.jpg",
+      "sha": "3bd5d9256da81bbc0ec646859871aaa667b241b2",
+      "bytes": 47777
+    },
+    {
+      "path": "reports/commodity-economy/frames/S84b.jpg",
+      "sha": "9604c6cdb2ae8d49a7f721805f082011b1ec0f08",
+      "bytes": 66752
+    },
+    {
+      "path": "reports/commodity-economy/frames/S30a.jpg",
+      "sha": "49d2405402f945b241f2ebe9f16700937220ea92",
+      "bytes": 93203
+    },
+    {
+      "path": "reports/commodity-economy/frames/S26a.jpg",
+      "sha": "c8d0ad891dc3fbba03f3f0ab31235fde75365c8b",
+      "bytes": 93369
+    },
+    {
+      "path": "reports/commodity-economy/frames/S71a.jpg",
+      "sha": "efae5b4953fa6cb849fc33ac0e65e68901631d8d",
+      "bytes": 61941
+    },
+    {
+      "path": "reports/commodity-economy/frames/S92b.jpg",
+      "sha": "78f076fe45c636ee4ee6d8ddc6273f58b5a4dfda",
+      "bytes": 65092
+    },
+    {
+      "path": "reports/commodity-economy/frames/S106b.jpg",
+      "sha": "a5f46b3d40c65724312b5320a7cb14f7c012c55b",
+      "bytes": 37748
+    },
+    {
+      "path": "reports/commodity-economy/frames/S06b.jpg",
+      "sha": "5547c7cfa8f273a95a42f6abeef48911fa6b5b94",
+      "bytes": 36040
+    },
+    {
+      "path": "reports/commodity-economy/frames/S51b.jpg",
+      "sha": "40a5973743cb7d62ec5fe725ca71e5187b9ff83c",
+      "bytes": 94754
+    },
+    {
+      "path": "reports/commodity-economy/frames/S47b.jpg",
+      "sha": "155448ba64e91cdde58f70d77d1c1b974cdcd53d",
+      "bytes": 39185
+    },
+    {
+      "path": "reports/commodity-economy/frames/S110b.jpg",
+      "sha": "c1be970c3f5baccdda13931130edb3c2529231a1",
+      "bytes": 83168
+    },
+    {
+      "path": "reports/commodity-economy/frames/S10b.jpg",
+      "sha": "f25ce906ca483e564f190e949b6a5e6aad3654ed",
+      "bytes": 72151
+    },
+    {
+      "path": "reports/commodity-economy/frames/S67b.jpg",
+      "sha": "b8d8f3855990cba9553546f09d38a7587457dc35",
+      "bytes": 45952
+    },
+    {
+      "path": "reports/commodity-economy/frames/S88b.jpg",
+      "sha": "b182dc607e0dd3c333d12f1277e7aee79c80820a",
+      "bytes": 55570
+    },
+    {
+      "path": "reports/commodity-economy/frames/S84a.jpg",
+      "sha": "0ed4618faab25cf17e30e88f1918bc52395e8c37",
+      "bytes": 61850
+    },
+    {
+      "path": "reports/commodity-economy/frames/S30b.jpg",
+      "sha": "171ab6d812845de51f4556eb2b65f9b9c9a910ed",
+      "bytes": 93047
+    },
+    {
+      "path": "reports/commodity-economy/frames/S26b.jpg",
+      "sha": "35abda1f38838743f6be746a9c97164803377c5f",
+      "bytes": 96613
+    },
+    {
+      "path": "reports/commodity-economy/frames/S71b.jpg",
+      "sha": "38f72a93414bc68b14a4a3780fc1875b2cd310f7",
+      "bytes": 62304
+    },
+    {
+      "path": "reports/commodity-economy/frames/S92a.jpg",
+      "sha": "5f2407b9fa814714f52ab2ecb60563292583c6b0",
+      "bytes": 63938
+    },
+    {
+      "path": "reports/commodity-economy/frames/S106a.jpg",
+      "sha": "fce3779b8f6489d6791431ed3fef7bdfb1a91ea8",
+      "bytes": 56847
+    },
+    {
+      "path": "reports/commodity-economy/frames/S06a.jpg",
+      "sha": "d928df2f0f2a0075728e6e2959a1ef85ba3cf1a6",
+      "bytes": 40900
+    },
+    {
+      "path": "reports/commodity-economy/frames/S51a.jpg",
+      "sha": "90b2a3429f80dd2b3c3653e526ac847e93c412e7",
+      "bytes": 92401
+    },
+    {
+      "path": "reports/commodity-economy/frames/S47a.jpg",
+      "sha": "c5f8a132fd0b74d21ba248cdab02e94421925acd",
+      "bytes": 39325
+    },
+    {
+      "path": "reports/commodity-economy/frames/S110a.jpg",
+      "sha": "b0e6c437dd5a6afcf4d335db473343c4d2057a81",
+      "bytes": 73412
+    },
+    {
+      "path": "reports/commodity-economy/frames/S10a.jpg",
+      "sha": "eeec53d191f7f69135eeda03005a68dfaaab3ee0",
+      "bytes": 51453
+    },
+    {
+      "path": "reports/commodity-economy/portraits/M.jpg",
+      "sha": "58cf77019ffdc67d090790e472921e9de19884d3",
+      "bytes": 56348
+    },
+    {
+      "path": "reports/commodity-economy/portraits/L.jpg",
+      "sha": "cbc69d0853251a06704f9c61b775ccff2242adeb",
+      "bytes": 58869
+    },
+    {
+      "path": "reports/commodity-economy/portraits/X.jpg",
+      "sha": "2eef41d9a00ada5711f7fa693f1e512d56a7b79b",
+      "bytes": 30099
+    },
+    {
+      "path": "reports/commodity-economy/portraits/D.jpg",
+      "sha": "684f16230354dfdfc1d05fc80e64ce727034bf3b",
+      "bytes": 74359
+    },
+    {
+      "path": "reports/commodity-economy/portraits/P.jpg",
+      "sha": "57b8f7662a1491d6fb7af01d48bae6d86075cf4f",
+      "bytes": 41225
+    }
+  ],
+  "parts": [
+    {
+      "name": "packet-000.part",
+      "bytes": 524288,
+      "sha256": "135139caa3e98455bff4c911379f1429f1c724fdc7f595b9a843d5d68fcb0190"
+    },
+    {
+      "name": "packet-001.part",
+      "bytes": 524288,
+      "sha256": "a360c10572e71f9293dd3a33efe1866d257f903f6c916964a0c09e33e27ec0d6"
+    },
+    {
+      "name": "large-002.part",
+      "bytes": 4194304,
+      "sha256": "e04517916dc44fdeb27da35d97a83bfde0b8e18e673cdffe1a8f3b94abf2e406"
+    },
+    {
+      "name": "large-003.part",
+      "bytes": 4194304,
+      "sha256": "d0756ad379702efc4815a18baab9eae1d1c48a112213b60ba791374a3a024060"
+    },
+    {
+      "name": "large-004.part",
+      "bytes": 4194304,
+      "sha256": "aa1689a10129c8cdf7924d93327dc8bedb9ea50252e95c429db708640bb8f4e6"
+    },
+    {
+      "name": "large-005.part",
+      "bytes": 4194304,
+      "sha256": "24bc18de1adf53074b20814ac04d1980591385143b9f829612cff36747f47745"
+    },
+    {
+      "name": "large-006.part",
+      "bytes": 4194304,
+      "sha256": "8f2513fd92d3b9c571debe18d3b79258ad13974d51aedc1b7ff0d2ba507dd824"
+    },
+    {
+      "name": "large-007.part",
+      "bytes": 4194304,
+      "sha256": "2bbf6e5cfd1eb0ee41d820ce858fea76c10a8ccdfa95ae445594a74def7fe426"
+    },
+    {
+      "name": "large-008.part",
+      "bytes": 4194304,
+      "sha256": "c00903190c4c0419fef9aeb309200647316c5f4ae7c1331bb59411707e320f67"
+    },
+    {
+      "name": "large-009.part",
+      "bytes": 4194304,
+      "sha256": "798571d0d7cfefcee7d4df1212908577127a73ee17ea7b9ab4f1c4b648536347"
+    },
+    {
+      "name": "large-010.part",
+      "bytes": 4194304,
+      "sha256": "86fef78f00f31733b2a5ef01d6a312b8bce4afc237306f5ee0a50b08e383b73c"
+    },
+    {
+      "name": "large-011.part",
+      "bytes": 4194304,
+      "sha256": "a842d10571209c78bfcdc27ef7ac4b3eb6bf2fa2416d0ed03608fb056cbef325"
+    },
+    {
+      "name": "large-012.part",
+      "bytes": 4194304,
+      "sha256": "b9d41665c5a0a053bc8e54e1d71d3551baac914915d863e3b2fb63cfd1289b27"
+    },
+    {
+      "name": "large-013.part",
+      "bytes": 289390,
+      "sha256": "2301e2a2a99ff63e2ae767da0dee80316703d0a193509d0e50338b2a1a940e55"
+    }
+  ]
+}

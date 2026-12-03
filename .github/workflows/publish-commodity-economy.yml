@@ -1,0 +1,88 @@
+name: Verify commodity economy film import
+on:
+  push:
+    branches: [codex/commodity-economy-publication]
+    paths: ['.publication/commodity-economy/**', '.github/workflows/publish-commodity-economy.yml']
+permissions:
+  contents: write
+concurrency:
+  group: commodity-economy-publication
+  cancel-in-progress: true
+jobs:
+  verify:
+    if: startsWith(github.event.head_commit.message, 'Stage commodity economy film import')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Restore scoped files in an isolated checkout
+        run: |
+          git worktree add --detach /tmp/commodity-economy-check 183822213a7c70be4b91266722552de536bc3af8
+          python3 - <<'PYCODE'
+          import json,hashlib,tarfile,io
+          from pathlib import Path
+          p=Path('.publication/commodity-economy');m=json.load(open(p/'manifest.json'))
+          assert m['baseCommit']=='183822213a7c70be4b91266722552de536bc3af8'
+          assert m['sha256']=='89c0a824eaa659679bfcd6939d422c92c4c7679c6a167b126015074271dd0c53'
+          assert m['bytes']==47475310 and len(m['files'])==347
+          blocks=[]
+          for part in m['parts']:
+              b=(p/part['name']).read_bytes();assert len(b)==part['bytes'];assert hashlib.sha256(b).hexdigest()==part['sha256'];blocks.append(b)
+          b=b''.join(blocks);assert len(b)==m['bytes'];assert hashlib.sha256(b).hexdigest()==m['sha256']
+          names=[f['path'] for f in m['files']];assert len(set(names))==len(names)
+          assert all(not n.startswith('/') and '..' not in Path(n).parts and not n.endswith(('source-original.mp4','preview-h264.mp4')) and not n.startswith('.github/workflows/') for n in names)
+          with tarfile.open(fileobj=io.BytesIO(b),mode='r:gz') as tar:
+              assert sorted(tar.getnames())==sorted(names);assert all(x.isfile() for x in tar.getmembers());tar.extractall('/tmp/commodity-economy-check',filter='data')
+          for f in m['files']:
+              data=(Path('/tmp/commodity-economy-check')/f['path']).read_bytes();assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==f['sha'],f['path']
+          Path('/tmp/commodity-economy-paths.json').write_text(json.dumps(names))
+          PYCODE
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check catalogs, retrieval and source mapping
+        working-directory: /tmp/commodity-economy-check
+        run: |
+          node --test tests/*.test.mjs
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node .github/scripts/check_dimension_summary.mjs
+      - name: Install browser test dependencies
+        working-directory: /tmp/commodity-economy-check
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+      - name: Check playback, copying and navigation
+        working-directory: /tmp/commodity-economy-check
+        run: |
+          node .github/scripts/check_commodity_economy.cjs
+          node .github/scripts/check_categories.cjs
+      - name: Prepare checked source commit
+        working-directory: /tmp/commodity-economy-check
+        run: |
+          python3 - <<'PYCODE'
+          import json,subprocess
+          from pathlib import Path
+          qa=json.load(open('/tmp/commodity-economy-browser.json'));assert qa['status']=='passed'
+          Path('reports/commodity-economy/frontend-qa.json').write_text(json.dumps(qa,ensure_ascii=False,indent=2)+'\n')
+          names=json.load(open('/tmp/commodity-economy-paths.json'))+['reports/commodity-economy/frontend-qa.json']
+          subprocess.run(['git','add','--',*names],check=True)
+          assert set(subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines())==set(names)
+          PYCODE
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Add commodity economy film, B-roll packaging and rhythm references'
+          git push origin HEAD:refs/heads/codex/commodity-economy-ready
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: commodity-economy-browser-check
+          path: |
+            /tmp/commodity-economy-browser.json
+            /tmp/commodity-economy-report.png
+            /tmp/commodity-economy-search.png
+            /tmp/commodity-economy-mobile.png
+          if-no-files-found: ignore
