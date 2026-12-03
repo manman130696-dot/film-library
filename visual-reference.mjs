@@ -8,6 +8,7 @@ export const VISUAL_DIMENSIONS = [
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const statusLabels = {
   archived_frames: '归档原帧核对', sequence_and_record: '连续采样与既有分析',
+  source_frames_reviewed: '原帧已核对', sequence_reviewed: '连续采样已核对',
   interpretation: '审美归纳', not_applicable: '不适用', pending: '待核对'
 };
 

@@ -148,7 +148,7 @@ a.nav-button{text-decoration:none}.sidebar{overflow-y:auto}.resource-label{margi
     state.append(document.createElement('br'), retry, archive);
     return;
   }
-  const { annotationSearchText, renderVisualAnnotations, VISUAL_DIMENSIONS } = await import('./visual-reference.mjs');
+  const { annotationSearchText, renderVisualAnnotations, VISUAL_DIMENSIONS } = await import('./visual-reference.mjs?v=20261203-review-status');
   const data = window.FILM_LIBRARY;
   const videos = data.videos;
   const byId = Object.fromEntries(videos.map(v => [v.id,v]));
