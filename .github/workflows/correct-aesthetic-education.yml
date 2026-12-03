@@ -1,0 +1,57 @@
+name: Correct aesthetic education review metadata
+on:
+  push:
+    branches: [codex/aesthetic-education-final-check]
+permissions:
+  contents: write
+jobs:
+  correct:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 98fc2ca93f7c262950af38de64bfcd68ece0217d
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Correct source descriptions within the approved film
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          pairs=[
+            ('13.6秒只见人物，14.4秒资料已围住，15.2秒人物重新单独出现；入退速度曲线未实测。','13.4秒只见人物，13.6秒文献开始入场，14.4秒资料已围住，15.2秒人物重新单独出现；入退速度曲线未实测。'),
+            ('，画面有“大哥别比”',''),
+            ('11处重点另提取并查看0.2秒序列，共686张。','11处重点另提取0.2秒序列，共686张，已抽查重点动作状态。')
+          ]
+          counts=[0,0,0]
+          targets=[Path('entries/aesthetic-education.json'),Path('references/aesthetic-education-groups.json')]+list(Path('reports/aesthetic-education').rglob('*'))
+          changed=[]
+          for p in targets:
+            if not p.is_file() or p.suffix not in ['.json','.html','.md','.tsv']: continue
+            original=p.read_text();s=original
+            for i,(a,b) in enumerate(pairs):
+              counts[i]+=s.count(a);s=s.replace(a,b)
+            if s!=original:p.write_text(s);changed.append(str(p))
+          assert all(counts),counts
+          print(dict(counts=counts,changed=changed))
+          PY
+      - name: Rebuild and verify all generated references
+        run: |
+          node scripts/build-dimension-summary.mjs
+          node scripts/build-reference-search.mjs
+          node scripts/build-reading-index.mjs
+          node --test tests/*.test.mjs
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node scripts/build-reading-index.mjs --check
+          node .github/scripts/check_dimension_summary.mjs
+          git diff --check
+      - name: Create reviewed correction commit
+        run: |
+          git config user.name 'film-library automation'
+          git config user.email 'actions@users.noreply.github.com'
+          git checkout -b codex/aesthetic-education-corrected
+          git add entries/aesthetic-education.json references/aesthetic-education-groups.json reports/aesthetic-education dimensions-data.js reference-search-data.js read
+          git commit -m "Clarify sampled review scope and correct two source-frame descriptions"
+          git push origin HEAD:refs/heads/codex/aesthetic-education-corrected
