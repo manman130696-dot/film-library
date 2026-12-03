@@ -1,0 +1,89 @@
+name: Verify aesthetic education film import
+on:
+  push:
+    branches: [codex/aesthetic-education-publication]
+    paths: ['.publication/aesthetic-education/**', '.github/workflows/publish-aesthetic-education.yml']
+permissions:
+  contents: write
+concurrency:
+  group: aesthetic-education-publication
+  cancel-in-progress: true
+jobs:
+  verify:
+    if: startsWith(github.event.head_commit.message, 'Stage aesthetic education film import')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Restore verified files in an isolated checkout
+        run: |
+          git worktree add --detach /tmp/aesthetic-education-check cd31f92d57c9919f72d9b99ec9a5f7fcb646f7de
+          python3 - <<'PYCODE'
+          import json,hashlib,tarfile,io
+          from pathlib import Path
+          p=Path('.publication/aesthetic-education');m=json.load(open(p/'manifest.json'))
+          assert m['baseCommit']=='cd31f92d57c9919f72d9b99ec9a5f7fcb646f7de'
+          assert m['sha256']=='1520076dc4fd7bd224e123c4a48c47c97a54fce2724148674f17ecd1fb2b017f'
+          assert m['bytes']==61912412 and len(m['files'])==597
+          parts=[]
+          for part in m['parts']:
+              b=(p/part['name']).read_bytes();assert len(b)==part['bytes'];assert hashlib.sha256(b).hexdigest()==part['sha256'];parts.append(b)
+          b=b''.join(parts);assert len(b)==m['bytes'];assert hashlib.sha256(b).hexdigest()==m['sha256']
+          names=[f['path'] for f in m['files']];assert len(set(names))==len(names)
+          assert all(not n.startswith('/') and '..' not in Path(n).parts and not n.endswith(('source-original.mp4','preview-h264.mp4')) and not n.startswith('.github/workflows/') for n in names)
+          with tarfile.open(fileobj=io.BytesIO(b),mode='r:gz') as tar:
+              assert sorted(tar.getnames())==sorted(names);assert all(x.isfile() for x in tar.getmembers());tar.extractall('/tmp/aesthetic-education-check',filter='data')
+          for f in m['files']:
+              data=(Path('/tmp/aesthetic-education-check')/f['path']).read_bytes();assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==f['sha'],f['path']
+          Path('/tmp/aesthetic-education-paths.json').write_text(json.dumps(names))
+          PYCODE
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check catalogs, source time mapping and retrieval
+        working-directory: /tmp/aesthetic-education-check
+        run: |
+          node --test tests/*.test.mjs
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node .github/scripts/check_dimension_summary.mjs
+      - name: Install browser test dependencies
+        working-directory: /tmp/aesthetic-education-check
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+      - name: Check playback, copying and navigation
+        working-directory: /tmp/aesthetic-education-check
+        run: |
+          node .github/scripts/check_aesthetic_education.cjs
+          node .github/scripts/check_categories.cjs
+          node .github/scripts/check_dimensions.cjs
+      - name: Prepare checked source commit
+        working-directory: /tmp/aesthetic-education-check
+        run: |
+          python3 - <<'PYCODE'
+          import json,subprocess
+          from pathlib import Path
+          qa=json.load(open('/tmp/aesthetic-education-browser.json'));assert qa['status']=='passed'
+          Path('reports/aesthetic-education/frontend-qa.json').write_text(json.dumps(qa,ensure_ascii=False,indent=2)+'\n')
+          names=json.load(open('/tmp/aesthetic-education-paths.json'))
+          subprocess.run(['git','add','--',*names],check=True)
+          assert set(subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines())==set(names)
+          PYCODE
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Add aesthetic education film, 25 motion references and complete preview'
+          git push origin HEAD:refs/heads/codex/aesthetic-education-ready
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aesthetic-education-browser-check
+          path: |
+            /tmp/aesthetic-education-browser.json
+            /tmp/aesthetic-education-report.png
+            /tmp/aesthetic-education-search.png
+            /tmp/aesthetic-education-mobile.png
+          if-no-files-found: ignore
