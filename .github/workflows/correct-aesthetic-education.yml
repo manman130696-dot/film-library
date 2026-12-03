@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: 98fc2ca93f7c262950af38de64bfcd68ece0217d
-          fetch-depth: 0
+          fetch-depth: 1
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -38,9 +38,9 @@ jobs:
           PY
       - name: Rebuild and verify all generated references
         run: |
+          node scripts/build-reading-index.mjs
           node scripts/build-dimension-summary.mjs
           node scripts/build-reference-search.mjs
-          node scripts/build-reading-index.mjs
           node --test tests/*.test.mjs
           node scripts/build-dimension-summary.mjs --check
           node scripts/build-reference-search.mjs --check
