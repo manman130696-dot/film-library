@@ -3032,5 +3032,82 @@
       "sha256": "399ca6ef7587b904de5e6ebf63ae18928227782e28cd2e1fcf1004523f3f44e8"
     }
   ],
-  "authorization": "用户要求分析本片动效B镜并上传现有公开片库；只上传完整同轴轻量预览、截图、分析及提示词，高清原片保留本地。"
+  "authorization": "用户要求分析本片动效B镜并上传现有公开片库；只上传完整同轴轻量预览、截图、分析及提示词，高清原片保留本地。",
+  "amendment": {
+    "name": "amendment.tar.gz",
+    "bytes": 993017,
+    "sha256": "8601bde466c077d245f4cf0a59a6e2c81ac7652f0348306dca5d4d0c6aedba85",
+    "files": [
+      {
+        "path": ".github/scripts/check_aesthetic_education.cjs",
+        "sha": "5f7ee9b55dc370f815d9282ea62940a4f11e11a8",
+        "bytes": 5051
+      },
+      {
+        "path": "dimensions-data.js",
+        "sha": "998fade0de427e64e3a87872c048afe23d4d234b",
+        "bytes": 1414944
+      },
+      {
+        "path": "entries/aesthetic-education.json",
+        "sha": "35fb1cec625f6b4b5936ceff231577eeb524d908",
+        "bytes": 1442346
+      },
+      {
+        "path": "read/films/aesthetic-education.html",
+        "sha": "6c4223a5ce8d298a30f84363013c428411852678",
+        "bytes": 162028
+      },
+      {
+        "path": "read/films/aesthetic-education.json",
+        "sha": "6f116c1e3c1027d29d4740dde383a6a47aa471e9",
+        "bytes": 188286
+      },
+      {
+        "path": "read/index.json",
+        "sha": "62611ca0493729f497000438f9c7db66186eb4a4",
+        "bytes": 247557
+      },
+      {
+        "path": "read/reference-index.json",
+        "sha": "efdf7e04bd8b6e539e9613555239d62e6fdea469",
+        "bytes": 161288
+      },
+      {
+        "path": "read/references.json",
+        "sha": "562621ed9b72ab84d80d8c62e856ccb5f6df83c5",
+        "bytes": 975217
+      },
+      {
+        "path": "reference-search-data.js",
+        "sha": "dc91fb8b9f3151075cb28bee0a9ce99f627b46b1",
+        "bytes": 817782
+      },
+      {
+        "path": "references/aesthetic-education-groups.json",
+        "sha": "9b21afc208d1ddd19b67e2c88d7fc3713e93d5c2",
+        "bytes": 49324
+      },
+      {
+        "path": "reports/aesthetic-education/shots-report.html",
+        "sha": "93f527c79e8c6895f6fe82892cc31ee9686c27fe",
+        "bytes": 1467540
+      },
+      {
+        "path": "reports/aesthetic-education/shots.json",
+        "sha": "4ef4a109065eb08478f4940e3606abe577355fa6",
+        "bytes": 1075900
+      },
+      {
+        "path": "reports/aesthetic-education/shots.md",
+        "sha": "46eae83a32e109d759e6908c5317b0585f2cc936",
+        "bytes": 430839
+      },
+      {
+        "path": "reports/aesthetic-education/visual-reference-cases.json",
+        "sha": "8d0134c33f2091257cc82898f6350e9dbdd027bb",
+        "bytes": 158581
+      }
+    ]
+  }
 }

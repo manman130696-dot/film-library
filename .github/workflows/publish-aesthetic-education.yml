@@ -37,6 +37,13 @@ jobs:
               assert sorted(tar.getnames())==sorted(names);assert all(x.isfile() for x in tar.getmembers());tar.extractall('/tmp/aesthetic-education-check',filter='data')
           for f in m['files']:
               data=(Path('/tmp/aesthetic-education-check')/f['path']).read_bytes();assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==f['sha'],f['path']
+          amend=m['amendment'];ab=(p/amend['name']).read_bytes()
+          assert len(ab)==amend['bytes'] and hashlib.sha256(ab).hexdigest()==amend['sha256']
+          anames=[f['path'] for f in amend['files']];assert set(anames)<=set(names)
+          with tarfile.open(fileobj=io.BytesIO(ab),mode='r:gz') as tar:
+              assert sorted(tar.getnames())==sorted(anames);assert all(x.isfile() for x in tar.getmembers());tar.extractall('/tmp/aesthetic-education-check',filter='data')
+          for f in amend['files']:
+              data=(Path('/tmp/aesthetic-education-check')/f['path']).read_bytes();assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==f['sha'],f['path']
           Path('/tmp/aesthetic-education-paths.json').write_text(json.dumps(names))
           PYCODE
       - uses: actions/setup-node@v4
