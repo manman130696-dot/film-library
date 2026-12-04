@@ -1,0 +1,26 @@
+{
+  "status": "not_completed",
+  "playback": "not_verified",
+  "soundListening": "not_performed",
+  "reason": "本地HTTP服务bind被拒绝，浏览器不支持file协议。没有尝试规避限制。",
+  "checks": {
+    "seek": "not_tested",
+    "copy": "not_tested",
+    "filters": "not_tested",
+    "fullPlayback": "not_tested",
+    "desktop": "not_tested",
+    "narrowViewport": "not_tested"
+  },
+  "completed": [
+    "真实原帧查看",
+    "结构化数据构建",
+    "静态资源路径检查（另见validation）"
+  ],
+  "mechanicalValidation": {
+    "ok": true,
+    "errors": [],
+    "warningCount": 11,
+    "warningReview": "差分提示对应实拍遮挡、分格素材与图层更换、图形缩放；不能据差分数值认定摄影机移动。机位无法确认时以cameraRead限制为准。"
+  },
+  "publication": "本条正在按用户要求加入既有公开片库；源片视觉研究状态保持。"
+}

@@ -86,3 +86,10 @@ GPT 先读轻量的 `read/reference-index.json` 定位候选，再读条目指�
 配色与创意B镜参考：310.12秒完整轻量预览、101个镜头段、14组案例、3组配色与8份提示词。普通叙述不生成提示词，声音听辨待补。
 
 [作品与案例](https://manman130696-dot.github.io/film-library/index.html?video=her-story)
+
+## 商务精英必备：与 Songmont 同作者参考
+
+91.92秒轻量预览、10组动态包装案例、4组配色和13份提示词。用户确认两片同一作者、同组参考，重点喜欢动态包装与配色。原帧与重点连续采样已核对，实时审看与声音听辨待补；不上传本机原片。
+
+- [片库作品](https://manman130696-dot.github.io/film-library/index.html?video=business-packaging)
+- [同作者图文研究](reports/business-packaging/business-songmont-research.html)

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "7225c6977e5e3162400acd7bf0f33b0823dd3c63a57f32baf4eb9ca8b2fbd0a0",
+  "source_digest": "6bce9e95cc987bc6bf4aaf3d3358cf533071daa3feccbf3a78a7bca4e1602ab7",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 323,
+  "entry_count": 337,
   "entries": [
     {
       "id": "travel-card",
@@ -1317,6 +1317,1086 @@
         "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
         "start": 250,
         "end": 256.16,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp01",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp01",
+      "title": "人物、标签与问号逐层建立问题",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:00.000–00:05.760",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 0,
+        "end": 5.76
+      },
+      "purpose_ids": [
+        "reveal",
+        "compare"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合“现象是什么、另一个对象是谁”的概念引入 B 镜。不要只复制问号与黑色人形而丢掉比较逻辑。"
+      },
+      "observation": "0.12–0.36秒彩色人物由下方进入；1.44秒起一列棕字出现，约2.04秒第二列补入；约2.88–3.12秒黑色人形由下方进入，3.36秒胸前“中国”已显出，4.08秒 Old Money 到位；白闪后大问号接管视觉重心。",
+      "understanding": "先给参照对象，再给未知对象和问题，观众能逐层建立比较关系；人物与棕字共同占据版面。",
+      "scene": "适合“现象是什么、另一个对象是谁”的概念引入 B 镜。不要只复制问号与黑色人形而丢掉比较逻辑。",
+      "fun": "设计归纳：人物、标签与问号逐层建立问题通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：人物、标签与问号逐层建立问题",
+        "配色": "奶油底与棕色字建立同色关系；黑色人形与白色标签提供反差。",
+        "构图与空间": "0.12–0.36秒彩色人物由下方进入；1.44秒起一列棕字出现，约2.04秒第二列补入；约2.88–3.12秒黑色人形由下方进入，3.36秒胸前“中国”已显出，4.08秒 Old Money 到位；白闪后大问号接管视觉重心。",
+        "动效方式": "0.12–0.36秒彩色人物由下方进入；1.44秒起一列棕字出现，约2.04秒第二列补入；约2.88–3.12秒黑色人形由下方进入，3.36秒胸前“中国”已显出，4.08秒 Old Money 到位；白闪后大问号接管视觉重心。",
+        "运动节奏": "按可见元素先后建立和交接；0.12–0.36秒彩色人物由下方进入；1.44秒起一列棕字出现，约2.04秒第二列补入；约2.88–3.12秒黑色人形由下方进入，3.36秒胸前“中国”已显出，4.08秒 Old Money 到位；白闪后大问号接管视觉重心。",
+        "文字与图形设计": "粗体关键词与底部小字幕分层；具体字体名称、软件与插件未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "人物、标签与问号逐层建立问题｜视觉风格",
+        "人物、标签与问号逐层建立问题｜配色",
+        "人物、标签与问号逐层建立问题｜构图与空间",
+        "人物、标签与问号逐层建立问题｜动效方式",
+        "人物、标签与问号逐层建立问题｜运动节奏",
+        "人物、标签与问号逐层建立问题｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合“现象是什么、另一个对象是谁”的概念引入 B 镜。不要只复制问号与黑色人形而丢掉比较逻辑。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "人物抠像",
+        "关键词搭版",
+        "问题可视化"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP01-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 0,
+        "end": 5.76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp02",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp02",
+      "title": "粗白大字在实拍之间接力",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:21.320–00:23.840",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 21.32,
+        "end": 23.84
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合把一句旁白拆成两到四个关键词；每镜一个主词，避免所有词同时铺满。"
+      },
+      "observation": "21.32秒材质近景左侧是“舒适”；22.04秒逆光人物右上是“优雅”；22.84秒服装近景左上先有“松弛”，23.24秒附近右下再有“高级”。大字与底部小字幕各有层级。",
+      "understanding": "同一字形通过位置、排向变化适配不同取景；一个词对应一个可见材质或人物状态，让抽象形容有画面落点。",
+      "scene": "适合把一句旁白拆成两到四个关键词；每镜一个主词，避免所有词同时铺满。",
+      "fun": "设计归纳：粗白大字在实拍之间接力通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：粗白大字在实拍之间接力",
+        "配色": "实拍保留服装与环境色；白色标题或边框承担信息层级，黑底/暗边帮助分离。",
+        "构图与空间": "21.32秒材质近景左侧是“舒适”；22.04秒逆光人物右上是“优雅”；22.84秒服装近景左上先有“松弛”，23.24秒附近右下再有“高级”。大字与底部小字幕各有层级。",
+        "动效方式": "21.32秒材质近景左侧是“舒适”；22.04秒逆光人物右上是“优雅”；22.84秒服装近景左上先有“松弛”，23.24秒附近右下再有“高级”。大字与底部小字幕各有层级。",
+        "运动节奏": "按可见元素先后建立和交接；21.32秒材质近景左侧是“舒适”；22.04秒逆光人物右上是“优雅”；22.84秒服装近景左上先有“松弛”，23.24秒附近右下再有“高级”。大字与底部小字幕各有层级。",
+        "文字与图形设计": "粗体关键词与底部小字幕分层；具体字体名称、软件与插件未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "粗白大字在实拍之间接力｜视觉风格",
+        "粗白大字在实拍之间接力｜配色",
+        "粗白大字在实拍之间接力｜构图与空间",
+        "粗白大字在实拍之间接力｜动效方式",
+        "粗白大字在实拍之间接力｜运动节奏",
+        "粗白大字在实拍之间接力｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合把一句旁白拆成两到四个关键词；每镜一个主词，避免所有词同时铺满。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "花字",
+        "关键词",
+        "横竖排适配"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP02-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 21.32,
+        "end": 23.84,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp03",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp03",
+      "title": "三个人物搭版与蓝绿鹅黄配色",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:33.640–00:36.840",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 33.64,
+        "end": 36.84
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合穿搭、角色类型、产品使用人群的并置；人物关系是编辑并置，不要暗示原素材人物真实同场。"
+      },
+      "observation": "先出现浅底与近白“高尔夫”；33.96秒右侧深蓝人物进入，34.08秒中部鹅黄人物补入，34.20秒左侧绿衣人物已到位；约35.76秒出现墨绿 POLO，约36.24秒藏蓝竖排“马甲”清晰。",
+      "understanding": "版面先被人物搭起来，产品名称再利用人物间隙点题。标题颜色呼应衣服，额外的图形颜色很少，复杂画面因此统一。",
+      "scene": "适合穿搭、角色类型、产品使用人群的并置；人物关系是编辑并置，不要暗示原素材人物真实同场。",
+      "fun": "设计归纳：三个人物搭版与蓝绿鹅黄配色通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：三个人物搭版与蓝绿鹅黄配色",
+        "人物与物件造型": "真实人物抠像分层并置；这是编辑构图，不证明人物真实同场互动。",
+        "配色": "墨绿、藏蓝、鹅黄与奶白来自服装及环境；图文重复使用这些颜色。",
+        "构图与空间": "先出现浅底与近白“高尔夫”；33.96秒右侧深蓝人物进入，34.08秒中部鹅黄人物补入，34.20秒左侧绿衣人物已到位；约35.76秒出现墨绿 POLO，约36.24秒藏蓝竖排“马甲”清晰。",
+        "动效方式": "先出现浅底与近白“高尔夫”；33.96秒右侧深蓝人物进入，34.08秒中部鹅黄人物补入，34.20秒左侧绿衣人物已到位；约35.76秒出现墨绿 POLO，约36.24秒藏蓝竖排“马甲”清晰。",
+        "运动节奏": "按可见元素先后建立和交接；先出现浅底与近白“高尔夫”；33.96秒右侧深蓝人物进入，34.08秒中部鹅黄人物补入，34.20秒左侧绿衣人物已到位；约35.76秒出现墨绿 POLO，约36.24秒藏蓝竖排“马甲”清晰。",
+        "文字与图形设计": "粗体关键词与底部小字幕分层；具体字体名称、软件与插件未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "三个人物搭版与蓝绿鹅黄配色｜视觉风格",
+        "三个人物搭版与蓝绿鹅黄配色｜人物与物件造型",
+        "三个人物搭版与蓝绿鹅黄配色｜配色",
+        "三个人物搭版与蓝绿鹅黄配色｜构图与空间",
+        "三个人物搭版与蓝绿鹅黄配色｜动效方式",
+        "三个人物搭版与蓝绿鹅黄配色｜运动节奏",
+        "三个人物搭版与蓝绿鹅黄配色｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合穿搭、角色类型、产品使用人群的并置；人物关系是编辑并置，不要暗示原素材人物真实同场。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "编辑式拼贴",
+        "人物抠像",
+        "有限配色",
+        "关键词搭版"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP03-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 33.64,
+        "end": 36.84,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp04",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp04",
+      "title": "三联与六格：身体、细节、结果",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:45.280–00:48.200",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 45.28,
+        "end": 48.2
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合短促节奏 B 镜；解释一个动作时优先学上下信息分工，情绪强化时才用纯重复。"
+      },
+      "observation": "45.28秒整身动作重复三列；45.68秒转成上排人物、下排球杆与球的六格；46.68秒切到三列球近景，随后球离开、空球座留下；47.12秒换鹅黄上衣挥杆，47.76秒换袖部近景，竖格规则持续。",
+      "understanding": "整身说明动作，细节说明作用位置，空球座说明结果。相同分格让不同尺度仍属于同一节奏组；单纯三次复制主要增加形式感。",
+      "scene": "适合短促节奏 B 镜；解释一个动作时优先学上下信息分工，情绪强化时才用纯重复。",
+      "fun": "设计归纳：三联与六格：身体、细节、结果通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：三联与六格：身体、细节、结果",
+        "配色": "实拍保留服装与环境色；白色标题或边框承担信息层级，黑底/暗边帮助分离。",
+        "构图与空间": "45.28秒整身动作重复三列；45.68秒转成上排人物、下排球杆与球的六格；46.68秒切到三列球近景，随后球离开、空球座留下；47.12秒换鹅黄上衣挥杆，47.76秒换袖部近景，竖格规则持续。",
+        "动效方式": "45.28秒整身动作重复三列；45.68秒转成上排人物、下排球杆与球的六格；46.68秒切到三列球近景，随后球离开、空球座留下；47.12秒换鹅黄上衣挥杆，47.76秒换袖部近景，竖格规则持续。",
+        "运动节奏": "按可见元素先后建立和交接；45.28秒整身动作重复三列；45.68秒转成上排人物、下排球杆与球的六格；46.68秒切到三列球近景，随后球离开、空球座留下；47.12秒换鹅黄上衣挥杆，47.76秒换袖部近景，竖格规则持续。",
+        "文字与图形设计": "重点是图片大小、边框和分格；底部烧录字幕不单独作为花字参考。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "三联与六格：身体、细节、结果｜视觉风格",
+        "三联与六格：身体、细节、结果｜配色",
+        "三联与六格：身体、细节、结果｜构图与空间",
+        "三联与六格：身体、细节、结果｜动效方式",
+        "三联与六格：身体、细节、结果｜运动节奏",
+        "三联与六格：身体、细节、结果｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合短促节奏 B 镜；解释一个动作时优先学上下信息分工，情绪强化时才用纯重复。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "三联画",
+        "六格",
+        "重复动作",
+        "结果状态"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP04-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 45.28,
+        "end": 48.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp05",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp05",
+      "title": "白边照片把不同来源变成展册",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:48.200–00:50.760",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 48.2,
+        "end": 50.76
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合把不同地点、不同画质的参考素材收进同组；倾斜量小，停留比进场更长。"
+      },
+      "observation": "48.20秒深灰底开始显露；48.44–48.68秒两张照片带模糊由上下方向进入，随后白边双卡略倾斜保持。右卡红棕底，左卡浅色户外画面。",
+      "understanding": "白边和共同底色建立同一容器，既允许两种场景并列，又保留照片感；模糊只服务短暂进入，落定必须清楚。",
+      "scene": "适合把不同地点、不同画质的参考素材收进同组；倾斜量小，停留比进场更长。",
+      "fun": "设计归纳：白边照片把不同来源变成展册通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：白边照片把不同来源变成展册",
+        "材质与纹理": "照片白边或纸页弯曲外观可见；不推断真实纸张实拍。",
+        "配色": "白色卡边把红棕室内、绿色衣物与浅色马甲分开；深灰底作共同容器。",
+        "构图与空间": "48.20秒深灰底开始显露；48.44–48.68秒两张照片带模糊由上下方向进入，随后白边双卡略倾斜保持。右卡红棕底，左卡浅色户外画面。",
+        "动效方式": "48.20秒深灰底开始显露；48.44–48.68秒两张照片带模糊由上下方向进入，随后白边双卡略倾斜保持。右卡红棕底，左卡浅色户外画面。",
+        "运动节奏": "按可见元素先后建立和交接；48.20秒深灰底开始显露；48.44–48.68秒两张照片带模糊由上下方向进入，随后白边双卡略倾斜保持。右卡红棕底，左卡浅色户外画面。",
+        "文字与图形设计": "重点是图片大小、边框和分格；底部烧录字幕不单独作为花字参考。",
+        "转场与画面衔接": "图卡通过滑入、侧转换图或卷入交接；48.20秒深灰底开始显露；48.44–48.68秒两张照片带模糊由上下方向进入，随后白边双卡略倾斜保持。右卡红棕底，左卡浅色户外画面。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "白边照片把不同来源变成展册｜视觉风格",
+        "白边照片把不同来源变成展册｜材质与纹理",
+        "白边照片把不同来源变成展册｜配色",
+        "白边照片把不同来源变成展册｜构图与空间",
+        "白边照片把不同来源变成展册｜动效方式",
+        "白边照片把不同来源变成展册｜运动节奏",
+        "白边照片把不同来源变成展册｜文字与图形设计",
+        "白边照片把不同来源变成展册｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合把不同地点、不同画质的参考素材收进同组；倾斜量小，停留比进场更长。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "照片卡片",
+        "白边",
+        "拼贴",
+        "模糊进场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP05-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 48.2,
+        "end": 50.76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp06",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp06",
+      "title": "材质底图、整身照片、两列概念",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:54.480–00:58.440",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 54.48,
+        "end": 58.44
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "最适合“外观看起来怎样、实际用途怎样”的解释 B 镜；借的是图文分工与顺序，原片文案不必照搬。"
+      },
+      "observation": "54.56秒可见衣物局部作底、整身照片作小卡；55.16秒“商务”到位，55.64秒“亦可运动”到位。55.92–56.24秒照片侧转换图，56.12秒“看似有边”已出现；56.96秒附近第二列“实则无界”开始补入。",
+      "understanding": "大底图负责材质，小卡负责整身搭配，关键词负责概念；三种尺度承担三个任务。文字错峰使两层含义能分次阅读。",
+      "scene": "最适合“外观看起来怎样、实际用途怎样”的解释 B 镜；借的是图文分工与顺序，原片文案不必照搬。",
+      "fun": "设计归纳：材质底图、整身照片、两列概念通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：材质底图、整身照片、两列概念",
+        "配色": "白色卡边把红棕室内、绿色衣物与浅色马甲分开；深灰底作共同容器。",
+        "构图与空间": "54.56秒可见衣物局部作底、整身照片作小卡；55.16秒“商务”到位，55.64秒“亦可运动”到位。55.92–56.24秒照片侧转换图，56.12秒“看似有边”已出现；56.96秒附近第二列“实则无界”开始补入。",
+        "动效方式": "54.56秒可见衣物局部作底、整身照片作小卡；55.16秒“商务”到位，55.64秒“亦可运动”到位。55.92–56.24秒照片侧转换图，56.12秒“看似有边”已出现；56.96秒附近第二列“实则无界”开始补入。",
+        "运动节奏": "按可见元素先后建立和交接；54.56秒可见衣物局部作底、整身照片作小卡；55.16秒“商务”到位，55.64秒“亦可运动”到位。55.92–56.24秒照片侧转换图，56.12秒“看似有边”已出现；56.96秒附近第二列“实则无界”开始补入。",
+        "文字与图形设计": "粗体关键词与底部小字幕分层；具体字体名称、软件与插件未确认。",
+        "转场与画面衔接": "图卡通过滑入、侧转换图或卷入交接；54.56秒可见衣物局部作底、整身照片作小卡；55.16秒“商务”到位，55.64秒“亦可运动”到位。55.92–56.24秒照片侧转换图，56.12秒“看似有边”已出现；56.96秒附近第二列“实则无界”开始补入。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "材质底图、整身照片、两列概念｜视觉风格",
+        "材质底图、整身照片、两列概念｜配色",
+        "材质底图、整身照片、两列概念｜构图与空间",
+        "材质底图、整身照片、两列概念｜动效方式",
+        "材质底图、整身照片、两列概念｜运动节奏",
+        "材质底图、整身照片、两列概念｜文字与图形设计",
+        "材质底图、整身照片、两列概念｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；最适合“外观看起来怎样、实际用途怎样”的解释 B 镜；借的是图文分工与顺序，原片文案不必照搬。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "局部与整体",
+        "照片卡片",
+        "错峰文字",
+        "概念可视化"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP06-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 54.48,
+        "end": 58.44,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp07",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp07",
+      "title": "运动与都市双幅并置",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:58.440–01:01.640",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 58.44,
+        "end": 61.64
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合解释“一物两用”“不同环境同一种气质”；只有两幅有真实比较信息时才使用。"
+      },
+      "observation": "左幅是绿色上衣与鹅黄服装球场画面，右幅是绿色外套与黑白条纹人物；中缝明确，两个场景并列保持。",
+      "understanding": "场景不同但绿色贯穿，观众容易把运动与都市理解为同一组穿搭的两个应用方向。",
+      "scene": "适合解释“一物两用”“不同环境同一种气质”；只有两幅有真实比较信息时才使用。",
+      "fun": "设计归纳：运动与都市双幅并置通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：运动与都市双幅并置",
+        "配色": "墨绿、藏蓝、鹅黄与奶白来自服装及环境；图文重复使用这些颜色。",
+        "构图与空间": "左幅是绿色上衣与鹅黄服装球场画面，右幅是绿色外套与黑白条纹人物；中缝明确，两个场景并列保持。",
+        "动效方式": "左幅是绿色上衣与鹅黄服装球场画面，右幅是绿色外套与黑白条纹人物；中缝明确，两个场景并列保持。",
+        "运动节奏": "按可见元素先后建立和交接；左幅是绿色上衣与鹅黄服装球场画面，右幅是绿色外套与黑白条纹人物；中缝明确，两个场景并列保持。",
+        "文字与图形设计": "重点是图片大小、边框和分格；底部烧录字幕不单独作为花字参考。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "运动与都市双幅并置｜视觉风格",
+        "运动与都市双幅并置｜配色",
+        "运动与都市双幅并置｜构图与空间",
+        "运动与都市双幅并置｜动效方式",
+        "运动与都市双幅并置｜运动节奏",
+        "运动与都市双幅并置｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合解释“一物两用”“不同环境同一种气质”；只有两幅有真实比较信息时才使用。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "双幅",
+        "场景对照",
+        "统一配色"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP07-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 58.44,
+        "end": 61.64,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp08",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp08",
+      "title": "胶片边框中的一大两小",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "01:15.240–01:16.000",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 75.24,
+        "end": 76
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合“人＋局部”的瞬间组接；要解释细节时，新作应延长停留而非照搬原片短镜长。"
+      },
+      "observation": "最迟75.24秒已转入黑底胶片式画面，红色微字位于边缘；左侧人物大图先清楚，75.64秒后右侧上下两张局部小图补齐。首个转场源帧未单独标定；本段很短，不能声称留了长时间阅读。",
+      "understanding": "大图确定主体，小图补包与服装细节，边框将多源内容收束。短停留更适合情绪和形式强化。",
+      "scene": "适合“人＋局部”的瞬间组接；要解释细节时，新作应延长停留而非照搬原片短镜长。",
+      "fun": "设计归纳：胶片边框中的一大两小通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：胶片边框中的一大两小",
+        "材质与纹理": "照片白边或纸页弯曲外观可见；不推断真实纸张实拍。",
+        "配色": "实拍保留服装与环境色；白色标题或边框承担信息层级，黑底/暗边帮助分离。",
+        "构图与空间": "最迟75.24秒已转入黑底胶片式画面，红色微字位于边缘；左侧人物大图先清楚，75.64秒后右侧上下两张局部小图补齐。首个转场源帧未单独标定；本段很短，不能声称留了长时间阅读。",
+        "动效方式": "最迟75.24秒已转入黑底胶片式画面，红色微字位于边缘；左侧人物大图先清楚，75.64秒后右侧上下两张局部小图补齐。首个转场源帧未单独标定；本段很短，不能声称留了长时间阅读。",
+        "运动节奏": "按可见元素先后建立和交接；最迟75.24秒已转入黑底胶片式画面，红色微字位于边缘；左侧人物大图先清楚，75.64秒后右侧上下两张局部小图补齐。首个转场源帧未单独标定；本段很短，不能声称留了长时间阅读。",
+        "文字与图形设计": "重点是图片大小、边框和分格；底部烧录字幕不单独作为花字参考。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "胶片边框中的一大两小｜视觉风格",
+        "胶片边框中的一大两小｜材质与纹理",
+        "胶片边框中的一大两小｜配色",
+        "胶片边框中的一大两小｜构图与空间",
+        "胶片边框中的一大两小｜动效方式",
+        "胶片边框中的一大两小｜运动节奏",
+        "胶片边框中的一大两小｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合“人＋局部”的瞬间组接；要解释细节时，新作应延长停留而非照搬原片短镜长。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "胶片框",
+        "一大两小",
+        "尺度分工"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP08-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 75.24,
+        "end": 76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp09",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp09",
+      "title": "两种人物标签依次成立",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "01:24.040–01:26.040",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 84.04,
+        "end": 86.04
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合人物类型、使用人群、两种身份的对照；不要用并置制造两位真实人物存在关系的暗示。"
+      },
+      "observation": "84.04秒灰白底起，84.28秒黑衣抠像进入；84.4秒右列“商务绅士”显出；84.64–84.76秒左侧蓝帽绿衣人物由下方进入；84.88秒左列“高尔夫精英”清晰。",
+      "understanding": "人物和标签一一对应，先后次序帮助区分两类气质；相近字重、灰白底与小面积绿色保证成组。",
+      "scene": "适合人物类型、使用人群、两种身份的对照；不要用并置制造两位真实人物存在关系的暗示。",
+      "fun": "设计归纳：两种人物标签依次成立通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：两种人物标签依次成立",
+        "人物与物件造型": "真实人物抠像分层并置；这是编辑构图，不证明人物真实同场互动。",
+        "配色": "灰白黑作为主体配色，局部绿色服装提供小面积颜色变化。",
+        "构图与空间": "84.04秒灰白底起，84.28秒黑衣抠像进入；84.4秒右列“商务绅士”显出；84.64–84.76秒左侧蓝帽绿衣人物由下方进入；84.88秒左列“高尔夫精英”清晰。",
+        "动效方式": "84.04秒灰白底起，84.28秒黑衣抠像进入；84.4秒右列“商务绅士”显出；84.64–84.76秒左侧蓝帽绿衣人物由下方进入；84.88秒左列“高尔夫精英”清晰。",
+        "运动节奏": "按可见元素先后建立和交接；84.04秒灰白底起，84.28秒黑衣抠像进入；84.4秒右列“商务绅士”显出；84.64–84.76秒左侧蓝帽绿衣人物由下方进入；84.88秒左列“高尔夫精英”清晰。",
+        "文字与图形设计": "粗体关键词与底部小字幕分层；具体字体名称、软件与插件未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "两种人物标签依次成立｜视觉风格",
+        "两种人物标签依次成立｜人物与物件造型",
+        "两种人物标签依次成立｜配色",
+        "两种人物标签依次成立｜构图与空间",
+        "两种人物标签依次成立｜动效方式",
+        "两种人物标签依次成立｜运动节奏",
+        "两种人物标签依次成立｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合人物类型、使用人群、两种身份的对照；不要用并置制造两位真实人物存在关系的暗示。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "人物标签",
+        "双人拼贴",
+        "错峰进场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP09-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 84.04,
+        "end": 86.04,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp10",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp10",
+      "title": "卷入的邀请卡收拢全片",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "01:28.560–01:30.840",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 88.56,
+        "end": 90.84
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合活动、书单、产品合辑的片尾；纸页效果与内容有关，文字要在卷入结束后清楚可读。"
+      },
+      "observation": "88.64秒绿色卡边已经卷入，88.76秒中心卡面展开，88.88秒基本落定；粗白手绘边框、巨大球、球场人物和“高尔夫精英邀请函”构成卡面，两侧仍露出人物。",
+      "understanding": "前面分散的颜色、人物与运动物件最后进入一个明确的版面容器，给出收束和行动信息。",
+      "scene": "适合活动、书单、产品合辑的片尾；纸页效果与内容有关，文字要在卷入结束后清楚可读。",
+      "fun": "设计归纳：卷入的邀请卡收拢全片通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：卷入的邀请卡收拢全片",
+        "材质与纹理": "照片白边或纸页弯曲外观可见；不推断真实纸张实拍。",
+        "配色": "草绿卡面、白色手绘边与浅天背景呼应，人物与球形成尺度差。",
+        "构图与空间": "88.64秒绿色卡边已经卷入，88.76秒中心卡面展开，88.88秒基本落定；粗白手绘边框、巨大球、球场人物和“高尔夫精英邀请函”构成卡面，两侧仍露出人物。",
+        "动效方式": "88.64秒绿色卡边已经卷入，88.76秒中心卡面展开，88.88秒基本落定；粗白手绘边框、巨大球、球场人物和“高尔夫精英邀请函”构成卡面，两侧仍露出人物。",
+        "运动节奏": "按可见元素先后建立和交接；88.64秒绿色卡边已经卷入，88.76秒中心卡面展开，88.88秒基本落定；粗白手绘边框、巨大球、球场人物和“高尔夫精英邀请函”构成卡面，两侧仍露出人物。",
+        "文字与图形设计": "粗体关键词与底部小字幕分层；具体字体名称、软件与插件未确认。",
+        "转场与画面衔接": "图卡通过滑入、侧转换图或卷入交接；88.64秒绿色卡边已经卷入，88.76秒中心卡面展开，88.88秒基本落定；粗白手绘边框、巨大球、球场人物和“高尔夫精英邀请函”构成卡面，两侧仍露出人物。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "卷入的邀请卡收拢全片｜视觉风格",
+        "卷入的邀请卡收拢全片｜材质与纹理",
+        "卷入的邀请卡收拢全片｜配色",
+        "卷入的邀请卡收拢全片｜构图与空间",
+        "卷入的邀请卡收拢全片｜动效方式",
+        "卷入的邀请卡收拢全片｜运动节奏",
+        "卷入的邀请卡收拢全片｜文字与图形设计",
+        "卷入的邀请卡收拢全片｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合活动、书单、产品合辑的片尾；纸页效果与内容有关，文字要在卷入结束后清楚可读。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "纸页外观",
+        "卷入卡片",
+        "片尾收束"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP10-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 88.56,
+        "end": 90.84,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-palette--1",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-palette",
+      "title": "配色方案｜奶油与棕",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:00.000–00:05.760",
+        "note": "本色组的归档定位范围；非整部影片的统一配色",
+        "start": 0,
+        "end": 5.76
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合“现象是什么、另一个对象是谁”的概念引入 B 镜。不要只复制问号与黑色人形而丢掉比较逻辑。"
+      },
+      "observation": "奶油底与棕色字建立同色关系；黑色人形与白色标签提供反差。",
+      "understanding": "颜色角色：背景 #E7DFCF（视觉近似设计色，非官方品牌色）；主体 #9B6B3F（视觉近似设计色，非官方品牌色）；强调 #151515（视觉近似设计色，非官方品牌色）",
+      "scene": "适合“现象是什么、另一个对象是谁”的概念引入 B 镜。不要只复制问号与黑色人形而丢掉比较逻辑。",
+      "fun": "设计归纳：人物、标签与问号逐层建立问题通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "配色": "背景 #E7DFCF（视觉近似设计色，非官方品牌色）；主体 #9B6B3F（视觉近似设计色，非官方品牌色）；强调 #151515（视觉近似设计色，非官方品牌色）"
+      },
+      "dimensions": [
+        "配色"
+      ],
+      "methods": [
+        "奶油与棕"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应色组的真实人物与环境素材；HEX仅作近似设计参考。"
+      },
+      "search_aliases": [
+        "配色",
+        "Songmont",
+        "同作者",
+        "奶油与棕"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP01-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-palette--1",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-palette",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-palette",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 0,
+        "end": 5.76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-palette--2",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-palette",
+      "title": "配色方案｜蓝绿鹅黄与奶白",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:33.640–00:36.840",
+        "note": "本色组的归档定位范围；非整部影片的统一配色",
+        "start": 33.64,
+        "end": 36.84
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合穿搭、角色类型、产品使用人群的并置；人物关系是编辑并置，不要暗示原素材人物真实同场。"
+      },
+      "observation": "墨绿、藏蓝、鹅黄与奶白来自服装及环境；图文重复使用这些颜色。",
+      "understanding": "颜色角色：背景 #F0EEE7（视觉近似设计色，非官方品牌色）；主体 #172E42（视觉近似设计色，非官方品牌色）；强调 #14574B（视觉近似设计色，非官方品牌色）；辅助 #E9D69E（视觉近似设计色，非官方品牌色）",
+      "scene": "适合穿搭、角色类型、产品使用人群的并置；人物关系是编辑并置，不要暗示原素材人物真实同场。",
+      "fun": "设计归纳：三个人物搭版与蓝绿鹅黄配色通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "配色": "背景 #F0EEE7（视觉近似设计色，非官方品牌色）；主体 #172E42（视觉近似设计色，非官方品牌色）；强调 #14574B（视觉近似设计色，非官方品牌色）；辅助 #E9D69E（视觉近似设计色，非官方品牌色）"
+      },
+      "dimensions": [
+        "配色"
+      ],
+      "methods": [
+        "蓝绿鹅黄与奶白"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应色组的真实人物与环境素材；HEX仅作近似设计参考。"
+      },
+      "search_aliases": [
+        "配色",
+        "Songmont",
+        "同作者",
+        "蓝绿鹅黄与奶白"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP03-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-palette--2",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-palette",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-palette",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 33.64,
+        "end": 36.84,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-palette--3",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-palette",
+      "title": "配色方案｜红棕、木棕与奶白",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:48.200–00:50.760",
+        "note": "本色组的归档定位范围；非整部影片的统一配色",
+        "start": 48.2,
+        "end": 50.76
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合把不同地点、不同画质的参考素材收进同组；倾斜量小，停留比进场更长。"
+      },
+      "observation": "白色卡边把红棕室内、绿色衣物与浅色马甲分开；深灰底作共同容器。",
+      "understanding": "颜色角色：背景 #7D332C（视觉近似设计色，非官方品牌色）；主体 #80613C（视觉近似设计色，非官方品牌色）；强调 #F0EEE7（视觉近似设计色，非官方品牌色）；辅助 #303030（视觉近似设计色，非官方品牌色）",
+      "scene": "适合把不同地点、不同画质的参考素材收进同组；倾斜量小，停留比进场更长。",
+      "fun": "设计归纳：白边照片把不同来源变成展册通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "配色": "背景 #7D332C（视觉近似设计色，非官方品牌色）；主体 #80613C（视觉近似设计色，非官方品牌色）；强调 #F0EEE7（视觉近似设计色，非官方品牌色）；辅助 #303030（视觉近似设计色，非官方品牌色）"
+      },
+      "dimensions": [
+        "配色"
+      ],
+      "methods": [
+        "红棕、木棕与奶白"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应色组的真实人物与环境素材；HEX仅作近似设计参考。"
+      },
+      "search_aliases": [
+        "配色",
+        "Songmont",
+        "同作者",
+        "红棕、木棕与奶白"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP05-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-palette--3",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-palette",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-palette",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 48.2,
+        "end": 50.76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-palette--4",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-palette",
+      "title": "配色方案｜灰白黑与小面积绿",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "01:24.040–01:26.040",
+        "note": "本色组的归档定位范围；非整部影片的统一配色",
+        "start": 84.04,
+        "end": 86.04
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合人物类型、使用人群、两种身份的对照；不要用并置制造两位真实人物存在关系的暗示。"
+      },
+      "observation": "灰白黑作为主体配色，局部绿色服装提供小面积颜色变化。",
+      "understanding": "颜色角色：背景 #E3E3DF（视觉近似设计色，非官方品牌色）；主体 #191919（视觉近似设计色，非官方品牌色）；强调 #25735C（视觉近似设计色，非官方品牌色）",
+      "scene": "适合人物类型、使用人群、两种身份的对照；不要用并置制造两位真实人物存在关系的暗示。",
+      "fun": "设计归纳：两种人物标签依次成立通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "配色": "背景 #E3E3DF（视觉近似设计色，非官方品牌色）；主体 #191919（视觉近似设计色，非官方品牌色）；强调 #25735C（视觉近似设计色，非官方品牌色）"
+      },
+      "dimensions": [
+        "配色"
+      ],
+      "methods": [
+        "灰白黑与小面积绿"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应色组的真实人物与环境素材；HEX仅作近似设计参考。"
+      },
+      "search_aliases": [
+        "配色",
+        "Songmont",
+        "同作者",
+        "灰白黑与小面积绿"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP09-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-palette--4",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-palette",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-palette",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 84.04,
+        "end": 86.04,
         "preview_covers_range": true,
         "note": "视频按文件内时间播放；原片定位时间另列。"
       },
