@@ -19,7 +19,7 @@ window.FILM_LIBRARY_READY = (async () => {
     video.subjects = [...video.categories];
     if (config.assignments[video.id]) video.categories = config.assignments[video.id];
   }
-  const entryPaths = ['entries/cityride.json', 'entries/cognition-gap.json', 'entries/casetify.json', 'entries/five-digit-rhythm.json', 'entries/amazonia.json', 'entries/ai-birds.json', 'entries/startup-debt.json', 'entries/two-million.json', 'entries/common-prosperity.json', 'entries/aesthetic-education.json', 'entries/commodity-economy.json'];
+  const entryPaths = ['entries/cityride.json', 'entries/cognition-gap.json', 'entries/casetify.json', 'entries/five-digit-rhythm.json', 'entries/amazonia.json', 'entries/ai-birds.json', 'entries/startup-debt.json', 'entries/two-million.json', 'entries/common-prosperity.json', 'entries/aesthetic-education.json', 'entries/commodity-economy.json', 'entries/business-packaging.json', 'entries/her-story.json', 'entries/ai-design.json'];
   const additions = await Promise.all(entryPaths.map(async path => {
     const addition = await fetch(new URL(path, document.baseURI));
     if (!addition.ok) throw new Error('Film entry HTTP ' + addition.status + ': ' + path);
@@ -31,6 +31,11 @@ window.FILM_LIBRARY_READY = (async () => {
     data.videos.unshift(video);
     data.cases = [...entryCases, ...data.cases.filter(item => item.videoId !== video.id)];
     prompts[video.id] = entryPrompts;
+  }
+  const songmont = data.videos.find(v => v.id === 'songmont');
+  if (songmont) {
+    songmont.tags = [...new Set([...songmont.tags, '同作者：商务精英必备'])];
+    songmont.preference += '；用户确认《商务精英必备》与本片同一作者、同组参考，重点借鉴动态包装与配色。';
   }
   // Add one palette reference per film without replacing its original cases or prompts.
   const paletteResponse = await fetch(new URL('entries/palette-references.json', document.baseURI));
@@ -66,7 +71,7 @@ window.FILM_LIBRARY_READY = (async () => {
     video.referenceClips = media.clips;
   }
   data.categories = config.categories;
-  data.updatedAt = '2026-12-03';
+  data.updatedAt = '2026-12-04';
   window.FILM_LIBRARY = data;
   window.FILM_PROMPTS = prompts;
   window.FILM_ASSETS = assets;
