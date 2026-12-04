@@ -30,6 +30,7 @@ const referenceCount=JSON.parse(require('node:fs').readFileSync('read/references
     const searchVideoStart=await page.locator('.finder-media video').evaluate(v=>v.currentTime);
     await page.waitForFunction(t=>document.querySelector('.finder-media video').currentTime>t+.1,searchVideoStart);
     await page.locator('[data-purpose="compare"]').click();
+    await page.locator('#referenceQuery').fill('这个人脑子里总有很多奇怪的想法+无人机');
     assert.equal(await page.locator('#referenceEmpty').isVisible(),true);
     await page.locator('#referenceQuery').fill('时间对比');
     assert.equal(await page.locator('.finder-card').first().getAttribute('data-reference'),'cognition-gap-c09');

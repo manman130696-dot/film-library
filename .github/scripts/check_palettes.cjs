@@ -6,8 +6,8 @@ module.exports = async function checkPalettes(page) {
   await page.evaluate(() => window.FILM_LIBRARY_READY);
   await page.waitForSelector('#video-grid [data-open]');
   const references = await page.evaluate(() => window.FILM_LIBRARY.cases.filter(c=>c.kind==='palette'));
-  assert.deepEqual(references.map(c=>c.videoId).sort(),['africa','amazonia','casetify','cityride','home','songmont','whale']);
-  assert.equal(await page.locator('#video-grid .video-card').count(),23,'adding palettes does not duplicate films');
+  assert.deepEqual(references.map(c=>c.videoId).sort(),['africa','amazonia','business-packaging','casetify','cityride','her-story','home','songmont','whale']);
+  assert.equal(await page.locator('#video-grid .video-card').count(),28,'adding palettes does not duplicate films');
   for (const c of references) {
     assert.ok(c.palette.groups.length>0);
     for (const g of c.palette.groups) {
@@ -44,5 +44,5 @@ module.exports = async function checkPalettes(page) {
     assert.match(copied,/设计建议/);
     await page.locator('#detail-close').click();
   }
-  console.log('PASS: seven grouped palette references, original source images/times, existing navigation and usable copied B-roll prompts');
+  console.log('PASS: nine grouped palette references, original source images/times, existing navigation and usable copied B-roll prompts');
 };
