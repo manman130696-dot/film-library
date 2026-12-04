@@ -1,0 +1,3017 @@
+{
+  "source": "source-original.mp4",
+  "title": "心气散了的人，其实一眼就能看出来",
+  "lang": "zh-CN",
+  "meta": {
+    "durationSeconds": 201.3,
+    "fps": 60.0,
+    "width": 2560,
+    "height": 1440,
+    "aspect": 1.777778,
+    "codec": "hevc",
+    "hasAudio": true,
+    "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+  },
+  "params": {
+    "threshold": 0.3,
+    "hz": 8.0,
+    "cutMethod": "ffmpeg-scene",
+    "motionMethod": "fredtalk-luma-delta-v2"
+  },
+  "seedCuts": [
+    0.066667,
+    0.1,
+    0.233333,
+    2.733333,
+    2.766667,
+    2.9,
+    22.4,
+    24.666667,
+    28.333333,
+    30.116667,
+    32.233333,
+    35.3,
+    38.95,
+    42.133333,
+    46.383333,
+    49.733333,
+    52.833333,
+    53.216667,
+    53.55,
+    53.916667,
+    55.75,
+    57.55,
+    67.166667,
+    67.25,
+    67.3,
+    67.333333,
+    67.383333,
+    67.466667,
+    67.6,
+    174.333333,
+    176.133333,
+    176.283333,
+    176.633333,
+    176.966667,
+    177.283333,
+    177.633333,
+    177.966667,
+    178.133333,
+    178.283333,
+    178.6,
+    181.566667,
+    183.566667,
+    184.6,
+    184.7,
+    185.516667,
+    185.6,
+    185.7,
+    186.5,
+    187.6,
+    187.7,
+    187.8,
+    187.9,
+    188.0,
+    188.1,
+    188.2,
+    188.3,
+    188.4,
+    188.5,
+    188.6,
+    188.7,
+    188.8,
+    188.9,
+    189.0,
+    189.1,
+    189.2,
+    189.3,
+    189.4,
+    189.5,
+    189.6,
+    189.7,
+    189.8,
+    189.9,
+    189.933333,
+    191.833333,
+    195.0,
+    197.133333
+  ],
+  "manualCuts": [
+    71.5,
+    80.9,
+    89.9,
+    104.5,
+    115.5,
+    129.8,
+    141.8,
+    157.0,
+    170.0
+  ],
+  "removedCuts": [
+    0.066667,
+    0.1,
+    0.233333,
+    2.766667,
+    2.9,
+    53.216667,
+    53.55,
+    53.916667,
+    67.166667,
+    67.25,
+    67.3,
+    67.333333,
+    67.383333,
+    67.466667,
+    176.133333,
+    176.283333,
+    176.633333,
+    176.966667,
+    177.283333,
+    177.633333,
+    177.966667,
+    178.133333,
+    178.283333,
+    184.6,
+    184.7,
+    185.516667,
+    185.6,
+    185.7,
+    187.7,
+    187.8,
+    187.9,
+    188.0,
+    188.1,
+    188.2,
+    188.3,
+    188.4,
+    188.5,
+    188.6,
+    188.7,
+    188.8,
+    188.9,
+    189.0,
+    189.1,
+    189.2,
+    189.3,
+    189.4,
+    189.5,
+    189.6,
+    189.7,
+    189.8,
+    189.9
+  ],
+  "cast": [
+    {
+      "id": "P",
+      "name": "蓝衣与橙领带卡通人物",
+      "note": "前段同一类红棕发人物随情景更换服装；只作造型索引，不推断真实身份。",
+      "entityType": "character",
+      "portrait": "portraits/P.jpg",
+      "portraitTime": 1,
+      "portraitSource": {
+        "width": 2560,
+        "height": 1440,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 1000,
+          "y": 100,
+          "width": 640,
+          "height": 760
+        }
+      }
+    },
+    {
+      "id": "Q",
+      "name": "蓝发线描人物",
+      "note": "中段蓝发、浅色脸、黑裤形象；近脸与全身按头发轮廓关联。",
+      "entityType": "character",
+      "portrait": "portraits/Q.jpg",
+      "portraitTime": 90,
+      "portraitSource": {
+        "width": 2560,
+        "height": 1440,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 720,
+          "y": 100,
+          "width": 1300,
+          "height": 1200
+        }
+      }
+    },
+    {
+      "id": "H",
+      "name": "眼镜白衣倾听者",
+      "note": "与蓝发人物同框，白衣与眼镜可见；不据此确认职业资格。",
+      "entityType": "character",
+      "portrait": "portraits/H.jpg",
+      "portraitTime": 118,
+      "portraitSource": {
+        "width": 2560,
+        "height": 1440,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 70,
+          "y": 650,
+          "width": 900,
+          "height": 760
+        }
+      }
+    },
+    {
+      "id": "G",
+      "name": "同场配角与空心群像",
+      "note": "包括前段办公配角与中段空心围观人形，合并为非逐人追踪索引。",
+      "entityType": "group",
+      "portrait": "portraits/G.jpg",
+      "portraitTime": 56,
+      "portraitSource": {
+        "width": 2560,
+        "height": 1440,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 400,
+          "y": 100,
+          "width": 2100,
+          "height": 1250
+        }
+      }
+    },
+    {
+      "id": "T",
+      "name": "粗黑线漫画小人",
+      "note": "后段白脸、粗轮廓与细线身体；不同底色下的形体变化按同一漫画样式归档。",
+      "entityType": "character",
+      "portrait": "portraits/T.jpg",
+      "portraitTime": 180,
+      "portraitSource": {
+        "width": 2560,
+        "height": 1440,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 850,
+          "y": 400,
+          "width": 900,
+          "height": 1000
+        }
+      }
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "title": "挺胸到垂肩，标题跟着状态成立",
+      "start": 0.0,
+      "end": 2.733333,
+      "seconds": 2.733333,
+      "motion": 1.47,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "P"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要"
+      },
+      "frame": "灰褐纹理底上，蓝衣绿裤卡通人从挺胸握拳变成弯腰垂臂，红黄大字分布在两侧。",
+      "fight": "人物先以精神姿态出现，继而肩背下沉；“心气”“没了”“的人”等文字补齐，身体变化先给出概念。",
+      "beats": [
+        [
+          "0.000–2.733秒",
+          "人物先以精神姿态出现，继而肩背下沉；“心气”“没了”“的人”等文字补齐，身体变化先给出概念。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：人物先以精神姿态出现，继而肩背下沉；“心气”“没了”“的人”等文字补齐，身体变化先给出概念。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "标题字与人物分列，脚下椭圆影子固定落点。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】人物先以精神姿态出现，继而肩背下沉；“心气”“没了”“的人”等文字补齐，身体变化先给出概念。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "hook",
+      "rhythmNote": "人物先以精神姿态出现，继而肩背下沉；“心气”“没了”“的人”等文字补齐，身体变化先给出概念。",
+      "frames": {
+        "a": {
+          "src": "frames/S01a.jpg",
+          "time": 0.41,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 6400,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 0.4166666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x13c83f3a0] n:   0 pts:   6400 pts_time:0.416667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:10D267D0 plane_checksum:[B2C02114 F05F1299 83B53423] mean:[133 123 134] stdev:[30.7 10.8 14.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.416666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.41,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S01b.jpg",
+          "time": 2.32,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 35840,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 2.3333333333333335,
+            "log": "[Parsed_showinfo_0 @ 0x123025110] n:   0 pts:  35840 pts_time:2.333333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:8D583739 plane_checksum:[57E02A09 8DE80424 9441090C] mean:[128 122 133] stdev:[37.5 12.0 20.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 2.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 2.32,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "title": "受挫、失神与行走分阶段出现",
+      "start": 2.733333,
+      "end": 22.4,
+      "seconds": 19.666667,
+      "motion": 2.994,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "P"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要"
+      },
+      "frame": "同一蓝衣人物先倒地抱头，继而以星形眼和张嘴近景出现，随后侧脸空转并转为全身行走。",
+      "fight": "红褐背景上人物摔落与抱头，星星和线条围绕头部；橄榄绿背景中脸部呈失神状态。镜内换到侧面再展开全身步态，字幕将外部行动与内心停滞并置。",
+      "beats": [
+        [
+          "2.733–22.400秒",
+          "红褐背景上人物摔落与抱头，星星和线条围绕头部；橄榄绿背景中脸部呈失神状态。镜内换到侧面再展开全身步态，字幕将外部行动与内心停滞并置。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：红褐背景上人物摔落与抱头，星星和线条围绕头部；橄榄绿背景中脸部呈失神状态。镜内换到侧面再展开全身步态，字幕将外部行动与内心停滞并置。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "同一人物反复换尺度；文字与头周符号承担不同信息层，背景颜色随情绪段落变化。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】红褐背景上人物摔落与抱头，星星和线条围绕头部；橄榄绿背景中脸部呈失神状态。镜内换到侧面再展开全身步态，字幕将外部行动与内心停滞并置。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "build",
+      "rhythmNote": "红褐背景上人物摔落与抱头，星星和线条围绕头部；橄榄绿背景中脸部呈失神状态。镜内换到侧面再展开全身步态，字幕将外部行动与内心停滞并置。",
+      "frames": {
+        "a": {
+          "src": "frames/S02a.jpg",
+          "time": 5.68,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 87296,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 5.683333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x11df1bb20] n:   0 pts:  87296 pts_time:5.683333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:AD7683A5 plane_checksum:[2E5D8E86 D5B11065 2986E4AB] mean:[86 120 140] stdev:[49.5 11.9 19.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 5.683333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 5.68,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S02b.jpg",
+          "time": 19.45,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 298752,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 19.45,
+            "log": "[Parsed_showinfo_0 @ 0x15b935840] n:   0 pts: 298752 pts_time:19.45   duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:DC1D73D0 plane_checksum:[9E5652D1 5DEBE7B4 079D393C] mean:[128 121 124] stdev:[39.0 26.7 13.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 19.45,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 19.45,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "title": "紫色螺旋把人物卷成小点",
+      "start": 22.4,
+      "end": 24.666667,
+      "seconds": 2.266667,
+      "motion": 2.626,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "P"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要"
+      },
+      "frame": "紫色场中橙色曲线盘旋，蓝绿人物沿螺旋方向缩成很小的形体。",
+      "fight": "人物局部从边缘进入，螺旋轮廓扩大占据画面，最后小人物落在旋线深处。",
+      "beats": [
+        [
+          "22.400–24.667秒",
+          "人物局部从边缘进入，螺旋轮廓扩大占据画面，最后小人物落在旋线深处。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：人物局部从边缘进入，螺旋轮廓扩大占据画面，最后小人物落在旋线深处。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "人物尺度与螺旋占幅反向变化，形成被卷入的视觉比喻。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】人物局部从边缘进入，螺旋轮廓扩大占据画面，最后小人物落在旋线深处。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "turn",
+      "rhythmNote": "人物局部从边缘进入，螺旋轮廓扩大占据画面，最后小人物落在旋线深处。",
+      "frames": {
+        "a": {
+          "src": "frames/S03a.jpg",
+          "time": 22.74,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 349440,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 22.75,
+            "log": "[Parsed_showinfo_0 @ 0x11e50cb40] n:   0 pts: 349440 pts_time:22.75   duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:EC6F16D7 plane_checksum:[E6EA2D20 EEC36C74 132A7D34] mean:[105 150 154] stdev:[46.4 5.9 7.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 22.75,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 22.74,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S03b.jpg",
+          "time": 24.33,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 373760,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 24.333333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x113f04310] n:   0 pts: 373760 pts_time:24.333333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:1B1B2546 plane_checksum:[63B9E7B2 DDA70742 957F3643] mean:[106 149 154] stdev:[45.7 7.6 9.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 24.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 24.33,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "title": "空场、弯腰与挺胸形成状态对照",
+      "start": 24.666667,
+      "end": 28.333333,
+      "seconds": 3.666666,
+      "motion": 0.372,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "P"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要"
+      },
+      "frame": "灰色纹理底先留空，随后人物弯腰低头，再恢复挺胸站姿。",
+      "fight": "空场后人物从下部进入视野，姿态由低垂改为直立，接着让位于抱头形象。",
+      "beats": [
+        [
+          "24.667–28.333秒",
+          "空场后人物从下部进入视野，姿态由低垂改为直立，接着让位于抱头形象。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：空场后人物从下部进入视野，姿态由低垂改为直立，接着让位于抱头形象。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "人物保持居中，背景不增加新道具，以轮廓变化承担对比。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】空场后人物从下部进入视野，姿态由低垂改为直立，接着让位于抱头形象。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "beat",
+      "rhythmNote": "空场后人物从下部进入视野，姿态由低垂改为直立，接着让位于抱头形象。",
+      "frames": {
+        "a": {
+          "src": "frames/S04a.jpg",
+          "time": 25.22,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 387584,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 25.233333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x156630420] n:   0 pts: 387584 pts_time:25.233333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:8A9A86A6 plane_checksum:[71B5A312 63DEF4FB 1292EE7B] mean:[131 122 132] stdev:[26.9 2.8 7.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 25.233333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 25.22,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S04b.jpg",
+          "time": 27.78,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 426752,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 27.783333333333335,
+            "log": "[Parsed_showinfo_0 @ 0x133e30990] n:   0 pts: 426752 pts_time:27.783333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:BE446825 plane_checksum:[B2A232E3 60743F24 20A1F60F] mean:[133 123 130] stdev:[31.1 10.1 12.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 27.783333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 27.78,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "title": "抱头人物被粉色字母环绕",
+      "start": 28.333333,
+      "end": 30.116667,
+      "seconds": 1.783334,
+      "motion": 1.071,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "P"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要"
+      },
+      "frame": "橄榄背景上，卡通人物双手按头，粉色英文碎片在身体周围形成弯曲带。",
+      "fight": "人物保持焦虑表情，字母带在两侧与下方改变位置；图形用包围关系加强困扰感。",
+      "beats": [
+        [
+          "28.333–30.117秒",
+          "人物保持焦虑表情，字母带在两侧与下方改变位置；图形用包围关系加强困扰感。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：人物保持焦虑表情，字母带在两侧与下方改变位置；图形用包围关系加强困扰感。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "字母绕外围而非贴在字幕行，人物的手和表情仍是中心。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】人物保持焦虑表情，字母带在两侧与下方改变位置；图形用包围关系加强困扰感。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "build",
+      "rhythmNote": "人物保持焦虑表情，字母带在两侧与下方改变位置；图形用包围关系加强困扰感。",
+      "frames": {
+        "a": {
+          "src": "frames/S05a.jpg",
+          "time": 28.6,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 439296,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 28.6,
+            "log": "[Parsed_showinfo_0 @ 0x12c60c7a0] n:   0 pts: 439296 pts_time:28.6    duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:B3F23F04 plane_checksum:[A988427F A5E665F8 5F0A967E] mean:[115 111 135] stdev:[38.5 24.1 16.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 28.6,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 28.6,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S05b.jpg",
+          "time": 29.85,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 458496,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 29.85,
+            "log": "[Parsed_showinfo_0 @ 0x128805170] n:   0 pts: 458496 pts_time:29.85   duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:2EA15CDF plane_checksum:[C16072AF 7461DF7B 30620AA6] mean:[115 111 134] stdev:[39.4 23.7 15.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 29.85,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 29.85,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "title": "推到脸部，字母进入眼睛",
+      "start": 30.116667,
+      "end": 32.233333,
+      "seconds": 2.116666,
+      "motion": 2.985,
+      "size": "extreme-close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "P"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要"
+      },
+      "frame": "人物脸部极近，黑色椭圆眼睛中可见粉色字母碎片，画外仅剩部分发型和眉毛。",
+      "fight": "取景从半身急速缩到脸部，原来外围的符号转到眼睛区域，维持同一困扰主题。",
+      "beats": [
+        [
+          "30.117–32.233秒",
+          "取景从半身急速缩到脸部，原来外围的符号转到眼睛区域，维持同一困扰主题。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：取景从半身急速缩到脸部，原来外围的符号转到眼睛区域，维持同一困扰主题。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "眼睛成为容纳图形的局部窗口，字形不是可完整阅读的正文。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】取景从半身急速缩到脸部，原来外围的符号转到眼睛区域，维持同一困扰主题。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "beat",
+      "rhythmNote": "取景从半身急速缩到脸部，原来外围的符号转到眼睛区域，维持同一困扰主题。",
+      "frames": {
+        "a": {
+          "src": "frames/S06a.jpg",
+          "time": 30.43,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 467456,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 30.433333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x131758970] n:   0 pts: 467456 pts_time:30.433333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:D2CA9DA1 plane_checksum:[44A33689 BA6AC834 8F659ED5] mean:[150 125 144] stdev:[65.1 3.6 9.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 30.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 30.43,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S06b.jpg",
+          "time": 31.92,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 490496,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 31.933333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x130e73170] n:   0 pts: 490496 pts_time:31.933333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:0218B1B3 plane_checksum:[8A4251BC 418469D7 51F8F611] mean:[151 125 144] stdev:[64.1 5.3 9.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 31.933333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 31.92,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "title": "撑着坐住，再抱膝缩成一团",
+      "start": 32.233333,
+      "end": 35.3,
+      "seconds": 3.066667,
+      "motion": 1.182,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "P"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要"
+      },
+      "frame": "灰色底上，人物坐姿收紧，双手靠近脸部，最终抱膝低头。",
+      "fight": "人物由较展开的坐姿收起腿部和手臂，身体轮廓逐渐缩小为封闭团块。",
+      "beats": [
+        [
+          "32.233–35.300秒",
+          "人物由较展开的坐姿收起腿部和手臂，身体轮廓逐渐缩小为封闭团块。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：人物由较展开的坐姿收起腿部和手臂，身体轮廓逐渐缩小为封闭团块。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "脚下黑影维持地面锚点，四周留白放大收缩姿态。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】人物由较展开的坐姿收起腿部和手臂，身体轮廓逐渐缩小为封闭团块。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "breath",
+      "rhythmNote": "人物由较展开的坐姿收起腿部和手臂，身体轮廓逐渐缩小为封闭团块。",
+      "frames": {
+        "a": {
+          "src": "frames/S07a.jpg",
+          "time": 32.69,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 502272,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 32.7,
+            "log": "[Parsed_showinfo_0 @ 0x12b70da40] n:   0 pts: 502272 pts_time:32.7    duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:5C9EEB14 plane_checksum:[00B7613A 4BC393F5 4C73F5D6] mean:[135 123 129] stdev:[32.6 10.1 14.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 32.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 32.69,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S07b.jpg",
+          "time": 34.84,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 535296,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 34.85,
+            "log": "[Parsed_showinfo_0 @ 0x14d713be0] n:   0 pts: 535296 pts_time:34.85   duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:3BB1C6FB plane_checksum:[04506D3C CA6ACC5B C2FC8D55] mean:[135 123 128] stdev:[34.0 11.1 15.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 34.85,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 34.84,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S08",
+      "title": "看屏幕中的自己继续行动",
+      "start": 35.3,
+      "end": 38.95,
+      "seconds": 3.65,
+      "motion": 1.846,
+      "size": "medium-close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "P"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要"
+      },
+      "frame": "蓝衣人物侧背占左侧前景，右侧发光矩形框内出现全身行走形象。",
+      "fight": "外部人物凝视内部画面，屏幕中的人物继续迈步，形成观察者与被观察自我的两层。",
+      "beats": [
+        [
+          "35.300–38.950秒",
+          "外部人物凝视内部画面，屏幕中的人物继续迈步，形成观察者与被观察自我的两层。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：外部人物凝视内部画面，屏幕中的人物继续迈步，形成观察者与被观察自我的两层。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "近处头肩与右侧矩形画面分层，青色光边界定内部影像。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】外部人物凝视内部画面，屏幕中的人物继续迈步，形成观察者与被观察自我的两层。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "setup",
+      "rhythmNote": "外部人物凝视内部画面，屏幕中的人物继续迈步，形成观察者与被观察自我的两层。",
+      "frames": {
+        "a": {
+          "src": "frames/S08a.jpg",
+          "time": 35.85,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 550656,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 35.85,
+            "log": "[Parsed_showinfo_0 @ 0x108304240] n:   0 pts: 550656 pts_time:35.85   duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:D7FBE7D7 plane_checksum:[5C413BFA 1950EBFD F7CDBFD1] mean:[84 134 118] stdev:[50.6 20.1 18.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 35.85,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 35.85,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S08b.jpg",
+          "time": 38.4,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 589824,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 38.4,
+            "log": "[Parsed_showinfo_0 @ 0x126f301b0] n:   0 pts: 589824 pts_time:38.4    duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:793BFB69 plane_checksum:[154B9D2B EB4B7288 23B9EBA7] mean:[85 134 118] stdev:[50.1 20.3 17.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 38.4,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 38.4,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S09",
+      "title": "左右思考泡泡给出两种自我",
+      "start": 38.95,
+      "end": 42.133333,
+      "seconds": 3.183333,
+      "motion": 1.908,
+      "size": "medium-close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "P"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要"
+      },
+      "frame": "绿色底上人物托脸，头两侧白色思考泡泡分别容纳不同表情的头像。",
+      "fight": "一个思考框先成立，另一边补入相反神情，中心人物保持犹豫。",
+      "beats": [
+        [
+          "38.950–42.133秒",
+          "一个思考框先成立，另一边补入相反神情，中心人物保持犹豫。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：一个思考框先成立，另一边补入相反神情，中心人物保持犹豫。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "泡泡在上方两侧，中心人物在下方形成三角关系。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】一个思考框先成立，另一边补入相反神情，中心人物保持犹豫。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "build",
+      "rhythmNote": "一个思考框先成立，另一边补入相反神情，中心人物保持犹豫。",
+      "frames": {
+        "a": {
+          "src": "frames/S09a.jpg",
+          "time": 39.43,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 605696,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 39.43333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x13b61dd50] n:   0 pts: 605696 pts_time:39.433333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:E3F1FC24 plane_checksum:[32C1661C 1AA08B11 1A4D0AF7] mean:[97 130 114] stdev:[61.5 9.2 17.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 39.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 39.43,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S09b.jpg",
+          "time": 41.66,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 640000,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 41.666666666666664,
+            "log": "[Parsed_showinfo_0 @ 0x15970aaf0] n:   0 pts: 640000 pts_time:41.666667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:88F741D6 plane_checksum:[5112B1BB 98EE27B1 8362685B] mean:[118 131 119] stdev:[72.5 10.3 18.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 41.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 41.66,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S10",
+      "title": "抱膝近景把说话费力画出来",
+      "start": 42.133333,
+      "end": 46.383333,
+      "seconds": 4.25,
+      "motion": 0.006,
+      "size": "medium-close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "P"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要"
+      },
+      "frame": "紫色纹理底上，人物闭眼低眉，双手环抱膝盖并把头贴近手臂。",
+      "fight": "手臂与膝盖收拢，头部低垂，姿态进入封闭的保持状态。",
+      "beats": [
+        [
+          "42.133–46.383秒",
+          "手臂与膝盖收拢，头部低垂，姿态进入封闭的保持状态。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：手臂与膝盖收拢，头部低垂，姿态进入封闭的保持状态。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "前臂横向压在前景，脸部退到上中部，外围几乎无额外信息。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】手臂与膝盖收拢，头部低垂，姿态进入封闭的保持状态。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "breath",
+      "rhythmNote": "手臂与膝盖收拢，头部低垂，姿态进入封闭的保持状态。",
+      "frames": {
+        "a": {
+          "src": "frames/S10a.jpg",
+          "time": 42.77,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 657152,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 42.78333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x149739ee0] n:   0 pts: 657152 pts_time:42.783333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:B8E58E89 plane_checksum:[0C828D51 CEB1799F A1D2878A] mean:[92 154 125] stdev:[41.1 16.2 16.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 42.783333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 42.77,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S10b.jpg",
+          "time": 45.75,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 702720,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 45.75,
+            "log": "[Parsed_showinfo_0 @ 0x14ec044c0] n:   0 pts: 702720 pts_time:45.75   duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:E1A40D53 plane_checksum:[B34869C8 E8714CEB D48C5691] mean:[101 149 129] stdev:[49.8 17.5 15.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 45.75,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 45.75,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S11",
+      "title": "红色椭圆圈出退回原地",
+      "start": 46.383333,
+      "end": 49.733333,
+      "seconds": 3.35,
+      "motion": 0.206,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "P"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要"
+      },
+      "frame": "小人物抱膝坐在青绿留白中心，脚下外围出现椭圆带并变成醒目的红圈。",
+      "fight": "先看到孤立人物，再增加灰色环带，随后红色强调接管，人物仍停在中心。",
+      "beats": [
+        [
+          "46.383–49.733秒",
+          "先看到孤立人物，再增加灰色环带，随后红色强调接管，人物仍停在中心。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：先看到孤立人物，再增加灰色环带，随后红色强调接管，人物仍停在中心。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "图圈围住人物而不遮挡脸与字幕，位置不变让退缩可读。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】先看到孤立人物，再增加灰色环带，随后红色强调接管，人物仍停在中心。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "beat",
+      "rhythmNote": "先看到孤立人物，再增加灰色环带，随后红色强调接管，人物仍停在中心。",
+      "frames": {
+        "a": {
+          "src": "frames/S11a.jpg",
+          "time": 46.89,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 720384,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 46.9,
+            "log": "[Parsed_showinfo_0 @ 0x1278456e0] n:   0 pts: 720384 pts_time:46.9    duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:C1C0C9AC plane_checksum:[2842B938 8B72BD83 60B352E2] mean:[106 135 103] stdev:[28.2 7.4 11.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 46.9,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 46.89,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S11b.jpg",
+          "time": 49.23,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 756224,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 49.233333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x12511d9e0] n:   0 pts: 756224 pts_time:49.233333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:AF6FA917 plane_checksum:[6F044CA2 E3DAEC41 05717025] mean:[106 132 116] stdev:[31.8 9.6 30.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 49.233333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 49.23,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S12",
+      "title": "办公场景把压力关系放到同框",
+      "start": 49.733333,
+      "end": 52.833333,
+      "seconds": 3.1,
+      "motion": 0.196,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "P": "主要",
+        "G": "背景"
+      },
+      "frame": "左侧西装人物咧嘴、挥臂，右侧浅衬衫人物坐在显示器前皱眉，头上有杂乱线。",
+      "fight": "左侧人物姿态夸张，右侧人物保持受压表情和办公动作；屏幕作为二者之间的环境锚点。",
+      "beats": [
+        [
+          "49.733–52.833秒",
+          "左侧人物姿态夸张，右侧人物保持受压表情和办公动作；屏幕作为二者之间的环境锚点。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：左侧人物姿态夸张，右侧人物保持受压表情和办公动作；屏幕作为二者之间的环境锚点。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "前景显示器占右下，施压形象在左上，受压者居中偏右。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】左侧人物姿态夸张，右侧人物保持受压表情和办公动作；屏幕作为二者之间的环境锚点。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "setup",
+      "rhythmNote": "左侧人物姿态夸张，右侧人物保持受压表情和办公动作；屏幕作为二者之间的环境锚点。",
+      "frames": {
+        "a": {
+          "src": "frames/S12a.jpg",
+          "time": 50.2,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 771072,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 50.2,
+            "log": "[Parsed_showinfo_0 @ 0x128005930] n:   0 pts: 771072 pts_time:50.2    duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:219030EE plane_checksum:[A492BCB0 31FD53A3 2808208C] mean:[90 135 118] stdev:[61.6 13.9 16.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 50.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 50.2,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S12b.jpg",
+          "time": 52.37,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 804608,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 52.38333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x140e5aab0] n:   0 pts: 804608 pts_time:52.383333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:40A29EFF plane_checksum:[72005802 911A59A0 0F16ED4E] mean:[90 135 118] stdev:[61.2 14.0 16.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 52.383333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 52.37,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S13",
+      "title": "工作人物从笑脸转向落差",
+      "start": 52.833333,
+      "end": 55.75,
+      "seconds": 2.916667,
+      "motion": 0.01,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "P"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要"
+      },
+      "frame": "浅衬衫橙领带人物先在办公桌后微笑，再以较大尺度独立出现在绿色底上。",
+      "fight": "办公画面撤去，人物被单独提出并保持笑脸，为后续表情反转建立起点。",
+      "beats": [
+        [
+          "52.833–55.750秒",
+          "办公画面撤去，人物被单独提出并保持笑脸，为后续表情反转建立起点。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：办公画面撤去，人物被单独提出并保持笑脸，为后续表情反转建立起点。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "人物居中、橙领带形成稳定视觉标记；背景从办公室转成平面场。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】办公画面撤去，人物被单独提出并保持笑脸，为后续表情反转建立起点。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "setup",
+      "rhythmNote": "办公画面撤去，人物被单独提出并保持笑脸，为后续表情反转建立起点。",
+      "frames": {
+        "a": {
+          "src": "frames/S13a.jpg",
+          "time": 53.27,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 818432,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 53.28333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x124e046c0] n:   0 pts: 818432 pts_time:53.283333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:FB8DF1D1 plane_checksum:[6F4B4DC1 236E7B07 49E02909] mean:[108 133 136] stdev:[65.2 7.1 19.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 53.283333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 53.27,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S13b.jpg",
+          "time": 55.31,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 849664,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 55.31666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x146e2ec80] n:   0 pts: 849664 pts_time:55.316667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:3768F2EE plane_checksum:[F02A5FE6 82A99325 5CABFFD4] mean:[114 120 117] stdev:[45.2 5.6 10.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 55.316666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 55.31,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S14",
+      "title": "桌边庆祝与旁观者分离",
+      "start": 55.75,
+      "end": 57.55,
+      "seconds": 1.8,
+      "motion": 13.381,
+      "size": "medium-wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "P": "主要",
+        "G": "背景"
+      },
+      "frame": "多人围桌举杯，浅衬衫人物在旁边独自站立，桌边人群与他没有同样的互动。",
+      "fight": "先给桌边人物碰杯，再扩大构图露出一侧站立人物，产生融入与旁观的反差。",
+      "beats": [
+        [
+          "55.750–57.550秒",
+          "先给桌边人物碰杯，再扩大构图露出一侧站立人物，产生融入与旁观的反差。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：先给桌边人物碰杯，再扩大构图露出一侧站立人物，产生融入与旁观的反差。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "桌与人群集中右侧，独立人物在左侧留出间隔。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】先给桌边人物碰杯，再扩大构图露出一侧站立人物，产生融入与旁观的反差。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "turn",
+      "rhythmNote": "先给桌边人物碰杯，再扩大构图露出一侧站立人物，产生融入与旁观的反差。",
+      "frames": {
+        "a": {
+          "src": "frames/S14a.jpg",
+          "time": 56.02,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 860672,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 56.03333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x13a904f00] n:   0 pts: 860672 pts_time:56.033333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:C264D18A plane_checksum:[BD0FB2C3 742C29C7 AA4EF4F1] mean:[97 119 133] stdev:[57.1 12.3 25.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 56.033333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 56.02,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S14b.jpg",
+          "time": 57.28,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 879872,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 57.28333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x15911d810] n:   0 pts: 879872 pts_time:57.283333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:ADB1218C plane_checksum:[B1EEA5F2 E86FD148 4FAEAA34] mean:[103 120 123] stdev:[50.8 7.9 17.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 57.283333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 57.28,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S15",
+      "title": "字母经过，笑脸逐渐垮下",
+      "start": 57.55,
+      "end": 67.6,
+      "seconds": 10.05,
+      "motion": 1.239,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "P"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要"
+      },
+      "frame": "紫底上橙领带人物正面居中，粉色大字母带从后方经过，表情由平静转低落，最后肩头下垂。",
+      "fight": "字母碎片保持流动，人物先静止，再眉眼下垂、歪头弯腰，以姿态兑现失望的累积。",
+      "beats": [
+        [
+          "57.550–67.600秒",
+          "字母碎片保持流动，人物先静止，再眉眼下垂、歪头弯腰，以姿态兑现失望的累积。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：字母碎片保持流动，人物先静止，再眉眼下垂、歪头弯腰，以姿态兑现失望的累积。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "背景文字在人物后面；人物身体变形比字母更接近最终语义重点。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】字母碎片保持流动，人物先静止，再眉眼下垂、歪头弯腰，以姿态兑现失望的累积。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "build",
+      "rhythmNote": "字母碎片保持流动，人物先静止，再眉眼下垂、歪头弯腰，以姿态兑现失望的累积。",
+      "frames": {
+        "a": {
+          "src": "frames/S15a.jpg",
+          "time": 59.06,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 907264,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 59.06666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x135905ef0] n:   0 pts: 907264 pts_time:59.066667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:F1127412 plane_checksum:[ED7D50EF 409CAEB6 1DC0745E] mean:[108 137 142] stdev:[61.2 9.3 12.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 59.066666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 59.06,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S15b.jpg",
+          "time": 66.09,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1015296,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 66.1,
+            "log": "[Parsed_showinfo_0 @ 0x14261c270] n:   0 pts:1015296 pts_time:66.1    duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:AC2127F0 plane_checksum:[DB159D9D 5DAEFC27 C6678E0E] mean:[105 137 141] stdev:[59.7 9.0 12.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 66.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 66.09,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S16",
+      "title": "乱线团被大色块接走",
+      "start": 67.6,
+      "end": 71.5,
+      "seconds": 3.9,
+      "motion": 8.839,
+      "size": "none",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "浅蓝白底的圆形边界内有深蓝杂乱线团，随后大面积蓝灰色圆弧从左侧覆盖。",
+      "fight": "乱线轮廓持续变化，蓝灰色块从画边推进，占满后露出下一位简笔人物。",
+      "beats": [
+        [
+          "67.600–71.500秒",
+          "乱线轮廓持续变化，蓝灰色块从画边推进，占满后露出下一位简笔人物。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：乱线轮廓持续变化，蓝灰色块从画边推进，占满后露出下一位简笔人物。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "线团在中央，转场色块尺度显著大于它，借同一蓝灰色系交接。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】乱线轮廓持续变化，蓝灰色块从画边推进，占满后露出下一位简笔人物。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "turn",
+      "rhythmNote": "乱线轮廓持续变化，蓝灰色块从画边推进，占满后露出下一位简笔人物。",
+      "frames": {
+        "a": {
+          "src": "frames/S16a.jpg",
+          "time": 68.19,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1047552,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 68.2,
+            "log": "[Parsed_showinfo_0 @ 0x12890f240] n:   0 pts:1047552 pts_time:68.2    duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:6C756186 plane_checksum:[43757883 BF33EBA4 F05EFD41] mean:[199 132 123] stdev:[40.9 2.2 1.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 68.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 68.19,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S16b.jpg",
+          "time": 70.91,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1089280,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 70.91666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x14810d170] n:   0 pts:1089280 pts_time:70.916667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:258C3DDF plane_checksum:[2264E259 5ED95EBB A930FCAD] mean:[184 136 121] stdev:[25.7 3.2 2.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 70.916666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 70.91,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S17",
+      "title": "影子从地上长成巨大负担",
+      "start": 71.5,
+      "end": 80.9,
+      "seconds": 9.4,
+      "motion": 0.006,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "Q"
+      ],
+      "principalSubjects": [
+        "Q"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "Q": "主要"
+      },
+      "frame": "白底中央是小型蓝发线描人物，脚边深蓝长影先贴地延展，再竖起成双臂高举的大形体。",
+      "fight": "影子先从脚下出现并拉长；约78秒后弯起直立，人物则抬手抱头。影子与人仍在脚部相接。",
+      "beats": [
+        [
+          "71.500–80.900秒",
+          "影子先从脚下出现并拉长；约78秒后弯起直立，人物则抬手抱头。影子与人仍在脚部相接。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：影子先从脚下出现并拉长；约78秒后弯起直立，人物则抬手抱头。影子与人仍在脚部相接。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "小人物在右侧，影子占左侧并高过人物；尺寸对比承担压力隐喻。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】影子先从脚下出现并拉长；约78秒后弯起直立，人物则抬手抱头。影子与人仍在脚部相接。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "build",
+      "rhythmNote": "影子先从脚下出现并拉长；约78秒后弯起直立，人物则抬手抱头。影子与人仍在脚部相接。",
+      "frames": {
+        "a": {
+          "src": "frames/S17a.jpg",
+          "time": 72.91,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1120000,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 72.91666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x12691ae30] n:   0 pts:1120000 pts_time:72.916667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:709F03F8 plane_checksum:[6148E5AE B4641334 F0F80B07] mean:[205 131 123] stdev:[35.0 0.9 1.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 72.916666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 72.91,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S17b.jpg",
+          "time": 79.49,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1221120,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 79.5,
+            "log": "[Parsed_showinfo_0 @ 0x12085c140] n:   0 pts:1221120 pts_time:79.5    duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:1CA25BEC plane_checksum:[36C2482D 471B5AD1 1DA4B8DF] mean:[192 133 122] stdev:[50.7 5.6 5.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 79.5,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 79.49,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S18",
+      "title": "人群轮廓围住中心人物",
+      "start": 80.9,
+      "end": 89.9,
+      "seconds": 9.0,
+      "motion": 0.166,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "Q",
+        "G"
+      ],
+      "principalSubjects": [
+        "Q"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "Q": "主要",
+        "G": "背景"
+      },
+      "frame": "蓝发人物保持中心站立，浅色空心人形陆续出现在左右与后方，之后轮廓变得低矮、散落。",
+      "fight": "围观轮廓错峰增加，中间人物仍有蓝色头发与黑裤；后段外围形体发生简化和变形。",
+      "beats": [
+        [
+          "80.900–89.900秒",
+          "围观轮廓错峰增加，中间人物仍有蓝色头发与黑裤；后段外围形体发生简化和变形。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：围观轮廓错峰增加，中间人物仍有蓝色头发与黑裤；后段外围形体发生简化和变形。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "实色中心主体与低对比轮廓群体区分层级，不据轮廓认定具体身份。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】围观轮廓错峰增加，中间人物仍有蓝色头发与黑裤；后段外围形体发生简化和变形。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "build",
+      "rhythmNote": "围观轮廓错峰增加，中间人物仍有蓝色头发与黑裤；后段外围形体发生简化和变形。",
+      "frames": {
+        "a": {
+          "src": "frames/S18a.jpg",
+          "time": 82.25,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1263360,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 82.25,
+            "log": "[Parsed_showinfo_0 @ 0x1084043f0] n:   0 pts:1263360 pts_time:82.25   duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:F1B571B9 plane_checksum:[52F18FD7 FB1A407F 9386A154] mean:[205 131 123] stdev:[35.5 1.0 1.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 82.25,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 82.25,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S18b.jpg",
+          "time": 88.55,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1360128,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 88.55,
+            "log": "[Parsed_showinfo_0 @ 0x143f31380] n:   0 pts:1360128 pts_time:88.55   duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:085CC4C4 plane_checksum:[79564453 144868E3 DA2D178E] mean:[206 131 123] stdev:[33.4 0.9 1.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 88.55,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 88.55,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S19",
+      "title": "头部变成多个情绪小房间",
+      "start": 89.9,
+      "end": 104.5,
+      "seconds": 14.6,
+      "motion": 0.293,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "Q"
+      ],
+      "principalSubjects": [
+        "Q"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "Q": "主要"
+      },
+      "frame": "蓝发人物近脸占左中部，头发区域陆续长出白色小舱，每舱有不同表情与雨云等符号。",
+      "fight": "先是普通头像；约96秒出现第一枚情绪舱，再增雨云舱，接着补入更多小舱。外围短线和色点随后加入。",
+      "beats": [
+        [
+          "89.900–104.500秒",
+          "先是普通头像；约96秒出现第一枚情绪舱，再增雨云舱，接着补入更多小舱。外围短线和色点随后加入。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：先是普通头像；约96秒出现第一枚情绪舱，再增雨云舱，接着补入更多小舱。外围短线和色点随后加入。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "头发轮廓成为容器，同一容器内分舱，避免把每种感受做成独立场景。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】先是普通头像；约96秒出现第一枚情绪舱，再增雨云舱，接着补入更多小舱。外围短线和色点随后加入。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "build",
+      "rhythmNote": "先是普通头像；约96秒出现第一枚情绪舱，再增雨云舱，接着补入更多小舱。外围短线和色点随后加入。",
+      "frames": {
+        "a": {
+          "src": "frames/S19a.jpg",
+          "time": 92.09,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1414656,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 92.1,
+            "log": "[Parsed_showinfo_0 @ 0x13271cd40] n:   0 pts:1414656 pts_time:92.1    duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:DC9D2CF0 plane_checksum:[893E1839 A1FFB3C8 F8BD60E0] mean:[188 135 120] stdev:[39.9 6.9 5.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 92.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 92.09,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S19b.jpg",
+          "time": 102.31,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1571584,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 102.31666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x14ee567b0] n:   0 pts:1571584 pts_time:102.316667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:8D7B25BB plane_checksum:[C961633E 17A7DE0E 74A3E451] mean:[197 133 122] stdev:[38.4 5.1 4.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 102.316666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 102.31,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S20",
+      "title": "碎线汇成中心，再一圈圈沉积",
+      "start": 104.5,
+      "end": 115.5,
+      "seconds": 11.0,
+      "motion": 0.589,
+      "size": "none",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "头像退到下方，深浅蓝短线移向中心，聚成小点并逐层生长为不规则同心环。",
+      "fight": "碎线先离开头部上方，围绕小核心收拢；从约108秒开始环线一层层增加，最后大环向上退出，露出下个情境。",
+      "beats": [
+        [
+          "104.500–115.500秒",
+          "碎线先离开头部上方，围绕小核心收拢；从约108秒开始环线一层层增加，最后大环向上退出，露出下个情境。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：碎线先离开头部上方，围绕小核心收拢；从约108秒开始环线一层层增加，最后大环向上退出，露出下个情境。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "中心锚点保持，新增外圈持续改变密度和占幅；不是准确数据图表。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】碎线先离开头部上方，围绕小核心收拢；从约108秒开始环线一层层增加，最后大环向上退出，露出下个情境。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "payoff",
+      "rhythmNote": "碎线先离开头部上方，围绕小核心收拢；从约108秒开始环线一层层增加，最后大环向上退出，露出下个情境。",
+      "frames": {
+        "a": {
+          "src": "frames/S20a.jpg",
+          "time": 106.15,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1630464,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 106.15,
+            "log": "[Parsed_showinfo_0 @ 0x14a7205c0] n:   0 pts:1630464 pts_time:106.15  duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:781A3D8D plane_checksum:[F633EE6D 72EE8144 A4C4CDBE] mean:[207 131 123] stdev:[29.1 1.7 1.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 106.15,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 106.15,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S20b.jpg",
+          "time": 113.85,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1748736,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 113.85,
+            "log": "[Parsed_showinfo_0 @ 0x112705150] n:   0 pts:1748736 pts_time:113.85  duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:EB91D1BB plane_checksum:[3BE66B32 F5CB4F55 168C1734] mean:[201 132 123] stdev:[38.3 2.9 2.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 113.85,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 113.85,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S21",
+      "title": "倾听场景与圆形图标同框",
+      "start": 115.5,
+      "end": 129.8,
+      "seconds": 14.3,
+      "motion": 0.183,
+      "size": "medium-wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "Q",
+        "H"
+      ],
+      "principalSubjects": [
+        "Q",
+        "H"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "Q": "主要",
+        "H": "主要"
+      },
+      "frame": "戴眼镜白衣角色在左，蓝发人物斜靠在右，二人上方出现破心等圆形小图标。",
+      "fight": "大环从上方退出，双人场景露出；随后破心、手形与人形等象征图标逐项加入。",
+      "beats": [
+        [
+          "115.500–129.800秒",
+          "大环从上方退出，双人场景露出；随后破心、手形与人形等象征图标逐项加入。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：大环从上方退出，双人场景露出；随后破心、手形与人形等象征图标逐项加入。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "人物在下方两端，上方留白供图标呈现；并不据白衣确认真实职业资质。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】大环从上方退出，双人场景露出；随后破心、手形与人形等象征图标逐项加入。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "turn",
+      "rhythmNote": "大环从上方退出，双人场景露出；随后破心、手形与人形等象征图标逐项加入。",
+      "frames": {
+        "a": {
+          "src": "frames/S21a.jpg",
+          "time": 117.64,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1807104,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 117.65,
+            "log": "[Parsed_showinfo_0 @ 0x104f041f0] n:   0 pts:1807104 pts_time:117.65  duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:B3B6729E plane_checksum:[5D132E76 82C0FAC0 D5F24959] mean:[206 131 123] stdev:[29.4 2.4 2.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 117.65,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 117.64,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S21b.jpg",
+          "time": 127.66,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1960960,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 127.66666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x11df18e10] n:   0 pts:1960960 pts_time:127.666667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:19F44B71 plane_checksum:[A69C4511 E385FC98 E9EF09B9] mean:[206 132 123] stdev:[30.1 2.9 2.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 127.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 127.66,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S22",
+      "title": "一张脸递归出更小的自己",
+      "start": 129.8,
+      "end": 141.8,
+      "seconds": 12.0,
+      "motion": 0.062,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "Q"
+      ],
+      "principalSubjects": [
+        "Q"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "Q": "主要"
+      },
+      "frame": "大蓝发侧脸位于左上，手臂向右伸出；更小的相似脸依次出现并沿右下方向排列。",
+      "fight": "先伸出手臂，第二张脸在手边形成，再补更小轮廓；最后点状元素伴随整个构图向左下退出。",
+      "beats": [
+        [
+          "129.800–141.800秒",
+          "先伸出手臂，第二张脸在手边形成，再补更小轮廓；最后点状元素伴随整个构图向左下退出。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：先伸出手臂，第二张脸在手边形成，再补更小轮廓；最后点状元素伴随整个构图向左下退出。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "大小递减的脸形成斜向队列，以重复关系表现接纳多个状态。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】先伸出手臂，第二张脸在手边形成，再补更小轮廓；最后点状元素伴随整个构图向左下退出。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "build",
+      "rhythmNote": "先伸出手臂，第二张脸在手边形成，再补更小轮廓；最后点状元素伴随整个构图向左下退出。",
+      "frames": {
+        "a": {
+          "src": "frames/S22a.jpg",
+          "time": 131.6,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2021376,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 131.6,
+            "log": "[Parsed_showinfo_0 @ 0x120130da0] n:   0 pts:2021376 pts_time:131.6   duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:B5FE6F48 plane_checksum:[2782460C 76A68FC7 33109966] mean:[200 132 122] stdev:[37.1 4.6 3.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 131.6,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 131.6,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S22b.jpg",
+          "time": 140.0,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2150400,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 140.0,
+            "log": "[Parsed_showinfo_0 @ 0x11e62d610] n:   0 pts:2150400 pts_time:140     duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:1D84FB16 plane_checksum:[41D3BB49 27790B05 7A3234C8] mean:[200 132 122] stdev:[36.6 4.7 3.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 140.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 140.0,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S23",
+      "title": "小成功化成爱心气泡，再留回人物",
+      "start": 141.8,
+      "end": 157.0,
+      "seconds": 15.2,
+      "motion": 0.318,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "Q"
+      ],
+      "principalSubjects": [
+        "Q"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "Q": "主要"
+      },
+      "frame": "居中的蓝发全身人物周围出现不同大小的爱心对话框，最后气泡碎散退去，主体仍站着。",
+      "fight": "小气泡从头旁出现，左右下方继续加入大气泡；完整包围状态停留，随后框线变淡、爱心碎散，回到独立人物。",
+      "beats": [
+        [
+          "141.800–157.000秒",
+          "小气泡从头旁出现，左右下方继续加入大气泡；完整包围状态停留，随后框线变淡、爱心碎散，回到独立人物。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：小气泡从头旁出现，左右下方继续加入大气泡；完整包围状态停留，随后框线变淡、爱心碎散，回到独立人物。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "人物固定中轴，气泡错峰占据四周，字幕保留底部；不是群聊界面。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】小气泡从头旁出现，左右下方继续加入大气泡；完整包围状态停留，随后框线变淡、爱心碎散，回到独立人物。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "payoff",
+      "rhythmNote": "小气泡从头旁出现，左右下方继续加入大气泡；完整包围状态停留，随后框线变淡、爱心碎散，回到独立人物。",
+      "frames": {
+        "a": {
+          "src": "frames/S23a.jpg",
+          "time": 144.08,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2213120,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 144.08333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x146f3d1e0] n:   0 pts:2213120 pts_time:144.083333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:8E036EE8 plane_checksum:[8AD611FC 32354F0B D7120DE1] mean:[206 131 123] stdev:[34.6 1.2 1.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 144.083333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 144.08,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S23b.jpg",
+          "time": 154.72,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2376704,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 154.73333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x156705e10] n:   0 pts:2376704 pts_time:154.733333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:005F7E98 plane_checksum:[E2C44F97 726388D7 6334A61B] mean:[205 131 123] stdev:[35.2 1.1 1.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 154.733333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 154.72,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S24",
+      "title": "泪滴、抬眼与额头中的人影",
+      "start": 157.0,
+      "end": 170.0,
+      "seconds": 13.0,
+      "motion": 0.114,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "Q"
+      ],
+      "principalSubjects": [
+        "Q"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "Q": "主要"
+      },
+      "frame": "蓝发人物正脸近景先有眼泪，泪痕随后退去，右上额头位置出现容纳人形的小门洞。",
+      "fight": "闭眼落泪状态逐渐转向较平静表情，眼睛抬起，额头小窗中的人物图形被揭示。",
+      "beats": [
+        [
+          "157.000–170.000秒",
+          "闭眼落泪状态逐渐转向较平静表情，眼睛抬起，额头小窗中的人物图形被揭示。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：闭眼落泪状态逐渐转向较平静表情，眼睛抬起，额头小窗中的人物图形被揭示。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "脸仍占主要面积，小门洞是局部补充层，避免另开一整幅场景。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】闭眼落泪状态逐渐转向较平静表情，眼睛抬起，额头小窗中的人物图形被揭示。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "turn",
+      "rhythmNote": "闭眼落泪状态逐渐转向较平静表情，眼睛抬起，额头小窗中的人物图形被揭示。",
+      "frames": {
+        "a": {
+          "src": "frames/S24a.jpg",
+          "time": 158.95,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2441472,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 158.95,
+            "log": "[Parsed_showinfo_0 @ 0x139005300] n:   0 pts:2441472 pts_time:158.95  duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:67FF22B2 plane_checksum:[9A3F10E0 00061AD9 4C74F6EA] mean:[188 135 121] stdev:[41.9 6.7 5.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 158.95,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 158.95,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S24b.jpg",
+          "time": 168.05,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2581248,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 168.05,
+            "log": "[Parsed_showinfo_0 @ 0x13ae07860] n:   0 pts:2581248 pts_time:168.05  duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:90A8C201 plane_checksum:[34E38D53 50A37804 8EB5BC9B] mean:[188 135 121] stdev:[41.8 6.7 5.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 168.05,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 168.05,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S25",
+      "title": "让位到床铺，再用暖光接走",
+      "start": 170.0,
+      "end": 174.333333,
+      "seconds": 4.333333,
+      "motion": 13.425,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "Q"
+      ],
+      "principalSubjects": [
+        "Q"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "Q": "主要"
+      },
+      "frame": "左侧大头像滑出，右侧出现斜置床铺、蓝格被子与小台灯，随后暖色闪光覆盖。",
+      "fight": "头像向左让位，卧床人物与床铺成为中心，台灯补齐；暖色光斑从边缘覆盖并切换下一画风。",
+      "beats": [
+        [
+          "170.000–174.333秒",
+          "头像向左让位，卧床人物与床铺成为中心，台灯补齐；暖色光斑从边缘覆盖并切换下一画风。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：头像向左让位，卧床人物与床铺成为中心，台灯补齐；暖色光斑从边缘覆盖并切换下一画风。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "斜置床铺与大片留白平衡，灯具在右上，暖色只承担末端交接。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】头像向左让位，卧床人物与床铺成为中心，台灯补齐；暖色光斑从边缘覆盖并切换下一画风。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "breath",
+      "rhythmNote": "头像向左让位，卧床人物与床铺成为中心，台灯补齐；暖色光斑从边缘覆盖并切换下一画风。",
+      "frames": {
+        "a": {
+          "src": "frames/S25a.jpg",
+          "time": 170.65,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2621184,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 170.65,
+            "log": "[Parsed_showinfo_0 @ 0x11ce2bed0] n:   0 pts:2621184 pts_time:170.65  duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:C61AC58F plane_checksum:[DD9C6A11 DCAAF04C 4B856B23] mean:[189 134 121] stdev:[44.7 6.4 5.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 170.65,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 170.65,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S25b.jpg",
+          "time": 173.68,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2667776,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 173.68333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x125e14cd0] n:   0 pts:2667776 pts_time:173.683333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:932CEC48 plane_checksum:[1886ECD1 420E5610 D0CDA958] mean:[195 133 122] stdev:[42.6 5.3 4.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 173.683333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 173.68,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S26",
+      "title": "粗线小人在风景与抽象底间切换",
+      "start": 174.333333,
+      "end": 178.6,
+      "seconds": 4.266667,
+      "motion": 2.516,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "T"
+      ],
+      "principalSubjects": [
+        "T"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "T": "主要"
+      },
+      "frame": "白脸粗黑线小人位于橙色天空、树林与水边，后接粉蓝笔触背景上的深色皱眉脸。",
+      "fight": "先以风景中的静态姿态建立低落，再换到抽象笔触底，头部轮廓发生小幅变形。",
+      "beats": [
+        [
+          "174.333–178.600秒",
+          "先以风景中的静态姿态建立低落，再换到抽象笔触底，头部轮廓发生小幅变形。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：先以风景中的静态姿态建立低落，再换到抽象笔触底，头部轮廓发生小幅变形。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "此处转为粗线漫画与水彩笔触混合外观，不沿用前段蓝灰风格。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】先以风景中的静态姿态建立低落，再换到抽象笔触底，头部轮廓发生小幅变形。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "turn",
+      "rhythmNote": "先以风景中的静态姿态建立低落，再换到抽象笔触底，头部轮廓发生小幅变形。",
+      "frames": {
+        "a": {
+          "src": "frames/S26a.jpg",
+          "time": 174.97,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2687744,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 174.98333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x137721f70] n:   0 pts:2687744 pts_time:174.983333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:ACFC92E4 plane_checksum:[C46C6FA1 6D4E1D63 F2C405E0] mean:[119 114 136] stdev:[51.9 17.3 28.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 174.983333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 174.97,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S26b.jpg",
+          "time": 177.96,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2733568,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 177.96666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x13b823c50] n:   0 pts:2733568 pts_time:177.966667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:B4650C93 plane_checksum:[ECF6840C B488C12B 071FC73E] mean:[151 126 142] stdev:[42.9 7.8 16.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 177.966666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 177.96,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S27",
+      "title": "云层旁的眼神和转身",
+      "start": 178.6,
+      "end": 181.566667,
+      "seconds": 2.966667,
+      "motion": 0.804,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "T"
+      ],
+      "principalSubjects": [
+        "T"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "T": "主要"
+      },
+      "frame": "蓝天色底上白脸小人站在云朵之间，眼睛偏向一侧，随后脸的朝向改变。",
+      "fight": "云朵形成上下空隙，小人从侧看状态转为另一朝向；取景保持相近尺度。",
+      "beats": [
+        [
+          "178.600–181.567秒",
+          "云朵形成上下空隙，小人从侧看状态转为另一朝向；取景保持相近尺度。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：云朵形成上下空隙，小人从侧看状态转为另一朝向；取景保持相近尺度。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "白云与白脸由黑轮廓区分，蓝底留给视线方向。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】云朵形成上下空隙，小人从侧看状态转为另一朝向；取景保持相近尺度。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "breath",
+      "rhythmNote": "云朵形成上下空隙，小人从侧看状态转为另一朝向；取景保持相近尺度。",
+      "frames": {
+        "a": {
+          "src": "frames/S27a.jpg",
+          "time": 179.05,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2750208,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 179.05,
+            "log": "[Parsed_showinfo_0 @ 0x123f28da0] n:   0 pts:2750208 pts_time:179.05  duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:6EFE1C7C plane_checksum:[85CCFA5D 4D96F2BA A1812F47] mean:[130 146 102] stdev:[68.4 14.4 21.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 179.05,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 179.05,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S27b.jpg",
+          "time": 181.12,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2782208,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 181.13333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x14572fda0] n:   0 pts:2782208 pts_time:181.133333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:3A397C42 plane_checksum:[49FCDB89 DA5873EF 9BDE2CBB] mean:[130 146 102] stdev:[68.5 14.4 21.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 181.133333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 181.12,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S28",
+      "title": "大脸内部套进一个受伤的自己",
+      "start": 181.566667,
+      "end": 183.566667,
+      "seconds": 2.0,
+      "motion": 4.372,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "T"
+      ],
+      "principalSubjects": [
+        "T"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "T": "主要"
+      },
+      "frame": "橙底白色头形中嵌着蓝色疲惫脸，外围短线像裂痕般散开。",
+      "fight": "蓝色脸被大头轮廓包住，眉眼下垂，外围裂纹形短线补入；随后转入新的思考画面。",
+      "beats": [
+        [
+          "181.567–183.567秒",
+          "蓝色脸被大头轮廓包住，眉眼下垂，外围裂纹形短线补入；随后转入新的思考画面。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：蓝色脸被大头轮廓包住，眉眼下垂，外围裂纹形短线补入；随后转入新的思考画面。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "外轮廓是容器，内脸是状态；画面不提供真实伤害证据。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】蓝色脸被大头轮廓包住，眉眼下垂，外围裂纹形短线补入；随后转入新的思考画面。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "beat",
+      "rhythmNote": "蓝色脸被大头轮廓包住，眉眼下垂，外围裂纹形短线补入；随后转入新的思考画面。",
+      "frames": {
+        "a": {
+          "src": "frames/S28a.jpg",
+          "time": 181.87,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2793728,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 181.88333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x143823380] n:   0 pts:2793728 pts_time:181.883333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:04851CE7 plane_checksum:[FDDF1718 6ABBB6BC 30904F04] mean:[139 104 169] stdev:[43.7 23.3 29.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 181.883333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 181.87,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S28b.jpg",
+          "time": 183.27,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2815232,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 183.28333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x14402fb50] n:   0 pts:2815232 pts_time:183.283333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:515549C4 plane_checksum:[8AF45D73 A5119C8D E24E4FB5] mean:[141 104 169] stdev:[41.9 23.1 29.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 183.283333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 183.27,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S29",
+      "title": "彩色思考云补到头像一侧",
+      "start": 183.566667,
+      "end": 186.5,
+      "seconds": 2.933333,
+      "motion": 10.668,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "T"
+      ],
+      "principalSubjects": [
+        "T"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "T": "主要"
+      },
+      "frame": "暖黄底上小人睁大眼张嘴，头右上有青绿、水彩质感的思考泡泡。",
+      "fight": "角色脸部变化，彩色思考云保持在视线旁；颜色和形状形成与前段低落状态的反差。",
+      "beats": [
+        [
+          "183.567–186.500秒",
+          "角色脸部变化，彩色思考云保持在视线旁；颜色和形状形成与前段低落状态的反差。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：角色脸部变化，彩色思考云保持在视线旁；颜色和形状形成与前段低落状态的反差。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "头像在左，思考云在右上，底部字幕独立。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】角色脸部变化，彩色思考云保持在视线旁；颜色和形状形成与前段低落状态的反差。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "turn",
+      "rhythmNote": "角色脸部变化，彩色思考云保持在视线旁；颜色和形状形成与前段低落状态的反差。",
+      "frames": {
+        "a": {
+          "src": "frames/S29a.jpg",
+          "time": 184.01,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2826496,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 184.01666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x13a61cb70] n:   0 pts:2826496 pts_time:184.016667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:9D12C9CF plane_checksum:[5E7E9030 FA5BBB3F 56DE7E51] mean:[190 116 130] stdev:[52.1 11.9 20.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 184.016666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 184.01,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S29b.jpg",
+          "time": 186.06,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2857984,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 186.06666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x157773510] n:   0 pts:2857984 pts_time:186.066667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:8B1AB3D9 plane_checksum:[1BECA1F4 6BB1ADFF 392863D7] mean:[189 116 130] stdev:[51.9 12.0 20.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 186.066666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 186.06,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S30",
+      "title": "镜子里外重复一个表情",
+      "start": 186.5,
+      "end": 187.6,
+      "seconds": 1.1,
+      "motion": 3.27,
+      "size": "medium-close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "T"
+      ],
+      "principalSubjects": [
+        "T"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "T": "主要"
+      },
+      "frame": "黄色室内，蓝色人物面对方形镜，镜中同样的疲惫脸与画外人物构成对照。",
+      "fight": "镜外头部占左，镜面反射在右；两者延续一致表情与方向关系，短暂停留后让位螺旋。",
+      "beats": [
+        [
+          "186.500–187.600秒",
+          "镜外头部占左，镜面反射在右；两者延续一致表情与方向关系，短暂停留后让位螺旋。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：镜外头部占左，镜面反射在右；两者延续一致表情与方向关系，短暂停留后让位螺旋。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "镜面边框给反射独立边界，反射不是第二位现实角色。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】镜外头部占左，镜面反射在右；两者延续一致表情与方向关系，短暂停留后让位螺旋。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "setup",
+      "rhythmNote": "镜外头部占左，镜面反射在右；两者延续一致表情与方向关系，短暂停留后让位螺旋。",
+      "frames": {
+        "a": {
+          "src": "frames/S30a.jpg",
+          "time": 186.66,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2867200,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 186.66666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x131e040b0] n:   0 pts:2867200 pts_time:186.666667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:98745CA8 plane_checksum:[E969B87B 1990A46B EE08FFA4] mean:[114 113 130] stdev:[52.8 34.4 25.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 186.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 186.66,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S30b.jpg",
+          "time": 187.44,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2879232,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 187.45,
+            "log": "[Parsed_showinfo_0 @ 0x106a04b10] n:   0 pts:2879232 pts_time:187.45  duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:CB957CA7 plane_checksum:[B81219B0 A0F962D0 AB0A0027] mean:[114 113 130] stdev:[52.4 34.4 25.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 187.45,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 187.44,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S31",
+      "title": "螺旋占满画面后把人物带回来",
+      "start": 187.6,
+      "end": 189.933333,
+      "seconds": 2.333333,
+      "motion": 44.582,
+      "size": "none",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "蓝绿背景中黑色旋线占满画面，随后回到蓝绿底上拿杯状奖物的微笑小人。",
+      "fight": "螺旋图案持续改变取向与尺度，形成占幅转场；退出后新结果形象接管。",
+      "beats": [
+        [
+          "187.600–189.933秒",
+          "螺旋图案持续改变取向与尺度，形成占幅转场；退出后新结果形象接管。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：螺旋图案持续改变取向与尺度，形成占幅转场；退出后新结果形象接管。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "这是图形旋转与缩放，不能记为真实摄影机旋转。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】螺旋图案持续改变取向与尺度，形成占幅转场；退出后新结果形象接管。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "turn",
+      "rhythmNote": "螺旋图案持续改变取向与尺度，形成占幅转场；退出后新结果形象接管。",
+      "frames": {
+        "a": {
+          "src": "frames/S31a.jpg",
+          "time": 187.95,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2886912,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 187.95,
+            "log": "[Parsed_showinfo_0 @ 0x128e5ab70] n:   0 pts:2886912 pts_time:187.95  duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:F52E1A21 plane_checksum:[2561E438 5B358975 AD46AC56] mean:[150 130 113] stdev:[59.1 11.5 14.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 187.95,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 187.95,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S31b.jpg",
+          "time": 189.58,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2912000,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 189.58333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x107f04c30] n:   0 pts:2912000 pts_time:189.583333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:9DF09070 plane_checksum:[33C07DE7 B9466946 267AA934] mean:[153 129 113] stdev:[57.3 11.5 14.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 189.583333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 189.58,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S32",
+      "title": "微笑人物拿着小奖杯",
+      "start": 189.933333,
+      "end": 191.833333,
+      "seconds": 1.9,
+      "motion": 3.208,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "T"
+      ],
+      "principalSubjects": [
+        "T"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "T": "主要"
+      },
+      "frame": "青绿底上，白脸小人微笑，手中拿一只黄色杯状奖物，身旁有小闪亮图形。",
+      "fight": "表情由前面的疲惫转为微笑，杯状物被保持在胸侧，短暂停留作为正向结果。",
+      "beats": [
+        [
+          "189.933–191.833秒",
+          "表情由前面的疲惫转为微笑，杯状物被保持在胸侧，短暂停留作为正向结果。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：表情由前面的疲惫转为微笑，杯状物被保持在胸侧，短暂停留作为正向结果。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "黄色小物与白脸形成双重点，周围保持少量点缀。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】表情由前面的疲惫转为微笑，杯状物被保持在胸侧，短暂停留作为正向结果。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "payoff",
+      "rhythmNote": "表情由前面的疲惫转为微笑，杯状物被保持在胸侧，短暂停留作为正向结果。",
+      "frames": {
+        "a": {
+          "src": "frames/S32a.jpg",
+          "time": 190.22,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2921984,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 190.23333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x14aa1f840] n:   0 pts:2921984 pts_time:190.233333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:3D85B31E plane_checksum:[D6507EBE 56ADCEBE 23346593] mean:[99 134 94] stdev:[48.5 5.5 16.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 190.233333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 190.22,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S32b.jpg",
+          "time": 191.55,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2942208,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 191.55,
+            "log": "[Parsed_showinfo_0 @ 0x133f16390] n:   0 pts:2942208 pts_time:191.55  duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:A9FA41ED plane_checksum:[4E33C178 A71BD515 E102AB42] mean:[98 135 94] stdev:[48.6 5.4 16.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 191.55,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 191.55,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S33",
+      "title": "对镜后退，看清完整房间",
+      "start": 191.833333,
+      "end": 195.0,
+      "seconds": 3.166667,
+      "motion": 4.694,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "T"
+      ],
+      "principalSubjects": [
+        "T"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "T": "主要"
+      },
+      "frame": "蓝色室内，小人站在镜前，从较近视图逐渐露出桌面、花与墙上画框。",
+      "fight": "镜中微笑与镜外身形一一对应，整体取景缩小，室内边界和道具进入。",
+      "beats": [
+        [
+          "191.833–195.000秒",
+          "镜中微笑与镜外身形一一对应，整体取景缩小，室内边界和道具进入。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：镜中微笑与镜外身形一一对应，整体取景缩小，室内边界和道具进入。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "镜子居右，桌和花在左；版面缩放不同于已证明的真实后拉。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】镜中微笑与镜外身形一一对应，整体取景缩小，室内边界和道具进入。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "breath",
+      "rhythmNote": "镜中微笑与镜外身形一一对应，整体取景缩小，室内边界和道具进入。",
+      "frames": {
+        "a": {
+          "src": "frames/S33a.jpg",
+          "time": 192.31,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2953984,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 192.31666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x14af21e90] n:   0 pts:2953984 pts_time:192.316667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:49E92904 plane_checksum:[7847AD84 D1E087E0 8150F382] mean:[108 148 101] stdev:[57.4 13.0 17.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 192.316666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 192.31,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S33b.jpg",
+          "time": 194.52,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2988032,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 194.53333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x13475aa70] n:   0 pts:2988032 pts_time:194.533333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:ECBE4A16 plane_checksum:[662AADA5 4C3CC709 C7AAD54A] mean:[94 152 94] stdev:[38.7 9.8 13.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 194.533333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 194.52,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S34",
+      "title": "冲浪小人用起伏地形继续前进",
+      "start": 195.0,
+      "end": 197.133333,
+      "seconds": 2.133333,
+      "motion": 11.683,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "T"
+      ],
+      "principalSubjects": [
+        "T"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "T": "主要"
+      },
+      "frame": "蓝色层叠波浪上，小人站在黄色板上，双臂张开保持平衡。",
+      "fight": "波浪轮廓起伏，人物与板沿浪面改变相对位置，姿态保持开放。",
+      "beats": [
+        [
+          "195.000–197.133秒",
+          "波浪轮廓起伏，人物与板沿浪面改变相对位置，姿态保持开放。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：波浪轮廓起伏，人物与板沿浪面改变相对位置，姿态保持开放。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "横向浪带与黄色板分层，外部环境变化和人物平衡并置。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】波浪轮廓起伏，人物与板沿浪面改变相对位置，姿态保持开放。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "payoff",
+      "rhythmNote": "波浪轮廓起伏，人物与板沿浪面改变相对位置，姿态保持开放。",
+      "frames": {
+        "a": {
+          "src": "frames/S34a.jpg",
+          "time": 195.32,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 3000320,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 195.33333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x151e215a0] n:   0 pts:3000320 pts_time:195.333333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:A1E6995C plane_checksum:[680BE230 E730619C 4BB95581] mean:[128 149 99] stdev:[39.7 14.7 18.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 195.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 195.32,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S34b.jpg",
+          "time": 196.81,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 3023104,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 196.81666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x13b645d80] n:   0 pts:3023104 pts_time:196.816667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:39266170 plane_checksum:[57A11FAF 28CF55D2 C435EBE0] mean:[129 150 98] stdev:[38.8 14.6 19.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 196.816666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 196.81,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    },
+    {
+      "id": "S35",
+      "title": "绿色阶梯三角与人物收束",
+      "start": 197.133333,
+      "end": 201.3,
+      "seconds": 4.166667,
+      "motion": 5.299,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "T"
+      ],
+      "principalSubjects": [
+        "T"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "T": "主要"
+      },
+      "frame": "白底上绿色分层三角在左，白脸小人在右，最后抬手指向图形。",
+      "fight": "人物先侧视绿色层级图，后改变手臂姿态指向它；构图停住结束。",
+      "beats": [
+        [
+          "197.133–201.300秒",
+          "人物先侧视绿色层级图，后改变手臂姿态指向它；构图停住结束。"
+        ]
+      ],
+      "cameraRead": "动画画幅与图层构图变化：人物先侧视绿色层级图，后改变手臂姿态指向它；构图停住结束。 不把人物运动、合成缩放或图形旋转当作真实摄影机运动。",
+      "spatial": "左图右人，黑轮廓统一；三角是示意符号，未提供具体量化刻度。",
+      "audio": "按用户要求不听辨；画面字幕不等于听辨结果。",
+      "onscreenText": "左上固定片名，底部白色烧录字幕。标题及局部图文以原帧为准。",
+      "remake": "【新作设计】人物先侧视绿色层级图，后改变手臂姿态指向它；构图停住结束。 保留信息主次与状态顺序，替换为新文案和原创角色，文字后期校对；不生成声音。",
+      "note": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。 本报告35个单元是便于回看的分析分段，部分切在形变或滑移过程中，不等于已认证的摄影镜头数。",
+      "rhythm": "close",
+      "rhythmNote": "人物先侧视绿色层级图，后改变手臂姿态指向它；构图停住结束。",
+      "frames": {
+        "a": {
+          "src": "frames/S35a.jpg",
+          "time": 197.76,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 3037696,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 197.76666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x155e0dba0] n:   0 pts:3037696 pts_time:197.766667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:279A33D5 plane_checksum:[A0E6B9CD 6410B4B8 CECEC532] mean:[202 126 123] stdev:[55.1 10.5 17.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 197.766666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 197.76,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        },
+        "b": {
+          "src": "frames/S35b.jpg",
+          "time": 200.67,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 3082496,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 200.68333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x11e905140] n:   0 pts:3082496 pts_time:200.683333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:2560x1440 i:P iskey:0 type:B checksum:28E5DCB0 plane_checksum:[4D8767A4 EAE3B48B 1F03C072] mean:[201 126 123] stdev:[56.2 10.4 17.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 200.683333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 200.67,
+            "sourceSha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+          }
+        }
+      }
+    }
+  ],
+  "report": {
+    "title": "心气散了的人，其实一眼就能看出来",
+    "actionLabel": "画面变化过程",
+    "shotHeading": "35个视觉回看单元",
+    "peopleHeading": "角色与图形主体",
+    "peopleIntro": "依据可见造型索引，不确认真实身份；同一段内不同表情可归同一角色。",
+    "intro": "重点：抽象状态如何成为可见动作；三段画风分别记录。全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+    "badge": "动效辅助理解",
+    "cameraIntro": "全片提示词按真实源时间回看；区间含解释图形、角色动画与转场。",
+    "audioFallback": "声音按用户要求不分析。",
+    "kicker": "FREDTALK SHOTS / 逐帧研究",
+    "headline": "心气散了的人，其实一眼就能看出来",
+    "analysisHeading": "把观察拆成可用的关系",
+    "statsHeading": "镜头长度与景别分布",
+    "promptIntro": "时间轴版逐段写明景别、机位、运镜、动作和结束状态。共同设定与分段方案可单独复制。",
+    "promptGuides": [
+      "先提供与本片对应的人物和场景参考，确认外观、数量与相对位置。",
+      "按时间窗安排镜头；同一动作窗内连续完成起势、应对、接触或状态变化。",
+      "生成后检查动作衔接、空间方向、人物身份与状态的跨镜连续性。"
+    ]
+  },
+  "media": [
+    {
+      "src": "preview-web.mp4",
+      "label": "完整轻量预览 · 960×540 · H.264/AAC · 30fps",
+      "details": "201.3秒，与原片视频时间轴一致；本机2560×1440原片不公开。"
+    }
+  ]
+}

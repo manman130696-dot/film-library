@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "76bce9f154ae8f53d3ea310b5921c670e12820e2f32ce3632fa7c93dd86c1aa1",
+  "source_digest": "a8aa1997f34f8ef23e1cf6da5c737b572f703ca816213528dc29b214a8a0d6ad",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 361,
+  "entry_count": 378,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1305 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c01",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c01",
+      "title": "姿态先变，标题后成立",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "00:00.000–00:02.733",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 0,
+        "end": 2.733333
+      },
+      "purpose_ids": [
+        "compare",
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把“状态变化”先交给身体轮廓，标题承担命名。"
+      },
+      "observation": "人物先挺胸，再弯腰垂臂；红黄标题字在旁补齐。",
+      "understanding": "把“状态变化”先交给身体轮廓，标题承担命名。",
+      "scene": "状态引入、人物变化、前后对照。",
+      "fun": "先精神后垮下形成短促反差。",
+      "visual_observations": {
+        "视觉风格": "纹理背景与彩色扁平卡通。人物先挺胸，再弯腰垂臂；红黄标题字在旁补齐。",
+        "人物与物件造型": "人物先挺胸，再弯腰垂臂；红黄标题字在旁补齐。",
+        "材质与纹理": "背景可见旧纸颗粒、暗角与边框；成片外观不足以证明实物材质或制作软件。",
+        "配色": "低对比灰褐/橄榄/紫色纹理底，蓝衣绿裤、红黄文字或粉色符号；段落分别记录。 为视觉近似，未测量色值或比例。",
+        "构图与空间": "人物先挺胸，再弯腰垂臂；红黄标题字在旁补齐。",
+        "动效方式": "人物先挺胸，再弯腰垂臂；红黄标题字在旁补齐。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "运动节奏": "先建立主形，再逐项添加或改变状态，完整结果停读。把“状态变化”先交给身体轮廓，标题承担命名。",
+        "文字与图形设计": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "心气｜视觉风格参考",
+        "心气｜人物与物件造型参考",
+        "心气｜材质与纹理参考",
+        "心气｜配色参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考",
+        "心气｜运动节奏参考",
+        "心气｜文字与图形设计参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；状态引入、人物变化、前后对照。"
+      },
+      "search_aliases": [
+        "姿态对照",
+        "概念解释",
+        "标题"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c01-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 0,
+        "end": 2.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c02",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c02",
+      "title": "身体往前，心停在原地",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "00:15.000–00:22.400",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 15,
+        "end": 22.4
+      },
+      "purpose_ids": [
+        "compare",
+        "explain",
+        "mood"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用可见步态和低落面部，让外部动作与内部状态出现差别。"
+      },
+      "observation": "侧脸低落后改为全身迈步，字幕将身体前进与心停住并置。",
+      "understanding": "用可见步态和低落面部，让外部动作与内部状态出现差别。",
+      "scene": "机械重复、惯性行动、表面正常。",
+      "fun": "观众看到“在动”却读到“停住”，形成语义反差。",
+      "visual_observations": {
+        "人物与物件造型": "侧脸低落后改为全身迈步，字幕将身体前进与心停住并置。",
+        "构图与空间": "侧脸低落后改为全身迈步，字幕将身体前进与心停住并置。",
+        "动效方式": "侧脸低落后改为全身迈步，字幕将身体前进与心停住并置。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "运动节奏": "先建立主形，再逐项添加或改变状态，完整结果停读。用可见步态和低落面部，让外部动作与内部状态出现差别。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "methods": [
+        "心气｜人物与物件造型参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考",
+        "心气｜运动节奏参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；机械重复、惯性行动、表面正常。"
+      },
+      "search_aliases": [
+        "内外反差",
+        "行走循环",
+        "心理状态"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c02-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 15,
+        "end": 22.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c03",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c03",
+      "title": "螺旋把人物卷到深处",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "00:22.400–00:24.667",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 22.4,
+        "end": 24.666667
+      },
+      "purpose_ids": [
+        "explain",
+        "mood",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "表现情绪与氛围",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用尺寸下降与曲线包围，把抽象卷入转成空间关系。"
+      },
+      "observation": "紫底橙色螺旋占幅，小人物沿弯曲路径变小。",
+      "understanding": "用尺寸下降与曲线包围，把抽象卷入转成空间关系。",
+      "scene": "越陷越深、反复循环、失去方向。",
+      "fun": "大螺旋与小身体带来夸张失衡。",
+      "visual_observations": {
+        "配色": "低对比灰褐/橄榄/紫色纹理底，蓝衣绿裤、红黄文字或粉色符号；段落分别记录。 为视觉近似，未测量色值或比例。",
+        "构图与空间": "紫底橙色螺旋占幅，小人物沿弯曲路径变小。",
+        "动效方式": "紫底橙色螺旋占幅，小人物沿弯曲路径变小。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "转场与画面衔接": "紫底橙色螺旋占幅，小人物沿弯曲路径变小。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "心气｜配色参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考",
+        "心气｜转场与画面衔接参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；越陷越深、反复循环、失去方向。"
+      },
+      "search_aliases": [
+        "螺旋",
+        "尺度对比",
+        "被卷入"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c03-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 22.4,
+        "end": 24.666667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c04",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c04",
+      "title": "图形从身体周围移到眼睛内部",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "00:28.333–00:32.233",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 28.333333,
+        "end": 32.233333
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize",
+        "mood"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把外部包围转成局部容纳，集中注意力到主体内部感受。"
+      },
+      "observation": "粉色字母碎片先环绕抱头人物，随后出现在黑眼睛局部。",
+      "understanding": "把外部包围转成局部容纳，集中注意力到主体内部感受。",
+      "scene": "困扰入侵、信息占据、注意力过载。",
+      "fun": "意料之外地把眼睛当成微型显示窗。",
+      "visual_observations": {
+        "人物与物件造型": "粉色字母碎片先环绕抱头人物，随后出现在黑眼睛局部。",
+        "构图与空间": "粉色字母碎片先环绕抱头人物，随后出现在黑眼睛局部。",
+        "动效方式": "粉色字母碎片先环绕抱头人物，随后出现在黑眼睛局部。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "文字与图形设计": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+        "转场与画面衔接": "粉色字母碎片先环绕抱头人物，随后出现在黑眼睛局部。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "心气｜人物与物件造型参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考",
+        "心气｜文字与图形设计参考",
+        "心气｜转场与画面衔接参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；困扰入侵、信息占据、注意力过载。"
+      },
+      "search_aliases": [
+        "眼睛容器",
+        "符号包围",
+        "局部放大"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c04-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 28.333333,
+        "end": 32.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c05",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c05",
+      "title": "同一个人被分成观察者与屏幕形象",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "00:35.300–00:42.133",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 35.3,
+        "end": 42.133333
+      },
+      "purpose_ids": [
+        "compare",
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "通过容器把现实角色与念头形象分开，不增加新的现实人物。"
+      },
+      "observation": "侧背人物凝视发光矩形中的自己，随后左右泡泡容纳两种头像。",
+      "understanding": "通过容器把现实角色与念头形象分开，不增加新的现实人物。",
+      "scene": "内心独白、选择犹豫、行动与想法对照。",
+      "fun": "一个人同时占据不同叙述层。",
+      "visual_observations": {
+        "构图与空间": "侧背人物凝视发光矩形中的自己，随后左右泡泡容纳两种头像。",
+        "动效方式": "侧背人物凝视发光矩形中的自己，随后左右泡泡容纳两种头像。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "文字与图形设计": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考",
+        "心气｜文字与图形设计参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；内心独白、选择犹豫、行动与想法对照。"
+      },
+      "search_aliases": [
+        "屏幕嵌套",
+        "思考泡泡",
+        "自我对照"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c05-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 35.3,
+        "end": 42.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c06",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c06",
+      "title": "小人物与醒目环带表现退回原地",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "00:42.133–00:49.733",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 42.133333,
+        "end": 49.733333
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize",
+        "mood"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先收紧姿态，再用空间圈定强调活动范围。"
+      },
+      "observation": "抱膝近景之后，人物缩小居中，外围灰色椭圆带变成红圈。",
+      "understanding": "先收紧姿态，再用空间圈定强调活动范围。",
+      "scene": "困住、退出行动、范围受限。",
+      "fun": "大留白中的小人物与红圈产生视觉落差。",
+      "visual_observations": {
+        "人物与物件造型": "抱膝近景之后，人物缩小居中，外围灰色椭圆带变成红圈。",
+        "配色": "低对比灰褐/橄榄/紫色纹理底，蓝衣绿裤、红黄文字或粉色符号；段落分别记录。 为视觉近似，未测量色值或比例。",
+        "构图与空间": "抱膝近景之后，人物缩小居中，外围灰色椭圆带变成红圈。",
+        "动效方式": "抱膝近景之后，人物缩小居中，外围灰色椭圆带变成红圈。 具体先后状态见真实采样帧；精确曲线未确认。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "心气｜人物与物件造型参考",
+        "心气｜配色参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；困住、退出行动、范围受限。"
+      },
+      "search_aliases": [
+        "收缩姿态",
+        "圈定",
+        "退缩"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c06-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 42.133333,
+        "end": 49.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c07",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c07",
+      "title": "乱线团与大色块交接",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "01:07.600–01:12.000",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 67.6,
+        "end": 72
+      },
+      "purpose_ids": [
+        "mood",
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先以杂乱度表现纠结，再借同一色系的形状把画面接走。"
+      },
+      "observation": "深蓝线团在圆边界内变化，蓝灰大圆弧覆盖后露出小人物。",
+      "understanding": "先以杂乱度表现纠结，再借同一色系的形状把画面接走。",
+      "scene": "混乱转入解释、章节换挡、心理议题转场。",
+      "fun": "局部线团突然被巨大形状接管，尺度变化明显。",
+      "visual_observations": {
+        "视觉风格": "留白蓝灰线描动画。深蓝线团在圆边界内变化，蓝灰大圆弧覆盖后露出小人物。",
+        "材质与纹理": "背景可见旧纸颗粒、暗角与边框；成片外观不足以证明实物材质或制作软件。",
+        "配色": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+        "动效方式": "深蓝线团在圆边界内变化，蓝灰大圆弧覆盖后露出小人物。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "转场与画面衔接": "深蓝线团在圆边界内变化，蓝灰大圆弧覆盖后露出小人物。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "心气｜视觉风格参考",
+        "心气｜材质与纹理参考",
+        "心气｜配色参考",
+        "心气｜动效方式参考",
+        "心气｜转场与画面衔接参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；混乱转入解释、章节换挡、心理议题转场。"
+      },
+      "search_aliases": [
+        "乱线",
+        "覆盖转场",
+        "形状接力"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c07-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 67.6,
+        "end": 72,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c08",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c08",
+      "title": "影子长成巨大压力形体",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "01:12.000–01:20.900",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 72,
+        "end": 80.9
+      },
+      "purpose_ids": [
+        "explain",
+        "compare",
+        "mood"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "保留人物锚点，把不可见压力交给与他相连的影子。"
+      },
+      "observation": "小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。",
+      "understanding": "保留人物锚点，把不可见压力交给与他相连的影子。",
+      "scene": "心理负担、担忧被放大、内心与外表反差。",
+      "fun": "影子不再服从普通投影规律，形成超现实关系。",
+      "visual_observations": {
+        "视觉风格": "留白蓝灰线描动画。小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。",
+        "人物与物件造型": "小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。",
+        "配色": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+        "构图与空间": "小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。",
+        "动效方式": "小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "运动节奏": "先建立主形，再逐项添加或改变状态，完整结果停读。保留人物锚点，把不可见压力交给与他相连的影子。",
+        "转场与画面衔接": "小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "心气｜视觉风格参考",
+        "心气｜人物与物件造型参考",
+        "心气｜配色参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考",
+        "心气｜运动节奏参考",
+        "心气｜转场与画面衔接参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；心理负担、担忧被放大、内心与外表反差。"
+      },
+      "search_aliases": [
+        "影子拟人",
+        "尺度对比",
+        "心理负担"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c08-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 72,
+        "end": 80.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c09",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c09",
+      "title": "实色主体与空心人群",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "01:20.900–01:29.900",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 80.9,
+        "end": 89.9
+      },
+      "purpose_ids": [
+        "compare",
+        "explain",
+        "mood"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用填充差异区分被讲述的人与外部视线。"
+      },
+      "observation": "蓝发实色人物居中，低对比空心人形从四周逐项出现。",
+      "understanding": "用填充差异区分被讲述的人与外部视线。",
+      "scene": "被围观、群体与个体、外界评价。",
+      "fun": "外围只有轮廓，视觉上像群体意见而非独立主角。",
+      "visual_observations": {
+        "人物与物件造型": "蓝发实色人物居中，低对比空心人形从四周逐项出现。",
+        "配色": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+        "构图与空间": "蓝发实色人物居中，低对比空心人形从四周逐项出现。",
+        "动效方式": "蓝发实色人物居中，低对比空心人形从四周逐项出现。 具体先后状态见真实采样帧；精确曲线未确认。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "心气｜人物与物件造型参考",
+        "心气｜配色参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；被围观、群体与个体、外界评价。"
+      },
+      "search_aliases": [
+        "空心群像",
+        "主次区分",
+        "旁观"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c09-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 80.9,
+        "end": 89.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c10",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c10",
+      "title": "头发区域分舱，感受逐项积累",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "01:29.900–01:44.500",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 89.9,
+        "end": 104.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "mood"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把多个抽象感受放进同一容器，观众可看到从一种到多种的累加。"
+      },
+      "observation": "蓝发近脸的头发区域先后长出白色小舱，内含笑脸、雨云与不同神情。",
+      "understanding": "把多个抽象感受放进同一容器，观众可看到从一种到多种的累加。",
+      "scene": "复杂感受、累积经历、脑内信息、多个念头。",
+      "fun": "头像内部成为一座情绪小房间，局部有小故事。",
+      "visual_observations": {
+        "视觉风格": "留白蓝灰线描动画。蓝发近脸的头发区域先后长出白色小舱，内含笑脸、雨云与不同神情。",
+        "人物与物件造型": "蓝发近脸的头发区域先后长出白色小舱，内含笑脸、雨云与不同神情。",
+        "配色": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+        "构图与空间": "蓝发近脸的头发区域先后长出白色小舱，内含笑脸、雨云与不同神情。",
+        "动效方式": "蓝发近脸的头发区域先后长出白色小舱，内含笑脸、雨云与不同神情。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "运动节奏": "先建立主形，再逐项添加或改变状态，完整结果停读。把多个抽象感受放进同一容器，观众可看到从一种到多种的累加。",
+        "文字与图形设计": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "心气｜视觉风格参考",
+        "心气｜人物与物件造型参考",
+        "心气｜配色参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考",
+        "心气｜运动节奏参考",
+        "心气｜文字与图形设计参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；复杂感受、累积经历、脑内信息、多个念头。"
+      },
+      "search_aliases": [
+        "头部剖面",
+        "情绪分舱",
+        "逐项累积"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c10-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 89.9,
+        "end": 104.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c11",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c11",
+      "title": "碎线聚心，环线一圈圈沉积",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "01:44.500–01:55.500",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 104.5,
+        "end": 115.5
+      },
+      "purpose_ids": [
+        "process",
+        "explain",
+        "mood"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一核心不变，外圈增加，让反复累积得到可见的数量关系。"
+      },
+      "observation": "人物头像下移退出，短线汇到一个核心，随后外围持续增加不规则同心环。",
+      "understanding": "同一核心不变，外圈增加，让反复累积得到可见的数量关系。",
+      "scene": "长期积累、经历留下痕迹、影响叠加、过程解释。",
+      "fun": "上一画面的短线变成下一画面的结构，素材接力而非另开图。",
+      "visual_observations": {
+        "视觉风格": "留白蓝灰线描动画。人物头像下移退出，短线汇到一个核心，随后外围持续增加不规则同心环。",
+        "配色": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+        "构图与空间": "人物头像下移退出，短线汇到一个核心，随后外围持续增加不规则同心环。",
+        "动效方式": "人物头像下移退出，短线汇到一个核心，随后外围持续增加不规则同心环。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "运动节奏": "先建立主形，再逐项添加或改变状态，完整结果停读。同一核心不变，外圈增加，让反复累积得到可见的数量关系。",
+        "转场与画面衔接": "人物头像下移退出，短线汇到一个核心，随后外围持续增加不规则同心环。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "心气｜视觉风格参考",
+        "心气｜配色参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考",
+        "心气｜运动节奏参考",
+        "心气｜转场与画面衔接参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；长期积累、经历留下痕迹、影响叠加、过程解释。"
+      },
+      "search_aliases": [
+        "环线累积",
+        "沉积",
+        "抽象具象化",
+        "连续变形"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c11-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 104.5,
+        "end": 115.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c12",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c12",
+      "title": "双人倾听场景上方逐项补图标",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "01:55.500–02:09.800",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 115.5,
+        "end": 129.8
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "mood"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物保留情绪关系，图标承担较抽象的补充信息。"
+      },
+      "observation": "左侧白衣眼镜角色与右侧斜靠的蓝发人物同框，上方先后出现破心等圆框符号。",
+      "understanding": "人物保留情绪关系，图标承担较抽象的补充信息。",
+      "scene": "陪伴、倾听、建议列举、关系解释。",
+      "fun": "场景不用换，每次只在留白内补一个符号。",
+      "visual_observations": {
+        "人物与物件造型": "左侧白衣眼镜角色与右侧斜靠的蓝发人物同框，上方先后出现破心等圆框符号。",
+        "构图与空间": "左侧白衣眼镜角色与右侧斜靠的蓝发人物同框，上方先后出现破心等圆框符号。",
+        "动效方式": "左侧白衣眼镜角色与右侧斜靠的蓝发人物同框，上方先后出现破心等圆框符号。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "文字与图形设计": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "心气｜人物与物件造型参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考",
+        "心气｜文字与图形设计参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；陪伴、倾听、建议列举、关系解释。"
+      },
+      "search_aliases": [
+        "图标解释",
+        "留白",
+        "双人关系"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c12-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 115.5,
+        "end": 129.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c13",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c13",
+      "title": "大手托出更小的自己",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "02:09.800–02:21.800",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 129.8,
+        "end": 141.8
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "mood"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让一个抽象的内部关系变成大小相承的空间动作。"
+      },
+      "observation": "大侧脸旁手臂伸出，小脸在手边出现，更小轮廓沿右下方向继续重复。",
+      "understanding": "让一个抽象的内部关系变成大小相承的空间动作。",
+      "scene": "多重状态、照顾自己、层级关系、递进说明。",
+      "fun": "同一造型递归出现，像把内心版本逐一托住。",
+      "visual_observations": {
+        "人物与物件造型": "大侧脸旁手臂伸出，小脸在手边出现，更小轮廓沿右下方向继续重复。",
+        "构图与空间": "大侧脸旁手臂伸出，小脸在手边出现，更小轮廓沿右下方向继续重复。",
+        "动效方式": "大侧脸旁手臂伸出，小脸在手边出现，更小轮廓沿右下方向继续重复。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "运动节奏": "先建立主形，再逐项添加或改变状态，完整结果停读。让一个抽象的内部关系变成大小相承的空间动作。",
+        "转场与画面衔接": "大侧脸旁手臂伸出，小脸在手边出现，更小轮廓沿右下方向继续重复。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "心气｜人物与物件造型参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考",
+        "心气｜运动节奏参考",
+        "心气｜转场与画面衔接参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；多重状态、照顾自己、层级关系、递进说明。"
+      },
+      "search_aliases": [
+        "递归",
+        "大小层级",
+        "自我接纳"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c13-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 129.8,
+        "end": 141.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c14",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c14",
+      "title": "小成果累成爱心气泡包围",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "02:21.800–02:37.000",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 141.8,
+        "end": 157
+      },
+      "purpose_ids": [
+        "process",
+        "reveal",
+        "mood"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把多个微小结果逐一显现，最后焦点回到主体。"
+      },
+      "observation": "小人物居中，四周爱心气泡由少到多，停留后线框和心形碎散，人物仍保留。",
+      "understanding": "把多个微小结果逐一显现，最后焦点回到主体。",
+      "scene": "小成果、反馈累积、支持增加、积极结果。",
+      "fun": "不同尺寸的气泡错峰加入，构图逐步丰富而非同时炸满。",
+      "visual_observations": {
+        "配色": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+        "构图与空间": "小人物居中，四周爱心气泡由少到多，停留后线框和心形碎散，人物仍保留。",
+        "动效方式": "小人物居中，四周爱心气泡由少到多，停留后线框和心形碎散，人物仍保留。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "运动节奏": "先建立主形，再逐项添加或改变状态，完整结果停读。把多个微小结果逐一显现，最后焦点回到主体。",
+        "文字与图形设计": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+        "转场与画面衔接": "小人物居中，四周爱心气泡由少到多，停留后线框和心形碎散，人物仍保留。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "心气｜配色参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考",
+        "心气｜运动节奏参考",
+        "心气｜文字与图形设计参考",
+        "心气｜转场与画面衔接参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；小成果、反馈累积、支持增加、积极结果。"
+      },
+      "search_aliases": [
+        "正向反馈",
+        "气泡累积",
+        "错峰"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c14-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 141.8,
+        "end": 157,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c15",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c15",
+      "title": "脸部小窗接到床铺与台灯",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "02:37.000–02:54.333",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 157,
+        "end": 174.333333
+      },
+      "purpose_ids": [
+        "process",
+        "reveal",
+        "mood"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用表情变化承接观念，再把内心图标交回生活场景。"
+      },
+      "observation": "蓝发正脸由泪滴转抬眼，额头出现人形小窗；大头像向左移出后露出床铺和台灯。",
+      "understanding": "用表情变化承接观念，再把内心图标交回生活场景。",
+      "scene": "情绪缓和、从感受转行动、休息场景引入。",
+      "fun": "局部小窗与床铺的尺度差提供轻巧的画面转换。",
+      "visual_observations": {
+        "人物与物件造型": "蓝发正脸由泪滴转抬眼，额头出现人形小窗；大头像向左移出后露出床铺和台灯。",
+        "配色": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+        "构图与空间": "蓝发正脸由泪滴转抬眼，额头出现人形小窗；大头像向左移出后露出床铺和台灯。",
+        "动效方式": "蓝发正脸由泪滴转抬眼，额头出现人形小窗；大头像向左移出后露出床铺和台灯。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "转场与画面衔接": "蓝发正脸由泪滴转抬眼，额头出现人形小窗；大头像向左移出后露出床铺和台灯。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "心气｜人物与物件造型参考",
+        "心气｜配色参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考",
+        "心气｜转场与画面衔接参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；情绪缓和、从感受转行动、休息场景引入。"
+      },
+      "search_aliases": [
+        "情绪转变",
+        "额头小窗",
+        "场景让位"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c15-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 157,
+        "end": 174.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c16",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c16",
+      "title": "粗线漫画的脸中脸与镜像",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "03:01.567–03:07.600",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 181.566667,
+        "end": 187.6
+      },
+      "purpose_ids": [
+        "compare",
+        "explain",
+        "mood"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "容器和反射提供不同角度的自我对照。"
+      },
+      "observation": "橙底大头里嵌蓝色疲惫脸，后转为彩色思考云与镜子里外的重复表情。",
+      "understanding": "容器和反射提供不同角度的自我对照。",
+      "scene": "外在与内在、反思、状态对照。",
+      "fun": "外层脸包住内层脸、镜像重复，同一元素兼任叙事空间。",
+      "visual_observations": {
+        "视觉风格": "粗线漫画与色块/笔触混合。橙底大头里嵌蓝色疲惫脸，后转为彩色思考云与镜子里外的重复表情。",
+        "人物与物件造型": "橙底大头里嵌蓝色疲惫脸，后转为彩色思考云与镜子里外的重复表情。",
+        "配色": "粗黑轮廓，橙黄、青绿、蓝色分场，白脸与黄色小物强调。 为视觉近似，未测量色值或比例。",
+        "构图与空间": "橙底大头里嵌蓝色疲惫脸，后转为彩色思考云与镜子里外的重复表情。",
+        "动效方式": "橙底大头里嵌蓝色疲惫脸，后转为彩色思考云与镜子里外的重复表情。 具体先后状态见真实采样帧；精确曲线未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "心气｜视觉风格参考",
+        "心气｜人物与物件造型参考",
+        "心气｜配色参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；外在与内在、反思、状态对照。"
+      },
+      "search_aliases": [
+        "脸中脸",
+        "镜像",
+        "漫画"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c16-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 181.566667,
+        "end": 187.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "spirit-motion-c17",
+      "film_id": "spirit-motion",
+      "case_id": "spirit-motion-c17",
+      "title": "螺旋、奖物、镜子和冲浪的结果接力",
+      "work": "心气散了的人，其实一眼就能看出来｜解释型动效",
+      "source_range": {
+        "label": "03:07.600–03:17.133",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 187.6,
+        "end": 197.133333
+      },
+      "purpose_ids": [
+        "process",
+        "reveal",
+        "mood"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "结果、反思和继续前进分别用一个具体对象承接。"
+      },
+      "observation": "螺旋占幅后出现拿黄色杯状物的微笑小人，接镜前全身，再到波浪上的板和小人。",
+      "understanding": "结果、反思和继续前进分别用一个具体对象承接。",
+      "scene": "结果段落、恢复行动、面对变化、正向收束。",
+      "fun": "旋线接画面、镜子重复角色、浪面改变平衡，连续使用不同小比喻。",
+      "visual_observations": {
+        "视觉风格": "粗线漫画与色块/笔触混合。螺旋占幅后出现拿黄色杯状物的微笑小人，接镜前全身，再到波浪上的板和小人。",
+        "配色": "粗黑轮廓，橙黄、青绿、蓝色分场，白脸与黄色小物强调。 为视觉近似，未测量色值或比例。",
+        "构图与空间": "螺旋占幅后出现拿黄色杯状物的微笑小人，接镜前全身，再到波浪上的板和小人。",
+        "动效方式": "螺旋占幅后出现拿黄色杯状物的微笑小人，接镜前全身，再到波浪上的板和小人。 具体先后状态见真实采样帧；精确曲线未确认。",
+        "转场与画面衔接": "螺旋占幅后出现拿黄色杯状物的微笑小人，接镜前全身，再到波浪上的板和小人。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "心气｜视觉风格参考",
+        "心气｜配色参考",
+        "心气｜构图与空间参考",
+        "心气｜动效方式参考",
+        "心气｜转场与画面衔接参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "原创角色、与新文案对应的简单图标、明确的状态关系；结果段落、恢复行动、面对变化、正向收束。"
+      },
+      "search_aliases": [
+        "结果递进",
+        "转场",
+        "动作隐喻"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/evidence/spirit-motion-c17-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/spirit-motion-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/spirit-motion.html#spirit-motion-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=spirit-motion&case=spirit-motion-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/spirit-motion/preview-web.mp4",
+        "start": 187.6,
+        "end": 197.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
       "prompt_available": true
     },
     {

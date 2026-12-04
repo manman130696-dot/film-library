@@ -1,0 +1,2173 @@
+[
+  {
+    "id": "spirit-motion-c01",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "姿态先变，标题后成立",
+    "start": 0,
+    "end": 2.733333,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c01-1.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "姿态对照",
+      "概念解释",
+      "标题"
+    ],
+    "structure": "人物先挺胸，再弯腰垂臂；红黄标题字在旁补齐。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "人物先挺胸，再弯腰垂臂；红黄标题字在旁补齐。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "把“状态变化”先交给身体轮廓，标题承担命名。 趣味性：先精神后垮下形成短促反差。",
+    "apply": "【新作设计】原创卡通人物居中，脚下固定椭圆影；先挺胸握拳，再肩背下沉、手臂垂下。两侧标题按语义分组出现，最后留出完整阅读时间。背景用低对比旧纸纹理，红色标主题、浅黄标连接词，不复制原片具体字形。",
+    "visualAnnotations": {
+      "summary": "人物先挺胸，再弯腰垂臂；红黄标题字在旁补齐。",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "searchTags": [
+        "姿态对照",
+        "概念解释",
+        "标题"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "纹理背景与彩色扁平卡通。人物先挺胸，再弯腰垂臂；红黄标题字在旁补齐。",
+          "tags": [
+            "视觉风格",
+            "姿态对照",
+            "概念解释"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "人物先挺胸，再弯腰垂臂；红黄标题字在旁补齐。",
+          "tags": [
+            "人物与物件造型",
+            "姿态对照",
+            "概念解释"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "texture",
+          "description": "背景可见旧纸颗粒、暗角与边框；成片外观不足以证明实物材质或制作软件。",
+          "tags": [
+            "材质与纹理",
+            "姿态对照",
+            "概念解释"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "低对比灰褐/橄榄/紫色纹理底，蓝衣绿裤、红黄文字或粉色符号；段落分别记录。 为视觉近似，未测量色值或比例。",
+          "tags": [
+            "配色",
+            "姿态对照",
+            "概念解释"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "人物先挺胸，再弯腰垂臂；红黄标题字在旁补齐。",
+          "tags": [
+            "构图与空间",
+            "姿态对照",
+            "概念解释"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "人物先挺胸，再弯腰垂臂；红黄标题字在旁补齐。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "姿态对照",
+            "概念解释"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "先建立主形，再逐项添加或改变状态，完整结果停读。把“状态变化”先交给身体轮廓，标题承担命名。",
+          "tags": [
+            "运动节奏",
+            "姿态对照",
+            "概念解释"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+          "tags": [
+            "文字与图形设计",
+            "姿态对照",
+            "概念解释"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c01-0.jpg",
+          "time": 0.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c01-1.jpg",
+          "time": 1.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c01-2.jpg",
+          "time": 2.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c01",
+        "start": 0,
+        "end": 2.733333,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c02",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "身体往前，心停在原地",
+    "start": 15,
+    "end": 22.4,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c02-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "内外反差",
+      "行走循环",
+      "心理状态"
+    ],
+    "structure": "侧脸低落后改为全身迈步，字幕将身体前进与心停住并置。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "侧脸低落后改为全身迈步，字幕将身体前进与心停住并置。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "用可见步态和低落面部，让外部动作与内部状态出现差别。 趣味性：观众看到“在动”却读到“停住”，形成语义反差。",
+    "apply": "【新作设计】同一原创人物先给低落侧脸，再切全身慢走；步态继续，肩背和视线保持低垂。背景保持稳定，重要词后期叠排。只表现新文案指定的内外差别，避免凭人物表情暗示医学诊断。",
+    "visualAnnotations": {
+      "summary": "侧脸低落后改为全身迈步，字幕将身体前进与心停住并置。",
+      "borrowScope": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "searchTags": [
+        "内外反差",
+        "行走循环",
+        "心理状态"
+      ],
+      "dimensions": [
+        {
+          "key": "subjects",
+          "description": "侧脸低落后改为全身迈步，字幕将身体前进与心停住并置。",
+          "tags": [
+            "人物与物件造型",
+            "内外反差",
+            "行走循环"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "侧脸低落后改为全身迈步，字幕将身体前进与心停住并置。",
+          "tags": [
+            "构图与空间",
+            "内外反差",
+            "行走循环"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "侧脸低落后改为全身迈步，字幕将身体前进与心停住并置。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "内外反差",
+            "行走循环"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "先建立主形，再逐项添加或改变状态，完整结果停读。用可见步态和低落面部，让外部动作与内部状态出现差别。",
+          "tags": [
+            "运动节奏",
+            "内外反差",
+            "行走循环"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c02-0.jpg",
+          "time": 15.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c02-1.jpg",
+          "time": 19.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c02-2.jpg",
+          "time": 20.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c02-3.jpg",
+          "time": 22.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c02",
+        "start": 15,
+        "end": 22.4,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c03",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "螺旋把人物卷到深处",
+    "start": 22.4,
+    "end": 24.666667,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c03-1.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "螺旋",
+      "尺度对比",
+      "被卷入"
+    ],
+    "structure": "紫底橙色螺旋占幅，小人物沿弯曲路径变小。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "紫底橙色螺旋占幅，小人物沿弯曲路径变小。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "用尺寸下降与曲线包围，把抽象卷入转成空间关系。 趣味性：大螺旋与小身体带来夸张失衡。",
+    "apply": "【新作设计】紫色背景上画一条橙色连续螺旋，让原创人物沿曲线向内移动并逐渐缩小。保持人物轮廓可识别，末端停在内圈，随后由中性底接走。旋线承担图形运动，不添加真实摄影机环绕。",
+    "visualAnnotations": {
+      "summary": "紫底橙色螺旋占幅，小人物沿弯曲路径变小。",
+      "borrowScope": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "螺旋",
+        "尺度对比",
+        "被卷入"
+      ],
+      "dimensions": [
+        {
+          "key": "color",
+          "description": "低对比灰褐/橄榄/紫色纹理底，蓝衣绿裤、红黄文字或粉色符号；段落分别记录。 为视觉近似，未测量色值或比例。",
+          "tags": [
+            "配色",
+            "螺旋",
+            "尺度对比"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "紫底橙色螺旋占幅，小人物沿弯曲路径变小。",
+          "tags": [
+            "构图与空间",
+            "螺旋",
+            "尺度对比"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "紫底橙色螺旋占幅，小人物沿弯曲路径变小。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "螺旋",
+            "尺度对比"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "紫底橙色螺旋占幅，小人物沿弯曲路径变小。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。",
+          "tags": [
+            "转场与画面衔接",
+            "螺旋",
+            "尺度对比"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c03-0.jpg",
+          "time": 23.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c03-1.jpg",
+          "time": 24.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c03",
+        "start": 22.4,
+        "end": 24.666667,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c04",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "图形从身体周围移到眼睛内部",
+    "start": 28.333333,
+    "end": 32.233333,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c04-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "眼睛容器",
+      "符号包围",
+      "局部放大"
+    ],
+    "structure": "粉色字母碎片先环绕抱头人物，随后出现在黑眼睛局部。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "粉色字母碎片先环绕抱头人物，随后出现在黑眼睛局部。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "把外部包围转成局部容纳，集中注意力到主体内部感受。 趣味性：意料之外地把眼睛当成微型显示窗。",
+    "apply": "【新作设计】原创卡通人物抱头，少量粉色抽象字符沿身体外围经过；再以合成尺度变化推到眼睛，字符在黑色眼形窗口内继续运动。前后使用同组字符和方向，字形不承担正文阅读，字幕放在独立安全区。",
+    "visualAnnotations": {
+      "summary": "粉色字母碎片先环绕抱头人物，随后出现在黑眼睛局部。",
+      "borrowScope": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "眼睛容器",
+        "符号包围",
+        "局部放大"
+      ],
+      "dimensions": [
+        {
+          "key": "subjects",
+          "description": "粉色字母碎片先环绕抱头人物，随后出现在黑眼睛局部。",
+          "tags": [
+            "人物与物件造型",
+            "眼睛容器",
+            "符号包围"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "粉色字母碎片先环绕抱头人物，随后出现在黑眼睛局部。",
+          "tags": [
+            "构图与空间",
+            "眼睛容器",
+            "符号包围"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "粉色字母碎片先环绕抱头人物，随后出现在黑眼睛局部。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "眼睛容器",
+            "符号包围"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+          "tags": [
+            "文字与图形设计",
+            "眼睛容器",
+            "符号包围"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "粉色字母碎片先环绕抱头人物，随后出现在黑眼睛局部。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。",
+          "tags": [
+            "转场与画面衔接",
+            "眼睛容器",
+            "符号包围"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c04-0.jpg",
+          "time": 29.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c04-1.jpg",
+          "time": 30.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c04-2.jpg",
+          "time": 31.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c04-3.jpg",
+          "time": 32.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c04",
+        "start": 28.333333,
+        "end": 32.233333,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c05",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "同一个人被分成观察者与屏幕形象",
+    "start": 35.3,
+    "end": 42.133333,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c05-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "屏幕嵌套",
+      "思考泡泡",
+      "自我对照"
+    ],
+    "structure": "侧背人物凝视发光矩形中的自己，随后左右泡泡容纳两种头像。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "侧背人物凝视发光矩形中的自己，随后左右泡泡容纳两种头像。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "通过容器把现实角色与念头形象分开，不增加新的现实人物。 趣味性：一个人同时占据不同叙述层。",
+    "apply": "【新作设计】先用侧背原创人物占画面左侧，让右侧矩形小窗播放他的另一状态；之后撤去小窗，改为头部两侧思考泡泡，各容纳一种清楚不同的神情。中心人物保持同一身份，外框和泡泡分别标明叙述层，不让三个头像互相遮挡。",
+    "visualAnnotations": {
+      "summary": "侧背人物凝视发光矩形中的自己，随后左右泡泡容纳两种头像。",
+      "borrowScope": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "searchTags": [
+        "屏幕嵌套",
+        "思考泡泡",
+        "自我对照"
+      ],
+      "dimensions": [
+        {
+          "key": "composition",
+          "description": "侧背人物凝视发光矩形中的自己，随后左右泡泡容纳两种头像。",
+          "tags": [
+            "构图与空间",
+            "屏幕嵌套",
+            "思考泡泡"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "侧背人物凝视发光矩形中的自己，随后左右泡泡容纳两种头像。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "屏幕嵌套",
+            "思考泡泡"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+          "tags": [
+            "文字与图形设计",
+            "屏幕嵌套",
+            "思考泡泡"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c05-0.jpg",
+          "time": 36.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c05-1.jpg",
+          "time": 38.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c05-2.jpg",
+          "time": 40.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c05-3.jpg",
+          "time": 42.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c05",
+        "start": 35.3,
+        "end": 42.133333,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c06",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "小人物与醒目环带表现退回原地",
+    "start": 42.133333,
+    "end": 49.733333,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c06-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "收缩姿态",
+      "圈定",
+      "退缩"
+    ],
+    "structure": "抱膝近景之后，人物缩小居中，外围灰色椭圆带变成红圈。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "抱膝近景之后，人物缩小居中，外围灰色椭圆带变成红圈。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "先收紧姿态，再用空间圈定强调活动范围。 趣味性：大留白中的小人物与红圈产生视觉落差。",
+    "apply": "【新作设计】原创人物由抱膝近景切成留白中的小全身，脚下落点不变。外围先出现低对比椭圆，随后用一段红色加强轮廓，停留让人看清中心与边界。红圈只标关系，不画成未经解释的数据进度。",
+    "visualAnnotations": {
+      "summary": "抱膝近景之后，人物缩小居中，外围灰色椭圆带变成红圈。",
+      "borrowScope": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式"
+      ],
+      "searchTags": [
+        "收缩姿态",
+        "圈定",
+        "退缩"
+      ],
+      "dimensions": [
+        {
+          "key": "subjects",
+          "description": "抱膝近景之后，人物缩小居中，外围灰色椭圆带变成红圈。",
+          "tags": [
+            "人物与物件造型",
+            "收缩姿态",
+            "圈定"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "低对比灰褐/橄榄/紫色纹理底，蓝衣绿裤、红黄文字或粉色符号；段落分别记录。 为视觉近似，未测量色值或比例。",
+          "tags": [
+            "配色",
+            "收缩姿态",
+            "圈定"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "抱膝近景之后，人物缩小居中，外围灰色椭圆带变成红圈。",
+          "tags": [
+            "构图与空间",
+            "收缩姿态",
+            "圈定"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "抱膝近景之后，人物缩小居中，外围灰色椭圆带变成红圈。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "收缩姿态",
+            "圈定"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c06-0.jpg",
+          "time": 44.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c06-1.jpg",
+          "time": 47.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c06-2.jpg",
+          "time": 48.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c06-3.jpg",
+          "time": 49.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c06",
+        "start": 42.133333,
+        "end": 49.733333,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c07",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "乱线团与大色块交接",
+    "start": 67.6,
+    "end": 72,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c07-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "乱线",
+      "覆盖转场",
+      "形状接力"
+    ],
+    "structure": "深蓝线团在圆边界内变化，蓝灰大圆弧覆盖后露出小人物。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "深蓝线团在圆边界内变化，蓝灰大圆弧覆盖后露出小人物。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "先以杂乱度表现纠结，再借同一色系的形状把画面接走。 趣味性：局部线团突然被巨大形状接管，尺度变化明显。",
+    "apply": "【新作设计】浅蓝白底中央放一团手绘深蓝线，轮廓持续小幅重画，保持不规则。让同色系大圆弧从左侧覆盖线团，再向右移开露出小人物；覆盖前后保持背景色关系，避免无意义闪白。",
+    "visualAnnotations": {
+      "summary": "深蓝线团在圆边界内变化，蓝灰大圆弧覆盖后露出小人物。",
+      "borrowScope": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "乱线",
+        "覆盖转场",
+        "形状接力"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "留白蓝灰线描动画。深蓝线团在圆边界内变化，蓝灰大圆弧覆盖后露出小人物。",
+          "tags": [
+            "视觉风格",
+            "乱线",
+            "覆盖转场"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "texture",
+          "description": "背景可见旧纸颗粒、暗角与边框；成片外观不足以证明实物材质或制作软件。",
+          "tags": [
+            "材质与纹理",
+            "乱线",
+            "覆盖转场"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+          "tags": [
+            "配色",
+            "乱线",
+            "覆盖转场"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "深蓝线团在圆边界内变化，蓝灰大圆弧覆盖后露出小人物。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "乱线",
+            "覆盖转场"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "深蓝线团在圆边界内变化，蓝灰大圆弧覆盖后露出小人物。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。",
+          "tags": [
+            "转场与画面衔接",
+            "乱线",
+            "覆盖转场"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c07-0.jpg",
+          "time": 68.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c07-1.jpg",
+          "time": 70.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c07-2.jpg",
+          "time": 71.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c07-3.jpg",
+          "time": 72.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c07",
+        "start": 67.6,
+        "end": 72,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c08",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "影子长成巨大压力形体",
+    "start": 72,
+    "end": 80.9,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c08-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "影子拟人",
+      "尺度对比",
+      "心理负担"
+    ],
+    "structure": "小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "保留人物锚点，把不可见压力交给与他相连的影子。 趣味性：影子不再服从普通投影规律，形成超现实关系。",
+    "apply": "【新作设计】浅蓝白背景中让原创小人物站在画面右侧，脚底伸出深蓝长影。先沿地面拉长，再把影子上半部缓慢立起成抽象双臂形体；脚部连接不断开。人物随后抬手护头，影子落稳后停读。借鉴尺度和状态关系，不宣称真实光学投影。",
+    "visualAnnotations": {
+      "summary": "小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "影子拟人",
+        "尺度对比",
+        "心理负担"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "留白蓝灰线描动画。小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。",
+          "tags": [
+            "视觉风格",
+            "影子拟人",
+            "尺度对比"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。",
+          "tags": [
+            "人物与物件造型",
+            "影子拟人",
+            "尺度对比"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+          "tags": [
+            "配色",
+            "影子拟人",
+            "尺度对比"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。",
+          "tags": [
+            "构图与空间",
+            "影子拟人",
+            "尺度对比"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "影子拟人",
+            "尺度对比"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "先建立主形，再逐项添加或改变状态，完整结果停读。保留人物锚点，把不可见压力交给与他相连的影子。",
+          "tags": [
+            "运动节奏",
+            "影子拟人",
+            "尺度对比"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "小人物脚边的深蓝长影从贴地状态弯起，变成高举双臂的大影子，人物抱头。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。",
+          "tags": [
+            "转场与画面衔接",
+            "影子拟人",
+            "尺度对比"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c08-0.jpg",
+          "time": 74.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c08-1.jpg",
+          "time": 75.25,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c08-2.jpg",
+          "time": 78.25,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c08-3.jpg",
+          "time": 79.5,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c08",
+        "start": 72,
+        "end": 80.9,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c09",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "实色主体与空心人群",
+    "start": 80.9,
+    "end": 89.9,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c09-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "空心群像",
+      "主次区分",
+      "旁观"
+    ],
+    "structure": "蓝发实色人物居中，低对比空心人形从四周逐项出现。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "蓝发实色人物居中，低对比空心人形从四周逐项出现。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "用填充差异区分被讲述的人与外部视线。 趣味性：外围只有轮廓，视觉上像群体意见而非独立主角。",
+    "apply": "【新作设计】用蓝色头发和黑裤锁定中心原创人物，四周陆续描出低对比细线人形，先左右再后方。群体只留轮廓，不增加抢眼表情或身份细节。中心人物始终最清楚，字幕和脸部不被遮挡；最后让外围轮廓淡去或简化。",
+    "visualAnnotations": {
+      "summary": "蓝发实色人物居中，低对比空心人形从四周逐项出现。",
+      "borrowScope": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式"
+      ],
+      "searchTags": [
+        "空心群像",
+        "主次区分",
+        "旁观"
+      ],
+      "dimensions": [
+        {
+          "key": "subjects",
+          "description": "蓝发实色人物居中，低对比空心人形从四周逐项出现。",
+          "tags": [
+            "人物与物件造型",
+            "空心群像",
+            "主次区分"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+          "tags": [
+            "配色",
+            "空心群像",
+            "主次区分"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "蓝发实色人物居中，低对比空心人形从四周逐项出现。",
+          "tags": [
+            "构图与空间",
+            "空心群像",
+            "主次区分"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "蓝发实色人物居中，低对比空心人形从四周逐项出现。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "空心群像",
+            "主次区分"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c09-0.jpg",
+          "time": 81.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c09-1.jpg",
+          "time": 83.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c09-2.jpg",
+          "time": 85.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c09-3.jpg",
+          "time": 89.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c09",
+        "start": 80.9,
+        "end": 89.9,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c10",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "头发区域分舱，感受逐项积累",
+    "start": 89.9,
+    "end": 104.5,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c10-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "头部剖面",
+      "情绪分舱",
+      "逐项累积"
+    ],
+    "structure": "蓝发近脸的头发区域先后长出白色小舱，内含笑脸、雨云与不同神情。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "蓝发近脸的头发区域先后长出白色小舱，内含笑脸、雨云与不同神情。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "把多个抽象感受放进同一容器，观众可看到从一种到多种的累加。 趣味性：头像内部成为一座情绪小房间，局部有小故事。",
+    "apply": "【新作设计】原创蓝发人物近脸固定在左中部，将头发大色块作为容器。先揭示一枚白色圆角小舱，内放简单笑脸；再错峰补雨云、低落小人等独立小舱。每新增一舱先让观众读懂，再补下一舱，最后外围增加少量短线。图标语义按新文案确定，不把示意图做成脑科学解剖。",
+    "visualAnnotations": {
+      "summary": "蓝发近脸的头发区域先后长出白色小舱，内含笑脸、雨云与不同神情。",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "searchTags": [
+        "头部剖面",
+        "情绪分舱",
+        "逐项累积"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "留白蓝灰线描动画。蓝发近脸的头发区域先后长出白色小舱，内含笑脸、雨云与不同神情。",
+          "tags": [
+            "视觉风格",
+            "头部剖面",
+            "情绪分舱"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "蓝发近脸的头发区域先后长出白色小舱，内含笑脸、雨云与不同神情。",
+          "tags": [
+            "人物与物件造型",
+            "头部剖面",
+            "情绪分舱"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+          "tags": [
+            "配色",
+            "头部剖面",
+            "情绪分舱"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "蓝发近脸的头发区域先后长出白色小舱，内含笑脸、雨云与不同神情。",
+          "tags": [
+            "构图与空间",
+            "头部剖面",
+            "情绪分舱"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "蓝发近脸的头发区域先后长出白色小舱，内含笑脸、雨云与不同神情。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "头部剖面",
+            "情绪分舱"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "先建立主形，再逐项添加或改变状态，完整结果停读。把多个抽象感受放进同一容器，观众可看到从一种到多种的累加。",
+          "tags": [
+            "运动节奏",
+            "头部剖面",
+            "情绪分舱"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+          "tags": [
+            "文字与图形设计",
+            "头部剖面",
+            "情绪分舱"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c10-0.jpg",
+          "time": 95.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c10-1.jpg",
+          "time": 96.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c10-2.jpg",
+          "time": 97.75,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c10-3.jpg",
+          "time": 99.5,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c10-4.jpg",
+          "time": 103.5,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c10",
+        "start": 89.9,
+        "end": 104.5,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c11",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "碎线聚心，环线一圈圈沉积",
+    "start": 104.5,
+    "end": 115.5,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c11-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "环线累积",
+      "沉积",
+      "抽象具象化",
+      "连续变形"
+    ],
+    "structure": "人物头像下移退出，短线汇到一个核心，随后外围持续增加不规则同心环。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "人物头像下移退出，短线汇到一个核心，随后外围持续增加不规则同心环。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "同一核心不变，外圈增加，让反复累积得到可见的数量关系。 趣味性：上一画面的短线变成下一画面的结构，素材接力而非另开图。",
+    "apply": "【新作设计】浅蓝白底上，让深浅蓝碎线从头像周围离开，汇向中央小点；头像退到画外。以小点为固定锚，一圈一圈画出不规则闭合线，每圈略有手绘偏差，深浅蓝交替。完成后整体向上移，露出下一场景。保留聚合—加层—停读—交接，环数只作新作示意，不冒充统计。",
+    "visualAnnotations": {
+      "summary": "人物头像下移退出，短线汇到一个核心，随后外围持续增加不规则同心环。",
+      "borrowScope": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "环线累积",
+        "沉积",
+        "抽象具象化",
+        "连续变形"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "留白蓝灰线描动画。人物头像下移退出，短线汇到一个核心，随后外围持续增加不规则同心环。",
+          "tags": [
+            "视觉风格",
+            "环线累积",
+            "沉积"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+          "tags": [
+            "配色",
+            "环线累积",
+            "沉积"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "人物头像下移退出，短线汇到一个核心，随后外围持续增加不规则同心环。",
+          "tags": [
+            "构图与空间",
+            "环线累积",
+            "沉积"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "人物头像下移退出，短线汇到一个核心，随后外围持续增加不规则同心环。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "环线累积",
+            "沉积"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "先建立主形，再逐项添加或改变状态，完整结果停读。同一核心不变，外圈增加，让反复累积得到可见的数量关系。",
+          "tags": [
+            "运动节奏",
+            "环线累积",
+            "沉积"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "人物头像下移退出，短线汇到一个核心，随后外围持续增加不规则同心环。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。",
+          "tags": [
+            "转场与画面衔接",
+            "环线累积",
+            "沉积"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c11-0.jpg",
+          "time": 105.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c11-1.jpg",
+          "time": 107.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c11-2.jpg",
+          "time": 108.5,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c11-3.jpg",
+          "time": 111.5,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c11-4.jpg",
+          "time": 114.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c11",
+        "start": 104.5,
+        "end": 115.5,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c12",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "双人倾听场景上方逐项补图标",
+    "start": 115.5,
+    "end": 129.8,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c12-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "图标解释",
+      "留白",
+      "双人关系"
+    ],
+    "structure": "左侧白衣眼镜角色与右侧斜靠的蓝发人物同框，上方先后出现破心等圆框符号。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "左侧白衣眼镜角色与右侧斜靠的蓝发人物同框，上方先后出现破心等圆框符号。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "人物保留情绪关系，图标承担较抽象的补充信息。 趣味性：场景不用换，每次只在留白内补一个符号。",
+    "apply": "【新作设计】下方两端放原创倾听者与被倾听者，保持姿态与位置，留出上方大面积空白。每条新文案只加入一个线描圆框符号，例如破心或握手，符号和人物保持统一蓝灰笔触。出现后停读，再补下一项，不复制真实医疗身份或资质暗示。",
+    "visualAnnotations": {
+      "summary": "左侧白衣眼镜角色与右侧斜靠的蓝发人物同框，上方先后出现破心等圆框符号。",
+      "borrowScope": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "searchTags": [
+        "图标解释",
+        "留白",
+        "双人关系"
+      ],
+      "dimensions": [
+        {
+          "key": "subjects",
+          "description": "左侧白衣眼镜角色与右侧斜靠的蓝发人物同框，上方先后出现破心等圆框符号。",
+          "tags": [
+            "人物与物件造型",
+            "图标解释",
+            "留白"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "左侧白衣眼镜角色与右侧斜靠的蓝发人物同框，上方先后出现破心等圆框符号。",
+          "tags": [
+            "构图与空间",
+            "图标解释",
+            "留白"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "左侧白衣眼镜角色与右侧斜靠的蓝发人物同框，上方先后出现破心等圆框符号。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "图标解释",
+            "留白"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+          "tags": [
+            "文字与图形设计",
+            "图标解释",
+            "留白"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c12-0.jpg",
+          "time": 118.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c12-1.jpg",
+          "time": 122.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c12-2.jpg",
+          "time": 125.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c12-3.jpg",
+          "time": 129.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c12",
+        "start": 115.5,
+        "end": 129.8,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c13",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "大手托出更小的自己",
+    "start": 129.8,
+    "end": 141.8,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c13-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "递归",
+      "大小层级",
+      "自我接纳"
+    ],
+    "structure": "大侧脸旁手臂伸出，小脸在手边出现，更小轮廓沿右下方向继续重复。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "大侧脸旁手臂伸出，小脸在手边出现，更小轮廓沿右下方向继续重复。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "让一个抽象的内部关系变成大小相承的空间动作。 趣味性：同一造型递归出现，像把内心版本逐一托住。",
+    "apply": "【新作设计】原创蓝发侧脸位于左上，手臂从下方平稳伸向右侧。手边先长出第二个较小同款脸，再向右下补更小轮廓；各脸闭眼保持柔和姿态，尺寸逐级递减，手形和脸不穿插。停住完整关系后用少量色点衔接下一画面。",
+    "visualAnnotations": {
+      "summary": "大侧脸旁手臂伸出，小脸在手边出现，更小轮廓沿右下方向继续重复。",
+      "borrowScope": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "递归",
+        "大小层级",
+        "自我接纳"
+      ],
+      "dimensions": [
+        {
+          "key": "subjects",
+          "description": "大侧脸旁手臂伸出，小脸在手边出现，更小轮廓沿右下方向继续重复。",
+          "tags": [
+            "人物与物件造型",
+            "递归",
+            "大小层级"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "大侧脸旁手臂伸出，小脸在手边出现，更小轮廓沿右下方向继续重复。",
+          "tags": [
+            "构图与空间",
+            "递归",
+            "大小层级"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "大侧脸旁手臂伸出，小脸在手边出现，更小轮廓沿右下方向继续重复。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "递归",
+            "大小层级"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "先建立主形，再逐项添加或改变状态，完整结果停读。让一个抽象的内部关系变成大小相承的空间动作。",
+          "tags": [
+            "运动节奏",
+            "递归",
+            "大小层级"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "大侧脸旁手臂伸出，小脸在手边出现，更小轮廓沿右下方向继续重复。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。",
+          "tags": [
+            "转场与画面衔接",
+            "递归",
+            "大小层级"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c13-0.jpg",
+          "time": 132.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c13-1.jpg",
+          "time": 134.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c13-2.jpg",
+          "time": 136.25,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c13-3.jpg",
+          "time": 139.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c13",
+        "start": 129.8,
+        "end": 141.8,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c14",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "小成果累成爱心气泡包围",
+    "start": 141.8,
+    "end": 157,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c14-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "正向反馈",
+      "气泡累积",
+      "错峰"
+    ],
+    "structure": "小人物居中，四周爱心气泡由少到多，停留后线框和心形碎散，人物仍保留。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "小人物居中，四周爱心气泡由少到多，停留后线框和心形碎散，人物仍保留。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "把多个微小结果逐一显现，最后焦点回到主体。 趣味性：不同尺寸的气泡错峰加入，构图逐步丰富而非同时炸满。",
+    "apply": "【新作设计】浅蓝白底中间保留原创小人物，先在头旁加一枚小爱心对话框，继而在左右下方错峰加入不同尺寸框。各框与人物留出呼吸空间，完整状态停读，再让心形碎散、框线淡出，中心人物不消失。所有成果名称以真实新文案为准，不凭空量化。",
+    "visualAnnotations": {
+      "summary": "小人物居中，四周爱心气泡由少到多，停留后线框和心形碎散，人物仍保留。",
+      "borrowScope": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "正向反馈",
+        "气泡累积",
+        "错峰"
+      ],
+      "dimensions": [
+        {
+          "key": "color",
+          "description": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+          "tags": [
+            "配色",
+            "正向反馈",
+            "气泡累积"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "小人物居中，四周爱心气泡由少到多，停留后线框和心形碎散，人物仍保留。",
+          "tags": [
+            "构图与空间",
+            "正向反馈",
+            "气泡累积"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "小人物居中，四周爱心气泡由少到多，停留后线框和心形碎散，人物仍保留。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "正向反馈",
+            "气泡累积"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "先建立主形，再逐项添加或改变状态，完整结果停读。把多个微小结果逐一显现，最后焦点回到主体。",
+          "tags": [
+            "运动节奏",
+            "正向反馈",
+            "气泡累积"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+          "tags": [
+            "文字与图形设计",
+            "正向反馈",
+            "气泡累积"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "小人物居中，四周爱心气泡由少到多，停留后线框和心形碎散，人物仍保留。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。",
+          "tags": [
+            "转场与画面衔接",
+            "正向反馈",
+            "气泡累积"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c14-0.jpg",
+          "time": 144.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c14-1.jpg",
+          "time": 146.75,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c14-2.jpg",
+          "time": 149.5,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c14-3.jpg",
+          "time": 152.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c14-4.jpg",
+          "time": 154.5,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c14",
+        "start": 141.8,
+        "end": 157,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c15",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "脸部小窗接到床铺与台灯",
+    "start": 157,
+    "end": 174.333333,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c15-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "情绪转变",
+      "额头小窗",
+      "场景让位"
+    ],
+    "structure": "蓝发正脸由泪滴转抬眼，额头出现人形小窗；大头像向左移出后露出床铺和台灯。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "蓝发正脸由泪滴转抬眼，额头出现人形小窗；大头像向左移出后露出床铺和台灯。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "用表情变化承接观念，再把内心图标交回生活场景。 趣味性：局部小窗与床铺的尺度差提供轻巧的画面转换。",
+    "apply": "【新作设计】先给原创蓝发人物闭眼近脸，少量泪滴落下后逐渐收起，眼睛抬起；在额头右上开一个小门形窗口，容纳简笔人影。停读后让大头像向左退出，斜置床铺与小台灯从右侧接入。保持蓝灰色系，末端暖光只用作转场。",
+    "visualAnnotations": {
+      "summary": "蓝发正脸由泪滴转抬眼，额头出现人形小窗；大头像向左移出后露出床铺和台灯。",
+      "borrowScope": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "情绪转变",
+        "额头小窗",
+        "场景让位"
+      ],
+      "dimensions": [
+        {
+          "key": "subjects",
+          "description": "蓝发正脸由泪滴转抬眼，额头出现人形小窗；大头像向左移出后露出床铺和台灯。",
+          "tags": [
+            "人物与物件造型",
+            "情绪转变",
+            "额头小窗"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "浅蓝白背景，深蓝灰轮廓、蓝灰头发、黑色下装；小舱白底。 为视觉近似，未测量色值或比例。",
+          "tags": [
+            "配色",
+            "情绪转变",
+            "额头小窗"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "蓝发正脸由泪滴转抬眼，额头出现人形小窗；大头像向左移出后露出床铺和台灯。",
+          "tags": [
+            "构图与空间",
+            "情绪转变",
+            "额头小窗"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "蓝发正脸由泪滴转抬眼，额头出现人形小窗；大头像向左移出后露出床铺和台灯。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "情绪转变",
+            "额头小窗"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "蓝发正脸由泪滴转抬眼，额头出现人形小窗；大头像向左移出后露出床铺和台灯。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。",
+          "tags": [
+            "转场与画面衔接",
+            "情绪转变",
+            "额头小窗"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c15-0.jpg",
+          "time": 158.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c15-1.jpg",
+          "time": 163.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c15-2.jpg",
+          "time": 166.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c15-3.jpg",
+          "time": 171.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c15-4.jpg",
+          "time": 173.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c15",
+        "start": 157,
+        "end": 174.333333,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c16",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "粗线漫画的脸中脸与镜像",
+    "start": 181.566667,
+    "end": 187.6,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c16-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "脸中脸",
+      "镜像",
+      "漫画"
+    ],
+    "structure": "橙底大头里嵌蓝色疲惫脸，后转为彩色思考云与镜子里外的重复表情。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "橙底大头里嵌蓝色疲惫脸，后转为彩色思考云与镜子里外的重复表情。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "容器和反射提供不同角度的自我对照。 趣味性：外层脸包住内层脸、镜像重复，同一元素兼任叙事空间。",
+    "apply": "【新作设计】另起一套统一的粗黑线漫画风格：橙底白色大头容纳蓝色低落脸，外围少量裂纹形短线；下一镜暖黄底改为彩色思考云；再切室内镜子，保持镜内外同一角色的姿态和视线方向。只借关系，角色外观原创，不混入前段细线人物。",
+    "visualAnnotations": {
+      "summary": "橙底大头里嵌蓝色疲惫脸，后转为彩色思考云与镜子里外的重复表情。",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式"
+      ],
+      "searchTags": [
+        "脸中脸",
+        "镜像",
+        "漫画"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "粗线漫画与色块/笔触混合。橙底大头里嵌蓝色疲惫脸，后转为彩色思考云与镜子里外的重复表情。",
+          "tags": [
+            "视觉风格",
+            "脸中脸",
+            "镜像"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "橙底大头里嵌蓝色疲惫脸，后转为彩色思考云与镜子里外的重复表情。",
+          "tags": [
+            "人物与物件造型",
+            "脸中脸",
+            "镜像"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "粗黑轮廓，橙黄、青绿、蓝色分场，白脸与黄色小物强调。 为视觉近似，未测量色值或比例。",
+          "tags": [
+            "配色",
+            "脸中脸",
+            "镜像"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "橙底大头里嵌蓝色疲惫脸，后转为彩色思考云与镜子里外的重复表情。",
+          "tags": [
+            "构图与空间",
+            "脸中脸",
+            "镜像"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "橙底大头里嵌蓝色疲惫脸，后转为彩色思考云与镜子里外的重复表情。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "脸中脸",
+            "镜像"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c16-0.jpg",
+          "time": 182.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c16-1.jpg",
+          "time": 184.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c16-2.jpg",
+          "time": 186.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c16-3.jpg",
+          "time": 187.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c16",
+        "start": 181.566667,
+        "end": 187.6,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  },
+  {
+    "id": "spirit-motion-c17",
+    "videoId": "spirit-motion",
+    "kind": "packaging",
+    "title": "螺旋、奖物、镜子和冲浪的结果接力",
+    "start": 187.6,
+    "end": 197.133333,
+    "image": "reports/spirit-motion/evidence/spirit-motion-c17-2.jpg",
+    "tags": [
+      "辅助理解",
+      "动效辅助",
+      "解释型动画",
+      "结果递进",
+      "转场",
+      "动作隐喻"
+    ],
+    "structure": "螺旋占幅后出现拿黄色杯状物的微笑小人，接镜前全身，再到波浪上的板和小人。",
+    "typography": "左上固定片名、下方白色字幕；局部标题、字母与图标独立分层。",
+    "motion": "螺旋占幅后出现拿黄色杯状物的微笑小人，接镜前全身，再到波浪上的板和小人。 具体先后状态见真实采样帧；精确曲线未确认。",
+    "why": "结果、反思和继续前进分别用一个具体对象承接。 趣味性：旋线接画面、镜子重复角色、浪面改变平衡，连续使用不同小比喻。",
+    "apply": "【新作设计】采用同一套原创粗线漫画人物。先用蓝绿螺旋占满画面并退出，露出拿黄色奖物的微笑角色；下一镜让角色对镜并缩小版面显出室内，随后切到层叠蓝浪上的黄色板，人物张臂保持平衡。每个画面只留一个主动作和一条准确字幕，按新作逻辑衔接。",
+    "visualAnnotations": {
+      "summary": "螺旋占幅后出现拿黄色杯状物的微笑小人，接镜前全身，再到波浪上的板和小人。",
+      "borrowScope": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "结果递进",
+        "转场",
+        "动作隐喻"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "粗线漫画与色块/笔触混合。螺旋占幅后出现拿黄色杯状物的微笑小人，接镜前全身，再到波浪上的板和小人。",
+          "tags": [
+            "视觉风格",
+            "结果递进",
+            "转场"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "粗黑轮廓，橙黄、青绿、蓝色分场，白脸与黄色小物强调。 为视觉近似，未测量色值或比例。",
+          "tags": [
+            "配色",
+            "结果递进",
+            "转场"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "螺旋占幅后出现拿黄色杯状物的微笑小人，接镜前全身，再到波浪上的板和小人。",
+          "tags": [
+            "构图与空间",
+            "结果递进",
+            "转场"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "螺旋占幅后出现拿黄色杯状物的微笑小人，接镜前全身，再到波浪上的板和小人。 具体先后状态见真实采样帧；精确曲线未确认。",
+          "tags": [
+            "动效方式",
+            "结果递进",
+            "转场"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "螺旋占幅后出现拿黄色杯状物的微笑小人，接镜前全身，再到波浪上的板和小人。 以形状、覆盖或尺度交接；实际过渡可包含镜内变形，不把回看分段一概称作硬切。",
+          "tags": [
+            "转场与画面衔接",
+            "结果递进",
+            "转场"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c17-0.jpg",
+          "time": 188.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c17-1.jpg",
+          "time": 190.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c17-2.jpg",
+          "time": 194.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        },
+        {
+          "image": "reports/spirit-motion/evidence/spirit-motion-c17-3.jpg",
+          "time": 196.0,
+          "caption": "原片源PTS采样；非严格切点帧"
+        }
+      ],
+      "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。",
+      "verificationStatus": "source_frames_reviewed",
+      "source": {
+        "filmId": "spirit-motion",
+        "caseId": "spirit-motion-c17",
+        "start": 187.6,
+        "end": 197.133333,
+        "report": "reports/spirit-motion/shots-report.html",
+        "sha256": "7f1fb89b78e734518f881a377319e9e8bb3690d54875f247517ea6167731166d"
+      },
+      "pending": [
+        "精确缓动与完整实时动态审美待核对",
+        "声音按用户要求不分析"
+      ]
+    },
+    "evidenceBasis": "全片0–201秒每秒源PTS采样已查看；67–82、96–117、132–155秒另查看0.25秒连续采样。画面状态与先后关系有据；精确缓动、完整实时动态审美和逐帧切点未认证。声音按用户既定要求不分析。"
+  }
+]
