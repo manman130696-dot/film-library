@@ -36,7 +36,7 @@ module.exports = async function checkPalettes(page) {
     await reference.waitFor();
     assert.equal(await page.locator('#detail-panel .palette-reference').count(),1);
     assert.equal(await reference.locator('.palette-group').count(),c.palette.groups.length);
-    assert.match(await reference.innerText(),/近似参考色/);
+    assert.match(await reference.innerText(),/近似(?:参考|设计)色/);
     await reference.locator('[data-copy-case]').click();
     const copied=await page.evaluate(()=>navigator.clipboard.readText());
     assert.ok(copied.includes(c.palette.groups[0].colors[0].hex));
@@ -46,3 +46,4 @@ module.exports = async function checkPalettes(page) {
   }
   console.log('PASS: nine grouped palette references, original source images/times, existing navigation and usable copied B-roll prompts');
 };
+

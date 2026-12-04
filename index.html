@@ -221,7 +221,18 @@ a.nav-button{text-decoration:none}.sidebar{overflow-y:auto}.resource-label{margi
   }
   function times(ts){return `<div class="time-buttons">${(ts||[]).slice(0,8).map(t=>`<button class="time-button" data-jump="${Number(t)}">${icon('play')}${clock(t)}</button>`).join('')}</div>`;}
   function updateDetailSave(){const b=$('#detail-save');b.classList.toggle('saved',isSaved(selected.id));b.setAttribute('aria-label',isSaved(selected.id)?'取消标记':'标记这部作品');b.setAttribute('aria-pressed',String(isSaved(selected.id)));}
-  function casePlan(c){if(c.kind==='palette')return `${selected.title}｜${c.title}\n\n${c.apply}`;return `${selected.title}｜${c.title}
+  function casePlan(c){if(c.kind==='palette')return `${selected.title}｜${c.title}
+
+配色参考 · 视觉近似设计色
+${c.palette.note||'色值为参考设计色，不代表原片像素测量或品牌标准。'}
+
+${c.palette.groups.map(group=>`${group.name}
+对标：${group.sourceTitle||c.title}（${clock(group.start)}–${clock(group.end)}）
+原画面观察：${group.observation||'参照本组原帧与来源记录。'}
+近似参考色：${group.colors.map(color=>`${color.role} ${color.hex}${color.use?'（'+color.use+'）':''}`).join('；')}
+新作建议比例：${group.proportions||'按新作主体与文字对比度调整，不代表原片面积测量。'}
+B镜用法：${group.broll||'结合本组来源画面与新作表达目的选择。'}
+制作提示词（设计建议）：${group.prompt||'结合本组色值、素材与新作文案设计。'}`).join('\n\n')}`;return `${selected.title}｜${c.title}
 原片位置：${clock(c.start)}–${clock(c.end)}
 
 原片观察
