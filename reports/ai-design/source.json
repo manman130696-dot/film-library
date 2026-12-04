@@ -1,0 +1,20 @@
+{
+  "brand": "Fredtalk Shots",
+  "sha256": "b621dffec5ebdf00f5d7fe8730b885c8d44cc78eab2753415bea7a0936e11282",
+  "previewPolicy": "仅前五分钟1280×720 H.264/AAC分析副本；localSource与sha256指此副本，fullSourceSha256指未改动的4K全片。",
+  "fullSourceDuration": 1520.233333,
+  "fullSourceWidth": 3840,
+  "fullSourceHeight": 2160,
+  "fullSourceSha256": "1f5eccf14ced3248fa8367713ce8fa747b711c4e6cf2ca5ff0d137428a0a3607",
+  "sourceRange": {
+    "start": 0,
+    "end": 300,
+    "offsetSeconds": 0
+  },
+  "publicPreview": "preview-web.mp4",
+  "publicRange": {
+    "start": 0,
+    "end": 300
+  },
+  "publicOriginal": "4K全片留在本机；站内只有00:00–05:00的960×540轻量截取。"
+}
