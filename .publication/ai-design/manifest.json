@@ -1,0 +1,1408 @@
+{
+  "film": "现在的大厂设计师，竟然已经把AI用成这样了…",
+  "baseCommit": "63f4de0f30255ced5bc5e80f655387a1299d575c",
+  "files": [
+    {
+      "path": ".github/scripts/check_ai_design.cjs",
+      "sha": "bf0415f84c05af3b704ddda0164b392b9b683e70",
+      "bytes": 4841
+    },
+    {
+      "path": ".github/scripts/check_dimension_summary.mjs",
+      "sha": "e5608d28b9385918246152dacc88d3d3cc61b478",
+      "bytes": 4512
+    },
+    {
+      "path": "README.md",
+      "sha": "d1c530ba98848c288352dcbd12f92448b6db5c8f",
+      "bytes": 10544
+    },
+    {
+      "path": "archive-loader.js",
+      "sha": "7943d12e54b65621d6d244f5bb17eb9508a6237c",
+      "bytes": 6322
+    },
+    {
+      "path": "dimensions-data.js",
+      "sha": "e0c11d4782aec23b707ff10f699e1eb70ba214e2",
+      "bytes": 1933683
+    },
+    {
+      "path": "dimensions.html",
+      "sha": "010451a9a5076cef19f6d3fbe520a7d9ddc71aa5",
+      "bytes": 81245
+    },
+    {
+      "path": "entries/ai-design.json",
+      "sha": "dd642dbcc872ba76c742473f1006ed1df1707aa5",
+      "bytes": 399368
+    },
+    {
+      "path": "index.html",
+      "sha": "124b20ac7805f38dfcbfb43b4d23620dec1097bb",
+      "bytes": 76401
+    },
+    {
+      "path": "read/films/ai-design.html",
+      "sha": "8de28a30aaf1a73d1542073186c84aed9e45cfbd",
+      "bytes": 91150
+    },
+    {
+      "path": "read/films/ai-design.json",
+      "sha": "860d1862a1890b6f0c24a3a93c203f45138cbec5",
+      "bytes": 105092
+    },
+    {
+      "path": "read/index.html",
+      "sha": "2a6d5bb599487c3df3c5a23cdc4db6f107ff4efe",
+      "bytes": 89350
+    },
+    {
+      "path": "read/index.json",
+      "sha": "d56197c675ba91695b2146732f5477eb15fb1b82",
+      "bytes": 321387
+    },
+    {
+      "path": "read/reference-index.json",
+      "sha": "3ca2ca7fcd04e99458caf593d2ce1751a5007d68",
+      "bytes": 216677
+    },
+    {
+      "path": "read/references.html",
+      "sha": "89dbc24c7fda2970609a3809dff0180276c7e1c3",
+      "bytes": 505966
+    },
+    {
+      "path": "read/references.json",
+      "sha": "1f71919eaa0d3abc7100ea88b2ccd6c83bb2276b",
+      "bytes": 1297988
+    },
+    {
+      "path": "reference-search-data.js",
+      "sha": "d8149ba91dac67bdf4159ee6790fb6e27b8d2fb3",
+      "bytes": 1090244
+    },
+    {
+      "path": "references/ai-design-groups.json",
+      "sha": "9fbec2b90a31da2e57142dde79821ddc75c6b7cc",
+      "bytes": 25319
+    },
+    {
+      "path": "references/dimension-editorial.tsv",
+      "sha": "417431fb393d0ac7cd6a8abac8c542e719317d08",
+      "bytes": 218190
+    },
+    {
+      "path": "references/search-purpose-editorial.json",
+      "sha": "f59e9b050e90b000f5308cbf0c4406d26dda78d5",
+      "bytes": 154443
+    },
+    {
+      "path": "reports/ai-design/analysis.json",
+      "sha": "23455c699584317c0478fcde6b59e5090c134fca",
+      "bytes": 11133
+    },
+    {
+      "path": "reports/ai-design/analysis.md",
+      "sha": "cae638470d960b49c2b11d0c8c1bc67108eba4f1",
+      "bytes": 8989
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c01-0.jpg",
+      "sha": "54a4f96dcf6485dd728d2680655a398ef0b227f4",
+      "bytes": 61499
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c01-1.jpg",
+      "sha": "69d2fe70da5e1dafa524c71edd85576a76db4ca2",
+      "bytes": 68552
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c02-0.jpg",
+      "sha": "2ba50457a0b6e1e61701f2f747f2b4d3cd348805",
+      "bytes": 76745
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c02-1.jpg",
+      "sha": "064ba35fde955df7e2ecf78082214f33ca33ab25",
+      "bytes": 81172
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c03-0.jpg",
+      "sha": "a218c8b7c9ad15cfb374be27b6322f28e792d558",
+      "bytes": 63486
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c03-1.jpg",
+      "sha": "03cfdc89ba978e69ba9cd21815ea5d6773a12231",
+      "bytes": 47128
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c04-0.jpg",
+      "sha": "ffd4db52206e5fee7709c6082e47157e1ec69219",
+      "bytes": 52101
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c04-1.jpg",
+      "sha": "7e66ab8d6659dd845b4a20a9cd365d7d3d06851d",
+      "bytes": 52053
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c05-0.jpg",
+      "sha": "f37caccf1f0b9dfdb9b6d5736ea8186b9542730e",
+      "bytes": 28494
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c05-1.jpg",
+      "sha": "05fb1d33e602ef2bff181a2df8df545e6be5ae22",
+      "bytes": 27987
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c06-0.jpg",
+      "sha": "658a65f61ceb65551f484b8fe065e1317a741293",
+      "bytes": 55027
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c06-1.jpg",
+      "sha": "3bcdab39d5888927b982b590292b07d8f576add9",
+      "bytes": 42289
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c07-0.jpg",
+      "sha": "ae0e84d66ba0004f46d31628a008468912192eab",
+      "bytes": 34204
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c07-1.jpg",
+      "sha": "72a6e0a0b47058b0f83dd3c6efdb0622f703ba6b",
+      "bytes": 40815
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c08-0.jpg",
+      "sha": "d91471b402f0465b6afe458e4a955a7f5a26c193",
+      "bytes": 38366
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c08-1.jpg",
+      "sha": "9b129aa2446ef43d445bac448d655ba8d0426e11",
+      "bytes": 32270
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c09-0.jpg",
+      "sha": "7a114d2fe5657e2379b05e86b9cdf0aec22260f0",
+      "bytes": 47664
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c09-1.jpg",
+      "sha": "582a6ecfe12b0f7324b48f5417723a7852663893",
+      "bytes": 54152
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c10-0.jpg",
+      "sha": "14ebb7ff610269b520f9bb7e86427821ac9dfcdd",
+      "bytes": 42557
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c10-1.jpg",
+      "sha": "9513e888752946fe167f5a836b6b061d9530a13b",
+      "bytes": 52198
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c11-0.jpg",
+      "sha": "2ed3a7f7321db4ba2b7cd86cba87e5964b55ce81",
+      "bytes": 45767
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c11-1.jpg",
+      "sha": "c9df88da1a4e9d6630f8dca96fafd8eb595787d6",
+      "bytes": 50915
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c12-0.jpg",
+      "sha": "ec7a2dc1a9e81d1f19502955b7d236cd106ead3a",
+      "bytes": 38596
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c12-1.jpg",
+      "sha": "036aae9b3170bacf798cb3a977535012fd300848",
+      "bytes": 49695
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c13-0.jpg",
+      "sha": "b3aa9fe8c1993c6542961217250be741169c6aa3",
+      "bytes": 43658
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c13-1.jpg",
+      "sha": "f8948bcab28c308fcae53ae2a4b7d0f85f6d0839",
+      "bytes": 50933
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c14-0.jpg",
+      "sha": "00ca162c97ce5e513f1046213b4bb6fdeee67097",
+      "bytes": 43665
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c14-1.jpg",
+      "sha": "52baa942343c5e58483a49bf5c5c3d4bbb67a941",
+      "bytes": 47258
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c15-0.jpg",
+      "sha": "2f01780710073f18fc9110a8e0c47555bf680ca2",
+      "bytes": 30879
+    },
+    {
+      "path": "reports/ai-design/evidence/ai-design-c15-1.jpg",
+      "sha": "53bf01221bbbcee76ba1e36e336d78a6da0b9123",
+      "bytes": 36011
+    },
+    {
+      "path": "reports/ai-design/extended-analysis.md",
+      "sha": "5f4864b9a8a23e0ba20623a47dd64b750b0eb472",
+      "bytes": 5366
+    },
+    {
+      "path": "reports/ai-design/frames/S01a.jpg",
+      "sha": "68e10a6484a822c6a2945a2cf7c6a130c6d36429",
+      "bytes": 8804
+    },
+    {
+      "path": "reports/ai-design/frames/S01b.jpg",
+      "sha": "68e10a6484a822c6a2945a2cf7c6a130c6d36429",
+      "bytes": 8804
+    },
+    {
+      "path": "reports/ai-design/frames/S02a.jpg",
+      "sha": "4447aac5a6ded468973bedfd5718ef3ab7e55592",
+      "bytes": 52739
+    },
+    {
+      "path": "reports/ai-design/frames/S02b.jpg",
+      "sha": "127ecc0e9b90dfc0cf67b72865ff392bd59bc072",
+      "bytes": 57622
+    },
+    {
+      "path": "reports/ai-design/frames/S03a.jpg",
+      "sha": "ae76aab670313f77fbb5704be2e4d06571b3cd3a",
+      "bytes": 60154
+    },
+    {
+      "path": "reports/ai-design/frames/S03b.jpg",
+      "sha": "869f8cff2277bd02855077e3306060a5fb7d12ba",
+      "bytes": 58859
+    },
+    {
+      "path": "reports/ai-design/frames/S04a.jpg",
+      "sha": "4ff48ab37c1758a1bbb4d8e22782249883972c80",
+      "bytes": 67325
+    },
+    {
+      "path": "reports/ai-design/frames/S04b.jpg",
+      "sha": "7164c36ab2a40cf8cf12c872a7b090ea7e2ba4c6",
+      "bytes": 73914
+    },
+    {
+      "path": "reports/ai-design/frames/S05a.jpg",
+      "sha": "bcea01f9ae0d4e6ff0687d89f3758501dca6d8a7",
+      "bytes": 60119
+    },
+    {
+      "path": "reports/ai-design/frames/S05b.jpg",
+      "sha": "6687108ca4f4d64f179f86f92bbfd0c26c36bb06",
+      "bytes": 69955
+    },
+    {
+      "path": "reports/ai-design/frames/S06a.jpg",
+      "sha": "454643a4792d75cc4a591eef50856987e7ae5536",
+      "bytes": 72753
+    },
+    {
+      "path": "reports/ai-design/frames/S06b.jpg",
+      "sha": "4196bfafcda426665bc5a68deeffdddaea5de9a6",
+      "bytes": 65786
+    },
+    {
+      "path": "reports/ai-design/frames/S07a.jpg",
+      "sha": "6c446ab87588d985403f0d800ceea526e6cab1aa",
+      "bytes": 51218
+    },
+    {
+      "path": "reports/ai-design/frames/S07b.jpg",
+      "sha": "2cd10b034ca67116f5d8fa38b19beaf45e248237",
+      "bytes": 50785
+    },
+    {
+      "path": "reports/ai-design/frames/S08a.jpg",
+      "sha": "be01eefdb8ca9b7ab325ab4d1852cfe04e903e8b",
+      "bytes": 60406
+    },
+    {
+      "path": "reports/ai-design/frames/S08b.jpg",
+      "sha": "6db634f1ef1e129f7afea0da5c1956f0366e7cc1",
+      "bytes": 59049
+    },
+    {
+      "path": "reports/ai-design/frames/S09a.jpg",
+      "sha": "1f71796dce02ed8b41071e1c37e46d3c159686ea",
+      "bytes": 56342
+    },
+    {
+      "path": "reports/ai-design/frames/S09b.jpg",
+      "sha": "dba5dbbfcb62468f4915fb4ef31325a53cd5b33d",
+      "bytes": 55866
+    },
+    {
+      "path": "reports/ai-design/frames/S10a.jpg",
+      "sha": "54f9321a530729b5cc519a60756a579b3ffbf62c",
+      "bytes": 53405
+    },
+    {
+      "path": "reports/ai-design/frames/S10b.jpg",
+      "sha": "f25c406d34273fd914d0a8a9005496307934c379",
+      "bytes": 50533
+    },
+    {
+      "path": "reports/ai-design/frames/S11a.jpg",
+      "sha": "cdcf4395855a9877a3adb45943574ffe323c4d72",
+      "bytes": 39561
+    },
+    {
+      "path": "reports/ai-design/frames/S11b.jpg",
+      "sha": "30f6b746ab2d8a4d84f898bb3a9bfb8cb888f765",
+      "bytes": 35534
+    },
+    {
+      "path": "reports/ai-design/frames/S12a.jpg",
+      "sha": "95afcb44db318f80cf8ac63c0020b988e079205d",
+      "bytes": 36768
+    },
+    {
+      "path": "reports/ai-design/frames/S12b.jpg",
+      "sha": "225c3a2a5113ec04dcf160299e2a17729bcb2c95",
+      "bytes": 36346
+    },
+    {
+      "path": "reports/ai-design/frames/S13a.jpg",
+      "sha": "7ce2ba74be6fd0972c4830d4eb0db79bc9239e72",
+      "bytes": 45801
+    },
+    {
+      "path": "reports/ai-design/frames/S13b.jpg",
+      "sha": "1783636ac1d99a7eb59766f4bb295b37aa85e9fa",
+      "bytes": 44754
+    },
+    {
+      "path": "reports/ai-design/frames/S14a.jpg",
+      "sha": "f155b8b03765396477cfb36687c6ae605b27dc64",
+      "bytes": 37715
+    },
+    {
+      "path": "reports/ai-design/frames/S14b.jpg",
+      "sha": "bc44dc065b82416877fd73bea63f58ab5c344dd1",
+      "bytes": 34954
+    },
+    {
+      "path": "reports/ai-design/frames/S15a.jpg",
+      "sha": "5afcc43a19a94446856cb23f71bd81177619280f",
+      "bytes": 55292
+    },
+    {
+      "path": "reports/ai-design/frames/S15b.jpg",
+      "sha": "74de72904b54b13840ae1d4c1660df4e6120ae21",
+      "bytes": 56931
+    },
+    {
+      "path": "reports/ai-design/frames/S16a.jpg",
+      "sha": "e1c7bcf5b7bdce502e46f3e23a32c328da32518a",
+      "bytes": 31802
+    },
+    {
+      "path": "reports/ai-design/frames/S16b.jpg",
+      "sha": "ef44d518a702722b7d3171175b12db8e493888d6",
+      "bytes": 31224
+    },
+    {
+      "path": "reports/ai-design/frames/S17a.jpg",
+      "sha": "fcb7847eaf34ab81e084fca73b07bd38685ee501",
+      "bytes": 52131
+    },
+    {
+      "path": "reports/ai-design/frames/S17b.jpg",
+      "sha": "21d8cb90cfde784075a09fc56593e8628f4dfbfb",
+      "bytes": 52473
+    },
+    {
+      "path": "reports/ai-design/frames/S18a.jpg",
+      "sha": "cb5d4f1270d64988e0dcd6756525a5c51f21587d",
+      "bytes": 57228
+    },
+    {
+      "path": "reports/ai-design/frames/S18b.jpg",
+      "sha": "cbd7e8efeaf01c0ebcb1353a1fa502251eb45991",
+      "bytes": 57667
+    },
+    {
+      "path": "reports/ai-design/frames/S19a.jpg",
+      "sha": "6be68da2111b1ad2ac650bbc48c06f4a84264d2c",
+      "bytes": 56224
+    },
+    {
+      "path": "reports/ai-design/frames/S19b.jpg",
+      "sha": "75559239182d564340d56b135c2c0586e7d1203d",
+      "bytes": 57988
+    },
+    {
+      "path": "reports/ai-design/frames/S20a.jpg",
+      "sha": "cb5cca9b4aacd63eac73e397b76814fcc1b8727d",
+      "bytes": 29678
+    },
+    {
+      "path": "reports/ai-design/frames/S20b.jpg",
+      "sha": "a2c75fe61c1784e71e0c47c9b6a8c6527de31f34",
+      "bytes": 29739
+    },
+    {
+      "path": "reports/ai-design/frames/S21a.jpg",
+      "sha": "fe9f3279ebb0a290bdee75898ec083eb20b7e218",
+      "bytes": 57901
+    },
+    {
+      "path": "reports/ai-design/frames/S21b.jpg",
+      "sha": "1b9a5f21202e2af442f43c8fe9df28a4fe666392",
+      "bytes": 57665
+    },
+    {
+      "path": "reports/ai-design/frames/S22a.jpg",
+      "sha": "fb5e9907976bfff6db4b6f9255a7b19071b95cff",
+      "bytes": 57951
+    },
+    {
+      "path": "reports/ai-design/frames/S22b.jpg",
+      "sha": "0ab6d7ccf9c8dc6916275e26744be19bc145addb",
+      "bytes": 58770
+    },
+    {
+      "path": "reports/ai-design/frames/S23a.jpg",
+      "sha": "d829f07ba22a2222b0a36cacc74836e8d74bb653",
+      "bytes": 38686
+    },
+    {
+      "path": "reports/ai-design/frames/S23b.jpg",
+      "sha": "a990ebf6c481a2b2085c34bfa55035b8e9bd56e8",
+      "bytes": 38679
+    },
+    {
+      "path": "reports/ai-design/frames/S24a.jpg",
+      "sha": "61c72419064dbe713ffc10a8eed9d745e94209d3",
+      "bytes": 38738
+    },
+    {
+      "path": "reports/ai-design/frames/S24b.jpg",
+      "sha": "a4ffdcfc32d83b39e5871b035b48be3fa7f073f1",
+      "bytes": 26187
+    },
+    {
+      "path": "reports/ai-design/frames/S25a.jpg",
+      "sha": "0631e84ad607a76510f82171e0f63f2eb207e6d0",
+      "bytes": 13973
+    },
+    {
+      "path": "reports/ai-design/frames/S25b.jpg",
+      "sha": "88ce6a2d57a131f44b52ba44e37e06916793e14e",
+      "bytes": 15253
+    },
+    {
+      "path": "reports/ai-design/frames/S26a.jpg",
+      "sha": "ee35538d74482dcd703ac88264e00145b16ba5bf",
+      "bytes": 70202
+    },
+    {
+      "path": "reports/ai-design/frames/S26b.jpg",
+      "sha": "492705496f824468c517b3c86da6d4afc7900312",
+      "bytes": 69864
+    },
+    {
+      "path": "reports/ai-design/frames/S27a.jpg",
+      "sha": "6b45ca7eacb064675c024cfda0e09e51c721bf01",
+      "bytes": 66390
+    },
+    {
+      "path": "reports/ai-design/frames/S27b.jpg",
+      "sha": "09353ad110563da1fcf4bc006a76aaba007764ac",
+      "bytes": 65582
+    },
+    {
+      "path": "reports/ai-design/frames/S28a.jpg",
+      "sha": "88f5fe76c8645cf0645a401f49c3c25464a8540a",
+      "bytes": 66025
+    },
+    {
+      "path": "reports/ai-design/frames/S28b.jpg",
+      "sha": "4bb3a9a5d336dc77bbaa6c1d38e5ac095b88f751",
+      "bytes": 84093
+    },
+    {
+      "path": "reports/ai-design/frames/S29a.jpg",
+      "sha": "32039fd31b2c9395d38d898d1abf1515255216fb",
+      "bytes": 50980
+    },
+    {
+      "path": "reports/ai-design/frames/S29b.jpg",
+      "sha": "320ac8a7c02c163e74e460692384a57aab362d7c",
+      "bytes": 68717
+    },
+    {
+      "path": "reports/ai-design/frames/S30a.jpg",
+      "sha": "de49c70b12993d06a5a0c81dfa43da889abcbfc9",
+      "bytes": 11100
+    },
+    {
+      "path": "reports/ai-design/frames/S30b.jpg",
+      "sha": "966eefcfecd386a7a90e181b1c09d7f79393c244",
+      "bytes": 66193
+    },
+    {
+      "path": "reports/ai-design/frames/S31a.jpg",
+      "sha": "068f8121dcfbfc67890507866555f560337508d8",
+      "bytes": 82531
+    },
+    {
+      "path": "reports/ai-design/frames/S31b.jpg",
+      "sha": "068f8121dcfbfc67890507866555f560337508d8",
+      "bytes": 82531
+    },
+    {
+      "path": "reports/ai-design/frames/S32a.jpg",
+      "sha": "0d3297ae021ea670f09e6b69ee99ced901213328",
+      "bytes": 83559
+    },
+    {
+      "path": "reports/ai-design/frames/S32b.jpg",
+      "sha": "d1474eb9d112f879e6217356e3ffd1d69bb3e8a1",
+      "bytes": 60042
+    },
+    {
+      "path": "reports/ai-design/frames/S33a.jpg",
+      "sha": "3122cc7d1488de526f9b252e098b8d70cd9e4116",
+      "bytes": 42957
+    },
+    {
+      "path": "reports/ai-design/frames/S33b.jpg",
+      "sha": "84abc3873b7f7d35f0de229d2a7217652802466b",
+      "bytes": 42902
+    },
+    {
+      "path": "reports/ai-design/frames/S34a.jpg",
+      "sha": "939c874743ab4a0185e773174e5be8ca522b8a61",
+      "bytes": 85845
+    },
+    {
+      "path": "reports/ai-design/frames/S34b.jpg",
+      "sha": "9a16ee1d4d1d68acb2c46d52485e3e813786f201",
+      "bytes": 84744
+    },
+    {
+      "path": "reports/ai-design/frames/S35a.jpg",
+      "sha": "bcd0291becf07da0e3093f5fc8302ebcb20c5290",
+      "bytes": 67606
+    },
+    {
+      "path": "reports/ai-design/frames/S35b.jpg",
+      "sha": "daf1338c3357d61780a422bc5f298f480c5a6b31",
+      "bytes": 68158
+    },
+    {
+      "path": "reports/ai-design/frames/S36a.jpg",
+      "sha": "2fea2c30a10d9a7feb049c5a85a386a9a6bc5e29",
+      "bytes": 57877
+    },
+    {
+      "path": "reports/ai-design/frames/S36b.jpg",
+      "sha": "72b578d88758bd2afc34fb5b44e2103ac585901b",
+      "bytes": 54651
+    },
+    {
+      "path": "reports/ai-design/frames/S37a.jpg",
+      "sha": "3b5eed685fb70de6361314be565c426fbd4b383d",
+      "bytes": 67452
+    },
+    {
+      "path": "reports/ai-design/frames/S37b.jpg",
+      "sha": "e5cc6d897810392fc6768fb7a53d7a8a6ac510fe",
+      "bytes": 51035
+    },
+    {
+      "path": "reports/ai-design/frames/S38a.jpg",
+      "sha": "2438956a4be0b0cafd461367bf0a0a964952bb66",
+      "bytes": 56032
+    },
+    {
+      "path": "reports/ai-design/frames/S38b.jpg",
+      "sha": "9b853bd6a244a46a5f1722374d0b24d28a10d9c3",
+      "bytes": 46687
+    },
+    {
+      "path": "reports/ai-design/frames/S39a.jpg",
+      "sha": "0bc57da7380fd9f4eb56eeb5dcb963ac7e9a369b",
+      "bytes": 53463
+    },
+    {
+      "path": "reports/ai-design/frames/S39b.jpg",
+      "sha": "43eba920f6b1a10b8f8e88695ce5ed1d2556697a",
+      "bytes": 53820
+    },
+    {
+      "path": "reports/ai-design/frames/S40a.jpg",
+      "sha": "1b1b92e9d83d8fbd75bf874f94aba150e02aa148",
+      "bytes": 42975
+    },
+    {
+      "path": "reports/ai-design/frames/S40b.jpg",
+      "sha": "b797a62156b660812d7385a88134e63e1fb7fb78",
+      "bytes": 43557
+    },
+    {
+      "path": "reports/ai-design/frames/S41a.jpg",
+      "sha": "a9e7fc5a17fd445a62c596a223887a52afa78681",
+      "bytes": 57179
+    },
+    {
+      "path": "reports/ai-design/frames/S41b.jpg",
+      "sha": "721aa7651552c83b973a3729729849ac6ccb9836",
+      "bytes": 50629
+    },
+    {
+      "path": "reports/ai-design/frames/S42a.jpg",
+      "sha": "0e5e3e44c5e807f82a924f397e6352642ff24298",
+      "bytes": 55506
+    },
+    {
+      "path": "reports/ai-design/frames/S42b.jpg",
+      "sha": "fdf1e9943d123ad377769f4efca50a458d4ef69c",
+      "bytes": 55305
+    },
+    {
+      "path": "reports/ai-design/frames/S43a.jpg",
+      "sha": "de67e13566874daba7da3bda74ce91b9c5351ae2",
+      "bytes": 53548
+    },
+    {
+      "path": "reports/ai-design/frames/S43b.jpg",
+      "sha": "b5afc37d9cf27a6b00c1ead7c59200a801c89c8e",
+      "bytes": 56711
+    },
+    {
+      "path": "reports/ai-design/frames/S44a.jpg",
+      "sha": "7cb1d40d21f0eaa3cb59e0d58ee3f8b65a5c089d",
+      "bytes": 60671
+    },
+    {
+      "path": "reports/ai-design/frames/S44b.jpg",
+      "sha": "e10de9e343802e7d18c617dddd73e91c1e1a75d0",
+      "bytes": 61528
+    },
+    {
+      "path": "reports/ai-design/frames/S45a.jpg",
+      "sha": "1999f331e7eb11f7dedbd5ad845a3852fbf043f2",
+      "bytes": 58447
+    },
+    {
+      "path": "reports/ai-design/frames/S45b.jpg",
+      "sha": "b39c576603621be62ae704ab2b6e31123bac6246",
+      "bytes": 58145
+    },
+    {
+      "path": "reports/ai-design/frames/S46a.jpg",
+      "sha": "e0ea8c4e556515e3990b6de608fe0105d20e4575",
+      "bytes": 56799
+    },
+    {
+      "path": "reports/ai-design/frames/S46b.jpg",
+      "sha": "3353e8ac1cdcdc71e5f88dba3b77e4e29db57952",
+      "bytes": 49101
+    },
+    {
+      "path": "reports/ai-design/frames/S47a.jpg",
+      "sha": "9f34be84da6c95510344e9ee19035530b13922d7",
+      "bytes": 57392
+    },
+    {
+      "path": "reports/ai-design/frames/S47b.jpg",
+      "sha": "4230ac3b2b0959e6eb0952bfebc3011346ef044c",
+      "bytes": 59850
+    },
+    {
+      "path": "reports/ai-design/frames/S48a.jpg",
+      "sha": "b8b8ac147fb779c9fa5394af1ca3f50ead08c83d",
+      "bytes": 34326
+    },
+    {
+      "path": "reports/ai-design/frames/S48b.jpg",
+      "sha": "0009c6fdcfa24b35566913058210f59c44425934",
+      "bytes": 34294
+    },
+    {
+      "path": "reports/ai-design/frames/S49a.jpg",
+      "sha": "7fd410bd291a676f6047905b1f8cd92d7b248057",
+      "bytes": 62470
+    },
+    {
+      "path": "reports/ai-design/frames/S49b.jpg",
+      "sha": "2a268a473ab0d3d6cd74e0b2b8b383f2ffe7cf10",
+      "bytes": 27600
+    },
+    {
+      "path": "reports/ai-design/frames/S50a.jpg",
+      "sha": "2e34111c20ed9f1ebe0ebe41e7a7483226c2042e",
+      "bytes": 63674
+    },
+    {
+      "path": "reports/ai-design/frames/S50b.jpg",
+      "sha": "6872eb07d1c3617a162d2a9d1cef15e0f7b88799",
+      "bytes": 61590
+    },
+    {
+      "path": "reports/ai-design/frames/S51a.jpg",
+      "sha": "a3bb8b7be61ae0f6a94b560dd2d7881d7719968b",
+      "bytes": 55918
+    },
+    {
+      "path": "reports/ai-design/frames/S51b.jpg",
+      "sha": "1ef6f00f80a3ea87283a64156dec6fd3cba3850a",
+      "bytes": 52223
+    },
+    {
+      "path": "reports/ai-design/frames/S52a.jpg",
+      "sha": "017e47e6bd753d951211b271ca10202d687538d2",
+      "bytes": 62793
+    },
+    {
+      "path": "reports/ai-design/frames/S52b.jpg",
+      "sha": "5defd023c09afc6bf81ca4508673ae3e73581d00",
+      "bytes": 61023
+    },
+    {
+      "path": "reports/ai-design/frames/S53a.jpg",
+      "sha": "fe276e5b8411178a6bf3f60eedab0106411ca6b6",
+      "bytes": 41041
+    },
+    {
+      "path": "reports/ai-design/frames/S53b.jpg",
+      "sha": "374c42555036a99072b43fc9b8723ba64e3fffc4",
+      "bytes": 40524
+    },
+    {
+      "path": "reports/ai-design/frames/S54a.jpg",
+      "sha": "3bc3059e44909f6647684fafc9ea878cc6c09a25",
+      "bytes": 50405
+    },
+    {
+      "path": "reports/ai-design/frames/S54b.jpg",
+      "sha": "06299c2eac2a4a8671839661f0fe398400c81911",
+      "bytes": 50222
+    },
+    {
+      "path": "reports/ai-design/frames/S55a.jpg",
+      "sha": "b76b49c3c79b9d960b2485808a332e2f499f61ff",
+      "bytes": 66573
+    },
+    {
+      "path": "reports/ai-design/frames/S55b.jpg",
+      "sha": "b7a18a894c083882eb2eeb06a8093e303dfb3f6b",
+      "bytes": 67962
+    },
+    {
+      "path": "reports/ai-design/frames/S56a.jpg",
+      "sha": "b730d54d8e319ccf06b105944072aa569249ad72",
+      "bytes": 53666
+    },
+    {
+      "path": "reports/ai-design/frames/S56b.jpg",
+      "sha": "cfb0c109aee8948ba0ea9cbb234b83ebf4194a51",
+      "bytes": 53467
+    },
+    {
+      "path": "reports/ai-design/frames/S57a.jpg",
+      "sha": "fa096ae917b47f575adcfcbd5c46c3c32293fff7",
+      "bytes": 67729
+    },
+    {
+      "path": "reports/ai-design/frames/S57b.jpg",
+      "sha": "8e3ee9f5cc7e8b528830802c6d6ce2c8072947de",
+      "bytes": 68143
+    },
+    {
+      "path": "reports/ai-design/frames/S58a.jpg",
+      "sha": "473138609f85cb48a389050754e0bcfca0302184",
+      "bytes": 46341
+    },
+    {
+      "path": "reports/ai-design/frames/S58b.jpg",
+      "sha": "8ce1bf0ed9d7f4b654d2f49d1fde664496000a2c",
+      "bytes": 47464
+    },
+    {
+      "path": "reports/ai-design/frames/S59a.jpg",
+      "sha": "59d164f2e88e3e6b44313ab9dca12da12314f490",
+      "bytes": 46853
+    },
+    {
+      "path": "reports/ai-design/frames/S59b.jpg",
+      "sha": "f2a11998e4928896c92f98a0f31c7c4e07a39845",
+      "bytes": 52167
+    },
+    {
+      "path": "reports/ai-design/frames/S60a.jpg",
+      "sha": "f246fc1918fdd27a220bcb6259a23f8616727d29",
+      "bytes": 51923
+    },
+    {
+      "path": "reports/ai-design/frames/S60b.jpg",
+      "sha": "ea3bad986b86ac59cd40a1dc01dd2a8277d11456",
+      "bytes": 60714
+    },
+    {
+      "path": "reports/ai-design/frames/S61a.jpg",
+      "sha": "10394b6027842ae6e009bd5adc94818ca5434518",
+      "bytes": 61227
+    },
+    {
+      "path": "reports/ai-design/frames/S61b.jpg",
+      "sha": "831d275427043b7fcbbfb6f29281ddd2a4b4f9c1",
+      "bytes": 66067
+    },
+    {
+      "path": "reports/ai-design/frames/S62a.jpg",
+      "sha": "09aebe3c7ddca169356002722f72c660d59ffc1e",
+      "bytes": 50699
+    },
+    {
+      "path": "reports/ai-design/frames/S62b.jpg",
+      "sha": "d43370c2d68287a175aba2194d6445961020443c",
+      "bytes": 49622
+    },
+    {
+      "path": "reports/ai-design/frames/S63a.jpg",
+      "sha": "c31595946a9eb9177163d42645c4468eacb075e0",
+      "bytes": 52327
+    },
+    {
+      "path": "reports/ai-design/frames/S63b.jpg",
+      "sha": "04ab3df2986eaf453fa67872b320ddbf9bd30a61",
+      "bytes": 52678
+    },
+    {
+      "path": "reports/ai-design/frames/S64a.jpg",
+      "sha": "35627ac9916b997b2a09e6784f5724a5b5384123",
+      "bytes": 40809
+    },
+    {
+      "path": "reports/ai-design/frames/S64b.jpg",
+      "sha": "07f2864ef94a60edba1c0bde7eee8478730bb974",
+      "bytes": 46840
+    },
+    {
+      "path": "reports/ai-design/frames/S65a.jpg",
+      "sha": "adbaff2cecf07d20781a550fdeb573d0772fd705",
+      "bytes": 48181
+    },
+    {
+      "path": "reports/ai-design/frames/S65b.jpg",
+      "sha": "d38c5a482942063945b71e77f42530fbed31f35c",
+      "bytes": 51346
+    },
+    {
+      "path": "reports/ai-design/frames/S66a.jpg",
+      "sha": "57ffc35b888d95c667b8dec3bf85dcbff941e84f",
+      "bytes": 48931
+    },
+    {
+      "path": "reports/ai-design/frames/S66b.jpg",
+      "sha": "d6f11dad816e59e3aee4fc49e1eb6246af13cbce",
+      "bytes": 43264
+    },
+    {
+      "path": "reports/ai-design/frames/S67a.jpg",
+      "sha": "3fc0f42d75cbb82a7e11383e797a0a4eb492408d",
+      "bytes": 48813
+    },
+    {
+      "path": "reports/ai-design/frames/S67b.jpg",
+      "sha": "92bed4155a5fc83c651e8234a19171b01b32df61",
+      "bytes": 51875
+    },
+    {
+      "path": "reports/ai-design/frames/S68a.jpg",
+      "sha": "674f1f8aba426aa8d86b86d79bcb44124e10e14b",
+      "bytes": 44866
+    },
+    {
+      "path": "reports/ai-design/frames/S68b.jpg",
+      "sha": "815f23cb2e69c486c8b2be86286fe38173e0869b",
+      "bytes": 52715
+    },
+    {
+      "path": "reports/ai-design/frames/S69a.jpg",
+      "sha": "021933817b64cb90fe31cc265982a848ca75ca63",
+      "bytes": 47770
+    },
+    {
+      "path": "reports/ai-design/frames/S69b.jpg",
+      "sha": "10e80cb32df72771f02913cd8d14651e83743455",
+      "bytes": 48146
+    },
+    {
+      "path": "reports/ai-design/frames/S70a.jpg",
+      "sha": "c65ce0278a20dbf18fc18ffc293561f3b40fe2a7",
+      "bytes": 53947
+    },
+    {
+      "path": "reports/ai-design/frames/S70b.jpg",
+      "sha": "880ec8b4af442d146b65dd095eb4301fdff2baef",
+      "bytes": 67727
+    },
+    {
+      "path": "reports/ai-design/portraits/A.jpg",
+      "sha": "9ac8b91c67b4351ede11c72fad41e8d4bcb73486",
+      "bytes": 28272
+    },
+    {
+      "path": "reports/ai-design/portraits/B.jpg",
+      "sha": "844929ca2ecf6c019c5f5e447ff6184add712313",
+      "bytes": 19255
+    },
+    {
+      "path": "reports/ai-design/portraits/C.jpg",
+      "sha": "b3f5588e37833914569e662554128e2b91ec72b7",
+      "bytes": 29076
+    },
+    {
+      "path": "reports/ai-design/portraits/D.jpg",
+      "sha": "75276b5f4b11fd69ca589c5d8126d5e71dd92c66",
+      "bytes": 23259
+    },
+    {
+      "path": "reports/ai-design/portraits/E-fixed.jpg",
+      "sha": "ca191ba2262f55cd24bbee5f9ad84329c6358b58",
+      "bytes": 20772
+    },
+    {
+      "path": "reports/ai-design/preview-web.mp4",
+      "sha": "0f0b2bcdad3d10e039a0b6dbffca414670343adc",
+      "bytes": 19077820
+    },
+    {
+      "path": "reports/ai-design/reverse-prompts.json",
+      "sha": "f0926c746c84778ee81880dac6b1157c1aa48832",
+      "bytes": 41276
+    },
+    {
+      "path": "reports/ai-design/reverse-prompts.md",
+      "sha": "950d056cbf9413c0ab1a849b3577c6fed79103d7",
+      "bytes": 40245
+    },
+    {
+      "path": "reports/ai-design/shots-report.html",
+      "sha": "0ea9f9ae85f7113e7540f399e007e91aa42c720d",
+      "bytes": 382537
+    },
+    {
+      "path": "reports/ai-design/shots.json",
+      "sha": "affdfbfc7ee99ad2701938a9510332898dff6817",
+      "bytes": 261909
+    },
+    {
+      "path": "reports/ai-design/shots.md",
+      "sha": "770028a1242799b6a4117bed9d3a144d00005c46",
+      "bytes": 84752
+    },
+    {
+      "path": "reports/ai-design/source.json",
+      "sha": "d4735e15682053033e2fe594cb98ba0a653fbe5f",
+      "bytes": 713
+    },
+    {
+      "path": "reports/ai-design/timed-camera-prompts.json",
+      "sha": "c9daed25c61ce2781354726795d4ada51d5b7034",
+      "bytes": 69638
+    },
+    {
+      "path": "reports/ai-design/timed-camera-prompts.md",
+      "sha": "f537e74954a3fdb1e925e0cbc518eda7e79b8fad",
+      "bytes": 27656
+    },
+    {
+      "path": "reports/ai-design/track.json",
+      "sha": "f0632fd79296604a869743e8efab73697c0ba9db",
+      "bytes": 62620
+    },
+    {
+      "path": "reports/ai-design/validation.json",
+      "sha": "92f6751a3f9ee100779b2828aca2b5d0b97eb7d8",
+      "bytes": 1356
+    },
+    {
+      "path": "reports/ai-design/validation.txt",
+      "sha": "af2b0efeaad851a34f5c16604162053570586138",
+      "bytes": 1438
+    },
+    {
+      "path": "reports/ai-design/visual-reference-cases.json",
+      "sha": "42ce0bfd3a74aa1048bea321d4cf3ca3fd4cded8",
+      "bytes": 87730
+    },
+    {
+      "path": "scripts/build-dimension-summary.mjs",
+      "sha": "935f54907261a9cf24dde57a031c2addf7343fd2",
+      "bytes": 29928
+    }
+  ],
+  "parts": [
+    {
+      "name": "website-final-000.part",
+      "bytes": 524288,
+      "sha256": "af4a7430881a19193d2b56fefa8aac2ecfa4a6162c4cb3247f41e1abff34448e",
+      "blob_sha": "c404443128974f0f028396f54e90ea2928fb8874"
+    },
+    {
+      "name": "website-final-001.part",
+      "bytes": 524288,
+      "sha256": "eea50ffa8f0559892fb47df443e930e70a62d0ff5aac3cc629fa695eedfee308",
+      "blob_sha": "37ecdce836465c124c11982ce26047707c776a82"
+    },
+    {
+      "name": "website-final-002.part",
+      "bytes": 524288,
+      "sha256": "407c20b4984515dbd26e0c6f5d386f67860a239af26693e8f584460e5c37459a",
+      "blob_sha": "0b3c68a51fd85d6400b72747faa5b17965bbb340"
+    },
+    {
+      "name": "website-final-003.part",
+      "bytes": 524288,
+      "sha256": "e2e282bedd8041d231bec2791691559364e4cabec641fa27c5faaedcd1c1e0e5",
+      "blob_sha": "b8a08167318a843271cc08d39ec61e8a8af82be6"
+    },
+    {
+      "name": "website-final-004.part",
+      "bytes": 524288,
+      "sha256": "a55b908d42e21bb75e70097b86cc08da30e5c721f2ce9d7189ffa68b1962446b",
+      "blob_sha": "c467313fdd28f9980cadd117630bd2096b3d4949"
+    },
+    {
+      "name": "website-final-005.part",
+      "bytes": 524288,
+      "sha256": "17aa9456041d36416fc6c96d9bcaeb1bb05b8db83be8c9928d2edc135978ec73",
+      "blob_sha": "293bbdaae93c1519acb5c2db6e8805431cb26acc"
+    },
+    {
+      "name": "website-final-006.part",
+      "bytes": 524288,
+      "sha256": "64cad6090e98fa8c863ffb98fa81b64f12fa111b7b7d58c3217ed43fec8c3863",
+      "blob_sha": "e58b2c1424df0047fd31dc6f09ee42c53719f734"
+    },
+    {
+      "name": "website-final-007.part",
+      "bytes": 524288,
+      "sha256": "63eab085b0365b95f2824e6ce6fe714e3f7faa8855d3cf05adb6f1f84b2522ec",
+      "blob_sha": "9e77319e6b716746202992be550bf9d975dba0fb"
+    },
+    {
+      "name": "website-final-008.part",
+      "bytes": 524288,
+      "sha256": "5edea6f8d0d90faca48903c1a68aba1f3d8a0aa427b00e41b8bd9d9c61853fdf",
+      "blob_sha": "72b4a0960c6fa3154b247a2733f882d58d31e875"
+    },
+    {
+      "name": "website-final-009.part",
+      "bytes": 524288,
+      "sha256": "1a8cb2f4a57daaa3587e5b398638fac4bfe5d0037a09c54c965215883dd2ec4b",
+      "blob_sha": "c08a68a4164fa8dd7670e090efed142c9a17ae79"
+    },
+    {
+      "name": "website-final-010.part",
+      "bytes": 524288,
+      "sha256": "947f82bbbc919c426979827e86546cc3fd10d28446f9ab9f8cde4d49f80c817f",
+      "blob_sha": "8f7ae0cda8508fe9edd17437eecccd3d18a7ec28"
+    },
+    {
+      "name": "website-final-011.part",
+      "bytes": 524288,
+      "sha256": "cd1d1ff929c87ee6033172edecf724a075f38d9f2fe894af8eb28f5967159e91",
+      "blob_sha": "279bbec15076720d28b47ea02a19643eb8d746ea"
+    },
+    {
+      "name": "website-final-012.part",
+      "bytes": 524288,
+      "sha256": "472df29df8638538698dbe3c2c06404d8360f720809fcb1bf3711c4b2f9aff48",
+      "blob_sha": "143eec306b19b69cafc48bfe109fa8d463da62e1"
+    },
+    {
+      "name": "website-final-013.part",
+      "bytes": 524288,
+      "sha256": "f72f05990d37f876217804f6cdd91795197cc2d2decd508b7fefb9f0867cd928",
+      "blob_sha": "8c83942ce93bc908bbf8c306837e799fd838e024"
+    },
+    {
+      "name": "website-final-014.part",
+      "bytes": 524288,
+      "sha256": "86ba7876b8f750ba69c8aae4193b01951f73b7ad1f19d4c1e1c4192629244403",
+      "blob_sha": "ec77d861ff7b17330f723267d4f97246faefe52e"
+    },
+    {
+      "name": "website-final-015.part",
+      "bytes": 524288,
+      "sha256": "9f247f5e698a26837129b135ba626b9db9437bf5fbe82f85177ed09fcbbdce35",
+      "blob_sha": "3f8b17d52548415a09f3efd27f3ec890737acf74"
+    },
+    {
+      "name": "website-final-016.part",
+      "bytes": 524288,
+      "sha256": "589fc055b311594186e6075ac281076d0c65fffaee927c36160b576392c9bdd8",
+      "blob_sha": "989d6f6e2b9fb1cfe22b74bcb338b9f4dfd0e267"
+    },
+    {
+      "name": "website-final-017.part",
+      "bytes": 524288,
+      "sha256": "f94e6f90bf9ae254c46aad83adcd1ad25e50bfbe6e9f7aa8b0676c825e7ddfd1",
+      "blob_sha": "0c49d0a9916b3989200fa40c4cb415a733368bb3"
+    },
+    {
+      "name": "website-final-018.part",
+      "bytes": 524288,
+      "sha256": "5fbbf803c0a97a1c0ff84af531bcb0ba02a100444e069ab97ff3c204c0da0062",
+      "blob_sha": "af9301bb25f5ead823199733dbd98af70d483783"
+    },
+    {
+      "name": "website-final-019.part",
+      "bytes": 524288,
+      "sha256": "9e4707c5e2d1f4019b06e16bd685da09483ccd7fabc9d609ab1b31b1b2ba85a9",
+      "blob_sha": "0eb4d22345d709b6954a8a53f537e6e76e00d779"
+    },
+    {
+      "name": "website-final-020.part",
+      "bytes": 524288,
+      "sha256": "9618a322f224a2739bc0d4096f1a44e1ee53e0aac3eb364506bf92aec2415721",
+      "blob_sha": "0f67fb3d78d90ae41b7e767b8635c1568a8faa1a"
+    },
+    {
+      "name": "website-final-021.part",
+      "bytes": 524288,
+      "sha256": "5eea2a569b16829388a26c4b60fe59a0252e67a5493c2992cb2b2fedd8dab783",
+      "blob_sha": "1e7d27c30094299743492b18f9f62a1b165cf964"
+    },
+    {
+      "name": "website-final-022.part",
+      "bytes": 524288,
+      "sha256": "1ef259eeace536c2329db427b63893d82b6f0fa3199bb991c775fb9192b0026f",
+      "blob_sha": "b1c8f61d19cbaab3137387807a7fb3b9ac3e4f89"
+    },
+    {
+      "name": "website-final-023.part",
+      "bytes": 524288,
+      "sha256": "168cbf23f288dc3e077ee3c4e68e2f5ad239bb05ab883acc67c620cd660b1704",
+      "blob_sha": "4fb26be9dc96786afef37d59f0d7fbd0076c38a6"
+    },
+    {
+      "name": "website-final-024.part",
+      "bytes": 524288,
+      "sha256": "836f8ef381cfe2d57f2755cea2a4b1daccc66390dc0005e80be52a755085ff92",
+      "blob_sha": "14329117a52476dfec7ad9edb7b960e4b1c201f2"
+    },
+    {
+      "name": "website-final-025.part",
+      "bytes": 524288,
+      "sha256": "6d84608617463ecae5feecfe9ea8dde50c7d942ea485529e45dcb07830272e5b",
+      "blob_sha": "fd162a6538fd38d63b0731a1e2d5daf000d63f3b"
+    },
+    {
+      "name": "website-final-026.part",
+      "bytes": 524288,
+      "sha256": "9a2e9431b5b19cfa3f7a37f4c1d5f766b466ddbcc81d3ddc91ba520357d0788a",
+      "blob_sha": "02ec136fd9c15bedd103e6b3f9d141436ac5954e"
+    },
+    {
+      "name": "website-final-027.part",
+      "bytes": 524288,
+      "sha256": "e27f0e571bd7d131ce3283c0a4558bafa4366191f6445f9a42ad5b3f7d19ae02",
+      "blob_sha": "d32d1c705d72b672555509e48f6397adfdc2ed8f"
+    },
+    {
+      "name": "website-final-028.part",
+      "bytes": 524288,
+      "sha256": "e88c3611c0bce1c7f4fd628154a4b161b27eb0fe4a01ab0c936b78973384c441",
+      "blob_sha": "135947710ad5b56c3259d3c030a126c98afe76b8"
+    },
+    {
+      "name": "website-final-029.part",
+      "bytes": 524288,
+      "sha256": "3576e808d3d9a842d38f9f9ae05fec7e7fb408005571e94b4f3a9b832975d906",
+      "blob_sha": "43e22ffd369d48093109fc5d0d1634a825a4da78"
+    },
+    {
+      "name": "website-final-030.part",
+      "bytes": 524288,
+      "sha256": "d63b6cabaf57100d39c57b1fe6de3b6db1ff3a5f5bf944eb809a366f3ad089c3",
+      "blob_sha": "d88bf5d4ee60cfb05aae1372447b108cefaf9503"
+    },
+    {
+      "name": "website-final-031.part",
+      "bytes": 524288,
+      "sha256": "edde918a7ae9223ff06d2e7ce6b7a5313c23cb9f7b3a3a8a422780026c5f9483",
+      "blob_sha": "2f012128096f6cf30ebbbc68d14bebea9e98128f"
+    },
+    {
+      "name": "website-final-032.part",
+      "bytes": 524288,
+      "sha256": "4c45ef7547925c8c4ba580d34d3db05b10e07cae4961c6bbaf62110bec1d4001",
+      "blob_sha": "4ee55a807bd69576e1cfc015256093c71643f9b1"
+    },
+    {
+      "name": "website-final-033.part",
+      "bytes": 524288,
+      "sha256": "73b52477394a02d2b89bab42c54cacd9788b18808b732c84ad78f487a07b28b5",
+      "blob_sha": "2076af58ecbdcdbb75dcae657a52f6c952e4bb0f"
+    },
+    {
+      "name": "website-final-034.part",
+      "bytes": 524288,
+      "sha256": "040e845b5d9bc1f6f99cb3ec1aeb2cea29045b30c7601c9fe26b309c3f74da6e",
+      "blob_sha": "53816e02df3f42d7b603c8c08eba8fb904ba00c4"
+    },
+    {
+      "name": "website-final-035.part",
+      "bytes": 524288,
+      "sha256": "faae3c0556ebcb24ab2cb7f5d5817245c9e766b700574b892e01da7a371662b6",
+      "blob_sha": "8457729cfb2934cd615c92939dda32e02cfe4505"
+    },
+    {
+      "name": "website-final-036.part",
+      "bytes": 524288,
+      "sha256": "baebcb4267ee8def373f62e8846ccc3d8366e1b9099555c6b86535214a50ebd7",
+      "blob_sha": "c01b7de26d71d2e1da01ee9b660f08a95073b5ab"
+    },
+    {
+      "name": "website-final-037.part",
+      "bytes": 524288,
+      "sha256": "6f85d38b9d795da2197223c0a8c2d0ca90727ddb5f34aec2abe9a342f19e409b",
+      "blob_sha": "bea4d616e32791985deaf8509878e14c7d273935"
+    },
+    {
+      "name": "website-final-038.part",
+      "bytes": 524288,
+      "sha256": "b9787fa7c894d64fd44f9623252062766a75c81a508ebe6073410983d57d366b",
+      "blob_sha": "bc7ae8c5738fddd1be49dcf3f41cd1fd81cc0e76"
+    },
+    {
+      "name": "website-final-039.part",
+      "bytes": 524288,
+      "sha256": "199ba76cb13f30493175f1ff095f0d3e584b675c757d219729ac266ad5146066",
+      "blob_sha": "005f552948af74b0fc007bbd03943e586d69d51f"
+    },
+    {
+      "name": "website-final-040.part",
+      "bytes": 524288,
+      "sha256": "89793434fd0667ddebc8059b6f985757a0748d892ba2996c82329f46b4fbcacb",
+      "blob_sha": "a8c11d3a3199d3cb2b78bcf6dbec4e19f16bdd81"
+    },
+    {
+      "name": "website-final-041.part",
+      "bytes": 524288,
+      "sha256": "4721df47385d5f6346d37847359e2d70dcd23c0ff09ae0eed133c8be2d0fb00c",
+      "blob_sha": "0525d7fbb246fc89c8b33f1bf99fcd258092ef4a"
+    },
+    {
+      "name": "website-final-042.part",
+      "bytes": 524288,
+      "sha256": "dfb41790d1d00ed8653a559122650cd2ded4544db8c7cda2fcae16f872180353",
+      "blob_sha": "5eb7e7b3049c4ea407958f53550e4ed661cc3aad"
+    },
+    {
+      "name": "website-final-043.part",
+      "bytes": 524288,
+      "sha256": "f283667a87b31d1bea55e58ad0d47b798c0dd73073a90b14a16d43d7a68d6430",
+      "blob_sha": "4d2020aaa1bb80bbbb7e6edb06e63a243e0c8cc3"
+    },
+    {
+      "name": "website-final-044.part",
+      "bytes": 524288,
+      "sha256": "676bab14d4616408a15b085861d148a2b8456ecfea41a74218388885f79e09e3",
+      "blob_sha": "09e191d84a31cd479098256db900ce8fbab284fb"
+    },
+    {
+      "name": "website-final-045.part",
+      "bytes": 524288,
+      "sha256": "584cf528a54582deaa374db80758fca6dd9793abe37c0a9327c68fc98643e48f",
+      "blob_sha": "d71849d66c4717ab178e39d413527c3bd78fbe1b"
+    },
+    {
+      "name": "website-final-046.part",
+      "bytes": 524288,
+      "sha256": "11321069cbda21bc6444b7dfd2ed39d15fbabe9f57693e3b87b0c511dcd75d93",
+      "blob_sha": "bf36e0a0d5d4866f45c6623d380124bc504b4f6c"
+    },
+    {
+      "name": "website-final-047.part",
+      "bytes": 524288,
+      "sha256": "4a222d5a0f92aa3779ebcd46d2391fa2887c064cc4243493a6d7fee816554c9c",
+      "blob_sha": "75c25666dd95a35f4747f4026d0d16c5600bb477"
+    },
+    {
+      "name": "website-final-048.part",
+      "bytes": 524288,
+      "sha256": "03ce20a610c0ba4d8b38e8bd7d504b78b83e1a279f3bb34497aaa8eeb93a0629",
+      "blob_sha": "1ff20ae921b67eed3cc77c81b7f0053a29d21b96"
+    },
+    {
+      "name": "website-final-049.part",
+      "bytes": 524288,
+      "sha256": "fcf4661c34cf2fb6c93ae39b73b291bac7792b1c805639dc798232a7f5457e18",
+      "blob_sha": "df45f22e187500c81a8c5a2e74e9f139c2f3f5eb"
+    },
+    {
+      "name": "website-final-050.part",
+      "bytes": 524288,
+      "sha256": "1212fd267401a19bd988a5314c49f7aebaac9201961628c956db0d0b54abc0c8",
+      "blob_sha": "13e981c6ad6a6c2221498efab84f033e2356ab9c"
+    },
+    {
+      "name": "website-final-051.part",
+      "bytes": 524288,
+      "sha256": "8bd8c5f0fa4ead3ab7a19393287463b346f36fc3c532498cdb4c69d2ac744bc7",
+      "blob_sha": "a86007a36a98d7aaf953dfa782abf7a90a9b47cf"
+    },
+    {
+      "name": "website-final-052.part",
+      "bytes": 524288,
+      "sha256": "36fbb97f7e22c8fddfffe7f2bf754cec99bfbbc123edd87575386bc46174f3d7",
+      "blob_sha": "8e46e014361b6affadf515aa86d380df653a1060"
+    },
+    {
+      "name": "website-final-053.part",
+      "bytes": 524288,
+      "sha256": "3358d22157fb31613001226ac62d5ec7a8c2497a4f71cdbdd611216cc92748db",
+      "blob_sha": "15b64f5106a836f556e9be5e1d63f27e39f002ca"
+    },
+    {
+      "name": "website-final-054.part",
+      "bytes": 524288,
+      "sha256": "80b36f30da85ee5f51428f987ee7f39d83b5138333dbcebdf8450d06338bbe97",
+      "blob_sha": "66aac56a76b066b3b881065331d1bcde550d83ef"
+    },
+    {
+      "name": "website-final-055.part",
+      "bytes": 106128,
+      "sha256": "0a38024aab716a2a54633a3cb9a573a1066d97fdf05509d555b1302d3a869dd7",
+      "blob_sha": "05bec6708c9330c19f0527d44558c6bed0bc28e7"
+    }
+  ],
+  "bytes": 28941968,
+  "sha256": "d62e7d3a0821cd2f9acd7c197308de300dda807a4536a48fcd3dfb5e9a647f12",
+  "scope": {
+    "start": 0,
+    "end": 300,
+    "fullOriginalPublished": false
+  },
+  "destination": "manman130696-dot/film-library",
+  "authorization": "User instructed uploading this film to their existing website; authenticated user is verified owner 360121092 with admin permissions."
+}
