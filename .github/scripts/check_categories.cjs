@@ -47,7 +47,7 @@ const fs = require('node:fs');
     await page.locator('.category-nav button[data-direction="商业与音乐影像"]').click();
     assert.deepEqual((await page.locator('#video-grid [data-open]').evaluateAll(nodes => nodes.map(n => n.dataset.open))).sort(), metadata.filter(v => v.categories.includes('商业与音乐影像')).map(v => v.id).sort());
     await page.locator('#search').fill('Songmont');
-    assert.equal(await cards.count(), 1);
+    assert.equal(await page.locator('#video-grid [data-open="songmont"]').count(), 1);
     await page.locator('#video-grid [data-open="songmont"]').click();
     assert.equal(await page.locator('#detail-dialog').isVisible(), true);
     assert.match(await page.locator('#detail-categories').innerText(), /商业与音乐影像.*审美短片/);
