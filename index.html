@@ -250,8 +250,8 @@ ${c.apply||'根据新片的叙事重点调整元素、版式与节奏。'}
     const panel=$('#detail-panel');
     const status=`<div class="status-note">${esc(selected.statusLabel)} · ${(selected.shots||[]).length} 个观察段落<br>声音分析状态：${esc(selected.audioStatus||'以原报告为准')}</div>`;
     if(tab==='overview'){
-      panel.innerHTML=status+`<p class="intro-note">${esc(selected.summary)}</p>`+(selected.topics||[]).map(t=>`<article class="topic"><span class="topic-tag">${esc(t.tag)}</span><h3>${esc(t.title)}</h3>${[['画面观察',t.observed],['为什么有效',t.meaning],['用于新作品',t.apply]].filter(x=>x[1]).map(([l,x])=>`<p><strong>${l}</strong>${esc(x)}</p>`).join('')}${times(t.times)}</article>`).join('');
-      if(!(selected.topics||[]).length)panel.innerHTML+=`<p class="intro-note">这条目前保存了素材或初读资料。可以先播放、查看已有包装案例；尚未完成的分析不会显示为已完成。</p>`;
+      panel.innerHTML=status+`<p class="intro-note">${esc(selected.summary)}</p>`+(selected.topics||selected.analysis?.topics||[]).map(t=>`<article class="topic"><span class="topic-tag">${esc(t.tag)}</span><h3>${esc(t.title)}</h3>${[['画面观察',t.observed],['为什么有效',t.meaning],['用于新作品',t.apply]].filter(x=>x[1]).map(([l,x])=>`<p><strong>${l}</strong>${esc(x)}</p>`).join('')}${times(t.times)}</article>`).join('');
+      if(!(selected.topics||selected.analysis?.topics||[]).length)panel.innerHTML+=`<p class="intro-note">这条目前保存了素材或初读资料。可以先播放、查看已有包装案例；尚未完成的分析不会显示为已完成。</p>`;
     }else if(tab==='shots'){
       const shots=selected.shots||[];
       panel.innerHTML=`<p class="intro-note">${shots.length} 个已记录的观察段落；图形转场和分段研究不等同于精确实拍切镜。</p>`+shots.map(s=>`<article class="shot-item"><div class="shot-time"><button class="time-button" data-jump="${s.start}">${icon('play')}${clock(s.start)}–${clock(s.end)}</button><span>${esc(s.id)}</span></div><h3>${esc(s.title)}</h3><p>${esc(s.frame||s.fight)}</p>${s.fight&&s.fight!==s.frame?`<p>${esc(s.fight)}</p>`:''}${s.cameraRead||s.remake?`<details><summary>摄影与制作建议</summary><p>${esc(s.cameraRead)}</p><p>${esc(s.remake)}</p></details>`:''}</article>`).join('');
@@ -311,7 +311,7 @@ ${c.apply||'根据新片的叙事重点调整元素、版式与节奏。'}
   $('#clear-filters').addEventListener('click',reset);$('#empty-clear').addEventListener('click',()=>{view='videos';reset();});
   $('#detail-panel').addEventListener('change',e=>{if(e.target.id==='prompt-variant'){promptIndex=Number(e.target.value);renderPanel();}});
   $('#detail-panel').addEventListener('click',e=>{if(e.target.closest('#copy-prompt'))copyText((prompts[selected.id]||[])[promptIndex]?.text||'');});
-  $('#copy-detail').addEventListener('click',()=>copyText([selected.title,selected.summary,selected.preference,...(selected.topics||[]).map(t=>t.title+'\n'+t.observed+'\n'+t.meaning+'\n'+t.apply)].join('\n\n')));
+  $('#copy-detail').addEventListener('click',()=>copyText([selected.title,selected.summary,selected.preference,...(selected.topics||selected.analysis?.topics||[]).map(t=>t.title+'\n'+t.observed+'\n'+t.meaning+'\n'+t.apply)].join('\n\n')));
   $('#choose-video').addEventListener('click',()=>$('#video-input').click());
   $('#video-input').addEventListener('change',e=>{const f=e.target.files[0];if(f){delete player.dataset.clipStart;player.src=URL.createObjectURL(f);player.dataset.full='true';player.dataset.fallback='false';$('#playback-label').textContent='选择的完整原片';$('#playback-notice').hidden=true;}});
   $('#open-original-report').addEventListener('click',()=>{const report=local[selected.id]?.report||selected.report;if(report)window.open(report,'_blank','noopener');});
