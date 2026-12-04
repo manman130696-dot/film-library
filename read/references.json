@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "0512c820feb03152341fa0a2bf952ed001b6a8d6f46ed31cdd420d44971f0626",
+  "source_digest": "0921f3dee8d9d4836bbfbe407d83e97ca6cf6511f2cd29442765bff09be09622",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 306,
+  "entry_count": 352,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,3524 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c01",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c01",
+      "title": "工牌与漫画入职片头",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "00:17.667–00:20.600",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 17.666667,
+        "end": 20.6
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "身份道具把真实人物与片头任务连起来。"
+      },
+      "observation": "工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。",
+      "understanding": "身份道具把真实人物与片头任务连起来。",
+      "scene": "工牌与漫画入职片头：工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。",
+      "fun": "把专业技术话题改成一次具体体验，橙色挂带和夸张手势带来漫画趣味。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "实拍与漫画、抠像或资料卡组合。工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。",
+        "人物与物件造型": "主体与图形造型：工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。",
+        "配色": "白色主体字或轮廓配黑色边界，橙色用于片头与身份强调。",
+        "构图与空间": "工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。",
+        "动效方式": "工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。",
+        "转场与画面衔接": "工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "工牌与漫画入职片头｜视觉风格",
+        "工牌与漫画入职片头｜人物与物件造型",
+        "工牌与漫画入职片头｜配色",
+        "工牌与漫画入职片头｜构图与空间",
+        "工牌与漫画入职片头｜动效方式",
+        "工牌与漫画入职片头｜文字与图形设计",
+        "工牌与漫画入职片头｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "工牌",
+        "漫画片头",
+        "入职",
+        "标题",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c01-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 17.666667,
+        "end": 20.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c02",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c02",
+      "title": "照片人物与线稿身份卡",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "00:26.500–00:28.033",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 26.5,
+        "end": 28.033333
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物、身份与附加条件分成三个阅读层级。"
+      },
+      "observation": "实拍人物带白色轮廓，办公室背景转成灰白线稿；右侧身份大字后补橙色“日工”小注。",
+      "understanding": "人物、身份与附加条件分成三个阅读层级。",
+      "scene": "照片人物与线稿身份卡：实拍人物带白色轮廓，办公室背景转成灰白线稿；右侧身份大字后补橙色“日工”小注。",
+      "fun": "保留真实表情，身份大字与小注释形成轻松反差。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "实拍与漫画、抠像或资料卡组合。实拍人物带白色轮廓，办公室背景转成灰白线稿；右侧身份大字后补橙色“日工”小注。",
+        "人物与物件造型": "主体与图形造型：实拍人物带白色轮廓，办公室背景转成灰白线稿；右侧身份大字后补橙色“日工”小注。",
+        "配色": "白色主体字或轮廓配黑色边界，橙色用于片头与身份强调。",
+        "构图与空间": "实拍人物带白色轮廓，办公室背景转成灰白线稿；右侧身份大字后补橙色“日工”小注。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。实拍人物带白色轮廓，办公室背景转成灰白线稿；右侧身份大字后补橙色“日工”小注。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "照片人物与线稿身份卡｜视觉风格",
+        "照片人物与线稿身份卡｜人物与物件造型",
+        "照片人物与线稿身份卡｜配色",
+        "照片人物与线稿身份卡｜构图与空间",
+        "照片人物与线稿身份卡｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "人物抠像",
+        "线稿背景",
+        "身份介绍",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c02-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 26.5,
+        "end": 28.033333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c03",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c03",
+      "title": "年份主导的新闻资料墙",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "00:28.800–00:32.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 28.8,
+        "end": 32.2
+      },
+      "purpose_ids": [
+        "process",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用时间锚点压缩行业变化，周边卡片提供资料感。"
+      },
+      "observation": "黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。",
+      "understanding": "用时间锚点压缩行业变化，周边卡片提供资料感。",
+      "scene": "年份主导的新闻资料墙：黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。",
+      "fun": "不同尺度的卡片与强烈红黑层级形成紧凑视觉；片内新闻内容未核验。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "实拍与漫画、抠像或资料卡组合。黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。",
+        "配色": "黑底红色年份与白边资料卡。",
+        "构图与空间": "黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。",
+        "动效方式": "黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。",
+        "转场与画面衔接": "黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "年份主导的新闻资料墙｜视觉风格",
+        "年份主导的新闻资料墙｜配色",
+        "年份主导的新闻资料墙｜构图与空间",
+        "年份主导的新闻资料墙｜动效方式",
+        "年份主导的新闻资料墙｜文字与图形设计",
+        "年份主导的新闻资料墙｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "年份",
+        "资料墙",
+        "新闻卡",
+        "时间跨度",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c03-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 28.8,
+        "end": 32.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c04",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c04",
+      "title": "实拍物件的白圈局部放大",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "01:23.367–01:27.567",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 83.366667,
+        "end": 87.566667
+      },
+      "purpose_ids": [
+        "emphasize",
+        "explain"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把观众注意力从人物表情引到物件细节。"
+      },
+      "observation": "人物手中物件旁出现白色圆形细节窗口，再恢复正常实拍。",
+      "understanding": "把观众注意力从人物表情引到物件细节。",
+      "scene": "实拍物件的白圈局部放大：人物手中物件旁出现白色圆形细节窗口，再恢复正常实拍。",
+      "fun": "真实猜测与局部指示同时保留，形成共同寻找答案的趣味。（审美与作用归纳）",
+      "visual_observations": {
+        "人物与物件造型": "主体与图形造型：人物手中物件旁出现白色圆形细节窗口，再恢复正常实拍。",
+        "构图与空间": "人物手中物件旁出现白色圆形细节窗口，再恢复正常实拍。",
+        "动效方式": "人物手中物件旁出现白色圆形细节窗口，再恢复正常实拍。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。人物手中物件旁出现白色圆形细节窗口，再恢复正常实拍。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍物件的白圈局部放大｜人物与物件造型",
+        "实拍物件的白圈局部放大｜构图与空间",
+        "实拍物件的白圈局部放大｜动效方式",
+        "实拍物件的白圈局部放大｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "局部放大",
+        "白圈",
+        "物件细节",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c04-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 83.366667,
+        "end": 87.566667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c05",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c05",
+      "title": "人物圆窗与对举短词",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "01:29.067–01:29.767",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 89.066667,
+        "end": 89.766667
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "将一句评价拆成文字与表情共同完成的句子。"
+      },
+      "observation": "黑底中央裁出人物圆形反应，两侧分别排“缺乏”“锻炼”。",
+      "understanding": "将一句评价拆成文字与表情共同完成的句子。",
+      "scene": "人物圆窗与对举短词：黑底中央裁出人物圆形反应，两侧分别排“缺乏”“锻炼”。",
+      "fun": "真实表情与夸张短词形成自嘲重音。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "实拍与漫画、抠像或资料卡组合。黑底中央裁出人物圆形反应，两侧分别排“缺乏”“锻炼”。",
+        "人物与物件造型": "主体与图形造型：黑底中央裁出人物圆形反应，两侧分别排“缺乏”“锻炼”。",
+        "配色": "白色主体字或轮廓配黑色边界，橙色用于片头与身份强调。",
+        "构图与空间": "黑底中央裁出人物圆形反应，两侧分别排“缺乏”“锻炼”。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。黑底中央裁出人物圆形反应，两侧分别排“缺乏”“锻炼”。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "人物圆窗与对举短词｜视觉风格",
+        "人物圆窗与对举短词｜人物与物件造型",
+        "人物圆窗与对举短词｜配色",
+        "人物圆窗与对举短词｜构图与空间",
+        "人物圆窗与对举短词｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "自嘲",
+        "人物反应",
+        "对举短词",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c05-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 89.066667,
+        "end": 89.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c06",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c06",
+      "title": "旧工具到经验积累的手绘长卷",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "03:24.433–03:37.400",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 204.433333,
+        "end": 217.4
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把工作方式与知识积累分阶段说明，避免术语连续堆叠。"
+      },
+      "observation": "同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。",
+      "understanding": "把工作方式与知识积累分阶段说明，避免术语连续堆叠。",
+      "scene": "旧工具到经验积累的手绘长卷：同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。",
+      "fun": "简单小人与复杂工具对照，使专业信息有亲切的手绘感。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。",
+        "人物与物件造型": "主体与图形造型：同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。",
+        "材质与纹理": "可见手绘线条粗细略不均，黑底有低对比柔和明暗与底部细线纹样。",
+        "配色": "主背景黑，白线与白字承担关系；真实屏幕带少量自然色。",
+        "构图与空间": "同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。",
+        "动效方式": "同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。",
+        "转场与画面衔接": "前一组向侧边让位，下一组在同一底纹和地线上接续；真实窗口负责结果交接。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "旧工具到经验积累的手绘长卷｜视觉风格",
+        "旧工具到经验积累的手绘长卷｜人物与物件造型",
+        "旧工具到经验积累的手绘长卷｜材质与纹理",
+        "旧工具到经验积累的手绘长卷｜配色",
+        "旧工具到经验积累的手绘长卷｜构图与空间",
+        "旧工具到经验积累的手绘长卷｜动效方式",
+        "旧工具到经验积累的手绘长卷｜文字与图形设计",
+        "旧工具到经验积累的手绘长卷｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "手绘图解",
+        "知识可视化",
+        "经验积累",
+        "横向长卷",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c06-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 204.433333,
+        "end": 217.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c07",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c07",
+      "title": "洗衣机解释数据清洗",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "03:41.500–03:44.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 221.5,
+        "end": 224.2
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把抽象“清洗”映射为熟悉的物件与可见变化。"
+      },
+      "observation": "黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。",
+      "understanding": "把抽象“清洗”映射为熟悉的物件与可见变化。",
+      "scene": "洗衣机解释数据清洗：黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。",
+      "fun": "生活物件解释技术术语，产生贴切比喻的趣味。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。",
+        "人物与物件造型": "主体与图形造型：黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。",
+        "材质与纹理": "可见手绘线条粗细略不均，黑底有低对比柔和明暗与底部细线纹样。",
+        "配色": "主背景黑，白线与白字承担关系；真实屏幕带少量自然色。",
+        "构图与空间": "黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。",
+        "动效方式": "黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "洗衣机解释数据清洗｜视觉风格",
+        "洗衣机解释数据清洗｜人物与物件造型",
+        "洗衣机解释数据清洗｜材质与纹理",
+        "洗衣机解释数据清洗｜配色",
+        "洗衣机解释数据清洗｜构图与空间",
+        "洗衣机解释数据清洗｜动效方式",
+        "洗衣机解释数据清洗｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "数据清洗",
+        "洗衣机",
+        "物件比喻",
+        "清理",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c07-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 221.5,
+        "end": 224.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c08",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c08",
+      "title": "蒸馏装置解释知识提炼",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "03:44.200–03:45.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 224.2,
+        "end": 225.2
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "区分原始资源、处理过程与可利用结果；只是视觉比喻。"
+      },
+      "observation": "白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。",
+      "understanding": "区分原始资源、处理过程与可利用结果；只是视觉比喻。",
+      "scene": "蒸馏装置解释知识提炼：白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。",
+      "fun": "把看不见的知识加工变成容易识别的装置关系。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。",
+        "人物与物件造型": "主体与图形造型：白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。",
+        "构图与空间": "白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。",
+        "动效方式": "白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。",
+        "转场与画面衔接": "前一组向侧边让位，下一组在同一底纹和地线上接续；真实窗口负责结果交接。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "蒸馏装置解释知识提炼｜视觉风格",
+        "蒸馏装置解释知识提炼｜人物与物件造型",
+        "蒸馏装置解释知识提炼｜构图与空间",
+        "蒸馏装置解释知识提炼｜动效方式",
+        "蒸馏装置解释知识提炼｜文字与图形设计",
+        "蒸馏装置解释知识提炼｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "蒸馏",
+        "知识提炼",
+        "提纯",
+        "物件比喻",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c08-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 224.2,
+        "end": 225.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c09",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c09",
+      "title": "真实文档与AI调用关系",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "03:45.200–03:47.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 225.2,
+        "end": 227.5
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让抽象说明连接到实际文档，清楚区分资料和调用者。"
+      },
+      "observation": "真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。",
+      "understanding": "让抽象说明连接到实际文档，清楚区分资料和调用者。",
+      "scene": "真实文档与AI调用关系：真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。",
+      "fun": "真实照片与极简机器人共处同一图解空间。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。",
+        "人物与物件造型": "主体与图形造型：真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。",
+        "配色": "主背景黑，白线与白字承担关系；真实屏幕带少量自然色。",
+        "构图与空间": "真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。",
+        "动效方式": "真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "真实文档与AI调用关系｜视觉风格",
+        "真实文档与AI调用关系｜人物与物件造型",
+        "真实文档与AI调用关系｜配色",
+        "真实文档与AI调用关系｜构图与空间",
+        "真实文档与AI调用关系｜动效方式",
+        "真实文档与AI调用关系｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "实拍嵌入",
+        "屏幕证据",
+        "AI调用",
+        "真实文档",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c09-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 225.2,
+        "end": 227.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c10",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c10",
+      "title": "能力地基与工具箱展开",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "03:47.500–03:53.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 227.5,
+        "end": 233.5
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "底层资源支撑产品、产品容纳多类能力，包含关系直观。"
+      },
+      "observation": "经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。",
+      "understanding": "底层资源支撑产品、产品容纳多类能力，包含关系直观。",
+      "scene": "能力地基与工具箱展开：经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。",
+      "fun": "地基与工具箱组合，把系统架构变成可见物件。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。",
+        "人物与物件造型": "主体与图形造型：经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。",
+        "构图与空间": "经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。",
+        "动效方式": "经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "能力地基与工具箱展开｜视觉风格",
+        "能力地基与工具箱展开｜人物与物件造型",
+        "能力地基与工具箱展开｜构图与空间",
+        "能力地基与工具箱展开｜动效方式",
+        "能力地基与工具箱展开｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "工具箱",
+        "能力总览",
+        "地基",
+        "系统结构",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c10-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 227.5,
+        "end": 233.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c11",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c11",
+      "title": "需求输入到真实UI结果",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "03:53.500–04:08.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 233.5,
+        "end": 248.2
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先交代输入与条件，再展示结果和交付方向。"
+      },
+      "observation": "铅笔写需求，规范与业务模板陆续补入，箭头指向真实多页界面，末端出现开发符号。",
+      "understanding": "先交代输入与条件，再展示结果和交付方向。",
+      "scene": "需求输入到真实UI结果：铅笔写需求，规范与业务模板陆续补入，箭头指向真实多页界面，末端出现开发符号。",
+      "fun": "线稿输入与真实界面结果之间有清楚的质感变化。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。铅笔写需求，规范与业务模板陆续补入，箭头指向真实多页界面，末端出现开发符号。",
+        "构图与空间": "铅笔写需求，规范与业务模板陆续补入，箭头指向真实多页界面，末端出现开发符号。",
+        "动效方式": "铅笔写需求，规范与业务模板陆续补入，箭头指向真实多页界面，末端出现开发符号。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。铅笔写需求，规范与业务模板陆续补入，箭头指向真实多页界面，末端出现开发符号。",
+        "转场与画面衔接": "前一组向侧边让位，下一组在同一底纹和地线上接续；真实窗口负责结果交接。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "需求输入到真实UI结果｜视觉风格",
+        "需求输入到真实UI结果｜构图与空间",
+        "需求输入到真实UI结果｜动效方式",
+        "需求输入到真实UI结果｜文字与图形设计",
+        "需求输入到真实UI结果｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "输入输出",
+        "需求生成",
+        "流程图",
+        "真实结果",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c11-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 233.5,
+        "end": 248.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c12",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c12",
+      "title": "数据、用户画像与A/B研究",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "04:08.200–04:23.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 248.2,
+        "end": 263.2
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "交代数据来自哪里、研究谁、比较什么、由谁使用结果。"
+      },
+      "observation": "数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。",
+      "understanding": "交代数据来自哪里、研究谁、比较什么、由谁使用结果。",
+      "scene": "数据、用户画像与A/B研究：数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。",
+      "fun": "放大镜让研究动作可视化，小人差异帮助区分对象。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。",
+        "人物与物件造型": "主体与图形造型：数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。",
+        "构图与空间": "数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。",
+        "动效方式": "数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "数据、用户画像与A/B研究｜视觉风格",
+        "数据、用户画像与A/B研究｜人物与物件造型",
+        "数据、用户画像与A/B研究｜构图与空间",
+        "数据、用户画像与A/B研究｜动效方式",
+        "数据、用户画像与A/B研究｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "用户画像",
+        "用户研究",
+        "A/B",
+        "差异比较",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c12-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 248.2,
+        "end": 263.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c13",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c13",
+      "title": "动作示意卡到真实交互演示",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "04:23.200–04:31.300",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 263.2,
+        "end": 271.3
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先给动作类别，再看具体触发与结果。"
+      },
+      "observation": "不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。",
+      "understanding": "先给动作类别，再看具体触发与结果。",
+      "scene": "动作示意卡到真实交互演示：不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。",
+      "fun": "极简动作符号与真实演示之间建立对照。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。",
+        "人物与物件造型": "主体与图形造型：不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。",
+        "构图与空间": "不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。",
+        "动效方式": "不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。",
+        "转场与画面衔接": "前一组向侧边让位，下一组在同一底纹和地线上接续；真实窗口负责结果交接。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "动作示意卡到真实交互演示｜视觉风格",
+        "动作示意卡到真实交互演示｜人物与物件造型",
+        "动作示意卡到真实交互演示｜构图与空间",
+        "动作示意卡到真实交互演示｜动效方式",
+        "动作示意卡到真实交互演示｜文字与图形设计",
+        "动作示意卡到真实交互演示｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "动效卡片",
+        "交互演示",
+        "点击反馈",
+        "动作分类",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c13-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 263.2,
+        "end": 271.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c14",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c14",
+      "title": "杂乱报告逐步变规整",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "04:31.300–04:39.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 271.3,
+        "end": 279.5
+      },
+      "purpose_ids": [
+        "compare",
+        "process"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让前后状态差异直接解释排版整理的价值。"
+      },
+      "observation": "同一展板上的图表纸张先散乱叠放，之后收进统一栏目与边距，旁边补观众人物。",
+      "understanding": "让前后状态差异直接解释排版整理的价值。",
+      "scene": "杂乱报告逐步变规整：同一展板上的图表纸张先散乱叠放，之后收进统一栏目与边距，旁边补观众人物。",
+      "fun": "元素归位带来秩序变化的视觉满足感，属于作用归纳。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。同一展板上的图表纸张先散乱叠放，之后收进统一栏目与边距，旁边补观众人物。",
+        "构图与空间": "同一展板上的图表纸张先散乱叠放，之后收进统一栏目与边距，旁边补观众人物。",
+        "动效方式": "同一展板上的图表纸张先散乱叠放，之后收进统一栏目与边距，旁边补观众人物。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。同一展板上的图表纸张先散乱叠放，之后收进统一栏目与边距，旁边补观众人物。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "杂乱报告逐步变规整｜视觉风格",
+        "杂乱报告逐步变规整｜构图与空间",
+        "杂乱报告逐步变规整｜动效方式",
+        "杂乱报告逐步变规整｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "杂乱变规整",
+        "自动排版",
+        "报告整理",
+        "前后对比",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c14-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 271.3,
+        "end": 279.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c15",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c15",
+      "title": "能力台阶与最后一公里",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "04:39.500–04:49.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 279.5,
+        "end": 289.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "纵向解释能力叠加，横向解释从设计到上线的路径。"
+      },
+      "observation": "设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。",
+      "understanding": "纵向解释能力叠加，横向解释从设计到上线的路径。",
+      "scene": "能力台阶与最后一公里：设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。",
+      "fun": "小人站在台阶顶端，将抽象职业能力变成空间高度。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。",
+        "人物与物件造型": "主体与图形造型：设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。",
+        "构图与空间": "设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。",
+        "动效方式": "设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。",
+        "转场与画面衔接": "前一组向侧边让位，下一组在同一底纹和地线上接续；真实窗口负责结果交接。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "能力台阶与最后一公里｜视觉风格",
+        "能力台阶与最后一公里｜人物与物件造型",
+        "能力台阶与最后一公里｜构图与空间",
+        "能力台阶与最后一公里｜动效方式",
+        "能力台阶与最后一公里｜文字与图形设计",
+        "能力台阶与最后一公里｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "能力叠加",
+        "全栈",
+        "台阶",
+        "最后一公里",
+        "上线",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c15-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 279.5,
+        "end": 289.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c01",
+      "film_id": "her-story",
+      "case_id": "her-story-c01",
+      "title": "锁屏日历揭开人物",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "00:00.000–00:05.680",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 0,
+        "end": 5.68
+      },
+      "purpose_ids": [
+        "introduce",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物故事开场、日期或章节提示；锁屏层退出后露出同一人物，把时间与故事绑定。"
+      },
+      "observation": "蓝衣人物靠在行李箱旁，03/08日历与锁屏图标覆盖画面，随后逐渐减弱，显露人物与左上标题。",
+      "understanding": "锁屏层退出后露出同一人物，把时间与故事绑定。",
+      "scene": "人物故事开场、日期或章节提示",
+      "fun": "现实场景变为手机锁屏，形成轻巧的观看入口。",
+      "visual_observations": {
+        "视觉风格": "蓝衣人物靠在行李箱旁，03/08日历与锁屏图标覆盖画面，随后逐渐减弱，显露人物与左上标题。",
+        "构图与空间": "蓝衣人物靠在行李箱旁，03/08日历与锁屏图标覆盖画面，随后逐渐减弱，显露人物与左上标题。",
+        "动效方式": "蓝衣人物靠在行李箱旁，03/08日历与锁屏图标覆盖画面，随后逐渐减弱，显露人物与左上标题。",
+        "文字与图形设计": "03 / 08；3月8日；从圆心出发，画出生活全新半径。 图文分区：蓝衣人物靠在行李箱旁，03/08日历与锁屏图标覆盖画面，随后逐渐减弱，显露人物与左上标题。",
+        "转场与画面衔接": "蓝衣人物靠在行李箱旁，03/08日历与锁屏图标覆盖画面，随后逐渐减弱，显露人物与左上标题。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "锁屏日历揭开人物｜视觉风格",
+        "锁屏日历揭开人物｜构图与空间",
+        "锁屏日历揭开人物｜动效方式",
+        "锁屏日历揭开人物｜文字与图形设计",
+        "锁屏日历揭开人物｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；人物故事开场、日期或章节提示"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "锁屏日历揭开人物"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S01a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 0,
+        "end": 5.68,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c02",
+      "film_id": "her-story",
+      "case_id": "her-story-c02",
+      "title": "手机坐浅蓝小椅",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "00:30.120–00:33.080",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 30.12,
+        "end": 33.08
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "生活方式产品展示、功能入口；实体外景稳定，屏内变化成为信息焦点。"
+      },
+      "observation": "手机垂直放在浅蓝软垫小椅中，白屏蓝标志居中，蓝色台面延续主色。",
+      "understanding": "实体外景稳定，屏内变化成为信息焦点。",
+      "scene": "生活方式产品展示、功能入口",
+      "fun": "手机大于小椅靠背的尺度反差让设备像生活角色。",
+      "visual_observations": {
+        "视觉风格": "手机垂直放在浅蓝软垫小椅中，白屏蓝标志居中，蓝色台面延续主色。",
+        "人物与物件造型": "机身高于小椅靠背，坐垫托在机底下方，米白墙位于后景，小摆件在画右外侧。",
+        "材质与纹理": "可见材质与表面：手机垂直放在浅蓝软垫小椅中，白屏蓝标志居中，蓝色台面延续主色。；实物微缩、模型或合成工艺未确认。",
+        "配色": "手机垂直放在浅蓝软垫小椅中，白屏蓝标志居中，蓝色台面延续主色。",
+        "构图与空间": "机身高于小椅靠背，坐垫托在机底下方，米白墙位于后景，小摆件在画右外侧。",
+        "动效方式": "外部手机和小椅维持稳定，白屏图标与底部字幕承担本镜信息；镜末直接回切人物。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "手机坐浅蓝小椅｜视觉风格",
+        "手机坐浅蓝小椅｜人物与物件造型",
+        "手机坐浅蓝小椅｜材质与纹理",
+        "手机坐浅蓝小椅｜配色",
+        "手机坐浅蓝小椅｜构图与空间",
+        "手机坐浅蓝小椅｜动效方式"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；生活方式产品展示、功能入口"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "手机坐浅蓝小椅"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S11a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 30.12,
+        "end": 33.08,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c03",
+      "film_id": "her-story",
+      "case_id": "her-story-c03",
+      "title": "肩侧插画接住关键词",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "00:46.160–00:53.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 46.16,
+        "end": 53.2
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "口播中的地点、活动或概念示例；楼房、咖啡和小店依次出现，避免同时堆满。"
+      },
+      "observation": "人物中近景占中部，肩膀两侧留有空位，小体量橙红插画与蓝白服装对比。",
+      "understanding": "楼房、咖啡和小店依次出现，避免同时堆满。",
+      "scene": "口播中的地点、活动或概念示例",
+      "fun": "小体量插画围绕人物轮换，增加画面变化。",
+      "visual_observations": {
+        "视觉风格": "人物中近景占中部，肩膀两侧留有空位，小体量橙红插画与蓝白服装对比。",
+        "构图与空间": "插画为屏幕前层，贴近肩部外侧；人物脸和嘴保持无遮挡，环境仍在虚化后层。",
+        "动效方式": "楼房先出现在人物肩侧；随后咖啡杯、店铺相关图形接替显露，人物手势持续，图形不同时堆满。",
+        "运动节奏": "楼房先出现在人物肩侧；随后咖啡杯、店铺相关图形接替显露，人物手势持续，图形不同时堆满。 信息显示后停留；精确缓动和音乐卡点未确认。",
+        "文字与图形设计": "有白色烧录字幕；完整措辞以原片回看为准，不转写看不清的小字。 图文分区：插画为屏幕前层，贴近肩部外侧；人物脸和嘴保持无遮挡，环境仍在虚化后层。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "肩侧插画接住关键词｜视觉风格",
+        "肩侧插画接住关键词｜构图与空间",
+        "肩侧插画接住关键词｜动效方式",
+        "肩侧插画接住关键词｜运动节奏",
+        "肩侧插画接住关键词｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；口播中的地点、活动或概念示例"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "肩侧插画接住关键词"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S16a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 46.16,
+        "end": 53.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c04",
+      "film_id": "her-story",
+      "case_id": "her-story-c04",
+      "title": "路线在固定手机内展开",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "00:53.200–01:03.160",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 53.2,
+        "end": 63.16
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "路线、步骤与功能结果展示；保留屏幕边框，地图与地点卡的变化有稳定参照。"
+      },
+      "observation": "手机与浅蓝软椅居中，屏内是白底地图、蓝色路线与下方地点卡。",
+      "understanding": "保留屏幕边框，地图与地点卡的变化有稳定参照。",
+      "scene": "路线、步骤与功能结果展示",
+      "fun": "静止微缩外景与活跃屏幕形成动静反差。",
+      "visual_observations": {
+        "构图与空间": "机身轮廓锁在中轴，地图占上部，地点卡在下部；椅垫与台面承担稳定底座。",
+        "动效方式": "路线视图与地点信息在同一屏幕内推进，底部卡片随内容更新，外部布景不随之改变。",
+        "运动节奏": "路线视图与地点信息在同一屏幕内推进，底部卡片随内容更新，外部布景不随之改变。 信息显示后停留；精确缓动和音乐卡点未确认。",
+        "文字与图形设计": "有白色烧录字幕；完整措辞以原片回看为准，不转写看不清的小字。 图文分区：机身轮廓锁在中轴，地图占上部，地点卡在下部；椅垫与台面承担稳定底座。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "路线在固定手机内展开｜构图与空间",
+        "路线在固定手机内展开｜动效方式",
+        "路线在固定手机内展开｜运动节奏",
+        "路线在固定手机内展开｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；路线、步骤与功能结果展示"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "路线在固定手机内展开"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S17a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 53.2,
+        "end": 63.16,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c05",
+      "film_id": "her-story",
+      "case_id": "her-story-c05",
+      "title": "生活影像放入录像竖卡",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "00:13.760–00:17.440",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 13.76,
+        "end": 17.44
+      },
+      "purpose_ids": [
+        "mood",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "生活例子、回忆或情绪插入镜；统一卡框把异地素材收纳到当前章节。"
+      },
+      "observation": "橙红色落日海面出现在圆角竖卡里，太阳逐渐贴近海平线，白色REC取景线叠在卡面，外层是柔化蓝色棚景。",
+      "understanding": "统一卡框把异地素材收纳到当前章节。",
+      "scene": "生活例子、回忆或情绪插入镜",
+      "fun": "柔化棚景衬托清晰夕阳卡，保留生活素材的呼吸感。",
+      "visual_observations": {
+        "视觉风格": "橙红色落日海面出现在圆角竖卡里，太阳逐渐贴近海平线，白色REC取景线叠在卡面，外层是柔化蓝色棚景。",
+        "配色": "橙红色落日海面出现在圆角竖卡里，太阳逐渐贴近海平线，白色REC取景线叠在卡面，外层是柔化蓝色棚景。",
+        "构图与空间": "橙红色落日海面出现在圆角竖卡里，太阳逐渐贴近海平线，白色REC取景线叠在卡面，外层是柔化蓝色棚景。",
+        "动效方式": "橙红色落日海面出现在圆角竖卡里，太阳逐渐贴近海平线，白色REC取景线叠在卡面，外层是柔化蓝色棚景。",
+        "文字与图形设计": "有白色烧录字幕；完整措辞以原片回看为准，不转写看不清的小字。 图文分区：橙红色落日海面出现在圆角竖卡里，太阳逐渐贴近海平线，白色REC取景线叠在卡面，外层是柔化蓝色棚景。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "生活影像放入录像竖卡｜视觉风格",
+        "生活影像放入录像竖卡｜配色",
+        "生活影像放入录像竖卡｜构图与空间",
+        "生活影像放入录像竖卡｜动效方式",
+        "生活影像放入录像竖卡｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；生活例子、回忆或情绪插入镜"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "生活影像放入录像竖卡"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S07a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 13.76,
+        "end": 17.44,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c06",
+      "film_id": "her-story",
+      "case_id": "her-story-c06",
+      "title": "双手机相向靠近与反馈",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "01:22.800–01:29.800",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 82.8,
+        "end": 89.8
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "设备连接或交换信息的示意；上下两机先靠近再反馈，把操作与结果分开。"
+      },
+      "observation": "米白背景留白很大，两只手从画框上下进入，各持一部竖向手机。",
+      "understanding": "上下两机先靠近再反馈，把操作与结果分开。",
+      "scene": "设备连接或交换信息的示意",
+      "fun": "手从上下边缘进入，同轴设备构成有趣的对接关系。",
+      "visual_observations": {
+        "人物与物件造型": "两机沿同一竖轴相向靠近，手从上下边缘控制；不把界面变化当作看不见的物理传输轨迹。",
+        "构图与空间": "两机沿同一竖轴相向靠近，手从上下边缘控制；不把界面变化当作看不见的物理传输轨迹。",
+        "动效方式": "下部手机上移接近上部手机，短暂保持相邻状态，屏内出现反馈变化，再拉开两机距离。",
+        "运动节奏": "下部手机上移接近上部手机，短暂保持相邻状态，屏内出现反馈变化，再拉开两机距离。 信息显示后停留；精确缓动和音乐卡点未确认。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "methods": [
+        "双手机相向靠近与反馈｜人物与物件造型",
+        "双手机相向靠近与反馈｜构图与空间",
+        "双手机相向靠近与反馈｜动效方式",
+        "双手机相向靠近与反馈｜运动节奏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；设备连接或交换信息的示意"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "双手机相向靠近与反馈"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/revised-S26a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 82.8,
+        "end": 89.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c07",
+      "film_id": "her-story",
+      "case_id": "her-story-c07",
+      "title": "白圆覆盖再横移换章",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "01:39.640–01:49.120",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 99.64,
+        "end": 109.12
+      },
+      "purpose_ids": [
+        "reveal",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "章节结束、品牌收口与换主色；先覆盖繁复实拍，再停留标志，最后引出下一章。"
+      },
+      "observation": "先是蓝衣人物在桌边看花，白圆从边缘扩张覆盖实拍，白底应用与平台图标停留，圆角页面横移显露黄色人物场景与03/08锁屏。",
+      "understanding": "先覆盖繁复实拍，再停留标志，最后引出下一章。",
+      "scene": "章节结束、品牌收口与换主色",
+      "fun": "多个圆形把生活画面收成白页，随后带出新颜色。",
+      "visual_observations": {
+        "构图与空间": "先是蓝衣人物在桌边看花，白圆从边缘扩张覆盖实拍，白底应用与平台图标停留，圆角页面横移显露黄色人物场景与03/08锁屏。",
+        "动效方式": "先是蓝衣人物在桌边看花，白圆从边缘扩张覆盖实拍，白底应用与平台图标停留，圆角页面横移显露黄色人物场景与03/08锁屏。",
+        "运动节奏": "先是蓝衣人物在桌边看花，白圆从边缘扩张覆盖实拍，白底应用与平台图标停留，圆角页面横移显露黄色人物场景与03/08锁屏。 信息显示后停留；精确缓动和音乐卡点未确认。",
+        "转场与画面衔接": "先是蓝衣人物在桌边看花，白圆从边缘扩张覆盖实拍，白底应用与平台图标停留，圆角页面横移显露黄色人物场景与03/08锁屏。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "白圆覆盖再横移换章｜构图与空间",
+        "白圆覆盖再横移换章｜动效方式",
+        "白圆覆盖再横移换章｜运动节奏",
+        "白圆覆盖再横移换章｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；章节结束、品牌收口与换主色"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "白圆覆盖再横移换章"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S29a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 99.64,
+        "end": 109.12,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c08",
+      "film_id": "her-story",
+      "case_id": "her-story-c08",
+      "title": "黄沙发与粉色小凳",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "01:54.400–01:56.600",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 114.4,
+        "end": 116.6
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "温暖亲和的产品功能 B 镜；白屏为信息面，黄沙发固定产品位置。"
+      },
+      "observation": "白屏手机居中放在黄色小沙发中，黄抱枕位于两侧，粉色小凳落在右前。",
+      "understanding": "白屏为信息面，黄沙发固定产品位置。",
+      "scene": "温暖亲和的产品功能 B 镜",
+      "fun": "黄抱枕与粉色小凳构成微缩客厅，柔化设备气质。",
+      "visual_observations": {
+        "视觉风格": "白屏手机居中放在黄色小沙发中，黄抱枕位于两侧，粉色小凳落在右前。",
+        "人物与物件造型": "横向沙发托住竖向手机，机顶高于靠背；粉色前景物和米白后景形成深度。",
+        "材质与纹理": "可见材质与表面：白屏手机居中放在黄色小沙发中，黄抱枕位于两侧，粉色小凳落在右前。；实物微缩、模型或合成工艺未确认。",
+        "配色": "白屏手机居中放在黄色小沙发中，黄抱枕位于两侧，粉色小凳落在右前。",
+        "构图与空间": "横向沙发托住竖向手机，机顶高于靠背；粉色前景物和米白后景形成深度。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间"
+      ],
+      "methods": [
+        "黄沙发与粉色小凳｜视觉风格",
+        "黄沙发与粉色小凳｜人物与物件造型",
+        "黄沙发与粉色小凳｜材质与纹理",
+        "黄沙发与粉色小凳｜配色",
+        "黄沙发与粉色小凳｜构图与空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；温暖亲和的产品功能 B 镜"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "黄沙发与粉色小凳"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/revised-S35a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 114.4,
+        "end": 116.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c09",
+      "film_id": "her-story",
+      "case_id": "her-story-c09",
+      "title": "人物动作与日记输入卡",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "01:56.600–02:06.600",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 116.6,
+        "end": 126.6
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "将人物表达外显为可读文字；卡片避开眼口，先显露再逐行填字并停留。"
+      },
+      "observation": "人物坐在黄椅里，米白圆角输入卡在画面下部显露，标题与首行文字出现，脸和上身保持清楚。 人物在百叶窗前手持红盒转头并调整持物姿势，米白输入卡继续补字，横向窗光落在右后。 人物侧身站在黄椅旁，手中红笔朝上，随身体移动做小手势，前层日记卡继续排入文字。 人物脸与围巾占上半部，说话时眉眼变化，胸前以下米白卡片沿行追加文字，不遮住眼口。 人物站在米白墙前抬眼再看向画外，日记卡出现多行文字并停留，围巾红蓝块穿过棕白服装。",
+      "understanding": "卡片避开眼口，先显露再逐行填字并停留。",
+      "scene": "将人物表达外显为可读文字",
+      "fun": "不同人物姿态与同规格卡片交替，保持阅读连续。",
+      "visual_observations": {
+        "构图与空间": "人物坐在黄椅里，米白圆角输入卡在画面下部显露，标题与首行文字出现，脸和上身保持清楚。 人物在百叶窗前手持红盒转头并调整持物姿势，米白输入卡继续补字，横向窗光落在右后。 人物侧身站在黄椅旁，手中红笔朝上，随身体移动做小手势，前层日记卡继续排入文字。 人物脸与围巾占上半部，说话时眉眼变化，胸前以下米白卡片沿行追加文字，不遮住眼口。 人物站在米白墙前抬眼再看向画外，日记卡出现多行文字并停留，围巾红蓝块穿过棕白服装。",
+        "动效方式": "人物坐在黄椅里，米白圆角输入卡在画面下部显露，标题与首行文字出现，脸和上身保持清楚。 人物在百叶窗前手持红盒转头并调整持物姿势，米白输入卡继续补字，横向窗光落在右后。 人物侧身站在黄椅旁，手中红笔朝上，随身体移动做小手势，前层日记卡继续排入文字。 人物脸与围巾占上半部，说话时眉眼变化，胸前以下米白卡片沿行追加文字，不遮住眼口。 人物站在米白墙前抬眼再看向画外，日记卡出现多行文字并停留，围巾红蓝块穿过棕白服装。",
+        "运动节奏": "人物坐在黄椅里，米白圆角输入卡在画面下部显露，标题与首行文字出现，脸和上身保持清楚。 人物在百叶窗前手持红盒转头并调整持物姿势，米白输入卡继续补字，横向窗光落在右后。 人物侧身站在黄椅旁，手中红笔朝上，随身体移动做小手势，前层日记卡继续排入文字。 人物脸与围巾占上半部，说话时眉眼变化，胸前以下米白卡片沿行追加文字，不遮住眼口。 人物站在米白墙前抬眼再看向画外，日记卡出现多行文字并停留，围巾红蓝块穿过棕白服装。 信息显示后停留；精确缓动和音乐卡点未确认。",
+        "文字与图形设计": "输入卡标题：详细记录你的感受吧。正文分行增加。 图文分区：人物坐在黄椅里，米白圆角输入卡在画面下部显露，标题与首行文字出现，脸和上身保持清楚。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "人物动作与日记输入卡｜构图与空间",
+        "人物动作与日记输入卡｜动效方式",
+        "人物动作与日记输入卡｜运动节奏",
+        "人物动作与日记输入卡｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；将人物表达外显为可读文字"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "人物动作与日记输入卡"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S34a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 116.6,
+        "end": 126.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c10",
+      "film_id": "her-story",
+      "case_id": "her-story-c10",
+      "title": "靠近植物的小动作 B 镜",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "02:14.680–02:17.280",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 134.68,
+        "end": 137.28
+      },
+      "purpose_ids": [
+        "mood",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "表现停顿、休息与生活感受；桌面、手臂与头部支撑让动作及落点可见。"
+      },
+      "observation": "白色花盆落在蓝色桌上，人物趴低把脸放在花盆旁，前后景距离较近。",
+      "understanding": "桌面、手臂与头部支撑让动作及落点可见。",
+      "scene": "表现停顿、休息与生活感受",
+      "fun": "脸和植物处在接近高度，形成亲近自然的尺度关系。",
+      "visual_observations": {
+        "人物与物件造型": "植物在左前，脸在右后，桌沿稳定为横线，头与花盆高度相近。",
+        "配色": "白色花盆落在蓝色桌上，人物趴低把脸放在花盆旁，前后景距离较近。",
+        "构图与空间": "植物在左前，脸在右后，桌沿稳定为横线，头与花盆高度相近。",
+        "整体审美气质": "脸和植物处在接近高度，形成亲近自然的尺度关系。（审美归纳）",
+        "光影处理": "米白棚景保留柔和光影，桌面与人物接触处有明暗；精确灯位未确认。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "光影处理"
+      ],
+      "methods": [
+        "靠近植物的小动作 B 镜｜人物与物件造型",
+        "靠近植物的小动作 B 镜｜配色",
+        "靠近植物的小动作 B 镜｜构图与空间",
+        "靠近植物的小动作 B 镜｜整体审美气质",
+        "靠近植物的小动作 B 镜｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；表现停顿、休息与生活感受"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "靠近植物的小动作 B 镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S41a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 134.68,
+        "end": 137.28,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c11",
+      "film_id": "her-story",
+      "case_id": "her-story-c11",
+      "title": "手机内的情绪颜色条",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "02:35.920–02:40.720",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 155.92,
+        "end": 160.72
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "状态分类与选择反馈；同一竖条改变颜色，保留按钮和外部设备作为参照。"
+      },
+      "observation": "黄色小沙发手机屏内先有记录列表，再出现竖向情绪色条和底部按钮。",
+      "understanding": "同一竖条改变颜色，保留按钮和外部设备作为参照。",
+      "scene": "状态分类与选择反馈",
+      "fun": "多种情绪色在一条固定界面里轮换。",
+      "visual_observations": {
+        "配色": "黄色小沙发手机屏内先有记录列表，再出现竖向情绪色条和底部按钮。",
+        "构图与空间": "色条沿手机中轴放置，按钮在下方；外部黄沙发和粉凳保持各自颜色。",
+        "动效方式": "列表进入选择页后，色条依次变化为紫、蓝、绿、橙、粉等颜色；同一界面里的状态变化是主要运动。",
+        "运动节奏": "列表进入选择页后，色条依次变化为紫、蓝、绿、橙、粉等颜色；同一界面里的状态变化是主要运动。 信息显示后停留；精确缓动和音乐卡点未确认。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "methods": [
+        "手机内的情绪颜色条｜配色",
+        "手机内的情绪颜色条｜构图与空间",
+        "手机内的情绪颜色条｜动效方式",
+        "手机内的情绪颜色条｜运动节奏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；状态分类与选择反馈"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "手机内的情绪颜色条"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S53a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 155.92,
+        "end": 160.72,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c12",
+      "film_id": "her-story",
+      "case_id": "her-story-c12",
+      "title": "托腮人物与薄荷输入卡",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "03:44.720–03:47.720",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 224.72,
+        "end": 227.72
+      },
+      "purpose_ids": [
+        "explain",
+        "mood"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "生活表达、输入内容外置；头顶留白放卡，人物脸与文字分区。"
+      },
+      "observation": "人物托腮趴在柜边，薄荷输入卡落在头顶留白，侧边有线描花与黄色瓶子。",
+      "understanding": "头顶留白放卡，人物脸与文字分区。",
+      "scene": "生活表达、输入内容外置",
+      "fun": "绿衣、薄荷卡与侧边线描花形成同色深浅层次。",
+      "visual_observations": {
+        "视觉风格": "人物托腮趴在柜边，薄荷输入卡落在头顶留白，侧边有线描花与黄色瓶子。",
+        "配色": "人物托腮趴在柜边，薄荷输入卡落在头顶留白，侧边有线描花与黄色瓶子。",
+        "构图与空间": "脸在下半部，卡片在上方，右侧花瓶与线描花承担点色，不占输入区。",
+        "动效方式": "人物保持下巴落在双手上的姿态；卡片显露后，文字分行进入，再保持阅读状态。",
+        "文字与图形设计": "有白色烧录字幕；完整措辞以原片回看为准，不转写看不清的小字。 图文分区：脸在下半部，卡片在上方，右侧花瓶与线描花承担点色，不占输入区。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托腮人物与薄荷输入卡｜视觉风格",
+        "托腮人物与薄荷输入卡｜配色",
+        "托腮人物与薄荷输入卡｜构图与空间",
+        "托腮人物与薄荷输入卡｜动效方式",
+        "托腮人物与薄荷输入卡｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；生活表达、输入内容外置"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "托腮人物与薄荷输入卡"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S72a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 224.72,
+        "end": 227.72,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c13",
+      "film_id": "her-story",
+      "case_id": "her-story-c13",
+      "title": "绿毛绒沙发承托手机",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "04:10.000–04:16.160",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 250,
+        "end": 256.16
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "柔软材质的产品展示；白屏与薄荷输入区是信息层，绿绒沙发是稳定支撑。"
+      },
+      "observation": "白屏手机竖立在亮绿色毛绒小沙发中，屏内下方为更浅的薄荷输入区。",
+      "understanding": "白屏与薄荷输入区是信息层，绿绒沙发是稳定支撑。",
+      "scene": "柔软材质的产品展示",
+      "fun": "毛绒家具与光滑机身的触感对照增加亲和感。",
+      "visual_observations": {
+        "视觉风格": "白屏手机竖立在亮绿色毛绒小沙发中，屏内下方为更浅的薄荷输入区。",
+        "人物与物件造型": "白色屏幕是最亮信息面，薄荷输入区次之，草绿色绒面围住机底并形成柔软体积。",
+        "材质与纹理": "可见材质与表面：白屏手机竖立在亮绿色毛绒小沙发中，屏内下方为更浅的薄荷输入区。；实物微缩、模型或合成工艺未确认。",
+        "配色": "白屏手机竖立在亮绿色毛绒小沙发中，屏内下方为更浅的薄荷输入区。",
+        "构图与空间": "白色屏幕是最亮信息面，薄荷输入区次之，草绿色绒面围住机底并形成柔软体积。",
+        "动效方式": "机身与绒面沙发稳定，文字沿行增加，白屏内容逐渐填充后停留，随后切生活影像卡。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "绿毛绒沙发承托手机｜视觉风格",
+        "绿毛绒沙发承托手机｜人物与物件造型",
+        "绿毛绒沙发承托手机｜材质与纹理",
+        "绿毛绒沙发承托手机｜配色",
+        "绿毛绒沙发承托手机｜构图与空间",
+        "绿毛绒沙发承托手机｜动效方式"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；柔软材质的产品展示"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "绿毛绒沙发承托手机"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S78a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 250,
+        "end": 256.16,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-c14",
+      "film_id": "her-story",
+      "case_id": "her-story-c14",
+      "title": "固定外景里的聊天推进",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "04:29.000–04:32.600",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 269,
+        "end": 272.6
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "聊天关系与信息过程；左右气泡区分方向，新内容进入后旧内容上移。"
+      },
+      "observation": "绿绒小沙发承托竖向手机，屏内为左右交错的白绿聊天气泡。",
+      "understanding": "左右气泡区分方向，新内容进入后旧内容上移。",
+      "scene": "聊天关系与信息过程",
+      "fun": "实体布景稳定与界面推进形成节奏差。",
+      "visual_observations": {
+        "构图与空间": "左右气泡提供对话方向，机身边框锁定信息边界，绿绒坐垫位于下方。",
+        "动效方式": "聊天记录向上推进，新的回复条目从下方进入，已出现内容逐步上移，外部场景没有跟随运动。",
+        "运动节奏": "聊天记录向上推进，新的回复条目从下方进入，已出现内容逐步上移，外部场景没有跟随运动。 信息显示后停留；精确缓动和音乐卡点未确认。",
+        "文字与图形设计": "有白色烧录字幕；完整措辞以原片回看为准，不转写看不清的小字。 图文分区：左右气泡提供对话方向，机身边框锁定信息边界，绿绒坐垫位于下方。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "固定外景里的聊天推进｜构图与空间",
+        "固定外景里的聊天推进｜动效方式",
+        "固定外景里的聊天推进｜运动节奏",
+        "固定外景里的聊天推进｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真实人物或产品参考、对应生活素材、准确文字与UI；聊天关系与信息过程"
+      },
+      "search_aliases": [
+        "她的事，总有",
+        "创意短片",
+        "固定外景里的聊天推进"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S81a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 269,
+        "end": 272.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-palette--1",
+      "film_id": "her-story",
+      "case_id": "her-story-palette",
+      "title": "配色方案｜蓝白与红绿点色",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "00:30.120–00:33.080",
+        "note": "本色组的归档定位范围；非整部影片的统一配色",
+        "start": 30.12,
+        "end": 33.08
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "生活方式产品展示、功能入口"
+      },
+      "observation": "手机垂直放在浅蓝软垫小椅中，白屏蓝标志居中，蓝色台面延续主色。",
+      "understanding": "颜色角色：共同底 #EEE9DC（视觉近似设计色，非原片色值测量）；主色 #93B7D0（视觉近似设计色，非原片色值测量）；辅助色 #264D75（视觉近似设计色，非原片色值测量）；点色 #A44237（视觉近似设计色，非原片色值测量）",
+      "scene": "生活方式产品展示、功能入口",
+      "fun": "手机大于小椅靠背的尺度反差让设备像生活角色。",
+      "visual_observations": {
+        "配色": "共同底 #EEE9DC（视觉近似设计色，非原片色值测量）；主色 #93B7D0（视觉近似设计色，非原片色值测量）；辅助色 #264D75（视觉近似设计色，非原片色值测量）；点色 #A44237（视觉近似设计色，非原片色值测量）"
+      },
+      "dimensions": [
+        "配色"
+      ],
+      "methods": [
+        "蓝白与红绿点色"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "与本色组对应的人物、服装、家具和产品素材"
+      },
+      "search_aliases": [
+        "配色",
+        "蓝白与红绿点色",
+        "她的事，总有"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S11a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-palette--1",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-palette",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-palette",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 30.12,
+        "end": 33.08,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-palette--2",
+      "film_id": "her-story",
+      "case_id": "her-story-palette",
+      "title": "配色方案｜黄棕与蓝粉点色",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "01:54.400–01:56.600",
+        "note": "本色组的归档定位范围；非整部影片的统一配色",
+        "start": 114.4,
+        "end": 116.6
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "温暖亲和的产品功能 B 镜"
+      },
+      "observation": "白屏手机居中放在黄色小沙发中，黄抱枕位于两侧，粉色小凳落在右前。",
+      "understanding": "颜色角色：共同底 #EFE7D9（视觉近似设计色，非原片色值测量）；主色 #D7A52B（视觉近似设计色，非原片色值测量）；辅助色 #765442（视觉近似设计色，非原片色值测量）；点色 #738FAD（视觉近似设计色，非原片色值测量）",
+      "scene": "温暖亲和的产品功能 B 镜",
+      "fun": "黄抱枕与粉色小凳构成微缩客厅，柔化设备气质。",
+      "visual_observations": {
+        "配色": "共同底 #EFE7D9（视觉近似设计色，非原片色值测量）；主色 #D7A52B（视觉近似设计色，非原片色值测量）；辅助色 #765442（视觉近似设计色，非原片色值测量）；点色 #738FAD（视觉近似设计色，非原片色值测量）"
+      },
+      "dimensions": [
+        "配色"
+      ],
+      "methods": [
+        "黄棕与蓝粉点色"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "与本色组对应的人物、服装、家具和产品素材"
+      },
+      "search_aliases": [
+        "配色",
+        "黄棕与蓝粉点色",
+        "她的事，总有"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/revised-S35a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-palette--2",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-palette",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-palette",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 114.4,
+        "end": 116.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "her-story-palette--3",
+      "film_id": "her-story",
+      "case_id": "her-story-palette",
+      "title": "配色方案｜绿色与薄荷粉色",
+      "work": "她的事，总有｜配色与创意 B 镜",
+      "source_range": {
+        "label": "04:10.000–04:16.160",
+        "note": "本色组的归档定位范围；非整部影片的统一配色",
+        "start": 250,
+        "end": 256.16
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "柔软材质的产品展示"
+      },
+      "observation": "白屏手机竖立在亮绿色毛绒小沙发中，屏内下方为更浅的薄荷输入区。",
+      "understanding": "颜色角色：共同底 #EDE8DA（视觉近似设计色，非原片色值测量）；主色 #59964D（视觉近似设计色，非原片色值测量）；辅助色 #BFDACE（视觉近似设计色，非原片色值测量）；点色 #CC92AA（视觉近似设计色，非原片色值测量）",
+      "scene": "柔软材质的产品展示",
+      "fun": "毛绒家具与光滑机身的触感对照增加亲和感。",
+      "visual_observations": {
+        "配色": "共同底 #EDE8DA（视觉近似设计色，非原片色值测量）；主色 #59964D（视觉近似设计色，非原片色值测量）；辅助色 #BFDACE（视觉近似设计色，非原片色值测量）；点色 #CC92AA（视觉近似设计色，非原片色值测量）"
+      },
+      "dimensions": [
+        "配色"
+      ],
+      "methods": [
+        "绿色与薄荷粉色"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "与本色组对应的人物、服装、家具和产品素材"
+      },
+      "search_aliases": [
+        "配色",
+        "绿色与薄荷粉色",
+        "她的事，总有"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/her-story/frames/S78a.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/her-story-palette--3",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/her-story.html#her-story-palette",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=her-story&case=her-story-palette",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/her-story/preview-web.mp4",
+        "start": 250,
+        "end": 256.16,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp01",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp01",
+      "title": "人物、标签与问号逐层建立问题",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:00.000–00:05.760",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 0,
+        "end": 5.76
+      },
+      "purpose_ids": [
+        "reveal",
+        "compare"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合“现象是什么、另一个对象是谁”的概念引入 B 镜。不要只复制问号与黑色人形而丢掉比较逻辑。"
+      },
+      "observation": "0.12–0.36秒彩色人物由下方进入；1.44秒起一列棕字出现，约2.04秒第二列补入；约2.88–3.12秒黑色人形由下方进入，3.36秒胸前“中国”已显出，4.08秒 Old Money 到位；白闪后大问号接管视觉重心。",
+      "understanding": "先给参照对象，再给未知对象和问题，观众能逐层建立比较关系；人物与棕字共同占据版面。",
+      "scene": "适合“现象是什么、另一个对象是谁”的概念引入 B 镜。不要只复制问号与黑色人形而丢掉比较逻辑。",
+      "fun": "设计归纳：人物、标签与问号逐层建立问题通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：人物、标签与问号逐层建立问题",
+        "配色": "奶油底与棕色字建立同色关系；黑色人形与白色标签提供反差。",
+        "构图与空间": "0.12–0.36秒彩色人物由下方进入；1.44秒起一列棕字出现，约2.04秒第二列补入；约2.88–3.12秒黑色人形由下方进入，3.36秒胸前“中国”已显出，4.08秒 Old Money 到位；白闪后大问号接管视觉重心。",
+        "动效方式": "0.12–0.36秒彩色人物由下方进入；1.44秒起一列棕字出现，约2.04秒第二列补入；约2.88–3.12秒黑色人形由下方进入，3.36秒胸前“中国”已显出，4.08秒 Old Money 到位；白闪后大问号接管视觉重心。",
+        "运动节奏": "按可见元素先后建立和交接；0.12–0.36秒彩色人物由下方进入；1.44秒起一列棕字出现，约2.04秒第二列补入；约2.88–3.12秒黑色人形由下方进入，3.36秒胸前“中国”已显出，4.08秒 Old Money 到位；白闪后大问号接管视觉重心。",
+        "文字与图形设计": "粗体关键词与底部小字幕分层；具体字体名称、软件与插件未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "人物、标签与问号逐层建立问题｜视觉风格",
+        "人物、标签与问号逐层建立问题｜配色",
+        "人物、标签与问号逐层建立问题｜构图与空间",
+        "人物、标签与问号逐层建立问题｜动效方式",
+        "人物、标签与问号逐层建立问题｜运动节奏",
+        "人物、标签与问号逐层建立问题｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合“现象是什么、另一个对象是谁”的概念引入 B 镜。不要只复制问号与黑色人形而丢掉比较逻辑。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "人物抠像",
+        "关键词搭版",
+        "问题可视化"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP01-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 0,
+        "end": 5.76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp02",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp02",
+      "title": "粗白大字在实拍之间接力",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:21.320–00:23.840",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 21.32,
+        "end": 23.84
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合把一句旁白拆成两到四个关键词；每镜一个主词，避免所有词同时铺满。"
+      },
+      "observation": "21.32秒材质近景左侧是“舒适”；22.04秒逆光人物右上是“优雅”；22.84秒服装近景左上先有“松弛”，23.24秒附近右下再有“高级”。大字与底部小字幕各有层级。",
+      "understanding": "同一字形通过位置、排向变化适配不同取景；一个词对应一个可见材质或人物状态，让抽象形容有画面落点。",
+      "scene": "适合把一句旁白拆成两到四个关键词；每镜一个主词，避免所有词同时铺满。",
+      "fun": "设计归纳：粗白大字在实拍之间接力通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：粗白大字在实拍之间接力",
+        "配色": "实拍保留服装与环境色；白色标题或边框承担信息层级，黑底/暗边帮助分离。",
+        "构图与空间": "21.32秒材质近景左侧是“舒适”；22.04秒逆光人物右上是“优雅”；22.84秒服装近景左上先有“松弛”，23.24秒附近右下再有“高级”。大字与底部小字幕各有层级。",
+        "动效方式": "21.32秒材质近景左侧是“舒适”；22.04秒逆光人物右上是“优雅”；22.84秒服装近景左上先有“松弛”，23.24秒附近右下再有“高级”。大字与底部小字幕各有层级。",
+        "运动节奏": "按可见元素先后建立和交接；21.32秒材质近景左侧是“舒适”；22.04秒逆光人物右上是“优雅”；22.84秒服装近景左上先有“松弛”，23.24秒附近右下再有“高级”。大字与底部小字幕各有层级。",
+        "文字与图形设计": "粗体关键词与底部小字幕分层；具体字体名称、软件与插件未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "粗白大字在实拍之间接力｜视觉风格",
+        "粗白大字在实拍之间接力｜配色",
+        "粗白大字在实拍之间接力｜构图与空间",
+        "粗白大字在实拍之间接力｜动效方式",
+        "粗白大字在实拍之间接力｜运动节奏",
+        "粗白大字在实拍之间接力｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合把一句旁白拆成两到四个关键词；每镜一个主词，避免所有词同时铺满。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "花字",
+        "关键词",
+        "横竖排适配"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP02-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 21.32,
+        "end": 23.84,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp03",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp03",
+      "title": "三个人物搭版与蓝绿鹅黄配色",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:33.640–00:36.840",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 33.64,
+        "end": 36.84
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合穿搭、角色类型、产品使用人群的并置；人物关系是编辑并置，不要暗示原素材人物真实同场。"
+      },
+      "observation": "先出现浅底与近白“高尔夫”；33.96秒右侧深蓝人物进入，34.08秒中部鹅黄人物补入，34.20秒左侧绿衣人物已到位；约35.76秒出现墨绿 POLO，约36.24秒藏蓝竖排“马甲”清晰。",
+      "understanding": "版面先被人物搭起来，产品名称再利用人物间隙点题。标题颜色呼应衣服，额外的图形颜色很少，复杂画面因此统一。",
+      "scene": "适合穿搭、角色类型、产品使用人群的并置；人物关系是编辑并置，不要暗示原素材人物真实同场。",
+      "fun": "设计归纳：三个人物搭版与蓝绿鹅黄配色通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：三个人物搭版与蓝绿鹅黄配色",
+        "人物与物件造型": "真实人物抠像分层并置；这是编辑构图，不证明人物真实同场互动。",
+        "配色": "墨绿、藏蓝、鹅黄与奶白来自服装及环境；图文重复使用这些颜色。",
+        "构图与空间": "先出现浅底与近白“高尔夫”；33.96秒右侧深蓝人物进入，34.08秒中部鹅黄人物补入，34.20秒左侧绿衣人物已到位；约35.76秒出现墨绿 POLO，约36.24秒藏蓝竖排“马甲”清晰。",
+        "动效方式": "先出现浅底与近白“高尔夫”；33.96秒右侧深蓝人物进入，34.08秒中部鹅黄人物补入，34.20秒左侧绿衣人物已到位；约35.76秒出现墨绿 POLO，约36.24秒藏蓝竖排“马甲”清晰。",
+        "运动节奏": "按可见元素先后建立和交接；先出现浅底与近白“高尔夫”；33.96秒右侧深蓝人物进入，34.08秒中部鹅黄人物补入，34.20秒左侧绿衣人物已到位；约35.76秒出现墨绿 POLO，约36.24秒藏蓝竖排“马甲”清晰。",
+        "文字与图形设计": "粗体关键词与底部小字幕分层；具体字体名称、软件与插件未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "三个人物搭版与蓝绿鹅黄配色｜视觉风格",
+        "三个人物搭版与蓝绿鹅黄配色｜人物与物件造型",
+        "三个人物搭版与蓝绿鹅黄配色｜配色",
+        "三个人物搭版与蓝绿鹅黄配色｜构图与空间",
+        "三个人物搭版与蓝绿鹅黄配色｜动效方式",
+        "三个人物搭版与蓝绿鹅黄配色｜运动节奏",
+        "三个人物搭版与蓝绿鹅黄配色｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合穿搭、角色类型、产品使用人群的并置；人物关系是编辑并置，不要暗示原素材人物真实同场。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "编辑式拼贴",
+        "人物抠像",
+        "有限配色",
+        "关键词搭版"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP03-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 33.64,
+        "end": 36.84,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp04",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp04",
+      "title": "三联与六格：身体、细节、结果",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:45.280–00:48.200",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 45.28,
+        "end": 48.2
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合短促节奏 B 镜；解释一个动作时优先学上下信息分工，情绪强化时才用纯重复。"
+      },
+      "observation": "45.28秒整身动作重复三列；45.68秒转成上排人物、下排球杆与球的六格；46.68秒切到三列球近景，随后球离开、空球座留下；47.12秒换鹅黄上衣挥杆，47.76秒换袖部近景，竖格规则持续。",
+      "understanding": "整身说明动作，细节说明作用位置，空球座说明结果。相同分格让不同尺度仍属于同一节奏组；单纯三次复制主要增加形式感。",
+      "scene": "适合短促节奏 B 镜；解释一个动作时优先学上下信息分工，情绪强化时才用纯重复。",
+      "fun": "设计归纳：三联与六格：身体、细节、结果通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：三联与六格：身体、细节、结果",
+        "配色": "实拍保留服装与环境色；白色标题或边框承担信息层级，黑底/暗边帮助分离。",
+        "构图与空间": "45.28秒整身动作重复三列；45.68秒转成上排人物、下排球杆与球的六格；46.68秒切到三列球近景，随后球离开、空球座留下；47.12秒换鹅黄上衣挥杆，47.76秒换袖部近景，竖格规则持续。",
+        "动效方式": "45.28秒整身动作重复三列；45.68秒转成上排人物、下排球杆与球的六格；46.68秒切到三列球近景，随后球离开、空球座留下；47.12秒换鹅黄上衣挥杆，47.76秒换袖部近景，竖格规则持续。",
+        "运动节奏": "按可见元素先后建立和交接；45.28秒整身动作重复三列；45.68秒转成上排人物、下排球杆与球的六格；46.68秒切到三列球近景，随后球离开、空球座留下；47.12秒换鹅黄上衣挥杆，47.76秒换袖部近景，竖格规则持续。",
+        "文字与图形设计": "重点是图片大小、边框和分格；底部烧录字幕不单独作为花字参考。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "三联与六格：身体、细节、结果｜视觉风格",
+        "三联与六格：身体、细节、结果｜配色",
+        "三联与六格：身体、细节、结果｜构图与空间",
+        "三联与六格：身体、细节、结果｜动效方式",
+        "三联与六格：身体、细节、结果｜运动节奏",
+        "三联与六格：身体、细节、结果｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合短促节奏 B 镜；解释一个动作时优先学上下信息分工，情绪强化时才用纯重复。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "三联画",
+        "六格",
+        "重复动作",
+        "结果状态"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP04-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 45.28,
+        "end": 48.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp05",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp05",
+      "title": "白边照片把不同来源变成展册",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:48.200–00:50.760",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 48.2,
+        "end": 50.76
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合把不同地点、不同画质的参考素材收进同组；倾斜量小，停留比进场更长。"
+      },
+      "observation": "48.20秒深灰底开始显露；48.44–48.68秒两张照片带模糊由上下方向进入，随后白边双卡略倾斜保持。右卡红棕底，左卡浅色户外画面。",
+      "understanding": "白边和共同底色建立同一容器，既允许两种场景并列，又保留照片感；模糊只服务短暂进入，落定必须清楚。",
+      "scene": "适合把不同地点、不同画质的参考素材收进同组；倾斜量小，停留比进场更长。",
+      "fun": "设计归纳：白边照片把不同来源变成展册通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：白边照片把不同来源变成展册",
+        "材质与纹理": "照片白边或纸页弯曲外观可见；不推断真实纸张实拍。",
+        "配色": "白色卡边把红棕室内、绿色衣物与浅色马甲分开；深灰底作共同容器。",
+        "构图与空间": "48.20秒深灰底开始显露；48.44–48.68秒两张照片带模糊由上下方向进入，随后白边双卡略倾斜保持。右卡红棕底，左卡浅色户外画面。",
+        "动效方式": "48.20秒深灰底开始显露；48.44–48.68秒两张照片带模糊由上下方向进入，随后白边双卡略倾斜保持。右卡红棕底，左卡浅色户外画面。",
+        "运动节奏": "按可见元素先后建立和交接；48.20秒深灰底开始显露；48.44–48.68秒两张照片带模糊由上下方向进入，随后白边双卡略倾斜保持。右卡红棕底，左卡浅色户外画面。",
+        "文字与图形设计": "重点是图片大小、边框和分格；底部烧录字幕不单独作为花字参考。",
+        "转场与画面衔接": "图卡通过滑入、侧转换图或卷入交接；48.20秒深灰底开始显露；48.44–48.68秒两张照片带模糊由上下方向进入，随后白边双卡略倾斜保持。右卡红棕底，左卡浅色户外画面。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "白边照片把不同来源变成展册｜视觉风格",
+        "白边照片把不同来源变成展册｜材质与纹理",
+        "白边照片把不同来源变成展册｜配色",
+        "白边照片把不同来源变成展册｜构图与空间",
+        "白边照片把不同来源变成展册｜动效方式",
+        "白边照片把不同来源变成展册｜运动节奏",
+        "白边照片把不同来源变成展册｜文字与图形设计",
+        "白边照片把不同来源变成展册｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合把不同地点、不同画质的参考素材收进同组；倾斜量小，停留比进场更长。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "照片卡片",
+        "白边",
+        "拼贴",
+        "模糊进场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP05-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 48.2,
+        "end": 50.76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp06",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp06",
+      "title": "材质底图、整身照片、两列概念",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:54.480–00:58.440",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 54.48,
+        "end": 58.44
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "最适合“外观看起来怎样、实际用途怎样”的解释 B 镜；借的是图文分工与顺序，原片文案不必照搬。"
+      },
+      "observation": "54.56秒可见衣物局部作底、整身照片作小卡；55.16秒“商务”到位，55.64秒“亦可运动”到位。55.92–56.24秒照片侧转换图，56.12秒“看似有边”已出现；56.96秒附近第二列“实则无界”开始补入。",
+      "understanding": "大底图负责材质，小卡负责整身搭配，关键词负责概念；三种尺度承担三个任务。文字错峰使两层含义能分次阅读。",
+      "scene": "最适合“外观看起来怎样、实际用途怎样”的解释 B 镜；借的是图文分工与顺序，原片文案不必照搬。",
+      "fun": "设计归纳：材质底图、整身照片、两列概念通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：材质底图、整身照片、两列概念",
+        "配色": "白色卡边把红棕室内、绿色衣物与浅色马甲分开；深灰底作共同容器。",
+        "构图与空间": "54.56秒可见衣物局部作底、整身照片作小卡；55.16秒“商务”到位，55.64秒“亦可运动”到位。55.92–56.24秒照片侧转换图，56.12秒“看似有边”已出现；56.96秒附近第二列“实则无界”开始补入。",
+        "动效方式": "54.56秒可见衣物局部作底、整身照片作小卡；55.16秒“商务”到位，55.64秒“亦可运动”到位。55.92–56.24秒照片侧转换图，56.12秒“看似有边”已出现；56.96秒附近第二列“实则无界”开始补入。",
+        "运动节奏": "按可见元素先后建立和交接；54.56秒可见衣物局部作底、整身照片作小卡；55.16秒“商务”到位，55.64秒“亦可运动”到位。55.92–56.24秒照片侧转换图，56.12秒“看似有边”已出现；56.96秒附近第二列“实则无界”开始补入。",
+        "文字与图形设计": "粗体关键词与底部小字幕分层；具体字体名称、软件与插件未确认。",
+        "转场与画面衔接": "图卡通过滑入、侧转换图或卷入交接；54.56秒可见衣物局部作底、整身照片作小卡；55.16秒“商务”到位，55.64秒“亦可运动”到位。55.92–56.24秒照片侧转换图，56.12秒“看似有边”已出现；56.96秒附近第二列“实则无界”开始补入。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "材质底图、整身照片、两列概念｜视觉风格",
+        "材质底图、整身照片、两列概念｜配色",
+        "材质底图、整身照片、两列概念｜构图与空间",
+        "材质底图、整身照片、两列概念｜动效方式",
+        "材质底图、整身照片、两列概念｜运动节奏",
+        "材质底图、整身照片、两列概念｜文字与图形设计",
+        "材质底图、整身照片、两列概念｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；最适合“外观看起来怎样、实际用途怎样”的解释 B 镜；借的是图文分工与顺序，原片文案不必照搬。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "局部与整体",
+        "照片卡片",
+        "错峰文字",
+        "概念可视化"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP06-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 54.48,
+        "end": 58.44,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp07",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp07",
+      "title": "运动与都市双幅并置",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:58.440–01:01.640",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 58.44,
+        "end": 61.64
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合解释“一物两用”“不同环境同一种气质”；只有两幅有真实比较信息时才使用。"
+      },
+      "observation": "左幅是绿色上衣与鹅黄服装球场画面，右幅是绿色外套与黑白条纹人物；中缝明确，两个场景并列保持。",
+      "understanding": "场景不同但绿色贯穿，观众容易把运动与都市理解为同一组穿搭的两个应用方向。",
+      "scene": "适合解释“一物两用”“不同环境同一种气质”；只有两幅有真实比较信息时才使用。",
+      "fun": "设计归纳：运动与都市双幅并置通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：运动与都市双幅并置",
+        "配色": "墨绿、藏蓝、鹅黄与奶白来自服装及环境；图文重复使用这些颜色。",
+        "构图与空间": "左幅是绿色上衣与鹅黄服装球场画面，右幅是绿色外套与黑白条纹人物；中缝明确，两个场景并列保持。",
+        "动效方式": "左幅是绿色上衣与鹅黄服装球场画面，右幅是绿色外套与黑白条纹人物；中缝明确，两个场景并列保持。",
+        "运动节奏": "按可见元素先后建立和交接；左幅是绿色上衣与鹅黄服装球场画面，右幅是绿色外套与黑白条纹人物；中缝明确，两个场景并列保持。",
+        "文字与图形设计": "重点是图片大小、边框和分格；底部烧录字幕不单独作为花字参考。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "运动与都市双幅并置｜视觉风格",
+        "运动与都市双幅并置｜配色",
+        "运动与都市双幅并置｜构图与空间",
+        "运动与都市双幅并置｜动效方式",
+        "运动与都市双幅并置｜运动节奏",
+        "运动与都市双幅并置｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合解释“一物两用”“不同环境同一种气质”；只有两幅有真实比较信息时才使用。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "双幅",
+        "场景对照",
+        "统一配色"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP07-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 58.44,
+        "end": 61.64,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp08",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp08",
+      "title": "胶片边框中的一大两小",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "01:15.240–01:16.000",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 75.24,
+        "end": 76
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合“人＋局部”的瞬间组接；要解释细节时，新作应延长停留而非照搬原片短镜长。"
+      },
+      "observation": "最迟75.24秒已转入黑底胶片式画面，红色微字位于边缘；左侧人物大图先清楚，75.64秒后右侧上下两张局部小图补齐。首个转场源帧未单独标定；本段很短，不能声称留了长时间阅读。",
+      "understanding": "大图确定主体，小图补包与服装细节，边框将多源内容收束。短停留更适合情绪和形式强化。",
+      "scene": "适合“人＋局部”的瞬间组接；要解释细节时，新作应延长停留而非照搬原片短镜长。",
+      "fun": "设计归纳：胶片边框中的一大两小通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：胶片边框中的一大两小",
+        "材质与纹理": "照片白边或纸页弯曲外观可见；不推断真实纸张实拍。",
+        "配色": "实拍保留服装与环境色；白色标题或边框承担信息层级，黑底/暗边帮助分离。",
+        "构图与空间": "最迟75.24秒已转入黑底胶片式画面，红色微字位于边缘；左侧人物大图先清楚，75.64秒后右侧上下两张局部小图补齐。首个转场源帧未单独标定；本段很短，不能声称留了长时间阅读。",
+        "动效方式": "最迟75.24秒已转入黑底胶片式画面，红色微字位于边缘；左侧人物大图先清楚，75.64秒后右侧上下两张局部小图补齐。首个转场源帧未单独标定；本段很短，不能声称留了长时间阅读。",
+        "运动节奏": "按可见元素先后建立和交接；最迟75.24秒已转入黑底胶片式画面，红色微字位于边缘；左侧人物大图先清楚，75.64秒后右侧上下两张局部小图补齐。首个转场源帧未单独标定；本段很短，不能声称留了长时间阅读。",
+        "文字与图形设计": "重点是图片大小、边框和分格；底部烧录字幕不单独作为花字参考。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "胶片边框中的一大两小｜视觉风格",
+        "胶片边框中的一大两小｜材质与纹理",
+        "胶片边框中的一大两小｜配色",
+        "胶片边框中的一大两小｜构图与空间",
+        "胶片边框中的一大两小｜动效方式",
+        "胶片边框中的一大两小｜运动节奏",
+        "胶片边框中的一大两小｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合“人＋局部”的瞬间组接；要解释细节时，新作应延长停留而非照搬原片短镜长。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "胶片框",
+        "一大两小",
+        "尺度分工"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP08-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 75.24,
+        "end": 76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp09",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp09",
+      "title": "两种人物标签依次成立",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "01:24.040–01:26.040",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 84.04,
+        "end": 86.04
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合人物类型、使用人群、两种身份的对照；不要用并置制造两位真实人物存在关系的暗示。"
+      },
+      "observation": "84.04秒灰白底起，84.28秒黑衣抠像进入；84.4秒右列“商务绅士”显出；84.64–84.76秒左侧蓝帽绿衣人物由下方进入；84.88秒左列“高尔夫精英”清晰。",
+      "understanding": "人物和标签一一对应，先后次序帮助区分两类气质；相近字重、灰白底与小面积绿色保证成组。",
+      "scene": "适合人物类型、使用人群、两种身份的对照；不要用并置制造两位真实人物存在关系的暗示。",
+      "fun": "设计归纳：两种人物标签依次成立通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：两种人物标签依次成立",
+        "人物与物件造型": "真实人物抠像分层并置；这是编辑构图，不证明人物真实同场互动。",
+        "配色": "灰白黑作为主体配色，局部绿色服装提供小面积颜色变化。",
+        "构图与空间": "84.04秒灰白底起，84.28秒黑衣抠像进入；84.4秒右列“商务绅士”显出；84.64–84.76秒左侧蓝帽绿衣人物由下方进入；84.88秒左列“高尔夫精英”清晰。",
+        "动效方式": "84.04秒灰白底起，84.28秒黑衣抠像进入；84.4秒右列“商务绅士”显出；84.64–84.76秒左侧蓝帽绿衣人物由下方进入；84.88秒左列“高尔夫精英”清晰。",
+        "运动节奏": "按可见元素先后建立和交接；84.04秒灰白底起，84.28秒黑衣抠像进入；84.4秒右列“商务绅士”显出；84.64–84.76秒左侧蓝帽绿衣人物由下方进入；84.88秒左列“高尔夫精英”清晰。",
+        "文字与图形设计": "粗体关键词与底部小字幕分层；具体字体名称、软件与插件未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "两种人物标签依次成立｜视觉风格",
+        "两种人物标签依次成立｜人物与物件造型",
+        "两种人物标签依次成立｜配色",
+        "两种人物标签依次成立｜构图与空间",
+        "两种人物标签依次成立｜动效方式",
+        "两种人物标签依次成立｜运动节奏",
+        "两种人物标签依次成立｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合人物类型、使用人群、两种身份的对照；不要用并置制造两位真实人物存在关系的暗示。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "人物标签",
+        "双人拼贴",
+        "错峰进场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP09-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 84.04,
+        "end": 86.04,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-bp10",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-bp10",
+      "title": "卷入的邀请卡收拢全片",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "01:28.560–01:30.840",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 88.56,
+        "end": 90.84
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合活动、书单、产品合辑的片尾；纸页效果与内容有关，文字要在卷入结束后清楚可读。"
+      },
+      "observation": "88.64秒绿色卡边已经卷入，88.76秒中心卡面展开，88.88秒基本落定；粗白手绘边框、巨大球、球场人物和“高尔夫精英邀请函”构成卡面，两侧仍露出人物。",
+      "understanding": "前面分散的颜色、人物与运动物件最后进入一个明确的版面容器，给出收束和行动信息。",
+      "scene": "适合活动、书单、产品合辑的片尾；纸页效果与内容有关，文字要在卷入结束后清楚可读。",
+      "fun": "设计归纳：卷入的邀请卡收拢全片通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "视觉风格": "编辑式图文与实拍混合：卷入的邀请卡收拢全片",
+        "材质与纹理": "照片白边或纸页弯曲外观可见；不推断真实纸张实拍。",
+        "配色": "草绿卡面、白色手绘边与浅天背景呼应，人物与球形成尺度差。",
+        "构图与空间": "88.64秒绿色卡边已经卷入，88.76秒中心卡面展开，88.88秒基本落定；粗白手绘边框、巨大球、球场人物和“高尔夫精英邀请函”构成卡面，两侧仍露出人物。",
+        "动效方式": "88.64秒绿色卡边已经卷入，88.76秒中心卡面展开，88.88秒基本落定；粗白手绘边框、巨大球、球场人物和“高尔夫精英邀请函”构成卡面，两侧仍露出人物。",
+        "运动节奏": "按可见元素先后建立和交接；88.64秒绿色卡边已经卷入，88.76秒中心卡面展开，88.88秒基本落定；粗白手绘边框、巨大球、球场人物和“高尔夫精英邀请函”构成卡面，两侧仍露出人物。",
+        "文字与图形设计": "粗体关键词与底部小字幕分层；具体字体名称、软件与插件未确认。",
+        "转场与画面衔接": "图卡通过滑入、侧转换图或卷入交接；88.64秒绿色卡边已经卷入，88.76秒中心卡面展开，88.88秒基本落定；粗白手绘边框、巨大球、球场人物和“高尔夫精英邀请函”构成卡面，两侧仍露出人物。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "卷入的邀请卡收拢全片｜视觉风格",
+        "卷入的邀请卡收拢全片｜材质与纹理",
+        "卷入的邀请卡收拢全片｜配色",
+        "卷入的邀请卡收拢全片｜构图与空间",
+        "卷入的邀请卡收拢全片｜动效方式",
+        "卷入的邀请卡收拢全片｜运动节奏",
+        "卷入的邀请卡收拢全片｜文字与图形设计",
+        "卷入的邀请卡收拢全片｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应人物或产品的真实整身、局部素材与准确短文案；适合活动、书单、产品合辑的片尾；纸页效果与内容有关，文字要在卷入结束后清楚可读。"
+      },
+      "search_aliases": [
+        "Songmont",
+        "同作者",
+        "动态包装",
+        "纸页外观",
+        "卷入卡片",
+        "片尾收束"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP10-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-bp10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-bp10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-bp10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 88.56,
+        "end": 90.84,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-palette--1",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-palette",
+      "title": "配色方案｜奶油与棕",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:00.000–00:05.760",
+        "note": "本色组的归档定位范围；非整部影片的统一配色",
+        "start": 0,
+        "end": 5.76
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合“现象是什么、另一个对象是谁”的概念引入 B 镜。不要只复制问号与黑色人形而丢掉比较逻辑。"
+      },
+      "observation": "奶油底与棕色字建立同色关系；黑色人形与白色标签提供反差。",
+      "understanding": "颜色角色：背景 #E7DFCF（视觉近似设计色，非官方品牌色）；主体 #9B6B3F（视觉近似设计色，非官方品牌色）；强调 #151515（视觉近似设计色，非官方品牌色）",
+      "scene": "适合“现象是什么、另一个对象是谁”的概念引入 B 镜。不要只复制问号与黑色人形而丢掉比较逻辑。",
+      "fun": "设计归纳：人物、标签与问号逐层建立问题通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "配色": "背景 #E7DFCF（视觉近似设计色，非官方品牌色）；主体 #9B6B3F（视觉近似设计色，非官方品牌色）；强调 #151515（视觉近似设计色，非官方品牌色）"
+      },
+      "dimensions": [
+        "配色"
+      ],
+      "methods": [
+        "奶油与棕"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应色组的真实人物与环境素材；HEX仅作近似设计参考。"
+      },
+      "search_aliases": [
+        "配色",
+        "Songmont",
+        "同作者",
+        "奶油与棕"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP01-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-palette--1",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-palette",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-palette",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 0,
+        "end": 5.76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-palette--2",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-palette",
+      "title": "配色方案｜蓝绿鹅黄与奶白",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:33.640–00:36.840",
+        "note": "本色组的归档定位范围；非整部影片的统一配色",
+        "start": 33.64,
+        "end": 36.84
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合穿搭、角色类型、产品使用人群的并置；人物关系是编辑并置，不要暗示原素材人物真实同场。"
+      },
+      "observation": "墨绿、藏蓝、鹅黄与奶白来自服装及环境；图文重复使用这些颜色。",
+      "understanding": "颜色角色：背景 #F0EEE7（视觉近似设计色，非官方品牌色）；主体 #172E42（视觉近似设计色，非官方品牌色）；强调 #14574B（视觉近似设计色，非官方品牌色）；辅助 #E9D69E（视觉近似设计色，非官方品牌色）",
+      "scene": "适合穿搭、角色类型、产品使用人群的并置；人物关系是编辑并置，不要暗示原素材人物真实同场。",
+      "fun": "设计归纳：三个人物搭版与蓝绿鹅黄配色通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "配色": "背景 #F0EEE7（视觉近似设计色，非官方品牌色）；主体 #172E42（视觉近似设计色，非官方品牌色）；强调 #14574B（视觉近似设计色，非官方品牌色）；辅助 #E9D69E（视觉近似设计色，非官方品牌色）"
+      },
+      "dimensions": [
+        "配色"
+      ],
+      "methods": [
+        "蓝绿鹅黄与奶白"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应色组的真实人物与环境素材；HEX仅作近似设计参考。"
+      },
+      "search_aliases": [
+        "配色",
+        "Songmont",
+        "同作者",
+        "蓝绿鹅黄与奶白"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP03-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-palette--2",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-palette",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-palette",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 33.64,
+        "end": 36.84,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-palette--3",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-palette",
+      "title": "配色方案｜红棕、木棕与奶白",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "00:48.200–00:50.760",
+        "note": "本色组的归档定位范围；非整部影片的统一配色",
+        "start": 48.2,
+        "end": 50.76
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合把不同地点、不同画质的参考素材收进同组；倾斜量小，停留比进场更长。"
+      },
+      "observation": "白色卡边把红棕室内、绿色衣物与浅色马甲分开；深灰底作共同容器。",
+      "understanding": "颜色角色：背景 #7D332C（视觉近似设计色，非官方品牌色）；主体 #80613C（视觉近似设计色，非官方品牌色）；强调 #F0EEE7（视觉近似设计色，非官方品牌色）；辅助 #303030（视觉近似设计色，非官方品牌色）",
+      "scene": "适合把不同地点、不同画质的参考素材收进同组；倾斜量小，停留比进场更长。",
+      "fun": "设计归纳：白边照片把不同来源变成展册通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "配色": "背景 #7D332C（视觉近似设计色，非官方品牌色）；主体 #80613C（视觉近似设计色，非官方品牌色）；强调 #F0EEE7（视觉近似设计色，非官方品牌色）；辅助 #303030（视觉近似设计色，非官方品牌色）"
+      },
+      "dimensions": [
+        "配色"
+      ],
+      "methods": [
+        "红棕、木棕与奶白"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应色组的真实人物与环境素材；HEX仅作近似设计参考。"
+      },
+      "search_aliases": [
+        "配色",
+        "Songmont",
+        "同作者",
+        "红棕、木棕与奶白"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP05-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-palette--3",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-palette",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-palette",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 48.2,
+        "end": 50.76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "business-packaging-palette--4",
+      "film_id": "business-packaging",
+      "case_id": "business-packaging-palette",
+      "title": "配色方案｜灰白黑与小面积绿",
+      "work": "商务精英必备｜动态包装与配色",
+      "source_range": {
+        "label": "01:24.040–01:26.040",
+        "note": "本色组的归档定位范围；非整部影片的统一配色",
+        "start": 84.04,
+        "end": 86.04
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合人物类型、使用人群、两种身份的对照；不要用并置制造两位真实人物存在关系的暗示。"
+      },
+      "observation": "灰白黑作为主体配色，局部绿色服装提供小面积颜色变化。",
+      "understanding": "颜色角色：背景 #E3E3DF（视觉近似设计色，非官方品牌色）；主体 #191919（视觉近似设计色，非官方品牌色）；强调 #25735C（视觉近似设计色，非官方品牌色）",
+      "scene": "适合人物类型、使用人群、两种身份的对照；不要用并置制造两位真实人物存在关系的暗示。",
+      "fun": "设计归纳：两种人物标签依次成立通过不同尺度、错峰信息或重复构图建立趣味。",
+      "visual_observations": {
+        "配色": "背景 #E3E3DF（视觉近似设计色，非官方品牌色）；主体 #191919（视觉近似设计色，非官方品牌色）；强调 #25735C（视觉近似设计色，非官方品牌色）"
+      },
+      "dimensions": [
+        "配色"
+      ],
+      "methods": [
+        "灰白黑与小面积绿"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对应色组的真实人物与环境素材；HEX仅作近似设计参考。"
+      },
+      "search_aliases": [
+        "配色",
+        "Songmont",
+        "同作者",
+        "灰白黑与小面积绿"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/evidence/BP09-main.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/business-packaging-palette--4",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/business-packaging.html#business-packaging-palette",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=business-packaging&case=business-packaging-palette",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/business-packaging/preview-web.mp4",
+        "start": 84.04,
+        "end": 86.04,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
       "prompt_available": true
     },
     {
