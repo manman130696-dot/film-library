@@ -1,0 +1,2392 @@
+{
+  "id": "xueliu",
+  "title": "雪柳，日子一定会更美的！｜包装辅助讲述",
+  "subtitle": "纸板拼贴图解 · 手机与胶片资料框 · 计划字标 · 金额分级",
+  "summary": "用户提供31.13秒素材，9组包装参考、10个回看单元、10项分析、6份提示词。重点看物件如何解释行动与成果，引用窗口如何分层，金额如何分级。素材结尾仍在讲述中。",
+  "preference": "用户原话：“这个包装动效不错，辅助讲述”。明确保留包装动效及辅助理解的作用；不扩展为认可公益事实、喜欢全部实拍或所有视觉元素。其他不希望借鉴的内容未确认。",
+  "categories": [
+    "视觉动效",
+    "Vlog",
+    "商业与音乐影像"
+  ],
+  "subjects": [
+    "公益成果讲述",
+    "设施改造",
+    "奖学金说明"
+  ],
+  "tags": [
+    "辅助讲述",
+    "解释图解",
+    "纸板拼贴",
+    "瓦楞纸",
+    "深蓝布纹",
+    "黄绿色强调",
+    "资料引用",
+    "手机框",
+    "胶片框",
+    "金额分级"
+  ],
+  "status": "report",
+  "statusLabel": "视觉采样分析已整理 · 声音不分析",
+  "duration": 31.133333,
+  "previewDuration": 31.133333,
+  "fullPreview": true,
+  "preview": "reports/xueliu/preview-web.mp4",
+  "poster": "reports/xueliu/evidence/xueliu-c03-2.jpg",
+  "report": "reports/xueliu/shots-report.html",
+  "audioStatus": "原混音保留；按用户要求不做声音分析。",
+  "shots": [
+    {
+      "id": "S01",
+      "title": "纸板剧场中的投入与设施接力",
+      "start": 0.0,
+      "end": 11.4,
+      "seconds": 11.4,
+      "motion": 11.931,
+      "size": "none",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "深蓝布纹底上，瓦楞纸山形前景托住握手照片、年龄标签、黑色数字卡和学校照片；随后换成厕所、教室与住宿卡。",
+      "fight": "照片先入场与放大；黑色平台样式卡叠入，50W以黄绿色强调；学校照片随后占据焦点。接着依次切换厕所、教室、住宿板块，门、教学设备、床垫随对应字幕出现，前景纸板与蓝底始终作为共同舞台。",
+      "beats": [
+        [
+          "0.000s起",
+          "照片先入场与放大；黑色平台样式卡叠入，50W以黄绿色强调；学校照片随后占据焦点。接着依次切换厕所、教室、住宿板块，门、教学设备、床垫随对应字幕出现，前景纸板与蓝底始终作为共同舞台。"
+        ],
+        [
+          "11.400s前",
+          "同一纸板舞台交给新物件，先交代投入，再展示具体成果。"
+        ]
+      ],
+      "cameraRead": "这是合成版面中的卡片位移和尺度变化；没有可证明真实相机绕行的视差，不把图层运动写成摄影机移动。",
+      "spatial": "照片与关键词占上中部；数字卡在其前下方；纸板折线遮挡下缘，字幕在中下方。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "黑漫君（15岁）；50W；学校、厕所、教室、住宿与记忆棉床垫等标签。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "hook",
+      "rhythmNote": "同一纸板舞台交给新物件，先交代投入，再展示具体成果。",
+      "frames": {
+        "a": {
+          "src": "frames/S01a.jpg",
+          "time": 1.71,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1040,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 1.7333333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x131604090] n:   0 pts:   1040 pts_time:1.733333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:E19E3AD8 plane_checksum:[306A3B93 3E44D930 40C42606] mean:[85 139 127] stdev:[38.2 10.2 7.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.733333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.71,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S01b.jpg",
+          "time": 9.69,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 5820,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 9.7,
+            "log": "[Parsed_showinfo_0 @ 0x11cf083a0] n:   0 pts:   5820 pts_time:9.7     duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:1 type:I checksum:CC034A80 plane_checksum:[EDAC2587 243E44C4 EB81E026] mean:[93 137 128] stdev:[35.0 11.2 7.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 9.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 9.69,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "title": "手机框内的走廊资料",
+      "start": 11.4,
+      "end": 13.2,
+      "seconds": 1.8,
+      "motion": 14.485,
+      "size": "medium-close",
+      "category": "archive",
+      "camera": "handheld",
+      "transitionIn": "wipe",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "P": "主要",
+        "G": "背景"
+      },
+      "frame": "红色竖条遮过纸板画面后转暗；灰色像素纹理底出现竖屏手机边框，框内是走廊自拍与后方人物。",
+      "fight": "先用竖条与暗场交接，手机窗口由暗到清楚；近处讲述者偏画面右侧，后方人物从门口进入视野。",
+      "beats": [
+        [
+          "11.400s起",
+          "先用竖条与暗场交接，手机窗口由暗到清楚；近处讲述者偏画面右侧，后方人物从门口进入视野。"
+        ],
+        [
+          "13.200s前",
+          "边框把往期记录与当前讲述分层，内部实拍保持生活感。"
+        ]
+      ],
+      "cameraRead": "手机框是外层合成容器；框内有手持微晃与构图调整，二者分别记录。",
+      "spatial": "手机在中央，灰纹底在四周；前景自拍者与走廊后方人物形成深度。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "上方有肖像权协议声明；底部字幕提及再次来学校拍摄。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "setup",
+      "rhythmNote": "边框把往期记录与当前讲述分层，内部实拍保持生活感。",
+      "frames": {
+        "a": {
+          "src": "frames/S02a.jpg",
+          "time": 11.67,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 7020,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 11.7,
+            "log": "[Parsed_showinfo_0 @ 0x13fe67530] n:   0 pts:   7020 pts_time:11.7    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:D6B42075 plane_checksum:[CBBD5398 FDF0B6B3 3D93161B] mean:[100 126 131] stdev:[36.8 3.9 4.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.67,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S02b.jpg",
+          "time": 12.93,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 7760,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 12.933333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x124e05bd0] n:   0 pts:   7760 pts_time:12.933333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:C66E79BB plane_checksum:[1028E89C 1CCE324C 78565EC4] mean:[107 126 130] stdev:[44.1 4.3 5.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 12.933333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 12.93,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "title": "手机框内与学生交接",
+      "start": 13.2,
+      "end": 15.8,
+      "seconds": 2.6,
+      "motion": 7.584,
+      "size": "medium-wide",
+      "category": "archive",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P",
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要",
+        "G": "主要"
+      },
+      "frame": "手机外框和灰色背景保持；框内改为室外校舍前的讲述者与学生，白色物件位于二人之间。",
+      "fight": "室外画面接替走廊；人物相向站立，学生的手靠近白色物件，讲述者低头回应；镜内具体物件用途未确认。",
+      "beats": [
+        [
+          "13.200s起",
+          "室外画面接替走廊；人物相向站立，学生的手靠近白色物件，讲述者低头回应；镜内具体物件用途未确认。"
+        ],
+        [
+          "15.800s前",
+          "同一容器保留来源层级，内部切换具体例子。"
+        ]
+      ],
+      "cameraRead": "外层手机边框固定，内部室外实拍有轻微调整，不将外框保持称为内部固定机位。",
+      "spatial": "讲述者在框内左侧、学生在右侧，学校建筑与路面构成背景。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "都会送一些积极且自愿的；同学当小演员（画面字幕节选）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "build",
+      "rhythmNote": "同一容器保留来源层级，内部切换具体例子。",
+      "frames": {
+        "a": {
+          "src": "frames/S03a.jpg",
+          "time": 13.59,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 8160,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 13.6,
+            "log": "[Parsed_showinfo_0 @ 0x133e057b0] n:   0 pts:   8160 pts_time:13.6    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:BF1A6E32 plane_checksum:[08300189 B596D19E 37AB9AFC] mean:[125 127 128] stdev:[43.7 10.3 7.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 13.6,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 13.59,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S03b.jpg",
+          "time": 15.41,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 9260,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 15.433333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x12f7076c0] n:   0 pts:   9260 pts_time:15.433333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:06FCE71F plane_checksum:[8769B9A3 0F70C455 39F46918] mean:[121 127 128] stdev:[42.6 9.8 7.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 15.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 15.41,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "title": "手机框内的群体自拍",
+      "start": 15.8,
+      "end": 17.6,
+      "seconds": 1.8,
+      "motion": 6.549,
+      "size": "medium-close",
+      "category": "archive",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "P": "主要",
+        "G": "背景"
+      },
+      "frame": "手机框内，浅色厚外套讲述者靠左前方，后方学生面向镜头，有人举起红包。",
+      "fight": "讲述者把手伸向后方群体，学生举红包、抬手并微笑；手机框保持到画面变暗，为胶片段落让位。",
+      "beats": [
+        [
+          "15.800s起",
+          "讲述者把手伸向后方群体，学生举红包、抬手并微笑；手机框保持到画面变暗，为胶片段落让位。"
+        ],
+        [
+          "17.600s前",
+          "人物反应为资料提供真实互动，图框只界定引用层级。"
+        ]
+      ],
+      "cameraRead": "手机内自拍有轻微晃动；外部容器尺度基本保持。",
+      "spatial": "讲述者的近脸与手臂在前，学生在后排，字幕避开主要面部。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "帮我完成一些；视频里的小情节（烧录字幕节选）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "payoff",
+      "rhythmNote": "人物反应为资料提供真实互动，图框只界定引用层级。",
+      "frames": {
+        "a": {
+          "src": "frames/S04a.jpg",
+          "time": 16.07,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 9660,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 16.1,
+            "log": "[Parsed_showinfo_0 @ 0x14a71d2c0] n:   0 pts:   9660 pts_time:16.1    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:83A7AD93 plane_checksum:[3DC6944A FA66CCC5 DEB24C75] mean:[132 125 132] stdev:[50.0 7.0 10.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 16.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 16.07,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S04b.jpg",
+          "time": 17.33,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 10400,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 17.333333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x11e8059f0] n:   0 pts:  10400 pts_time:17.333333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:B58FBCE0 plane_checksum:[E1F1BE91 B8EE3372 DC6DCACE] mean:[91 126 130] stdev:[32.8 4.6 6.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.33,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "title": "胶片窗中的聚餐回顾",
+      "start": 17.6,
+      "end": 19.5,
+      "seconds": 1.9,
+      "motion": 20.903,
+      "size": "medium",
+      "category": "archive",
+      "camera": "static",
+      "transitionIn": "dissolve",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "黑色齿孔胶片框分成上下窗口，聚餐人物在上，桌面菜肴和手部在下。",
+      "fight": "上一手机画面转暗；聚餐资料进入胶片窗口，框线在不同采样状态中向上移位，桌面与人物在上下窗口接力。",
+      "beats": [
+        [
+          "17.600s起",
+          "上一手机画面转暗；聚餐资料进入胶片窗口，框线在不同采样状态中向上移位，桌面与人物在上下窗口接力。"
+        ],
+        [
+          "19.500s前",
+          "媒介外观由手机换成胶片，对应从日常记录进入另一段回顾。"
+        ]
+      ],
+      "cameraRead": "胶片外框与分格变化是合成版面运动；窗内聚餐镜头自身运动另按原画面记录，不推断机械放映。",
+      "spatial": "黑色齿孔边界包围竖幅内容，上下窗口分开看人物与菜肴。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "直到两个月前 我在拍摄（烧录字幕）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "turn",
+      "rhythmNote": "媒介外观由手机换成胶片，对应从日常记录进入另一段回顾。",
+      "frames": {
+        "a": {
+          "src": "frames/S05a.jpg",
+          "time": 17.89,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 10740,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 17.9,
+            "log": "[Parsed_showinfo_0 @ 0x15971db50] n:   0 pts:  10740 pts_time:17.9    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:C101E5A9 plane_checksum:[9313FE42 EBFFA440 FA574318] mean:[67 125 132] stdev:[45.7 5.5 6.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.9,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.89,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S05b.jpg",
+          "time": 19.21,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 11540,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 19.233333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x13ee042e0] n:   0 pts:  11540 pts_time:19.233333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:C15353EE plane_checksum:[1F826BAF B03DA6E5 BFE6414B] mean:[73 124 134] stdev:[50.2 6.9 8.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 19.233333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 19.21,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "title": "大食堂全景交代活动规模",
+      "start": 19.5,
+      "end": 20.3,
+      "seconds": 0.8,
+      "motion": 21.246,
+      "size": "wide",
+      "category": "establishing",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "撤去胶片外框，棚顶下多排长桌与大量用餐者填满竖屏。",
+      "fight": "视线从前方餐桌延伸到后方人群，字幕提及请全校同学吃年夜饭；人物在座位间活动。",
+      "beats": [
+        [
+          "19.500s起",
+          "视线从前方餐桌延伸到后方人群，字幕提及请全校同学吃年夜饭；人物在座位间活动。"
+        ],
+        [
+          "20.300s前",
+          "大空间回应上一段局部桌面，让观众看到活动覆盖规模。"
+        ]
+      ],
+      "cameraRead": "实拍广角空间中有轻微手持变化，不能由此反推焦段。",
+      "spatial": "前景桌面、密集人群和高棚顶形成前后层次。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "「请全校同学吃年夜饭」的视频时（烧录字幕）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "build",
+      "rhythmNote": "大空间回应上一段局部桌面，让观众看到活动覆盖规模。",
+      "frames": {
+        "a": {
+          "src": "frames/S06a.jpg",
+          "time": 19.62,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 11780,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 19.633333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x13c6056f0] n:   0 pts:  11780 pts_time:19.633333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:40D54E7D plane_checksum:[DB69EAFA 7AB93C95 45F826DF] mean:[101 126 132] stdev:[42.8 12.5 19.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 19.633333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 19.62,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S06b.jpg",
+          "time": 20.18,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 12120,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 20.2,
+            "log": "[Parsed_showinfo_0 @ 0x120605970] n:   0 pts:  12120 pts_time:20.2    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:6E4849F9 plane_checksum:[E90C34B9 4D58B9DC 2DF05B55] mean:[102 126 131] stdev:[44.0 12.5 16.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 20.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 20.18,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "title": "一桌近景回到具体的人",
+      "start": 20.3,
+      "end": 20.6,
+      "seconds": 0.3,
+      "motion": 30.699,
+      "size": "medium-wide",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P",
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要",
+        "G": "主要"
+      },
+      "frame": "圆桌饭菜占下方，浅衣出镜者与同桌人位于后方。",
+      "fight": "镜头短暂给出一桌人的面对面关系，随后切至学校与操场全景。",
+      "beats": [
+        [
+          "20.300s起",
+          "镜头短暂给出一桌人的面对面关系，随后切至学校与操场全景。"
+        ],
+        [
+          "20.600s前",
+          "规模之后给具体参与者，避免只剩数量。"
+        ]
+      ],
+      "cameraRead": "普通现场实拍；取景有微晃，片段很短，不补写未展示的前后动作。",
+      "spatial": "大圆桌在前，人物围坐其后。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "也不只是帮助雪柳一家（烧录字幕）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "breath",
+      "rhythmNote": "规模之后给具体参与者，避免只剩数量。",
+      "frames": {
+        "a": {
+          "src": "frames/S07a.jpg",
+          "time": 20.35,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 12220,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 20.366666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x153710420] n:   0 pts:  12220 pts_time:20.366667 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:F97F71E0 plane_checksum:[6C0236BF 864791A1 8A89A971] mean:[134 123 139] stdev:[46.5 13.0 22.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 20.366666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 20.35,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S07b.jpg",
+          "time": 20.55,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 12340,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 20.566666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x14f61d580] n:   0 pts:  12340 pts_time:20.566667 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:7179FEC1 plane_checksum:[8BC02A84 E3CD1FCA B7A5B473] mean:[134 123 139] stdev:[46.7 13.0 22.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 20.566666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 20.55,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S08",
+      "title": "操场上的计划字标逐步成形",
+      "start": 20.6,
+      "end": 24.133333,
+      "seconds": 3.533333,
+      "motion": 2.286,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "学校建筑、红色跑道与绿色运动场构成稳定底图；白色字形与小型装饰符号叠在操场区域。",
+      "fight": "白色零散笔画和字组逐步聚成黑漫成长激励计划；上方烧录字幕交代发布计划奖学金，完整字标留在操场上。",
+      "beats": [
+        [
+          "20.600s起",
+          "白色零散笔画和字组逐步聚成黑漫成长激励计划；上方烧录字幕交代发布计划奖学金，完整字标留在操场上。"
+        ],
+        [
+          "24.133s前",
+          "先让计划名称成为可见标识，再进入发放现场，建立后续票券的归属。"
+        ]
+      ],
+      "cameraRead": "底图取景相对稳定，字标形成属于二维图文合成；无法从成片确认具体描边或遮罩工程。",
+      "spatial": "校舍在上、跑道在下，标题落在较干净的操场中下部，与顶部字幕分层。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "黑漫成长激励计划；发布「黑漫成长激励计划」奖学金（画面文字）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "turn",
+      "rhythmNote": "先让计划名称成为可见标识，再进入发放现场，建立后续票券的归属。",
+      "frames": {
+        "a": {
+          "src": "frames/S08a.jpg",
+          "time": 21.13,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 12680,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 21.133333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x13cf1e3c0] n:   0 pts:  12680 pts_time:21.133333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:41816B65 plane_checksum:[EF45E975 099B6957 D4BA188A] mean:[127 127 127] stdev:[63.9 8.9 15.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 21.133333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 21.13,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S08b.jpg",
+          "time": 23.6,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 14160,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 23.6,
+            "log": "[Parsed_showinfo_0 @ 0x10fe04e00] n:   0 pts:  14160 pts_time:23.6    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:515C7F75 plane_checksum:[9A9C0B74 6044C537 1394AEBB] mean:[137 127 128] stdev:[59.2 8.7 15.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 23.6,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 23.6,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S09",
+      "title": "发放实拍上的奖学金金额分级",
+      "start": 24.133333,
+      "end": 30.866667,
+      "seconds": 6.733334,
+      "motion": 7.087,
+      "size": "medium-wide",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P",
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要",
+        "G": "主要"
+      },
+      "frame": "教室中的发放现场在后；底部先保留白色计划字标，再出现黑白票券，金额从1000元转到并列500元与300元。",
+      "fight": "字标在实拍上延续；白色票券翻转样式进入下部，1000元以大黑字停留。随后小票券加入，500元与300元并排，实拍人物和底部卡片同步保留。",
+      "beats": [
+        [
+          "24.133s起",
+          "字标在实拍上延续；白色票券翻转样式进入下部，1000元以大黑字停留。随后小票券加入，500元与300元并排，实拍人物和底部卡片同步保留。"
+        ],
+        [
+          "30.867s前",
+          "把抽象奖励机制拆成金额等级和人群说明，数字与现场分工。"
+        ]
+      ],
+      "cameraRead": "现场实拍有手持变化；票券是独立合成层，翻转观感不证明真实三维建模。",
+      "spatial": "实拍人物在中部，投影屏在上后方；金额卡在底部左右分区，避开上方字幕。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "壹1000元；伍500元；叁300元（票券可见金额）；两类学生的说明来自烧录字幕。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "payoff",
+      "rhythmNote": "把抽象奖励机制拆成金额等级和人群说明，数字与现场分工。",
+      "frames": {
+        "a": {
+          "src": "frames/S09a.jpg",
+          "time": 25.14,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 15100,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 25.166666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x157605b90] n:   0 pts:  15100 pts_time:25.166667 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:74A6FD25 plane_checksum:[26C86EB4 479754F8 9DCF3979] mean:[98 130 129] stdev:[59.0 6.8 11.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 25.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 25.14,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S09b.jpg",
+          "time": 29.86,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 17920,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 29.866666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x13a61b360] n:   0 pts:  17920 pts_time:29.866667 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:A4963E91 plane_checksum:[A79DC7BC 80BE58F1 7EE51DD5] mean:[105 130 131] stdev:[65.4 8.2 15.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 29.866666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 29.86,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S10",
+      "title": "提供素材在现场广角中结束",
+      "start": 30.866667,
+      "end": 31.133333,
+      "seconds": 0.266666,
+      "motion": 3.019,
+      "size": "wide",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P",
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要",
+        "G": "主要"
+      },
+      "frame": "最后切回教室较广画面，投影屏与前方桌面之间有多名学生。",
+      "fight": "短暂保留发放现场，字幕开始我不想只奖励，素材随后结束；不能据此补出完整结论。",
+      "beats": [
+        [
+          "30.867s起",
+          "短暂保留发放现场，字幕开始我不想只奖励，素材随后结束；不能据此补出完整结论。"
+        ],
+        [
+          "31.133s前",
+          "结尾明显仍在讲述中，本报告范围到素材结束。"
+        ]
+      ],
+      "cameraRead": "普通实拍短段，不新增包装运镜判断。",
+      "spatial": "投影屏与学生横向排列；桌面为前景。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "我不想只奖励（提供素材末句，未完）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "close",
+      "rhythmNote": "结尾明显仍在讲述中，本报告范围到素材结束。",
+      "frames": {
+        "a": {
+          "src": "frames/S10a.jpg",
+          "time": 30.91,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 18560,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 30.933333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x11f006320] n:   0 pts:  18560 pts_time:30.933333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:78F86E04 plane_checksum:[05B34AD4 5F6D1B3F D21E07F1] mean:[78 130 130] stdev:[52.9 6.4 10.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 30.933333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 30.91,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S10b.jpg",
+          "time": 31.09,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 18660,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 31.1,
+            "log": "[Parsed_showinfo_0 @ 0x134f04440] n:   0 pts:  18660 pts_time:31.1    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:99ACBE09 plane_checksum:[0129D5B9 6C1E4F03 E548993E] mean:[78 130 130] stdev:[52.8 6.4 10.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 31.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 31.09,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    }
+  ],
+  "cast": [
+    {
+      "id": "P",
+      "name": "出镜讲述者",
+      "note": "按可见短黑发和脸部辨认手机资料中的讲述者；不据文件名确认真实身份。",
+      "entityType": "character",
+      "portrait": "portraits/P.jpg",
+      "portraitTime": 16.0,
+      "portraitSource": {
+        "width": 1080,
+        "height": 1920,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 175,
+          "y": 535,
+          "width": 275,
+          "height": 575
+        }
+      }
+    },
+    {
+      "id": "G",
+      "name": "资料人物与校内群像",
+      "note": "合并索引照片人物、学生及现场参与者；不同镜头并非同一组人，不作逐人身份认定。",
+      "entityType": "group",
+      "portrait": "portraits/G.jpg",
+      "portraitTime": 16.0,
+      "portraitSource": {
+        "width": 1080,
+        "height": 1920,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 450,
+          "y": 690,
+          "width": 415,
+          "height": 600
+        }
+      }
+    }
+  ],
+  "analysis": {
+    "method": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+    "limits": [
+      "本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "连续动态播放和浏览器交互验收尚待完成；本机HTTP服务受环境限制，未把抽帧检查写成实时播放。",
+      "手动修正为10个回看单元，包含合成段、资料片与过渡；不是逐一认证的摄影镜头总数。",
+      "字体名称、实际工程参数、精确缓动曲线、公益事实和规则细则未确认。",
+      "按用户要求不做声音听辨。"
+    ],
+    "topics": [
+      {
+        "tag": "行为因果",
+        "title": "投入怎样落到具体成果",
+        "observed": "0–11.4秒依次给人物照片、50W、学校、厕所门、教室设备、床垫。",
+        "meaning": "每次把抽象讲述替换成一个看得见的对象或新增状态，观众可以顺着结果理解。",
+        "apply": "先标出新文案中的钱、行动与成果，只为难理解的部分补对应物件。",
+        "times": [
+          1.5,
+          4,
+          6.5,
+          8,
+          10
+        ]
+      },
+      {
+        "tag": "空间调度",
+        "title": "统一纸板舞台托住不同资料",
+        "observed": "蓝色纹理底与纸板折线保持，各类照片和物件在同一前后层关系中接替。",
+        "meaning": "固定材质和空间规则降低换图造成的陌生感，观众只需追踪本次新增物。",
+        "apply": "保留共同底板、字幕区与投影方向，新卡接替时让旧重点退到边缘。",
+        "times": [
+          0.5,
+          4.5,
+          7.5,
+          9.5
+        ]
+      },
+      {
+        "tag": "摄影与剪辑",
+        "title": "合成版面与现场实拍分工",
+        "observed": "前段的照片与纸片运动、手机框内的实拍、19.5秒食堂广角、20.6秒操场底图分别承担不同任务。",
+        "meaning": "图解负责压缩解释，实拍负责展示人和现场；资料窗口保留来源层级。",
+        "apply": "不要把手机框保持误记成内部固定机位，普通实拍不转成生成提示词。",
+        "times": [
+          4,
+          12,
+          18.5,
+          19.5,
+          21
+        ]
+      },
+      {
+        "tag": "节奏",
+        "title": "逐项讲清后，再让完整结果停读",
+        "observed": "学校、厕所、教室、住宿在约2秒左右的阅读单元接替；计划字标与金额卡都经历从不完整到完整的状态。",
+        "meaning": "动态先引注意，完成后停留让人读懂；金额并非越快越好。",
+        "apply": "新作按字幕长度和信息量调整停留，别让门片、标签、金额同时到达峰值。",
+        "times": [
+          5.5,
+          7.5,
+          9.5,
+          23.5,
+          26,
+          29.5
+        ]
+      },
+      {
+        "tag": "主体状态",
+        "title": "主角和物件如何保持可识别",
+        "observed": "照片人物、校舍与设施纸片保留各自轮廓；手机自拍从近脸到后方学生；票券金额分档。",
+        "meaning": "真实人脸维持情绪，具体物件维持语义；只有画面可见的身份和条件能被记录。",
+        "apply": "同一人物用同组素材，无法确认的旧照片人物只记资料人物；不要凭相似衣服强行认人。",
+        "times": [
+          1,
+          12,
+          16,
+          26
+        ]
+      },
+      {
+        "tag": "连续性",
+        "title": "容器变化就是叙述层变化",
+        "observed": "11秒附近红色竖条接管；17.6秒附近手机资料暗下，胶片资料接入；24.13秒计划字标从操场延续到现场。",
+        "meaning": "前两处区分资料层与时间段，后一处用标识重复保持计划归属。",
+        "apply": "可保留一种主转场和一个重复标识；新增场景前明确上一元素如何让位。",
+        "times": [
+          11,
+          11.7,
+          17.5,
+          18,
+          24,
+          24.5
+        ]
+      },
+      {
+        "tag": "动效设计",
+        "title": "物件出现必须回答一句话",
+        "observed": "门片回答改了什么，设备回答教室增加了什么，床垫回答住宿怎样改善，票券回答金额多少。",
+        "meaning": "包装的核心是语义一一对应；纸板、翻转、边框只是让对应关系更易看见。",
+        "apply": "按表达重点选择新增、替换、命名、分级四种动作，不把所有句子都做成同一种弹字。",
+        "times": [
+          6,
+          8,
+          10,
+          26,
+          29
+        ]
+      },
+      {
+        "tag": "配乐分析",
+        "title": "按用户要求不分析声音",
+        "observed": "源素材含音轨，轻量预览保留；本次未听辨配乐。",
+        "meaning": "不根据可见动效、字幕或音轨存在猜测音乐风格与节拍。",
+        "apply": "本次不提供配乐生成建议。",
+        "times": [
+          0
+        ]
+      },
+      {
+        "tag": "音效与声画同步",
+        "title": "可见字幕与实际听辨分开",
+        "observed": "字幕可读，未听辨旁白、拟音与图形音效。",
+        "meaning": "不能把字幕出现称为已核对口播重音，也不能认证票券翻转音效。",
+        "apply": "本次只分析视觉状态；声音不进入提示词。",
+        "times": [
+          0,
+          25.5
+        ]
+      },
+      {
+        "tag": "视觉风格",
+        "title": "瓦楞纸拼贴，不强称折纸动画",
+        "observed": "棕色波纹纸板边、折线前景、深蓝布纹、照片剪边与白色折面物件可见。",
+        "meaning": "更贴近纸板剧场式拼贴；成片外观不足以证明实物定格、三维建模或具体软件。",
+        "apply": "借鉴材质、层级和动作顺序，制作方式由新作条件决定。",
+        "times": [
+          0.5,
+          6.5,
+          9.5
+        ]
+      }
+    ],
+    "phases": [
+      {
+        "sampleTime": 1,
+        "rangeLabel": "00:00–00:11.4",
+        "title": "纸板图解交代投入与成果",
+        "analysis": "用照片与具体物件逐项回答投入做了什么。"
+      },
+      {
+        "sampleTime": 12,
+        "rangeLabel": "00:11.4–00:19.5",
+        "title": "手机与胶片引用过去",
+        "analysis": "不同容器整理往期记录，外观变化提示叙述层变化。"
+      },
+      {
+        "sampleTime": 19.5,
+        "rangeLabel": "00:19.5–00:24.13",
+        "title": "从活动现场到计划名称",
+        "analysis": "食堂实拍给规模，操场上的字标把计划命名。"
+      },
+      {
+        "sampleTime": 26,
+        "rangeLabel": "00:24.13–00:31.13",
+        "title": "金额分级与发放现场",
+        "analysis": "票券承担分级，现场保留具体的人；素材在未完句处结束。"
+      }
+    ]
+  },
+  "prompts": [
+    {
+      "kind": "timed",
+      "label": "完整时间轴版",
+      "caption": "覆盖本次31.13秒，普通实拍只做占位保留",
+      "text": "【新作设计】9:16视觉包装；前段用深蓝低对比布纹、棕色瓦楞纸前景、真实照片剪边与黄绿色短标签。资料段用稳定手机容器和黑色胶片框；计划与金额段使用白色字标、黑白票券。只借鉴关系和方法，不复制原人物、品牌、公益金额与未经核对的事实。普通实拍保留，只有图文层生成；文字后期排版校对。不生成声音。\n\n【时间为源素材回看位置；新作时长另按文案确定】\n【0.000–3.600秒｜S01｜开场】\n人物经历与投入金额的纸板开场\n二维合成版面；固定竖屏画幅，以图层位移、遮挡与尺度变化组织信息；底层真实素材按原片保留。\n9:16二维拼贴；深蓝低对比布纹底，棕色瓦楞纸折线作前景。先把已授权人物照片裁成不规则轮廓，插入白底黑字身份牌，随后把准确金额放入独立深色卡，使用黄绿色粗体突出数字。照片先落稳，再加金额，保持字幕阅读区；人物照片、金额与来源全部更换为新作已核对内容。\n结束：保留当前具体结果与读字区，下一窗只替换当前信息焦点；本窗新增物件落稳。\n\n【3.600–5.200秒｜S01｜镜内连续】\n学校照片接替投入数字，交代成果\n二维合成版面；固定竖屏画幅，以图层位移、遮挡与尺度变化组织信息；底层真实素材按原片保留。\n沿用深蓝布纹和瓦楞纸舞台，把新作真实成果照片装入纸板边框，从画幅下方移入中心；前一张金额卡缩小让到下缘。照片落稳后显示准确名称，名称用黄绿色，底部保留一句解释，结束时只让成果卡承担视觉重点。\n结束：保留当前具体结果与读字区，下一窗只替换当前信息焦点；本窗新增物件落稳。\n\n【5.200–7.300秒｜S01｜镜内连续】\n厕所照片与立体门片逐步组合\n二维合成版面；固定竖屏画幅，以图层位移、遮挡与尺度变化组织信息；底层真实素材按原片保留。\n二维瓦楞纸拼贴，先给需要改善的实景照片，再将待增加部件裁成白色折面纸片；部件按讲述逐个叠到对应区域，先让一个落稳再加下一个。部件投影和遮挡统一，不遮住证据位置，最后短暂停读完整改造结果。文字与素材换成新作实际设施。\n结束：保留当前具体结果与读字区，下一窗只替换当前信息焦点；本窗新增物件落稳。\n\n【7.300–8.800秒｜S01｜镜内连续】\n教室照片加设备，形成多功能结果\n二维合成版面；固定竖屏画幅，以图层位移、遮挡与尺度变化组织信息；底层真实素材按原片保留。\n保留纸板舞台；以真实空间照片为后层，把关键设备裁成纸片放到前层。先出现空间，再进设备，最后出现准确功能名；不要一次摆满所有物件。用共同描边、轻微投影和一致色彩统一照片与设备，最后保留完整状态供阅读。\n结束：保留当前具体结果与读字区，下一窗只替换当前信息焦点；本窗新增物件落稳。\n\n【8.800–11.400秒｜S01｜镜内连续】\n住宿照片与床垫，把改善落到物件\n二维合成版面；固定竖屏画幅，以图层位移、遮挡与尺度变化组织信息；底层真实素材按原片保留。\n将空间照片放在纸板边框后层，把新增物件做成白边纸片，在前层斜向进入后转到容易识别的角度；落稳后加准确物件名。环境和物件不能同等大小抢焦点。收尾保持场所、物件、名称三者对应，再以竖条遮挡退出。\n结束：保留当前具体结果与读字区，下一窗只替换当前信息焦点；本窗新增物件落稳。\n\n【11.400–13.200秒｜S02｜划像（wipe）：竖条遮挡接暗场】\n手机边框统一承载三段往期记录\n二维合成版面；固定竖屏画幅，以图层位移、遮挡与尺度变化组织信息；底层真实素材按原片保留。\n9:16灰色低对比像素纹理背景，中央放一个原创中性手机外框；把新作已授权的三段竖屏资料装入屏幕，保持手机尺寸与位置，只在内部切换内容。资料字幕保留读字空间，来源说明只填写已核对信息。真实人物与动作按原素材保留，不生成。\n结束：保留当前具体结果与读字区，下一窗只替换当前信息焦点；本窗新增物件落稳。\n\n【13.200–15.800秒｜S03｜硬切】\n手机边框统一承载三段往期记录\n二维合成版面；固定竖屏画幅，以图层位移、遮挡与尺度变化组织信息；底层真实素材按原片保留。\n9:16灰色低对比像素纹理背景，中央放一个原创中性手机外框；把新作已授权的三段竖屏资料装入屏幕，保持手机尺寸与位置，只在内部切换内容。资料字幕保留读字空间，来源说明只填写已核对信息。真实人物与动作按原素材保留，不生成。\n结束：保留当前具体结果与读字区，下一窗只替换当前信息焦点；本窗新增物件落稳。\n\n【15.800–17.600秒｜S04｜硬切】\n手机边框统一承载三段往期记录\n二维合成版面；固定竖屏画幅，以图层位移、遮挡与尺度变化组织信息；底层真实素材按原片保留。\n9:16灰色低对比像素纹理背景，中央放一个原创中性手机外框；把新作已授权的三段竖屏资料装入屏幕，保持手机尺寸与位置，只在内部切换内容。资料字幕保留读字空间，来源说明只填写已核对信息。真实人物与动作按原素材保留，不生成。\n结束：保留当前具体结果与读字区，下一窗只替换当前信息焦点；本窗新增物件落稳。\n\n【17.600–19.500秒｜S05｜叠化（dissolve）：暗场交接胶片】\n胶片分格将另一段回顾视觉分章\n二维合成版面；固定竖屏画幅，以图层位移、遮挡与尺度变化组织信息；底层真实素材按原片保留。\n以黑色齿孔边框制作原创胶片容器，将已授权聚餐或事件资料放入上下窗口；外框整体轻微竖向移动，使人物与物件依次经过阅读中心。字幕固定在安全区，资料保持真实动作；结束撤去容器，让下一张全幅现场图接管。\n结束：保留当前具体结果与读字区，下一窗只替换当前信息焦点；本窗新增物件落稳。\n\n【19.500–20.300秒｜S06｜硬切】\n大食堂全景交代活动规模\n实拍段，按原片保留，不生成提示词。\n实拍段，按原片保留，不生成提示词。\n结束：原素材自然接至下一源片段，不新增生成内容。\n\n【20.300–20.600秒｜S07｜硬切】\n一桌近景回到具体的人\n实拍段，按原片保留，不生成提示词。\n实拍段，按原片保留，不生成提示词。\n结束：原素材自然接至下一源片段，不新增生成内容。\n\n【20.600–24.133秒｜S08｜硬切】\n学校全景上，计划字标从笔画聚成名称\n二维合成版面；固定竖屏画幅，以图层位移、遮挡与尺度变化组织信息；底层真实素材按原片保留。\n使用新作自己的场所全景作为底图，选择干净区域叠加原创白色计划字标；先露少量可辨笔画，再分组补齐名称，最后加少量小型点缀。先保证整句清晰再加装饰，字标避开人物与重要场所信息；完成后保留一拍用于识别。文字必须后期排版校对。\n结束：保留当前具体结果与读字区，下一窗只替换当前信息焦点；本窗新增物件落稳。\n\n【24.133–25.600秒｜S09｜硬切】\n票券先显示1000元，再并列500与300元\n二维合成版面；固定竖屏画幅，以图层位移、遮挡与尺度变化组织信息；底层真实素材按原片保留。\n保留新作真实现场，底部划出独立卡片安全区；制作原创黑白票券，金额最大、单位其次、名称最小。先由窄侧面转到第一档正面并停读，再将另两档依次翻入左右位置。档位与适用对象必须一一对应，字幕说明条件，票券只负责准确金额；不要把不同档位做成累计数字。普通实拍按原素材保留。 本窗只承接并保留计划字标，为票券预留底部空间。\n结束：保留当前具体结果与读字区，下一窗只替换当前信息焦点；本窗新增物件落稳。\n\n【25.600–28.300秒｜S09｜镜内连续】\n票券先显示1000元，再并列500与300元\n二维合成版面；固定竖屏画幅，以图层位移、遮挡与尺度变化组织信息；底层真实素材按原片保留。\n保留新作真实现场，底部划出独立卡片安全区；制作原创黑白票券，金额最大、单位其次、名称最小。先由窄侧面转到第一档正面并停读，再将另两档依次翻入左右位置。档位与适用对象必须一一对应，字幕说明条件，票券只负责准确金额；不要把不同档位做成累计数字。普通实拍按原素材保留。 本窗展示第一档单张1000元样式；新作必须替换成准确金额。\n结束：保留当前具体结果与读字区，下一窗只替换当前信息焦点；本窗新增物件落稳。\n\n【28.300–30.867秒｜S09｜镜内连续】\n票券先显示1000元，再并列500与300元\n二维合成版面；固定竖屏画幅，以图层位移、遮挡与尺度变化组织信息；底层真实素材按原片保留。\n保留新作真实现场，底部划出独立卡片安全区；制作原创黑白票券，金额最大、单位其次、名称最小。先由窄侧面转到第一档正面并停读，再将另两档依次翻入左右位置。档位与适用对象必须一一对应，字幕说明条件，票券只负责准确金额；不要把不同档位做成累计数字。普通实拍按原素材保留。 本窗把后两档并排，保持500与300是不同档位；新作替换准确数值。\n结束：保留当前具体结果与读字区，下一窗只替换当前信息焦点；本窗新增物件落稳。\n\n【30.867–31.133秒｜S10｜硬切】\n提供素材在现场广角中结束\n实拍段，按原片保留，不生成提示词。\n实拍段，按原片保留，不生成提示词。\n结束：原素材自然接至下一源片段，不新增生成内容。"
+    },
+    {
+      "kind": "setting",
+      "label": "共同视觉设定",
+      "caption": "统一材质、信息层级和使用边界",
+      "text": "【新作设计】9:16视觉包装；前段用深蓝低对比布纹、棕色瓦楞纸前景、真实照片剪边与黄绿色短标签。资料段用稳定手机容器和黑色胶片框；计划与金额段使用白色字标、黑白票券。只借鉴关系和方法，不复制原人物、品牌、公益金额与未经核对的事实。普通实拍保留，只有图文层生成；文字后期排版校对。不生成声音。"
+    },
+    {
+      "kind": "segment",
+      "label": "分段：纸板图解",
+      "caption": "源时间只用于对标，新作按文案重排",
+      "text": "【新作设计】9:16视觉包装；前段用深蓝低对比布纹、棕色瓦楞纸前景、真实照片剪边与黄绿色短标签。资料段用稳定手机容器和黑色胶片框；计划与金额段使用白色字标、黑白票券。只借鉴关系和方法，不复制原人物、品牌、公益金额与未经核对的事实。普通实拍保留，只有图文层生成；文字后期排版校对。不生成声音。\n\n【0.00–3.60秒｜人物经历与投入金额的纸板开场】\n9:16二维拼贴；深蓝低对比布纹底，棕色瓦楞纸折线作前景。先把已授权人物照片裁成不规则轮廓，插入白底黑字身份牌，随后把准确金额放入独立深色卡，使用黄绿色粗体突出数字。照片先落稳，再加金额，保持字幕阅读区；人物照片、金额与来源全部更换为新作已核对内容。\n\n【3.60–5.20秒｜学校照片接替投入数字，交代成果】\n沿用深蓝布纹和瓦楞纸舞台，把新作真实成果照片装入纸板边框，从画幅下方移入中心；前一张金额卡缩小让到下缘。照片落稳后显示准确名称，名称用黄绿色，底部保留一句解释，结束时只让成果卡承担视觉重点。\n\n【5.20–7.30秒｜厕所照片与立体门片逐步组合】\n二维瓦楞纸拼贴，先给需要改善的实景照片，再将待增加部件裁成白色折面纸片；部件按讲述逐个叠到对应区域，先让一个落稳再加下一个。部件投影和遮挡统一，不遮住证据位置，最后短暂停读完整改造结果。文字与素材换成新作实际设施。\n\n【7.30–8.80秒｜教室照片加设备，形成多功能结果】\n保留纸板舞台；以真实空间照片为后层，把关键设备裁成纸片放到前层。先出现空间，再进设备，最后出现准确功能名；不要一次摆满所有物件。用共同描边、轻微投影和一致色彩统一照片与设备，最后保留完整状态供阅读。\n\n【8.80–11.40秒｜住宿照片与床垫，把改善落到物件】\n将空间照片放在纸板边框后层，把新增物件做成白边纸片，在前层斜向进入后转到容易识别的角度；落稳后加准确物件名。环境和物件不能同等大小抢焦点。收尾保持场所、物件、名称三者对应，再以竖条遮挡退出。"
+    },
+    {
+      "kind": "segment",
+      "label": "分段：往期资料窗口",
+      "caption": "源时间只用于对标，新作按文案重排",
+      "text": "【新作设计】9:16视觉包装；前段用深蓝低对比布纹、棕色瓦楞纸前景、真实照片剪边与黄绿色短标签。资料段用稳定手机容器和黑色胶片框；计划与金额段使用白色字标、黑白票券。只借鉴关系和方法，不复制原人物、品牌、公益金额与未经核对的事实。普通实拍保留，只有图文层生成；文字后期排版校对。不生成声音。\n\n【11.40–17.60秒｜手机边框统一承载三段往期记录】\n9:16灰色低对比像素纹理背景，中央放一个原创中性手机外框；把新作已授权的三段竖屏资料装入屏幕，保持手机尺寸与位置，只在内部切换内容。资料字幕保留读字空间，来源说明只填写已核对信息。真实人物与动作按原素材保留，不生成。\n\n【17.60–19.50秒｜胶片分格将另一段回顾视觉分章】\n以黑色齿孔边框制作原创胶片容器，将已授权聚餐或事件资料放入上下窗口；外框整体轻微竖向移动，使人物与物件依次经过阅读中心。字幕固定在安全区，资料保持真实动作；结束撤去容器，让下一张全幅现场图接管。"
+    },
+    {
+      "kind": "segment",
+      "label": "分段：计划命名与金额分级",
+      "caption": "源时间只用于对标，新作按文案重排",
+      "text": "【新作设计】9:16视觉包装；前段用深蓝低对比布纹、棕色瓦楞纸前景、真实照片剪边与黄绿色短标签。资料段用稳定手机容器和黑色胶片框；计划与金额段使用白色字标、黑白票券。只借鉴关系和方法，不复制原人物、品牌、公益金额与未经核对的事实。普通实拍保留，只有图文层生成；文字后期排版校对。不生成声音。\n\n【20.60–24.13秒｜学校全景上，计划字标从笔画聚成名称】\n使用新作自己的场所全景作为底图，选择干净区域叠加原创白色计划字标；先露少量可辨笔画，再分组补齐名称，最后加少量小型点缀。先保证整句清晰再加装饰，字标避开人物与重要场所信息；完成后保留一拍用于识别。文字必须后期排版校对。\n\n【24.13–30.87秒｜票券先显示1000元，再并列500与300元】\n保留新作真实现场，底部划出独立卡片安全区；制作原创黑白票券，金额最大、单位其次、名称最小。先由窄侧面转到第一档正面并停读，再将另两档依次翻入左右位置。档位与适用对象必须一一对应，字幕说明条件，票券只负责准确金额；不要把不同档位做成累计数字。普通实拍按原素材保留。"
+    },
+    {
+      "kind": "adapt",
+      "label": "换成自己的项目成果",
+      "caption": "例：把片库整理工作讲清楚",
+      "text": "新作示例，不是原片内容：深蓝布纹与瓦楞纸舞台上先摆一张素材目录截图，标签写素材。随后真实片库截图进入中部；分类、时间定位、参考提示词分别成为三张小卡逐项加入，每次只解释一个成果。最后真实检索结果进入中性窗口，给出具体片段时间。新作所有资料与能力必须确实存在，不为展示补造自动化效果；保持每件新增物回答一句讲述，不生成声音。"
+    }
+  ],
+  "cases": [
+    {
+      "id": "xueliu-c01",
+      "videoId": "xueliu",
+      "kind": "packaging",
+      "title": "人物经历与投入金额的纸板开场",
+      "start": 0,
+      "end": 3.6,
+      "image": "reports/xueliu/evidence/xueliu-c01-1.jpg",
+      "tags": [
+        "镜头包装",
+        "辅助讲述",
+        "B镜",
+        "纸板剧场",
+        "照片抠像",
+        "人物介绍",
+        "金额强调"
+      ],
+      "structure": "深蓝布纹底与瓦楞纸折线组成前后层；双人照片上有年龄姓名牌，随后黑色平台样式卡加入，黄绿色50W突出投入。",
+      "typography": "白底黑字身份牌、黑底黄绿色50W、白色底部字幕分为三个阅读层级。",
+      "motion": "红色竖条退开，照片由小到大占据中上部；黑色卡片叠到前方，数字成为阅读重音。",
+      "why": "把谁、当时多大、投入多少分开交代，避免一句讲述里多个信息同时抢位置。 趣味性：瓦楞纸舞台与真实照片并置，数字像实体标牌一样占位。",
+      "apply": "【新作设计】9:16二维拼贴；深蓝低对比布纹底，棕色瓦楞纸折线作前景。先把已授权人物照片裁成不规则轮廓，插入白底黑字身份牌，随后把准确金额放入独立深色卡，使用黄绿色粗体突出数字。照片先落稳，再加金额，保持字幕阅读区；人物照片、金额与来源全部更换为新作已核对内容。",
+      "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "visualAnnotations": {
+        "summary": "深蓝布纹底与瓦楞纸折线组成前后层；双人照片上有年龄姓名牌，随后黑色平台样式卡加入，黄绿色50W突出投入。",
+        "borrowScope": [
+          "视觉风格",
+          "人物与物件造型",
+          "材质与纹理",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "纸板剧场",
+          "照片抠像",
+          "人物介绍",
+          "金额强调"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "纸板剧场式照片拼贴。深蓝布纹底与瓦楞纸折线组成前后层；双人照片上有年龄姓名牌，随后黑色平台样式卡加入，黄绿色50W突出投入。",
+            "tags": [
+              "视觉风格",
+              "纸板剧场",
+              "照片抠像"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "subjects",
+            "description": "深蓝布纹底与瓦楞纸折线组成前后层；双人照片上有年龄姓名牌，随后黑色平台样式卡加入，黄绿色50W突出投入。",
+            "tags": [
+              "人物与物件造型",
+              "纸板剧场",
+              "照片抠像"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "可见瓦楞纸波纹与剪边照片。深蓝布纹底与瓦楞纸折线组成前后层；双人照片上有年龄姓名牌，随后黑色平台样式卡加入，黄绿色50W突出投入。",
+            "tags": [
+              "材质与纹理",
+              "纸板剧场",
+              "照片抠像"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "前段深蓝布纹、棕色纸板、黄绿色强调与白色信息；后段灰黑资料框、白色字标和黑白票券。视觉近似，未测量比例。",
+            "tags": [
+              "配色",
+              "纸板剧场",
+              "照片抠像"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "深蓝布纹底与瓦楞纸折线组成前后层；双人照片上有年龄姓名牌，随后黑色平台样式卡加入，黄绿色50W突出投入。",
+            "tags": [
+              "构图与空间",
+              "纸板剧场",
+              "照片抠像"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "红色竖条退开，照片由小到大占据中上部；黑色卡片叠到前方，数字成为阅读重音。 状态顺序由源PTS采样核对，精确曲线未确认。",
+            "tags": [
+              "动效方式",
+              "纸板剧场",
+              "照片抠像"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+            "tags": [
+              "运动节奏",
+              "纸板剧场",
+              "照片抠像"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "白底黑字身份牌、黑底黄绿色50W、白色底部字幕分为三个阅读层级。",
+            "tags": [
+              "文字与图形设计",
+              "纸板剧场",
+              "照片抠像"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "红色竖条退开，照片由小到大占据中上部；黑色卡片叠到前方，数字成为阅读重音。",
+            "tags": [
+              "转场与画面衔接",
+              "纸板剧场",
+              "照片抠像"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "reports/xueliu/evidence/xueliu-c01-0.jpg",
+            "time": 0.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c01-1.jpg",
+            "time": 1.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c01-2.jpg",
+            "time": 2.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          }
+        ],
+        "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+        "verificationStatus": "source_frames_reviewed",
+        "source": {
+          "filmId": "xueliu",
+          "caseId": "xueliu-c01",
+          "start": 0,
+          "end": 3.6,
+          "report": "reports/xueliu/shots-report.html",
+          "sha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+        },
+        "pending": [
+          "精确缓动与实时连续播放待核验",
+          "声音按用户要求不分析"
+        ]
+      }
+    },
+    {
+      "id": "xueliu-c02",
+      "videoId": "xueliu",
+      "kind": "packaging",
+      "title": "学校照片接替投入数字，交代成果",
+      "start": 3.6,
+      "end": 5.2,
+      "image": "reports/xueliu/evidence/xueliu-c02-1.jpg",
+      "tags": [
+        "镜头包装",
+        "辅助讲述",
+        "B镜",
+        "成果展示",
+        "校舍照片",
+        "图文对应"
+      ],
+      "structure": "学校建筑照片和黄绿色学校名称成为主体，早先的照片与金额卡退到后侧或下缘。",
+      "typography": "黄绿色学校名称压在建筑照片上方，字与对象相邻。",
+      "motion": "学校图卡从下方进入主要阅读区，旧信息让出中心；字幕描述捐建学校。",
+      "why": "让投入立即接上可见的学校成果，观众不必自行联想金额用在何处。 趣味性：新卡像在纸板小舞台上替换布景，背景材质保持统一。",
+      "apply": "【新作设计】沿用深蓝布纹和瓦楞纸舞台，把新作真实成果照片装入纸板边框，从画幅下方移入中心；前一张金额卡缩小让到下缘。照片落稳后显示准确名称，名称用黄绿色，底部保留一句解释，结束时只让成果卡承担视觉重点。",
+      "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "visualAnnotations": {
+        "summary": "学校建筑照片和黄绿色学校名称成为主体，早先的照片与金额卡退到后侧或下缘。",
+        "borrowScope": [
+          "视觉风格",
+          "材质与纹理",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "searchTags": [
+          "成果展示",
+          "校舍照片",
+          "图文对应"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "纸板剧场式照片拼贴。学校建筑照片和黄绿色学校名称成为主体，早先的照片与金额卡退到后侧或下缘。",
+            "tags": [
+              "视觉风格",
+              "成果展示",
+              "校舍照片"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "可见瓦楞纸波纹与剪边照片。学校建筑照片和黄绿色学校名称成为主体，早先的照片与金额卡退到后侧或下缘。",
+            "tags": [
+              "材质与纹理",
+              "成果展示",
+              "校舍照片"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "前段深蓝布纹、棕色纸板、黄绿色强调与白色信息；后段灰黑资料框、白色字标和黑白票券。视觉近似，未测量比例。",
+            "tags": [
+              "配色",
+              "成果展示",
+              "校舍照片"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "学校建筑照片和黄绿色学校名称成为主体，早先的照片与金额卡退到后侧或下缘。",
+            "tags": [
+              "构图与空间",
+              "成果展示",
+              "校舍照片"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "学校图卡从下方进入主要阅读区，旧信息让出中心；字幕描述捐建学校。 状态顺序由源PTS采样核对，精确曲线未确认。",
+            "tags": [
+              "动效方式",
+              "成果展示",
+              "校舍照片"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+            "tags": [
+              "运动节奏",
+              "成果展示",
+              "校舍照片"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "黄绿色学校名称压在建筑照片上方，字与对象相邻。",
+            "tags": [
+              "文字与图形设计",
+              "成果展示",
+              "校舍照片"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "reports/xueliu/evidence/xueliu-c02-0.jpg",
+            "time": 3.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c02-1.jpg",
+            "time": 4.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c02-2.jpg",
+            "time": 4.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          }
+        ],
+        "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+        "verificationStatus": "source_frames_reviewed",
+        "source": {
+          "filmId": "xueliu",
+          "caseId": "xueliu-c02",
+          "start": 3.6,
+          "end": 5.2,
+          "report": "reports/xueliu/shots-report.html",
+          "sha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+        },
+        "pending": [
+          "精确缓动与实时连续播放待核验",
+          "声音按用户要求不分析"
+        ]
+      }
+    },
+    {
+      "id": "xueliu-c03",
+      "videoId": "xueliu",
+      "kind": "packaging",
+      "title": "厕所照片与立体门片逐步组合",
+      "start": 5.2,
+      "end": 7.3,
+      "image": "reports/xueliu/evidence/xueliu-c03-2.jpg",
+      "tags": [
+        "镜头包装",
+        "辅助讲述",
+        "B镜",
+        "设施改造",
+        "分步组装",
+        "厕所门",
+        "成果图解"
+      ],
+      "structure": "纸板框里的红色厕所照片先出现，随后多块白色门片叠在照片前方，门片用折线与侧面阴影保留立体外观。",
+      "typography": "黄绿色厕所标签放在照片上侧；普通说明在中下部。",
+      "motion": "当前板块切到厕所，白色门片逐件增加；门片与背景照片有明确前后遮挡，末尾出现小型人物符号。",
+      "why": "用加门的可见增量说明改造具体发生在哪里，比只摆一张厕所照片更明确。 趣味性：小门片在照片前搭起来，改造过程获得可操作的玩具感。",
+      "apply": "【新作设计】二维瓦楞纸拼贴，先给需要改善的实景照片，再将待增加部件裁成白色折面纸片；部件按讲述逐个叠到对应区域，先让一个落稳再加下一个。部件投影和遮挡统一，不遮住证据位置，最后短暂停读完整改造结果。文字与素材换成新作实际设施。",
+      "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "visualAnnotations": {
+        "summary": "纸板框里的红色厕所照片先出现，随后多块白色门片叠在照片前方，门片用折线与侧面阴影保留立体外观。",
+        "borrowScope": [
+          "视觉风格",
+          "人物与物件造型",
+          "材质与纹理",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "searchTags": [
+          "设施改造",
+          "分步组装",
+          "厕所门",
+          "成果图解"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "纸板剧场式照片拼贴。纸板框里的红色厕所照片先出现，随后多块白色门片叠在照片前方，门片用折线与侧面阴影保留立体外观。",
+            "tags": [
+              "视觉风格",
+              "设施改造",
+              "分步组装"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "subjects",
+            "description": "纸板框里的红色厕所照片先出现，随后多块白色门片叠在照片前方，门片用折线与侧面阴影保留立体外观。",
+            "tags": [
+              "人物与物件造型",
+              "设施改造",
+              "分步组装"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "可见瓦楞纸波纹与剪边照片。纸板框里的红色厕所照片先出现，随后多块白色门片叠在照片前方，门片用折线与侧面阴影保留立体外观。",
+            "tags": [
+              "材质与纹理",
+              "设施改造",
+              "分步组装"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "纸板框里的红色厕所照片先出现，随后多块白色门片叠在照片前方，门片用折线与侧面阴影保留立体外观。",
+            "tags": [
+              "构图与空间",
+              "设施改造",
+              "分步组装"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "当前板块切到厕所，白色门片逐件增加；门片与背景照片有明确前后遮挡，末尾出现小型人物符号。 状态顺序由源PTS采样核对，精确曲线未确认。",
+            "tags": [
+              "动效方式",
+              "设施改造",
+              "分步组装"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+            "tags": [
+              "运动节奏",
+              "设施改造",
+              "分步组装"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "黄绿色厕所标签放在照片上侧；普通说明在中下部。",
+            "tags": [
+              "文字与图形设计",
+              "设施改造",
+              "分步组装"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "reports/xueliu/evidence/xueliu-c03-0.jpg",
+            "time": 5.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c03-1.jpg",
+            "time": 6.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c03-2.jpg",
+            "time": 6.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c03-3.jpg",
+            "time": 7.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          }
+        ],
+        "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+        "verificationStatus": "source_frames_reviewed",
+        "source": {
+          "filmId": "xueliu",
+          "caseId": "xueliu-c03",
+          "start": 5.2,
+          "end": 7.3,
+          "report": "reports/xueliu/shots-report.html",
+          "sha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+        },
+        "pending": [
+          "精确缓动与实时连续播放待核验",
+          "声音按用户要求不分析"
+        ]
+      }
+    },
+    {
+      "id": "xueliu-c04",
+      "videoId": "xueliu",
+      "kind": "packaging",
+      "title": "教室照片加设备，形成多功能结果",
+      "start": 7.3,
+      "end": 8.8,
+      "image": "reports/xueliu/evidence/xueliu-c04-1.jpg",
+      "tags": [
+        "镜头包装",
+        "辅助讲述",
+        "B镜",
+        "功能升级",
+        "多功能教室",
+        "设备拼贴"
+      ],
+      "structure": "教室建筑照片在后；前方有桌椅、屏幕样式的设备纸片，随后出现多功能教室字样。",
+      "typography": "教室标签在上，多功能教室说明在前下方，黄绿色统一表示当前功能。",
+      "motion": "教室照片接替厕所板块，设备组合进入前层；功能标签随后补齐，形成照片加设备加结果名的顺序。",
+      "why": "把教室从一个地点名称变成新增设备与用途的结果。 趣味性：屏幕与桌椅像小型纸模型，和真实建筑产生尺度反差。",
+      "apply": "【新作设计】保留纸板舞台；以真实空间照片为后层，把关键设备裁成纸片放到前层。先出现空间，再进设备，最后出现准确功能名；不要一次摆满所有物件。用共同描边、轻微投影和一致色彩统一照片与设备，最后保留完整状态供阅读。",
+      "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "visualAnnotations": {
+        "summary": "教室建筑照片在后；前方有桌椅、屏幕样式的设备纸片，随后出现多功能教室字样。",
+        "borrowScope": [
+          "视觉风格",
+          "人物与物件造型",
+          "材质与纹理",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "searchTags": [
+          "功能升级",
+          "多功能教室",
+          "设备拼贴"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "纸板剧场式照片拼贴。教室建筑照片在后；前方有桌椅、屏幕样式的设备纸片，随后出现多功能教室字样。",
+            "tags": [
+              "视觉风格",
+              "功能升级",
+              "多功能教室"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "subjects",
+            "description": "教室建筑照片在后；前方有桌椅、屏幕样式的设备纸片，随后出现多功能教室字样。",
+            "tags": [
+              "人物与物件造型",
+              "功能升级",
+              "多功能教室"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "可见瓦楞纸波纹与剪边照片。教室建筑照片在后；前方有桌椅、屏幕样式的设备纸片，随后出现多功能教室字样。",
+            "tags": [
+              "材质与纹理",
+              "功能升级",
+              "多功能教室"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "教室建筑照片在后；前方有桌椅、屏幕样式的设备纸片，随后出现多功能教室字样。",
+            "tags": [
+              "构图与空间",
+              "功能升级",
+              "多功能教室"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "教室照片接替厕所板块，设备组合进入前层；功能标签随后补齐，形成照片加设备加结果名的顺序。 状态顺序由源PTS采样核对，精确曲线未确认。",
+            "tags": [
+              "动效方式",
+              "功能升级",
+              "多功能教室"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+            "tags": [
+              "运动节奏",
+              "功能升级",
+              "多功能教室"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "教室标签在上，多功能教室说明在前下方，黄绿色统一表示当前功能。",
+            "tags": [
+              "文字与图形设计",
+              "功能升级",
+              "多功能教室"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "reports/xueliu/evidence/xueliu-c04-0.jpg",
+            "time": 7.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c04-1.jpg",
+            "time": 8.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c04-2.jpg",
+            "time": 8.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          }
+        ],
+        "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+        "verificationStatus": "source_frames_reviewed",
+        "source": {
+          "filmId": "xueliu",
+          "caseId": "xueliu-c04",
+          "start": 7.3,
+          "end": 8.8,
+          "report": "reports/xueliu/shots-report.html",
+          "sha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+        },
+        "pending": [
+          "精确缓动与实时连续播放待核验",
+          "声音按用户要求不分析"
+        ]
+      }
+    },
+    {
+      "id": "xueliu-c05",
+      "videoId": "xueliu",
+      "kind": "packaging",
+      "title": "住宿照片与床垫，把改善落到物件",
+      "start": 8.8,
+      "end": 11.4,
+      "image": "reports/xueliu/evidence/xueliu-c05-2.jpg",
+      "tags": [
+        "镜头包装",
+        "辅助讲述",
+        "B镜",
+        "生活改善",
+        "床垫",
+        "具体物件",
+        "物件命名"
+      ],
+      "structure": "住宿建筑照片在后，白色床垫纸片居前，黄绿色记忆棉床垫标签出现在床垫附近。",
+      "typography": "住宿是场所层级，记忆棉床垫是具体改善物，两种名称分开放。",
+      "motion": "住宿照片与床垫接替教室卡，床垫从斜向状态变得接近水平展示，随后补文字；红色竖条从侧面接管为下段过渡。",
+      "why": "把改善住宿这个概括落到具体床垫，说明改变了哪件东西。 趣味性：纸片床垫像从资料板中被拿到前面，既有展示感也保留手工气质。",
+      "apply": "【新作设计】将空间照片放在纸板边框后层，把新增物件做成白边纸片，在前层斜向进入后转到容易识别的角度；落稳后加准确物件名。环境和物件不能同等大小抢焦点。收尾保持场所、物件、名称三者对应，再以竖条遮挡退出。",
+      "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "visualAnnotations": {
+        "summary": "住宿建筑照片在后，白色床垫纸片居前，黄绿色记忆棉床垫标签出现在床垫附近。",
+        "borrowScope": [
+          "视觉风格",
+          "人物与物件造型",
+          "材质与纹理",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "生活改善",
+          "床垫",
+          "具体物件",
+          "物件命名"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "纸板剧场式照片拼贴。住宿建筑照片在后，白色床垫纸片居前，黄绿色记忆棉床垫标签出现在床垫附近。",
+            "tags": [
+              "视觉风格",
+              "生活改善",
+              "床垫"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "subjects",
+            "description": "住宿建筑照片在后，白色床垫纸片居前，黄绿色记忆棉床垫标签出现在床垫附近。",
+            "tags": [
+              "人物与物件造型",
+              "生活改善",
+              "床垫"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "可见瓦楞纸波纹与剪边照片。住宿建筑照片在后，白色床垫纸片居前，黄绿色记忆棉床垫标签出现在床垫附近。",
+            "tags": [
+              "材质与纹理",
+              "生活改善",
+              "床垫"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "住宿建筑照片在后，白色床垫纸片居前，黄绿色记忆棉床垫标签出现在床垫附近。",
+            "tags": [
+              "构图与空间",
+              "生活改善",
+              "床垫"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "住宿照片与床垫接替教室卡，床垫从斜向状态变得接近水平展示，随后补文字；红色竖条从侧面接管为下段过渡。 状态顺序由源PTS采样核对，精确曲线未确认。",
+            "tags": [
+              "动效方式",
+              "生活改善",
+              "床垫"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+            "tags": [
+              "运动节奏",
+              "生活改善",
+              "床垫"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "住宿是场所层级，记忆棉床垫是具体改善物，两种名称分开放。",
+            "tags": [
+              "文字与图形设计",
+              "生活改善",
+              "床垫"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "住宿照片与床垫接替教室卡，床垫从斜向状态变得接近水平展示，随后补文字；红色竖条从侧面接管为下段过渡。",
+            "tags": [
+              "转场与画面衔接",
+              "生活改善",
+              "床垫"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "reports/xueliu/evidence/xueliu-c05-0.jpg",
+            "time": 9.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c05-1.jpg",
+            "time": 9.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c05-2.jpg",
+            "time": 10.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c05-3.jpg",
+            "time": 11.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          }
+        ],
+        "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+        "verificationStatus": "source_frames_reviewed",
+        "source": {
+          "filmId": "xueliu",
+          "caseId": "xueliu-c05",
+          "start": 8.8,
+          "end": 11.4,
+          "report": "reports/xueliu/shots-report.html",
+          "sha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+        },
+        "pending": [
+          "精确缓动与实时连续播放待核验",
+          "声音按用户要求不分析"
+        ]
+      }
+    },
+    {
+      "id": "xueliu-c06",
+      "videoId": "xueliu",
+      "kind": "packaging",
+      "title": "手机边框统一承载三段往期记录",
+      "start": 11.4,
+      "end": 17.6,
+      "image": "reports/xueliu/evidence/xueliu-c06-1.jpg",
+      "tags": [
+        "镜头包装",
+        "辅助讲述",
+        "B镜",
+        "资料引用",
+        "手机框",
+        "往期回顾",
+        "来源分层"
+      ],
+      "structure": "灰色像素纹理底上的固定竖屏手机容器，先后装入走廊自拍、室外交接和学生群体自拍三段实拍；顶端还有片内肖像权协议声明。",
+      "typography": "上缘来源声明、框内白色字幕与真实人物分层；声明仅记录为片内文字，不认证其真实性。",
+      "motion": "纸板画面被竖条覆盖转暗后，手机资料由暗到清晰；外框稳定，内部实拍硬切更换。",
+      "why": "固定外框提示这是被引用的过往内容，三个例子有共同资料身份。 趣味性：熟悉的手机外观把抽象回忆变成可翻看的记录。",
+      "apply": "【新作设计】9:16灰色低对比像素纹理背景，中央放一个原创中性手机外框；把新作已授权的三段竖屏资料装入屏幕，保持手机尺寸与位置，只在内部切换内容。资料字幕保留读字空间，来源说明只填写已核对信息。真实人物与动作按原素材保留，不生成。",
+      "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "visualAnnotations": {
+        "summary": "灰色像素纹理底上的固定竖屏手机容器，先后装入走廊自拍、室外交接和学生群体自拍三段实拍；顶端还有片内肖像权协议声明。",
+        "borrowScope": [
+          "材质与纹理",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "资料引用",
+          "手机框",
+          "往期回顾",
+          "来源分层"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "灰色像素纹理底上的固定竖屏手机容器，先后装入走廊自拍、室外交接和学生群体自拍三段实拍；顶端还有片内肖像权协议声明。",
+            "tags": [
+              "材质与纹理",
+              "资料引用",
+              "手机框"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "灰色像素纹理底上的固定竖屏手机容器，先后装入走廊自拍、室外交接和学生群体自拍三段实拍；顶端还有片内肖像权协议声明。",
+            "tags": [
+              "构图与空间",
+              "资料引用",
+              "手机框"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "纸板画面被竖条覆盖转暗后，手机资料由暗到清晰；外框稳定，内部实拍硬切更换。 状态顺序由源PTS采样核对，精确曲线未确认。",
+            "tags": [
+              "动效方式",
+              "资料引用",
+              "手机框"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "上缘来源声明、框内白色字幕与真实人物分层；声明仅记录为片内文字，不认证其真实性。",
+            "tags": [
+              "文字与图形设计",
+              "资料引用",
+              "手机框"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "纸板画面被竖条覆盖转暗后，手机资料由暗到清晰；外框稳定，内部实拍硬切更换。",
+            "tags": [
+              "转场与画面衔接",
+              "资料引用",
+              "手机框"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "reports/xueliu/evidence/xueliu-c06-0.jpg",
+            "time": 12.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c06-1.jpg",
+            "time": 14.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c06-2.jpg",
+            "time": 16.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          }
+        ],
+        "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+        "verificationStatus": "source_frames_reviewed",
+        "source": {
+          "filmId": "xueliu",
+          "caseId": "xueliu-c06",
+          "start": 11.4,
+          "end": 17.6,
+          "report": "reports/xueliu/shots-report.html",
+          "sha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+        },
+        "pending": [
+          "精确缓动与实时连续播放待核验",
+          "声音按用户要求不分析"
+        ]
+      }
+    },
+    {
+      "id": "xueliu-c07",
+      "videoId": "xueliu",
+      "kind": "packaging",
+      "title": "胶片分格将另一段回顾视觉分章",
+      "start": 17.6,
+      "end": 19.5,
+      "image": "reports/xueliu/evidence/xueliu-c07-1.jpg",
+      "tags": [
+        "镜头包装",
+        "辅助讲述",
+        "B镜",
+        "胶片窗",
+        "资料回顾",
+        "时间转换",
+        "分格"
+      ],
+      "structure": "黑色齿孔胶片框分出上下窗口，上部看聚餐者，下部看菜肴与手部。",
+      "typography": "胶片框保留白色侧边短标记，中心字幕保持横向阅读。",
+      "motion": "手机记录变暗，胶片资料接入；胶片横向分隔线在后续画面中向上移动，最后撤去边框切到食堂全景。",
+      "why": "容器变化对应另一个时间段，先看局部再把规模交给后续大食堂。 趣味性：胶片的齿孔和分格带来回放感，这是媒介外观，不证明真实胶片拍摄。",
+      "apply": "【新作设计】以黑色齿孔边框制作原创胶片容器，将已授权聚餐或事件资料放入上下窗口；外框整体轻微竖向移动，使人物与物件依次经过阅读中心。字幕固定在安全区，资料保持真实动作；结束撤去容器，让下一张全幅现场图接管。",
+      "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "visualAnnotations": {
+        "summary": "黑色齿孔胶片框分出上下窗口，上部看聚餐者，下部看菜肴与手部。",
+        "borrowScope": [
+          "视觉风格",
+          "材质与纹理",
+          "构图与空间",
+          "动效方式",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "胶片窗",
+          "资料回顾",
+          "时间转换",
+          "分格"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "黑色齿孔胶片框分出上下窗口，上部看聚餐者，下部看菜肴与手部。",
+            "tags": [
+              "视觉风格",
+              "胶片窗",
+              "资料回顾"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "黑色齿孔胶片框分出上下窗口，上部看聚餐者，下部看菜肴与手部。",
+            "tags": [
+              "材质与纹理",
+              "胶片窗",
+              "资料回顾"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "黑色齿孔胶片框分出上下窗口，上部看聚餐者，下部看菜肴与手部。",
+            "tags": [
+              "构图与空间",
+              "胶片窗",
+              "资料回顾"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "手机记录变暗，胶片资料接入；胶片横向分隔线在后续画面中向上移动，最后撤去边框切到食堂全景。 状态顺序由源PTS采样核对，精确曲线未确认。",
+            "tags": [
+              "动效方式",
+              "胶片窗",
+              "资料回顾"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "手机记录变暗，胶片资料接入；胶片横向分隔线在后续画面中向上移动，最后撤去边框切到食堂全景。",
+            "tags": [
+              "转场与画面衔接",
+              "胶片窗",
+              "资料回顾"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "reports/xueliu/evidence/xueliu-c07-0.jpg",
+            "time": 18.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c07-1.jpg",
+            "time": 18.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c07-2.jpg",
+            "time": 19.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          }
+        ],
+        "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+        "verificationStatus": "source_frames_reviewed",
+        "source": {
+          "filmId": "xueliu",
+          "caseId": "xueliu-c07",
+          "start": 17.6,
+          "end": 19.5,
+          "report": "reports/xueliu/shots-report.html",
+          "sha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+        },
+        "pending": [
+          "精确缓动与实时连续播放待核验",
+          "声音按用户要求不分析"
+        ]
+      }
+    },
+    {
+      "id": "xueliu-c08",
+      "videoId": "xueliu",
+      "kind": "packaging",
+      "title": "学校全景上，计划字标从笔画聚成名称",
+      "start": 20.6,
+      "end": 24.133333,
+      "image": "reports/xueliu/evidence/xueliu-c08-2.jpg",
+      "tags": [
+        "镜头包装",
+        "辅助讲述",
+        "B镜",
+        "计划发布",
+        "白色字标",
+        "文字组装",
+        "命名"
+      ],
+      "structure": "校舍与操场全景上，白色散落笔画逐渐聚成黑漫成长激励计划，周边点缀小型闪亮形状。",
+      "typography": "粗细变化的白色展示字与简洁字幕区分，字标像独立计划标识；字体名称未确认。",
+      "motion": "白色字形与零件逐步补齐，完整名称在操场区域保留，随后随切镜延续到现场下部。",
+      "why": "把一段描述收束成一个可记住的计划名称，为后续发放与金额卡建立归属。 趣味性：文字形成过程本身提供揭示感，小符号把宣布做得轻快。",
+      "apply": "【新作设计】使用新作自己的场所全景作为底图，选择干净区域叠加原创白色计划字标；先露少量可辨笔画，再分组补齐名称，最后加少量小型点缀。先保证整句清晰再加装饰，字标避开人物与重要场所信息；完成后保留一拍用于识别。文字必须后期排版校对。",
+      "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "visualAnnotations": {
+        "summary": "校舍与操场全景上，白色散落笔画逐渐聚成黑漫成长激励计划，周边点缀小型闪亮形状。",
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "searchTags": [
+          "计划发布",
+          "白色字标",
+          "文字组装",
+          "命名"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "校舍与操场全景上，白色散落笔画逐渐聚成黑漫成长激励计划，周边点缀小型闪亮形状。",
+            "tags": [
+              "构图与空间",
+              "计划发布",
+              "白色字标"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "白色字形与零件逐步补齐，完整名称在操场区域保留，随后随切镜延续到现场下部。 状态顺序由源PTS采样核对，精确曲线未确认。",
+            "tags": [
+              "动效方式",
+              "计划发布",
+              "白色字标"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+            "tags": [
+              "运动节奏",
+              "计划发布",
+              "白色字标"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "粗细变化的白色展示字与简洁字幕区分，字标像独立计划标识；字体名称未确认。",
+            "tags": [
+              "文字与图形设计",
+              "计划发布",
+              "白色字标"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "reports/xueliu/evidence/xueliu-c08-0.jpg",
+            "time": 21.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c08-1.jpg",
+            "time": 22.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c08-2.jpg",
+            "time": 23.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c08-3.jpg",
+            "time": 24.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          }
+        ],
+        "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+        "verificationStatus": "source_frames_reviewed",
+        "source": {
+          "filmId": "xueliu",
+          "caseId": "xueliu-c08",
+          "start": 20.6,
+          "end": 24.133333,
+          "report": "reports/xueliu/shots-report.html",
+          "sha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+        },
+        "pending": [
+          "精确缓动与实时连续播放待核验",
+          "声音按用户要求不分析"
+        ]
+      }
+    },
+    {
+      "id": "xueliu-c09",
+      "videoId": "xueliu",
+      "kind": "packaging",
+      "title": "票券先显示1000元，再并列500与300元",
+      "start": 24.133333,
+      "end": 30.866667,
+      "image": "reports/xueliu/evidence/xueliu-c09-2.jpg",
+      "tags": [
+        "镜头包装",
+        "辅助讲述",
+        "B镜",
+        "奖学金",
+        "金额分级",
+        "票券",
+        "分类说明",
+        "数字强调"
+      ],
+      "structure": "发放现场上叠加计划字标；白色黑边票券先展示1000元，后换为500元与300元并列，旁白信息以烧录字幕说明对应对象。",
+      "typography": "票券沿用黑白印刷外观，金额比装饰与中文单位更大；三个金额没有被做成连续计数。",
+      "motion": "计划字标先承接上镜，窄侧面票券翻转样式进入，正面金额落稳；第二组票券错峰出现并排，先读一个等级再看另外两档。",
+      "why": "把金额层级与人群说明拆开呈现，数字卡负责金额，字幕负责条件；字幕没有解释的细则不能由动画补造。 趣味性：发放现场与可翻的实体票券外观呼应，数字从说出来变成拿得出的物件。",
+      "apply": "【新作设计】保留新作真实现场，底部划出独立卡片安全区；制作原创黑白票券，金额最大、单位其次、名称最小。先由窄侧面转到第一档正面并停读，再将另两档依次翻入左右位置。档位与适用对象必须一一对应，字幕说明条件，票券只负责准确金额；不要把不同档位做成累计数字。普通实拍按原素材保留。",
+      "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "visualAnnotations": {
+        "summary": "发放现场上叠加计划字标；白色黑边票券先展示1000元，后换为500元与300元并列，旁白信息以烧录字幕说明对应对象。",
+        "borrowScope": [
+          "人物与物件造型",
+          "材质与纹理",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "searchTags": [
+          "奖学金",
+          "金额分级",
+          "票券",
+          "分类说明",
+          "数字强调"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "发放现场上叠加计划字标；白色黑边票券先展示1000元，后换为500元与300元并列，旁白信息以烧录字幕说明对应对象。",
+            "tags": [
+              "人物与物件造型",
+              "奖学金",
+              "金额分级"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "发放现场上叠加计划字标；白色黑边票券先展示1000元，后换为500元与300元并列，旁白信息以烧录字幕说明对应对象。",
+            "tags": [
+              "材质与纹理",
+              "奖学金",
+              "金额分级"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "发放现场上叠加计划字标；白色黑边票券先展示1000元，后换为500元与300元并列，旁白信息以烧录字幕说明对应对象。",
+            "tags": [
+              "构图与空间",
+              "奖学金",
+              "金额分级"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "计划字标先承接上镜，窄侧面票券翻转样式进入，正面金额落稳；第二组票券错峰出现并排，先读一个等级再看另外两档。 状态顺序由源PTS采样核对，精确曲线未确认。",
+            "tags": [
+              "动效方式",
+              "奖学金",
+              "金额分级"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+            "tags": [
+              "运动节奏",
+              "奖学金",
+              "金额分级"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "票券沿用黑白印刷外观，金额比装饰与中文单位更大；三个金额没有被做成连续计数。",
+            "tags": [
+              "文字与图形设计",
+              "奖学金",
+              "金额分级"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "image": "reports/xueliu/evidence/xueliu-c09-0.jpg",
+            "time": 25.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c09-1.jpg",
+            "time": 26.0,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c09-2.jpg",
+            "time": 28.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          },
+          {
+            "image": "reports/xueliu/evidence/xueliu-c09-3.jpg",
+            "time": 29.5,
+            "caption": "源PTS真实采样画面；非严格边界帧"
+          }
+        ],
+        "evidenceBasis": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+        "verificationStatus": "source_frames_reviewed",
+        "source": {
+          "filmId": "xueliu",
+          "caseId": "xueliu-c09",
+          "start": 24.133333,
+          "end": 30.866667,
+          "report": "reports/xueliu/shots-report.html",
+          "sha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+        },
+        "pending": [
+          "精确缓动与实时连续播放待核验",
+          "声音按用户要求不分析"
+        ]
+      }
+    }
+  ],
+  "sourceScope": "本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。"
+}

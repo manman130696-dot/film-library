@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "0921f3dee8d9d4836bbfbe407d83e97ca6cf6511f2cd29442765bff09be09622",
+  "source_digest": "c7a11f9b5f4b840bd0f1ca13ff20c6c3628a8598e5f8a2f146ef3b74b197b2f7",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 352,
+  "entry_count": 361,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,721 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "xueliu-c01",
+      "film_id": "xueliu",
+      "case_id": "xueliu-c01",
+      "title": "人物经历与投入金额的纸板开场",
+      "work": "雪柳，日子一定会更美的！｜包装辅助讲述",
+      "source_range": {
+        "label": "00:00.000–00:03.600",
+        "note": "本次提供素材的源时间；完整31.133秒同轴轻量预览",
+        "start": 0,
+        "end": 3.6
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把谁、当时多大、投入多少分开交代，避免一句讲述里多个信息同时抢位置。"
+      },
+      "observation": "深蓝布纹底与瓦楞纸折线组成前后层；双人照片上有年龄姓名牌，随后黑色平台样式卡加入，黄绿色50W突出投入。",
+      "understanding": "把谁、当时多大、投入多少分开交代，避免一句讲述里多个信息同时抢位置。",
+      "scene": "人物经历介绍、项目投入回顾与资金成果开场。",
+      "fun": "瓦楞纸舞台与真实照片并置，数字像实体标牌一样占位。",
+      "visual_observations": {
+        "视觉风格": "纸板剧场式照片拼贴。深蓝布纹底与瓦楞纸折线组成前后层；双人照片上有年龄姓名牌，随后黑色平台样式卡加入，黄绿色50W突出投入。",
+        "人物与物件造型": "深蓝布纹底与瓦楞纸折线组成前后层；双人照片上有年龄姓名牌，随后黑色平台样式卡加入，黄绿色50W突出投入。",
+        "材质与纹理": "可见瓦楞纸波纹与剪边照片。深蓝布纹底与瓦楞纸折线组成前后层；双人照片上有年龄姓名牌，随后黑色平台样式卡加入，黄绿色50W突出投入。",
+        "配色": "前段深蓝布纹、棕色纸板、黄绿色强调与白色信息；后段灰黑资料框、白色字标和黑白票券。视觉近似，未测量比例。",
+        "构图与空间": "深蓝布纹底与瓦楞纸折线组成前后层；双人照片上有年龄姓名牌，随后黑色平台样式卡加入，黄绿色50W突出投入。",
+        "动效方式": "红色竖条退开，照片由小到大占据中上部；黑色卡片叠到前方，数字成为阅读重音。 状态顺序由源PTS采样核对，精确曲线未确认。",
+        "运动节奏": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+        "文字与图形设计": "白底黑字身份牌、黑底黄绿色50W、白色底部字幕分为三个阅读层级。",
+        "转场与画面衔接": "红色竖条退开，照片由小到大占据中上部；黑色卡片叠到前方，数字成为阅读重音。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "雪柳｜视觉风格参考",
+        "雪柳｜人物与物件造型参考",
+        "雪柳｜材质与纹理参考",
+        "雪柳｜配色参考",
+        "雪柳｜构图与空间参考",
+        "雪柳｜动效方式参考",
+        "雪柳｜运动节奏参考",
+        "雪柳｜文字与图形设计参考",
+        "雪柳｜转场与画面衔接参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作已核对的真实照片、准确名称与金额、必要的物件切图；人物经历介绍、项目投入回顾与资金成果开场。"
+      },
+      "search_aliases": [
+        "纸板剧场",
+        "照片抠像",
+        "人物介绍",
+        "金额强调"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/evidence/xueliu-c01-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/xueliu-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/xueliu.html#xueliu-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=xueliu&case=xueliu-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/preview-web.mp4",
+        "start": 0,
+        "end": 3.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "pending": "精确缓动与实时连续播放待核验；声音按用户要求不分析；素材末句未完",
+      "prompt_available": true
+    },
+    {
+      "id": "xueliu-c02",
+      "film_id": "xueliu",
+      "case_id": "xueliu-c02",
+      "title": "学校照片接替投入数字，交代成果",
+      "work": "雪柳，日子一定会更美的！｜包装辅助讲述",
+      "source_range": {
+        "label": "00:03.600–00:05.200",
+        "note": "本次提供素材的源时间；完整31.133秒同轴轻量预览",
+        "start": 3.6,
+        "end": 5.2
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让投入立即接上可见的学校成果，观众不必自行联想金额用在何处。"
+      },
+      "observation": "学校建筑照片和黄绿色学校名称成为主体，早先的照片与金额卡退到后侧或下缘。",
+      "understanding": "让投入立即接上可见的学校成果，观众不必自行联想金额用在何处。",
+      "scene": "项目成果、捐助去向、建设前后说明。",
+      "fun": "新卡像在纸板小舞台上替换布景，背景材质保持统一。",
+      "visual_observations": {
+        "视觉风格": "纸板剧场式照片拼贴。学校建筑照片和黄绿色学校名称成为主体，早先的照片与金额卡退到后侧或下缘。",
+        "材质与纹理": "可见瓦楞纸波纹与剪边照片。学校建筑照片和黄绿色学校名称成为主体，早先的照片与金额卡退到后侧或下缘。",
+        "配色": "前段深蓝布纹、棕色纸板、黄绿色强调与白色信息；后段灰黑资料框、白色字标和黑白票券。视觉近似，未测量比例。",
+        "构图与空间": "学校建筑照片和黄绿色学校名称成为主体，早先的照片与金额卡退到后侧或下缘。",
+        "动效方式": "学校图卡从下方进入主要阅读区，旧信息让出中心；字幕描述捐建学校。 状态顺序由源PTS采样核对，精确曲线未确认。",
+        "运动节奏": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+        "文字与图形设计": "黄绿色学校名称压在建筑照片上方，字与对象相邻。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "雪柳｜视觉风格参考",
+        "雪柳｜材质与纹理参考",
+        "雪柳｜配色参考",
+        "雪柳｜构图与空间参考",
+        "雪柳｜动效方式参考",
+        "雪柳｜运动节奏参考",
+        "雪柳｜文字与图形设计参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作已核对的真实照片、准确名称与金额、必要的物件切图；项目成果、捐助去向、建设前后说明。"
+      },
+      "search_aliases": [
+        "成果展示",
+        "校舍照片",
+        "图文对应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/evidence/xueliu-c02-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/xueliu-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/xueliu.html#xueliu-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=xueliu&case=xueliu-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/preview-web.mp4",
+        "start": 3.6,
+        "end": 5.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "pending": "精确缓动与实时连续播放待核验；声音按用户要求不分析；素材末句未完",
+      "prompt_available": true
+    },
+    {
+      "id": "xueliu-c03",
+      "film_id": "xueliu",
+      "case_id": "xueliu-c03",
+      "title": "厕所照片与立体门片逐步组合",
+      "work": "雪柳，日子一定会更美的！｜包装辅助讲述",
+      "source_range": {
+        "label": "00:05.200–00:07.300",
+        "note": "本次提供素材的源时间；完整31.133秒同轴轻量预览",
+        "start": 5.2,
+        "end": 7.3
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用加门的可见增量说明改造具体发生在哪里，比只摆一张厕所照片更明确。"
+      },
+      "observation": "纸板框里的红色厕所照片先出现，随后多块白色门片叠在照片前方，门片用折线与侧面阴影保留立体外观。",
+      "understanding": "用加门的可见增量说明改造具体发生在哪里，比只摆一张厕所照片更明确。",
+      "scene": "老设施升级、补齐缺项、局部功能改造。",
+      "fun": "小门片在照片前搭起来，改造过程获得可操作的玩具感。",
+      "visual_observations": {
+        "视觉风格": "纸板剧场式照片拼贴。纸板框里的红色厕所照片先出现，随后多块白色门片叠在照片前方，门片用折线与侧面阴影保留立体外观。",
+        "人物与物件造型": "纸板框里的红色厕所照片先出现，随后多块白色门片叠在照片前方，门片用折线与侧面阴影保留立体外观。",
+        "材质与纹理": "可见瓦楞纸波纹与剪边照片。纸板框里的红色厕所照片先出现，随后多块白色门片叠在照片前方，门片用折线与侧面阴影保留立体外观。",
+        "构图与空间": "纸板框里的红色厕所照片先出现，随后多块白色门片叠在照片前方，门片用折线与侧面阴影保留立体外观。",
+        "动效方式": "当前板块切到厕所，白色门片逐件增加；门片与背景照片有明确前后遮挡，末尾出现小型人物符号。 状态顺序由源PTS采样核对，精确曲线未确认。",
+        "运动节奏": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+        "文字与图形设计": "黄绿色厕所标签放在照片上侧；普通说明在中下部。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "雪柳｜视觉风格参考",
+        "雪柳｜人物与物件造型参考",
+        "雪柳｜材质与纹理参考",
+        "雪柳｜构图与空间参考",
+        "雪柳｜动效方式参考",
+        "雪柳｜运动节奏参考",
+        "雪柳｜文字与图形设计参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作已核对的真实照片、准确名称与金额、必要的物件切图；老设施升级、补齐缺项、局部功能改造。"
+      },
+      "search_aliases": [
+        "设施改造",
+        "分步组装",
+        "厕所门",
+        "成果图解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/evidence/xueliu-c03-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/xueliu-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/xueliu.html#xueliu-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=xueliu&case=xueliu-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/preview-web.mp4",
+        "start": 5.2,
+        "end": 7.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "pending": "精确缓动与实时连续播放待核验；声音按用户要求不分析；素材末句未完",
+      "prompt_available": true
+    },
+    {
+      "id": "xueliu-c04",
+      "film_id": "xueliu",
+      "case_id": "xueliu-c04",
+      "title": "教室照片加设备，形成多功能结果",
+      "work": "雪柳，日子一定会更美的！｜包装辅助讲述",
+      "source_range": {
+        "label": "00:07.300–00:08.800",
+        "note": "本次提供素材的源时间；完整31.133秒同轴轻量预览",
+        "start": 7.3,
+        "end": 8.8
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把教室从一个地点名称变成新增设备与用途的结果。"
+      },
+      "observation": "教室建筑照片在后；前方有桌椅、屏幕样式的设备纸片，随后出现多功能教室字样。",
+      "understanding": "把教室从一个地点名称变成新增设备与用途的结果。",
+      "scene": "房间功能升级、工具配置说明、设施成果。",
+      "fun": "屏幕与桌椅像小型纸模型，和真实建筑产生尺度反差。",
+      "visual_observations": {
+        "视觉风格": "纸板剧场式照片拼贴。教室建筑照片在后；前方有桌椅、屏幕样式的设备纸片，随后出现多功能教室字样。",
+        "人物与物件造型": "教室建筑照片在后；前方有桌椅、屏幕样式的设备纸片，随后出现多功能教室字样。",
+        "材质与纹理": "可见瓦楞纸波纹与剪边照片。教室建筑照片在后；前方有桌椅、屏幕样式的设备纸片，随后出现多功能教室字样。",
+        "构图与空间": "教室建筑照片在后；前方有桌椅、屏幕样式的设备纸片，随后出现多功能教室字样。",
+        "动效方式": "教室照片接替厕所板块，设备组合进入前层；功能标签随后补齐，形成照片加设备加结果名的顺序。 状态顺序由源PTS采样核对，精确曲线未确认。",
+        "运动节奏": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+        "文字与图形设计": "教室标签在上，多功能教室说明在前下方，黄绿色统一表示当前功能。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "雪柳｜视觉风格参考",
+        "雪柳｜人物与物件造型参考",
+        "雪柳｜材质与纹理参考",
+        "雪柳｜构图与空间参考",
+        "雪柳｜动效方式参考",
+        "雪柳｜运动节奏参考",
+        "雪柳｜文字与图形设计参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作已核对的真实照片、准确名称与金额、必要的物件切图；房间功能升级、工具配置说明、设施成果。"
+      },
+      "search_aliases": [
+        "功能升级",
+        "多功能教室",
+        "设备拼贴"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/evidence/xueliu-c04-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/xueliu-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/xueliu.html#xueliu-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=xueliu&case=xueliu-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/preview-web.mp4",
+        "start": 7.3,
+        "end": 8.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "pending": "精确缓动与实时连续播放待核验；声音按用户要求不分析；素材末句未完",
+      "prompt_available": true
+    },
+    {
+      "id": "xueliu-c05",
+      "film_id": "xueliu",
+      "case_id": "xueliu-c05",
+      "title": "住宿照片与床垫，把改善落到物件",
+      "work": "雪柳，日子一定会更美的！｜包装辅助讲述",
+      "source_range": {
+        "label": "00:08.800–00:11.400",
+        "note": "本次提供素材的源时间；完整31.133秒同轴轻量预览",
+        "start": 8.8,
+        "end": 11.4
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把改善住宿这个概括落到具体床垫，说明改变了哪件东西。"
+      },
+      "observation": "住宿建筑照片在后，白色床垫纸片居前，黄绿色记忆棉床垫标签出现在床垫附近。",
+      "understanding": "把改善住宿这个概括落到具体床垫，说明改变了哪件东西。",
+      "scene": "生活设施改善、产品替换、从概括到具体的说明。",
+      "fun": "纸片床垫像从资料板中被拿到前面，既有展示感也保留手工气质。",
+      "visual_observations": {
+        "视觉风格": "纸板剧场式照片拼贴。住宿建筑照片在后，白色床垫纸片居前，黄绿色记忆棉床垫标签出现在床垫附近。",
+        "人物与物件造型": "住宿建筑照片在后，白色床垫纸片居前，黄绿色记忆棉床垫标签出现在床垫附近。",
+        "材质与纹理": "可见瓦楞纸波纹与剪边照片。住宿建筑照片在后，白色床垫纸片居前，黄绿色记忆棉床垫标签出现在床垫附近。",
+        "构图与空间": "住宿建筑照片在后，白色床垫纸片居前，黄绿色记忆棉床垫标签出现在床垫附近。",
+        "动效方式": "住宿照片与床垫接替教室卡，床垫从斜向状态变得接近水平展示，随后补文字；红色竖条从侧面接管为下段过渡。 状态顺序由源PTS采样核对，精确曲线未确认。",
+        "运动节奏": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+        "文字与图形设计": "住宿是场所层级，记忆棉床垫是具体改善物，两种名称分开放。",
+        "转场与画面衔接": "住宿照片与床垫接替教室卡，床垫从斜向状态变得接近水平展示，随后补文字；红色竖条从侧面接管为下段过渡。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "雪柳｜视觉风格参考",
+        "雪柳｜人物与物件造型参考",
+        "雪柳｜材质与纹理参考",
+        "雪柳｜构图与空间参考",
+        "雪柳｜动效方式参考",
+        "雪柳｜运动节奏参考",
+        "雪柳｜文字与图形设计参考",
+        "雪柳｜转场与画面衔接参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作已核对的真实照片、准确名称与金额、必要的物件切图；生活设施改善、产品替换、从概括到具体的说明。"
+      },
+      "search_aliases": [
+        "生活改善",
+        "床垫",
+        "具体物件",
+        "物件命名"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/evidence/xueliu-c05-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/xueliu-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/xueliu.html#xueliu-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=xueliu&case=xueliu-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/preview-web.mp4",
+        "start": 8.8,
+        "end": 11.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "pending": "精确缓动与实时连续播放待核验；声音按用户要求不分析；素材末句未完",
+      "prompt_available": true
+    },
+    {
+      "id": "xueliu-c06",
+      "film_id": "xueliu",
+      "case_id": "xueliu-c06",
+      "title": "手机边框统一承载三段往期记录",
+      "work": "雪柳，日子一定会更美的！｜包装辅助讲述",
+      "source_range": {
+        "label": "00:11.400–00:17.600",
+        "note": "本次提供素材的源时间；完整31.133秒同轴轻量预览",
+        "start": 11.4,
+        "end": 17.6
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "固定外框提示这是被引用的过往内容，三个例子有共同资料身份。"
+      },
+      "observation": "灰色像素纹理底上的固定竖屏手机容器，先后装入走廊自拍、室外交接和学生群体自拍三段实拍；顶端还有片内肖像权协议声明。",
+      "understanding": "固定外框提示这是被引用的过往内容，三个例子有共同资料身份。",
+      "scene": "往期视频回顾、案例举证、社交记录引用。",
+      "fun": "熟悉的手机外观把抽象回忆变成可翻看的记录。",
+      "visual_observations": {
+        "材质与纹理": "灰色像素纹理底上的固定竖屏手机容器，先后装入走廊自拍、室外交接和学生群体自拍三段实拍；顶端还有片内肖像权协议声明。",
+        "构图与空间": "灰色像素纹理底上的固定竖屏手机容器，先后装入走廊自拍、室外交接和学生群体自拍三段实拍；顶端还有片内肖像权协议声明。",
+        "动效方式": "纸板画面被竖条覆盖转暗后，手机资料由暗到清晰；外框稳定，内部实拍硬切更换。 状态顺序由源PTS采样核对，精确曲线未确认。",
+        "文字与图形设计": "上缘来源声明、框内白色字幕与真实人物分层；声明仅记录为片内文字，不认证其真实性。",
+        "转场与画面衔接": "纸板画面被竖条覆盖转暗后，手机资料由暗到清晰；外框稳定，内部实拍硬切更换。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "雪柳｜材质与纹理参考",
+        "雪柳｜构图与空间参考",
+        "雪柳｜动效方式参考",
+        "雪柳｜文字与图形设计参考",
+        "雪柳｜转场与画面衔接参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作已核对的真实照片、准确名称与金额、必要的物件切图；往期视频回顾、案例举证、社交记录引用。"
+      },
+      "search_aliases": [
+        "资料引用",
+        "手机框",
+        "往期回顾",
+        "来源分层"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/evidence/xueliu-c06-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/xueliu-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/xueliu.html#xueliu-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=xueliu&case=xueliu-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/preview-web.mp4",
+        "start": 11.4,
+        "end": 17.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "pending": "精确缓动与实时连续播放待核验；声音按用户要求不分析；素材末句未完",
+      "prompt_available": true
+    },
+    {
+      "id": "xueliu-c07",
+      "film_id": "xueliu",
+      "case_id": "xueliu-c07",
+      "title": "胶片分格将另一段回顾视觉分章",
+      "work": "雪柳，日子一定会更美的！｜包装辅助讲述",
+      "source_range": {
+        "label": "00:17.600–00:19.500",
+        "note": "本次提供素材的源时间；完整31.133秒同轴轻量预览",
+        "start": 17.6,
+        "end": 19.5
+      },
+      "purpose_ids": [
+        "process",
+        "mood"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "容器变化对应另一个时间段，先看局部再把规模交给后续大食堂。"
+      },
+      "observation": "黑色齿孔胶片框分出上下窗口，上部看聚餐者，下部看菜肴与手部。",
+      "understanding": "容器变化对应另一个时间段，先看局部再把规模交给后续大食堂。",
+      "scene": "回忆转段、阶段回顾、局部资料拼接。",
+      "fun": "胶片的齿孔和分格带来回放感，这是媒介外观，不证明真实胶片拍摄。",
+      "visual_observations": {
+        "视觉风格": "黑色齿孔胶片框分出上下窗口，上部看聚餐者，下部看菜肴与手部。",
+        "材质与纹理": "黑色齿孔胶片框分出上下窗口，上部看聚餐者，下部看菜肴与手部。",
+        "构图与空间": "黑色齿孔胶片框分出上下窗口，上部看聚餐者，下部看菜肴与手部。",
+        "动效方式": "手机记录变暗，胶片资料接入；胶片横向分隔线在后续画面中向上移动，最后撤去边框切到食堂全景。 状态顺序由源PTS采样核对，精确曲线未确认。",
+        "转场与画面衔接": "手机记录变暗，胶片资料接入；胶片横向分隔线在后续画面中向上移动，最后撤去边框切到食堂全景。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "雪柳｜视觉风格参考",
+        "雪柳｜材质与纹理参考",
+        "雪柳｜构图与空间参考",
+        "雪柳｜动效方式参考",
+        "雪柳｜转场与画面衔接参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作已核对的真实照片、准确名称与金额、必要的物件切图；回忆转段、阶段回顾、局部资料拼接。"
+      },
+      "search_aliases": [
+        "胶片窗",
+        "资料回顾",
+        "时间转换",
+        "分格"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/evidence/xueliu-c07-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/xueliu-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/xueliu.html#xueliu-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=xueliu&case=xueliu-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/preview-web.mp4",
+        "start": 17.6,
+        "end": 19.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "pending": "精确缓动与实时连续播放待核验；声音按用户要求不分析；素材末句未完",
+      "prompt_available": true
+    },
+    {
+      "id": "xueliu-c08",
+      "film_id": "xueliu",
+      "case_id": "xueliu-c08",
+      "title": "学校全景上，计划字标从笔画聚成名称",
+      "work": "雪柳，日子一定会更美的！｜包装辅助讲述",
+      "source_range": {
+        "label": "00:20.600–00:24.133",
+        "note": "本次提供素材的源时间；完整31.133秒同轴轻量预览",
+        "start": 20.6,
+        "end": 24.133333
+      },
+      "purpose_ids": [
+        "emphasize",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把一段描述收束成一个可记住的计划名称，为后续发放与金额卡建立归属。"
+      },
+      "observation": "校舍与操场全景上，白色散落笔画逐渐聚成黑漫成长激励计划，周边点缀小型闪亮形状。",
+      "understanding": "把一段描述收束成一个可记住的计划名称，为后续发放与金额卡建立归属。",
+      "scene": "项目命名、计划发布、章节概念成立。",
+      "fun": "文字形成过程本身提供揭示感，小符号把宣布做得轻快。",
+      "visual_observations": {
+        "构图与空间": "校舍与操场全景上，白色散落笔画逐渐聚成黑漫成长激励计划，周边点缀小型闪亮形状。",
+        "动效方式": "白色字形与零件逐步补齐，完整名称在操场区域保留，随后随切镜延续到现场下部。 状态顺序由源PTS采样核对，精确曲线未确认。",
+        "运动节奏": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+        "文字与图形设计": "粗细变化的白色展示字与简洁字幕区分，字标像独立计划标识；字体名称未确认。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "雪柳｜构图与空间参考",
+        "雪柳｜动效方式参考",
+        "雪柳｜运动节奏参考",
+        "雪柳｜文字与图形设计参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作已核对的真实照片、准确名称与金额、必要的物件切图；项目命名、计划发布、章节概念成立。"
+      },
+      "search_aliases": [
+        "计划发布",
+        "白色字标",
+        "文字组装",
+        "命名"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/evidence/xueliu-c08-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/xueliu-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/xueliu.html#xueliu-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=xueliu&case=xueliu-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/preview-web.mp4",
+        "start": 20.6,
+        "end": 24.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "pending": "精确缓动与实时连续播放待核验；声音按用户要求不分析；素材末句未完",
+      "prompt_available": true
+    },
+    {
+      "id": "xueliu-c09",
+      "film_id": "xueliu",
+      "case_id": "xueliu-c09",
+      "title": "票券先显示1000元，再并列500与300元",
+      "work": "雪柳，日子一定会更美的！｜包装辅助讲述",
+      "source_range": {
+        "label": "00:24.133–00:30.867",
+        "note": "本次提供素材的源时间；完整31.133秒同轴轻量预览",
+        "start": 24.133333,
+        "end": 30.866667
+      },
+      "purpose_ids": [
+        "compare",
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把金额层级与人群说明拆开呈现，数字卡负责金额，字幕负责条件；字幕没有解释的细则不能由动画补造。"
+      },
+      "observation": "发放现场上叠加计划字标；白色黑边票券先展示1000元，后换为500元与300元并列，旁白信息以烧录字幕说明对应对象。",
+      "understanding": "把金额层级与人群说明拆开呈现，数字卡负责金额，字幕负责条件；字幕没有解释的细则不能由动画补造。",
+      "scene": "奖金等级、预算分类、套餐价格与分档规则说明。",
+      "fun": "发放现场与可翻的实体票券外观呼应，数字从说出来变成拿得出的物件。",
+      "visual_observations": {
+        "人物与物件造型": "发放现场上叠加计划字标；白色黑边票券先展示1000元，后换为500元与300元并列，旁白信息以烧录字幕说明对应对象。",
+        "材质与纹理": "发放现场上叠加计划字标；白色黑边票券先展示1000元，后换为500元与300元并列，旁白信息以烧录字幕说明对应对象。",
+        "构图与空间": "发放现场上叠加计划字标；白色黑边票券先展示1000元，后换为500元与300元并列，旁白信息以烧录字幕说明对应对象。",
+        "动效方式": "计划字标先承接上镜，窄侧面票券翻转样式进入，正面金额落稳；第二组票券错峰出现并排，先读一个等级再看另外两档。 状态顺序由源PTS采样核对，精确曲线未确认。",
+        "运动节奏": "先出现主体，再补物件或文字，完整状态保留阅读；此为视觉状态顺序，不认证音乐卡点。",
+        "文字与图形设计": "票券沿用黑白印刷外观，金额比装饰与中文单位更大；三个金额没有被做成连续计数。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "雪柳｜人物与物件造型参考",
+        "雪柳｜材质与纹理参考",
+        "雪柳｜构图与空间参考",
+        "雪柳｜动效方式参考",
+        "雪柳｜运动节奏参考",
+        "雪柳｜文字与图形设计参考"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作已核对的真实照片、准确名称与金额、必要的物件切图；奖金等级、预算分类、套餐价格与分档规则说明。"
+      },
+      "search_aliases": [
+        "奖学金",
+        "金额分级",
+        "票券",
+        "分类说明",
+        "数字强调"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/evidence/xueliu-c09-2.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/xueliu-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/xueliu.html#xueliu-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=xueliu&case=xueliu-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/xueliu/preview-web.mp4",
+        "start": 24.133333,
+        "end": 30.866667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
+      "pending": "精确缓动与实时连续播放待核验；声音按用户要求不分析；素材末句未完",
       "prompt_available": true
     },
     {

@@ -1,0 +1,938 @@
+{
+  "source": "source-original.mp4",
+  "title": "雪柳，日子一定会更美的！",
+  "lang": "zh-CN",
+  "meta": {
+    "durationSeconds": 31.133333,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "aspect": 0.5625,
+    "codec": "h264",
+    "hasAudio": true,
+    "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+  },
+  "params": {
+    "threshold": 0.3,
+    "hz": 8.0,
+    "cutMethod": "ffmpeg-scene",
+    "motionMethod": "fredtalk-luma-delta-v2"
+  },
+  "seedCuts": [
+    19.5,
+    20.6,
+    24.133333,
+    30.866667
+  ],
+  "manualCuts": [
+    11.4,
+    13.2,
+    15.8,
+    17.6,
+    20.3
+  ],
+  "removedCuts": [],
+  "cast": [
+    {
+      "id": "P",
+      "name": "出镜讲述者",
+      "note": "按可见短黑发和脸部辨认手机资料中的讲述者；不据文件名确认真实身份。",
+      "entityType": "character",
+      "portrait": "portraits/P.jpg",
+      "portraitTime": 16.0,
+      "portraitSource": {
+        "width": 1080,
+        "height": 1920,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 175,
+          "y": 535,
+          "width": 275,
+          "height": 575
+        }
+      }
+    },
+    {
+      "id": "G",
+      "name": "资料人物与校内群像",
+      "note": "合并索引照片人物、学生及现场参与者；不同镜头并非同一组人，不作逐人身份认定。",
+      "entityType": "group",
+      "portrait": "portraits/G.jpg",
+      "portraitTime": 16.0,
+      "portraitSource": {
+        "width": 1080,
+        "height": 1920,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 450,
+          "y": 690,
+          "width": 415,
+          "height": 600
+        }
+      }
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "title": "纸板剧场中的投入与设施接力",
+      "start": 0.0,
+      "end": 11.4,
+      "seconds": 11.4,
+      "motion": 11.931,
+      "size": "none",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "深蓝布纹底上，瓦楞纸山形前景托住握手照片、年龄标签、黑色数字卡和学校照片；随后换成厕所、教室与住宿卡。",
+      "fight": "照片先入场与放大；黑色平台样式卡叠入，50W以黄绿色强调；学校照片随后占据焦点。接着依次切换厕所、教室、住宿板块，门、教学设备、床垫随对应字幕出现，前景纸板与蓝底始终作为共同舞台。",
+      "beats": [
+        [
+          "0.000s起",
+          "照片先入场与放大；黑色平台样式卡叠入，50W以黄绿色强调；学校照片随后占据焦点。接着依次切换厕所、教室、住宿板块，门、教学设备、床垫随对应字幕出现，前景纸板与蓝底始终作为共同舞台。"
+        ],
+        [
+          "11.400s前",
+          "同一纸板舞台交给新物件，先交代投入，再展示具体成果。"
+        ]
+      ],
+      "cameraRead": "这是合成版面中的卡片位移和尺度变化；没有可证明真实相机绕行的视差，不把图层运动写成摄影机移动。",
+      "spatial": "照片与关键词占上中部；数字卡在其前下方；纸板折线遮挡下缘，字幕在中下方。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "黑漫君（15岁）；50W；学校、厕所、教室、住宿与记忆棉床垫等标签。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "hook",
+      "rhythmNote": "同一纸板舞台交给新物件，先交代投入，再展示具体成果。",
+      "frames": {
+        "a": {
+          "src": "frames/S01a.jpg",
+          "time": 1.71,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1040,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 1.7333333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x131604090] n:   0 pts:   1040 pts_time:1.733333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:E19E3AD8 plane_checksum:[306A3B93 3E44D930 40C42606] mean:[85 139 127] stdev:[38.2 10.2 7.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.733333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.71,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S01b.jpg",
+          "time": 9.69,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 5820,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 9.7,
+            "log": "[Parsed_showinfo_0 @ 0x11cf083a0] n:   0 pts:   5820 pts_time:9.7     duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:1 type:I checksum:CC034A80 plane_checksum:[EDAC2587 243E44C4 EB81E026] mean:[93 137 128] stdev:[35.0 11.2 7.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 9.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 9.69,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "title": "手机框内的走廊资料",
+      "start": 11.4,
+      "end": 13.2,
+      "seconds": 1.8,
+      "motion": 14.485,
+      "size": "medium-close",
+      "category": "archive",
+      "camera": "handheld",
+      "transitionIn": "wipe",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "P": "主要",
+        "G": "背景"
+      },
+      "frame": "红色竖条遮过纸板画面后转暗；灰色像素纹理底出现竖屏手机边框，框内是走廊自拍与后方人物。",
+      "fight": "先用竖条与暗场交接，手机窗口由暗到清楚；近处讲述者偏画面右侧，后方人物从门口进入视野。",
+      "beats": [
+        [
+          "11.400s起",
+          "先用竖条与暗场交接，手机窗口由暗到清楚；近处讲述者偏画面右侧，后方人物从门口进入视野。"
+        ],
+        [
+          "13.200s前",
+          "边框把往期记录与当前讲述分层，内部实拍保持生活感。"
+        ]
+      ],
+      "cameraRead": "手机框是外层合成容器；框内有手持微晃与构图调整，二者分别记录。",
+      "spatial": "手机在中央，灰纹底在四周；前景自拍者与走廊后方人物形成深度。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "上方有肖像权协议声明；底部字幕提及再次来学校拍摄。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "setup",
+      "rhythmNote": "边框把往期记录与当前讲述分层，内部实拍保持生活感。",
+      "frames": {
+        "a": {
+          "src": "frames/S02a.jpg",
+          "time": 11.67,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 7020,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 11.7,
+            "log": "[Parsed_showinfo_0 @ 0x13fe67530] n:   0 pts:   7020 pts_time:11.7    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:D6B42075 plane_checksum:[CBBD5398 FDF0B6B3 3D93161B] mean:[100 126 131] stdev:[36.8 3.9 4.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.67,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S02b.jpg",
+          "time": 12.93,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 7760,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 12.933333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x124e05bd0] n:   0 pts:   7760 pts_time:12.933333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:C66E79BB plane_checksum:[1028E89C 1CCE324C 78565EC4] mean:[107 126 130] stdev:[44.1 4.3 5.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 12.933333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 12.93,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "title": "手机框内与学生交接",
+      "start": 13.2,
+      "end": 15.8,
+      "seconds": 2.6,
+      "motion": 7.584,
+      "size": "medium-wide",
+      "category": "archive",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P",
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要",
+        "G": "主要"
+      },
+      "frame": "手机外框和灰色背景保持；框内改为室外校舍前的讲述者与学生，白色物件位于二人之间。",
+      "fight": "室外画面接替走廊；人物相向站立，学生的手靠近白色物件，讲述者低头回应；镜内具体物件用途未确认。",
+      "beats": [
+        [
+          "13.200s起",
+          "室外画面接替走廊；人物相向站立，学生的手靠近白色物件，讲述者低头回应；镜内具体物件用途未确认。"
+        ],
+        [
+          "15.800s前",
+          "同一容器保留来源层级，内部切换具体例子。"
+        ]
+      ],
+      "cameraRead": "外层手机边框固定，内部室外实拍有轻微调整，不将外框保持称为内部固定机位。",
+      "spatial": "讲述者在框内左侧、学生在右侧，学校建筑与路面构成背景。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "都会送一些积极且自愿的；同学当小演员（画面字幕节选）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "build",
+      "rhythmNote": "同一容器保留来源层级，内部切换具体例子。",
+      "frames": {
+        "a": {
+          "src": "frames/S03a.jpg",
+          "time": 13.59,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 8160,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 13.6,
+            "log": "[Parsed_showinfo_0 @ 0x133e057b0] n:   0 pts:   8160 pts_time:13.6    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:BF1A6E32 plane_checksum:[08300189 B596D19E 37AB9AFC] mean:[125 127 128] stdev:[43.7 10.3 7.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 13.6,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 13.59,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S03b.jpg",
+          "time": 15.41,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 9260,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 15.433333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x12f7076c0] n:   0 pts:   9260 pts_time:15.433333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:06FCE71F plane_checksum:[8769B9A3 0F70C455 39F46918] mean:[121 127 128] stdev:[42.6 9.8 7.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 15.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 15.41,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "title": "手机框内的群体自拍",
+      "start": 15.8,
+      "end": 17.6,
+      "seconds": 1.8,
+      "motion": 6.549,
+      "size": "medium-close",
+      "category": "archive",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "P": "主要",
+        "G": "背景"
+      },
+      "frame": "手机框内，浅色厚外套讲述者靠左前方，后方学生面向镜头，有人举起红包。",
+      "fight": "讲述者把手伸向后方群体，学生举红包、抬手并微笑；手机框保持到画面变暗，为胶片段落让位。",
+      "beats": [
+        [
+          "15.800s起",
+          "讲述者把手伸向后方群体，学生举红包、抬手并微笑；手机框保持到画面变暗，为胶片段落让位。"
+        ],
+        [
+          "17.600s前",
+          "人物反应为资料提供真实互动，图框只界定引用层级。"
+        ]
+      ],
+      "cameraRead": "手机内自拍有轻微晃动；外部容器尺度基本保持。",
+      "spatial": "讲述者的近脸与手臂在前，学生在后排，字幕避开主要面部。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "帮我完成一些；视频里的小情节（烧录字幕节选）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "payoff",
+      "rhythmNote": "人物反应为资料提供真实互动，图框只界定引用层级。",
+      "frames": {
+        "a": {
+          "src": "frames/S04a.jpg",
+          "time": 16.07,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 9660,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 16.1,
+            "log": "[Parsed_showinfo_0 @ 0x14a71d2c0] n:   0 pts:   9660 pts_time:16.1    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:83A7AD93 plane_checksum:[3DC6944A FA66CCC5 DEB24C75] mean:[132 125 132] stdev:[50.0 7.0 10.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 16.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 16.07,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S04b.jpg",
+          "time": 17.33,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 10400,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 17.333333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x11e8059f0] n:   0 pts:  10400 pts_time:17.333333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:B58FBCE0 plane_checksum:[E1F1BE91 B8EE3372 DC6DCACE] mean:[91 126 130] stdev:[32.8 4.6 6.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.33,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "title": "胶片窗中的聚餐回顾",
+      "start": 17.6,
+      "end": 19.5,
+      "seconds": 1.9,
+      "motion": 20.903,
+      "size": "medium",
+      "category": "archive",
+      "camera": "static",
+      "transitionIn": "dissolve",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "黑色齿孔胶片框分成上下窗口，聚餐人物在上，桌面菜肴和手部在下。",
+      "fight": "上一手机画面转暗；聚餐资料进入胶片窗口，框线在不同采样状态中向上移位，桌面与人物在上下窗口接力。",
+      "beats": [
+        [
+          "17.600s起",
+          "上一手机画面转暗；聚餐资料进入胶片窗口，框线在不同采样状态中向上移位，桌面与人物在上下窗口接力。"
+        ],
+        [
+          "19.500s前",
+          "媒介外观由手机换成胶片，对应从日常记录进入另一段回顾。"
+        ]
+      ],
+      "cameraRead": "胶片外框与分格变化是合成版面运动；窗内聚餐镜头自身运动另按原画面记录，不推断机械放映。",
+      "spatial": "黑色齿孔边界包围竖幅内容，上下窗口分开看人物与菜肴。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "直到两个月前 我在拍摄（烧录字幕）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "turn",
+      "rhythmNote": "媒介外观由手机换成胶片，对应从日常记录进入另一段回顾。",
+      "frames": {
+        "a": {
+          "src": "frames/S05a.jpg",
+          "time": 17.89,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 10740,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 17.9,
+            "log": "[Parsed_showinfo_0 @ 0x15971db50] n:   0 pts:  10740 pts_time:17.9    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:C101E5A9 plane_checksum:[9313FE42 EBFFA440 FA574318] mean:[67 125 132] stdev:[45.7 5.5 6.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.9,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.89,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S05b.jpg",
+          "time": 19.21,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 11540,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 19.233333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x13ee042e0] n:   0 pts:  11540 pts_time:19.233333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:C15353EE plane_checksum:[1F826BAF B03DA6E5 BFE6414B] mean:[73 124 134] stdev:[50.2 6.9 8.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 19.233333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 19.21,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "title": "大食堂全景交代活动规模",
+      "start": 19.5,
+      "end": 20.3,
+      "seconds": 0.8,
+      "motion": 21.246,
+      "size": "wide",
+      "category": "establishing",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "撤去胶片外框，棚顶下多排长桌与大量用餐者填满竖屏。",
+      "fight": "视线从前方餐桌延伸到后方人群，字幕提及请全校同学吃年夜饭；人物在座位间活动。",
+      "beats": [
+        [
+          "19.500s起",
+          "视线从前方餐桌延伸到后方人群，字幕提及请全校同学吃年夜饭；人物在座位间活动。"
+        ],
+        [
+          "20.300s前",
+          "大空间回应上一段局部桌面，让观众看到活动覆盖规模。"
+        ]
+      ],
+      "cameraRead": "实拍广角空间中有轻微手持变化，不能由此反推焦段。",
+      "spatial": "前景桌面、密集人群和高棚顶形成前后层次。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "「请全校同学吃年夜饭」的视频时（烧录字幕）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "build",
+      "rhythmNote": "大空间回应上一段局部桌面，让观众看到活动覆盖规模。",
+      "frames": {
+        "a": {
+          "src": "frames/S06a.jpg",
+          "time": 19.62,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 11780,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 19.633333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x13c6056f0] n:   0 pts:  11780 pts_time:19.633333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:40D54E7D plane_checksum:[DB69EAFA 7AB93C95 45F826DF] mean:[101 126 132] stdev:[42.8 12.5 19.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 19.633333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 19.62,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S06b.jpg",
+          "time": 20.18,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 12120,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 20.2,
+            "log": "[Parsed_showinfo_0 @ 0x120605970] n:   0 pts:  12120 pts_time:20.2    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:6E4849F9 plane_checksum:[E90C34B9 4D58B9DC 2DF05B55] mean:[102 126 131] stdev:[44.0 12.5 16.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 20.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 20.18,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "title": "一桌近景回到具体的人",
+      "start": 20.3,
+      "end": 20.6,
+      "seconds": 0.3,
+      "motion": 30.699,
+      "size": "medium-wide",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P",
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要",
+        "G": "主要"
+      },
+      "frame": "圆桌饭菜占下方，浅衣出镜者与同桌人位于后方。",
+      "fight": "镜头短暂给出一桌人的面对面关系，随后切至学校与操场全景。",
+      "beats": [
+        [
+          "20.300s起",
+          "镜头短暂给出一桌人的面对面关系，随后切至学校与操场全景。"
+        ],
+        [
+          "20.600s前",
+          "规模之后给具体参与者，避免只剩数量。"
+        ]
+      ],
+      "cameraRead": "普通现场实拍；取景有微晃，片段很短，不补写未展示的前后动作。",
+      "spatial": "大圆桌在前，人物围坐其后。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "也不只是帮助雪柳一家（烧录字幕）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "breath",
+      "rhythmNote": "规模之后给具体参与者，避免只剩数量。",
+      "frames": {
+        "a": {
+          "src": "frames/S07a.jpg",
+          "time": 20.35,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 12220,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 20.366666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x153710420] n:   0 pts:  12220 pts_time:20.366667 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:F97F71E0 plane_checksum:[6C0236BF 864791A1 8A89A971] mean:[134 123 139] stdev:[46.5 13.0 22.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 20.366666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 20.35,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S07b.jpg",
+          "time": 20.55,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 12340,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 20.566666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x14f61d580] n:   0 pts:  12340 pts_time:20.566667 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:7179FEC1 plane_checksum:[8BC02A84 E3CD1FCA B7A5B473] mean:[134 123 139] stdev:[46.7 13.0 22.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 20.566666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 20.55,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S08",
+      "title": "操场上的计划字标逐步成形",
+      "start": 20.6,
+      "end": 24.133333,
+      "seconds": 3.533333,
+      "motion": 2.286,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "学校建筑、红色跑道与绿色运动场构成稳定底图；白色字形与小型装饰符号叠在操场区域。",
+      "fight": "白色零散笔画和字组逐步聚成黑漫成长激励计划；上方烧录字幕交代发布计划奖学金，完整字标留在操场上。",
+      "beats": [
+        [
+          "20.600s起",
+          "白色零散笔画和字组逐步聚成黑漫成长激励计划；上方烧录字幕交代发布计划奖学金，完整字标留在操场上。"
+        ],
+        [
+          "24.133s前",
+          "先让计划名称成为可见标识，再进入发放现场，建立后续票券的归属。"
+        ]
+      ],
+      "cameraRead": "底图取景相对稳定，字标形成属于二维图文合成；无法从成片确认具体描边或遮罩工程。",
+      "spatial": "校舍在上、跑道在下，标题落在较干净的操场中下部，与顶部字幕分层。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "黑漫成长激励计划；发布「黑漫成长激励计划」奖学金（画面文字）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "turn",
+      "rhythmNote": "先让计划名称成为可见标识，再进入发放现场，建立后续票券的归属。",
+      "frames": {
+        "a": {
+          "src": "frames/S08a.jpg",
+          "time": 21.13,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 12680,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 21.133333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x13cf1e3c0] n:   0 pts:  12680 pts_time:21.133333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:41816B65 plane_checksum:[EF45E975 099B6957 D4BA188A] mean:[127 127 127] stdev:[63.9 8.9 15.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 21.133333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 21.13,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S08b.jpg",
+          "time": 23.6,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 14160,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 23.6,
+            "log": "[Parsed_showinfo_0 @ 0x10fe04e00] n:   0 pts:  14160 pts_time:23.6    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:515C7F75 plane_checksum:[9A9C0B74 6044C537 1394AEBB] mean:[137 127 128] stdev:[59.2 8.7 15.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 23.6,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 23.6,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S09",
+      "title": "发放实拍上的奖学金金额分级",
+      "start": 24.133333,
+      "end": 30.866667,
+      "seconds": 6.733334,
+      "motion": 7.087,
+      "size": "medium-wide",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P",
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要",
+        "G": "主要"
+      },
+      "frame": "教室中的发放现场在后；底部先保留白色计划字标，再出现黑白票券，金额从1000元转到并列500元与300元。",
+      "fight": "字标在实拍上延续；白色票券翻转样式进入下部，1000元以大黑字停留。随后小票券加入，500元与300元并排，实拍人物和底部卡片同步保留。",
+      "beats": [
+        [
+          "24.133s起",
+          "字标在实拍上延续；白色票券翻转样式进入下部，1000元以大黑字停留。随后小票券加入，500元与300元并排，实拍人物和底部卡片同步保留。"
+        ],
+        [
+          "30.867s前",
+          "把抽象奖励机制拆成金额等级和人群说明，数字与现场分工。"
+        ]
+      ],
+      "cameraRead": "现场实拍有手持变化；票券是独立合成层，翻转观感不证明真实三维建模。",
+      "spatial": "实拍人物在中部，投影屏在上后方；金额卡在底部左右分区，避开上方字幕。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "壹1000元；伍500元；叁300元（票券可见金额）；两类学生的说明来自烧录字幕。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "payoff",
+      "rhythmNote": "把抽象奖励机制拆成金额等级和人群说明，数字与现场分工。",
+      "frames": {
+        "a": {
+          "src": "frames/S09a.jpg",
+          "time": 25.14,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 15100,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 25.166666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x157605b90] n:   0 pts:  15100 pts_time:25.166667 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:74A6FD25 plane_checksum:[26C86EB4 479754F8 9DCF3979] mean:[98 130 129] stdev:[59.0 6.8 11.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 25.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 25.14,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S09b.jpg",
+          "time": 29.86,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 17920,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 29.866666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x13a61b360] n:   0 pts:  17920 pts_time:29.866667 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:A4963E91 plane_checksum:[A79DC7BC 80BE58F1 7EE51DD5] mean:[105 130 131] stdev:[65.4 8.2 15.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 29.866666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 29.86,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    },
+    {
+      "id": "S10",
+      "title": "提供素材在现场广角中结束",
+      "start": 30.866667,
+      "end": 31.133333,
+      "seconds": 0.266666,
+      "motion": 3.019,
+      "size": "wide",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "P",
+        "G"
+      ],
+      "principalSubjects": [
+        "P",
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "P": "主要",
+        "G": "主要"
+      },
+      "frame": "最后切回教室较广画面，投影屏与前方桌面之间有多名学生。",
+      "fight": "短暂保留发放现场，字幕开始我不想只奖励，素材随后结束；不能据此补出完整结论。",
+      "beats": [
+        [
+          "30.867s起",
+          "短暂保留发放现场，字幕开始我不想只奖励，素材随后结束；不能据此补出完整结论。"
+        ],
+        [
+          "31.133s前",
+          "结尾明显仍在讲述中，本报告范围到素材结束。"
+        ]
+      ],
+      "cameraRead": "普通实拍短段，不新增包装运镜判断。",
+      "spatial": "投影屏与学生横向排列；桌面为前景。",
+      "audio": "按用户要求不做声音分析；画面字幕作为视觉信息，不是听辨转写。",
+      "onscreenText": "我不想只奖励（提供素材末句，未完）。",
+      "remake": "普通实拍按原素材保留，不生成提示词；有独立包装的部分参见时间窗与案例。",
+      "note": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。 本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。",
+      "rhythm": "close",
+      "rhythmNote": "结尾明显仍在讲述中，本报告范围到素材结束。",
+      "frames": {
+        "a": {
+          "src": "frames/S10a.jpg",
+          "time": 30.91,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 18560,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 30.933333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x11f006320] n:   0 pts:  18560 pts_time:30.933333 duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:78F86E04 plane_checksum:[05B34AD4 5F6D1B3F D21E07F1] mean:[78 130 130] stdev:[52.9 6.4 10.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 30.933333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 30.91,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        },
+        "b": {
+          "src": "frames/S10b.jpg",
+          "time": 31.09,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 18660,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 31.1,
+            "log": "[Parsed_showinfo_0 @ 0x134f04440] n:   0 pts:  18660 pts_time:31.1    duration:     20 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:99ACBE09 plane_checksum:[0129D5B9 6C1E4F03 E548993E] mean:[78 130 130] stdev:[52.8 6.4 10.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 31.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 31.09,
+            "sourceSha256": "45e47cf07348b7b147f6647e6354658a5f1f463c206e4adf668dbcb6e2371d90"
+          }
+        }
+      }
+    }
+  ],
+  "report": {
+    "title": "雪柳｜包装怎样辅助讲述",
+    "actionLabel": "画面与包装过程",
+    "headline": "用具体物件把讲述变成可见过程",
+    "intro": "用户原话：“这个包装动效不错，辅助讲述”。重点分析纸板图解、资料窗口、计划字标与金额分级。本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。 公开页面仅提供540×960轻量预览；1080×1920测量来自本地源素材，源文件不发布。",
+    "badge": "31.13秒提供素材 · 视觉分析",
+    "peopleIntro": "人物仅按画面辨认，用作回看索引。学生及资料人物按群体收纳，不推断个人身份。",
+    "cameraIntro": "只有独立设计的图文包装提供生成提示词；普通实拍保留。时间轴覆盖本次素材全部31.133秒。",
+    "audioFallback": "本次按用户要求不分析声音。",
+    "kicker": "FREDTALK SHOTS / 逐帧研究",
+    "shotHeading": "逐镜动作档案",
+    "peopleHeading": "先分清人物，再看空间关系",
+    "analysisHeading": "把观察拆成可用的关系",
+    "statsHeading": "镜头长度与景别分布",
+    "promptIntro": "时间轴版逐段写明景别、机位、运镜、动作和结束状态。共同设定与分段方案可单独复制。",
+    "promptGuides": [
+      "先提供与本片对应的人物和场景参考，确认外观、数量与相对位置。",
+      "按时间窗安排镜头；同一动作窗内连续完成起势、应对、接触或状态变化。",
+      "生成后检查动作衔接、空间方向、人物身份与状态的跨镜连续性。"
+    ]
+  },
+  "media": [
+    {
+      "src": "preview-web.mp4",
+      "label": "轻量预览 · 540×960 · H.264/AAC · 同源时间轴"
+    }
+  ]
+}
