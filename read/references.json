@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "6bce9e95cc987bc6bf4aaf3d3358cf533071daa3feccbf3a78a7bca4e1602ab7",
+  "source_digest": "0921f3dee8d9d4836bbfbe407d83e97ca6cf6511f2cd29442765bff09be09622",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 337,
+  "entry_count": 352,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1234 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c01",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c01",
+      "title": "工牌与漫画入职片头",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "00:17.667–00:20.600",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 17.666667,
+        "end": 20.6
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "身份道具把真实人物与片头任务连起来。"
+      },
+      "observation": "工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。",
+      "understanding": "身份道具把真实人物与片头任务连起来。",
+      "scene": "工牌与漫画入职片头：工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。",
+      "fun": "把专业技术话题改成一次具体体验，橙色挂带和夸张手势带来漫画趣味。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "实拍与漫画、抠像或资料卡组合。工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。",
+        "人物与物件造型": "主体与图形造型：工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。",
+        "配色": "白色主体字或轮廓配黑色边界，橙色用于片头与身份强调。",
+        "构图与空间": "工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。",
+        "动效方式": "工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。",
+        "转场与画面衔接": "工牌、橙色挂带、粗黑边白字与手势图形叠在园区实拍上，标题组装后放大退出。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "工牌与漫画入职片头｜视觉风格",
+        "工牌与漫画入职片头｜人物与物件造型",
+        "工牌与漫画入职片头｜配色",
+        "工牌与漫画入职片头｜构图与空间",
+        "工牌与漫画入职片头｜动效方式",
+        "工牌与漫画入职片头｜文字与图形设计",
+        "工牌与漫画入职片头｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "工牌",
+        "漫画片头",
+        "入职",
+        "标题",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c01-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 17.666667,
+        "end": 20.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c02",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c02",
+      "title": "照片人物与线稿身份卡",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "00:26.500–00:28.033",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 26.5,
+        "end": 28.033333
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物、身份与附加条件分成三个阅读层级。"
+      },
+      "observation": "实拍人物带白色轮廓，办公室背景转成灰白线稿；右侧身份大字后补橙色“日工”小注。",
+      "understanding": "人物、身份与附加条件分成三个阅读层级。",
+      "scene": "照片人物与线稿身份卡：实拍人物带白色轮廓，办公室背景转成灰白线稿；右侧身份大字后补橙色“日工”小注。",
+      "fun": "保留真实表情，身份大字与小注释形成轻松反差。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "实拍与漫画、抠像或资料卡组合。实拍人物带白色轮廓，办公室背景转成灰白线稿；右侧身份大字后补橙色“日工”小注。",
+        "人物与物件造型": "主体与图形造型：实拍人物带白色轮廓，办公室背景转成灰白线稿；右侧身份大字后补橙色“日工”小注。",
+        "配色": "白色主体字或轮廓配黑色边界，橙色用于片头与身份强调。",
+        "构图与空间": "实拍人物带白色轮廓，办公室背景转成灰白线稿；右侧身份大字后补橙色“日工”小注。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。实拍人物带白色轮廓，办公室背景转成灰白线稿；右侧身份大字后补橙色“日工”小注。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "照片人物与线稿身份卡｜视觉风格",
+        "照片人物与线稿身份卡｜人物与物件造型",
+        "照片人物与线稿身份卡｜配色",
+        "照片人物与线稿身份卡｜构图与空间",
+        "照片人物与线稿身份卡｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "人物抠像",
+        "线稿背景",
+        "身份介绍",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c02-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 26.5,
+        "end": 28.033333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c03",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c03",
+      "title": "年份主导的新闻资料墙",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "00:28.800–00:32.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 28.8,
+        "end": 32.2
+      },
+      "purpose_ids": [
+        "process",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用时间锚点压缩行业变化，周边卡片提供资料感。"
+      },
+      "observation": "黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。",
+      "understanding": "用时间锚点压缩行业变化，周边卡片提供资料感。",
+      "scene": "年份主导的新闻资料墙：黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。",
+      "fun": "不同尺度的卡片与强烈红黑层级形成紧凑视觉；片内新闻内容未核验。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "实拍与漫画、抠像或资料卡组合。黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。",
+        "配色": "黑底红色年份与白边资料卡。",
+        "构图与空间": "黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。",
+        "动效方式": "黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。",
+        "转场与画面衔接": "黑底红色大年份居中，白边新闻与数字卡围绕换组，再以碎裂式图层交接回实拍。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "年份主导的新闻资料墙｜视觉风格",
+        "年份主导的新闻资料墙｜配色",
+        "年份主导的新闻资料墙｜构图与空间",
+        "年份主导的新闻资料墙｜动效方式",
+        "年份主导的新闻资料墙｜文字与图形设计",
+        "年份主导的新闻资料墙｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "年份",
+        "资料墙",
+        "新闻卡",
+        "时间跨度",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c03-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 28.8,
+        "end": 32.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c04",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c04",
+      "title": "实拍物件的白圈局部放大",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "01:23.367–01:27.567",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 83.366667,
+        "end": 87.566667
+      },
+      "purpose_ids": [
+        "emphasize",
+        "explain"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把观众注意力从人物表情引到物件细节。"
+      },
+      "observation": "人物手中物件旁出现白色圆形细节窗口，再恢复正常实拍。",
+      "understanding": "把观众注意力从人物表情引到物件细节。",
+      "scene": "实拍物件的白圈局部放大：人物手中物件旁出现白色圆形细节窗口，再恢复正常实拍。",
+      "fun": "真实猜测与局部指示同时保留，形成共同寻找答案的趣味。（审美与作用归纳）",
+      "visual_observations": {
+        "人物与物件造型": "主体与图形造型：人物手中物件旁出现白色圆形细节窗口，再恢复正常实拍。",
+        "构图与空间": "人物手中物件旁出现白色圆形细节窗口，再恢复正常实拍。",
+        "动效方式": "人物手中物件旁出现白色圆形细节窗口，再恢复正常实拍。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。人物手中物件旁出现白色圆形细节窗口，再恢复正常实拍。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍物件的白圈局部放大｜人物与物件造型",
+        "实拍物件的白圈局部放大｜构图与空间",
+        "实拍物件的白圈局部放大｜动效方式",
+        "实拍物件的白圈局部放大｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "局部放大",
+        "白圈",
+        "物件细节",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c04-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 83.366667,
+        "end": 87.566667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c05",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c05",
+      "title": "人物圆窗与对举短词",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "01:29.067–01:29.767",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 89.066667,
+        "end": 89.766667
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "将一句评价拆成文字与表情共同完成的句子。"
+      },
+      "observation": "黑底中央裁出人物圆形反应，两侧分别排“缺乏”“锻炼”。",
+      "understanding": "将一句评价拆成文字与表情共同完成的句子。",
+      "scene": "人物圆窗与对举短词：黑底中央裁出人物圆形反应，两侧分别排“缺乏”“锻炼”。",
+      "fun": "真实表情与夸张短词形成自嘲重音。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "实拍与漫画、抠像或资料卡组合。黑底中央裁出人物圆形反应，两侧分别排“缺乏”“锻炼”。",
+        "人物与物件造型": "主体与图形造型：黑底中央裁出人物圆形反应，两侧分别排“缺乏”“锻炼”。",
+        "配色": "白色主体字或轮廓配黑色边界，橙色用于片头与身份强调。",
+        "构图与空间": "黑底中央裁出人物圆形反应，两侧分别排“缺乏”“锻炼”。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。黑底中央裁出人物圆形反应，两侧分别排“缺乏”“锻炼”。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "人物圆窗与对举短词｜视觉风格",
+        "人物圆窗与对举短词｜人物与物件造型",
+        "人物圆窗与对举短词｜配色",
+        "人物圆窗与对举短词｜构图与空间",
+        "人物圆窗与对举短词｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "自嘲",
+        "人物反应",
+        "对举短词",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c05-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 89.066667,
+        "end": 89.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c06",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c06",
+      "title": "旧工具到经验积累的手绘长卷",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "03:24.433–03:37.400",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 204.433333,
+        "end": 217.4
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把工作方式与知识积累分阶段说明，避免术语连续堆叠。"
+      },
+      "observation": "同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。",
+      "understanding": "把工作方式与知识积累分阶段说明，避免术语连续堆叠。",
+      "scene": "旧工具到经验积累的手绘长卷：同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。",
+      "fun": "简单小人与复杂工具对照，使专业信息有亲切的手绘感。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。",
+        "人物与物件造型": "主体与图形造型：同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。",
+        "材质与纹理": "可见手绘线条粗细略不均，黑底有低对比柔和明暗与底部细线纹样。",
+        "配色": "主背景黑，白线与白字承担关系；真实屏幕带少量自然色。",
+        "构图与空间": "同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。",
+        "动效方式": "同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。同一白色地线依次串起设计者、旧工具面板、像素微调、组件与团队人物，再展开经验年份。",
+        "转场与画面衔接": "前一组向侧边让位，下一组在同一底纹和地线上接续；真实窗口负责结果交接。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "旧工具到经验积累的手绘长卷｜视觉风格",
+        "旧工具到经验积累的手绘长卷｜人物与物件造型",
+        "旧工具到经验积累的手绘长卷｜材质与纹理",
+        "旧工具到经验积累的手绘长卷｜配色",
+        "旧工具到经验积累的手绘长卷｜构图与空间",
+        "旧工具到经验积累的手绘长卷｜动效方式",
+        "旧工具到经验积累的手绘长卷｜文字与图形设计",
+        "旧工具到经验积累的手绘长卷｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "手绘图解",
+        "知识可视化",
+        "经验积累",
+        "横向长卷",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c06-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 204.433333,
+        "end": 217.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c07",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c07",
+      "title": "洗衣机解释数据清洗",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "03:41.500–03:44.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 221.5,
+        "end": 224.2
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把抽象“清洗”映射为熟悉的物件与可见变化。"
+      },
+      "observation": "黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。",
+      "understanding": "把抽象“清洗”映射为熟悉的物件与可见变化。",
+      "scene": "洗衣机解释数据清洗：黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。",
+      "fun": "生活物件解释技术术语，产生贴切比喻的趣味。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。",
+        "人物与物件造型": "主体与图形造型：黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。",
+        "材质与纹理": "可见手绘线条粗细略不均，黑底有低对比柔和明暗与底部细线纹样。",
+        "配色": "主背景黑，白线与白字承担关系；真实屏幕带少量自然色。",
+        "构图与空间": "黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。",
+        "动效方式": "黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。黑底白线画出洗衣机轮廓，小方块在圆形滚筒内改变位置，旁边保留资源图标。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "洗衣机解释数据清洗｜视觉风格",
+        "洗衣机解释数据清洗｜人物与物件造型",
+        "洗衣机解释数据清洗｜材质与纹理",
+        "洗衣机解释数据清洗｜配色",
+        "洗衣机解释数据清洗｜构图与空间",
+        "洗衣机解释数据清洗｜动效方式",
+        "洗衣机解释数据清洗｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "数据清洗",
+        "洗衣机",
+        "物件比喻",
+        "清理",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c07-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 221.5,
+        "end": 224.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c08",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c08",
+      "title": "蒸馏装置解释知识提炼",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "03:44.200–03:45.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 224.2,
+        "end": 225.2
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "区分原始资源、处理过程与可利用结果；只是视觉比喻。"
+      },
+      "observation": "白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。",
+      "understanding": "区分原始资源、处理过程与可利用结果；只是视觉比喻。",
+      "scene": "蒸馏装置解释知识提炼：白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。",
+      "fun": "把看不见的知识加工变成容易识别的装置关系。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。",
+        "人物与物件造型": "主体与图形造型：白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。",
+        "构图与空间": "白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。",
+        "动效方式": "白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。白线容器、连接管与收集瓶呈现提炼关系，随后交给真实文档窗口。",
+        "转场与画面衔接": "前一组向侧边让位，下一组在同一底纹和地线上接续；真实窗口负责结果交接。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "蒸馏装置解释知识提炼｜视觉风格",
+        "蒸馏装置解释知识提炼｜人物与物件造型",
+        "蒸馏装置解释知识提炼｜构图与空间",
+        "蒸馏装置解释知识提炼｜动效方式",
+        "蒸馏装置解释知识提炼｜文字与图形设计",
+        "蒸馏装置解释知识提炼｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "蒸馏",
+        "知识提炼",
+        "提纯",
+        "物件比喻",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c08-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 224.2,
+        "end": 225.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c09",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c09",
+      "title": "真实文档与AI调用关系",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "03:45.200–03:47.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 225.2,
+        "end": 227.5
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让抽象说明连接到实际文档，清楚区分资料和调用者。"
+      },
+      "observation": "真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。",
+      "understanding": "让抽象说明连接到实际文档，清楚区分资料和调用者。",
+      "scene": "真实文档与AI调用关系：真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。",
+      "fun": "真实照片与极简机器人共处同一图解空间。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。",
+        "人物与物件造型": "主体与图形造型：真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。",
+        "配色": "主背景黑，白线与白字承担关系；真实屏幕带少量自然色。",
+        "构图与空间": "真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。",
+        "动效方式": "真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。真实电脑文档进入白色手绘边框，旁边出现标AI的机器人与调用提示。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "真实文档与AI调用关系｜视觉风格",
+        "真实文档与AI调用关系｜人物与物件造型",
+        "真实文档与AI调用关系｜配色",
+        "真实文档与AI调用关系｜构图与空间",
+        "真实文档与AI调用关系｜动效方式",
+        "真实文档与AI调用关系｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "实拍嵌入",
+        "屏幕证据",
+        "AI调用",
+        "真实文档",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c09-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 225.2,
+        "end": 227.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c10",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c10",
+      "title": "能力地基与工具箱展开",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "03:47.500–03:53.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 227.5,
+        "end": 233.5
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "底层资源支撑产品、产品容纳多类能力，包含关系直观。"
+      },
+      "observation": "经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。",
+      "understanding": "底层资源支撑产品、产品容纳多类能力，包含关系直观。",
+      "scene": "能力地基与工具箱展开：经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。",
+      "fun": "地基与工具箱组合，把系统架构变成可见物件。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。",
+        "人物与物件造型": "主体与图形造型：经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。",
+        "构图与空间": "经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。",
+        "动效方式": "经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。经验、组件、规范、资源、数据沿底部排列，上方形成TaoDesign工具箱，打开后展示四类工具。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "能力地基与工具箱展开｜视觉风格",
+        "能力地基与工具箱展开｜人物与物件造型",
+        "能力地基与工具箱展开｜构图与空间",
+        "能力地基与工具箱展开｜动效方式",
+        "能力地基与工具箱展开｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "工具箱",
+        "能力总览",
+        "地基",
+        "系统结构",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c10-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 227.5,
+        "end": 233.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c11",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c11",
+      "title": "需求输入到真实UI结果",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "03:53.500–04:08.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 233.5,
+        "end": 248.2
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先交代输入与条件，再展示结果和交付方向。"
+      },
+      "observation": "铅笔写需求，规范与业务模板陆续补入，箭头指向真实多页界面，末端出现开发符号。",
+      "understanding": "先交代输入与条件，再展示结果和交付方向。",
+      "scene": "需求输入到真实UI结果：铅笔写需求，规范与业务模板陆续补入，箭头指向真实多页界面，末端出现开发符号。",
+      "fun": "线稿输入与真实界面结果之间有清楚的质感变化。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。铅笔写需求，规范与业务模板陆续补入，箭头指向真实多页界面，末端出现开发符号。",
+        "构图与空间": "铅笔写需求，规范与业务模板陆续补入，箭头指向真实多页界面，末端出现开发符号。",
+        "动效方式": "铅笔写需求，规范与业务模板陆续补入，箭头指向真实多页界面，末端出现开发符号。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。铅笔写需求，规范与业务模板陆续补入，箭头指向真实多页界面，末端出现开发符号。",
+        "转场与画面衔接": "前一组向侧边让位，下一组在同一底纹和地线上接续；真实窗口负责结果交接。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "需求输入到真实UI结果｜视觉风格",
+        "需求输入到真实UI结果｜构图与空间",
+        "需求输入到真实UI结果｜动效方式",
+        "需求输入到真实UI结果｜文字与图形设计",
+        "需求输入到真实UI结果｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "输入输出",
+        "需求生成",
+        "流程图",
+        "真实结果",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c11-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 233.5,
+        "end": 248.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c12",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c12",
+      "title": "数据、用户画像与A/B研究",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "04:08.200–04:23.200",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 248.2,
+        "end": 263.2
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "交代数据来自哪里、研究谁、比较什么、由谁使用结果。"
+      },
+      "observation": "数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。",
+      "understanding": "交代数据来自哪里、研究谁、比较什么、由谁使用结果。",
+      "scene": "数据、用户画像与A/B研究：数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。",
+      "fun": "放大镜让研究动作可视化，小人差异帮助区分对象。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。",
+        "人物与物件造型": "主体与图形造型：数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。",
+        "构图与空间": "数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。",
+        "动效方式": "数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。数据库、放大镜、不同用户符号、页面与A/B卡依次建立，真实研究文档与使用者随后进入。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "数据、用户画像与A/B研究｜视觉风格",
+        "数据、用户画像与A/B研究｜人物与物件造型",
+        "数据、用户画像与A/B研究｜构图与空间",
+        "数据、用户画像与A/B研究｜动效方式",
+        "数据、用户画像与A/B研究｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "用户画像",
+        "用户研究",
+        "A/B",
+        "差异比较",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c12-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 248.2,
+        "end": 263.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c13",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c13",
+      "title": "动作示意卡到真实交互演示",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "04:23.200–04:31.300",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 263.2,
+        "end": 271.3
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先给动作类别，再看具体触发与结果。"
+      },
+      "observation": "不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。",
+      "understanding": "先给动作类别，再看具体触发与结果。",
+      "scene": "动作示意卡到真实交互演示：不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。",
+      "fun": "极简动作符号与真实演示之间建立对照。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。",
+        "人物与物件造型": "主体与图形造型：不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。",
+        "构图与空间": "不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。",
+        "动效方式": "不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。不同动作卡片围绕排布，放大手机页面展示点击，随后将真实演示纳入手绘边框。",
+        "转场与画面衔接": "前一组向侧边让位，下一组在同一底纹和地线上接续；真实窗口负责结果交接。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "动作示意卡到真实交互演示｜视觉风格",
+        "动作示意卡到真实交互演示｜人物与物件造型",
+        "动作示意卡到真实交互演示｜构图与空间",
+        "动作示意卡到真实交互演示｜动效方式",
+        "动作示意卡到真实交互演示｜文字与图形设计",
+        "动作示意卡到真实交互演示｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "动效卡片",
+        "交互演示",
+        "点击反馈",
+        "动作分类",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c13-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 263.2,
+        "end": 271.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c14",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c14",
+      "title": "杂乱报告逐步变规整",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "04:31.300–04:39.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 271.3,
+        "end": 279.5
+      },
+      "purpose_ids": [
+        "compare",
+        "process"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让前后状态差异直接解释排版整理的价值。"
+      },
+      "observation": "同一展板上的图表纸张先散乱叠放，之后收进统一栏目与边距，旁边补观众人物。",
+      "understanding": "让前后状态差异直接解释排版整理的价值。",
+      "scene": "杂乱报告逐步变规整：同一展板上的图表纸张先散乱叠放，之后收进统一栏目与边距，旁边补观众人物。",
+      "fun": "元素归位带来秩序变化的视觉满足感，属于作用归纳。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。同一展板上的图表纸张先散乱叠放，之后收进统一栏目与边距，旁边补观众人物。",
+        "构图与空间": "同一展板上的图表纸张先散乱叠放，之后收进统一栏目与边距，旁边补观众人物。",
+        "动效方式": "同一展板上的图表纸张先散乱叠放，之后收进统一栏目与边距，旁边补观众人物。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。同一展板上的图表纸张先散乱叠放，之后收进统一栏目与边距，旁边补观众人物。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "杂乱报告逐步变规整｜视觉风格",
+        "杂乱报告逐步变规整｜构图与空间",
+        "杂乱报告逐步变规整｜动效方式",
+        "杂乱报告逐步变规整｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "杂乱变规整",
+        "自动排版",
+        "报告整理",
+        "前后对比",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c14-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 271.3,
+        "end": 279.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-design-c15",
+      "film_id": "ai-design",
+      "case_id": "ai-design-c15",
+      "title": "能力台阶与最后一公里",
+      "work": "现在的大厂设计师，竟然已经把AI用成这样了…",
+      "source_range": {
+        "label": "04:39.500–04:49.500",
+        "note": "本次原片定位范围；时间轴与完整预览一致",
+        "start": 279.5,
+        "end": 289.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "纵向解释能力叠加，横向解释从设计到上线的路径。"
+      },
+      "observation": "设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。",
+      "understanding": "纵向解释能力叠加，横向解释从设计到上线的路径。",
+      "scene": "能力台阶与最后一公里：设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。",
+      "fun": "小人站在台阶顶端，将抽象职业能力变成空间高度。（审美与作用归纳）",
+      "visual_observations": {
+        "视觉风格": "黑底白线手绘解释图，真实窗口穿插。设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。",
+        "人物与物件造型": "主体与图形造型：设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。",
+        "构图与空间": "设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。",
+        "动效方式": "设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。 状态顺序由重点连续采样核对；精确运动曲线未确认。",
+        "文字与图形设计": "标签和图形邻近，文字按主题、注释、普通字幕分级。设计、前端、后端、上线方块逐层抬起人物；横移到设计稿、代码与浏览器，再嵌真实上线画面。",
+        "转场与画面衔接": "前一组向侧边让位，下一组在同一底纹和地线上接续；真实窗口负责结果交接。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "能力台阶与最后一公里｜视觉风格",
+        "能力台阶与最后一公里｜人物与物件造型",
+        "能力台阶与最后一公里｜构图与空间",
+        "能力台阶与最后一公里｜动效方式",
+        "能力台阶与最后一公里｜文字与图形设计",
+        "能力台阶与最后一公里｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作需要：准确旁白、能对应语义的物件图形、真实结果界面与可阅读的短标签。普通实拍保留。"
+      },
+      "search_aliases": [
+        "能力叠加",
+        "全栈",
+        "台阶",
+        "最后一公里",
+        "上线",
+        "黑底白线",
+        "手绘",
+        "可视化",
+        "B镜",
+        "大厂设计师"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/evidence/ai-design-c15-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-design-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-design.html#ai-design-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-design&case=ai-design-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-design/preview-web.mp4",
+        "start": 279.5,
+        "end": 289.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "本次原帧与重点连续采样核对，完整连续播放待验收",
+      "pending": "声音未听辨；精确缓动与连续播放观感待核对；片内事实未外部核查",
       "prompt_available": true
     },
     {

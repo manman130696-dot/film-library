@@ -93,3 +93,8 @@ GPT 先读轻量的 `read/reference-index.json` 定位候选，再读条目指�
 
 - [片库作品](https://manman130696-dot.github.io/film-library/index.html?video=business-packaging)
 - [同作者图文研究](reports/business-packaging/business-songmont-research.html)
+
+
+## 大厂设计师 AI 包装参考
+
+新增《现在的大厂设计师，竟然已经把AI用成这样了…》前五分钟轻量预览、70个检测区间、15组包装参考、10份提示词，已接入阅读目录、搜索与十二维参考。完整连续动态和声音仍待人工核对。

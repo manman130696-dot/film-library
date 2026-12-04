@@ -22,7 +22,7 @@
 
 .palette-strip{display:flex;gap:4px;margin:12px 0}.palette-chip{height:16px;flex:1;border-radius:3px;border:1px solid #0002}.palette-group{margin:24px 0;padding-top:20px;border-top:1px solid var(--line,#dfe2d6)}.palette-group figure{margin:0 0 14px}.palette-group figure img{width:100%;height:auto;max-height:340px;object-fit:contain;background:#eeeee7}.palette-group figcaption{font-size:12px;color:var(--muted,#737a6c);line-height:1.7;margin-top:7px}.palette-colors{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}.palette-color{border:1px solid #dfe2d6;border-radius:9px;overflow:hidden;min-width:0}.palette-color-sample{display:block;height:38px;border-bottom:1px solid #0001}.palette-color-text{padding:9px;font-size:12px;line-height:1.6}.palette-color-text b,.palette-color-text code{display:block}.palette-color-text code{font-size:12px}.palette-note{font-size:13px;line-height:1.8;color:var(--muted,#737a6c)}
 .sidebar{overflow-y:auto}</style>
-  <script src="archive-loader.js?v=20261204-business-packaging"></script>
+  <script src="archive-loader.js?v=20261204-ai-design"></script>
   
   
 
@@ -212,10 +212,10 @@ a.nav-button{text-decoration:none}.sidebar{overflow-y:auto}.resource-label{margi
       if(player.readyState)seekClip();else player.addEventListener('loadedmetadata',seekClip,{once:true});
       return;
     }
-    if(player.dataset.clipStart){delete player.dataset.clipStart;player.src=asset(selected.preview);player.dataset.full=String(selected.fullPreview);$('#playback-label').textContent=selected.fullPreview?'完整轻量预览':'原片前10秒预览';}
+    if(player.dataset.clipStart){delete player.dataset.clipStart;player.src=asset(selected.preview);player.dataset.full=String(selected.fullPreview);$('#playback-label').textContent=selected.previewLabel||(selected.fullPreview?'完整轻量预览':'原片前10秒预览');}
     const currentId=selected?.id, currentSource=player.src;
     if(!selected.preview&&player.dataset.full!=='true'){$('#playback-notice').hidden=false;$('#playback-notice').textContent='视频待确认公开；选择本地完整原片后即可按时间回看。';return;}const max=player.dataset.full==='true'?selected.duration:selected.previewDuration;
-    if(t>=max){$('#playback-notice').hidden=false;$('#playback-notice').textContent=`当前播放的是前10秒预览，原片对应位置是 ${clock(t)}。可选择完整原片后跳转；右侧资料可直接查看。`;return;}
+    if(t>=max){$('#playback-notice').hidden=false;$('#playback-notice').textContent=`当前播放的是${selected.previewLabel||'前10秒预览'}，原片对应位置是 ${clock(t)}。可选择完整原片后跳转；右侧资料可直接查看。`;return;}
     const seek=()=>{if(!selected||selected.id!==currentId||player.src!==currentSource)return;if(Number.isFinite(player.duration)&&t>=player.duration){$('#playback-notice').hidden=false;$('#playback-notice').textContent='这个位置超出当前预览，选择完整原片后即可跳转。';return;}player.currentTime=t;player.play().catch(()=>{});};
     if(player.readyState)seek();else player.addEventListener('loadedmetadata',seek,{once:true});
   }
@@ -281,12 +281,12 @@ ${c.apply||'根据新片的叙事重点调整元素、版式与节奏。'}
     const referenceSummary=$('#detail-reference-summary');referenceSummary.hidden=!annotated.length;referenceSummary.className='reference-summary';referenceSummary.innerHTML=annotated.length?`<h3>本片已补 ${annotated.length} 段视觉标注</h3><button class="button button-outline" data-show-visual="${esc(annotated[0].id)}">查看视觉标注</button>`:'';
     $('#detail-tags').innerHTML=v.tags.map(t=>`<span>${esc(t)}</span>`).join('');$('#detail-preference').innerHTML=`<strong>我的偏好与使用边界</strong>${esc(v.preference)}`;
     $('#playback-notice').hidden=true;player.poster=asset(v.poster);if(local[id]?.playback||v.preview)player.src=local[id]?.playback||asset(v.preview);else{player.removeAttribute('src');player.load();$('#playback-notice').hidden=false;$('#playback-notice').textContent='逐镜观察、B 镜位置和提示词已整理。视频与截图待确认公开；可选择完整原片在本机回看。配乐与音效仍待实际试听。';}player.dataset.full=String(!!local[id]?.playback||v.fullPreview);
-    $('#playback-label').textContent=!v.preview&&!local[id]?.playback?'视频待确认公开':local[id]?.playback?'本地完整视频':v.fullPreview?'完整轻量预览':'原片前10秒预览';
+    $('#playback-label').textContent=!v.preview&&!local[id]?.playback?'视频待确认公开':local[id]?.playback?'本地完整视频':v.previewLabel||(v.fullPreview?'完整轻量预览':'原片前10秒预览');
     $('#open-original-report').disabled=!(local[id]?.report||v.report);
     updateDetailSave();renderPanel();if(!detail.open)detail.showModal();
     if(caseId){const c=data.cases.find(c=>c.id===caseId);if(c&&c.kind!=='palette')jump(c.start);requestAnimationFrame(()=>document.getElementById('case-'+caseId)?.scrollIntoView({block:'start'}));}
   }
-  player.addEventListener('error',()=>{if(!selected||!detail.open||!player.hasAttribute('src')||!selected.preview)return;if(player.dataset.fallback!=='true'){player.dataset.fallback='true';delete player.dataset.clipStart;player.src=asset(selected.preview);player.dataset.full=String(selected.fullPreview);$('#playback-label').textContent=selected.fullPreview?'完整轻量预览':'原片前10秒预览';$('#playback-notice').hidden=false;$('#playback-notice').textContent='当前浏览器未能打开本地原片，已切换到随附的兼容预览。可用“选择完整原片”重新指定视频。';}});
+  player.addEventListener('error',()=>{if(!selected||!detail.open||!player.hasAttribute('src')||!selected.preview)return;if(player.dataset.fallback!=='true'){player.dataset.fallback='true';delete player.dataset.clipStart;player.src=asset(selected.preview);player.dataset.full=String(selected.fullPreview);$('#playback-label').textContent=selected.previewLabel||(selected.fullPreview?'完整轻量预览':'原片前10秒预览');$('#playback-notice').hidden=false;$('#playback-notice').textContent='当前浏览器未能打开本地原片，已切换到随附的兼容预览。可用“选择完整原片”重新指定视频。';}});
   detail.addEventListener('close',()=>{player.pause();player.removeAttribute('src');player.load();player.dataset.fallback='false';selected=null;});
   document.addEventListener('click',e=>{
     const b=e.target.closest('button');if(!b)return;
