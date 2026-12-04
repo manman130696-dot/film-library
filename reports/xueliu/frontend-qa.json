@@ -1,8 +1,23 @@
 {
-  "browser": "待公开地址可用后验收",
-  "continuousPlayback": false,
-  "localServer": "当前环境禁止本地监听，未启动成功",
-  "visualEvidence": "已查看0–31.133秒全范围0.5秒源PTS采样、10.8–20.8秒0.1秒衔接采样及逐段前后代表画面。连续实时播放、精确缓动与全部源帧边界仍待核验；不分析声音。",
-  "mechanicalChecks": "由validate_bundle.py另存",
-  "scope": "本次只分析用户提供的31.133秒素材，不代表同名作品全片。金额与公益叙述仅为片内可见内容，未作外部事实核查。"
+  "browser": "ChatGPT in-app browser",
+  "url": "https://manman130696-dot.github.io/film-library/reports/xueliu/shots-report.html",
+  "video": {
+    "duration": 31.133333,
+    "readyState": 4,
+    "continuousPlaybackReachedEnd": true,
+    "seekTest": {
+      "expected": 24.133333,
+      "actual": 24.133333,
+      "passed": true
+    }
+  },
+  "prompts": {
+    "tabSwitch": true,
+    "settingTextCharacters": 145,
+    "copyButtonReportedSuccess": true,
+    "clipboardTextReadBack": "未确认"
+  },
+  "desktopIssueFixed": "竖屏视频限制在72vh内，保留完整画幅",
+  "visualReviewBoundary": "技术播放到片尾与源PTS视觉采样已完成；未认证逐帧连续艺术审看、精确缓动或声音。",
+  "audio": "按用户要求不分析"
 }
