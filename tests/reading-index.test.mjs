@@ -87,7 +87,7 @@ test('the selected river-to-logo reference keeps all dimensions, evidence and un
   const film = JSON.parse(text('read/films/amazonia.json'));
   const c = film.cases.find(c => c.id === 'amazonia-broll-01');
   const annotation = c.visual_annotations;
-  assert.equal(result.index.visual_annotation_count, 140);
+  assert.equal(result.index.visual_annotation_count, 154);
   assert.equal(film.visual_annotation_count, 1);
   assert.equal(annotation.source.caseId, c.id);
   assert.equal(annotation.source.start, c.start);

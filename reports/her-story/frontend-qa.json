@@ -1,0 +1,42 @@
+{
+  "browser": "Google Chrome / native accessibility",
+  "desktop": "实际截图已检查：播放器完整显示竖屏画面，时间轴无文字拥挤，逐镜时间单独一行；配色速览见报告顶部。",
+  "checks": {
+    "sourcePlayback": true,
+    "shotSync": true,
+    "shotSeek": {
+      "target": 114.4,
+      "observed": 114.4,
+      "shot": "S35"
+    },
+    "playOneStop": {
+      "expected": 116.56,
+      "observed": 116.56,
+      "retainedShot": "S35"
+    },
+    "mediaSwitch": "切到H.264兼容预览并保留116.56秒位置",
+    "search": "S35返回1/101；无匹配词返回0/101及提示；清除恢复101/101",
+    "categorySort": "产品展示16/101；时长从短到长有效",
+    "castFilter": "黄色章节人物38/101，返回对应镜头",
+    "frameModal": "S35前段帧成功放大，切换后段，Escape关闭",
+    "promptVariants": "全部8个方案实际切换；复制按钮显示已复制，微缩家具正文与结构化文本相符"
+  },
+  "pending": [
+    "全程播放到片尾的结束检查"
+  ],
+  "audioListening": false,
+  "layout": {
+    "390px": {
+      "scrollWidth": 390,
+      "horizontalOverflow": false,
+      "cueOverlaps": 0,
+      "shotCards": 101
+    },
+    "1280px": {
+      "scrollWidth": 1280,
+      "horizontalOverflow": false,
+      "cueOverlaps": 0,
+      "shotCards": 101
+    }
+  }
+}

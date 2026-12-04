@@ -1,0 +1,14 @@
+{
+  "sourceIdentity": "8f98259f74245d6c2ea3b59423b6cbc44bc034c3b0fb8d775cf7ad87fd70317d",
+  "fullSampling": {
+    "start": 0,
+    "end": 310.12,
+    "interval": 1,
+    "viewed": true
+  },
+  "representativeFrames": "全部a/b已查看；13处补刀后重新抽取",
+  "focusedSampling": "12处0.2秒连续帧已查看，保留源PTS映射",
+  "audioListening": false,
+  "continuousPlayback": "早前浏览器实际播放到约151秒；最终解码与报告内播放检查见frontend-qa.json",
+  "packageDoctor": "Python与媒体二进制可用；清单检查仅发现技能目录多余.DS_Store，本次未修改技能目录。"
+}
