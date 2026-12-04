@@ -5,6 +5,7 @@ const fs = require('node:fs');
 
 (async () => {
   const config = JSON.parse(fs.readFileSync('categories.json', 'utf8'));
+  const expectedFilmCount = JSON.parse(fs.readFileSync('read/index.json', 'utf8')).films.length;
   const html = fs.readFileSync('index.html', 'utf8');
   for (const [, source] of html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/g)) new Function(source);
   new Function(fs.readFileSync('archive-loader.js', 'utf8'));
@@ -21,9 +22,9 @@ const fs = require('node:fs');
     page.on('pageerror', e => errors.push(e.message));
     await page.goto('http://127.0.0.1:8765/', { waitUntil: 'load' });
     await page.evaluate(() => window.FILM_LIBRARY_READY);
-    await page.waitForFunction(() => document.querySelectorAll('#video-grid .video-card').length === 25);
+    await page.waitForFunction(count => document.querySelectorAll('#video-grid .video-card').length === count, expectedFilmCount);
     const cards = page.locator('#video-grid .video-card');
-    assert.equal(await cards.count(), 25);
+    assert.equal(await cards.count(), expectedFilmCount);
     const integrity = await page.evaluate(() => ({
       assets: Object.keys(window.FILM_ASSETS).length,
       validAssets: Object.values(window.FILM_ASSETS).every(v => v.startsWith('data:') && v.length > 1000 && !v.includes('[embedded-media]')),
@@ -44,7 +45,7 @@ const fs = require('node:fs');
       assert.equal(await page.locator('#empty-state').isVisible(), expected === 0);
     }
     await page.locator('.category-nav button[data-direction="商业与音乐影像"]').click();
-    assert.deepEqual((await page.locator('#video-grid [data-open]').evaluateAll(nodes => nodes.map(n => n.dataset.open))).sort(), ['autumn', 'casetify', 'cityride', 'songmont']);
+    assert.deepEqual((await page.locator('#video-grid [data-open]').evaluateAll(nodes => nodes.map(n => n.dataset.open))).sort(), metadata.filter(v => v.categories.includes('商业与音乐影像')).map(v => v.id).sort());
     await page.locator('#search').fill('Songmont');
     assert.equal(await cards.count(), 1);
     await page.locator('#video-grid [data-open="songmont"]').click();
@@ -56,25 +57,25 @@ const fs = require('node:fs');
     assert.ok((await page.locator('#detail-video').getAttribute('src')).endsWith('media/legacy/songmont-preview.mp4'));
     await page.locator('#detail-close').click();
     await page.locator('#clear-filters').click();
-    assert.equal(await cards.count(), 25);
+    assert.equal(await cards.count(), expectedFilmCount);
     await page.locator('#search').fill('旅行');
     assert.ok((await cards.count()) >= 3, 'original subject terms remain searchable');
     await page.locator('#clear-filters').click();
     assert.equal(await page.locator('[data-view="cases"]').count(), 0, 'duplicate packaging navigation is removed');
     assert.equal(await page.locator('[data-view="saved"]').count(), 2, 'saved works navigation remains');
     assert.equal(await page.locator('a[href="dimensions.html"]').count(), 2, 'reference collections remain available');
-    assert.equal(await cards.count(), 25);
+    assert.equal(await cards.count(), expectedFilmCount);
     await page.setViewportSize({ width: 390, height: 844 });
     const mobile = page.locator('.category-tabs');
     assert.equal(await mobile.isVisible(), true);
     await mobile.locator('[data-direction="商业与音乐影像"]').click();
-    assert.equal(await cards.count(), 4);
+    assert.equal(await cards.count(), metadata.filter(v => v.categories.includes('商业与音乐影像')).length);
     await mobile.locator('[data-direction="剧情短片"]').click();
-    assert.equal(await cards.count(), 1);
+    assert.equal(await cards.count(), metadata.filter(v => v.categories.includes('剧情短片')).length);
     await page.locator('#search').fill('不存在的作品xyz');
     assert.equal(await page.locator('#empty-state').isVisible(), true);
     await page.locator('#empty-clear').click();
-    assert.equal(await cards.count(), 25);
+    assert.equal(await cards.count(), expectedFilmCount);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'mobile page should not overflow');
     assert.deepEqual(errors, []);
     await page.locator('#search').fill('拳击机');

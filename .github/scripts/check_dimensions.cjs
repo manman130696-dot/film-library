@@ -1,6 +1,7 @@
 const {chromium}=require('playwright');
 const {spawn}=require('node:child_process');
 const assert=require('node:assert/strict');
+const referenceCount=JSON.parse(require('node:fs').readFileSync('read/references.json','utf8')).entries.length;
 (async()=>{
   const server=spawn('python3',['.github/scripts/serve_preview.py'],{stdio:'ignore'});
   let browser;
@@ -44,7 +45,7 @@ const assert=require('node:assert/strict');
     await page.locator('#referenceQuery').fill('no-such-reference-xyz');
     assert.equal(await page.locator('#referenceEmpty').isVisible(),true);
     await page.goto(origin+'read/references.html');
-    assert.equal(await page.locator('article').count(),306);
+    assert.equal(await page.locator('article').count(),referenceCount);
     await page.goto(origin+'dimensions.html');
     await page.locator('.dimcard a').first().click();
     await page.locator('.groupcard').first().waitFor();
