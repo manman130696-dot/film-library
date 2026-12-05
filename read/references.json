@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "fc11e8c43ce85cc7526155499f7b4a5552733fbcced89db470a5bd370adddee7",
+  "source_digest": "cbf3c572ee17cf6dbadba645368b9ccb71016a9853b740ff6344837f02ea9ad6",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 400,
+  "entry_count": 417,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1439 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c01",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c01",
+      "title": "三卡比较先于结论",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "00:00.000–00:02.733",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 0,
+        "end": 2.733333
+      },
+      "purpose_ids": [
+        "compare",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "要解决的是观众看起来都像同一品牌的识别混淆。先给可比对象，再提出问题，观众才知道要看哪组差异。"
+      },
+      "observation": "三枚标识卡从一到三出现，最后白色正品问句覆盖；暗红圆与细线形体提供统一背景。",
+      "understanding": "要解决的是观众看起来都像同一品牌的识别混淆。先给可比对象，再提出问题，观众才知道要看哪组差异。",
+      "scene": "并排对比、悬念开场、对象辨别：三卡比较先于结论",
+      "fun": "图形轮廓重复而内部不同，比较自身形成识别趣味。（审美与设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "编辑式拼贴与信息图解。黑底细线几何与暗红圆形衬托浅色竖卡；三卡同尺度并排，超大白字在前层。",
+        "材质与纹理": "可见纸边、网点或图层边界：黑底细线几何与暗红圆形衬托浅色竖卡；三卡同尺度并排，超大白字在前层。",
+        "配色": "本段颜色角色：黑底细线几何与暗红圆形衬托浅色竖卡；三卡同尺度并排，超大白字在前层。",
+        "构图与空间": "黑底细线几何与暗红圆形衬托浅色竖卡；三卡同尺度并排，超大白字在前层。",
+        "动效方式": "先三卡齐备，再给问句；信息完整后留停。",
+        "运动节奏": "信息先后与阅读停留：先三卡齐备，再给问句；信息完整后留停。 精确速度与缓动未连续核对。",
+        "文字与图形设计": "字阶与标签关系：黑底细线几何与暗红圆形衬托浅色竖卡；三卡同尺度并排，超大白字在前层。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "拉夫劳伦｜三卡比较先于结论｜视觉风格",
+        "拉夫劳伦｜三卡比较先于结论｜材质与纹理",
+        "拉夫劳伦｜三卡比较先于结论｜配色",
+        "拉夫劳伦｜三卡比较先于结论｜构图与空间",
+        "拉夫劳伦｜三卡比较先于结论｜动效方式",
+        "拉夫劳伦｜三卡比较先于结论｜运动节奏",
+        "拉夫劳伦｜三卡比较先于结论｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；黑底加低对比细线图形与一枚暗红圆形，先放第一枚自有标识卡，再放第二、第三枚，三卡同尺度、同底线。三卡齐备后用一句短问句落在前层，完整停留供比较；下一段只放大其中一项。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "并排对比",
+        "悬念开场",
+        "对象辨别",
+        "三卡比较先于结论"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c01-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 0,
+        "end": 2.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c02",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c02",
+      "title": "实物细节接剪贴与改名",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "00:02.733–00:07.667",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 2.733333,
+        "end": 7.666667
+      },
+      "purpose_ids": [
+        "introduce",
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一符号从衣服中被提取，观众沿着对象追踪；关键词给出该细节在本段的解释。"
+      },
+      "observation": "先嵌门店图，再换衣领照片；骑手刺绣局部被抽成纸边剪贴，英文名称变换，最后橙色山寨笔刷盖在前。",
+      "understanding": "同一符号从衣服中被提取，观众沿着对象追踪；关键词给出该细节在本段的解释。",
+      "scene": "局部指认、概念纠偏、实拍转拼贴：实物细节接剪贴与改名",
+      "fun": "真实小标识被提为大剪贴，尺寸反差让细节成为主角。（审美与设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "编辑式拼贴与信息图解。黑红框架不变，实拍窗口、刺绣局部纸边与品牌字分层；橙色笔刷只承担结论。",
+        "人物与物件造型": "人物或物件作为具体解释对象。先嵌门店图，再换衣领照片；骑手刺绣局部被抽成纸边剪贴，英文名称变换，最后橙色山寨笔刷盖在前。",
+        "材质与纹理": "可见纸边、网点或图层边界：黑红框架不变，实拍窗口、刺绣局部纸边与品牌字分层；橙色笔刷只承担结论。",
+        "配色": "本段颜色角色：黑红框架不变，实拍窗口、刺绣局部纸边与品牌字分层；橙色笔刷只承担结论。",
+        "构图与空间": "黑红框架不变，实拍窗口、刺绣局部纸边与品牌字分层；橙色笔刷只承担结论。",
+        "动效方式": "窗口先给对象，刺绣局部再被提取，名称最后改写并落短结论。",
+        "文字与图形设计": "字阶与标签关系：黑红框架不变，实拍窗口、刺绣局部纸边与品牌字分层；橙色笔刷只承担结论。",
+        "转场与画面衔接": "画面接力：窗口先给对象，刺绣局部再被提取，名称最后改写并落短结论。 仅核对所列状态，不推定具体插件。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "拉夫劳伦｜实物细节接剪贴与改名｜视觉风格",
+        "拉夫劳伦｜实物细节接剪贴与改名｜人物与物件造型",
+        "拉夫劳伦｜实物细节接剪贴与改名｜材质与纹理",
+        "拉夫劳伦｜实物细节接剪贴与改名｜配色",
+        "拉夫劳伦｜实物细节接剪贴与改名｜构图与空间",
+        "拉夫劳伦｜实物细节接剪贴与改名｜动效方式",
+        "拉夫劳伦｜实物细节接剪贴与改名｜文字与图形设计",
+        "拉夫劳伦｜实物细节接剪贴与改名｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；在固定黑红框架内嵌自己的产品近景，保留识别部位；将该部位的真实裁切剪贴放大到窗口旁，保留纸边。只改写旁侧标签，不随意改变标识真实外形；最后用一枚橙色短结论条收口。底片按素材使用。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "局部指认",
+        "概念纠偏",
+        "实拍转拼贴",
+        "实物细节接剪贴与改名"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c02-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 2.733333,
+        "end": 7.666667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c03",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c03",
+      "title": "双侧判断词补入口播",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "00:07.667–00:09.900",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 7.666667,
+        "end": 9.9
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "两种容易混淆的说法被放在同一画面里，口播仍承担解释。"
+      },
+      "observation": "讲述者左侧绿勾与山寨先有，右侧红叉与假货随后补齐。",
+      "understanding": "两种容易混淆的说法被放在同一画面里，口播仍承担解释。",
+      "scene": "术语区分、纠错、正反判断：双侧判断词补入口播",
+      "fun": "勾叉反差让易混词的区别立即可辨。（审美与设计作用归纳）",
+      "visual_observations": {
+        "配色": "本段颜色角色：人物居中，绿勾在左、红叉在右；同字号短词与图形形成两组判断。",
+        "构图与空间": "人物居中，绿勾在左、红叉在右；同字号短词与图形形成两组判断。",
+        "动效方式": "左项先存在，右项再补齐，人物位置保持。",
+        "文字与图形设计": "字阶与标签关系：人物居中，绿勾在左、红叉在右；同字号短词与图形形成两组判断。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "拉夫劳伦｜双侧判断词补入口播｜配色",
+        "拉夫劳伦｜双侧判断词补入口播｜构图与空间",
+        "拉夫劳伦｜双侧判断词补入口播｜动效方式",
+        "拉夫劳伦｜双侧判断词补入口播｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；保持自己的口播画面与人物位置，在两侧空处预留两个短标签位。先给第一说法及明确图形，再补第二说法及不同图形。标签避开脸与手，读完后一起撤去。图形含义随自己的文案确认。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "术语区分",
+        "纠错",
+        "正反判断",
+        "双侧判断词补入口播"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c03-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 7.666667,
+        "end": 9.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c04",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c04",
+      "title": "历史B镜上提取产品",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "01:04.500–01:09.067",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 64.5,
+        "end": 69.067
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "底片交代过程，产品剪贴把视线从多人交互收回到被讨论的物件，短词再命名其重要性。"
+      },
+      "observation": "先保留多人讨论的实拍，红色Polo衫剪贴先出现，白色标志性单品后加入。",
+      "understanding": "底片交代过程，产品剪贴把视线从多人交互收回到被讨论的物件，短词再命名其重要性。",
+      "scene": "人物讲物件、产品指认、主次交接：历史B镜上提取产品",
+      "fun": "多人讨论的复杂底片被一个鲜明物件重新聚焦。（审美与设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "编辑式拼贴与信息图解。旧实拍讨论底片保留，红色上衣白描边剪贴居左，白色短词在右，前后层分工。",
+        "人物与物件造型": "人物或物件作为具体解释对象。先保留多人讨论的实拍，红色Polo衫剪贴先出现，白色标志性单品后加入。",
+        "材质与纹理": "可见纸边、网点或图层边界：旧实拍讨论底片保留，红色上衣白描边剪贴居左，白色短词在右，前后层分工。",
+        "构图与空间": "旧实拍讨论底片保留，红色上衣白描边剪贴居左，白色短词在右，前后层分工。",
+        "动效方式": "先产品剪贴，再给标志性单品；背景仍提供讨论情境。",
+        "文字与图形设计": "字阶与标签关系：旧实拍讨论底片保留，红色上衣白描边剪贴居左，白色短词在右，前后层分工。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "拉夫劳伦｜历史B镜上提取产品｜视觉风格",
+        "拉夫劳伦｜历史B镜上提取产品｜人物与物件造型",
+        "拉夫劳伦｜历史B镜上提取产品｜材质与纹理",
+        "拉夫劳伦｜历史B镜上提取产品｜构图与空间",
+        "拉夫劳伦｜历史B镜上提取产品｜动效方式",
+        "拉夫劳伦｜历史B镜上提取产品｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；自有讨论底片保持播放，在空侧放大一件真实产品剪贴并给白描边，另一侧稍后出现一句短定性词。产品与词错峰进入，底片降对比但保留人物表情；结尾以产品保持位置交下一段细节。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "人物讲物件",
+        "产品指认",
+        "主次交接",
+        "历史B镜上提取产品"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c04-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 64.5,
+        "end": 69.067,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c05",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c05",
+      "title": "翻书知识入口接地域演示",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "01:51.567–02:05.600",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 111.566667,
+        "end": 125.6
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先建立知识主题，再用一个标记的位置变化显示适用范围，最后才给术语。动作本身承担解释。"
+      },
+      "observation": "翻书底片上红色商标法命名主题；回口播提问后，抠像讲述者在右、地图在左，注册标记从地图内变到外，末尾给地域性原则。",
+      "understanding": "先建立知识主题，再用一个标记的位置变化显示适用范围，最后才给术语。动作本身承担解释。",
+      "scene": "范围限制、规则解释、内外关系：翻书知识入口接地域演示",
+      "fun": "一个小标记离开轮廓的可见变化，把抽象范围变为直观空间。（审美与设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "编辑式拼贴与信息图解。翻书底片以红色短词命名主题；地图段灰网点底、白描边人物靠右、地图与标记靠左。",
+        "人物与物件造型": "人物或物件作为具体解释对象。翻书底片上红色商标法命名主题；回口播提问后，抠像讲述者在右、地图在左，注册标记从地图内变到外，末尾给地域性原则。",
+        "材质与纹理": "可见纸边、网点或图层边界：翻书底片以红色短词命名主题；地图段灰网点底、白描边人物靠右、地图与标记靠左。",
+        "配色": "本段颜色角色：翻书底片以红色短词命名主题；地图段灰网点底、白描边人物靠右、地图与标记靠左。",
+        "构图与空间": "翻书底片以红色短词命名主题；地图段灰网点底、白描边人物靠右、地图与标记靠左。",
+        "动效方式": "标记先在范围内，再到范围外，最后才落原则名。",
+        "运动节奏": "信息先后与阅读停留：标记先在范围内，再到范围外，最后才落原则名。 精确速度与缓动未连续核对。",
+        "文字与图形设计": "字阶与标签关系：翻书底片以红色短词命名主题；地图段灰网点底、白描边人物靠右、地图与标记靠左。",
+        "转场与画面衔接": "画面接力：标记先在范围内，再到范围外，最后才落原则名。 仅核对所列状态，不推定具体插件。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "拉夫劳伦｜翻书知识入口接地域演示｜视觉风格",
+        "拉夫劳伦｜翻书知识入口接地域演示｜人物与物件造型",
+        "拉夫劳伦｜翻书知识入口接地域演示｜材质与纹理",
+        "拉夫劳伦｜翻书知识入口接地域演示｜配色",
+        "拉夫劳伦｜翻书知识入口接地域演示｜构图与空间",
+        "拉夫劳伦｜翻书知识入口接地域演示｜动效方式",
+        "拉夫劳伦｜翻书知识入口接地域演示｜运动节奏",
+        "拉夫劳伦｜翻书知识入口接地域演示｜文字与图形设计",
+        "拉夫劳伦｜翻书知识入口接地域演示｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；先在自有翻书底片上出一个短主题词，再转为灰网点底，讲述者抠像固定右侧，左侧放准确地图或范围形状。标记先在范围内停留，再移到外部；最后加一枚原则标题卡。只演示一条范围关系，地图与说明由新作核对。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "范围限制",
+        "规则解释",
+        "内外关系",
+        "翻书知识入口接地域演示"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c05-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 111.566667,
+        "end": 125.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c06",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c06",
+      "title": "同一签字底片累加三类规则",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "02:24.033–02:30.033",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 144.033333,
+        "end": 150.033333
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一操作被不同规则解释，三标签的累计降低观众记忆负担。"
+      },
+      "observation": "签字近景保持，红色注册在先、蓝色使用在先、灰色其他原则依次出现并保留。",
+      "understanding": "同一操作被不同规则解释，三标签的累计降低观众记忆负担。",
+      "scene": "多规则比较、类别列举、递进清单：同一签字底片累加三类规则",
+      "fun": "同一操作配不同规则，颜色分组便于比较和记忆。（审美与设计作用归纳）",
+      "visual_observations": {
+        "配色": "本段颜色角色：签字实拍持续，红、蓝、灰三枚圆形标签在相同阅读层级并列。",
+        "构图与空间": "签字实拍持续，红、蓝、灰三枚圆形标签在相同阅读层级并列。",
+        "动效方式": "圆点按红、蓝、灰逐一加入；旧项保留，末尾完整三项。",
+        "运动节奏": "信息先后与阅读停留：圆点按红、蓝、灰逐一加入；旧项保留，末尾完整三项。 精确速度与缓动未连续核对。",
+        "文字与图形设计": "字阶与标签关系：签字实拍持续，红、蓝、灰三枚圆形标签在相同阅读层级并列。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "拉夫劳伦｜同一签字底片累加三类规则｜配色",
+        "拉夫劳伦｜同一签字底片累加三类规则｜构图与空间",
+        "拉夫劳伦｜同一签字底片累加三类规则｜动效方式",
+        "拉夫劳伦｜同一签字底片累加三类规则｜运动节奏",
+        "拉夫劳伦｜同一签字底片累加三类规则｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；底片使用自己的签字或操作素材，画面下侧预留三个等大圆点。第一项进入后保留，再加第二和第三；圆点色彩区分角色，文字保持同一字号。底片动作不重做、不换机位，末尾完整保留三项供比较。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "多规则比较",
+        "类别列举",
+        "递进清单",
+        "同一签字底片累加三类规则"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c06-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 144.033333,
+        "end": 150.033333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c07",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c07",
+      "title": "三个骑手同尺度逐步对照",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "02:49.400–02:58.000",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 169.4,
+        "end": 178
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先识别共同轮廓，再比较具体姿态与命名；同尺度、同底线让相似和区别同时可见。"
+      },
+      "observation": "中心骑手先出现，左右新增不同姿态骑手；中间文字先落定，再补左右名称标签。",
+      "understanding": "先识别共同轮廓，再比较具体姿态与命名；同尺度、同底线让相似和区别同时可见。",
+      "scene": "版本差异、相似与不同、分类辨别：三个骑手同尺度逐步对照",
+      "fun": "同尺度与相似轮廓让观众主动寻找姿态、文字差别。（审美与设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "编辑式拼贴与信息图解。灰网点底上一个中心白色骑手扩为三种姿态，名称与浅底标签在图形下方对齐。",
+        "人物与物件造型": "人物或物件作为具体解释对象。中心骑手先出现，左右新增不同姿态骑手；中间文字先落定，再补左右名称标签。",
+        "材质与纹理": "可见纸边、网点或图层边界：灰网点底上一个中心白色骑手扩为三种姿态，名称与浅底标签在图形下方对齐。",
+        "构图与空间": "灰网点底上一个中心白色骑手扩为三种姿态，名称与浅底标签在图形下方对齐。",
+        "动效方式": "先共同轮廓，后左右变体，再补中、左、右名称。",
+        "运动节奏": "信息先后与阅读停留：先共同轮廓，后左右变体，再补中、左、右名称。 精确速度与缓动未连续核对。",
+        "文字与图形设计": "字阶与标签关系：灰网点底上一个中心白色骑手扩为三种姿态，名称与浅底标签在图形下方对齐。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "拉夫劳伦｜三个骑手同尺度逐步对照｜视觉风格",
+        "拉夫劳伦｜三个骑手同尺度逐步对照｜人物与物件造型",
+        "拉夫劳伦｜三个骑手同尺度逐步对照｜材质与纹理",
+        "拉夫劳伦｜三个骑手同尺度逐步对照｜构图与空间",
+        "拉夫劳伦｜三个骑手同尺度逐步对照｜动效方式",
+        "拉夫劳伦｜三个骑手同尺度逐步对照｜运动节奏",
+        "拉夫劳伦｜三个骑手同尺度逐步对照｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；灰网点底固定，三个自有对象图使用统一尺寸和底线。先出基准对象，再将两种变体放到左右；停留后按中间、左、右补名称。比较所需的细节不得被裁切，不用装饰动画把差异藏掉；结尾三项同时可读。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "版本差异",
+        "相似与不同",
+        "分类辨别",
+        "三个骑手同尺度逐步对照"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c07-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 169.4,
+        "end": 178,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c08",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c08",
+      "title": "角色楼宇文件串联注册过程",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "03:13.133–03:31.133",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 193.133333,
+        "end": 211.133333
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "年份、主体、地点、动作、结果各有视觉对象；复用左侧锚点，让观众只处理新增关系。"
+      },
+      "observation": "无五官西装人与楼宇在左固定，右侧年份退去后改公司名，再加文件、三行词组和骑手。",
+      "understanding": "年份、主体、地点、动作、结果各有视觉对象；复用左侧锚点，让观众只处理新增关系。",
+      "scene": "事件流程、公司关系、时间推演：角色楼宇文件串联注册过程",
+      "fun": "用人物、楼宇、文件演示事件，像看一场逐步展开的纸面小剧场。（审美与设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "编辑式拼贴与信息图解。深蓝扁平折面西装插画与黑白楼宇固定左侧，右侧有年份、白色公司字、黄文件及多行词组。",
+        "人物与物件造型": "人物或物件作为具体解释对象。无五官西装人与楼宇在左固定，右侧年份退去后改公司名，再加文件、三行词组和骑手。",
+        "材质与纹理": "可见纸边、网点或图层边界：深蓝扁平折面西装插画与黑白楼宇固定左侧，右侧有年份、白色公司字、黄文件及多行词组。",
+        "配色": "本段颜色角色：深蓝扁平折面西装插画与黑白楼宇固定左侧，右侧有年份、白色公司字、黄文件及多行词组。",
+        "构图与空间": "深蓝扁平折面西装插画与黑白楼宇固定左侧，右侧有年份、白色公司字、黄文件及多行词组。",
+        "动效方式": "主体和地点不跳位；年份换公司名，文件进入后换申请对象，末尾加骑手结果。",
+        "运动节奏": "信息先后与阅读停留：主体和地点不跳位；年份换公司名，文件进入后换申请对象，末尾加骑手结果。 精确速度与缓动未连续核对。",
+        "文字与图形设计": "字阶与标签关系：深蓝扁平折面西装插画与黑白楼宇固定左侧，右侧有年份、白色公司字、黄文件及多行词组。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "拉夫劳伦｜角色楼宇文件串联注册过程｜视觉风格",
+        "拉夫劳伦｜角色楼宇文件串联注册过程｜人物与物件造型",
+        "拉夫劳伦｜角色楼宇文件串联注册过程｜材质与纹理",
+        "拉夫劳伦｜角色楼宇文件串联注册过程｜配色",
+        "拉夫劳伦｜角色楼宇文件串联注册过程｜构图与空间",
+        "拉夫劳伦｜角色楼宇文件串联注册过程｜动效方式",
+        "拉夫劳伦｜角色楼宇文件串联注册过程｜运动节奏",
+        "拉夫劳伦｜角色楼宇文件串联注册过程｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；灰网点底上左侧固定一个原创扁平西装人物与楼宇；右侧先给年份，转为公司短名。将商标或资格申请做成一张文件卡，文件进入后再改为三行申请对象，最后补一枚结果图。每步只增加或替换一项，左侧主体不跳位。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "事件流程",
+        "公司关系",
+        "时间推演",
+        "角色楼宇文件串联注册过程"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c08-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 193.133333,
+        "end": 211.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c09",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c09",
+      "title": "批准动作接两条理由卡",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "03:31.133–03:40.100",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 211.133333,
+        "end": 220.1
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先知道结果，再带着问题阅读两条理由；背景与本案物件仍有关联。"
+      },
+      "observation": "文件上红色批准印记先给结果，后到衣物底片上的半透明双条说明，橙色逐处标关键短语。",
+      "understanding": "先知道结果，再带着问题阅读两条理由；背景与本案物件仍有关联。",
+      "scene": "结果后解释、理由拆分、资料带读：批准动作接两条理由卡",
+      "fun": "先看结果，再看两条理由，结果和解释交替产生认知落差。（审美与设计作用归纳）",
+      "visual_observations": {
+        "材质与纹理": "可见纸边、网点或图层边界：红色批准印记位于浅色纸上；后段在挂衣底片上叠半透明浅卡，橙色只标理由关键处。",
+        "配色": "本段颜色角色：红色批准印记位于浅色纸上；后段在挂衣底片上叠半透明浅卡，橙色只标理由关键处。",
+        "构图与空间": "红色批准印记位于浅色纸上；后段在挂衣底片上叠半透明浅卡，橙色只标理由关键处。",
+        "动效方式": "结果先到，双条理由卡后到；高亮按句走，不同时泛亮整页。",
+        "运动节奏": "信息先后与阅读停留：结果先到，双条理由卡后到；高亮按句走，不同时泛亮整页。 精确速度与缓动未连续核对。",
+        "文字与图形设计": "字阶与标签关系：红色批准印记位于浅色纸上；后段在挂衣底片上叠半透明浅卡，橙色只标理由关键处。",
+        "转场与画面衔接": "画面接力：结果先到，双条理由卡后到；高亮按句走，不同时泛亮整页。 仅核对所列状态，不推定具体插件。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "拉夫劳伦｜批准动作接两条理由卡｜材质与纹理",
+        "拉夫劳伦｜批准动作接两条理由卡｜配色",
+        "拉夫劳伦｜批准动作接两条理由卡｜构图与空间",
+        "拉夫劳伦｜批准动作接两条理由卡｜动效方式",
+        "拉夫劳伦｜批准动作接两条理由卡｜运动节奏",
+        "拉夫劳伦｜批准动作接两条理由卡｜文字与图形设计",
+        "拉夫劳伦｜批准动作接两条理由卡｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；先用自己的文件卡给一个明确结果印记，读完后换自有相关底片并降低局部对比。浅色半透明卡只放两条理由；高亮先走第一条，再走第二条，未讲的句子不抢色。最后让结果与两条理由完整可读。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "结果后解释",
+        "理由拆分",
+        "资料带读",
+        "批准动作接两条理由卡"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c09-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 211.133333,
+        "end": 220.1,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c10",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c10",
+      "title": "文书反转与局部高亮",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "04:07.467–04:22.800",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 247.466667,
+        "end": 262.8
+      },
+      "purpose_ids": [
+        "reveal",
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先把复杂文件压成一次结果重音，再让观众看到支持该结果的具体句子。"
+      },
+      "observation": "白页上黄色当事方名与红色败诉斜章制造反转；随后长摘录保持，橙色从中部行为句扩展到下部结论句。",
+      "understanding": "先把复杂文件压成一次结果重音，再让观众看到支持该结果的具体句子。",
+      "scene": "观点反转、证据拆读、重点定位：文书反转与局部高亮",
+      "fun": "大印章先制造反转，再将视线拉回原文依据。（审美与设计作用归纳）",
+      "visual_observations": {
+        "材质与纹理": "可见纸边、网点或图层边界：密集白色文书底上黄色当事方名与红色斜章作大层级；后段橙色只覆盖正文关键句。",
+        "配色": "本段颜色角色：密集白色文书底上黄色当事方名与红色斜章作大层级；后段橙色只覆盖正文关键句。",
+        "构图与空间": "密集白色文书底上黄色当事方名与红色斜章作大层级；后段橙色只覆盖正文关键句。",
+        "动效方式": "大结论与正文阅读分阶段，橙色从行为句推进到结论句。",
+        "文字与图形设计": "字阶与标签关系：密集白色文书底上黄色当事方名与红色斜章作大层级；后段橙色只覆盖正文关键句。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "拉夫劳伦｜文书反转与局部高亮｜材质与纹理",
+        "拉夫劳伦｜文书反转与局部高亮｜配色",
+        "拉夫劳伦｜文书反转与局部高亮｜构图与空间",
+        "拉夫劳伦｜文书反转与局部高亮｜动效方式",
+        "拉夫劳伦｜文书反转与局部高亮｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；使用新作已核对的资料页，先保持整页辨识，前层出一枚短结论，随后缩回或撤去。裁出需要阅读的段落，逐句高亮已讲部分；前一句高亮可保留但弱化，未讲处不动。留阅读时间，不把页面装饰当成证据。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "观点反转",
+        "证据拆读",
+        "重点定位",
+        "文书反转与局部高亮"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c10-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 247.466667,
+        "end": 262.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c11",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c11",
+      "title": "消费者认知卡接终审文书",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "04:56.800–05:21.267",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 296.8,
+        "end": 321.266667
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "抽象判断被拆成认知与具体使用两层依据，随后用文书结果收束。"
+      },
+      "observation": "第一张摘录先出现并高亮消费者认知；第二张再补被比较的元素，两卡齐备后接满版终审页。",
+      "understanding": "抽象判断被拆成认知与具体使用两层依据，随后用文书结果收束。",
+      "scene": "多依据归纳、两层判断、结论收束：消费者认知卡接终审文书",
+      "fun": "两层依据逐步拼齐，让观众能跟随而非一次读完满页。（审美与设计作用归纳）",
+      "visual_observations": {
+        "材质与纹理": "可见纸边、网点或图层边界：灰网点底上两张横向白色摘录上下分区，黄色局部高亮；后段结果页铺满画面。",
+        "配色": "本段颜色角色：灰网点底上两张横向白色摘录上下分区，黄色局部高亮；后段结果页铺满画面。",
+        "构图与空间": "灰网点底上两张横向白色摘录上下分区，黄色局部高亮；后段结果页铺满画面。",
+        "动效方式": "先第一卡和认知词，再第二卡的具体对象，最后接结果文书。",
+        "运动节奏": "信息先后与阅读停留：先第一卡和认知词，再第二卡的具体对象，最后接结果文书。 精确速度与缓动未连续核对。",
+        "文字与图形设计": "字阶与标签关系：灰网点底上两张横向白色摘录上下分区，黄色局部高亮；后段结果页铺满画面。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "拉夫劳伦｜消费者认知卡接终审文书｜材质与纹理",
+        "拉夫劳伦｜消费者认知卡接终审文书｜配色",
+        "拉夫劳伦｜消费者认知卡接终审文书｜构图与空间",
+        "拉夫劳伦｜消费者认知卡接终审文书｜动效方式",
+        "拉夫劳伦｜消费者认知卡接终审文书｜运动节奏",
+        "拉夫劳伦｜消费者认知卡接终审文书｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；灰网点底留上下两张浅色卡。先放第一条准确依据，高亮其中一个短词；读完后补第二条，逐处显出关键对象。两卡齐备后停留，再切到结果资料页，只标结论一句。任何新作引文先核对。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "多依据归纳",
+        "两层判断",
+        "结论收束",
+        "消费者认知卡接终审文书"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c11-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 296.8,
+        "end": 321.266667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c12",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c12",
+      "title": "讲述者变小为资料留空间",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "05:21.267–05:39.233",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 321.266667,
+        "end": 339.233333
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人负责持续讲述，资料负责可回看的依据，数字负责本段记忆点；三层分工清晰。"
+      },
+      "observation": "人物带白虚线缩至左侧，右侧由商标列表换摘要，黄色先后强调门店、标识、判定与赔偿，末尾红色2000万。",
+      "understanding": "人负责持续讲述，资料负责可回看的依据，数字负责本段记忆点；三层分工清晰。",
+      "scene": "讲述与资料同屏、逐行带读、数字强调：讲述者变小为资料留空间",
+      "fun": "讲述者从原环境变成资料旁的解释者；大小反差同时维持人物感和证据感。（审美与设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "编辑式拼贴与信息图解。左侧讲述者带白虚线，右侧商标表或摘要白卡；黄色标文内关键词，红色大数字作卡外重音。",
+        "人物与物件造型": "人物或物件作为具体解释对象。人物带白虚线缩至左侧，右侧由商标列表换摘要，黄色先后强调门店、标识、判定与赔偿，末尾红色2000万。",
+        "材质与纹理": "可见纸边、网点或图层边界：左侧讲述者带白虚线，右侧商标表或摘要白卡；黄色标文内关键词，红色大数字作卡外重音。",
+        "配色": "本段颜色角色：左侧讲述者带白虚线，右侧商标表或摘要白卡；黄色标文内关键词，红色大数字作卡外重音。",
+        "构图与空间": "左侧讲述者带白虚线，右侧商标表或摘要白卡；黄色标文内关键词，红色大数字作卡外重音。",
+        "动效方式": "人物缩到左侧，资料保持；高亮逐句累积，数字最后强调。",
+        "运动节奏": "信息先后与阅读停留：人物缩到左侧，资料保持；高亮逐句累积，数字最后强调。 精确速度与缓动未连续核对。",
+        "文字与图形设计": "字阶与标签关系：左侧讲述者带白虚线，右侧商标表或摘要白卡；黄色标文内关键词，红色大数字作卡外重音。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "拉夫劳伦｜讲述者变小为资料留空间｜视觉风格",
+        "拉夫劳伦｜讲述者变小为资料留空间｜人物与物件造型",
+        "拉夫劳伦｜讲述者变小为资料留空间｜材质与纹理",
+        "拉夫劳伦｜讲述者变小为资料留空间｜配色",
+        "拉夫劳伦｜讲述者变小为资料留空间｜构图与空间",
+        "拉夫劳伦｜讲述者变小为资料留空间｜动效方式",
+        "拉夫劳伦｜讲述者变小为资料留空间｜运动节奏",
+        "拉夫劳伦｜讲述者变小为资料留空间｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；自有讲述者抠像固定左侧约三分之一，白虚线轮廓与灰网点背景区分人物；右侧放已核对资料白卡。每次只高亮当前句关键词，高亮累积按阅读顺序。最后在卡外空处补一个大数字，给单位与含义，避开正文。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "讲述与资料同屏",
+        "逐行带读",
+        "数字强调",
+        "讲述者变小为资料留空间"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c12-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 321.266667,
+        "end": 339.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c13",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c13",
+      "title": "刺绣小图累积为变体群",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "05:51.033–05:57.233",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 351.033333,
+        "end": 357.233333
+      },
+      "purpose_ids": [
+        "process",
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "将很多变种的数量感变成可见群组，仍保持同类对象而非无关混剪。"
+      },
+      "observation": "多枚不同颜色骑手刺绣图在灰底上以倾斜纸片式排列，由少变多。",
+      "understanding": "将很多变种的数量感变成可见群组，仍保持同类对象而非无关混剪。",
+      "scene": "变体扩散、数量累积、重复中的差异：刺绣小图累积为变体群",
+      "fun": "少量共同轮廓在不同颜色中增多，形成变体扩散的数量感。（审美与设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "编辑式拼贴与信息图解。灰网点底上不同颜色刺绣真实裁切图倾斜叠放，保留纸片边界与各自轮廓。",
+        "人物与物件造型": "人物或物件作为具体解释对象。多枚不同颜色骑手刺绣图在灰底上以倾斜纸片式排列，由少变多。",
+        "材质与纹理": "可见纸边、网点或图层边界：灰网点底上不同颜色刺绣真实裁切图倾斜叠放，保留纸片边界与各自轮廓。",
+        "配色": "本段颜色角色：灰网点底上不同颜色刺绣真实裁切图倾斜叠放，保留纸片边界与各自轮廓。",
+        "构图与空间": "灰网点底上不同颜色刺绣真实裁切图倾斜叠放，保留纸片边界与各自轮廓。",
+        "动效方式": "同类小图由少到多，前项不消失，最后停留看整体。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "拉夫劳伦｜刺绣小图累积为变体群｜视觉风格",
+        "拉夫劳伦｜刺绣小图累积为变体群｜人物与物件造型",
+        "拉夫劳伦｜刺绣小图累积为变体群｜材质与纹理",
+        "拉夫劳伦｜刺绣小图累积为变体群｜配色",
+        "拉夫劳伦｜刺绣小图累积为变体群｜构图与空间",
+        "拉夫劳伦｜刺绣小图累积为变体群｜动效方式"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；把自己的同类对象做成真实裁切图，每张保留少量白色不规则边。先放两张建立类型，再逐张加入不同颜色或姿态版本，轮廓互不遮完；数量由自己的例子决定。最后停留群组，再回讲述者概括。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "变体扩散",
+        "数量累积",
+        "重复中的差异",
+        "刺绣小图累积为变体群"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c13-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 351.033333,
+        "end": 357.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c14",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c14",
+      "title": "单标识翻面接双卡比较",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "06:25.867–06:37.133",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 385.866667,
+        "end": 397.133333
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "方向差异先被单独指出，再用并排结构让观众核对；全屏比较为细节留了足够尺度。"
+      },
+      "observation": "口播旁白底标识经过窄侧状态显出反向骑手，随后切到两张同尺寸标识卡，补南非版与美国版标题。",
+      "understanding": "方向差异先被单独指出，再用并排结构让观众核对；全屏比较为细节留了足够尺度。",
+      "scene": "方向差异、翻面揭示、双版本对比：单标识翻面接双卡比较",
+      "fun": "细小方向差异先被放大，再在并排结构里供观众自己核对。（审美与设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "编辑式拼贴与信息图解。口播旁先有单个白底标识卡，窄侧过渡后变方向；灰底双卡同尺寸，红色大字在后层。",
+        "人物与物件造型": "人物或物件作为具体解释对象。口播旁白底标识经过窄侧状态显出反向骑手，随后切到两张同尺寸标识卡，补南非版与美国版标题。",
+        "材质与纹理": "可见纸边、网点或图层边界：口播旁先有单个白底标识卡，窄侧过渡后变方向；灰底双卡同尺寸，红色大字在后层。",
+        "配色": "本段颜色角色：口播旁先有单个白底标识卡，窄侧过渡后变方向；灰底双卡同尺寸，红色大字在后层。",
+        "构图与空间": "口播旁先有单个白底标识卡，窄侧过渡后变方向；灰底双卡同尺寸，红色大字在后层。",
+        "动效方式": "先单卡变化，再双卡齐备，左右名称随后补入并停读。",
+        "运动节奏": "信息先后与阅读停留：先单卡变化，再双卡齐备，左右名称随后补入并停读。 精确速度与缓动未连续核对。",
+        "文字与图形设计": "字阶与标签关系：口播旁先有单个白底标识卡，窄侧过渡后变方向；灰底双卡同尺寸，红色大字在后层。",
+        "转场与画面衔接": "画面接力：先单卡变化，再双卡齐备，左右名称随后补入并停读。 仅核对所列状态，不推定具体插件。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "拉夫劳伦｜单标识翻面接双卡比较｜视觉风格",
+        "拉夫劳伦｜单标识翻面接双卡比较｜人物与物件造型",
+        "拉夫劳伦｜单标识翻面接双卡比较｜材质与纹理",
+        "拉夫劳伦｜单标识翻面接双卡比较｜配色",
+        "拉夫劳伦｜单标识翻面接双卡比较｜构图与空间",
+        "拉夫劳伦｜单标识翻面接双卡比较｜动效方式",
+        "拉夫劳伦｜单标识翻面接双卡比较｜运动节奏",
+        "拉夫劳伦｜单标识翻面接双卡比较｜文字与图形设计",
+        "拉夫劳伦｜单标识翻面接双卡比较｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；在自有口播空侧放白底对象卡；若对象差异本来就是方向，先在新作动画里明确翻到窄侧再到另一面，避免误认为真实物体改变。接全屏同尺寸双卡，名称依次进入，保留足够时间比较。不得擅自镜像真实商标来制造错误差异。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "方向差异",
+        "翻面揭示",
+        "双版本对比",
+        "单标识翻面接双卡比较"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c14-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 385.866667,
+        "end": 397.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c15",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c15",
+      "title": "黑板式法条分层显字",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "07:25.467–07:33.767",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 445.466667,
+        "end": 453.766667
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "来源编号、内容与结论分成三级，减少长法条与口播同时争抢。"
+      },
+      "observation": "口播右侧深灰橙边卡先出法条号，白字逐步加入，关键词黄色。",
+      "understanding": "来源编号、内容与结论分成三级，减少长法条与口播同时争抢。",
+      "scene": "规则摘录、条文带读、来源层级：黑板式法条分层显字",
+      "fun": "严肃长条文被拆成一个可逐步阅读的小黑板。（审美与设计作用归纳）",
+      "visual_observations": {
+        "配色": "本段颜色角色：人物靠左，右侧深灰橙边黑板；来源编号、白字正文、黄色重点形成三层。",
+        "构图与空间": "人物靠左，右侧深灰橙边黑板；来源编号、白字正文、黄色重点形成三层。",
+        "动效方式": "来源编号先有，正文按语义补齐，重点局部保色并留停。",
+        "运动节奏": "信息先后与阅读停留：来源编号先有，正文按语义补齐，重点局部保色并留停。 精确速度与缓动未连续核对。",
+        "文字与图形设计": "字阶与标签关系：人物靠左，右侧深灰橙边黑板；来源编号、白字正文、黄色重点形成三层。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "拉夫劳伦｜黑板式法条分层显字｜配色",
+        "拉夫劳伦｜黑板式法条分层显字｜构图与空间",
+        "拉夫劳伦｜黑板式法条分层显字｜动效方式",
+        "拉夫劳伦｜黑板式法条分层显字｜运动节奏",
+        "拉夫劳伦｜黑板式法条分层显字｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；口播左侧保持，右侧一张深灰浅边卡先放来源编号，再按语义显示短摘录，必要词一处黄色。完整句出现后停留，最后用单独一行概括自己的解释；法条和适用条件由新作核对。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "规则摘录",
+        "条文带读",
+        "来源层级",
+        "黑板式法条分层显字"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c15-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 445.466667,
+        "end": 453.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c16",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c16",
+      "title": "生活B镜转为中心关系图",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "07:33.767–07:40.033",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 453.766667,
+        "end": 460.033333
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "生活底片给消费者视角，类别标签给不同商业现象，中心锚点让多个词形成围绕同一主题的关系。"
+      },
+      "observation": "购物自拍实拍先呈现，四枚黄色类别圆点依次出现，红色Polo随后居中，圆点在后续帧绕中心换位。",
+      "understanding": "生活底片给消费者视角，类别标签给不同商业现象，中心锚点让多个词形成围绕同一主题的关系。",
+      "scene": "复杂生态、多个现象围绕核心、归纳：生活B镜转为中心关系图",
+      "fun": "人物购物的生活触感和分类标签的规则感同时保留。（审美与设计作用归纳）",
+      "visual_observations": {
+        "配色": "本段颜色角色：生活实拍在后，黄色类别圆点在前；中央红色主题卡与周边圆点构成中心关系图。",
+        "构图与空间": "生活实拍在后，黄色类别圆点在前；中央红色主题卡与周边圆点构成中心关系图。",
+        "动效方式": "类别逐个加入，中心主题随后成立，圆点围绕中心换位；文字仍保持正向。",
+        "运动节奏": "信息先后与阅读停留：类别逐个加入，中心主题随后成立，圆点围绕中心换位；文字仍保持正向。 精确速度与缓动未连续核对。",
+        "文字与图形设计": "字阶与标签关系：生活实拍在后，黄色类别圆点在前；中央红色主题卡与周边圆点构成中心关系图。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "拉夫劳伦｜生活B镜转为中心关系图｜配色",
+        "拉夫劳伦｜生活B镜转为中心关系图｜构图与空间",
+        "拉夫劳伦｜生活B镜转为中心关系图｜动效方式",
+        "拉夫劳伦｜生活B镜转为中心关系图｜运动节奏",
+        "拉夫劳伦｜生活B镜转为中心关系图｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；自有相关生活底片降亮度，先依次给三至四个短类别圆点，再让红色中心主题卡出现。圆点围绕同一中心轻缓换位，文字保持正向可读，不遮脸。最后全体停住形成关系图；不要用物理接近误示实际归属。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "复杂生态",
+        "多个现象围绕核心",
+        "归纳",
+        "生活B镜转为中心关系图"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c16-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 453.766667,
+        "end": 460.033333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
+      "prompt_available": true
+    },
+    {
+      "id": "ralph-trademark-c17",
+      "film_id": "ralph-trademark",
+      "case_id": "ralph-trademark-c17",
+      "title": "抽象权利拆成五张标签",
+      "work": "中产标配拉夫劳伦，横跨半个地球的商标混战！",
+      "source_range": {
+        "label": "08:03.200–08:10.567",
+        "note": "本片原时间轴，完整同轴轻量预览；参考区间可能包含多素材",
+        "start": 483.2,
+        "end": 490.566667
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "结论词先建立问题层级，后列组成部分；片尾从品牌故事回到规则结构。"
+      },
+      "observation": "口播先给权利结构，黑底红色权利大字接管，再用浅黄卡逐项列出商标权、著作权等内容。",
+      "understanding": "结论词先建立问题层级，后列组成部分；片尾从品牌故事回到规则结构。",
+      "scene": "抽象概念拆解、构成清单、总结：抽象权利拆成五张标签",
+      "fun": "前段密集事例被少数短卡归纳，尺度收束形成片尾重音。（审美与设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "编辑式拼贴与信息图解。黑底细线几何、巨大暗红主题字、前层黑条白字定义；浅黄短卡最终形成规则行列。",
+        "材质与纹理": "可见纸边、网点或图层边界：黑底细线几何、巨大暗红主题字、前层黑条白字定义；浅黄短卡最终形成规则行列。",
+        "配色": "本段颜色角色：黑底细线几何、巨大暗红主题字、前层黑条白字定义；浅黄短卡最终形成规则行列。",
+        "构图与空间": "黑底细线几何、巨大暗红主题字、前层黑条白字定义；浅黄短卡最终形成规则行列。",
+        "动效方式": "大主题先命名，定义后补，组成标签逐项加入并全部保留。",
+        "运动节奏": "信息先后与阅读停留：大主题先命名，定义后补，组成标签逐项加入并全部保留。 精确速度与缓动未连续核对。",
+        "文字与图形设计": "字阶与标签关系：黑底细线几何、巨大暗红主题字、前层黑条白字定义；浅黄短卡最终形成规则行列。",
+        "转场与画面衔接": "画面接力：大主题先命名，定义后补，组成标签逐项加入并全部保留。 仅核对所列状态，不推定具体插件。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "拉夫劳伦｜抽象权利拆成五张标签｜视觉风格",
+        "拉夫劳伦｜抽象权利拆成五张标签｜材质与纹理",
+        "拉夫劳伦｜抽象权利拆成五张标签｜配色",
+        "拉夫劳伦｜抽象权利拆成五张标签｜构图与空间",
+        "拉夫劳伦｜抽象权利拆成五张标签｜动效方式",
+        "拉夫劳伦｜抽象权利拆成五张标签｜运动节奏",
+        "拉夫劳伦｜抽象权利拆成五张标签｜文字与图形设计",
+        "拉夫劳伦｜抽象权利拆成五张标签｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的相关底片或资料、准确短词和对象切图；黑底低对比细线纹理中先落一个巨大暗红主题字，前层短定义条随后进入。把主题拆成四至五个经核对的组成项，浅黄短卡逐一加入并保留，排成规则行列。全部到齐后静止总结，再回人物。"
+      },
+      "search_aliases": [
+        "拉夫劳伦",
+        "POLO",
+        "商标混战",
+        "商品经济同作者",
+        "抽象概念拆解",
+        "构成清单",
+        "总结",
+        "抽象权利拆成五张标签"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/evidence/ralph-trademark-c17-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ralph-trademark-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ralph-trademark.html#ralph-trademark-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ralph-trademark&case=ralph-trademark-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ralph-trademark/preview-web.mp4",
+        "start": 483.2,
+        "end": 490.566667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片540.033333秒；已核对每2秒源PTS采样、全部初始前后代表画面及7组0.4秒重点序列。状态与顺序已采样复核，连续动态审看、精确缓动及全部摄影切点仍待核；声音按用户习惯不分析。",
+      "pending": "连续动态审看、精确缓动及摄影切点仍待核；声音不分析；片内事实未外核",
       "prompt_available": true
     },
     {
