@@ -7,7 +7,9 @@ module.exports = async function checkPalettes(page) {
   await page.waitForSelector('#video-grid [data-open]');
   const references = await page.evaluate(() => window.FILM_LIBRARY.cases.filter(c=>c.kind==='palette'));
   assert.deepEqual(references.map(c=>c.videoId).sort(),['africa','amazonia','business-packaging','casetify','cityride','her-story','home','songmont','whale']);
-  assert.equal(await page.locator('#video-grid .video-card').count(),29,'adding palettes does not duplicate films');
+  const expectedFilms = JSON.parse(require('node:fs').readFileSync('read/index.json', 'utf8')).films;
+  const renderedIds = await page.locator('#video-grid [data-open]').evaluateAll(nodes => nodes.map(n => n.dataset.open));
+  assert.deepEqual(renderedIds.sort(), expectedFilms.map(f => f.id).sort(), 'palette references preserve the exact film catalogue without duplicates');
   for (const c of references) {
     assert.ok(c.palette.groups.length>0);
     for (const g of c.palette.groups) {
