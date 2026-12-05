@@ -1,0 +1,17 @@
+{
+  "browser": "ChatGPT in-app browser",
+  "desktop": {
+    "status": "blocked",
+    "reason": "file协议被浏览器安全策略阻止，未绕过"
+  },
+  "localServer": {
+    "status": "blocked",
+    "reason": "绑定127.0.0.1端口被执行环境拒绝"
+  },
+  "continuousRealtimePlayback": "pending",
+  "narrowViewport": "pending",
+  "copyAndSeekInteractions": "pending",
+  "sourceFrames": "472个全片0.5秒PTS帧、全部a/b和8组重点序列已查看",
+  "portraitReview": "5个头像均已查看并对应源区域",
+  "audio": "按用户既有要求不分析"
+}
