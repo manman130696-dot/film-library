@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "2c6b31145c242bfde91ed081b744e6aaed38663fa28d6b521c1463822fd6c46c",
+  "source_digest": "e3d0a1e0aef51298360228518b597cb5291f4a4b43cc8709c4eb3dd6d6e80703",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 426,
+  "entry_count": 443,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1438 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c01",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c01",
+      "title": "称号与成绩标签包围人物",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "00:00.000–00:08.767",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 0,
+        "end": 8.766667
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把外部赋予的身份变成可见的体积，人物与称号的尺寸反差有趣。"
+      },
+      "observation": "顶光下孩子叉腰站立，暗轮廓逐渐显出灰白折面；背后出现巨大白色神童，随后绿色年龄与成绩短签分次加入。",
+      "understanding": "把外部赋予的身份变成可见的体积，人物与称号的尺寸反差有趣。",
+      "scene": "introduce、emphasize：称号与成绩标签包围人物",
+      "fun": "把外部赋予的身份变成可见的体积，人物与称号的尺寸反差有趣。（设计作用与审美归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶折面人物、暗底与绿色编辑图解。顶光下孩子叉腰站立，暗轮廓逐渐显出灰白折面；背后出现巨大白色神童，随后绿色年龄与成绩短签分次加入。",
+        "人物与物件造型": "顶光下孩子叉腰站立，暗轮廓逐渐显出灰白折面；背后出现巨大白色神童，随后绿色年龄与成绩短签分次加入。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：顶光下孩子叉腰站立，暗轮廓逐渐显出灰白折面；背后出现巨大白色神童，随后绿色年龄与成绩短签分次加入。",
+        "构图与空间": "顶光下孩子叉腰站立，暗轮廓逐渐显出灰白折面；背后出现巨大白色神童，随后绿色年龄与成绩短签分次加入。",
+        "动效方式": "人物先受光显形，巨大称号在后，短成绩标签再逐项进入。",
+        "运动节奏": "按信息先后和保留状态组织：人物先受光显形，巨大称号在后，短成绩标签再逐项进入。 精确缓动未核。",
+        "文字与图形设计": "人物先受光显形，巨大称号在后，短成绩标签再逐项进入。 文字按标题、短签与资料正文分层；未确认字体名称。",
+        "光影处理": "模型舞台可见顶侧光、地面影和局部绿色轮廓光；不反推实际灯位。顶光下孩子叉腰站立，暗轮廓逐渐显出灰白折面；背后出现巨大白色神童，随后绿色年龄与成绩短签分次加入。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "光影处理"
+      ],
+      "methods": [
+        "8岁融资200万｜称号与成绩标签包围人物｜视觉风格",
+        "8岁融资200万｜称号与成绩标签包围人物｜人物与物件造型",
+        "8岁融资200万｜称号与成绩标签包围人物｜配色",
+        "8岁融资200万｜称号与成绩标签包围人物｜构图与空间",
+        "8岁融资200万｜称号与成绩标签包围人物｜动效方式",
+        "8岁融资200万｜称号与成绩标签包围人物｜运动节奏",
+        "8岁融资200万｜称号与成绩标签包围人物｜文字与图形设计",
+        "8岁融资200万｜称号与成绩标签包围人物｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作6秒人物命名B镜。灰白折面角色居中、叉腰，顶侧光照亮轮廓；第1秒背后出现巨大白字【称号】，第2–4秒三张绿短签【条件A/B/C】依次停在身体两侧，不遮脸；第4–6秒保持全组阅读。角色不增加新动作，字卡靠短距离滑入和透明度变化收稳。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "称号与成绩标签包围人物"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c01-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 0,
+        "end": 8.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c02",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c02",
+      "title": "概念成为人物外壳",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "00:11.733–00:16.800",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 11.733333,
+        "end": 16.8
+      },
+      "purpose_ids": [
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "抽象称号可以被看成附加的外壳，帮助解释包装与真实能力的区别。"
+      },
+      "observation": "灰阶孩子站在巨大绿色AI前；绿色轮廓和半透明扫描线式外壳包住人物，随后红色短标签出现，画面叠向真人电脑场景。",
+      "understanding": "抽象称号可以被看成附加的外壳，帮助解释包装与真实能力的区别。",
+      "scene": "explain、reveal：概念成为人物外壳",
+      "fun": "抽象称号可以被看成附加的外壳，帮助解释包装与真实能力的区别。（设计作用与审美归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶折面人物、暗底与绿色编辑图解。灰阶孩子站在巨大绿色AI前；绿色轮廓和半透明扫描线式外壳包住人物，随后红色短标签出现，画面叠向真人电脑场景。",
+        "人物与物件造型": "灰阶孩子站在巨大绿色AI前；绿色轮廓和半透明扫描线式外壳包住人物，随后红色短标签出现，画面叠向真人电脑场景。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：灰阶孩子站在巨大绿色AI前；绿色轮廓和半透明扫描线式外壳包住人物，随后红色短标签出现，画面叠向真人电脑场景。",
+        "构图与空间": "灰阶孩子站在巨大绿色AI前；绿色轮廓和半透明扫描线式外壳包住人物，随后红色短标签出现，画面叠向真人电脑场景。",
+        "动效方式": "绿色大字先出现，扫描线外观的透明壳包住模型，再用红标签打断。",
+        "运动节奏": "按信息先后和保留状态组织：绿色大字先出现，扫描线外观的透明壳包住模型，再用红标签打断。 精确缓动未核。",
+        "光影处理": "模型舞台可见顶侧光、地面影和局部绿色轮廓光；不反推实际灯位。灰阶孩子站在巨大绿色AI前；绿色轮廓和半透明扫描线式外壳包住人物，随后红色短标签出现，画面叠向真人电脑场景。",
+        "转场与画面衔接": "交接状态：绿色大字先出现，扫描线外观的透明壳包住模型，再用红标签打断。 摄影切点未穷尽核准。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "8岁融资200万｜概念成为人物外壳｜视觉风格",
+        "8岁融资200万｜概念成为人物外壳｜人物与物件造型",
+        "8岁融资200万｜概念成为人物外壳｜配色",
+        "8岁融资200万｜概念成为人物外壳｜构图与空间",
+        "8岁融资200万｜概念成为人物外壳｜动效方式",
+        "8岁融资200万｜概念成为人物外壳｜运动节奏",
+        "8岁融资200万｜概念成为人物外壳｜光影处理",
+        "8岁融资200万｜概念成为人物外壳｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作5秒外壳包装B镜。同一灰白角色固定，后方绿色【概念】大字成立；1–3秒半透明绿框由下向上包住身体，轮廓保持，3秒侧边出现小红签【需要核对的条件】；最后绿框淡退，让原人物重新清楚。绿色只表示外壳，不改变人物模型。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "概念成为人物外壳"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c02-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 11.733333,
+        "end": 16.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c03",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c03",
+      "title": "三张成果卡错位叠入",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "00:31.733–00:36.000",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 31.733333,
+        "end": 36
+      },
+      "purpose_ids": [
+        "compare",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "重复版式配不同结果，表现同类话术和案例的数量。"
+      },
+      "observation": "先有黑绿成果海报，橙色与红色两张陆续接入，前后错位移动；白色成绩标题与模型人物都留在卡内。",
+      "understanding": "重复版式配不同结果，表现同类话术和案例的数量。",
+      "scene": "compare、introduce：三张成果卡错位叠入",
+      "fun": "重复版式配不同结果，表现同类话术和案例的数量。（设计作用与审美归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶折面人物、暗底与绿色编辑图解。先有黑绿成果海报，橙色与红色两张陆续接入，前后错位移动；白色成绩标题与模型人物都留在卡内。",
+        "人物与物件造型": "先有黑绿成果海报，橙色与红色两张陆续接入，前后错位移动；白色成绩标题与模型人物都留在卡内。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：先有黑绿成果海报，橙色与红色两张陆续接入，前后错位移动；白色成绩标题与模型人物都留在卡内。",
+        "构图与空间": "先有黑绿成果海报，橙色与红色两张陆续接入，前后错位移动；白色成绩标题与模型人物都留在卡内。",
+        "动效方式": "黑绿卡先在场，再加入橙红卡，前后错位移动而非同时给全。",
+        "运动节奏": "按信息先后和保留状态组织：黑绿卡先在场，再加入橙红卡，前后错位移动而非同时给全。 精确缓动未核。",
+        "文字与图形设计": "黑绿卡先在场，再加入橙红卡，前后错位移动而非同时给全。 文字按标题、短签与资料正文分层；未确认字体名称。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "8岁融资200万｜三张成果卡错位叠入｜视觉风格",
+        "8岁融资200万｜三张成果卡错位叠入｜人物与物件造型",
+        "8岁融资200万｜三张成果卡错位叠入｜配色",
+        "8岁融资200万｜三张成果卡错位叠入｜构图与空间",
+        "8岁融资200万｜三张成果卡错位叠入｜动效方式",
+        "8岁融资200万｜三张成果卡错位叠入｜运动节奏",
+        "8岁融资200万｜三张成果卡错位叠入｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作5秒三卡B镜。三张同尺寸竖卡共用灰白模型材质，颜色分别为深绿、暗红、橙色；先第一卡居中，1秒第二卡从右侧进入，2秒第三卡加入右后方，整体缓慢横移腾出位置；最后两秒三张标题均可辨。每卡只给一个结果和一个人物，不造虚构数据。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "三张成果卡错位叠入"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c03-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 31.733333,
+        "end": 36,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c04",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c04",
+      "title": "摄影机与逐条采访引语",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "00:36.000–00:44.000",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 36,
+        "end": 44
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让被采访的关系和人设话术同时可读，机位物件本身参与讲述。"
+      },
+      "observation": "黑色摄影机占左前景，孩子坐在桌后并伸出手掌；绿色引语条在孩子旁依次累加。",
+      "understanding": "让被采访的关系和人设话术同时可读，机位物件本身参与讲述。",
+      "scene": "introduce、explain：摄影机与逐条采访引语",
+      "fun": "让被采访的关系和人设话术同时可读，机位物件本身参与讲述。（设计作用与审美归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶折面人物、暗底与绿色编辑图解。黑色摄影机占左前景，孩子坐在桌后并伸出手掌；绿色引语条在孩子旁依次累加。",
+        "人物与物件造型": "黑色摄影机占左前景，孩子坐在桌后并伸出手掌；绿色引语条在孩子旁依次累加。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：黑色摄影机占左前景，孩子坐在桌后并伸出手掌；绿色引语条在孩子旁依次累加。",
+        "构图与空间": "黑色摄影机占左前景，孩子坐在桌后并伸出手掌；绿色引语条在孩子旁依次累加。",
+        "动效方式": "黑摄影机靠左前景，桌后孩子伸手；绿色引语条错峰加在侧边。",
+        "运动节奏": "按信息先后和保留状态组织：黑摄影机靠左前景，桌后孩子伸手；绿色引语条错峰加在侧边。 精确缓动未核。",
+        "文字与图形设计": "黑摄影机靠左前景，桌后孩子伸手；绿色引语条错峰加在侧边。 文字按标题、短签与资料正文分层；未确认字体名称。",
+        "光影处理": "模型舞台可见顶侧光、地面影和局部绿色轮廓光；不反推实际灯位。黑色摄影机占左前景，孩子坐在桌后并伸出手掌；绿色引语条在孩子旁依次累加。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "光影处理"
+      ],
+      "methods": [
+        "8岁融资200万｜摄影机与逐条采访引语｜视觉风格",
+        "8岁融资200万｜摄影机与逐条采访引语｜人物与物件造型",
+        "8岁融资200万｜摄影机与逐条采访引语｜配色",
+        "8岁融资200万｜摄影机与逐条采访引语｜构图与空间",
+        "8岁融资200万｜摄影机与逐条采访引语｜动效方式",
+        "8岁融资200万｜摄影机与逐条采访引语｜运动节奏",
+        "8岁融资200万｜摄影机与逐条采访引语｜文字与图形设计",
+        "8岁融资200万｜摄影机与逐条采访引语｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作6秒采访示意B镜：左前景黑色摄影机占约四分之一宽度，桌后原创灰白人物正对设备、掌心向上；第1、2、3秒依次加入三张绿色【可核对引语】短条，前条保留；4–6秒停读。不让摄影机遮脸，不编造当事人的真实引语。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "摄影机与逐条采访引语"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c04-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 36,
+        "end": 44,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c05",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c05",
+      "title": "台前与幕后任务分工",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "00:57.733–01:03.200",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 57.733333,
+        "end": 63.2
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用前后景、体型和任务文字同时说明谁做什么，是本片最可复用的关系B镜。"
+      },
+      "observation": "顶光舞台上孩子在前，较大的成人坐在后方；后方先有视频脚本文字，前方再有出镜口播，孩子随后侧移。",
+      "understanding": "用前后景、体型和任务文字同时说明谁做什么，是本片最可复用的关系B镜。",
+      "scene": "explain、compare：台前与幕后任务分工",
+      "fun": "用前后景、体型和任务文字同时说明谁做什么，是本片最可复用的关系B镜。（设计作用与审美归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶折面人物、暗底与绿色编辑图解。顶光舞台上孩子在前，较大的成人坐在后方；后方先有视频脚本文字，前方再有出镜口播，孩子随后侧移。",
+        "人物与物件造型": "顶光舞台上孩子在前，较大的成人坐在后方；后方先有视频脚本文字，前方再有出镜口播，孩子随后侧移。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：顶光舞台上孩子在前，较大的成人坐在后方；后方先有视频脚本文字，前方再有出镜口播，孩子随后侧移。",
+        "构图与空间": "顶光舞台上孩子在前，较大的成人坐在后方；后方先有视频脚本文字，前方再有出镜口播，孩子随后侧移。",
+        "动效方式": "成人在后、孩子在前，先标后方脚本，再标前方出镜，末尾孩子侧移。",
+        "运动节奏": "按信息先后和保留状态组织：成人在后、孩子在前，先标后方脚本，再标前方出镜，末尾孩子侧移。 精确缓动未核。",
+        "文字与图形设计": "成人在后、孩子在前，先标后方脚本，再标前方出镜，末尾孩子侧移。 文字按标题、短签与资料正文分层；未确认字体名称。",
+        "光影处理": "模型舞台可见顶侧光、地面影和局部绿色轮廓光；不反推实际灯位。顶光舞台上孩子在前，较大的成人坐在后方；后方先有视频脚本文字，前方再有出镜口播，孩子随后侧移。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "光影处理"
+      ],
+      "methods": [
+        "8岁融资200万｜台前与幕后任务分工｜视觉风格",
+        "8岁融资200万｜台前与幕后任务分工｜人物与物件造型",
+        "8岁融资200万｜台前与幕后任务分工｜配色",
+        "8岁融资200万｜台前与幕后任务分工｜构图与空间",
+        "8岁融资200万｜台前与幕后任务分工｜动效方式",
+        "8岁融资200万｜台前与幕后任务分工｜运动节奏",
+        "8岁融资200万｜台前与幕后任务分工｜文字与图形设计",
+        "8岁融资200万｜台前与幕后任务分工｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作6秒分工B镜。灰阶小角色站前景，较大成人坐后方拿平板；同一暗舞台与顶光。0–1秒建立二人，1–2秒在后方标【实际任务A】，2–3秒在前方标【对外任务B】；3–5秒前角色向右小步侧移，后方操作动作继续；最后保持两条标签和二人关系。身份可替换为主播与团队、前台与系统。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "台前与幕后任务分工"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c05-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 57.733333,
+        "end": 63.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c06",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c06",
+      "title": "评价纸条转发光成果展板",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "01:03.200–01:11.733",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 63.2,
+        "end": 71.733333
+      },
+      "purpose_ids": [
+        "reveal",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先命名问题，再演示包装如何改变显著性；人物大小对比带出反差。"
+      },
+      "observation": "人物舞台压虚，上叠撕边白纸内容不吸睛和绿色椭圆没流量；随后退到小型发光孩子与立式成果卡。 小型孩子站在圆形台上，绿色光晕围住轮廓；后方竖卡上移成立并承载成果标题。",
+      "understanding": "先命名问题，再演示包装如何改变显著性；人物大小对比带出反差。",
+      "scene": "reveal、emphasize：评价纸条转发光成果展板",
+      "fun": "先命名问题，再演示包装如何改变显著性；人物大小对比带出反差。（设计作用与审美归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶折面人物、暗底与绿色编辑图解。人物舞台压虚，上叠撕边白纸内容不吸睛和绿色椭圆没流量；随后退到小型发光孩子与立式成果卡。 小型孩子站在圆形台上，绿色光晕围住轮廓；后方竖卡上移成立并承载成果标题。",
+        "人物与物件造型": "人物舞台压虚，上叠撕边白纸内容不吸睛和绿色椭圆没流量；随后退到小型发光孩子与立式成果卡。 小型孩子站在圆形台上，绿色光晕围住轮廓；后方竖卡上移成立并承载成果标题。",
+        "材质与纹理": "本段可见纸条、撕边或卡片层次。人物舞台压虚，上叠撕边白纸内容不吸睛和绿色椭圆没流量；随后退到小型发光孩子与立式成果卡。 小型孩子站在圆形台上，绿色光晕围住轮廓；后方竖卡上移成立并承载成果标题。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：人物舞台压虚，上叠撕边白纸内容不吸睛和绿色椭圆没流量；随后退到小型发光孩子与立式成果卡。 小型孩子站在圆形台上，绿色光晕围住轮廓；后方竖卡上移成立并承载成果标题。",
+        "构图与空间": "人物舞台压虚，上叠撕边白纸内容不吸睛和绿色椭圆没流量；随后退到小型发光孩子与立式成果卡。 小型孩子站在圆形台上，绿色光晕围住轮廓；后方竖卡上移成立并承载成果标题。",
+        "动效方式": "纸条与椭圆章盖过虚化人物，再切回发光小角色与竖卡。",
+        "运动节奏": "按信息先后和保留状态组织：纸条与椭圆章盖过虚化人物，再切回发光小角色与竖卡。 精确缓动未核。",
+        "文字与图形设计": "纸条与椭圆章盖过虚化人物，再切回发光小角色与竖卡。 文字按标题、短签与资料正文分层；未确认字体名称。",
+        "光影处理": "模型舞台可见顶侧光、地面影和局部绿色轮廓光；不反推实际灯位。人物舞台压虚，上叠撕边白纸内容不吸睛和绿色椭圆没流量；随后退到小型发光孩子与立式成果卡。 小型孩子站在圆形台上，绿色光晕围住轮廓；后方竖卡上移成立并承载成果标题。",
+        "转场与画面衔接": "交接状态：纸条与椭圆章盖过虚化人物，再切回发光小角色与竖卡。 摄影切点未穷尽核准。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "8岁融资200万｜评价纸条转发光成果展板｜视觉风格",
+        "8岁融资200万｜评价纸条转发光成果展板｜人物与物件造型",
+        "8岁融资200万｜评价纸条转发光成果展板｜材质与纹理",
+        "8岁融资200万｜评价纸条转发光成果展板｜配色",
+        "8岁融资200万｜评价纸条转发光成果展板｜构图与空间",
+        "8岁融资200万｜评价纸条转发光成果展板｜动效方式",
+        "8岁融资200万｜评价纸条转发光成果展板｜运动节奏",
+        "8岁融资200万｜评价纸条转发光成果展板｜文字与图形设计",
+        "8岁融资200万｜评价纸条转发光成果展板｜光影处理",
+        "8岁融资200万｜评价纸条转发光成果展板｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作7秒包装前后对比。第0–2秒原角色舞台压虚，前层放撕边纸【原状判断】和绿色椭圆【条件】；2–3秒纸条整组退出，露出同一角色；3–5秒后方竖卡上移并加绿色轮廓光，5–7秒展示【对外标题】。角色比例和脸型不变，发光不盖掉字。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "评价纸条转发光成果展板"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c06-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 63.2,
+        "end": 71.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c07",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c07",
+      "title": "关键词海洋收敛到搜索条",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "01:11.733–01:15.733",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 71.733333,
+        "end": 75.733333
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从宽话题收敛到传播标签，视觉层级就是选择过程。"
+      },
+      "observation": "荧光绿关键词沿斜向平面排列，前层搜索条逐步补出小孩哥讲AI；后层文字变得模糊而搜索条清楚。",
+      "understanding": "从宽话题收敛到传播标签，视觉层级就是选择过程。",
+      "scene": "explain、emphasize：关键词海洋收敛到搜索条",
+      "fun": "从宽话题收敛到传播标签，视觉层级就是选择过程。（设计作用与审美归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶折面人物、暗底与绿色编辑图解。荧光绿关键词沿斜向平面排列，前层搜索条逐步补出小孩哥讲AI；后层文字变得模糊而搜索条清楚。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：荧光绿关键词沿斜向平面排列，前层搜索条逐步补出小孩哥讲AI；后层文字变得模糊而搜索条清楚。",
+        "构图与空间": "荧光绿关键词沿斜向平面排列，前层搜索条逐步补出小孩哥讲AI；后层文字变得模糊而搜索条清楚。",
+        "动效方式": "斜面绿词在后，搜索条在前逐步补字；后层模糊而前层清楚。",
+        "运动节奏": "按信息先后和保留状态组织：斜面绿词在后，搜索条在前逐步补字；后层模糊而前层清楚。 精确缓动未核。",
+        "文字与图形设计": "斜面绿词在后，搜索条在前逐步补字；后层模糊而前层清楚。 文字按标题、短签与资料正文分层；未确认字体名称。",
+        "转场与画面衔接": "交接状态：斜面绿词在后，搜索条在前逐步补字；后层模糊而前层清楚。 摄影切点未穷尽核准。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "8岁融资200万｜关键词海洋收敛到搜索条｜视觉风格",
+        "8岁融资200万｜关键词海洋收敛到搜索条｜配色",
+        "8岁融资200万｜关键词海洋收敛到搜索条｜构图与空间",
+        "8岁融资200万｜关键词海洋收敛到搜索条｜动效方式",
+        "8岁融资200万｜关键词海洋收敛到搜索条｜运动节奏",
+        "8岁融资200万｜关键词海洋收敛到搜索条｜文字与图形设计",
+        "8岁融资200万｜关键词海洋收敛到搜索条｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作5秒话题收敛B镜。黑网格底有六条低对比绿色【相关话题】沿斜面排列；1秒前层搜索条横向展开；1–3秒填入【核心短语】，同时压暗模糊后层；3–5秒停留，只有搜索条最清楚。透视属于设计，不额外加入真实相机飞行。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "关键词海洋收敛到搜索条"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c07-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 71.733333,
+        "end": 75.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c08",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c08",
+      "title": "手机聊天两处绿色高亮",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "01:33.733–01:40.800",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 93.733333,
+        "end": 100.8
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "引用框、标题与当前证据逐级成立，避免长文同时争抢注意力。"
+      },
+      "observation": "竖手机居中显示长聊天记录；画面逐步靠近，绿色AI培训班标题在上方出现，两处绿色高亮随后标出内容。",
+      "understanding": "引用框、标题与当前证据逐级成立，避免长文同时争抢注意力。",
+      "scene": "explain、emphasize：手机聊天两处绿色高亮",
+      "fun": "引用框、标题与当前证据逐级成立，避免长文同时争抢注意力。（设计作用与审美归纳）",
+      "visual_observations": {
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：竖手机居中显示长聊天记录；画面逐步靠近，绿色AI培训班标题在上方出现，两处绿色高亮随后标出内容。",
+        "构图与空间": "竖手机居中显示长聊天记录；画面逐步靠近，绿色AI培训班标题在上方出现，两处绿色高亮随后标出内容。",
+        "动效方式": "资料先在完整手机里出现，再放大并加标题与两处高亮。",
+        "运动节奏": "按信息先后和保留状态组织：资料先在完整手机里出现，再放大并加标题与两处高亮。 精确缓动未核。",
+        "文字与图形设计": "资料先在完整手机里出现，再放大并加标题与两处高亮。 文字按标题、短签与资料正文分层；未确认字体名称。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "8岁融资200万｜手机聊天两处绿色高亮｜配色",
+        "8岁融资200万｜手机聊天两处绿色高亮｜构图与空间",
+        "8岁融资200万｜手机聊天两处绿色高亮｜动效方式",
+        "8岁融资200万｜手机聊天两处绿色高亮｜运动节奏",
+        "8岁融资200万｜手机聊天两处绿色高亮｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作6秒资料带读。自有或获准聊天记录先装在手机模型内，隐藏头像昵称；0–1秒完整展示，1–2秒靠近主要段落，上方给【主题】；2–4秒两处重点按讲述先后用绿底高亮，其他文字压低对比；4–6秒保持。文字后期排版，禁止生成捏造聊天证据。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "手机聊天两处绿色高亮"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c08-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 93.733333,
+        "end": 100.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c09",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c09",
+      "title": "宣传卡累积与前景人物判断",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "01:40.800–01:51.733",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 100.8,
+        "end": 111.733333
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先看来源，再看人如何受影响，话术和受众分层清楚。"
+      },
+      "observation": "先一张浅色宣传卡倾斜出现，再叠第二张，随后补右侧深色宣传卡；不同卡保留各自标题。 课程卡转为虚化背景，白色成人剪影位于前景右侧；绿色长条先给判断，随后换成黑底绿色大字。",
+      "understanding": "先看来源，再看人如何受影响，话术和受众分层清楚。",
+      "scene": "compare、explain：宣传卡累积与前景人物判断",
+      "fun": "先看来源，再看人如何受影响，话术和受众分层清楚。（设计作用与审美归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶折面人物、暗底与绿色编辑图解。先一张浅色宣传卡倾斜出现，再叠第二张，随后补右侧深色宣传卡；不同卡保留各自标题。 课程卡转为虚化背景，白色成人剪影位于前景右侧；绿色长条先给判断，随后换成黑底绿色大字。",
+        "人物与物件造型": "先一张浅色宣传卡倾斜出现，再叠第二张，随后补右侧深色宣传卡；不同卡保留各自标题。 课程卡转为虚化背景，白色成人剪影位于前景右侧；绿色长条先给判断，随后换成黑底绿色大字。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：先一张浅色宣传卡倾斜出现，再叠第二张，随后补右侧深色宣传卡；不同卡保留各自标题。 课程卡转为虚化背景，白色成人剪影位于前景右侧；绿色长条先给判断，随后换成黑底绿色大字。",
+        "构图与空间": "先一张浅色宣传卡倾斜出现，再叠第二张，随后补右侧深色宣传卡；不同卡保留各自标题。 课程卡转为虚化背景，白色成人剪影位于前景右侧；绿色长条先给判断，随后换成黑底绿色大字。",
+        "动效方式": "宣传卡逐张叠放，后层变虚，前层白剪影与绿标题接管。",
+        "运动节奏": "按信息先后和保留状态组织：宣传卡逐张叠放，后层变虚，前层白剪影与绿标题接管。 精确缓动未核。",
+        "文字与图形设计": "宣传卡逐张叠放，后层变虚，前层白剪影与绿标题接管。 文字按标题、短签与资料正文分层；未确认字体名称。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "8岁融资200万｜宣传卡累积与前景人物判断｜视觉风格",
+        "8岁融资200万｜宣传卡累积与前景人物判断｜人物与物件造型",
+        "8岁融资200万｜宣传卡累积与前景人物判断｜配色",
+        "8岁融资200万｜宣传卡累积与前景人物判断｜构图与空间",
+        "8岁融资200万｜宣传卡累积与前景人物判断｜动效方式",
+        "8岁融资200万｜宣传卡累积与前景人物判断｜运动节奏",
+        "8岁融资200万｜宣传卡累积与前景人物判断｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作7秒话术对照B镜。三张自有宣传资料卡按1秒间隔叠入，保留来源位置；3秒卡片转低对比后景，右前景白色人物剪影出现；4秒上方绿色【归纳一】，5秒替换为黑底绿字【归纳二】，最后停1秒。归纳是新作作者判断，不能冒充原引文。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "宣传卡累积与前景人物判断"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c09-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 100.8,
+        "end": 111.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c10",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c10",
+      "title": "术语逐项围住讲述者",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "01:51.733–01:57.067",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 111.733333,
+        "end": 117.066667
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "少到多产生话术堆积感，围绕关系本身形成轻微荒诞感。"
+      },
+      "observation": "讲述模型站在小桌与笔记本后抬手，绿色短词从两侧和下方逐项出现，最后多个术语同时围住人物。",
+      "understanding": "少到多产生话术堆积感，围绕关系本身形成轻微荒诞感。",
+      "scene": "explain、emphasize：术语逐项围住讲述者",
+      "fun": "少到多产生话术堆积感，围绕关系本身形成轻微荒诞感。（设计作用与审美归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶折面人物、暗底与绿色编辑图解。讲述模型站在小桌与笔记本后抬手，绿色短词从两侧和下方逐项出现，最后多个术语同时围住人物。",
+        "人物与物件造型": "讲述模型站在小桌与笔记本后抬手，绿色短词从两侧和下方逐项出现，最后多个术语同时围住人物。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：讲述模型站在小桌与笔记本后抬手，绿色短词从两侧和下方逐项出现，最后多个术语同时围住人物。",
+        "构图与空间": "讲述模型站在小桌与笔记本后抬手，绿色短词从两侧和下方逐项出现，最后多个术语同时围住人物。",
+        "动效方式": "白衣人物、讲台和笔记本保持，多项绿色术语分散进入周围。",
+        "运动节奏": "按信息先后和保留状态组织：白衣人物、讲台和笔记本保持，多项绿色术语分散进入周围。 精确缓动未核。",
+        "文字与图形设计": "白衣人物、讲台和笔记本保持，多项绿色术语分散进入周围。 文字按标题、短签与资料正文分层；未确认字体名称。",
+        "光影处理": "模型舞台可见顶侧光、地面影和局部绿色轮廓光；不反推实际灯位。讲述模型站在小桌与笔记本后抬手，绿色短词从两侧和下方逐项出现，最后多个术语同时围住人物。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "光影处理"
+      ],
+      "methods": [
+        "8岁融资200万｜术语逐项围住讲述者｜视觉风格",
+        "8岁融资200万｜术语逐项围住讲述者｜人物与物件造型",
+        "8岁融资200万｜术语逐项围住讲述者｜配色",
+        "8岁融资200万｜术语逐项围住讲述者｜构图与空间",
+        "8岁融资200万｜术语逐项围住讲述者｜动效方式",
+        "8岁融资200万｜术语逐项围住讲述者｜运动节奏",
+        "8岁融资200万｜术语逐项围住讲述者｜文字与图形设计",
+        "8岁融资200万｜术语逐项围住讲述者｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作6秒术语累积B镜。灰白原创讲解者站讲台后，电脑在左下；第1–4秒四个【术语】在左右与下方错峰进入，保留脸和手势区域；4–6秒全组保持。每次只加一个词，字数越长字号越统一缩小，禁止一直飘动。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "术语逐项围住讲述者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c10-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 111.733333,
+        "end": 117.066667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c11",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c11",
+      "title": "同一人物旁补条件和价格",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "02:07.733–02:11.733",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 127.733333,
+        "end": 131.733333
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一个主体对应两类信息，时长与成本容易被一起读到。"
+      },
+      "observation": "孩子位置保持，左侧先有绿色6天5晚研学课，再补12800数字；随后画面叠向教室。",
+      "understanding": "一个主体对应两类信息，时长与成本容易被一起读到。",
+      "scene": "compare、emphasize：同一人物旁补条件和价格",
+      "fun": "一个主体对应两类信息，时长与成本容易被一起读到。（设计作用与审美归纳）",
+      "visual_observations": {
+        "人物与物件造型": "孩子位置保持，左侧先有绿色6天5晚研学课，再补12800数字；随后画面叠向教室。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：孩子位置保持，左侧先有绿色6天5晚研学课，再补12800数字；随后画面叠向教室。",
+        "构图与空间": "孩子位置保持，左侧先有绿色6天5晚研学课，再补12800数字；随后画面叠向教室。",
+        "动效方式": "人物不换位，绿色课程时长标签先有，金额后补。",
+        "运动节奏": "按信息先后和保留状态组织：人物不换位，绿色课程时长标签先有，金额后补。 精确缓动未核。",
+        "文字与图形设计": "人物不换位，绿色课程时长标签先有，金额后补。 文字按标题、短签与资料正文分层；未确认字体名称。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "8岁融资200万｜同一人物旁补条件和价格｜人物与物件造型",
+        "8岁融资200万｜同一人物旁补条件和价格｜配色",
+        "8岁融资200万｜同一人物旁补条件和价格｜构图与空间",
+        "8岁融资200万｜同一人物旁补条件和价格｜动效方式",
+        "8岁融资200万｜同一人物旁补条件和价格｜运动节奏",
+        "8岁融资200万｜同一人物旁补条件和价格｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作4秒条件价格B镜。保持灰阶人物的中景和暗舞台；0–1秒左侧绿签【时间或数量条件】，1–2秒其上方补更大的【成本】，2–4秒共同停留。数值由新作材料提供，单位和口径同时写明，不用虚假价格。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "同一人物旁补条件和价格"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c11-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 127.733333,
+        "end": 131.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c12",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c12",
+      "title": "黑板分档与撕纸引用接力",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "02:16.800–02:29.333",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 136.8,
+        "end": 149.333333
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "抽象分档先图解，再给引用依据，资料与解释不脱节。"
+      },
+      "observation": "成人站在黑板左侧指向右上方，绿色课程名后依次补一对一和一对二两档价格。 讲台场景尚留在后方，上下两条白色撕纸边围出一条横向课程截图。",
+      "understanding": "抽象分档先图解，再给引用依据，资料与解释不脱节。",
+      "scene": "compare、explain：黑板分档与撕纸引用接力",
+      "fun": "抽象分档先图解，再给引用依据，资料与解释不脱节。（设计作用与审美归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶折面人物、暗底与绿色编辑图解。成人站在黑板左侧指向右上方，绿色课程名后依次补一对一和一对二两档价格。 讲台场景尚留在后方，上下两条白色撕纸边围出一条横向课程截图。",
+        "材质与纹理": "本段可见纸条、撕边或卡片层次。成人站在黑板左侧指向右上方，绿色课程名后依次补一对一和一对二两档价格。 讲台场景尚留在后方，上下两条白色撕纸边围出一条横向课程截图。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：成人站在黑板左侧指向右上方，绿色课程名后依次补一对一和一对二两档价格。 讲台场景尚留在后方，上下两条白色撕纸边围出一条横向课程截图。",
+        "构图与空间": "成人站在黑板左侧指向右上方，绿色课程名后依次补一对一和一对二两档价格。 讲台场景尚留在后方，上下两条白色撕纸边围出一条横向课程截图。",
+        "动效方式": "人物指向黑板，档位价格依次加入；随后撕纸边围住横向课程截图。",
+        "运动节奏": "按信息先后和保留状态组织：人物指向黑板，档位价格依次加入；随后撕纸边围住横向课程截图。 精确缓动未核。",
+        "文字与图形设计": "人物指向黑板，档位价格依次加入；随后撕纸边围住横向课程截图。 文字按标题、短签与资料正文分层；未确认字体名称。",
+        "光影处理": "模型舞台可见顶侧光、地面影和局部绿色轮廓光；不反推实际灯位。成人站在黑板左侧指向右上方，绿色课程名后依次补一对一和一对二两档价格。 讲台场景尚留在后方，上下两条白色撕纸边围出一条横向课程截图。",
+        "转场与画面衔接": "交接状态：人物指向黑板，档位价格依次加入；随后撕纸边围住横向课程截图。 摄影切点未穷尽核准。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "8岁融资200万｜黑板分档与撕纸引用接力｜视觉风格",
+        "8岁融资200万｜黑板分档与撕纸引用接力｜材质与纹理",
+        "8岁融资200万｜黑板分档与撕纸引用接力｜配色",
+        "8岁融资200万｜黑板分档与撕纸引用接力｜构图与空间",
+        "8岁融资200万｜黑板分档与撕纸引用接力｜动效方式",
+        "8岁融资200万｜黑板分档与撕纸引用接力｜运动节奏",
+        "8岁融资200万｜黑板分档与撕纸引用接力｜文字与图形设计",
+        "8岁融资200万｜黑板分档与撕纸引用接力｜光影处理",
+        "8岁融资200万｜黑板分档与撕纸引用接力｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作7秒报价说明B镜。成人剪影居左指向黑板，先写【类别】，后按顺序出现【档位一】【档位二】及已核对价格；前三秒完成；3–4秒上下白色撕纸边展开，围住自己的引用截图，黑板压暗保留；4–7秒资料停读。撕边是独立蒙版图层，正文不能被遮断。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "黑板分档与撕纸引用接力"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c12-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 136.8,
+        "end": 149.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c13",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c13",
+      "title": "长日程逐项高亮",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "02:29.333–02:36.733",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 149.333333,
+        "end": 156.733333
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众只需读当前项，也能随时找回它在完整计划中的位置。"
+      },
+      "observation": "浅色长日程表斜入后居中，淡绿矩形随段落向下接管不同条目。",
+      "understanding": "观众只需读当前项，也能随时找回它在完整计划中的位置。",
+      "scene": "process、explain：长日程逐项高亮",
+      "fun": "观众只需读当前项，也能随时找回它在完整计划中的位置。（设计作用与审美归纳）",
+      "visual_observations": {
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：浅色长日程表斜入后居中，淡绿矩形随段落向下接管不同条目。",
+        "构图与空间": "浅色长日程表斜入后居中，淡绿矩形随段落向下接管不同条目。",
+        "动效方式": "长日程表居中，高亮向下接管不同条目，最终全表仍可辨。",
+        "运动节奏": "按信息先后和保留状态组织：长日程表居中，高亮向下接管不同条目，最终全表仍可辨。 精确缓动未核。",
+        "文字与图形设计": "长日程表居中，高亮向下接管不同条目，最终全表仍可辨。 文字按标题、短签与资料正文分层；未确认字体名称。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "8岁融资200万｜长日程逐项高亮｜配色",
+        "8岁融资200万｜长日程逐项高亮｜构图与空间",
+        "8岁融资200万｜长日程逐项高亮｜动效方式",
+        "8岁融资200万｜长日程逐项高亮｜运动节奏",
+        "8岁融资200万｜长日程逐项高亮｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作6秒长清单带读。自有日程表置于正面窄白卡，保留标题；0–1秒给全貌，1–4秒淡绿高亮逐项下移到三个真实条目，每项高亮时局部轻微放大，前项取消；4–6秒保持完整卡和最后一项。只改高亮，不跳换整份文件。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "长日程逐项高亮"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c13-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 149.333333,
+        "end": 156.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c14",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c14",
+      "title": "主数字与条件标签转放大镜",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "02:47.733–03:00.800",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 167.733333,
+        "end": 180.8
+      },
+      "purpose_ids": [
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先建立被传播的说法，再添加检查工具，视觉母题不变而观看立场改变。"
+      },
+      "observation": "叉腰孩子在前，后方细绿色矩形与巨大灰色200万成立；小绿色标签依次加入两侧。 沿用孩子和标签背景，一个大圆放大镜进入并盖住躯干，镜中保留局部折面。",
+      "understanding": "先建立被传播的说法，再添加检查工具，视觉母题不变而观看立场改变。",
+      "scene": "explain、reveal：主数字与条件标签转放大镜",
+      "fun": "先建立被传播的说法，再添加检查工具，视觉母题不变而观看立场改变。（设计作用与审美归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶折面人物、暗底与绿色编辑图解。叉腰孩子在前，后方细绿色矩形与巨大灰色200万成立；小绿色标签依次加入两侧。 沿用孩子和标签背景，一个大圆放大镜进入并盖住躯干，镜中保留局部折面。",
+        "人物与物件造型": "叉腰孩子在前，后方细绿色矩形与巨大灰色200万成立；小绿色标签依次加入两侧。 沿用孩子和标签背景，一个大圆放大镜进入并盖住躯干，镜中保留局部折面。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：叉腰孩子在前，后方细绿色矩形与巨大灰色200万成立；小绿色标签依次加入两侧。 沿用孩子和标签背景，一个大圆放大镜进入并盖住躯干，镜中保留局部折面。",
+        "构图与空间": "叉腰孩子在前，后方细绿色矩形与巨大灰色200万成立；小绿色标签依次加入两侧。 沿用孩子和标签背景，一个大圆放大镜进入并盖住躯干，镜中保留局部折面。",
+        "动效方式": "人物前景、大数字后景和小标签分层；放大镜随后遮到人物躯干。",
+        "运动节奏": "按信息先后和保留状态组织：人物前景、大数字后景和小标签分层；放大镜随后遮到人物躯干。 精确缓动未核。",
+        "文字与图形设计": "人物前景、大数字后景和小标签分层；放大镜随后遮到人物躯干。 文字按标题、短签与资料正文分层；未确认字体名称。",
+        "转场与画面衔接": "交接状态：人物前景、大数字后景和小标签分层；放大镜随后遮到人物躯干。 摄影切点未穷尽核准。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "8岁融资200万｜主数字与条件标签转放大镜｜视觉风格",
+        "8岁融资200万｜主数字与条件标签转放大镜｜人物与物件造型",
+        "8岁融资200万｜主数字与条件标签转放大镜｜配色",
+        "8岁融资200万｜主数字与条件标签转放大镜｜构图与空间",
+        "8岁融资200万｜主数字与条件标签转放大镜｜动效方式",
+        "8岁融资200万｜主数字与条件标签转放大镜｜运动节奏",
+        "8岁融资200万｜主数字与条件标签转放大镜｜文字与图形设计",
+        "8岁融资200万｜主数字与条件标签转放大镜｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作8秒事实核对B镜。人物固定居中，后方灰色【主数字】只作量级，三张小绿签按顺序加入【条件A/B/C】；前四秒完成；4–6秒放大镜从左下进入到其中一项，镜中只放大实际对应区域，6–8秒停读并标【待核问题】。不把放大效果伪装成找到新证据。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "主数字与条件标签转放大镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c14-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 167.733333,
+        "end": 180.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c15",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c15",
+      "title": "电脑前的孩子与幕后成人揭示",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "03:00.800–03:13.733",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 180.8,
+        "end": 193.733333
+      },
+      "purpose_ids": [
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一场景逐渐展示更多关系，避免字幕直接替观众下判断。"
+      },
+      "observation": "近处孩子在电脑前操作，随后后方成人和桌椅逐渐进入；视角侧移或绕转，屏幕上的应用内容变得更可读。",
+      "understanding": "同一场景逐渐展示更多关系，避免字幕直接替观众下判断。",
+      "scene": "explain、reveal：电脑前的孩子与幕后成人揭示",
+      "fun": "同一场景逐渐展示更多关系，避免字幕直接替观众下判断。（设计作用与审美归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶折面人物、暗底与绿色编辑图解。近处孩子在电脑前操作，随后后方成人和桌椅逐渐进入；视角侧移或绕转，屏幕上的应用内容变得更可读。",
+        "人物与物件造型": "近处孩子在电脑前操作，随后后方成人和桌椅逐渐进入；视角侧移或绕转，屏幕上的应用内容变得更可读。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：近处孩子在电脑前操作，随后后方成人和桌椅逐渐进入；视角侧移或绕转，屏幕上的应用内容变得更可读。",
+        "构图与空间": "近处孩子在电脑前操作，随后后方成人和桌椅逐渐进入；视角侧移或绕转，屏幕上的应用内容变得更可读。",
+        "动效方式": "先近看孩子操作，成人从后方显露，视角转向侧面使屏幕更可读。",
+        "光影处理": "模型舞台可见顶侧光、地面影和局部绿色轮廓光；不反推实际灯位。近处孩子在电脑前操作，随后后方成人和桌椅逐渐进入；视角侧移或绕转，屏幕上的应用内容变得更可读。",
+        "镜头运动": "合成场景的视角或尺度变化：先近看孩子操作，成人从后方显露，视角转向侧面使屏幕更可读。 不推断实际摄影设备。",
+        "转场与画面衔接": "交接状态：先近看孩子操作，成人从后方显露，视角转向侧面使屏幕更可读。 摄影切点未穷尽核准。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "光影处理",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "8岁融资200万｜电脑前的孩子与幕后成人揭示｜视觉风格",
+        "8岁融资200万｜电脑前的孩子与幕后成人揭示｜人物与物件造型",
+        "8岁融资200万｜电脑前的孩子与幕后成人揭示｜配色",
+        "8岁融资200万｜电脑前的孩子与幕后成人揭示｜构图与空间",
+        "8岁融资200万｜电脑前的孩子与幕后成人揭示｜动效方式",
+        "8岁融资200万｜电脑前的孩子与幕后成人揭示｜光影处理",
+        "8岁融资200万｜电脑前的孩子与幕后成人揭示｜镜头运动",
+        "8岁融资200万｜电脑前的孩子与幕后成人揭示｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作7秒场景揭示B镜。开始灰白孩子在电脑前的中近景，镜外保留完整桌椅与两位成人；0–3秒虚拟视图缓慢后退并向右绕小角度，露出后方成人；3–5秒停在三者同框位置，5–7秒屏幕显示自有应用结果。人物位置固定，不能在相机移动时凭空生成新手或新桌腿。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "电脑前的孩子与幕后成人揭示"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c15-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 180.8,
+        "end": 193.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c16",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c16",
+      "title": "常驻外框中的长图和步骤页",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "03:13.733–03:24.633",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 193.733333,
+        "end": 204.633333
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "栏目壳保持方向感，页面更换只服务操作阶段。"
+      },
+      "observation": "课程体系大图放在绿色标题栏窗口中，由上半部分移动到下半部分。 绿色标题栏保持，网页主页、流程画布、参数页面依次替换；每一步集中展示可阅读区域。",
+      "understanding": "栏目壳保持方向感，页面更换只服务操作阶段。",
+      "scene": "process、explain：常驻外框中的长图和步骤页",
+      "fun": "栏目壳保持方向感，页面更换只服务操作阶段。（设计作用与审美归纳）",
+      "visual_observations": {
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：课程体系大图放在绿色标题栏窗口中，由上半部分移动到下半部分。 绿色标题栏保持，网页主页、流程画布、参数页面依次替换；每一步集中展示可阅读区域。",
+        "构图与空间": "课程体系大图放在绿色标题栏窗口中，由上半部分移动到下半部分。 绿色标题栏保持，网页主页、流程画布、参数页面依次替换；每一步集中展示可阅读区域。",
+        "动效方式": "绿色标题栏不换，内部从长课程图转主页、流程画布与参数页。",
+        "运动节奏": "按信息先后和保留状态组织：绿色标题栏不换，内部从长课程图转主页、流程画布与参数页。 精确缓动未核。",
+        "文字与图形设计": "绿色标题栏不换，内部从长课程图转主页、流程画布与参数页。 文字按标题、短签与资料正文分层；未确认字体名称。",
+        "转场与画面衔接": "交接状态：绿色标题栏不换，内部从长课程图转主页、流程画布与参数页。 摄影切点未穷尽核准。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "8岁融资200万｜常驻外框中的长图和步骤页｜配色",
+        "8岁融资200万｜常驻外框中的长图和步骤页｜构图与空间",
+        "8岁融资200万｜常驻外框中的长图和步骤页｜动效方式",
+        "8岁融资200万｜常驻外框中的长图和步骤页｜运动节奏",
+        "8岁融资200万｜常驻外框中的长图和步骤页｜文字与图形设计",
+        "8岁融资200万｜常驻外框中的长图和步骤页｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作6秒工具步骤B镜。统一绿标题栏窗口，0–2秒显示自有流程总览，2–4秒切到操作画布并只圈当前节点，4–6秒切参数页只高亮一项。标题栏、边距和页面比例一致，变更时保持一个共同锚点；不用窗口抖动代替讲清步骤。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "常驻外框中的长图和步骤页"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c16-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 193.733333,
+        "end": 204.633333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "child-funding-c17",
+      "film_id": "child-funding",
+      "case_id": "child-funding-c17",
+      "title": "手机人设与现实孩子的遮挡循环",
+      "work": "8岁融资200万？AI正在批量制造神童",
+      "source_range": {
+        "label": "03:45.033–04:01.633",
+        "note": "原片同轴参考区间；复合段不等于摄影硬切",
+        "start": 225.033333,
+        "end": 241.633333
+      },
+      "purpose_ids": [
+        "compare",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "媒介形象、现实对象、购买冲动和亲子关系在同一空间串联，是整片最完整的比喻B镜。"
+      },
+      "observation": "巨大手持手机在前景，屏内是灰阶孩子；手机移低后，后方衣服沾泥的彩色孩子逐渐露出。 手机留在低前景并继续退出，泥孩子站在顶光下，衣服和脚边泥点可见。 手机重新成为前景，浅色价格卡覆盖屏幕中央，底部绿色按钮；泥孩子藏到后层。 前景手机下移离开，孩子再次完整出现，周围泥点和暗场顶光保留。 泥孩子保留，画面略靠近，头转向侧上方；身旁暂时没有大标签。 较高成人从画面左侧进入，孩子仰头看向成人，暗舞台与顶光保持，字幕落在底栏。",
+      "understanding": "媒介形象、现实对象、购买冲动和亲子关系在同一空间串联，是整片最完整的比喻B镜。",
+      "scene": "compare、reveal：手机人设与现实孩子的遮挡循环",
+      "fun": "媒介形象、现实对象、购买冲动和亲子关系在同一空间串联，是整片最完整的比喻B镜。（设计作用与审美归纳）",
+      "visual_observations": {
+        "视觉风格": "灰阶折面人物、暗底与绿色编辑图解。巨大手持手机在前景，屏内是灰阶孩子；手机移低后，后方衣服沾泥的彩色孩子逐渐露出。 手机留在低前景并继续退出，泥孩子站在顶光下，衣服和脚边泥点可见。 手机重新成为前景，浅色价格卡覆盖屏幕中央，底部绿色按钮；泥孩子藏到后层。 前景手机下移离开，孩子再次完整出现，周围泥点和暗场顶光保留。 泥孩子保留，画面略靠近，头转向侧上方；身旁暂时没有大标签。 较高成人从画面左侧进入，孩子仰头看向成人，暗舞台与顶光保持，字幕落在底栏。",
+        "人物与物件造型": "巨大手持手机在前景，屏内是灰阶孩子；手机移低后，后方衣服沾泥的彩色孩子逐渐露出。 手机留在低前景并继续退出，泥孩子站在顶光下，衣服和脚边泥点可见。 手机重新成为前景，浅色价格卡覆盖屏幕中央，底部绿色按钮；泥孩子藏到后层。 前景手机下移离开，孩子再次完整出现，周围泥点和暗场顶光保留。 泥孩子保留，画面略靠近，头转向侧上方；身旁暂时没有大标签。 较高成人从画面左侧进入，孩子仰头看向成人，暗舞台与顶光保持，字幕落在底栏。",
+        "配色": "黑灰基底与荧光绿为本片共用信息色；本段具体变化：巨大手持手机在前景，屏内是灰阶孩子；手机移低后，后方衣服沾泥的彩色孩子逐渐露出。 手机留在低前景并继续退出，泥孩子站在顶光下，衣服和脚边泥点可见。 手机重新成为前景，浅色价格卡覆盖屏幕中央，底部绿色按钮；泥孩子藏到后层。 前景手机下移离开，孩子再次完整出现，周围泥点和暗场顶光保留。 泥孩子保留，画面略靠近，头转向侧上方；身旁暂时没有大标签。 较高成人从画面左侧进入，孩子仰头看向成人，暗舞台与顶光保持，字幕落在底栏。",
+        "构图与空间": "巨大手持手机在前景，屏内是灰阶孩子；手机移低后，后方衣服沾泥的彩色孩子逐渐露出。 手机留在低前景并继续退出，泥孩子站在顶光下，衣服和脚边泥点可见。 手机重新成为前景，浅色价格卡覆盖屏幕中央，底部绿色按钮；泥孩子藏到后层。 前景手机下移离开，孩子再次完整出现，周围泥点和暗场顶光保留。 泥孩子保留，画面略靠近，头转向侧上方；身旁暂时没有大标签。 较高成人从画面左侧进入，孩子仰头看向成人，暗舞台与顶光保持，字幕落在底栏。",
+        "动效方式": "前景手机呈现灰阶人设，后移或下移后彩色泥孩子露出；价格卡再次盖屏，最后手机退场、成人进入孩子旁。",
+        "运动节奏": "按信息先后和保留状态组织：前景手机呈现灰阶人设，后移或下移后彩色泥孩子露出；价格卡再次盖屏，最后手机退场、成人进入孩子旁。 精确缓动未核。",
+        "光影处理": "模型舞台可见顶侧光、地面影和局部绿色轮廓光；不反推实际灯位。巨大手持手机在前景，屏内是灰阶孩子；手机移低后，后方衣服沾泥的彩色孩子逐渐露出。 手机留在低前景并继续退出，泥孩子站在顶光下，衣服和脚边泥点可见。 手机重新成为前景，浅色价格卡覆盖屏幕中央，底部绿色按钮；泥孩子藏到后层。 前景手机下移离开，孩子再次完整出现，周围泥点和暗场顶光保留。 泥孩子保留，画面略靠近，头转向侧上方；身旁暂时没有大标签。 较高成人从画面左侧进入，孩子仰头看向成人，暗舞台与顶光保持，字幕落在底栏。",
+        "转场与画面衔接": "交接状态：前景手机呈现灰阶人设，后移或下移后彩色泥孩子露出；价格卡再次盖屏，最后手机退场、成人进入孩子旁。 摄影切点未穷尽核准。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "8岁融资200万｜手机人设与现实孩子的遮挡循环｜视觉风格",
+        "8岁融资200万｜手机人设与现实孩子的遮挡循环｜人物与物件造型",
+        "8岁融资200万｜手机人设与现实孩子的遮挡循环｜配色",
+        "8岁融资200万｜手机人设与现实孩子的遮挡循环｜构图与空间",
+        "8岁融资200万｜手机人设与现实孩子的遮挡循环｜动效方式",
+        "8岁融资200万｜手机人设与现实孩子的遮挡循环｜运动节奏",
+        "8岁融资200万｜手机人设与现实孩子的遮挡循环｜光影处理",
+        "8岁融资200万｜手机人设与现实孩子的遮挡循环｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作视觉设定：竖屏9:16；黑灰低对比网格与暗舞台，灰白折面人物，单一荧光绿色信息层；柔和顶侧光和地面投影统一。复古电脑外框为常驻层，安全区内先主体、再标题、最后条件。中文字、资料、数字在后期单独排版；来源与数据用自己已核对的材料。普通实拍按自有素材保留。本次不制作声音。\n\n制作10秒投射与现实B镜。后景原创孩子站暗舞台，衣服有泥点；前景手持手机屏幕显示同一主题的理想化头像。0–2秒先看屏幕，2–4秒手机向下移露出后方孩子，4–6秒手机短暂回到前景并显示【外部解决方案】卡，6–8秒手机完全退出；8–10秒一位成人从左侧进入孩子旁并停住。所有人物与地面位置连续，手机沿清晰路径移动，不生成真实付款凭证。"
+      },
+      "search_aliases": [
+        "8岁融资200万",
+        "神童",
+        "差评",
+        "台前幕后",
+        "认知差风格参考",
+        "手机人设与现实孩子的遮挡循环"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/evidence/child-funding-c17-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/child-funding-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/child-funding.html#child-funding-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=child-funding&case=child-funding-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/child-funding/preview-web.mp4",
+        "start": 225.033333,
+        "end": 241.633333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "pending": "连续实时播放、精确缓动与作者关系待核；声音不分析",
       "prompt_available": true
     },
     {

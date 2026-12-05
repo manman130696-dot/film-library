@@ -1,0 +1,3353 @@
+{
+  "source": "preview-web.mp4",
+  "title": "8岁融资200万？AI正在批量制造神童",
+  "lang": "zh-CN",
+  "meta": {
+    "durationSeconds": 241.633333,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "aspect": 0.5625,
+    "codec": "h264",
+    "hasAudio": true,
+    "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013"
+  },
+  "params": {
+    "threshold": 0.3,
+    "hz": 8.0,
+    "cutMethod": "ffmpeg-scene",
+    "motionMethod": "fredtalk-luma-delta-v2"
+  },
+  "seedCuts": [
+    8.766667,
+    204.633333,
+    214.966667,
+    218.033333,
+    225.033333
+  ],
+  "manualCuts": [
+    11.733333,
+    16.8,
+    20.266667,
+    22.733333,
+    31.733333,
+    36.0,
+    44.0,
+    52.266667,
+    57.733333,
+    63.2,
+    67.2,
+    71.733333,
+    75.733333,
+    78.266667,
+    80.8,
+    84.8,
+    93.733333,
+    100.8,
+    105.733333,
+    111.733333,
+    117.066667,
+    119.733333,
+    124.733333,
+    127.733333,
+    131.733333,
+    136.8,
+    144.8,
+    149.333333,
+    156.733333,
+    167.733333,
+    174.8,
+    180.8,
+    193.733333,
+    198.733333,
+    207.733333,
+    209.733333,
+    220.733333,
+    227.733333,
+    230.733333,
+    234.733333,
+    236.733333,
+    238.733333
+  ],
+  "removedCuts": [],
+  "cast": [
+    {
+      "id": "A",
+      "name": "叉腰灰阶孩子",
+      "entityType": "character",
+      "note": "按相同造型追踪的包装角色，不是现实儿童身份识别。",
+      "portrait": "portraits/A.jpg",
+      "portraitTime": 1.066667,
+      "portraitSource": {
+        "width": 1080,
+        "height": 1920,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 370,
+          "y": 440,
+          "width": 370,
+          "height": 500
+        }
+      }
+    },
+    {
+      "id": "B",
+      "name": "白衣讲述模型",
+      "entityType": "character",
+      "note": "仅索引讲台旁白衣折面人物。",
+      "portrait": "portraits/B.jpg",
+      "portraitTime": 113,
+      "portraitSource": {
+        "width": 1080,
+        "height": 1920,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 410,
+          "y": 470,
+          "width": 350,
+          "height": 480
+        }
+      }
+    },
+    {
+      "id": "C",
+      "name": "沾泥的彩色孩子",
+      "entityType": "character",
+      "note": "片尾模型角色，与前段灰阶孩子不强认成同一身份。",
+      "portrait": "portraits/C.jpg",
+      "portraitTime": 237,
+      "portraitSource": {
+        "width": 1080,
+        "height": 1920,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 390,
+          "y": 460,
+          "width": 350,
+          "height": 460
+        }
+      }
+    },
+    {
+      "id": "G",
+      "name": "其他示意角色与引用人物",
+      "entityType": "group",
+      "note": "集合索引，不表示不同成人、课堂人物和宣传人物是同一人；头像为台前孩子与幕后成人局部。",
+      "portrait": "portraits/G.jpg",
+      "portraitTime": 59,
+      "portraitSource": {
+        "width": 1080,
+        "height": 1920,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 300,
+          "y": 400,
+          "width": 500,
+          "height": 700
+        }
+      }
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "title": "灰阶孩子被命名为神童",
+      "start": 0.0,
+      "end": 8.766667,
+      "seconds": 8.766667,
+      "motion": 1.301,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "顶光下孩子叉腰站立，暗轮廓逐渐显出灰白折面；背后出现巨大白色神童，随后绿色年龄与成绩短签分次加入。",
+      "fight": "顶光下孩子叉腰站立，暗轮廓逐渐显出灰白折面；背后出现巨大白色神童，随后绿色年龄与成绩短签分次加入。",
+      "beats": [
+        [
+          "0.000秒（采样）",
+          "顶光下孩子叉腰站立，暗轮廓逐渐显出灰白折面；背后出现巨大白色神童，随后绿色年龄与成绩短签分次加入。"
+        ],
+        [
+          "8.000秒（采样）",
+          "顶光下孩子叉腰站立，暗轮廓逐渐显出灰白折面；背后出现巨大白色神童，随后绿色年龄与成绩短签分次加入。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：顶光下孩子叉腰站立，暗轮廓逐渐显出灰白折面；背后出现巨大白色神童，随后绿色年龄与成绩短签分次加入。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "顶光下孩子叉腰站立，暗轮廓逐渐显出灰白折面",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：人物先成立，再加社会赋予的称号和成绩；字比人更大，形成被标签包围的反差。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "hook",
+      "rhythmNote": "人物先成立，再加社会赋予的称号和成绩；字比人更大，形成被标签包围的反差。",
+      "frames": {
+        "a": {
+          "src": "frames/S01a.jpg",
+          "time": 1.6,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.6,
+            "sourcePtsTime": 1.6,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n:   6 pts:  24576 pts_time:1.6     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:5A7627AA plane_checksum:[9FCA7024 2848DA24 2BF2DD44] mean:[102 128 127] stdev:[81.5 3.2 12.0]"
+          }
+        },
+        "b": {
+          "src": "frames/S01b.jpg",
+          "time": 7.2,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 7.2,
+            "sourcePtsTime": 7.2,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n:  27 pts: 110592 pts_time:7.2     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:5239B3D8 plane_checksum:[F6AF8E02 B18C2A10 4B1BFBB7] mean:[131 127 123] stdev:[88.2 3.5 19.9]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "title": "故障感栏目短标",
+      "start": 8.766667,
+      "end": 11.733333,
+      "seconds": 2.966666,
+      "motion": 7.51,
+      "size": "none",
+      "category": "text-card",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "暗蓝底出现彩色错位英文短标，随后转成粗白中文差评；横向碎条与重影短暂经过文字。",
+      "fight": "暗蓝底出现彩色错位英文短标，随后转成粗白中文差评；横向碎条与重影短暂经过文字。",
+      "beats": [
+        [
+          "9.000秒（采样）",
+          "暗蓝底出现彩色错位英文短标，随后转成粗白中文差评；横向碎条与重影短暂经过文字。"
+        ],
+        [
+          "11.000秒（采样）",
+          "暗蓝底出现彩色错位英文短标，随后转成粗白中文差评；横向碎条与重影短暂经过文字。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：暗蓝底出现彩色错位英文短标，随后转成粗白中文差评；横向碎条与重影短暂经过文字。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "暗蓝底出现彩色错位英文短标，随后转成粗白中文差评",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "差评",
+      "remake": "新作设计方向：栏目标识短暂打断叙述，作为段落标点；只在换章使用故障效果。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "栏目标识短暂打断叙述，作为段落标点；只在换章使用故障效果。",
+      "frames": {
+        "a": {
+          "src": "frames/S02a.jpg",
+          "time": 9.333333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 9.333333,
+            "sourcePtsTime": 9.333333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n:  35 pts: 143360 pts_time:9.333333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:BD4A7F51 plane_checksum:[F45A0C56 CE660012 940E72E9] mean:[73 133 124] stdev:[80.4 10.0 13.1]"
+          }
+        },
+        "b": {
+          "src": "frames/S02b.jpg",
+          "time": 11.2,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.2,
+            "sourcePtsTime": 11.2,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n:  42 pts: 172032 pts_time:11.2    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:4FC857E6 plane_checksum:[67CF273E 6362515B BBCEDF3E] mean:[80 132 124] stdev:[83.1 22.5 21.9]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "title": "AI大字变成孩子的外壳",
+      "start": 11.733333,
+      "end": 16.8,
+      "seconds": 5.066667,
+      "motion": 0.499,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "灰阶孩子站在巨大绿色AI前；绿色轮廓和半透明扫描线式外壳包住人物，随后红色短标签出现，画面叠向真人电脑场景。",
+      "fight": "灰阶孩子站在巨大绿色AI前；绿色轮廓和半透明扫描线式外壳包住人物，随后红色短标签出现，画面叠向真人电脑场景。",
+      "beats": [
+        [
+          "12.000秒（采样）",
+          "灰阶孩子站在巨大绿色AI前；绿色轮廓和半透明扫描线式外壳包住人物，随后红色短标签出现，画面叠向真人电脑场景。"
+        ],
+        [
+          "16.000秒（采样）",
+          "灰阶孩子站在巨大绿色AI前；绿色轮廓和半透明扫描线式外壳包住人物，随后红色短标签出现，画面叠向真人电脑场景。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：灰阶孩子站在巨大绿色AI前；绿色轮廓和半透明扫描线式外壳包住人物，随后红色短标签出现，画面叠向真人电脑场景。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "灰阶孩子站在巨大绿色AI前",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：让概念成为包住人物的外部包装，解释身份如何被命名；绿到红的强调角色有变化。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "turn",
+      "rhythmNote": "让概念成为包住人物的外部包装，解释身份如何被命名；绿到红的强调角色有变化。",
+      "frames": {
+        "a": {
+          "src": "frames/S03a.jpg",
+          "time": 12.533333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 12.533333,
+            "sourcePtsTime": 12.533333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n:  47 pts: 192512 pts_time:12.533333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:A04E2C73 plane_checksum:[025A2F7B FA43FD39 7263FFA1] mean:[107 128 121] stdev:[84.7 4.6 20.5]"
+          }
+        },
+        "b": {
+          "src": "frames/S03b.jpg",
+          "time": 16.0,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 16.0,
+            "sourcePtsTime": 16.0,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n:  60 pts: 245760 pts_time:16      duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:F5049D46 plane_checksum:[685BD659 A003064F 5993C08F] mean:[98 127 128] stdev:[78.3 3.6 13.2]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "title": "从模型叠入电脑前的孩子",
+      "start": 16.8,
+      "end": 20.266667,
+      "seconds": 3.466667,
+      "motion": 2.611,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "dissolve",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "模型和真人短时叠合，随后窗前孩子与两台屏幕成为主画面；镜头改看屏幕中的代码。",
+      "fight": "模型和真人短时叠合，随后窗前孩子与两台屏幕成为主画面；镜头改看屏幕中的代码。",
+      "beats": [
+        [
+          "17.000秒（采样）",
+          "模型和真人短时叠合，随后窗前孩子与两台屏幕成为主画面；镜头改看屏幕中的代码。"
+        ],
+        [
+          "20.000秒（采样）",
+          "模型和真人短时叠合，随后窗前孩子与两台屏幕成为主画面；镜头改看屏幕中的代码。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：模型和真人短时叠合，随后窗前孩子与两台屏幕成为主画面；镜头改看屏幕中的代码。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "模型和真人短时叠合，随后窗前孩子与两台屏幕成为主画面",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "实拍段，按原片保留，不生成提示词。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "先给符号化对象，再回到操作现场；叠合连接的是论述对象，不证明同一真实孩子。",
+      "frames": {
+        "a": {
+          "src": "frames/S04a.jpg",
+          "time": 17.333333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.333333,
+            "sourcePtsTime": 17.333333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n:  65 pts: 266240 pts_time:17.333333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:530C8635 plane_checksum:[04308C24 0232AA5C 1EDE4FA6] mean:[97 127 128] stdev:[79.8 3.5 12.8]"
+          }
+        },
+        "b": {
+          "src": "frames/S04b.jpg",
+          "time": 19.733333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 19.733333,
+            "sourcePtsTime": 19.733333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n:  74 pts: 303104 pts_time:19.733333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:7D5F4420 plane_checksum:[7223D32B 0ECA3AAE 59BA3638] mean:[88 129 124] stdev:[79.7 4.2 12.8]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "title": "算术小游戏的界面结果",
+      "start": 20.266667,
+      "end": 22.733333,
+      "seconds": 2.466666,
+      "motion": 0.132,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "浅底算术游戏界面被推到主要阅读区，题目、输入和确认按钮可见。",
+      "fight": "浅底算术游戏界面被推到主要阅读区，题目、输入和确认按钮可见。",
+      "beats": [
+        [
+          "21.000秒（采样）",
+          "浅底算术游戏界面被推到主要阅读区，题目、输入和确认按钮可见。"
+        ],
+        [
+          "22.000秒（采样）",
+          "浅底算术游戏界面被推到主要阅读区，题目、输入和确认按钮可见。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：浅底算术游戏界面被推到主要阅读区，题目、输入和确认按钮可见。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "浅底算术游戏界面被推到主要阅读区，题目、输入和确认按钮可见。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "浅底算术游戏界面被推到主要阅读区，题目、输入和确认按钮可见。",
+      "remake": "实拍段，按原片保留，不生成提示词。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "先展示结果，再回溯产生结果的工具；界面保留题目与操作反馈。",
+      "frames": {
+        "a": {
+          "src": "frames/S05a.jpg",
+          "time": 20.8,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 20.8,
+            "sourcePtsTime": 20.8,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n:  78 pts: 319488 pts_time:20.8    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:4D13D415 plane_checksum:[BBD66C86 4DA81850 A3174F3F] mean:[144 124 130] stdev:[95.3 7.9 14.9]"
+          }
+        },
+        "b": {
+          "src": "frames/S05b.jpg",
+          "time": 22.4,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 22.4,
+            "sourcePtsTime": 22.4,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n:  84 pts: 344064 pts_time:22.4    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:F43EA6ED plane_checksum:[C7FDECBC F0742B4E 73508ED4] mean:[128 125 129] stdev:[91.4 6.7 14.3]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "title": "浏览器套窗与提示输入",
+      "start": 22.733333,
+      "end": 31.733333,
+      "seconds": 9.0,
+      "motion": 0.581,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "深色浏览器小窗放在灰底上，接近输入框后出现请求，再回到较完整的代码输出窗口。",
+      "fight": "深色浏览器小窗放在灰底上，接近输入框后出现请求，再回到较完整的代码输出窗口。",
+      "beats": [
+        [
+          "23.000秒（采样）",
+          "深色浏览器小窗放在灰底上，接近输入框后出现请求，再回到较完整的代码输出窗口。"
+        ],
+        [
+          "31.000秒（采样）",
+          "深色浏览器小窗放在灰底上，接近输入框后出现请求，再回到较完整的代码输出窗口。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：深色浏览器小窗放在灰底上，接近输入框后出现请求，再回到较完整的代码输出窗口。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "深色浏览器小窗放在灰底上，接近输入框后出现请求，再回到较完整的代码输出窗口。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "深色浏览器小窗放在灰底上，接近输入框后出现请求，再回到较完整的代码输出窗口。",
+      "remake": "实拍段，按原片保留，不生成提示词。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "用全貌、输入局部、输出全貌构成操作因果；放大阅读区而不同时塞满全部步骤。",
+      "frames": {
+        "a": {
+          "src": "frames/S06a.jpg",
+          "time": 24.266667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 24.266667,
+            "sourcePtsTime": 24.266667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n:  91 pts: 372736 pts_time:24.266667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:69FC0372 plane_checksum:[EA9F700C A8D62ECC BD40648B] mean:[76 128 127] stdev:[79.4 4.9 12.1]"
+          }
+        },
+        "b": {
+          "src": "frames/S06b.jpg",
+          "time": 30.133333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 30.133333,
+            "sourcePtsTime": 30.133333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 113 pts: 462848 pts_time:30.133333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:C684A9FE plane_checksum:[57E5AC88 C4C50CD6 6899F091] mean:[78 127 127] stdev:[78.4 3.5 12.3]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "title": "三张成果海报错位进场",
+      "start": 31.733333,
+      "end": 36.0,
+      "seconds": 4.266667,
+      "motion": 6.58,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "G"
+      ],
+      "principalSubjects": [
+        "A",
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要",
+        "G": "主要"
+      },
+      "frame": "先有黑绿成果海报，橙色与红色两张陆续接入，前后错位移动；白色成绩标题与模型人物都留在卡内。",
+      "fight": "先有黑绿成果海报，橙色与红色两张陆续接入，前后错位移动；白色成绩标题与模型人物都留在卡内。",
+      "beats": [
+        [
+          "32.000秒（采样）",
+          "先有黑绿成果海报，橙色与红色两张陆续接入，前后错位移动；白色成绩标题与模型人物都留在卡内。"
+        ],
+        [
+          "35.000秒（采样）",
+          "先有黑绿成果海报，橙色与红色两张陆续接入，前后错位移动；白色成绩标题与模型人物都留在卡内。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：先有黑绿成果海报，橙色与红色两张陆续接入，前后错位移动；白色成绩标题与模型人物都留在卡内。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "先有黑绿成果海报，橙色与红色两张陆续接入，前后错位移动",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：用重复模板说明同类叙事的数量；三张不是独立风格，保留共用人物材质。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "用重复模板说明同类叙事的数量；三张不是独立风格，保留共用人物材质。",
+      "frames": {
+        "a": {
+          "src": "frames/S07a.jpg",
+          "time": 32.533333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 32.533333,
+            "sourcePtsTime": 32.533333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 122 pts: 499712 pts_time:32.533333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:6484DBEF plane_checksum:[94C650F6 0D4F3722 647453D7] mean:[98 120 135] stdev:[81.8 17.2 24.7]"
+          }
+        },
+        "b": {
+          "src": "frames/S07b.jpg",
+          "time": 35.2,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 35.2,
+            "sourcePtsTime": 35.2,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 132 pts: 540672 pts_time:35.2    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:40C46CEC plane_checksum:[5EC37D24 DC5533F0 F263BBC9] mean:[96 122 135] stdev:[82.6 13.3 24.0]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S08",
+      "title": "摄影机前的采访模型",
+      "start": 36.0,
+      "end": 44.0,
+      "seconds": 8.0,
+      "motion": 0.164,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "黑色摄影机占左前景，孩子坐在桌后并伸出手掌；绿色引语条在孩子旁依次累加。",
+      "fight": "黑色摄影机占左前景，孩子坐在桌后并伸出手掌；绿色引语条在孩子旁依次累加。",
+      "beats": [
+        [
+          "36.000秒（采样）",
+          "黑色摄影机占左前景，孩子坐在桌后并伸出手掌；绿色引语条在孩子旁依次累加。"
+        ],
+        [
+          "43.000秒（采样）",
+          "黑色摄影机占左前景，孩子坐在桌后并伸出手掌；绿色引语条在孩子旁依次累加。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：黑色摄影机占左前景，孩子坐在桌后并伸出手掌；绿色引语条在孩子旁依次累加。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "黑色摄影机占左前景，孩子坐在桌后并伸出手掌",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：前景设备交代谁在被拍，分次引语把包装过的人设具体化。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "前景设备交代谁在被拍，分次引语把包装过的人设具体化。",
+      "frames": {
+        "a": {
+          "src": "frames/S08a.jpg",
+          "time": 37.333333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 37.333333,
+            "sourcePtsTime": 37.333333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 140 pts: 573440 pts_time:37.333333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:E050C18F plane_checksum:[5FE37BF4 03CAD13A 9E557452] mean:[74 127 127] stdev:[80.7 3.7 12.1]"
+          }
+        },
+        "b": {
+          "src": "frames/S08b.jpg",
+          "time": 42.666667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 42.666667,
+            "sourcePtsTime": 42.666667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 160 pts: 655360 pts_time:42.666667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:80AC01B9 plane_checksum:[C7D1D560 8A53D3DD 3B29585E] mean:[87 126 123] stdev:[81.1 4.0 20.6]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S09",
+      "title": "旧内容截图并排与黄框箭头",
+      "start": 44.0,
+      "end": 52.266667,
+      "seconds": 8.266667,
+      "motion": 4.31,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "两张模糊旧内容截图并排，黄色边框圈住上方标题，绿色箭头指向对应区域；焦点逐渐移向右卡。",
+      "fight": "两张模糊旧内容截图并排，黄色边框圈住上方标题，绿色箭头指向对应区域；焦点逐渐移向右卡。",
+      "beats": [
+        [
+          "44.000秒（采样）",
+          "两张模糊旧内容截图并排，黄色边框圈住上方标题，绿色箭头指向对应区域；焦点逐渐移向右卡。"
+        ],
+        [
+          "52.000秒（采样）",
+          "两张模糊旧内容截图并排，黄色边框圈住上方标题，绿色箭头指向对应区域；焦点逐渐移向右卡。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：两张模糊旧内容截图并排，黄色边框圈住上方标题，绿色箭头指向对应区域；焦点逐渐移向右卡。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "两张模糊旧内容截图并排，黄色边框圈住上方标题，绿色箭头指向对应区域",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "两张模糊旧内容截图并排，黄色边框圈住上方标题，绿色箭头指向对应区域；焦点逐渐移向右卡。",
+      "remake": "新作设计方向：先让观众知道看哪一处，再读新旧内容差异；框线承担索引。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "先让观众知道看哪一处，再读新旧内容差异；框线承担索引。",
+      "frames": {
+        "a": {
+          "src": "frames/S09a.jpg",
+          "time": 45.6,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 45.6,
+            "sourcePtsTime": 45.6,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 171 pts: 700416 pts_time:45.6    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:8DB80A3A plane_checksum:[8C593C74 A312EBC7 BC30E1E1] mean:[93 123 129] stdev:[82.8 11.7 13.6]"
+          }
+        },
+        "b": {
+          "src": "frames/S09b.jpg",
+          "time": 50.666667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 50.666667,
+            "sourcePtsTime": 50.666667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 190 pts: 778240 pts_time:50.666667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:391117A8 plane_checksum:[0996E3DF EC3BFB1B 11DF3890] mean:[96 123 129] stdev:[84.7 11.4 13.8]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S10",
+      "title": "年份对照接工具图标",
+      "start": 52.266667,
+      "end": 57.733333,
+      "seconds": 5.466666,
+      "motion": 0.28,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "两张倾斜的资料卡标出2020和2026，下方补软件或AI工具图标。",
+      "fight": "两张倾斜的资料卡标出2020和2026，下方补软件或AI工具图标。",
+      "beats": [
+        [
+          "53.000秒（采样）",
+          "两张倾斜的资料卡标出2020和2026，下方补软件或AI工具图标。"
+        ],
+        [
+          "57.000秒（采样）",
+          "两张倾斜的资料卡标出2020和2026，下方补软件或AI工具图标。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：两张倾斜的资料卡标出2020和2026，下方补软件或AI工具图标。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "两张倾斜的资料卡标出2020和2026，下方补软件或AI工具图标。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "两张倾斜的资料卡标出2020和2026，下方补软件或AI工具图标。",
+      "remake": "新作设计方向：年份与工具一一对应，让时代差别变成同屏比较；数字只按原片显示转录。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "年份与工具一一对应，让时代差别变成同屏比较；数字只按原片显示转录。",
+      "frames": {
+        "a": {
+          "src": "frames/S10a.jpg",
+          "time": 53.333333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 53.333333,
+            "sourcePtsTime": 53.333333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 200 pts: 819200 pts_time:53.333333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:3AAF2CDB plane_checksum:[4FE19F9A CEB647AD 1DB84585] mean:[90 126 129] stdev:[82.1 8.9 14.2]"
+          }
+        },
+        "b": {
+          "src": "frames/S10b.jpg",
+          "time": 56.8,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 56.8,
+            "sourcePtsTime": 56.8,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 213 pts: 872448 pts_time:56.8    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:3DB6AB11 plane_checksum:[45172273 66C95ADB D93F2DC3] mean:[91 126 129] stdev:[82.3 8.8 14.2]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S11",
+      "title": "台前孩子与幕后成人分工",
+      "start": 57.733333,
+      "end": 63.2,
+      "seconds": 5.466667,
+      "motion": 1.161,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "G"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "A": "主要",
+        "G": "背景"
+      },
+      "frame": "顶光舞台上孩子在前，较大的成人坐在后方；后方先有视频脚本文字，前方再有出镜口播，孩子随后侧移。",
+      "fight": "顶光舞台上孩子在前，较大的成人坐在后方；后方先有视频脚本文字，前方再有出镜口播，孩子随后侧移。",
+      "beats": [
+        [
+          "58.000秒（采样）",
+          "顶光舞台上孩子在前，较大的成人坐在后方；后方先有视频脚本文字，前方再有出镜口播，孩子随后侧移。"
+        ],
+        [
+          "63.000秒（采样）",
+          "顶光舞台上孩子在前，较大的成人坐在后方；后方先有视频脚本文字，前方再有出镜口播，孩子随后侧移。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：顶光舞台上孩子在前，较大的成人坐在后方；后方先有视频脚本文字，前方再有出镜口播，孩子随后侧移。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "顶光舞台上孩子在前，较大的成人坐在后方",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：用前后景和任务标签拆开署名者与执行者；一张画面就能读懂分工。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "turn",
+      "rhythmNote": "用前后景和任务标签拆开署名者与执行者；一张画面就能读懂分工。",
+      "frames": {
+        "a": {
+          "src": "frames/S11a.jpg",
+          "time": 58.666667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 58.666667,
+            "sourcePtsTime": 58.666667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 220 pts: 901120 pts_time:58.666667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:292D9CC8 plane_checksum:[FAD80B4A 94547DF1 B2A8138D] mean:[96 127 126] stdev:[78.6 3.4 12.2]"
+          }
+        },
+        "b": {
+          "src": "frames/S11b.jpg",
+          "time": 62.133333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 62.133333,
+            "sourcePtsTime": 62.133333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 233 pts: 954368 pts_time:62.133333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:21B0FBB3 plane_checksum:[D2E8C07B AD91CB57 D0D76FD2] mean:[101 127 126] stdev:[78.5 3.5 12.4]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S12",
+      "title": "先下结论贴纸再回成果卡",
+      "start": 63.2,
+      "end": 67.2,
+      "seconds": 4.0,
+      "motion": 1.193,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "G"
+      ],
+      "principalSubjects": [
+        "A",
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要",
+        "G": "主要"
+      },
+      "frame": "人物舞台压虚，上叠撕边白纸内容不吸睛和绿色椭圆没流量；随后退到小型发光孩子与立式成果卡。",
+      "fight": "人物舞台压虚，上叠撕边白纸内容不吸睛和绿色椭圆没流量；随后退到小型发光孩子与立式成果卡。",
+      "beats": [
+        [
+          "64.000秒（采样）",
+          "人物舞台压虚，上叠撕边白纸内容不吸睛和绿色椭圆没流量；随后退到小型发光孩子与立式成果卡。"
+        ],
+        [
+          "67.000秒（采样）",
+          "人物舞台压虚，上叠撕边白纸内容不吸睛和绿色椭圆没流量；随后退到小型发光孩子与立式成果卡。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：人物舞台压虚，上叠撕边白纸内容不吸睛和绿色椭圆没流量；随后退到小型发光孩子与立式成果卡。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "人物舞台压虚，上叠撕边白纸内容不吸睛和绿色椭圆没流量",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：先用纸条给评价，再用发光陈列演示外部包装；评价是片内观点，不作事实背书。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "先用纸条给评价，再用发光陈列演示外部包装；评价是片内观点，不作事实背书。",
+      "frames": {
+        "a": {
+          "src": "frames/S12a.jpg",
+          "time": 64.0,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 64.0,
+            "sourcePtsTime": 64.0,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 240 pts: 983040 pts_time:64      duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:F118631A plane_checksum:[523805AA 0B4F1197 489D4BD9] mean:[102 127 125] stdev:[81.5 3.5 15.6]"
+          }
+        },
+        "b": {
+          "src": "frames/S12b.jpg",
+          "time": 66.4,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 66.4,
+            "sourcePtsTime": 66.4,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 249 pts:1019904 pts_time:66.4    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:4D2935F4 plane_checksum:[620772E6 FEDA1408 26BBAEF7] mean:[103 127 125] stdev:[81.3 3.4 14.5]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S13",
+      "title": "小人物与发光成果展板",
+      "start": 67.2,
+      "end": 71.733333,
+      "seconds": 4.533333,
+      "motion": 0.469,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "小型孩子站在圆形台上，绿色光晕围住轮廓；后方竖卡上移成立并承载成果标题。",
+      "fight": "小型孩子站在圆形台上，绿色光晕围住轮廓；后方竖卡上移成立并承载成果标题。",
+      "beats": [
+        [
+          "68.000秒（采样）",
+          "小型孩子站在圆形台上，绿色光晕围住轮廓；后方竖卡上移成立并承载成果标题。"
+        ],
+        [
+          "71.000秒（采样）",
+          "小型孩子站在圆形台上，绿色光晕围住轮廓；后方竖卡上移成立并承载成果标题。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：小型孩子站在圆形台上，绿色光晕围住轮廓；后方竖卡上移成立并承载成果标题。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "小型孩子站在圆形台上，绿色光晕围住轮廓",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：同一个人物在包装前后的显著性改变，表达注意力被重新分配。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "同一个人物在包装前后的显著性改变，表达注意力被重新分配。",
+      "frames": {
+        "a": {
+          "src": "frames/S13a.jpg",
+          "time": 68.0,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 68.0,
+            "sourcePtsTime": 68.0,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 255 pts:1044480 pts_time:68      duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:DB29C470 plane_checksum:[F88686E4 98A0DFC6 3D215DB7] mean:[78 127 126] stdev:[81.7 3.5 12.3]"
+          }
+        },
+        "b": {
+          "src": "frames/S13b.jpg",
+          "time": 70.933333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 70.933333,
+            "sourcePtsTime": 70.933333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 266 pts:1089536 pts_time:70.933333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:E1A4AD8D plane_checksum:[23AE854B 88B6482D AE26E006] mean:[79 127 125] stdev:[83.1 3.5 12.5]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S14",
+      "title": "关键词斜面与搜索条",
+      "start": 71.733333,
+      "end": 75.733333,
+      "seconds": 4.0,
+      "motion": 0.202,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "荧光绿关键词沿斜向平面排列，前层搜索条逐步补出小孩哥讲AI；后层文字变得模糊而搜索条清楚。",
+      "fight": "荧光绿关键词沿斜向平面排列，前层搜索条逐步补出小孩哥讲AI；后层文字变得模糊而搜索条清楚。",
+      "beats": [
+        [
+          "72.000秒（采样）",
+          "荧光绿关键词沿斜向平面排列，前层搜索条逐步补出小孩哥讲AI；后层文字变得模糊而搜索条清楚。"
+        ],
+        [
+          "75.000秒（采样）",
+          "荧光绿关键词沿斜向平面排列，前层搜索条逐步补出小孩哥讲AI；后层文字变得模糊而搜索条清楚。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：荧光绿关键词沿斜向平面排列，前层搜索条逐步补出小孩哥讲AI；后层文字变得模糊而搜索条清楚。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "荧光绿关键词沿斜向平面排列，前层搜索条逐步补出小孩哥讲AI",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "荧光绿关键词沿斜向平面排列，前层搜索条逐步补出小孩哥讲AI；后层文字变得模糊而搜索条清楚。",
+      "remake": "新作设计方向：把宽泛内容收敛成易传播标签；景深外观服务信息层级，非真实摄影机证据。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "把宽泛内容收敛成易传播标签；景深外观服务信息层级，非真实摄影机证据。",
+      "frames": {
+        "a": {
+          "src": "frames/S14a.jpg",
+          "time": 72.533333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 72.533333,
+            "sourcePtsTime": 72.533333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 272 pts:1114112 pts_time:72.533333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:16920DC8 plane_checksum:[4862517B 6980FF79 6223BCB6] mean:[80 127 120] stdev:[79.8 3.7 21.3]"
+          }
+        },
+        "b": {
+          "src": "frames/S14b.jpg",
+          "time": 74.933333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 74.933333,
+            "sourcePtsTime": 74.933333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 281 pts:1150976 pts_time:74.933333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:B5E981C4 plane_checksum:[E023A2E2 0F42A23B 74573C98] mean:[83 126 119] stdev:[78.7 4.4 22.5]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S15",
+      "title": "电脑上的AI工具搜索",
+      "start": 75.733333,
+      "end": 78.266667,
+      "seconds": 2.533334,
+      "motion": 0.397,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "笔记本位于画面中央，屏幕上的深色搜索框保持，关键词在其中出现并靠近阅读区。",
+      "fight": "笔记本位于画面中央，屏幕上的深色搜索框保持，关键词在其中出现并靠近阅读区。",
+      "beats": [
+        [
+          "76.000秒（采样）",
+          "笔记本位于画面中央，屏幕上的深色搜索框保持，关键词在其中出现并靠近阅读区。"
+        ],
+        [
+          "78.000秒（采样）",
+          "笔记本位于画面中央，屏幕上的深色搜索框保持，关键词在其中出现并靠近阅读区。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：笔记本位于画面中央，屏幕上的深色搜索框保持，关键词在其中出现并靠近阅读区。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "笔记本位于画面中央，屏幕上的深色搜索框保持，关键词在其中出现并靠近阅读区。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "笔记本位于画面中央，屏幕上的深色搜索框保持，关键词在其中出现并靠近阅读区。",
+      "remake": "新作设计方向：工具画面作为论述的具体承载物；只放大当前操作区域。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "工具画面作为论述的具体承载物；只放大当前操作区域。",
+      "frames": {
+        "a": {
+          "src": "frames/S15a.jpg",
+          "time": 76.266667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 76.266667,
+            "sourcePtsTime": 76.266667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 286 pts:1171456 pts_time:76.266667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:6845433F plane_checksum:[13997601 8F524088 D7768CA7] mean:[103 127 127] stdev:[80.9 4.1 12.3]"
+          }
+        },
+        "b": {
+          "src": "frames/S15b.jpg",
+          "time": 77.866667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 77.866667,
+            "sourcePtsTime": 77.866667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 292 pts:1196032 pts_time:77.866667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:A467F7BC plane_checksum:[7F9B8BE0 B1E9B1B7 1026BA16] mean:[110 127 128] stdev:[80.2 4.4 12.4]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S16",
+      "title": "零门槛与好上手双贴纸",
+      "start": 78.266667,
+      "end": 80.8,
+      "seconds": 2.533333,
+      "motion": 0.393,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "电脑界面保留，绿色斜纸条零门槛和深底绿字好上手先后贴到前层。",
+      "fight": "电脑界面保留，绿色斜纸条零门槛和深底绿字好上手先后贴到前层。",
+      "beats": [
+        [
+          "79.000秒（采样）",
+          "电脑界面保留，绿色斜纸条零门槛和深底绿字好上手先后贴到前层。"
+        ],
+        [
+          "80.000秒（采样）",
+          "电脑界面保留，绿色斜纸条零门槛和深底绿字好上手先后贴到前层。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：电脑界面保留，绿色斜纸条零门槛和深底绿字好上手先后贴到前层。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "电脑界面保留，绿色斜纸条零门槛和深底绿字好上手先后贴到前层。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "电脑界面保留，绿色斜纸条零门槛和深底绿字好上手先后贴到前层。",
+      "remake": "新作设计方向：把两条判断拆开加入，既保留工具又减少阅读负担。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "把两条判断拆开加入，既保留工具又减少阅读负担。",
+      "frames": {
+        "a": {
+          "src": "frames/S16a.jpg",
+          "time": 78.666667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 78.666667,
+            "sourcePtsTime": 78.666667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 295 pts:1208320 pts_time:78.666667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:AEE38144 plane_checksum:[FBEB8314 4B963BCD 28A3C254] mean:[110 126 125] stdev:[80.4 5.2 19.0]"
+          }
+        },
+        "b": {
+          "src": "frames/S16b.jpg",
+          "time": 80.266667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 80.266667,
+            "sourcePtsTime": 80.266667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 301 pts:1232896 pts_time:80.266667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:5814EA3B plane_checksum:[7148535A 79A39AB2 97AFFC20] mean:[107 126 125] stdev:[80.7 5.3 20.1]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S17",
+      "title": "两个家长模型与攀比短句",
+      "start": 80.8,
+      "end": 84.8,
+      "seconds": 4.0,
+      "motion": 0.369,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "两位灰阶成人相向站立并抬手，绿色句子分置上方两侧。",
+      "fight": "两位灰阶成人相向站立并抬手，绿色句子分置上方两侧。",
+      "beats": [
+        [
+          "81.000秒（采样）",
+          "两位灰阶成人相向站立并抬手，绿色句子分置上方两侧。"
+        ],
+        [
+          "84.000秒（采样）",
+          "两位灰阶成人相向站立并抬手，绿色句子分置上方两侧。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：两位灰阶成人相向站立并抬手，绿色句子分置上方两侧。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "两位灰阶成人相向站立并抬手，绿色句子分置上方两侧。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：用人物对话关系给抽象的比较心理一个场景；外观与语句属于模型化示意。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "用人物对话关系给抽象的比较心理一个场景；外观与语句属于模型化示意。",
+      "frames": {
+        "a": {
+          "src": "frames/S17a.jpg",
+          "time": 81.6,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 81.6,
+            "sourcePtsTime": 81.6,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 306 pts:1253376 pts_time:81.6    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:EC6EDCB9 plane_checksum:[13F74C49 32B02EC7 3A5261A9] mean:[81 128 126] stdev:[80.3 3.2 13.8]"
+          }
+        },
+        "b": {
+          "src": "frames/S17b.jpg",
+          "time": 84.0,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 84.0,
+            "sourcePtsTime": 84.0,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 315 pts:1290240 pts_time:84      duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:1 type:I checksum:D3E0A7AA plane_checksum:[4332F941 926C8107 61AC2D53] mean:[85 127 126] stdev:[80.0 3.2 15.1]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S18",
+      "title": "讲台人物与成果卡回归",
+      "start": 84.8,
+      "end": 93.733333,
+      "seconds": 8.933333,
+      "motion": 0.415,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "白衣讲述模型站在窄讲台后，三张先前成果海报逐张放到后方；人物保持前景中心。",
+      "fight": "白衣讲述模型站在窄讲台后，三张先前成果海报逐张放到后方；人物保持前景中心。",
+      "beats": [
+        [
+          "85.000秒（采样）",
+          "白衣讲述模型站在窄讲台后，三张先前成果海报逐张放到后方；人物保持前景中心。"
+        ],
+        [
+          "93.000秒（采样）",
+          "白衣讲述模型站在窄讲台后，三张先前成果海报逐张放到后方；人物保持前景中心。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：白衣讲述模型站在窄讲台后，三张先前成果海报逐张放到后方；人物保持前景中心。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "白衣讲述模型站在窄讲台后，三张先前成果海报逐张放到后方",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：重复出现的成果卡成为论证母题，换讲述角色而不换视觉系统。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "重复出现的成果卡成为论证母题，换讲述角色而不换视觉系统。",
+      "frames": {
+        "a": {
+          "src": "frames/S18a.jpg",
+          "time": 86.4,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 86.4,
+            "sourcePtsTime": 86.4,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 324 pts:1327104 pts_time:86.4    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:38A90BC8 plane_checksum:[9507E6A1 9047EAC9 623E3A40] mean:[88 128 126] stdev:[79.5 3.1 12.1]"
+          }
+        },
+        "b": {
+          "src": "frames/S18b.jpg",
+          "time": 92.0,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 92.0,
+            "sourcePtsTime": 92.0,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 345 pts:1413120 pts_time:92      duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:6C88E183 plane_checksum:[36FE4AA6 7E501C3E CEEA7A9F] mean:[93 125 130] stdev:[80.3 9.8 19.3]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S19",
+      "title": "手机聊天资料带读",
+      "start": 93.733333,
+      "end": 100.8,
+      "seconds": 7.066667,
+      "motion": 0.081,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "竖手机居中显示长聊天记录；画面逐步靠近，绿色AI培训班标题在上方出现，两处绿色高亮随后标出内容。",
+      "fight": "竖手机居中显示长聊天记录；画面逐步靠近，绿色AI培训班标题在上方出现，两处绿色高亮随后标出内容。",
+      "beats": [
+        [
+          "94.000秒（采样）",
+          "竖手机居中显示长聊天记录；画面逐步靠近，绿色AI培训班标题在上方出现，两处绿色高亮随后标出内容。"
+        ],
+        [
+          "100.000秒（采样）",
+          "竖手机居中显示长聊天记录；画面逐步靠近，绿色AI培训班标题在上方出现，两处绿色高亮随后标出内容。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：竖手机居中显示长聊天记录；画面逐步靠近，绿色AI培训班标题在上方出现，两处绿色高亮随后标出内容。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "竖手机居中显示长聊天记录",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "竖手机居中显示长聊天记录；画面逐步靠近，绿色AI培训班标题在上方出现，两处绿色高亮随后标出内容。",
+      "remake": "新作设计方向：先交代资料容器，再缩小阅读范围；每次只突出与当前句子对应的位置。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "先交代资料容器，再缩小阅读范围；每次只突出与当前句子对应的位置。",
+      "frames": {
+        "a": {
+          "src": "frames/S19a.jpg",
+          "time": 94.933333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 94.933333,
+            "sourcePtsTime": 94.933333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 356 pts:1458176 pts_time:94.933333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:57266338 plane_checksum:[1690987F BEABE04C C814EA4F] mean:[95 128 127] stdev:[93.9 3.1 12.0]"
+          }
+        },
+        "b": {
+          "src": "frames/S19b.jpg",
+          "time": 99.466667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 99.466667,
+            "sourcePtsTime": 99.466667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 373 pts:1527808 pts_time:99.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:11C5BA13 plane_checksum:[F7491FA0 DD17CDED 7E9DCC77] mean:[97 127 125] stdev:[93.1 3.4 17.2]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S20",
+      "title": "课程宣传卡叠放",
+      "start": 100.8,
+      "end": 105.733333,
+      "seconds": 4.933333,
+      "motion": 1.793,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "先一张浅色宣传卡倾斜出现，再叠第二张，随后补右侧深色宣传卡；不同卡保留各自标题。",
+      "fight": "先一张浅色宣传卡倾斜出现，再叠第二张，随后补右侧深色宣传卡；不同卡保留各自标题。",
+      "beats": [
+        [
+          "101.000秒（采样）",
+          "先一张浅色宣传卡倾斜出现，再叠第二张，随后补右侧深色宣传卡；不同卡保留各自标题。"
+        ],
+        [
+          "105.000秒（采样）",
+          "先一张浅色宣传卡倾斜出现，再叠第二张，随后补右侧深色宣传卡；不同卡保留各自标题。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：先一张浅色宣传卡倾斜出现，再叠第二张，随后补右侧深色宣传卡；不同卡保留各自标题。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "先一张浅色宣传卡倾斜出现，再叠第二张，随后补右侧深色宣传卡",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "先一张浅色宣传卡倾斜出现，再叠第二张，随后补右侧深色宣传卡；不同卡保留各自标题。",
+      "remake": "新作设计方向：数量累积表现同类话术的重复；不让后卡完全遮住前卡的来源特征。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "数量累积表现同类话术的重复；不让后卡完全遮住前卡的来源特征。",
+      "frames": {
+        "a": {
+          "src": "frames/S20a.jpg",
+          "time": 101.6,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 101.6,
+            "sourcePtsTime": 101.6,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 381 pts:1560576 pts_time:101.6   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:903FBED7 plane_checksum:[BDE3207A 1F5D0A70 BB9D93ED] mean:[82 128 127] stdev:[84.4 6.9 12.9]"
+          }
+        },
+        "b": {
+          "src": "frames/S20b.jpg",
+          "time": 104.8,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 104.8,
+            "sourcePtsTime": 104.8,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 393 pts:1609728 pts_time:104.8   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:4CF7ED28 plane_checksum:[876DC577 C4247B77 C17DAC2B] mean:[97 128 127] stdev:[85.1 6.4 13.6]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S21",
+      "title": "大人剪影与夸张话术",
+      "start": 105.733333,
+      "end": 111.733333,
+      "seconds": 6.0,
+      "motion": 0.252,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "课程卡转为虚化背景，白色成人剪影位于前景右侧；绿色长条先给判断，随后换成黑底绿色大字。",
+      "fight": "课程卡转为虚化背景，白色成人剪影位于前景右侧；绿色长条先给判断，随后换成黑底绿色大字。",
+      "beats": [
+        [
+          "106.000秒（采样）",
+          "课程卡转为虚化背景，白色成人剪影位于前景右侧；绿色长条先给判断，随后换成黑底绿色大字。"
+        ],
+        [
+          "111.000秒（采样）",
+          "课程卡转为虚化背景，白色成人剪影位于前景右侧；绿色长条先给判断，随后换成黑底绿色大字。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：课程卡转为虚化背景，白色成人剪影位于前景右侧；绿色长条先给判断，随后换成黑底绿色大字。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "课程卡转为虚化背景，白色成人剪影位于前景右侧",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "课程卡转为虚化背景，白色成人剪影位于前景右侧；绿色长条先给判断，随后换成黑底绿色大字。",
+      "remake": "新作设计方向：背景承担来源，剪影承担被影响的人；换标题完成观点升级。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "背景承担来源，剪影承担被影响的人；换标题完成观点升级。",
+      "frames": {
+        "a": {
+          "src": "frames/S21a.jpg",
+          "time": 106.933333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 106.933333,
+            "sourcePtsTime": 106.933333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 401 pts:1642496 pts_time:106.933333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:0970870C plane_checksum:[BA7EDE47 EC4EB598 8587F30F] mean:[111 127 123] stdev:[89.5 5.7 22.0]"
+          }
+        },
+        "b": {
+          "src": "frames/S21b.jpg",
+          "time": 110.666667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 110.666667,
+            "sourcePtsTime": 110.666667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 415 pts:1699840 pts_time:110.666667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:7CBC4EBB plane_checksum:[7CE328E4 A9BAFE20 74DE27A8] mean:[107 128 126] stdev:[88.9 5.2 15.9]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S22",
+      "title": "白衣讲述者被术语围绕",
+      "start": 111.733333,
+      "end": 117.066667,
+      "seconds": 5.333334,
+      "motion": 0.5,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "讲述模型站在小桌与笔记本后抬手，绿色短词从两侧和下方逐项出现，最后多个术语同时围住人物。",
+      "fight": "讲述模型站在小桌与笔记本后抬手，绿色短词从两侧和下方逐项出现，最后多个术语同时围住人物。",
+      "beats": [
+        [
+          "112.000秒（采样）",
+          "讲述模型站在小桌与笔记本后抬手，绿色短词从两侧和下方逐项出现，最后多个术语同时围住人物。"
+        ],
+        [
+          "117.000秒（采样）",
+          "讲述模型站在小桌与笔记本后抬手，绿色短词从两侧和下方逐项出现，最后多个术语同时围住人物。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：讲述模型站在小桌与笔记本后抬手，绿色短词从两侧和下方逐项出现，最后多个术语同时围住人物。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "讲述模型站在小桌与笔记本后抬手，绿色短词从两侧和下方逐项出现，最后多个术语同时围住人物。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：把话术堆积变成空间压力；先后加入保留可读性，最终才给总量。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "把话术堆积变成空间压力；先后加入保留可读性，最终才给总量。",
+      "frames": {
+        "a": {
+          "src": "frames/S22a.jpg",
+          "time": 112.8,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 112.8,
+            "sourcePtsTime": 112.8,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 423 pts:1732608 pts_time:112.8   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:40D7E6F2 plane_checksum:[B6AF08FA 7F945687 A7CB8771] mean:[100 127 126] stdev:[79.2 3.2 12.0]"
+          }
+        },
+        "b": {
+          "src": "frames/S22b.jpg",
+          "time": 116.0,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 116.0,
+            "sourcePtsTime": 116.0,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 435 pts:1781760 pts_time:116     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:D89AB0D0 plane_checksum:[A9D75821 760F586F EA300040] mean:[103 127 122] stdev:[79.3 3.8 18.2]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S23",
+      "title": "下一位神童的直面招呼",
+      "start": 117.066667,
+      "end": 119.733333,
+      "seconds": 2.666666,
+      "motion": 0.557,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "前景换成张开双手的西装剪影，背后深色网格，绿色下一位神童在头上方成立。",
+      "fight": "前景换成张开双手的西装剪影，背后深色网格，绿色下一位神童在头上方成立。",
+      "beats": [
+        [
+          "118.000秒（采样）",
+          "前景换成张开双手的西装剪影，背后深色网格，绿色下一位神童在头上方成立。"
+        ],
+        [
+          "119.000秒（采样）",
+          "前景换成张开双手的西装剪影，背后深色网格，绿色下一位神童在头上方成立。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：前景换成张开双手的西装剪影，背后深色网格，绿色下一位神童在头上方成立。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "前景换成张开双手的西装剪影，背后深色网格，绿色下一位神童在头上方成立。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：从讲解改为面对观众的召唤，视觉立场发生变化；避免与上一人物当作同一人。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "turn",
+      "rhythmNote": "从讲解改为面对观众的召唤，视觉立场发生变化；避免与上一人物当作同一人。",
+      "frames": {
+        "a": {
+          "src": "frames/S23a.jpg",
+          "time": 117.6,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 117.6,
+            "sourcePtsTime": 117.6,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 441 pts:1806336 pts_time:117.6   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:D979043E plane_checksum:[588F5C26 1B2B12BE 2B2F954B] mean:[80 128 126] stdev:[83.7 3.2 14.3]"
+          }
+        },
+        "b": {
+          "src": "frames/S23b.jpg",
+          "time": 119.2,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 119.2,
+            "sourcePtsTime": 119.2,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 447 pts:1830912 pts_time:119.2   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:CCDF8C0E plane_checksum:[AC80103D E2EA7B6C A16D0065] mean:[81 127 125] stdev:[83.9 3.2 16.0]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S24",
+      "title": "手机课程列表",
+      "start": 119.733333,
+      "end": 124.733333,
+      "seconds": 5.0,
+      "motion": 0.662,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "倾斜手机展示彩色课程列表，紫色头部和多行卡片连贯可见。",
+      "fight": "倾斜手机展示彩色课程列表，紫色头部和多行卡片连贯可见。",
+      "beats": [
+        [
+          "120.000秒（采样）",
+          "倾斜手机展示彩色课程列表，紫色头部和多行卡片连贯可见。"
+        ],
+        [
+          "124.000秒（采样）",
+          "倾斜手机展示彩色课程列表，紫色头部和多行卡片连贯可见。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：倾斜手机展示彩色课程列表，紫色头部和多行卡片连贯可见。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "倾斜手机展示彩色课程列表，紫色头部和多行卡片连贯可见。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "倾斜手机展示彩色课程列表，紫色头部和多行卡片连贯可见。",
+      "remake": "新作设计方向：用真实界面外观承接销售话术，把抽象讨论落回商品载体。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "用真实界面外观承接销售话术，把抽象讨论落回商品载体。",
+      "frames": {
+        "a": {
+          "src": "frames/S24a.jpg",
+          "time": 120.533333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 120.533333,
+            "sourcePtsTime": 120.533333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 452 pts:1851392 pts_time:120.533333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:959AB07D plane_checksum:[3934B498 AFF9E2C2 D94C1914] mean:[89 131 126] stdev:[85.6 11.3 12.9]"
+          }
+        },
+        "b": {
+          "src": "frames/S24b.jpg",
+          "time": 123.733333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 123.733333,
+            "sourcePtsTime": 123.733333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 464 pts:1900544 pts_time:123.733333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:56EFE495 plane_checksum:[242B1D1D 63F766FD 02E4607B] mean:[89 131 126] stdev:[85.7 11.3 12.9]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S25",
+      "title": "AI光环下的孩子",
+      "start": 124.733333,
+      "end": 127.733333,
+      "seconds": 3.0,
+      "motion": 0.3,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "暗场顶光照到叉腰孩子，AI大字悬在上方；取景从较全的模型收近到胸部附近。",
+      "fight": "暗场顶光照到叉腰孩子，AI大字悬在上方；取景从较全的模型收近到胸部附近。",
+      "beats": [
+        [
+          "125.000秒（采样）",
+          "暗场顶光照到叉腰孩子，AI大字悬在上方；取景从较全的模型收近到胸部附近。"
+        ],
+        [
+          "127.000秒（采样）",
+          "暗场顶光照到叉腰孩子，AI大字悬在上方；取景从较全的模型收近到胸部附近。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：暗场顶光照到叉腰孩子，AI大字悬在上方；取景从较全的模型收近到胸部附近。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "暗场顶光照到叉腰孩子，AI大字悬在上方",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：把标签当成照亮主体的光环；主导变化是合成画面尺度，不据此推断真实运镜。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "把标签当成照亮主体的光环；主导变化是合成画面尺度，不据此推断真实运镜。",
+      "frames": {
+        "a": {
+          "src": "frames/S25a.jpg",
+          "time": 125.333333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 125.333333,
+            "sourcePtsTime": 125.333333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 470 pts:1925120 pts_time:125.333333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:E3E51CBB plane_checksum:[E713068D 684B2B50 F341EACF] mean:[76 128 126] stdev:[79.9 3.2 12.1]"
+          }
+        },
+        "b": {
+          "src": "frames/S25b.jpg",
+          "time": 127.2,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 127.2,
+            "sourcePtsTime": 127.2,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 477 pts:1953792 pts_time:127.2   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:EF0408D8 plane_checksum:[33804BD9 DCC58AD0 DF5D3220] mean:[83 128 126] stdev:[77.3 3.1 11.9]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S26",
+      "title": "同一孩子旁补时长与价格",
+      "start": 127.733333,
+      "end": 131.733333,
+      "seconds": 4.0,
+      "motion": 0.038,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "dissolve",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "孩子位置保持，左侧先有绿色6天5晚研学课，再补12800数字；随后画面叠向教室。",
+      "fight": "孩子位置保持，左侧先有绿色6天5晚研学课，再补12800数字；随后画面叠向教室。",
+      "beats": [
+        [
+          "128.000秒（采样）",
+          "孩子位置保持，左侧先有绿色6天5晚研学课，再补12800数字；随后画面叠向教室。"
+        ],
+        [
+          "131.000秒（采样）",
+          "孩子位置保持，左侧先有绿色6天5晚研学课，再补12800数字；随后画面叠向教室。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：孩子位置保持，左侧先有绿色6天5晚研学课，再补12800数字；随后画面叠向教室。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "孩子位置保持，左侧先有绿色6天5晚研学课，再补12800数字",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：让时长与价格同一处出现，方便比较；价格仅为画面转录，不是本次核验。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "让时长与价格同一处出现，方便比较；价格仅为画面转录，不是本次核验。",
+      "frames": {
+        "a": {
+          "src": "frames/S26a.jpg",
+          "time": 128.533333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 128.533333,
+            "sourcePtsTime": 128.533333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 482 pts:1974272 pts_time:128.533333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:8232F197 plane_checksum:[0B2EF765 4D30C799 255B328A] mean:[86 127 125] stdev:[77.6 3.3 15.4]"
+          }
+        },
+        "b": {
+          "src": "frames/S26b.jpg",
+          "time": 130.933333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 130.933333,
+            "sourcePtsTime": 130.933333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 491 pts:2011136 pts_time:130.933333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:825974C8 plane_checksum:[84B9B1BD 86ECB911 5C4709EB] mean:[86 127 125] stdev:[77.6 3.3 15.4]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S27",
+      "title": "白色模型教室",
+      "start": 131.733333,
+      "end": 136.8,
+      "seconds": 5.066667,
+      "motion": 2.05,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "dissolve",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "多名低彩模型孩子坐在电脑桌前，桌椅排出前后纵深；视角逐渐移近最前方座位。",
+      "fight": "多名低彩模型孩子坐在电脑桌前，桌椅排出前后纵深；视角逐渐移近最前方座位。",
+      "beats": [
+        [
+          "132.000秒（采样）",
+          "多名低彩模型孩子坐在电脑桌前，桌椅排出前后纵深；视角逐渐移近最前方座位。"
+        ],
+        [
+          "136.000秒（采样）",
+          "多名低彩模型孩子坐在电脑桌前，桌椅排出前后纵深；视角逐渐移近最前方座位。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：多名低彩模型孩子坐在电脑桌前，桌椅排出前后纵深；视角逐渐移近最前方座位。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "多名低彩模型孩子坐在电脑桌前，桌椅排出前后纵深",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：把课程概念落到同质教室场景，制造商品外壳与日常上课的比较。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "把课程概念落到同质教室场景，制造商品外壳与日常上课的比较。",
+      "frames": {
+        "a": {
+          "src": "frames/S27a.jpg",
+          "time": 132.533333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 132.533333,
+            "sourcePtsTime": 132.533333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 497 pts:2035712 pts_time:132.533333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:16604F9D plane_checksum:[8501BD71 0353B9C7 F760D847] mean:[112 128 127] stdev:[83.2 3.1 12.0]"
+          }
+        },
+        "b": {
+          "src": "frames/S27b.jpg",
+          "time": 136.0,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 136.0,
+            "sourcePtsTime": 136.0,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 510 pts:2088960 pts_time:136     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:D17E1343 plane_checksum:[24242D04 91F20D5D 3F96D8D3] mean:[106 128 127] stdev:[82.3 3.1 12.0]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S28",
+      "title": "黑板价格逐项补齐",
+      "start": 136.8,
+      "end": 144.8,
+      "seconds": 8.0,
+      "motion": 0.384,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "成人站在黑板左侧指向右上方，绿色课程名后依次补一对一和一对二两档价格。",
+      "fight": "成人站在黑板左侧指向右上方，绿色课程名后依次补一对一和一对二两档价格。",
+      "beats": [
+        [
+          "137.000秒（采样）",
+          "成人站在黑板左侧指向右上方，绿色课程名后依次补一对一和一对二两档价格。"
+        ],
+        [
+          "144.000秒（采样）",
+          "成人站在黑板左侧指向右上方，绿色课程名后依次补一对一和一对二两档价格。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：成人站在黑板左侧指向右上方，绿色课程名后依次补一对一和一对二两档价格。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "成人站在黑板左侧指向右上方，绿色课程名后依次补一对一和一对二两档价格。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：固定讲解者与黑板，只让本轮信息变化；两档并置有利比较。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "固定讲解者与黑板，只让本轮信息变化；两档并置有利比较。",
+      "frames": {
+        "a": {
+          "src": "frames/S28a.jpg",
+          "time": 138.133333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 138.133333,
+            "sourcePtsTime": 138.133333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 518 pts:2121728 pts_time:138.133333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:A0EB7EC8 plane_checksum:[261DA117 996C049F CBC6D903] mean:[76 128 127] stdev:[79.2 3.1 12.0]"
+          }
+        },
+        "b": {
+          "src": "frames/S28b.jpg",
+          "time": 143.466667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 143.466667,
+            "sourcePtsTime": 143.466667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 538 pts:2203648 pts_time:143.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:C2AFF8BE plane_checksum:[F1DD0944 176AAF63 F03F4017] mean:[81 128 127] stdev:[78.6 3.1 12.0]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S29",
+      "title": "撕纸框中的课程截图",
+      "start": 144.8,
+      "end": 149.333333,
+      "seconds": 4.533333,
+      "motion": 0.398,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "讲台场景尚留在后方，上下两条白色撕纸边围出一条横向课程截图。",
+      "fight": "讲台场景尚留在后方，上下两条白色撕纸边围出一条横向课程截图。",
+      "beats": [
+        [
+          "145.000秒（采样）",
+          "讲台场景尚留在后方，上下两条白色撕纸边围出一条横向课程截图。"
+        ],
+        [
+          "149.000秒（采样）",
+          "讲台场景尚留在后方，上下两条白色撕纸边围出一条横向课程截图。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：讲台场景尚留在后方，上下两条白色撕纸边围出一条横向课程截图。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "讲台场景尚留在后方，上下两条白色撕纸边围出一条横向课程截图。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "讲台场景尚留在后方，上下两条白色撕纸边围出一条横向课程截图。",
+      "remake": "新作设计方向：撕纸边是引用窗口，将新材料从背景中分出来而不完全丢失语境。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "撕纸边是引用窗口，将新材料从背景中分出来而不完全丢失语境。",
+      "frames": {
+        "a": {
+          "src": "frames/S29a.jpg",
+          "time": 145.6,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 145.6,
+            "sourcePtsTime": 145.6,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 546 pts:2236416 pts_time:145.6   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:6BEFCC33 plane_checksum:[7EAC25B1 C06E4DBC E2DC58C6] mean:[94 128 127] stdev:[88.5 3.6 12.3]"
+          }
+        },
+        "b": {
+          "src": "frames/S29b.jpg",
+          "time": 148.533333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 148.533333,
+            "sourcePtsTime": 148.533333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 557 pts:2281472 pts_time:148.533333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:6F98DB5F plane_checksum:[56EA11FF 6D1B6EEA 68C55A76] mean:[94 128 127] stdev:[88.4 3.6 12.3]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S30",
+      "title": "研学日程逐行带读",
+      "start": 149.333333,
+      "end": 156.733333,
+      "seconds": 7.4,
+      "motion": 1.002,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "浅色长日程表斜入后居中，淡绿矩形随段落向下接管不同条目。",
+      "fight": "浅色长日程表斜入后居中，淡绿矩形随段落向下接管不同条目。",
+      "beats": [
+        [
+          "150.000秒（采样）",
+          "浅色长日程表斜入后居中，淡绿矩形随段落向下接管不同条目。"
+        ],
+        [
+          "156.000秒（采样）",
+          "浅色长日程表斜入后居中，淡绿矩形随段落向下接管不同条目。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：浅色长日程表斜入后居中，淡绿矩形随段落向下接管不同条目。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "浅色长日程表斜入后居中，淡绿矩形随段落向下接管不同条目。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "浅色长日程表斜入后居中，淡绿矩形随段落向下接管不同条目。",
+      "remake": "新作设计方向：长文不靠整体闪烁，按阅读进程把当前条目交给观众。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "长文不靠整体闪烁，按阅读进程把当前条目交给观众。",
+      "frames": {
+        "a": {
+          "src": "frames/S30a.jpg",
+          "time": 150.666667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 150.666667,
+            "sourcePtsTime": 150.666667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 565 pts:2314240 pts_time:150.666667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:526C7E67 plane_checksum:[193E5CF4 E5BBC255 87E35F0F] mean:[111 128 127] stdev:[98.0 3.2 12.0]"
+          }
+        },
+        "b": {
+          "src": "frames/S30b.jpg",
+          "time": 155.466667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 155.466667,
+            "sourcePtsTime": 155.466667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 583 pts:2387968 pts_time:155.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:B0E22A59 plane_checksum:[A6FD8C25 C515958D 50920898] mean:[111 128 126] stdev:[97.6 3.2 12.6]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S31",
+      "title": "人群交换与背后手机揭示",
+      "start": 156.733333,
+      "end": 167.733333,
+      "seconds": 11.0,
+      "motion": 0.827,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "暗舞台先一位模型拿着资料，后方成人陆续显露并相互接近；前后遮挡变化后，手机成为前景主要物件。",
+      "fight": "暗舞台先一位模型拿着资料，后方成人陆续显露并相互接近；前后遮挡变化后，手机成为前景主要物件。",
+      "beats": [
+        [
+          "157.000秒（采样）",
+          "暗舞台先一位模型拿着资料，后方成人陆续显露并相互接近；前后遮挡变化后，手机成为前景主要物件。"
+        ],
+        [
+          "167.000秒（采样）",
+          "暗舞台先一位模型拿着资料，后方成人陆续显露并相互接近；前后遮挡变化后，手机成为前景主要物件。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：暗舞台先一位模型拿着资料，后方成人陆续显露并相互接近；前后遮挡变化后，手机成为前景主要物件。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "暗舞台先一位模型拿着资料，后方成人陆续显露并相互接近",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：先看人际场景再看宣传载体；局部姿态和遮挡可见，不推断具体交易或握手已发生。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "先看人际场景再看宣传载体；局部姿态和遮挡可见，不推断具体交易或握手已发生。",
+      "frames": {
+        "a": {
+          "src": "frames/S31a.jpg",
+          "time": 158.666667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 158.666667,
+            "sourcePtsTime": 158.666667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 595 pts:2437120 pts_time:158.666667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:BEED1D8D plane_checksum:[E11A0725 654B3CBB 2436D99E] mean:[84 128 127] stdev:[78.3 3.1 12.0]"
+          }
+        },
+        "b": {
+          "src": "frames/S31b.jpg",
+          "time": 165.866667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 165.866667,
+            "sourcePtsTime": 165.866667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 622 pts:2547712 pts_time:165.866667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:10A63A80 plane_checksum:[9B00FB82 2FC86791 73F1D74F] mean:[83 128 127] stdev:[78.5 3.1 12.0]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S32",
+      "title": "孩子与大金额信息板",
+      "start": 167.733333,
+      "end": 174.8,
+      "seconds": 7.066667,
+      "motion": 0.314,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "叉腰孩子在前，后方细绿色矩形与巨大灰色200万成立；小绿色标签依次加入两侧。",
+      "fight": "叉腰孩子在前，后方细绿色矩形与巨大灰色200万成立；小绿色标签依次加入两侧。",
+      "beats": [
+        [
+          "168.000秒（采样）",
+          "叉腰孩子在前，后方细绿色矩形与巨大灰色200万成立；小绿色标签依次加入两侧。"
+        ],
+        [
+          "174.000秒（采样）",
+          "叉腰孩子在前，后方细绿色矩形与巨大灰色200万成立；小绿色标签依次加入两侧。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：叉腰孩子在前，后方细绿色矩形与巨大灰色200万成立；小绿色标签依次加入两侧。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "叉腰孩子在前，后方细绿色矩形与巨大灰色200万成立",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：人物、主数字、条件标签三层分工；大字给量级，小字补条件。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "人物、主数字、条件标签三层分工；大字给量级，小字补条件。",
+      "frames": {
+        "a": {
+          "src": "frames/S32a.jpg",
+          "time": 169.066667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 169.066667,
+            "sourcePtsTime": 169.066667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 634 pts:2596864 pts_time:169.066667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:0DF04007 plane_checksum:[9F10C7CF 01F14561 E99F32C8] mean:[88 128 126] stdev:[85.5 3.1 12.8]"
+          }
+        },
+        "b": {
+          "src": "frames/S32b.jpg",
+          "time": 173.6,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 173.6,
+            "sourcePtsTime": 173.6,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 651 pts:2666496 pts_time:173.6   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:1BC5C7E3 plane_checksum:[00698599 6AE7639F 69D3DE9C] mean:[87 127 125] stdev:[85.5 3.4 16.4]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S33",
+      "title": "放大镜检查既有说法",
+      "start": 174.8,
+      "end": 180.8,
+      "seconds": 6.0,
+      "motion": 0.243,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "沿用孩子和标签背景，一个大圆放大镜进入并盖住躯干，镜中保留局部折面。",
+      "fight": "沿用孩子和标签背景，一个大圆放大镜进入并盖住躯干，镜中保留局部折面。",
+      "beats": [
+        [
+          "175.000秒（采样）",
+          "沿用孩子和标签背景，一个大圆放大镜进入并盖住躯干，镜中保留局部折面。"
+        ],
+        [
+          "180.000秒（采样）",
+          "沿用孩子和标签背景，一个大圆放大镜进入并盖住躯干，镜中保留局部折面。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：沿用孩子和标签背景，一个大圆放大镜进入并盖住躯干，镜中保留局部折面。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "沿用孩子和标签背景，一个大圆放大镜进入并盖住躯干，镜中保留局部折面。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：复用同一主角和版面，仅加入检查工具，把赞美对象转为核对对象。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "turn",
+      "rhythmNote": "复用同一主角和版面，仅加入检查工具，把赞美对象转为核对对象。",
+      "frames": {
+        "a": {
+          "src": "frames/S33a.jpg",
+          "time": 176.0,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 176.0,
+            "sourcePtsTime": 176.0,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 660 pts:2703360 pts_time:176     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:E4AF896C plane_checksum:[EF50534D 5648EEAA DA4B4766] mean:[89 127 125] stdev:[85.9 3.4 15.7]"
+          }
+        },
+        "b": {
+          "src": "frames/S33b.jpg",
+          "time": 179.733333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 179.733333,
+            "sourcePtsTime": 179.733333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 674 pts:2760704 pts_time:179.733333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:CBA72407 plane_checksum:[BAEB39B8 621CE992 108700AE] mean:[89 127 125] stdev:[85.8 3.4 15.8]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S34",
+      "title": "孩子操作与成人在后方出现",
+      "start": 180.8,
+      "end": 193.733333,
+      "seconds": 12.933333,
+      "motion": 3.305,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "G"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "A": "主要",
+        "G": "背景"
+      },
+      "frame": "近处孩子在电脑前操作，随后后方成人和桌椅逐渐进入；视角侧移或绕转，屏幕上的应用内容变得更可读。",
+      "fight": "近处孩子在电脑前操作，随后后方成人和桌椅逐渐进入；视角侧移或绕转，屏幕上的应用内容变得更可读。",
+      "beats": [
+        [
+          "181.000秒（采样）",
+          "近处孩子在电脑前操作，随后后方成人和桌椅逐渐进入；视角侧移或绕转，屏幕上的应用内容变得更可读。"
+        ],
+        [
+          "193.000秒（采样）",
+          "近处孩子在电脑前操作，随后后方成人和桌椅逐渐进入；视角侧移或绕转，屏幕上的应用内容变得更可读。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：近处孩子在电脑前操作，随后后方成人和桌椅逐渐进入；视角侧移或绕转，屏幕上的应用内容变得更可读。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "近处孩子在电脑前操作，随后后方成人和桌椅逐渐进入",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：先给孩子单独工作的印象，再展开同一场景的成人与设备关系；不能单凭画面证明实际操作者。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "先给孩子单独工作的印象，再展开同一场景的成人与设备关系；不能单凭画面证明实际操作者。",
+      "frames": {
+        "a": {
+          "src": "frames/S34a.jpg",
+          "time": 183.2,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 183.2,
+            "sourcePtsTime": 183.2,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 687 pts:2813952 pts_time:183.2   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:03F6CDF2 plane_checksum:[70633FF7 8259B7F0 6EE7D5FC] mean:[93 128 127] stdev:[80.2 3.1 12.0]"
+          }
+        },
+        "b": {
+          "src": "frames/S34b.jpg",
+          "time": 191.466667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 191.466667,
+            "sourcePtsTime": 191.466667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 718 pts:2940928 pts_time:191.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:31EAD2A4 plane_checksum:[A0D9552A E26BDE1B B9B49F50] mean:[107 128 127] stdev:[82.9 3.4 12.0]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S35",
+      "title": "课程体系资料窗口",
+      "start": 193.733333,
+      "end": 198.733333,
+      "seconds": 5.0,
+      "motion": 3.257,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "课程体系大图放在绿色标题栏窗口中，由上半部分移动到下半部分。",
+      "fight": "课程体系大图放在绿色标题栏窗口中，由上半部分移动到下半部分。",
+      "beats": [
+        [
+          "194.000秒（采样）",
+          "课程体系大图放在绿色标题栏窗口中，由上半部分移动到下半部分。"
+        ],
+        [
+          "198.000秒（采样）",
+          "课程体系大图放在绿色标题栏窗口中，由上半部分移动到下半部分。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：课程体系大图放在绿色标题栏窗口中，由上半部分移动到下半部分。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "课程体系大图放在绿色标题栏窗口中，由上半部分移动到下半部分。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "课程体系大图放在绿色标题栏窗口中，由上半部分移动到下半部分。",
+      "remake": "新作设计方向：以一个共同窗口连续阅读长图，保留资料来源的整体结构。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "以一个共同窗口连续阅读长图，保留资料来源的整体结构。",
+      "frames": {
+        "a": {
+          "src": "frames/S35a.jpg",
+          "time": 194.666667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 194.666667,
+            "sourcePtsTime": 194.666667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 730 pts:2990080 pts_time:194.666667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:ABE88050 plane_checksum:[5E288EE7 B819B930 0E81382A] mean:[115 126 127] stdev:[96.6 9.8 16.9]"
+          }
+        },
+        "b": {
+          "src": "frames/S35b.jpg",
+          "time": 197.866667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 197.866667,
+            "sourcePtsTime": 197.866667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 742 pts:3039232 pts_time:197.866667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:6EB989FA plane_checksum:[737C5FC7 DF939550 07A994D4] mean:[119 127 126] stdev:[97.7 6.4 16.1]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S36",
+      "title": "工具主页转操作步骤",
+      "start": 198.733333,
+      "end": 204.633333,
+      "seconds": 5.9,
+      "motion": 0.223,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "绿色标题栏保持，网页主页、流程画布、参数页面依次替换；每一步集中展示可阅读区域。",
+      "fight": "绿色标题栏保持，网页主页、流程画布、参数页面依次替换；每一步集中展示可阅读区域。",
+      "beats": [
+        [
+          "199.000秒（采样）",
+          "绿色标题栏保持，网页主页、流程画布、参数页面依次替换；每一步集中展示可阅读区域。"
+        ],
+        [
+          "204.000秒（采样）",
+          "绿色标题栏保持，网页主页、流程画布、参数页面依次替换；每一步集中展示可阅读区域。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：绿色标题栏保持，网页主页、流程画布、参数页面依次替换；每一步集中展示可阅读区域。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "绿色标题栏保持，网页主页、流程画布、参数页面依次替换",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "绿色标题栏保持，网页主页、流程画布、参数页面依次替换；每一步集中展示可阅读区域。",
+      "remake": "新作设计方向：外框维持连续性，内部页面按操作阶段更换，降低跳场感。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "外框维持连续性，内部页面按操作阶段更换，降低跳场感。",
+      "frames": {
+        "a": {
+          "src": "frames/S36a.jpg",
+          "time": 199.733333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 199.733333,
+            "sourcePtsTime": 199.733333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 749 pts:3067904 pts_time:199.733333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:007D0863 plane_checksum:[A7DC5F51 D8C5EA4B CCBEBEA9] mean:[103 129 125] stdev:[92.4 8.7 17.3]"
+          }
+        },
+        "b": {
+          "src": "frames/S36b.jpg",
+          "time": 203.466667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 203.466667,
+            "sourcePtsTime": 203.466667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 763 pts:3125248 pts_time:203.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:7DCB38DC plane_checksum:[F7103BDC 032215DE 5A33E713] mean:[111 128 126] stdev:[92.9 3.9 16.0]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S37",
+      "title": "课堂中的电脑与授课者",
+      "start": 204.633333,
+      "end": 207.733333,
+      "seconds": 3.1,
+      "motion": 1.796,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "实拍教室里教师站在桌旁，学生与笔记本在前景；随后取景靠近电脑。",
+      "fight": "实拍教室里教师站在桌旁，学生与笔记本在前景；随后取景靠近电脑。",
+      "beats": [
+        [
+          "205.000秒（采样）",
+          "实拍教室里教师站在桌旁，学生与笔记本在前景；随后取景靠近电脑。"
+        ],
+        [
+          "207.000秒（采样）",
+          "实拍教室里教师站在桌旁，学生与笔记本在前景；随后取景靠近电脑。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：实拍教室里教师站在桌旁，学生与笔记本在前景；随后取景靠近电脑。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "实拍教室里教师站在桌旁，学生与笔记本在前景",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "实拍段，按原片保留，不生成提示词。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "普通实拍给学习环境，不为本段补造包装提示词。",
+      "frames": {
+        "a": {
+          "src": "frames/S37a.jpg",
+          "time": 205.066667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 205.066667,
+            "sourcePtsTime": 205.066667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 769 pts:3149824 pts_time:205.066667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:D4D131FF plane_checksum:[EFA6FA87 CD396183 A14AD5D7] mean:[109 124 129] stdev:[84.5 7.5 13.7]"
+          }
+        },
+        "b": {
+          "src": "frames/S37b.jpg",
+          "time": 207.2,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 207.2,
+            "sourcePtsTime": 207.2,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 777 pts:3182592 pts_time:207.2   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:D75FD8C0 plane_checksum:[43E1F71C EBC26832 C22F7963] mean:[99 127 128] stdev:[80.2 5.0 12.8]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S38",
+      "title": "彩色物件旁的学习者",
+      "start": 207.733333,
+      "end": 209.733333,
+      "seconds": 2.0,
+      "motion": 2.289,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "长发学习者坐在笔记本旁，身后是彩色小物件和深色墙；手在桌面附近操作。",
+      "fight": "长发学习者坐在笔记本旁，身后是彩色小物件和深色墙；手在桌面附近操作。",
+      "beats": [
+        [
+          "208.000秒（采样）",
+          "长发学习者坐在笔记本旁，身后是彩色小物件和深色墙；手在桌面附近操作。"
+        ],
+        [
+          "209.000秒（采样）",
+          "长发学习者坐在笔记本旁，身后是彩色小物件和深色墙；手在桌面附近操作。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：长发学习者坐在笔记本旁，身后是彩色小物件和深色墙；手在桌面附近操作。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "长发学习者坐在笔记本旁，身后是彩色小物件和深色墙",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "实拍段，按原片保留，不生成提示词。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "生活颜色缓冲前面的深灰模型段，先建立人的尺度。",
+      "frames": {
+        "a": {
+          "src": "frames/S38a.jpg",
+          "time": 208.0,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 208.0,
+            "sourcePtsTime": 208.0,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 780 pts:3194880 pts_time:208     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:F65BB31C plane_checksum:[51117EC6 2F816854 AD58CBF3] mean:[99 126 128] stdev:[80.1 7.6 17.0]"
+          }
+        },
+        "b": {
+          "src": "frames/S38b.jpg",
+          "time": 209.333333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 209.333333,
+            "sourcePtsTime": 209.333333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 785 pts:3215360 pts_time:209.333333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:5A167370 plane_checksum:[AF44F7BB 489F785D D9660349] mean:[100 126 128] stdev:[79.9 7.4 17.1]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S39",
+      "title": "学习者手部与笔记本近景",
+      "start": 209.733333,
+      "end": 214.966667,
+      "seconds": 5.233334,
+      "motion": 1.651,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "同一学习场景更近，人物低头拿笔，笔记本外壳有彩色便签；手与纸面处于前层。",
+      "fight": "同一学习场景更近，人物低头拿笔，笔记本外壳有彩色便签；手与纸面处于前层。",
+      "beats": [
+        [
+          "210.000秒（采样）",
+          "同一学习场景更近，人物低头拿笔，笔记本外壳有彩色便签；手与纸面处于前层。"
+        ],
+        [
+          "214.000秒（采样）",
+          "同一学习场景更近，人物低头拿笔，笔记本外壳有彩色便签；手与纸面处于前层。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：同一学习场景更近，人物低头拿笔，笔记本外壳有彩色便签；手与纸面处于前层。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "同一学习场景更近，人物低头拿笔，笔记本外壳有彩色便签",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "实拍段，按原片保留，不生成提示词。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "真实操作局部提供行为落点；普通实拍保留。",
+      "frames": {
+        "a": {
+          "src": "frames/S39a.jpg",
+          "time": 210.666667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 210.666667,
+            "sourcePtsTime": 210.666667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 790 pts:3235840 pts_time:210.666667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:A62825E8 plane_checksum:[0AE45A5B A5327AEF 04AF508F] mean:[92 128 126] stdev:[79.6 7.5 18.3]"
+          }
+        },
+        "b": {
+          "src": "frames/S39b.jpg",
+          "time": 214.133333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 214.133333,
+            "sourcePtsTime": 214.133333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 803 pts:3289088 pts_time:214.133333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:45D2166A plane_checksum:[4EC42D10 2665C0DB 2DA82870] mean:[91 128 125] stdev:[79.7 7.6 18.3]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S40",
+      "title": "教室背面观察",
+      "start": 214.966667,
+      "end": 218.033333,
+      "seconds": 3.066666,
+      "motion": 3.146,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "从学生背后看前方教师，课桌与椅子重复排列，画面保持日常课堂气氛。",
+      "fight": "从学生背后看前方教师，课桌与椅子重复排列，画面保持日常课堂气氛。",
+      "beats": [
+        [
+          "215.000秒（采样）",
+          "从学生背后看前方教师，课桌与椅子重复排列，画面保持日常课堂气氛。"
+        ],
+        [
+          "218.000秒（采样）",
+          "从学生背后看前方教师，课桌与椅子重复排列，画面保持日常课堂气氛。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：从学生背后看前方教师，课桌与椅子重复排列，画面保持日常课堂气氛。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "从学生背后看前方教师，课桌与椅子重复排列，画面保持日常课堂气氛。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "实拍段，按原片保留，不生成提示词。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "回到群体环境，给密集解释留出较平稳的阅读间隔。",
+      "frames": {
+        "a": {
+          "src": "frames/S40a.jpg",
+          "time": 215.466667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 215.466667,
+            "sourcePtsTime": 215.466667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 808 pts:3309568 pts_time:215.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:984E6A53 plane_checksum:[3D5F4610 3EEA2E85 681FF5AF] mean:[115 122 131] stdev:[83.0 8.4 14.6]"
+          }
+        },
+        "b": {
+          "src": "frames/S40b.jpg",
+          "time": 217.6,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 217.6,
+            "sourcePtsTime": 217.6,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 816 pts:3342336 pts_time:217.6   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:B96B8466 plane_checksum:[465F9B9D 961A0801 2BD0E0B9] mean:[112 122 131] stdev:[83.2 8.2 14.9]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S41",
+      "title": "AI启蒙页面转评论区",
+      "start": 218.033333,
+      "end": 220.733333,
+      "seconds": 2.7,
+      "motion": 6.753,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "先给课程宣传和报价页面，再切到白底评论列表并向下展示。",
+      "fight": "先给课程宣传和报价页面，再切到白底评论列表并向下展示。",
+      "beats": [
+        [
+          "219.000秒（采样）",
+          "先给课程宣传和报价页面，再切到白底评论列表并向下展示。"
+        ],
+        [
+          "220.000秒（采样）",
+          "先给课程宣传和报价页面，再切到白底评论列表并向下展示。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：先给课程宣传和报价页面，再切到白底评论列表并向下展示。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "先给课程宣传和报价页面，再切到白底评论列表并向下展示。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "先给课程宣传和报价页面，再切到白底评论列表并向下展示。",
+      "remake": "新作设计方向：从宣传者的自述切到观众反应，资料层次发生变化。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "从宣传者的自述切到观众反应，资料层次发生变化。",
+      "frames": {
+        "a": {
+          "src": "frames/S41a.jpg",
+          "time": 218.4,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 218.4,
+            "sourcePtsTime": 218.4,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 819 pts:3354624 pts_time:218.4   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:AA7712CF plane_checksum:[BF366349 C45783BC 08772BBB] mean:[133 129 126] stdev:[92.6 8.6 13.7]"
+          }
+        },
+        "b": {
+          "src": "frames/S41b.jpg",
+          "time": 220.266667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 220.266667,
+            "sourcePtsTime": 220.266667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 826 pts:3383296 pts_time:220.266667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:46EB4645 plane_checksum:[244D6862 9D330637 6897D79D] mean:[134 127 126] stdev:[96.0 6.8 13.9]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S42",
+      "title": "评论上下滚动带读",
+      "start": 220.733333,
+      "end": 225.033333,
+      "seconds": 4.3,
+      "motion": 4.454,
+      "size": "none",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "白底评论列表延续，不同长短评论轮流占主要阅读区，昵称头像在边侧。",
+      "fight": "白底评论列表延续，不同长短评论轮流占主要阅读区，昵称头像在边侧。",
+      "beats": [
+        [
+          "221.000秒（采样）",
+          "白底评论列表延续，不同长短评论轮流占主要阅读区，昵称头像在边侧。"
+        ],
+        [
+          "225.000秒（采样）",
+          "白底评论列表延续，不同长短评论轮流占主要阅读区，昵称头像在边侧。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：白底评论列表延续，不同长短评论轮流占主要阅读区，昵称头像在边侧。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "白底评论列表延续，不同长短评论轮流占主要阅读区，昵称头像在边侧。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "白底评论列表延续，不同长短评论轮流占主要阅读区，昵称头像在边侧。",
+      "remake": "新作设计方向：保留评论格式区分观点来源；新作需用公开可引用或自有评论并去标识。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "setup",
+      "rhythmNote": "保留评论格式区分观点来源；新作需用公开可引用或自有评论并去标识。",
+      "frames": {
+        "a": {
+          "src": "frames/S42a.jpg",
+          "time": 221.6,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 221.6,
+            "sourcePtsTime": 221.6,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 831 pts:3403776 pts_time:221.6   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:94B485B8 plane_checksum:[FCB6DDA4 C25A9B38 DFD60CCD] mean:[146 128 127] stdev:[98.6 3.2 12.0]"
+          }
+        },
+        "b": {
+          "src": "frames/S42b.jpg",
+          "time": 224.266667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 224.266667,
+            "sourcePtsTime": 224.266667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 841 pts:3444736 pts_time:224.266667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:F96AFE4F plane_checksum:[79F73B21 478D36AD 85358C81] mean:[146 128 127] stdev:[98.3 3.3 12.0]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S43",
+      "title": "手机里的神童遮住泥孩子",
+      "start": 225.033333,
+      "end": 227.733333,
+      "seconds": 2.7,
+      "motion": 0.626,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "C"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要"
+      },
+      "frame": "巨大手持手机在前景，屏内是灰阶孩子；手机移低后，后方衣服沾泥的彩色孩子逐渐露出。",
+      "fight": "巨大手持手机在前景，屏内是灰阶孩子；手机移低后，后方衣服沾泥的彩色孩子逐渐露出。",
+      "beats": [
+        [
+          "226.000秒（采样）",
+          "巨大手持手机在前景，屏内是灰阶孩子；手机移低后，后方衣服沾泥的彩色孩子逐渐露出。"
+        ],
+        [
+          "227.000秒（采样）",
+          "巨大手持手机在前景，屏内是灰阶孩子；手机移低后，后方衣服沾泥的彩色孩子逐渐露出。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：巨大手持手机在前景，屏内是灰阶孩子；手机移低后，后方衣服沾泥的彩色孩子逐渐露出。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "巨大手持手机在前景，屏内是灰阶孩子",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：先给屏幕人设，再让现实对象出现；前后遮挡本身讲清投射与现实的关系。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "close",
+      "rhythmNote": "先给屏幕人设，再让现实对象出现；前后遮挡本身讲清投射与现实的关系。",
+      "frames": {
+        "a": {
+          "src": "frames/S43a.jpg",
+          "time": 225.6,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 225.6,
+            "sourcePtsTime": 225.6,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 846 pts:3465216 pts_time:225.6   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:DBE89AFE plane_checksum:[4DE34979 3A74C40F 67078D67] mean:[84 127 127] stdev:[79.3 3.4 12.2]"
+          }
+        },
+        "b": {
+          "src": "frames/S43b.jpg",
+          "time": 227.2,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 227.2,
+            "sourcePtsTime": 227.2,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 852 pts:3489792 pts_time:227.2   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:8E299CEC plane_checksum:[0490FE35 65E91EB9 58327FEF] mean:[86 127 127] stdev:[79.5 3.4 12.2]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S44",
+      "title": "手机落低后孩子全身显露",
+      "start": 227.733333,
+      "end": 230.733333,
+      "seconds": 3.0,
+      "motion": 0.547,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "C"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要"
+      },
+      "frame": "手机留在低前景并继续退出，泥孩子站在顶光下，衣服和脚边泥点可见。",
+      "fight": "手机留在低前景并继续退出，泥孩子站在顶光下，衣服和脚边泥点可见。",
+      "beats": [
+        [
+          "228.000秒（采样）",
+          "手机留在低前景并继续退出，泥孩子站在顶光下，衣服和脚边泥点可见。"
+        ],
+        [
+          "230.000秒（采样）",
+          "手机留在低前景并继续退出，泥孩子站在顶光下，衣服和脚边泥点可见。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：手机留在低前景并继续退出，泥孩子站在顶光下，衣服和脚边泥点可见。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "手机留在低前景并继续退出，泥孩子站在顶光下，衣服和脚边泥点可见。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：同一空间保留孩子，观众能自行比较屏内形象和真实处境。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "close",
+      "rhythmNote": "同一空间保留孩子，观众能自行比较屏内形象和真实处境。",
+      "frames": {
+        "a": {
+          "src": "frames/S44a.jpg",
+          "time": 228.266667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 228.266667,
+            "sourcePtsTime": 228.266667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 856 pts:3506176 pts_time:228.266667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:81CF3A72 plane_checksum:[E742F1B1 47BBD732 C3D47171] mean:[86 127 127] stdev:[79.5 3.4 12.1]"
+          }
+        },
+        "b": {
+          "src": "frames/S44b.jpg",
+          "time": 230.133333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 230.133333,
+            "sourcePtsTime": 230.133333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 863 pts:3534848 pts_time:230.133333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:93C3D10E plane_checksum:[FBE12F62 4B0930B7 D59170F5] mean:[87 127 127] stdev:[80.1 3.3 12.1]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S45",
+      "title": "付款卡覆盖手机画面",
+      "start": 230.733333,
+      "end": 234.733333,
+      "seconds": 4.0,
+      "motion": 0.133,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "C"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要"
+      },
+      "frame": "手机重新成为前景，浅色价格卡覆盖屏幕中央，底部绿色按钮；泥孩子藏到后层。",
+      "fight": "手机重新成为前景，浅色价格卡覆盖屏幕中央，底部绿色按钮；泥孩子藏到后层。",
+      "beats": [
+        [
+          "231.000秒（采样）",
+          "手机重新成为前景，浅色价格卡覆盖屏幕中央，底部绿色按钮；泥孩子藏到后层。"
+        ],
+        [
+          "234.000秒（采样）",
+          "手机重新成为前景，浅色价格卡覆盖屏幕中央，底部绿色按钮；泥孩子藏到后层。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：手机重新成为前景，浅色价格卡覆盖屏幕中央，底部绿色按钮；泥孩子藏到后层。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "手机重新成为前景，浅色价格卡覆盖屏幕中央，底部绿色按钮",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：购买动作的象征载体接管注意力；此处不推断真的付款发生。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "close",
+      "rhythmNote": "购买动作的象征载体接管注意力；此处不推断真的付款发生。",
+      "frames": {
+        "a": {
+          "src": "frames/S45a.jpg",
+          "time": 231.466667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 231.466667,
+            "sourcePtsTime": 231.466667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 868 pts:3555328 pts_time:231.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:5327816F plane_checksum:[E9F09BBF C775A510 76604091] mean:[88 127 127] stdev:[80.8 3.7 12.3]"
+          }
+        },
+        "b": {
+          "src": "frames/S45b.jpg",
+          "time": 234.133333,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 234.133333,
+            "sourcePtsTime": 234.133333,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 878 pts:3596288 pts_time:234.133333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:F919B8EE plane_checksum:[313E791B 61E1E716 CF5058AE] mean:[88 127 127] stdev:[80.6 3.6 12.2]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S46",
+      "title": "手机退开重回泥孩子",
+      "start": 234.733333,
+      "end": 236.733333,
+      "seconds": 2.0,
+      "motion": 1.031,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "C"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要"
+      },
+      "frame": "前景手机下移离开，孩子再次完整出现，周围泥点和暗场顶光保留。",
+      "fight": "前景手机下移离开，孩子再次完整出现，周围泥点和暗场顶光保留。",
+      "beats": [
+        [
+          "235.000秒（采样）",
+          "前景手机下移离开，孩子再次完整出现，周围泥点和暗场顶光保留。"
+        ],
+        [
+          "236.000秒（采样）",
+          "前景手机下移离开，孩子再次完整出现，周围泥点和暗场顶光保留。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：前景手机下移离开，孩子再次完整出现，周围泥点和暗场顶光保留。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "前景手机下移离开，孩子再次完整出现，周围泥点和暗场顶光保留。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：循环回同一构图，强调外部消费并未改变眼前对象。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "close",
+      "rhythmNote": "循环回同一构图，强调外部消费并未改变眼前对象。",
+      "frames": {
+        "a": {
+          "src": "frames/S46a.jpg",
+          "time": 235.2,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 235.2,
+            "sourcePtsTime": 235.2,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 882 pts:3612672 pts_time:235.2   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:02CC12C3 plane_checksum:[C3A1ED64 96E99C8F CA0888B2] mean:[87 127 127] stdev:[79.3 3.5 12.2]"
+          }
+        },
+        "b": {
+          "src": "frames/S46b.jpg",
+          "time": 236.266667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 236.266667,
+            "sourcePtsTime": 236.266667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 886 pts:3629056 pts_time:236.266667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:5024D2A5 plane_checksum:[DE1B8DE0 B7C33672 6F520E53] mean:[85 127 128] stdev:[79.4 3.7 12.3]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S47",
+      "title": "孩子单独站在舞台上",
+      "start": 236.733333,
+      "end": 238.733333,
+      "seconds": 2.0,
+      "motion": 0.36,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "C"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要"
+      },
+      "frame": "泥孩子保留，画面略靠近，头转向侧上方；身旁暂时没有大标签。",
+      "fight": "泥孩子保留，画面略靠近，头转向侧上方；身旁暂时没有大标签。",
+      "beats": [
+        [
+          "237.000秒（采样）",
+          "泥孩子保留，画面略靠近，头转向侧上方；身旁暂时没有大标签。"
+        ],
+        [
+          "238.000秒（采样）",
+          "泥孩子保留，画面略靠近，头转向侧上方；身旁暂时没有大标签。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：泥孩子保留，画面略靠近，头转向侧上方；身旁暂时没有大标签。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "泥孩子保留，画面略靠近，头转向侧上方",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：清掉信息让人物自己成为结论，给后续父母关系留位置。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "close",
+      "rhythmNote": "清掉信息让人物自己成为结论，给后续父母关系留位置。",
+      "frames": {
+        "a": {
+          "src": "frames/S47a.jpg",
+          "time": 237.066667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 237.066667,
+            "sourcePtsTime": 237.066667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 889 pts:3641344 pts_time:237.066667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:ED9A681E plane_checksum:[572391F0 7DC54A3B CC708BE4] mean:[88 127 127] stdev:[78.0 3.4 12.2]"
+          }
+        },
+        "b": {
+          "src": "frames/S47b.jpg",
+          "time": 238.4,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 238.4,
+            "sourcePtsTime": 238.4,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 894 pts:3661824 pts_time:238.4   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:DAAF0569 plane_checksum:[D47B0B7E 19B65349 DB6CA693] mean:[88 127 127] stdev:[77.9 3.4 12.2]"
+          }
+        }
+      }
+    },
+    {
+      "id": "S48",
+      "title": "成人在孩子旁进入收束",
+      "start": 238.733333,
+      "end": 241.633333,
+      "seconds": 2.9,
+      "motion": 1.009,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "C",
+        "G"
+      ],
+      "principalSubjects": [
+        "C",
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要",
+        "G": "主要"
+      },
+      "frame": "较高成人从画面左侧进入，孩子仰头看向成人，暗舞台与顶光保持，字幕落在底栏。",
+      "fight": "较高成人从画面左侧进入，孩子仰头看向成人，暗舞台与顶光保持，字幕落在底栏。",
+      "beats": [
+        [
+          "239.000秒（采样）",
+          "较高成人从画面左侧进入，孩子仰头看向成人，暗舞台与顶光保持，字幕落在底栏。"
+        ],
+        [
+          "241.000秒（采样）",
+          "较高成人从画面左侧进入，孩子仰头看向成人，暗舞台与顶光保持，字幕落在底栏。"
+        ]
+      ],
+      "cameraRead": "以画面可见构图、图层尺度与遮挡变化判断：较高成人从画面左侧进入，孩子仰头看向成人，暗舞台与顶光保持，字幕落在底栏。 未从成片确认真实焦段、灯位或三维工程。",
+      "spatial": "较高成人从画面左侧进入，孩子仰头看向成人，暗舞台与顶光保持，字幕落在底栏。",
+      "audio": "保留原混音；本次不听辨、不转写、不制作声音。",
+      "onscreenText": "",
+      "remake": "新作设计方向：最后回到亲子体型与视线关系，以站位收束而不再堆新符号。",
+      "note": "全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+      "rhythm": "close",
+      "rhythmNote": "最后回到亲子体型与视线关系，以站位收束而不再堆新符号。",
+      "frames": {
+        "a": {
+          "src": "frames/S48a.jpg",
+          "time": 239.2,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 239.2,
+            "sourcePtsTime": 239.2,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 897 pts:3674112 pts_time:239.2   duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:35EDB403 plane_checksum:[AD9716A3 C496192E 864E8432] mean:[90 127 127] stdev:[77.9 3.4 12.2]"
+          }
+        },
+        "b": {
+          "src": "frames/S48b.jpg",
+          "time": 241.066667,
+          "timeBasis": "decoded-pts",
+          "decodedEvidence": {
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 241.066667,
+            "sourcePtsTime": 241.066667,
+            "sourceSha256": "0e8c6334b74cf37377f6fdfa43f37c37a19cd40c6a5ecae98f361b770c677013",
+            "log": "[Parsed_showinfo_1 @ 0x113e04d00] n: 904 pts:3702784 pts_time:241.066667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:FFE92AB9 plane_checksum:[579787B7 51275198 3887515B] mean:[90 127 127] stdev:[77.5 3.3 12.2]"
+          }
+        }
+      }
+    }
+  ],
+  "report": {
+    "title": "Fredtalk Shots · 包装与B镜",
+    "kicker": "FREDTALK SHOTS",
+    "headline": "人物、标签与手机怎样把观点演出来",
+    "intro": "用户原话：“这个视频的包装设计动效很有特点，b镜也很好”。明确借鉴包装动效和B镜；用户认为可能与《父母辈和年轻一代的认知差》同作者，作者关系待核实。 全片241.633333秒；已查看每1秒全范围源PTS采样、初始6组前后代表画面，另查看12组重点0.5秒序列（取自0.25秒PTS采样）。48个复合回看段由引擎保留测量与人工分段记录，不是摄影硬切穷尽计数。连续实时播放、精确缓动与全部切点尚待核验；声音按既定偏好不分析。",
+    "actionLabel": "画面变化过程",
+    "shotHeading": "48个复合回看段",
+    "peopleHeading": "包装角色与引用人物索引",
+    "peopleIntro": "以造型和场景对应，不推断现实身份。",
+    "peopleNote": "G是集合索引，不是同一个角色。",
+    "analysisHeading": "包装、B镜与对照分析",
+    "cameraIntro": "全片同轴回看安排；普通实拍不生成提示词。人工分段不自动代表硬切。",
+    "promptIntro": "20份新作设计方案，原观察与新作安排分开。",
+    "audioFallback": "本次不分析声音。",
+    "statsHeading": "镜头长度与景别分布",
+    "promptGuides": [
+      "先提供与本片对应的人物和场景参考，确认外观、数量与相对位置。",
+      "按时间窗安排镜头；同一动作窗内连续完成起势、应对、接触或状态变化。",
+      "生成后检查动作衔接、空间方向、人物身份与状态的跨镜连续性。"
+    ]
+  },
+  "media": [
+    {
+      "src": "preview-web.mp4",
+      "label": "完整轻量预览 · 360×640 · H.264/AAC · 原时间轴"
+    }
+  ]
+}
