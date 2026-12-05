@@ -1,0 +1,1927 @@
+[
+  {
+    "id": "say-you-love-me-c01",
+    "videoId": "say-you-love-me",
+    "kind": "packaging",
+    "title": "黄黑射线与斜轴动态字",
+    "start": 0,
+    "end": 1.84,
+    "image": "reports/say-you-love-me/evidence/say-you-love-me-c01-0.svg",
+    "tags": [
+      "动效包装",
+      "审美短片",
+      "动态字体",
+      "黄黑",
+      "斜排",
+      "片头"
+    ],
+    "structure": "白色窄长字先放大，黑色楔形补齐背景；人物切片和第二组斜字加入，末尾白边形成圆角框。",
+    "typography": "文字、角色共用倾斜方向，黄黑背景承托白字；不是把所有元素一起乱动。",
+    "motion": "白色窄长字先放大，黑色楔形补齐背景；人物切片和第二组斜字加入，末尾白边形成圆角框。",
+    "why": "文字、角色共用倾斜方向，黄黑背景承托白字；不是把所有元素一起乱动。",
+    "apply": "新作设计，默认无声音。重新设计一个短主题词，先放大建立识别，再以同轴倾斜和两组主体切片扩展；背景射线服从文字中心，不让装饰盖住主词。\n本条具体适配：短标题冲击、角色入场或情绪突然兴奋。文字、角色共用倾斜方向，黄黑背景承托白字；不是把所有元素一起乱动。\n输入素材：自有图像或获授权视频、准确短词、主题图标；替换参考影视人物、歌词、软件标识与作者署名。",
+    "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+    "visualAnnotations": {
+      "summary": "白色窄长字先放大，黑色楔形补齐背景；人物切片和第二组斜字加入，末尾白边形成圆角框。",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "searchTags": [
+        "动态字体",
+        "黄黑",
+        "斜排",
+        "片头"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "浅黄圆角底先留空，窄长白字由小变大；黑色楔形依次占据背景；两组动画人物切片与斜排单词加入。",
+          "tags": [
+            "视觉风格",
+            "动态字体",
+            "黄黑",
+            "斜排",
+            "片头"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "浅黄圆角底先留空，窄长白字由小变大；黑色楔形依次占据背景；两组动画人物切片与斜排单词加入。",
+          "tags": [
+            "人物与物件造型",
+            "动态字体",
+            "黄黑",
+            "斜排",
+            "片头"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "texture",
+          "description": "黄、黑、白形成强对比，白色窄长字有深色描边和侧面厚度；斜轴统一字和人物。 图层材质外观不等于实际制作工艺。",
+          "tags": [
+            "材质与纹理",
+            "动态字体",
+            "黄黑",
+            "斜排",
+            "片头"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "黄、黑、白形成强对比，白色窄长字有深色描边和侧面厚度；斜轴统一字和人物。 配色为视觉归纳，未测官方色号。",
+          "tags": [
+            "配色",
+            "动态字体",
+            "黄黑",
+            "斜排",
+            "片头"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "文字、角色共用倾斜方向，黄黑背景承托白字；不是把所有元素一起乱动。",
+          "tags": [
+            "构图与空间",
+            "动态字体",
+            "黄黑",
+            "斜排",
+            "片头"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "白色窄长字先放大，黑色楔形补齐背景；人物切片和第二组斜字加入，末尾白边形成圆角框。",
+          "tags": [
+            "动效方式",
+            "动态字体",
+            "黄黑",
+            "斜排",
+            "片头"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "rhythm",
+          "description": "白色窄长字先放大，黑色楔形补齐背景；人物切片和第二组斜字加入，末尾白边形成圆角框。 已核对前后状态；精确缓动与实时观感待核。",
+          "tags": [
+            "运动节奏",
+            "动态字体",
+            "黄黑",
+            "斜排",
+            "片头"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "aesthetic",
+          "description": "文字、角色共用倾斜方向，黄黑背景承托白字；不是把所有元素一起乱动。 这是审美与设计作用归纳。",
+          "tags": [
+            "整体审美气质",
+            "动态字体",
+            "黄黑",
+            "斜排",
+            "片头"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "文字、角色共用倾斜方向，黄黑背景承托白字；不是把所有元素一起乱动。 具体字体名称未确认。",
+          "tags": [
+            "文字与图形设计",
+            "动态字体",
+            "黄黑",
+            "斜排",
+            "片头"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c01-0.svg",
+          "time": 0.36,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        },
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c01-1.svg",
+          "time": 1.44,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        }
+      ],
+      "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+      "pending": [
+        "连续实时播放与精确缓动待核",
+        "本次不分析声音"
+      ],
+      "source": {
+        "filmId": "say-you-love-me",
+        "caseId": "say-you-love-me-c01",
+        "start": 0,
+        "end": 1.84,
+        "report": "reports/say-you-love-me/shots-report.html",
+        "sha256": "8a17e25d209e4988e99fa4c7ed1e1ecbc877903ed0f0ce244e0286faa6e6b405"
+      }
+    }
+  },
+  {
+    "id": "say-you-love-me-c02",
+    "videoId": "say-you-love-me",
+    "kind": "packaging",
+    "title": "缩进图标与通信符号展开",
+    "start": 1.84,
+    "end": 3.28,
+    "image": "reports/say-you-love-me/evidence/say-you-love-me-c02-0.svg",
+    "tags": [
+      "动效包装",
+      "审美短片",
+      "图标转场",
+      "拨号",
+      "电话",
+      "聊天气泡"
+    ],
+    "structure": "完整画面缩成圆角小块退去，号码圆片和绿色气泡逐个进入；电话图标停左下，蓝色Me最后补充。",
+    "typography": "前一段先物件化，再进入通信图标系统；白灰底、绿色主色与蓝色重点让信息层级清楚。",
+    "motion": "完整画面缩成圆角小块退去，号码圆片和绿色气泡逐个进入；电话图标停左下，蓝色Me最后补充。",
+    "why": "前一段先物件化，再进入通信图标系统；白灰底、绿色主色与蓝色重点让信息层级清楚。",
+    "apply": "新作设计，默认无声音。把内容压成一个圆角卡片再变为主题图标，围绕它加入少量具体符号；主图标固定在左下，最后一个关键词用第二强调色。\n本条具体适配：等待回应、联系某人、把抽象情绪变成通信物件。前一段先物件化，再进入通信图标系统；白灰底、绿色主色与蓝色重点让信息层级清楚。\n输入素材：自有图像或获授权视频、准确短词、主题图标；替换参考影视人物、歌词、软件标识与作者署名。",
+    "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+    "visualAnnotations": {
+      "summary": "完整画面缩成圆角小块退去，号码圆片和绿色气泡逐个进入；电话图标停左下，蓝色Me最后补充。",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "图标转场",
+        "拨号",
+        "电话",
+        "聊天气泡"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "前一组黄黑画面被圆角白边包住，持续缩成中心小块；白底中灰色号码圆片、绿色气泡和电话图标逐个出现，末尾短白闪。",
+          "tags": [
+            "视觉风格",
+            "图标转场",
+            "拨号",
+            "电话",
+            "聊天气泡"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "前一组黄黑画面被圆角白边包住，持续缩成中心小块；白底中灰色号码圆片、绿色气泡和电话图标逐个出现，末尾短白闪。",
+          "tags": [
+            "人物与物件造型",
+            "图标转场",
+            "拨号",
+            "电话",
+            "聊天气泡"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "texture",
+          "description": "白灰为底，绿色作为主要通信色，蓝色只给Me；圆片投影和虚实差建立层次。 图层材质外观不等于实际制作工艺。",
+          "tags": [
+            "材质与纹理",
+            "图标转场",
+            "拨号",
+            "电话",
+            "聊天气泡"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "白灰为底，绿色作为主要通信色，蓝色只给Me；圆片投影和虚实差建立层次。 配色为视觉归纳，未测官方色号。",
+          "tags": [
+            "配色",
+            "图标转场",
+            "拨号",
+            "电话",
+            "聊天气泡"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "前一段先物件化，再进入通信图标系统；白灰底、绿色主色与蓝色重点让信息层级清楚。",
+          "tags": [
+            "构图与空间",
+            "图标转场",
+            "拨号",
+            "电话",
+            "聊天气泡"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "完整画面缩成圆角小块退去，号码圆片和绿色气泡逐个进入；电话图标停左下，蓝色Me最后补充。",
+          "tags": [
+            "动效方式",
+            "图标转场",
+            "拨号",
+            "电话",
+            "聊天气泡"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "rhythm",
+          "description": "完整画面缩成圆角小块退去，号码圆片和绿色气泡逐个进入；电话图标停左下，蓝色Me最后补充。 已核对前后状态；精确缓动与实时观感待核。",
+          "tags": [
+            "运动节奏",
+            "图标转场",
+            "拨号",
+            "电话",
+            "聊天气泡"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "typography",
+          "description": "前一段先物件化，再进入通信图标系统；白灰底、绿色主色与蓝色重点让信息层级清楚。 具体字体名称未确认。",
+          "tags": [
+            "文字与图形设计",
+            "图标转场",
+            "拨号",
+            "电话",
+            "聊天气泡"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "camera",
+          "description": "图标版面尺度变化与合成景深；无法确认原片使用二维或三维工程。",
+          "tags": [
+            "镜头运动",
+            "图标转场",
+            "拨号",
+            "电话",
+            "聊天气泡"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "transition",
+          "description": "完整画面缩成圆角小块退去，号码圆片和绿色气泡逐个进入；电话图标停左下，蓝色Me最后补充。 交接按源帧观察，精确连续播放待核。",
+          "tags": [
+            "转场与画面衔接",
+            "图标转场",
+            "拨号",
+            "电话",
+            "聊天气泡"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c02-0.svg",
+          "time": 2.16,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        },
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c02-1.svg",
+          "time": 3.0,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        }
+      ],
+      "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+      "pending": [
+        "连续实时播放与精确缓动待核",
+        "本次不分析声音"
+      ],
+      "source": {
+        "filmId": "say-you-love-me",
+        "caseId": "say-you-love-me-c02",
+        "start": 1.84,
+        "end": 3.28,
+        "report": "reports/say-you-love-me/shots-report.html",
+        "sha256": "8a17e25d209e4988e99fa4c7ed1e1ecbc877903ed0f0ce244e0286faa6e6b405"
+      }
+    }
+  },
+  {
+    "id": "say-you-love-me-c03",
+    "videoId": "say-you-love-me",
+    "kind": "packaging",
+    "title": "电话人物与竖向黑栏",
+    "start": 3.28,
+    "end": 5.36,
+    "image": "reports/say-you-love-me/evidence/say-you-love-me-c03-0.svg",
+    "tags": [
+      "动效包装",
+      "审美短片",
+      "侧栏",
+      "竖排",
+      "人物包装"
+    ],
+    "structure": "拿听筒的人物占右侧，左黑栏内竖排主词逐渐完整；人物视线小幅变化，末尾整体侧移。",
+    "typography": "独立侧栏承托文字，人物面部仍可读，适合用少量排版加重一句话。",
+    "motion": "拿听筒的人物占右侧，左黑栏内竖排主词逐渐完整；人物视线小幅变化，末尾整体侧移。",
+    "why": "独立侧栏承托文字，人物面部仍可读，适合用少量排版加重一句话。",
+    "apply": "新作设计，默认无声音。保留授权人物素材的表情，把主题短句放进独立黑栏；侧栏内部按主标题、说明、微字三层排版，退出时整体同向侧移。\n本条具体适配：等待、独白、人物心境与一句关键短句。独立侧栏承托文字，人物面部仍可读，适合用少量排版加重一句话。\n输入素材：自有图像或获授权视频、准确短词、主题图标；替换参考影视人物、歌词、软件标识与作者署名。",
+    "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+    "visualAnnotations": {
+      "summary": "拿听筒的人物占右侧，左黑栏内竖排主词逐渐完整；人物视线小幅变化，末尾整体侧移。",
+      "borrowScope": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "侧栏",
+        "竖排",
+        "人物包装"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "戴红格帽、蓝绿色围巾的人物拿着电话听筒；右侧人物画面与左侧黑栏并排，栏内有竖排I LOVE YOU与细小字行。",
+          "tags": [
+            "视觉风格",
+            "侧栏",
+            "竖排",
+            "人物包装"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "黑色侧栏让白色竖标题清晰；人物暖肤色与蓝绿色服饰共同保留电影画面的质感。 配色为视觉归纳，未测官方色号。",
+          "tags": [
+            "配色",
+            "侧栏",
+            "竖排",
+            "人物包装"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "独立侧栏承托文字，人物面部仍可读，适合用少量排版加重一句话。",
+          "tags": [
+            "构图与空间",
+            "侧栏",
+            "竖排",
+            "人物包装"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "aesthetic",
+          "description": "独立侧栏承托文字，人物面部仍可读，适合用少量排版加重一句话。 这是审美与设计作用归纳。",
+          "tags": [
+            "整体审美气质",
+            "侧栏",
+            "竖排",
+            "人物包装"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "独立侧栏承托文字，人物面部仍可读，适合用少量排版加重一句话。 具体字体名称未确认。",
+          "tags": [
+            "文字与图形设计",
+            "侧栏",
+            "竖排",
+            "人物包装"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "拿听筒的人物占右侧，左黑栏内竖排主词逐渐完整；人物视线小幅变化，末尾整体侧移。 交接按源帧观察，精确连续播放待核。",
+          "tags": [
+            "转场与画面衔接",
+            "侧栏",
+            "竖排",
+            "人物包装"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c03-0.svg",
+          "time": 3.72,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        },
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c03-1.svg",
+          "time": 4.92,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        }
+      ],
+      "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+      "pending": [
+        "连续实时播放与精确缓动待核",
+        "本次不分析声音"
+      ],
+      "source": {
+        "filmId": "say-you-love-me",
+        "caseId": "say-you-love-me-c03",
+        "start": 3.28,
+        "end": 5.36,
+        "report": "reports/say-you-love-me/shots-report.html",
+        "sha256": "8a17e25d209e4988e99fa4c7ed1e1ecbc877903ed0f0ce244e0286faa6e6b405"
+      }
+    }
+  },
+  {
+    "id": "say-you-love-me-c04",
+    "videoId": "say-you-love-me",
+    "kind": "packaging",
+    "title": "舞蹈素材与浅金花体接力",
+    "start": 5.36,
+    "end": 7,
+    "image": "reports/say-you-love-me/evidence/say-you-love-me-c04-0.svg",
+    "tags": [
+      "动效包装",
+      "审美短片",
+      "花体",
+      "墨绿",
+      "浅金",
+      "双人舞"
+    ],
+    "structure": "室内双人转身后切到暗场舞蹈，浅黄花体一直在下部替换，顶部微字位置连续。",
+    "typography": "人和场所变化时，文字基线与角标保持，依靠排版统一不同来源。",
+    "motion": "室内双人转身后切到暗场舞蹈，浅黄花体一直在下部替换，顶部微字位置连续。",
+    "why": "人和场所变化时，文字基线与角标保持，依靠排版统一不同来源。",
+    "apply": "新作设计，默认无声音。使用现成授权舞蹈画面，保留动作；下方用一行浅黄花体，先局部显出再完整停读，头部周围不加字。\n本条具体适配：浪漫氛围、回忆、人物关系蒙太奇。人和场所变化时，文字基线与角标保持，依靠排版统一不同来源。\n输入素材：自有图像或获授权视频、准确短词、主题图标；替换参考影视人物、歌词、软件标识与作者署名。",
+    "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+    "visualAnnotations": {
+      "summary": "室内双人转身后切到暗场舞蹈，浅黄花体一直在下部替换，顶部微字位置连续。",
+      "borrowScope": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "花体",
+        "墨绿",
+        "浅金",
+        "双人舞"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "绿色裙装人物与西装人物在暖色室内共同转身，画面下方出现浅黄色连写花体。",
+          "tags": [
+            "视觉风格",
+            "花体",
+            "墨绿",
+            "浅金",
+            "双人舞"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "墨绿服装、暖肤色和暗金背景，浅黄花体位于下部不盖脸。 配色为视觉归纳，未测官方色号。",
+          "tags": [
+            "配色",
+            "花体",
+            "墨绿",
+            "浅金",
+            "双人舞"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "人和场所变化时，文字基线与角标保持，依靠排版统一不同来源。",
+          "tags": [
+            "构图与空间",
+            "花体",
+            "墨绿",
+            "浅金",
+            "双人舞"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "aesthetic",
+          "description": "人和场所变化时，文字基线与角标保持，依靠排版统一不同来源。 这是审美与设计作用归纳。",
+          "tags": [
+            "整体审美气质",
+            "花体",
+            "墨绿",
+            "浅金",
+            "双人舞"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "人和场所变化时，文字基线与角标保持，依靠排版统一不同来源。 具体字体名称未确认。",
+          "tags": [
+            "文字与图形设计",
+            "花体",
+            "墨绿",
+            "浅金",
+            "双人舞"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "室内双人转身后切到暗场舞蹈，浅黄花体一直在下部替换，顶部微字位置连续。 交接按源帧观察，精确连续播放待核。",
+          "tags": [
+            "转场与画面衔接",
+            "花体",
+            "墨绿",
+            "浅金",
+            "双人舞"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c04-0.svg",
+          "time": 5.64,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        },
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c04-1.svg",
+          "time": 6.72,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        }
+      ],
+      "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+      "pending": [
+        "连续实时播放与精确缓动待核",
+        "本次不分析声音"
+      ],
+      "source": {
+        "filmId": "say-you-love-me",
+        "caseId": "say-you-love-me-c04",
+        "start": 5.36,
+        "end": 7,
+        "report": "reports/say-you-love-me/shots-report.html",
+        "sha256": "8a17e25d209e4988e99fa4c7ed1e1ecbc877903ed0f0ce244e0286faa6e6b405"
+      }
+    }
+  },
+  {
+    "id": "say-you-love-me-c05",
+    "videoId": "say-you-love-me",
+    "kind": "packaging",
+    "title": "多窗口轮流抢到前景",
+    "start": 7,
+    "end": 8.52,
+    "image": "reports/say-you-love-me/evidence/say-you-love-me-c05-0.svg",
+    "tags": [
+      "动效包装",
+      "审美短片",
+      "桌面",
+      "多窗口",
+      "想法很多",
+      "信息过载"
+    ],
+    "structure": "主动画窗口先由近变小，缩回蓝紫桌面；真人窗口从右侧抬到前层，旧窗口退居左后；Dock逐步增加。",
+    "typography": "用前后遮挡和大小确定当前重点，把“多个内容并存”表现成一个可读桌面。",
+    "motion": "主动画窗口先由近变小，缩回蓝紫桌面；真人窗口从右侧抬到前层，旧窗口退居左后；Dock逐步增加。",
+    "why": "用前后遮挡和大小确定当前重点，把“多个内容并存”表现成一个可读桌面。",
+    "apply": "新作设计，默认无声音。搭建统一蓝紫桌面，窗口共用标题栏和控制条；当前窗口前移放大，旧窗口后退但保留边缘；评论栏在主窗口稳定后逐条加入。\n本条具体适配：脑海想法很多、多件事情切换、不同选项争抢注意力。用前后遮挡和大小确定当前重点，把“多个内容并存”表现成一个可读桌面。\n输入素材：自有图像或获授权视频、准确短词、主题图标；替换参考影视人物、歌词、软件标识与作者署名。",
+    "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+    "visualAnnotations": {
+      "summary": "主动画窗口先由近变小，缩回蓝紫桌面；真人窗口从右侧抬到前层，旧窗口退居左后；Dock逐步增加。",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "searchTags": [
+        "桌面",
+        "多窗口",
+        "想法很多",
+        "信息过载"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "蓝紫桌面上叠放多个带标题栏与控制条的视频窗口，底部Dock图标逐步增加；动画与真人画面共处。",
+          "tags": [
+            "视觉风格",
+            "桌面",
+            "多窗口",
+            "想法很多",
+            "信息过载"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "蓝紫桌面上叠放多个带标题栏与控制条的视频窗口，底部Dock图标逐步增加；动画与真人画面共处。",
+          "tags": [
+            "人物与物件造型",
+            "桌面",
+            "多窗口",
+            "想法很多",
+            "信息过载"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "texture",
+          "description": "蓝紫桌面为共同底；深色窗口、白标题、彩色剪贴字和细小标签分层；前层窗口遮住后层以建立主次。 图层材质外观不等于实际制作工艺。",
+          "tags": [
+            "材质与纹理",
+            "桌面",
+            "多窗口",
+            "想法很多",
+            "信息过载"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "蓝紫桌面为共同底；深色窗口、白标题、彩色剪贴字和细小标签分层；前层窗口遮住后层以建立主次。 配色为视觉归纳，未测官方色号。",
+          "tags": [
+            "配色",
+            "桌面",
+            "多窗口",
+            "想法很多",
+            "信息过载"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "用前后遮挡和大小确定当前重点，把“多个内容并存”表现成一个可读桌面。",
+          "tags": [
+            "构图与空间",
+            "桌面",
+            "多窗口",
+            "想法很多",
+            "信息过载"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "主动画窗口先由近变小，缩回蓝紫桌面；真人窗口从右侧抬到前层，旧窗口退居左后；Dock逐步增加。",
+          "tags": [
+            "动效方式",
+            "桌面",
+            "多窗口",
+            "想法很多",
+            "信息过载"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "rhythm",
+          "description": "主动画窗口先由近变小，缩回蓝紫桌面；真人窗口从右侧抬到前层，旧窗口退居左后；Dock逐步增加。 已核对前后状态；精确缓动与实时观感待核。",
+          "tags": [
+            "运动节奏",
+            "桌面",
+            "多窗口",
+            "想法很多",
+            "信息过载"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "aesthetic",
+          "description": "用前后遮挡和大小确定当前重点，把“多个内容并存”表现成一个可读桌面。 这是审美与设计作用归纳。",
+          "tags": [
+            "整体审美气质",
+            "桌面",
+            "多窗口",
+            "想法很多",
+            "信息过载"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "用前后遮挡和大小确定当前重点，把“多个内容并存”表现成一个可读桌面。 具体字体名称未确认。",
+          "tags": [
+            "文字与图形设计",
+            "桌面",
+            "多窗口",
+            "想法很多",
+            "信息过载"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "camera",
+          "description": "整体视野缩放与窗口图层位移并存；窗口内原素材自有动作，不能统称真实摄影机推拉。",
+          "tags": [
+            "镜头运动",
+            "桌面",
+            "多窗口",
+            "想法很多",
+            "信息过载"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c05-0.svg",
+          "time": 7.32,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        },
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c05-1.svg",
+          "time": 8.16,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        }
+      ],
+      "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+      "pending": [
+        "连续实时播放与精确缓动待核",
+        "本次不分析声音"
+      ],
+      "source": {
+        "filmId": "say-you-love-me",
+        "caseId": "say-you-love-me-c05",
+        "start": 7,
+        "end": 8.52,
+        "report": "reports/say-you-love-me/shots-report.html",
+        "sha256": "8a17e25d209e4988e99fa4c7ed1e1ecbc877903ed0f0ce244e0286faa6e6b405"
+      }
+    }
+  },
+  {
+    "id": "say-you-love-me-c06",
+    "videoId": "say-you-love-me",
+    "kind": "packaging",
+    "title": "播放器与评论栏逐条增加",
+    "start": 8.52,
+    "end": 10.44,
+    "image": "reports/say-you-love-me/evidence/say-you-love-me-c06-0.svg",
+    "tags": [
+      "动效包装",
+      "审美短片",
+      "评论栏",
+      "信息增加",
+      "播放器",
+      "桌面"
+    ],
+    "structure": "第三个播放窗口接管中心，右侧评论栏随后展开；头像、短句和表情逐行增加，窗口内容换画并有瞬时高反差。",
+    "typography": "视频保持主阅读区，评论在旁边逐次加入；新信息出现时旧信息不消失，观众能看到累积。",
+    "motion": "第三个播放窗口接管中心，右侧评论栏随后展开；头像、短句和表情逐行增加，窗口内容换画并有瞬时高反差。",
+    "why": "视频保持主阅读区，评论在旁边逐次加入；新信息出现时旧信息不消失，观众能看到累积。",
+    "apply": "新作设计，默认无声音。搭建统一蓝紫桌面，窗口共用标题栏和控制条；当前窗口前移放大，旧窗口后退但保留边缘；评论栏在主窗口稳定后逐条加入。\n本条具体适配：外界反应、消息增多、舆论包围或信息压力。视频保持主阅读区，评论在旁边逐次加入；新信息出现时旧信息不消失，观众能看到累积。\n输入素材：自有图像或获授权视频、准确短词、主题图标；替换参考影视人物、歌词、软件标识与作者署名。",
+    "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+    "visualAnnotations": {
+      "summary": "第三个播放窗口接管中心，右侧评论栏随后展开；头像、短句和表情逐行增加，窗口内容换画并有瞬时高反差。",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "评论栏",
+        "信息增加",
+        "播放器",
+        "桌面"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "蓝紫桌面上叠放多个带标题栏与控制条的视频窗口，底部Dock图标逐步增加；动画与真人画面共处。",
+          "tags": [
+            "视觉风格",
+            "评论栏",
+            "信息增加",
+            "播放器",
+            "桌面"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "蓝紫桌面上叠放多个带标题栏与控制条的视频窗口，底部Dock图标逐步增加；动画与真人画面共处。",
+          "tags": [
+            "人物与物件造型",
+            "评论栏",
+            "信息增加",
+            "播放器",
+            "桌面"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "texture",
+          "description": "蓝紫桌面为共同底；深色窗口、白标题、彩色剪贴字和细小标签分层；前层窗口遮住后层以建立主次。 图层材质外观不等于实际制作工艺。",
+          "tags": [
+            "材质与纹理",
+            "评论栏",
+            "信息增加",
+            "播放器",
+            "桌面"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "蓝紫桌面为共同底；深色窗口、白标题、彩色剪贴字和细小标签分层；前层窗口遮住后层以建立主次。 配色为视觉归纳，未测官方色号。",
+          "tags": [
+            "配色",
+            "评论栏",
+            "信息增加",
+            "播放器",
+            "桌面"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "视频保持主阅读区，评论在旁边逐次加入；新信息出现时旧信息不消失，观众能看到累积。",
+          "tags": [
+            "构图与空间",
+            "评论栏",
+            "信息增加",
+            "播放器",
+            "桌面"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "第三个播放窗口接管中心，右侧评论栏随后展开；头像、短句和表情逐行增加，窗口内容换画并有瞬时高反差。",
+          "tags": [
+            "动效方式",
+            "评论栏",
+            "信息增加",
+            "播放器",
+            "桌面"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "rhythm",
+          "description": "第三个播放窗口接管中心，右侧评论栏随后展开；头像、短句和表情逐行增加，窗口内容换画并有瞬时高反差。 已核对前后状态；精确缓动与实时观感待核。",
+          "tags": [
+            "运动节奏",
+            "评论栏",
+            "信息增加",
+            "播放器",
+            "桌面"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "typography",
+          "description": "视频保持主阅读区，评论在旁边逐次加入；新信息出现时旧信息不消失，观众能看到累积。 具体字体名称未确认。",
+          "tags": [
+            "文字与图形设计",
+            "评论栏",
+            "信息增加",
+            "播放器",
+            "桌面"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "camera",
+          "description": "整体视野缩放与窗口图层位移并存；窗口内原素材自有动作，不能统称真实摄影机推拉。",
+          "tags": [
+            "镜头运动",
+            "评论栏",
+            "信息增加",
+            "播放器",
+            "桌面"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "transition",
+          "description": "第三个播放窗口接管中心，右侧评论栏随后展开；头像、短句和表情逐行增加，窗口内容换画并有瞬时高反差。 交接按源帧观察，精确连续播放待核。",
+          "tags": [
+            "转场与画面衔接",
+            "评论栏",
+            "信息增加",
+            "播放器",
+            "桌面"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c06-0.svg",
+          "time": 8.88,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        },
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c06-1.svg",
+          "time": 10.08,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        }
+      ],
+      "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+      "pending": [
+        "连续实时播放与精确缓动待核",
+        "本次不分析声音"
+      ],
+      "source": {
+        "filmId": "say-you-love-me",
+        "caseId": "say-you-love-me-c06",
+        "start": 8.52,
+        "end": 10.44,
+        "report": "reports/say-you-love-me/shots-report.html",
+        "sha256": "8a17e25d209e4988e99fa4c7ed1e1ecbc877903ed0f0ce244e0286faa6e6b405"
+      }
+    }
+  },
+  {
+    "id": "say-you-love-me-c07",
+    "videoId": "say-you-love-me",
+    "kind": "packaging",
+    "title": "窗口内大字与双人背影",
+    "start": 10.44,
+    "end": 11.24,
+    "image": "reports/say-you-love-me/evidence/say-you-love-me-c07-0.svg",
+    "tags": [
+      "动效包装",
+      "审美短片",
+      "窗口内排版",
+      "背影",
+      "大字"
+    ],
+    "structure": "双人背影保持下部，后方白色大字逐步完整；蓝色星形和细黑标签加入，外层仍是桌面窗口。",
+    "typography": "人、字和小装饰分前中后层，字很大仍避开关键人物轮廓。",
+    "motion": "双人背影保持下部，后方白色大字逐步完整；蓝色星形和细黑标签加入，外层仍是桌面窗口。",
+    "why": "人、字和小装饰分前中后层，字很大仍避开关键人物轮廓。",
+    "apply": "新作设计，默认无声音。搭建统一蓝紫桌面，窗口共用标题栏和控制条；当前窗口前移放大，旧窗口后退但保留边缘；评论栏在主窗口稳定后逐条加入。\n本条具体适配：人物关系、共同期待或一句强烈诉求。人、字和小装饰分前中后层，字很大仍避开关键人物轮廓。\n输入素材：自有图像或获授权视频、准确短词、主题图标；替换参考影视人物、歌词、软件标识与作者署名。",
+    "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+    "visualAnnotations": {
+      "summary": "双人背影保持下部，后方白色大字逐步完整；蓝色星形和细黑标签加入，外层仍是桌面窗口。",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "searchTags": [
+        "窗口内排版",
+        "背影",
+        "大字"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "蓝紫桌面上叠放多个带标题栏与控制条的视频窗口，底部Dock图标逐步增加；动画与真人画面共处。",
+          "tags": [
+            "视觉风格",
+            "窗口内排版",
+            "背影",
+            "大字"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "蓝紫桌面上叠放多个带标题栏与控制条的视频窗口，底部Dock图标逐步增加；动画与真人画面共处。",
+          "tags": [
+            "人物与物件造型",
+            "窗口内排版",
+            "背影",
+            "大字"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "蓝紫桌面为共同底；深色窗口、白标题、彩色剪贴字和细小标签分层；前层窗口遮住后层以建立主次。 配色为视觉归纳，未测官方色号。",
+          "tags": [
+            "配色",
+            "窗口内排版",
+            "背影",
+            "大字"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "人、字和小装饰分前中后层，字很大仍避开关键人物轮廓。",
+          "tags": [
+            "构图与空间",
+            "窗口内排版",
+            "背影",
+            "大字"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "双人背影保持下部，后方白色大字逐步完整；蓝色星形和细黑标签加入，外层仍是桌面窗口。",
+          "tags": [
+            "动效方式",
+            "窗口内排版",
+            "背影",
+            "大字"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "aesthetic",
+          "description": "人、字和小装饰分前中后层，字很大仍避开关键人物轮廓。 这是审美与设计作用归纳。",
+          "tags": [
+            "整体审美气质",
+            "窗口内排版",
+            "背影",
+            "大字"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "人、字和小装饰分前中后层，字很大仍避开关键人物轮廓。 具体字体名称未确认。",
+          "tags": [
+            "文字与图形设计",
+            "窗口内排版",
+            "背影",
+            "大字"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "camera",
+          "description": "整体视野缩放与窗口图层位移并存；窗口内原素材自有动作，不能统称真实摄影机推拉。",
+          "tags": [
+            "镜头运动",
+            "窗口内排版",
+            "背影",
+            "大字"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c07-0.svg",
+          "time": 10.56,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        },
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c07-1.svg",
+          "time": 11.04,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        }
+      ],
+      "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+      "pending": [
+        "连续实时播放与精确缓动待核",
+        "本次不分析声音"
+      ],
+      "source": {
+        "filmId": "say-you-love-me",
+        "caseId": "say-you-love-me-c07",
+        "start": 10.44,
+        "end": 11.24,
+        "report": "reports/say-you-love-me/shots-report.html",
+        "sha256": "8a17e25d209e4988e99fa4c7ed1e1ecbc877903ed0f0ce244e0286faa6e6b405"
+      }
+    }
+  },
+  {
+    "id": "say-you-love-me-c08",
+    "videoId": "say-you-love-me",
+    "kind": "packaging",
+    "title": "地球缩让与红牌表情拼贴",
+    "start": 11.24,
+    "end": 12.8,
+    "image": "reports/say-you-love-me/evidence/say-you-love-me-c08-0.svg",
+    "tags": [
+      "动效包装",
+      "审美短片",
+      "球体",
+      "拼贴",
+      "表情",
+      "红牌"
+    ],
+    "structure": "地球从近到远缩小并转动，背后两行白字补齐；人物切片从上部加入，红色八角牌抬到前层，表情图标围绕两侧。",
+    "typography": "先认清中心物，再加角色，最后用前景符号换重点；高密度仍有层级。",
+    "motion": "地球从近到远缩小并转动，背后两行白字补齐；人物切片从上部加入，红色八角牌抬到前层，表情图标围绕两侧。",
+    "why": "先认清中心物，再加角色，最后用前景符号换重点；高密度仍有层级。",
+    "apply": "新作设计，默认无声音。先近看一个主题物，再缩小露出大标题；仅在主体位置稳定后加入角色，最后用一个高对比前景符号接管。\n本条具体适配：一个主题物延展成丰富关联，强调趣味观点。先认清中心物，再加角色，最后用前景符号换重点；高密度仍有层级。\n输入素材：自有图像或获授权视频、准确短词、主题图标；替换参考影视人物、歌词、软件标识与作者署名。",
+    "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+    "visualAnnotations": {
+      "summary": "地球从近到远缩小并转动，背后两行白字补齐；人物切片从上部加入，红色八角牌抬到前层，表情图标围绕两侧。",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "searchTags": [
+        "球体",
+        "拼贴",
+        "表情",
+        "红牌"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "地球从极近的表面缩小到黑底中心，后面出现两行巨大白色窄字；上方加入人物切片，红色八角牌与表情图标接着遮住前景。",
+          "tags": [
+            "视觉风格",
+            "球体",
+            "拼贴",
+            "表情",
+            "红牌"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "地球从极近的表面缩小到黑底中心，后面出现两行巨大白色窄字；上方加入人物切片，红色八角牌与表情图标接着遮住前景。",
+          "tags": [
+            "人物与物件造型",
+            "球体",
+            "拼贴",
+            "表情",
+            "红牌"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "texture",
+          "description": "黑白建立秩序，蓝绿球体承载主体，红牌与黄表情提供最后的色彩冲击；前后遮挡明确。 图层材质外观不等于实际制作工艺。",
+          "tags": [
+            "材质与纹理",
+            "球体",
+            "拼贴",
+            "表情",
+            "红牌"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "黑白建立秩序，蓝绿球体承载主体，红牌与黄表情提供最后的色彩冲击；前后遮挡明确。 配色为视觉归纳，未测官方色号。",
+          "tags": [
+            "配色",
+            "球体",
+            "拼贴",
+            "表情",
+            "红牌"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "先认清中心物，再加角色，最后用前景符号换重点；高密度仍有层级。",
+          "tags": [
+            "构图与空间",
+            "球体",
+            "拼贴",
+            "表情",
+            "红牌"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "地球从近到远缩小并转动，背后两行白字补齐；人物切片从上部加入，红色八角牌抬到前层，表情图标围绕两侧。",
+          "tags": [
+            "动效方式",
+            "球体",
+            "拼贴",
+            "表情",
+            "红牌"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "rhythm",
+          "description": "地球从近到远缩小并转动，背后两行白字补齐；人物切片从上部加入，红色八角牌抬到前层，表情图标围绕两侧。 已核对前后状态；精确缓动与实时观感待核。",
+          "tags": [
+            "运动节奏",
+            "球体",
+            "拼贴",
+            "表情",
+            "红牌"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "aesthetic",
+          "description": "先认清中心物，再加角色，最后用前景符号换重点；高密度仍有层级。 这是审美与设计作用归纳。",
+          "tags": [
+            "整体审美气质",
+            "球体",
+            "拼贴",
+            "表情",
+            "红牌"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "先认清中心物，再加角色，最后用前景符号换重点；高密度仍有层级。 具体字体名称未确认。",
+          "tags": [
+            "文字与图形设计",
+            "球体",
+            "拼贴",
+            "表情",
+            "红牌"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "camera",
+          "description": "球体自转外观、主体缩放和贴图位移；不推定实际建模软件或球体工程。",
+          "tags": [
+            "镜头运动",
+            "球体",
+            "拼贴",
+            "表情",
+            "红牌"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c08-0.svg",
+          "time": 11.52,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        },
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c08-1.svg",
+          "time": 12.48,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        }
+      ],
+      "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+      "pending": [
+        "连续实时播放与精确缓动待核",
+        "本次不分析声音"
+      ],
+      "source": {
+        "filmId": "say-you-love-me",
+        "caseId": "say-you-love-me-c08",
+        "start": 11.24,
+        "end": 12.8,
+        "report": "reports/say-you-love-me/shots-report.html",
+        "sha256": "8a17e25d209e4988e99fa4c7ed1e1ecbc877903ed0f0ce244e0286faa6e6b405"
+      }
+    }
+  },
+  {
+    "id": "say-you-love-me-c09",
+    "videoId": "say-you-love-me",
+    "kind": "packaging",
+    "title": "完整拼贴缩进相册，再展开四宫格",
+    "start": 12.8,
+    "end": 14.36,
+    "image": "reports/say-you-love-me/evidence/say-you-love-me-c09-0.svg",
+    "tags": [
+      "动效包装",
+      "审美短片",
+      "图标转场",
+      "四宫格",
+      "圆角",
+      "画面收纳"
+    ],
+    "structure": "红牌与表情拼贴先收缩进圆角方块，和相册图标短暂重叠后变成图标；电话、信息、备忘录再形成四宫格，整体移出。",
+    "typography": "全屏内容变成下一个版面的一个小物件，同形容器把两个尺度接起来。",
+    "motion": "红牌与表情拼贴先收缩进圆角方块，和相册图标短暂重叠后变成图标；电话、信息、备忘录再形成四宫格，整体移出。",
+    "why": "全屏内容变成下一个版面的一个小物件，同形容器把两个尺度接起来。",
+    "apply": "新作设计，默认无声音。把上一段的完整画面收进圆角卡片，缩到图标尺寸再交替为一个原创图标；以同一圆角半径补出四宫格，停读后整组移出。\n本条具体适配：上一段内容收纳为相册、项目集合或记忆入口。全屏内容变成下一个版面的一个小物件，同形容器把两个尺度接起来。\n输入素材：自有图像或获授权视频、准确短词、主题图标；替换参考影视人物、歌词、软件标识与作者署名。",
+    "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+    "visualAnnotations": {
+      "summary": "红牌与表情拼贴先收缩进圆角方块，和相册图标短暂重叠后变成图标；电话、信息、备忘录再形成四宫格，整体移出。",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "图标转场",
+        "四宫格",
+        "圆角",
+        "画面收纳"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "黑底拼贴逐渐缩入紫色桌面上的圆角方块，交叠后变成相册花形图标；电话、信息与备忘录图标进入，形成四宫格。",
+          "tags": [
+            "视觉风格",
+            "图标转场",
+            "四宫格",
+            "圆角",
+            "画面收纳"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "黑底拼贴逐渐缩入紫色桌面上的圆角方块，交叠后变成相册花形图标；电话、信息与备忘录图标进入，形成四宫格。",
+          "tags": [
+            "人物与物件造型",
+            "图标转场",
+            "四宫格",
+            "圆角",
+            "画面收纳"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "texture",
+          "description": "紫底、绿色电话与信息图标、白底多色相册和黄白备忘录；统一圆角、等距排版与近大远小的入场尺度。 图层材质外观不等于实际制作工艺。",
+          "tags": [
+            "材质与纹理",
+            "图标转场",
+            "四宫格",
+            "圆角",
+            "画面收纳"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "紫底、绿色电话与信息图标、白底多色相册和黄白备忘录；统一圆角、等距排版与近大远小的入场尺度。 配色为视觉归纳，未测官方色号。",
+          "tags": [
+            "配色",
+            "图标转场",
+            "四宫格",
+            "圆角",
+            "画面收纳"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "全屏内容变成下一个版面的一个小物件，同形容器把两个尺度接起来。",
+          "tags": [
+            "构图与空间",
+            "图标转场",
+            "四宫格",
+            "圆角",
+            "画面收纳"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "红牌与表情拼贴先收缩进圆角方块，和相册图标短暂重叠后变成图标；电话、信息、备忘录再形成四宫格，整体移出。",
+          "tags": [
+            "动效方式",
+            "图标转场",
+            "四宫格",
+            "圆角",
+            "画面收纳"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "rhythm",
+          "description": "红牌与表情拼贴先收缩进圆角方块，和相册图标短暂重叠后变成图标；电话、信息、备忘录再形成四宫格，整体移出。 已核对前后状态；精确缓动与实时观感待核。",
+          "tags": [
+            "运动节奏",
+            "图标转场",
+            "四宫格",
+            "圆角",
+            "画面收纳"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "typography",
+          "description": "全屏内容变成下一个版面的一个小物件，同形容器把两个尺度接起来。 具体字体名称未确认。",
+          "tags": [
+            "文字与图形设计",
+            "图标转场",
+            "四宫格",
+            "圆角",
+            "画面收纳"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "camera",
+          "description": "容器缩放、版面平移与景深式模糊；不是现实手机屏幕录制的已证实结论。",
+          "tags": [
+            "镜头运动",
+            "图标转场",
+            "四宫格",
+            "圆角",
+            "画面收纳"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "transition",
+          "description": "红牌与表情拼贴先收缩进圆角方块，和相册图标短暂重叠后变成图标；电话、信息、备忘录再形成四宫格，整体移出。 交接按源帧观察，精确连续播放待核。",
+          "tags": [
+            "转场与画面衔接",
+            "图标转场",
+            "四宫格",
+            "圆角",
+            "画面收纳"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c09-0.svg",
+          "time": 13.08,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        },
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c09-1.svg",
+          "time": 14.04,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        }
+      ],
+      "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+      "pending": [
+        "连续实时播放与精确缓动待核",
+        "本次不分析声音"
+      ],
+      "source": {
+        "filmId": "say-you-love-me",
+        "caseId": "say-you-love-me-c09",
+        "start": 12.8,
+        "end": 14.36,
+        "report": "reports/say-you-love-me/shots-report.html",
+        "sha256": "8a17e25d209e4988e99fa4c7ed1e1ecbc877903ed0f0ce244e0286faa6e6b405"
+      }
+    }
+  },
+  {
+    "id": "say-you-love-me-c10",
+    "videoId": "say-you-love-me",
+    "kind": "packaging",
+    "title": "蓝青到暖橙的亲密蒙太奇",
+    "start": 14.36,
+    "end": 16.2,
+    "image": "reports/say-you-love-me/evidence/say-you-love-me-c10-0.svg",
+    "tags": [
+      "动效包装",
+      "审美短片",
+      "暖漏光",
+      "蓝橙",
+      "冷暖配色",
+      "人物快切",
+      "花体"
+    ],
+    "structure": "蓝青动画双人靠近后，暖光覆盖并换到橙色窗前人物，再切红发人物近景与夕阳双人；下部花体分词接力。",
+    "typography": "同类人物关系与同一字位连接不同来源；冷数字色到暖肤色构成情绪变化。漏光是转场覆盖外观，制作模式未知。",
+    "motion": "蓝青动画双人靠近后，暖光覆盖并换到橙色窗前人物，再切红发人物近景与夕阳双人；下部花体分词接力。",
+    "why": "同类人物关系与同一字位连接不同来源；冷数字色到暖肤色构成情绪变化。漏光是转场覆盖外观，制作模式未知。",
+    "apply": "新作设计，默认无声音。保持授权动画素材，花体固定下部，添加从画面边缘向内覆盖的暖光层；在亮部中换下一个相近人物构图。\n本条具体适配：情绪升温、回忆、亲密关系或同类动作混剪。同类人物关系与同一字位连接不同来源；冷数字色到暖肤色构成情绪变化。漏光是转场覆盖外观，制作模式未知。\n输入素材：自有图像或获授权视频、准确短词、主题图标；替换参考影视人物、歌词、软件标识与作者署名。",
+    "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+    "visualAnnotations": {
+      "summary": "蓝青动画双人靠近后，暖光覆盖并换到橙色窗前人物，再切红发人物近景与夕阳双人；下部花体分词接力。",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "暖漏光",
+        "蓝橙",
+        "冷暖配色",
+        "人物快切",
+        "花体"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "蓝青人物近距离相对，轮廓有荧光绿色和紫色；下部出现浅金花体，接近结尾时粉橙黄光斑覆盖画面。",
+          "tags": [
+            "视觉风格",
+            "暖漏光",
+            "蓝橙",
+            "冷暖配色",
+            "人物快切",
+            "花体"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "蓝青人物近距离相对，轮廓有荧光绿色和紫色；下部出现浅金花体，接近结尾时粉橙黄光斑覆盖画面。",
+          "tags": [
+            "人物与物件造型",
+            "暖漏光",
+            "蓝橙",
+            "冷暖配色",
+            "人物快切",
+            "花体"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "蓝青大面积主色，荧光绿紫轮廓，浅金花体；暖光覆盖是后期转场外观，非原始布光结论。 配色为视觉归纳，未测官方色号。",
+          "tags": [
+            "配色",
+            "暖漏光",
+            "蓝橙",
+            "冷暖配色",
+            "人物快切",
+            "花体"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "同类人物关系与同一字位连接不同来源；冷数字色到暖肤色构成情绪变化。漏光是转场覆盖外观，制作模式未知。",
+          "tags": [
+            "构图与空间",
+            "暖漏光",
+            "蓝橙",
+            "冷暖配色",
+            "人物快切",
+            "花体"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "蓝青动画双人靠近后，暖光覆盖并换到橙色窗前人物，再切红发人物近景与夕阳双人；下部花体分词接力。 已核对前后状态；精确缓动与实时观感待核。",
+          "tags": [
+            "运动节奏",
+            "暖漏光",
+            "蓝橙",
+            "冷暖配色",
+            "人物快切",
+            "花体"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "aesthetic",
+          "description": "同类人物关系与同一字位连接不同来源；冷数字色到暖肤色构成情绪变化。漏光是转场覆盖外观，制作模式未知。 这是审美与设计作用归纳。",
+          "tags": [
+            "整体审美气质",
+            "暖漏光",
+            "蓝橙",
+            "冷暖配色",
+            "人物快切",
+            "花体"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "同类人物关系与同一字位连接不同来源；冷数字色到暖肤色构成情绪变化。漏光是转场覆盖外观，制作模式未知。 具体字体名称未确认。",
+          "tags": [
+            "文字与图形设计",
+            "暖漏光",
+            "蓝橙",
+            "冷暖配色",
+            "人物快切",
+            "花体"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "lighting",
+          "description": "人物段暖色光晕和高亮覆盖逐步增强；暗部仍保留人物轮廓。不推断实际灯位、插件与叠加模式。",
+          "tags": [
+            "光影处理",
+            "暖漏光",
+            "蓝橙",
+            "冷暖配色",
+            "人物快切",
+            "花体"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "蓝青动画双人靠近后，暖光覆盖并换到橙色窗前人物，再切红发人物近景与夕阳双人；下部花体分词接力。 交接按源帧观察，精确连续播放待核。",
+          "tags": [
+            "转场与画面衔接",
+            "暖漏光",
+            "蓝橙",
+            "冷暖配色",
+            "人物快切",
+            "花体"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c10-0.svg",
+          "time": 14.76,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        },
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c10-1.svg",
+          "time": 15.84,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        }
+      ],
+      "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+      "pending": [
+        "连续实时播放与精确缓动待核",
+        "本次不分析声音"
+      ],
+      "source": {
+        "filmId": "say-you-love-me",
+        "caseId": "say-you-love-me-c10",
+        "start": 14.36,
+        "end": 16.2,
+        "report": "reports/say-you-love-me/shots-report.html",
+        "sha256": "8a17e25d209e4988e99fa4c7ed1e1ecbc877903ed0f0ce244e0286faa6e6b405"
+      }
+    }
+  },
+  {
+    "id": "say-you-love-me-c11",
+    "videoId": "say-you-love-me",
+    "kind": "packaging",
+    "title": "蓝底橙气泡重复累积",
+    "start": 16.2,
+    "end": 17.32,
+    "image": "reports/say-you-love-me/evidence/say-you-love-me-c11-0.svg",
+    "tags": [
+      "动效包装",
+      "审美短片",
+      "重复",
+      "聊天气泡",
+      "蓝橙",
+      "情绪强化"
+    ],
+    "structure": "蓝底和白闪后，橙红气泡按不同透明状态加入并最终排成纵向四行，整组倾斜和缩放后退出。",
+    "typography": "统一形状、相同短词和列对齐让重复产生情绪重量；无需增加新的故事信息。",
+    "motion": "蓝底和白闪后，橙红气泡按不同透明状态加入并最终排成纵向四行，整组倾斜和缩放后退出。",
+    "why": "统一形状、相同短词和列对齐让重复产生情绪重量；无需增加新的故事信息。",
+    "apply": "新作设计，默认无声音。单色底只放一种圆角对话气泡，重复同一句原创短词四次；错峰出现并保留旧项，末尾全组统一倾斜后清空。\n本条具体适配：重复请求、执念、期待或同一想法越来越强烈。统一形状、相同短词和列对齐让重复产生情绪重量；无需增加新的故事信息。\n输入素材：自有图像或获授权视频、准确短词、主题图标；替换参考影视人物、歌词、软件标识与作者署名。",
+    "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+    "visualAnnotations": {
+      "summary": "蓝底和白闪后，橙红气泡按不同透明状态加入并最终排成纵向四行，整组倾斜和缩放后退出。",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "重复",
+        "聊天气泡",
+        "蓝橙",
+        "情绪强化"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "纯蓝底与白闪后，橙红聊天气泡陆续形成纵向四行，每个气泡写相同的Love me。",
+          "tags": [
+            "视觉风格",
+            "重复",
+            "聊天气泡",
+            "蓝橙",
+            "情绪强化"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "纯蓝底与白闪后，橙红聊天气泡陆续形成纵向四行，每个气泡写相同的Love me。",
+          "tags": [
+            "人物与物件造型",
+            "重复",
+            "聊天气泡",
+            "蓝橙",
+            "情绪强化"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "深蓝与橙红互补，白色无衬线短词高对比；相同形状和列对齐让重复可读。 配色为视觉归纳，未测官方色号。",
+          "tags": [
+            "配色",
+            "重复",
+            "聊天气泡",
+            "蓝橙",
+            "情绪强化"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "统一形状、相同短词和列对齐让重复产生情绪重量；无需增加新的故事信息。",
+          "tags": [
+            "构图与空间",
+            "重复",
+            "聊天气泡",
+            "蓝橙",
+            "情绪强化"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "蓝底和白闪后，橙红气泡按不同透明状态加入并最终排成纵向四行，整组倾斜和缩放后退出。",
+          "tags": [
+            "动效方式",
+            "重复",
+            "聊天气泡",
+            "蓝橙",
+            "情绪强化"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "rhythm",
+          "description": "蓝底和白闪后，橙红气泡按不同透明状态加入并最终排成纵向四行，整组倾斜和缩放后退出。 已核对前后状态；精确缓动与实时观感待核。",
+          "tags": [
+            "运动节奏",
+            "重复",
+            "聊天气泡",
+            "蓝橙",
+            "情绪强化"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        },
+        {
+          "key": "aesthetic",
+          "description": "统一形状、相同短词和列对齐让重复产生情绪重量；无需增加新的故事信息。 这是审美与设计作用归纳。",
+          "tags": [
+            "整体审美气质",
+            "重复",
+            "聊天气泡",
+            "蓝橙",
+            "情绪强化"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "统一形状、相同短词和列对齐让重复产生情绪重量；无需增加新的故事信息。 具体字体名称未确认。",
+          "tags": [
+            "文字与图形设计",
+            "重复",
+            "聊天气泡",
+            "蓝橙",
+            "情绪强化"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "蓝底和白闪后，橙红气泡按不同透明状态加入并最终排成纵向四行，整组倾斜和缩放后退出。 交接按源帧观察，精确连续播放待核。",
+          "tags": [
+            "转场与画面衔接",
+            "重复",
+            "聊天气泡",
+            "蓝橙",
+            "情绪强化"
+          ],
+          "status": "source_sequence_reviewed_realtime_pending"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c11-0.svg",
+          "time": 16.44,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        },
+        {
+          "image": "reports/say-you-love-me/evidence/say-you-love-me-c11-1.svg",
+          "time": 17.04,
+          "caption": "已查看的源PTS序列帧，非严格首尾帧"
+        }
+      ],
+      "evidenceBasis": "全片0–20秒以0.5秒采样概览，0–17.4秒以0.12秒源PTS序列复核；八处切换区间每源帧复核。已查看全部联系表、a/b代表帧和局部源帧。浏览器本地文件播放被限制，本地服务端口不可用，未完成连续实时播放与交互验收；精确缓动、运动模糊观感与声音卡点未确认。声音按用户既有要求不分析。",
+      "pending": [
+        "连续实时播放与精确缓动待核",
+        "本次不分析声音"
+      ],
+      "source": {
+        "filmId": "say-you-love-me",
+        "caseId": "say-you-love-me-c11",
+        "start": 16.2,
+        "end": 17.32,
+        "report": "reports/say-you-love-me/shots-report.html",
+        "sha256": "8a17e25d209e4988e99fa4c7ed1e1ecbc877903ed0f0ce244e0286faa6e6b405"
+      }
+    }
+  }
+]
