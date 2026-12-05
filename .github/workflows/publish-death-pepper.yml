@@ -1,0 +1,65 @@
+name: Publish death pepper reference
+on:
+  push:
+    branches: [main]
+    paths: ['reports/death-pepper/upload-parts/**']
+permissions:
+  contents: write
+concurrency:
+  group: film-library-death-pepper-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and unpack the approved lightweight publication
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import hashlib, io, tarfile, json
+          root = Path('reports/death-pepper/upload-parts')
+          parts = sorted(root.glob('bundle-*.part'))
+          assert len(parts) == 66
+          data = b''.join(p.read_bytes() for p in parts)
+          assert len(data) == 50160977
+          assert hashlib.sha256(data).hexdigest() == '5856cd8620d44f5823ff213b3dc2294f004d8ea79a888503cc1b8e266eb7a98e'
+          allowed = set(json.loads('["archive-loader.js","dimensions-data.js","reference-search-data.js","entries/death-pepper.json","references/death-pepper-groups.json","references/search-purpose-editorial.json","references/dimension-editorial.tsv","read/references.json","read/index.html","read/index.json","read/references.html","read/reference-index.json","scripts/build-dimension-summary.mjs","read/films/death-pepper.json","read/films/death-pepper.html",".github/scripts/check_dimension_summary.mjs","reports/death-pepper/analysis.html","reports/death-pepper/analysis.md","reports/death-pepper/preview-web.mp4","reports/death-pepper/evidence/death-pepper-c01-0.svg","reports/death-pepper/evidence/death-pepper-c01-1.svg","reports/death-pepper/evidence/death-pepper-c02-0.svg","reports/death-pepper/evidence/death-pepper-c02-1.svg","reports/death-pepper/evidence/death-pepper-c03-0.svg","reports/death-pepper/evidence/death-pepper-c03-1.svg","reports/death-pepper/evidence/death-pepper-c04-0.svg","reports/death-pepper/evidence/death-pepper-c04-1.svg","reports/death-pepper/evidence/death-pepper-c05-0.svg","reports/death-pepper/evidence/death-pepper-c05-1.svg","reports/death-pepper/evidence/death-pepper-c06-0.svg","reports/death-pepper/evidence/death-pepper-c06-1.svg","reports/death-pepper/evidence/death-pepper-c07-0.svg","reports/death-pepper/evidence/death-pepper-c07-1.svg","reports/death-pepper/evidence/death-pepper-c08-0.svg","reports/death-pepper/evidence/death-pepper-c08-1.svg","reports/death-pepper/evidence/death-pepper-c09-0.svg","reports/death-pepper/evidence/death-pepper-c09-1.svg","reports/death-pepper/evidence/death-pepper-c10-0.svg","reports/death-pepper/evidence/death-pepper-c10-1.svg","reports/death-pepper/evidence/death-pepper-c11-0.svg","reports/death-pepper/evidence/death-pepper-c11-1.svg","reports/death-pepper/evidence/death-pepper-c12-0.svg","reports/death-pepper/evidence/death-pepper-c12-1.svg"]'))
+          with tarfile.open(fileobj=io.BytesIO(data), mode='r:gz') as archive:
+              members = archive.getmembers()
+              assert {m.name for m in members} == allowed
+              assert all(m.isfile() and not Path(m.name).is_absolute() and '..' not in Path(m.name).parts for m in members)
+              archive.extractall('.', members=members, filter='data')
+          PYCODE
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify reading and search indexes
+        run: |
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node --test tests/reference-search.test.mjs
+          node - <<'JS'
+          const fs = require('node:fs');
+          const assert = require('node:assert/strict');
+          const e = JSON.parse(fs.readFileSync('entries/death-pepper.json'));
+          assert.equal(e.cases.length, 12);
+          assert.equal(e.fullPreview, true);
+          assert.ok(e.duration > 549 && e.duration < 550);
+          for (const c of e.cases) {
+            assert.ok(c.start >= 0 && c.end > c.start && c.end <= e.duration);
+            assert.ok(fs.existsSync(c.image));
+          }
+          for (const p of [e.preview, e.poster, e.report]) assert.ok(fs.existsSync(p));
+          assert.ok(!fs.existsSync('reports/death-pepper/source-original.mp4'));
+          JS
+      - name: Commit verified publication
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- archive-loader.js dimensions-data.js reference-search-data.js entries/death-pepper.json references/death-pepper-groups.json references/search-purpose-editorial.json references/dimension-editorial.tsv read/references.json read/index.html read/index.json read/references.html read/reference-index.json scripts/build-dimension-summary.mjs read/films/death-pepper.json read/films/death-pepper.html .github/scripts/check_dimension_summary.mjs reports/death-pepper/analysis.html reports/death-pepper/analysis.md reports/death-pepper/preview-web.mp4 reports/death-pepper/evidence/death-pepper-c01-0.svg reports/death-pepper/evidence/death-pepper-c01-1.svg reports/death-pepper/evidence/death-pepper-c02-0.svg reports/death-pepper/evidence/death-pepper-c02-1.svg reports/death-pepper/evidence/death-pepper-c03-0.svg reports/death-pepper/evidence/death-pepper-c03-1.svg reports/death-pepper/evidence/death-pepper-c04-0.svg reports/death-pepper/evidence/death-pepper-c04-1.svg reports/death-pepper/evidence/death-pepper-c05-0.svg reports/death-pepper/evidence/death-pepper-c05-1.svg reports/death-pepper/evidence/death-pepper-c06-0.svg reports/death-pepper/evidence/death-pepper-c06-1.svg reports/death-pepper/evidence/death-pepper-c07-0.svg reports/death-pepper/evidence/death-pepper-c07-1.svg reports/death-pepper/evidence/death-pepper-c08-0.svg reports/death-pepper/evidence/death-pepper-c08-1.svg reports/death-pepper/evidence/death-pepper-c09-0.svg reports/death-pepper/evidence/death-pepper-c09-1.svg reports/death-pepper/evidence/death-pepper-c10-0.svg reports/death-pepper/evidence/death-pepper-c10-1.svg reports/death-pepper/evidence/death-pepper-c11-0.svg reports/death-pepper/evidence/death-pepper-c11-1.svg reports/death-pepper/evidence/death-pepper-c12-0.svg reports/death-pepper/evidence/death-pepper-c12-1.svg
+          git rm -- reports/death-pepper/upload-parts/bundle-*.part
+          git commit -m 'Publish death pepper preview, 12 narration and B-roll references'
+          git push origin HEAD:main
