@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "a8aa1997f34f8ef23e1cf6da5c737b572f703ca816213528dc29b214a8a0d6ad",
+  "source_digest": "a9b7dc8d02225c9d10b6e3b9f861fa9261ea53ed084e9af275fc1d33963a8aee",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 378,
+  "entry_count": 388,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,900 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "france-exam-c01",
+      "film_id": "france-exam",
+      "case_id": "france-exam-c01",
+      "title": "资料窗＋人物圆窗",
+      "work": "法国高考｜综艺包装与 B 镜",
+      "source_range": {
+        "label": "00:06.000–00:10.542",
+        "note": "本次原片参考区间；完整同轴轻量预览",
+        "start": 6,
+        "end": 10.542
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "需要解释具体对象时把画面让给对象；口播人物缩小后仍保留，适合知识口播和评论回应。"
+      },
+      "observation": "过街学生资料被放进浏览器窗，主讲人缩至右上，左侧“区域划分”说明主题。",
+      "understanding": "资料承担对象信息，人物圆窗保留表情。窗口壳只是一套展示容器，不能因放了资料就认作充分事实论证。",
+      "scene": "说明制度、展示案例",
+      "fun": "设计趣味归纳：资料窗＋人物圆窗。资料承担对象信息，人物圆窗保留表情。窗口壳只是一套展示容器，不能因放了资料就认作充分事实论证。",
+      "visual_observations": {
+        "视觉风格": "知识口播与二维剪贴拼贴；资料窗＋人物圆窗",
+        "人物与物件造型": "过街学生资料被放进浏览器窗，主讲人缩至右上，左侧“区域划分”说明主题。",
+        "材质与纹理": "可见蓝色纸纹或黑网格底与剪贴边缘；成片外观不证明立体折纸、实物拍摄或AI制作。",
+        "配色": "蓝底与黄色重点字／色块构成主对比，白色轮廓、白卡黑字辅助阅读；属于视觉归纳，未测量色值与面积。",
+        "构图与空间": "过街学生资料被放进浏览器窗，主讲人缩至右上，左侧“区域划分”说明主题。",
+        "整体审美气质": "审美归纳：知识解释与俏皮反应并置。资料承担对象信息，人物圆窗保留表情。窗口壳只是一套展示容器，不能因放了资料就认作充分事实论证。",
+        "文字与图形设计": "普通黄色底部字幕与大字／短词分层；未知具体字体名，精确中文建议后期排版。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "法国问答｜资料窗＋人物圆窗｜视觉风格",
+        "法国问答｜资料窗＋人物圆窗｜人物与物件造型",
+        "法国问答｜资料窗＋人物圆窗｜材质与纹理",
+        "法国问答｜资料窗＋人物圆窗｜配色",
+        "法国问答｜资料窗＋人物圆窗｜构图与空间",
+        "法国问答｜资料窗＋人物圆窗｜整体审美气质",
+        "法国问答｜资料窗＋人物圆窗｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "与新文案对应的明确人物／物件、透明剪贴素材和经核对的短文案；需要解释具体对象时把画面让给对象；口播人物缩小后仍保留，适合知识口播和评论回应。"
+      },
+      "search_aliases": [
+        "资料窗口",
+        "画中画",
+        "区域划分",
+        "法国高考",
+        "法欣社",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/evidence/france-exam-c01-2.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/france-exam-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/france-exam.html#france-exam-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=france-exam&case=france-exam-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/preview-web.mp4",
+        "start": 6,
+        "end": 10.542,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看全片0–336.583秒1秒源PTS取样、全部候选镜段前后帧；84–93、98–102、146–155、209–215、294–301秒另看0.25秒取样。未完成播放器全程连续回看；声音按用户习惯不分析。",
+      "pending": "全片实时连续观看与精确曲线待核对；声音不分析；知识事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "france-exam-c02",
+      "film_id": "france-exam",
+      "case_id": "france-exam-c02",
+      "title": "把主讲人接到校服身体",
+      "work": "法国高考｜综艺包装与 B 镜",
+      "source_range": {
+        "label": "00:18.208–00:20.125",
+        "note": "本次原片参考区间；完整同轴轻量预览",
+        "start": 18.208333,
+        "end": 20.125
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "可把讲述者放进“当事人”的位置，但人物、服装和道具应服务当前角色。"
+      },
+      "observation": "学校剪贴图在左，主讲人头像接到右侧校服身体，形成虚拟学生情境。",
+      "understanding": "同一张脸改变角色，身份仍连续；粗描边和不追求真实的拼贴比例使它带有综艺喜感。",
+      "scene": "角色代入",
+      "fun": "设计趣味归纳：把主讲人接到校服身体。同一张脸改变角色，身份仍连续；粗描边和不追求真实的拼贴比例使它带有综艺喜感。",
+      "visual_observations": {
+        "视觉风格": "知识口播与二维剪贴拼贴；把主讲人接到校服身体",
+        "人物与物件造型": "学校剪贴图在左，主讲人头像接到右侧校服身体，形成虚拟学生情境。",
+        "材质与纹理": "可见蓝色纸纹或黑网格底与剪贴边缘；成片外观不证明立体折纸、实物拍摄或AI制作。",
+        "配色": "蓝底与黄色重点字／色块构成主对比，白色轮廓、白卡黑字辅助阅读；属于视觉归纳，未测量色值与面积。",
+        "构图与空间": "学校剪贴图在左，主讲人头像接到右侧校服身体，形成虚拟学生情境。",
+        "整体审美气质": "审美归纳：知识解释与俏皮反应并置。同一张脸改变角色，身份仍连续；粗描边和不追求真实的拼贴比例使它带有综艺喜感。",
+        "文字与图形设计": "普通黄色底部字幕与大字／短词分层；未知具体字体名，精确中文建议后期排版。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "法国问答｜把主讲人接到校服身体｜视觉风格",
+        "法国问答｜把主讲人接到校服身体｜人物与物件造型",
+        "法国问答｜把主讲人接到校服身体｜材质与纹理",
+        "法国问答｜把主讲人接到校服身体｜配色",
+        "法国问答｜把主讲人接到校服身体｜构图与空间",
+        "法国问答｜把主讲人接到校服身体｜整体审美气质",
+        "法国问答｜把主讲人接到校服身体｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "与新文案对应的明确人物／物件、透明剪贴素材和经核对的短文案；可把讲述者放进“当事人”的位置，但人物、服装和道具应服务当前角色。"
+      },
+      "search_aliases": [
+        "人物换装",
+        "角色代入",
+        "校服",
+        "法国高考",
+        "法欣社",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/evidence/france-exam-c02-1.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/france-exam-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/france-exam.html#france-exam-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=france-exam&case=france-exam-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/preview-web.mp4",
+        "start": 18.208333,
+        "end": 20.125,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看全片0–336.583秒1秒源PTS取样、全部候选镜段前后帧；84–93、98–102、146–155、209–215、294–301秒另看0.25秒取样。未完成播放器全程连续回看；声音按用户习惯不分析。",
+      "pending": "全片实时连续观看与精确曲线待核对；声音不分析；知识事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "france-exam-c03",
+      "film_id": "france-exam",
+      "case_id": "france-exam-c03",
+      "title": "可颂角＋小传统",
+      "work": "法国高考｜综艺包装与 B 镜",
+      "source_range": {
+        "label": "01:24.792–01:27.042",
+        "note": "本次原片参考区间；完整同轴轻量预览",
+        "start": 84.791667,
+        "end": 87.041667
+      },
+      "purpose_ids": [
+        "fun",
+        "mood"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "借用物件与头部的轮廓关系，保留人物辨识度；只在笑点处使用。"
+      },
+      "observation": "黑网格上主讲人圆头像戴两只可颂角，右侧“小传统～”由模糊变清晰。",
+      "understanding": "早餐物件从内容对象变成角色装饰，一次简单替换就让叙述带上自嘲。",
+      "scene": "把日常经验做成个人记忆点",
+      "fun": "设计趣味归纳：可颂角＋小传统。早餐物件从内容对象变成角色装饰，一次简单替换就让叙述带上自嘲。",
+      "visual_observations": {
+        "视觉风格": "知识口播与二维剪贴拼贴；可颂角＋小传统",
+        "人物与物件造型": "黑网格上主讲人圆头像戴两只可颂角，右侧“小传统～”由模糊变清晰。",
+        "材质与纹理": "可见蓝色纸纹或黑网格底与剪贴边缘；成片外观不证明立体折纸、实物拍摄或AI制作。",
+        "配色": "蓝底与黄色重点字／色块构成主对比，白色轮廓、白卡黑字辅助阅读；属于视觉归纳，未测量色值与面积。",
+        "构图与空间": "黑网格上主讲人圆头像戴两只可颂角，右侧“小传统～”由模糊变清晰。",
+        "动效方式": "黑网格上主讲人圆头像戴两只可颂角，右侧“小传统～”由模糊变清晰。",
+        "运动节奏": "先建立对象或容器，再改变状态／补文字，最后保留可读结果。早餐物件从内容对象变成角色装饰，一次简单替换就让叙述带上自嘲。",
+        "整体审美气质": "审美归纳：知识解释与俏皮反应并置。早餐物件从内容对象变成角色装饰，一次简单替换就让叙述带上自嘲。",
+        "文字与图形设计": "普通黄色底部字幕与大字／短词分层；未知具体字体名，精确中文建议后期排版。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "法国问答｜可颂角＋小传统｜视觉风格",
+        "法国问答｜可颂角＋小传统｜人物与物件造型",
+        "法国问答｜可颂角＋小传统｜材质与纹理",
+        "法国问答｜可颂角＋小传统｜配色",
+        "法国问答｜可颂角＋小传统｜构图与空间",
+        "法国问答｜可颂角＋小传统｜动效方式",
+        "法国问答｜可颂角＋小传统｜运动节奏",
+        "法国问答｜可颂角＋小传统｜整体审美气质",
+        "法国问答｜可颂角＋小传统｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "与新文案对应的明确人物／物件、透明剪贴素材和经核对的短文案；借用物件与头部的轮廓关系，保留人物辨识度；只在笑点处使用。"
+      },
+      "search_aliases": [
+        "物件装饰",
+        "可颂角",
+        "个人记忆",
+        "法国高考",
+        "法欣社",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/evidence/france-exam-c03-2.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/france-exam-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/france-exam.html#france-exam-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=france-exam&case=france-exam-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/preview-web.mp4",
+        "start": 84.791667,
+        "end": 87.041667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看全片0–336.583秒1秒源PTS取样、全部候选镜段前后帧；84–93、98–102、146–155、209–215、294–301秒另看0.25秒取样。未完成播放器全程连续回看；声音按用户习惯不分析。",
+      "pending": "全片实时连续观看与精确曲线待核对；声音不分析；知识事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "france-exam-c04",
+      "film_id": "france-exam",
+      "case_id": "france-exam-c04",
+      "title": "可颂消失后留下空手",
+      "work": "法国高考｜综艺包装与 B 镜",
+      "source_range": {
+        "label": "01:30.583–01:32.250",
+        "note": "本次原片参考区间；完整同轴轻量预览",
+        "start": 90.583333,
+        "end": 92.25
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "保留容器或人物动作，让其中的物件消失。可换成预算、机会、礼物，但要先建立“原来有”的状态。"
+      },
+      "observation": "90.75秒横带尚遮挡；91.25–91.5秒两手托住可颂；91.75秒食物半透明；92秒只剩空手。",
+      "understanding": "同一构图里只变一个状态，观众直接看见“没有了”。留下托手很关键：它让缺失能被感知。",
+      "scene": "表达失去、取消、落空",
+      "fun": "设计趣味归纳：可颂消失后留下空手。同一构图里只变一个状态，观众直接看见“没有了”。留下托手很关键：它让缺失能被感知。",
+      "visual_observations": {
+        "视觉风格": "知识口播与二维剪贴拼贴；可颂消失后留下空手",
+        "人物与物件造型": "90.75秒横带尚遮挡；91.25–91.5秒两手托住可颂；91.75秒食物半透明；92秒只剩空手。",
+        "材质与纹理": "可见蓝色纸纹或黑网格底与剪贴边缘；成片外观不证明立体折纸、实物拍摄或AI制作。",
+        "配色": "蓝底与黄色重点字／色块构成主对比，白色轮廓、白卡黑字辅助阅读；属于视觉归纳，未测量色值与面积。",
+        "构图与空间": "90.75秒横带尚遮挡；91.25–91.5秒两手托住可颂；91.75秒食物半透明；92秒只剩空手。",
+        "动效方式": "90.75秒横带尚遮挡；91.25–91.5秒两手托住可颂；91.75秒食物半透明；92秒只剩空手。",
+        "运动节奏": "先建立对象或容器，再改变状态／补文字，最后保留可读结果。同一构图里只变一个状态，观众直接看见“没有了”。留下托手很关键：它让缺失能被感知。",
+        "整体审美气质": "审美归纳：知识解释与俏皮反应并置。同一构图里只变一个状态，观众直接看见“没有了”。留下托手很关键：它让缺失能被感知。",
+        "文字与图形设计": "普通黄色底部字幕与大字／短词分层；未知具体字体名，精确中文建议后期排版。",
+        "转场与画面衔接": "白色横带先揭开托手与可颂，之后可颂淡出而手保留；这不是相机运动。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "法国问答｜可颂消失后留下空手｜视觉风格",
+        "法国问答｜可颂消失后留下空手｜人物与物件造型",
+        "法国问答｜可颂消失后留下空手｜材质与纹理",
+        "法国问答｜可颂消失后留下空手｜配色",
+        "法国问答｜可颂消失后留下空手｜构图与空间",
+        "法国问答｜可颂消失后留下空手｜动效方式",
+        "法国问答｜可颂消失后留下空手｜运动节奏",
+        "法国问答｜可颂消失后留下空手｜整体审美气质",
+        "法国问答｜可颂消失后留下空手｜文字与图形设计",
+        "法国问答｜可颂消失后留下空手｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "与新文案对应的明确人物／物件、透明剪贴素材和经核对的短文案；保留容器或人物动作，让其中的物件消失。可换成预算、机会、礼物，但要先建立“原来有”的状态。"
+      },
+      "search_aliases": [
+        "失去",
+        "取消",
+        "落空",
+        "物件消失",
+        "空手",
+        "法国高考",
+        "法欣社",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/evidence/france-exam-c04-2.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/france-exam-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/france-exam.html#france-exam-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=france-exam&case=france-exam-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/preview-web.mp4",
+        "start": 90.583333,
+        "end": 92.25,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看全片0–336.583秒1秒源PTS取样、全部候选镜段前后帧；84–93、98–102、146–155、209–215、294–301秒另看0.25秒取样。未完成播放器全程连续回看；声音按用户习惯不分析。",
+      "pending": "全片实时连续观看与精确曲线待核对；声音不分析；知识事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "france-exam-c05",
+      "film_id": "france-exam",
+      "case_id": "france-exam-c05",
+      "title": "父亲下凡＋父亲的爱",
+      "work": "法国高考｜综艺包装与 B 镜",
+      "source_range": {
+        "label": "01:37.333–01:41.125",
+        "note": "本次原片参考区间；完整同轴轻量预览",
+        "start": 97.333333,
+        "end": 101.125
+      },
+      "purpose_ids": [
+        "mood",
+        "fun"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先找人物做了什么小事，再选择夸张的英雄／救援／加冕画面；人物与结果先成立，再补标题。"
+      },
+      "observation": "从麦片资料窗换蓝底与斜向光束，长翅膀的浴袍父亲从上方进入，约99.75秒补“父亲的爱”大字。",
+      "understanding": "一份普通早餐被表现成宏大的恩赐，趣味来自情绪尺度反差；父亲不是无关贴纸，而是情绪的承载对象。",
+      "scene": "夸张感激、把情绪具象化",
+      "fun": "设计趣味归纳：父亲下凡＋父亲的爱。一份普通早餐被表现成宏大的恩赐，趣味来自情绪尺度反差；父亲不是无关贴纸，而是情绪的承载对象。",
+      "visual_observations": {
+        "视觉风格": "知识口播与二维剪贴拼贴；父亲下凡＋父亲的爱",
+        "人物与物件造型": "从麦片资料窗换蓝底与斜向光束，长翅膀的浴袍父亲从上方进入，约99.75秒补“父亲的爱”大字。",
+        "材质与纹理": "可见蓝色纸纹或黑网格底与剪贴边缘；成片外观不证明立体折纸、实物拍摄或AI制作。",
+        "配色": "蓝底与黄色重点字／色块构成主对比，白色轮廓、白卡黑字辅助阅读；属于视觉归纳，未测量色值与面积。",
+        "构图与空间": "从麦片资料窗换蓝底与斜向光束，长翅膀的浴袍父亲从上方进入，约99.75秒补“父亲的爱”大字。",
+        "动效方式": "从麦片资料窗换蓝底与斜向光束，长翅膀的浴袍父亲从上方进入，约99.75秒补“父亲的爱”大字。",
+        "运动节奏": "先建立对象或容器，再改变状态／补文字，最后保留可读结果。一份普通早餐被表现成宏大的恩赐，趣味来自情绪尺度反差；父亲不是无关贴纸，而是情绪的承载对象。",
+        "整体审美气质": "审美归纳：知识解释与俏皮反应并置。一份普通早餐被表现成宏大的恩赐，趣味来自情绪尺度反差；父亲不是无关贴纸，而是情绪的承载对象。",
+        "文字与图形设计": "普通黄色底部字幕与大字／短词分层；未知具体字体名，精确中文建议后期排版。",
+        "光影处理": "蓝底斜光束与天使父亲组合，为夸张情绪营造视觉光效；不认作实拍灯位证据。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "光影处理"
+      ],
+      "methods": [
+        "法国问答｜父亲下凡＋父亲的爱｜视觉风格",
+        "法国问答｜父亲下凡＋父亲的爱｜人物与物件造型",
+        "法国问答｜父亲下凡＋父亲的爱｜材质与纹理",
+        "法国问答｜父亲下凡＋父亲的爱｜配色",
+        "法国问答｜父亲下凡＋父亲的爱｜构图与空间",
+        "法国问答｜父亲下凡＋父亲的爱｜动效方式",
+        "法国问答｜父亲下凡＋父亲的爱｜运动节奏",
+        "法国问答｜父亲下凡＋父亲的爱｜整体审美气质",
+        "法国问答｜父亲下凡＋父亲的爱｜文字与图形设计",
+        "法国问答｜父亲下凡＋父亲的爱｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "与新文案对应的明确人物／物件、透明剪贴素材和经核对的短文案；先找人物做了什么小事，再选择夸张的英雄／救援／加冕画面；人物与结果先成立，再补标题。"
+      },
+      "search_aliases": [
+        "父亲的爱",
+        "感激",
+        "天使",
+        "夸张比喻",
+        "法国高考",
+        "法欣社",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/evidence/france-exam-c05-2.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/france-exam-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/france-exam.html#france-exam-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=france-exam&case=france-exam-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/preview-web.mp4",
+        "start": 97.333333,
+        "end": 101.125,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看全片0–336.583秒1秒源PTS取样、全部候选镜段前后帧；84–93、98–102、146–155、209–215、294–301秒另看0.25秒取样。未完成播放器全程连续回看；声音按用户习惯不分析。",
+      "pending": "全片实时连续观看与精确曲线待核对；声音不分析；知识事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "france-exam-c06",
+      "film_id": "france-exam",
+      "case_id": "france-exam-c06",
+      "title": "面粉、黄油与巨大“糖”",
+      "work": "法国高考｜综艺包装与 B 镜",
+      "source_range": {
+        "label": "01:46.500–01:51.042",
+        "note": "本次原片参考区间；完整同轴轻量预览",
+        "start": 106.5,
+        "end": 111.041667
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "整体物件固定、成分错峰出现，最后把真正要强调的一项放大，避免所有词同样大。"
+      },
+      "observation": "蓝底科普牌、可颂图、主讲人抠像组成一张板，成分词分布周边，“糖”占更大尺度。",
+      "understanding": "图上同时有整体与组成部分；字号把普通罗列变成带态度的信息层级。",
+      "scene": "解释构成、强调单个成分",
+      "fun": "设计趣味归纳：面粉、黄油与巨大“糖”。图上同时有整体与组成部分；字号把普通罗列变成带态度的信息层级。",
+      "visual_observations": {
+        "视觉风格": "知识口播与二维剪贴拼贴；面粉、黄油与巨大“糖”",
+        "人物与物件造型": "蓝底科普牌、可颂图、主讲人抠像组成一张板，成分词分布周边，“糖”占更大尺度。",
+        "材质与纹理": "可见蓝色纸纹或黑网格底与剪贴边缘；成片外观不证明立体折纸、实物拍摄或AI制作。",
+        "配色": "蓝底与黄色重点字／色块构成主对比，白色轮廓、白卡黑字辅助阅读；属于视觉归纳，未测量色值与面积。",
+        "构图与空间": "蓝底科普牌、可颂图、主讲人抠像组成一张板，成分词分布周边，“糖”占更大尺度。",
+        "整体审美气质": "审美归纳：知识解释与俏皮反应并置。图上同时有整体与组成部分；字号把普通罗列变成带态度的信息层级。",
+        "文字与图形设计": "普通黄色底部字幕与大字／短词分层；未知具体字体名，精确中文建议后期排版。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "法国问答｜面粉、黄油与巨大“糖”｜视觉风格",
+        "法国问答｜面粉、黄油与巨大“糖”｜人物与物件造型",
+        "法国问答｜面粉、黄油与巨大“糖”｜材质与纹理",
+        "法国问答｜面粉、黄油与巨大“糖”｜配色",
+        "法国问答｜面粉、黄油与巨大“糖”｜构图与空间",
+        "法国问答｜面粉、黄油与巨大“糖”｜整体审美气质",
+        "法国问答｜面粉、黄油与巨大“糖”｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "与新文案对应的明确人物／物件、透明剪贴素材和经核对的短文案；整体物件固定、成分错峰出现，最后把真正要强调的一项放大，避免所有词同样大。"
+      },
+      "search_aliases": [
+        "食材构成",
+        "成分",
+        "信息层级",
+        "法国高考",
+        "法欣社",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/evidence/france-exam-c06-2.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/france-exam-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/france-exam.html#france-exam-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=france-exam&case=france-exam-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/preview-web.mp4",
+        "start": 106.5,
+        "end": 111.041667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看全片0–336.583秒1秒源PTS取样、全部候选镜段前后帧；84–93、98–102、146–155、209–215、294–301秒另看0.25秒取样。未完成播放器全程连续回看；声音按用户习惯不分析。",
+      "pending": "全片实时连续观看与精确曲线待核对；声音不分析；知识事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "france-exam-c07",
+      "film_id": "france-exam",
+      "case_id": "france-exam-c07",
+      "title": "学生、学校与预科讲台",
+      "work": "法国高考｜综艺包装与 B 镜",
+      "source_range": {
+        "label": "02:25.625–02:34.125",
+        "note": "本次原片参考区间；完整同轴轻量预览",
+        "start": 145.625,
+        "end": 154.125
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合手续、培训、职业路径等内容。每一板只新增一个阶段或条件；学生外观、色彩与素材质感要统一。"
+      },
+      "observation": "先学生和目标学校并置，再换学生姿态与校舍；最后左边学生写字、右侧较高讲台进入，正面写“预科教育”。",
+      "understanding": "它用人和场所串起抽象过程。贴图本身不需要复杂运动，关系、先后顺序和阶段标签已经提供主要信息。",
+      "scene": "解释路径与阶段",
+      "fun": "设计趣味归纳：学生、学校与预科讲台。它用人和场所串起抽象过程。贴图本身不需要复杂运动，关系、先后顺序和阶段标签已经提供主要信息。",
+      "visual_observations": {
+        "视觉风格": "知识口播与二维剪贴拼贴；学生、学校与预科讲台",
+        "人物与物件造型": "先学生和目标学校并置，再换学生姿态与校舍；最后左边学生写字、右侧较高讲台进入，正面写“预科教育”。",
+        "材质与纹理": "可见蓝色纸纹或黑网格底与剪贴边缘；成片外观不证明立体折纸、实物拍摄或AI制作。",
+        "配色": "蓝底与黄色重点字／色块构成主对比，白色轮廓、白卡黑字辅助阅读；属于视觉归纳，未测量色值与面积。",
+        "构图与空间": "先学生和目标学校并置，再换学生姿态与校舍；最后左边学生写字、右侧较高讲台进入，正面写“预科教育”。",
+        "动效方式": "先学生和目标学校并置，再换学生姿态与校舍；最后左边学生写字、右侧较高讲台进入，正面写“预科教育”。",
+        "运动节奏": "先建立对象或容器，再改变状态／补文字，最后保留可读结果。它用人和场所串起抽象过程。贴图本身不需要复杂运动，关系、先后顺序和阶段标签已经提供主要信息。",
+        "整体审美气质": "审美归纳：知识解释与俏皮反应并置。它用人和场所串起抽象过程。贴图本身不需要复杂运动，关系、先后顺序和阶段标签已经提供主要信息。",
+        "文字与图形设计": "普通黄色底部字幕与大字／短词分层；未知具体字体名，精确中文建议后期排版。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "法国问答｜学生、学校与预科讲台｜视觉风格",
+        "法国问答｜学生、学校与预科讲台｜人物与物件造型",
+        "法国问答｜学生、学校与预科讲台｜材质与纹理",
+        "法国问答｜学生、学校与预科讲台｜配色",
+        "法国问答｜学生、学校与预科讲台｜构图与空间",
+        "法国问答｜学生、学校与预科讲台｜动效方式",
+        "法国问答｜学生、学校与预科讲台｜运动节奏",
+        "法国问答｜学生、学校与预科讲台｜整体审美气质",
+        "法国问答｜学生、学校与预科讲台｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "与新文案对应的明确人物／物件、透明剪贴素材和经核对的短文案；适合手续、培训、职业路径等内容。每一板只新增一个阶段或条件；学生外观、色彩与素材质感要统一。"
+      },
+      "search_aliases": [
+        "升学",
+        "预科",
+        "阶段",
+        "流程",
+        "学生",
+        "法国高考",
+        "法欣社",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/evidence/france-exam-c07-2.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/france-exam-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/france-exam.html#france-exam-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=france-exam&case=france-exam-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/preview-web.mp4",
+        "start": 145.625,
+        "end": 154.125,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看全片0–336.583秒1秒源PTS取样、全部候选镜段前后帧；84–93、98–102、146–155、209–215、294–301秒另看0.25秒取样。未完成播放器全程连续回看；声音按用户习惯不分析。",
+      "pending": "全片实时连续观看与精确曲线待核对；声音不分析；知识事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "france-exam-c08",
+      "film_id": "france-exam",
+      "case_id": "france-exam-c08",
+      "title": "外文先出，中文后揭晓",
+      "work": "法国高考｜综艺包装与 B 镜",
+      "source_range": {
+        "label": "03:28.833–03:34.583",
+        "note": "本次原片参考区间；完整同轴轻量预览",
+        "start": 208.833333,
+        "end": 214.583333
+      },
+      "purpose_ids": [
+        "explain",
+        "reveal",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "建立悬念与揭晓",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "可用于术语、人名和产品命名；先核对拼写与译义，文字独立后期制作。"
+      },
+      "observation": "左侧蓝底先出现右向黄签和derien，上方第二条左向黄签再进入；最终上方“不客气”，下方de rien。",
+      "understanding": "分两次给信息：先建立名字，再揭示直译。若译义一开始就全部出现，笑点的等待会减少。",
+      "scene": "词义解释与反差揭晓",
+      "fun": "设计趣味归纳：外文先出，中文后揭晓。分两次给信息：先建立名字，再揭示直译。若译义一开始就全部出现，笑点的等待会减少。",
+      "visual_observations": {
+        "视觉风格": "知识口播与二维剪贴拼贴；外文先出，中文后揭晓",
+        "人物与物件造型": "左侧蓝底先出现右向黄签和derien，上方第二条左向黄签再进入；最终上方“不客气”，下方de rien。",
+        "材质与纹理": "可见蓝色纸纹或黑网格底与剪贴边缘；成片外观不证明立体折纸、实物拍摄或AI制作。",
+        "配色": "蓝底与黄色重点字／色块构成主对比，白色轮廓、白卡黑字辅助阅读；属于视觉归纳，未测量色值与面积。",
+        "构图与空间": "左侧蓝底先出现右向黄签和derien，上方第二条左向黄签再进入；最终上方“不客气”，下方de rien。",
+        "动效方式": "左侧蓝底先出现右向黄签和derien，上方第二条左向黄签再进入；最终上方“不客气”，下方de rien。",
+        "运动节奏": "先建立对象或容器，再改变状态／补文字，最后保留可读结果。分两次给信息：先建立名字，再揭示直译。若译义一开始就全部出现，笑点的等待会减少。",
+        "整体审美气质": "审美归纳：知识解释与俏皮反应并置。分两次给信息：先建立名字，再揭示直译。若译义一开始就全部出现，笑点的等待会减少。",
+        "文字与图形设计": "普通黄色底部字幕与大字／短词分层；未知具体字体名，精确中文建议后期排版。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "法国问答｜外文先出，中文后揭晓｜视觉风格",
+        "法国问答｜外文先出，中文后揭晓｜人物与物件造型",
+        "法国问答｜外文先出，中文后揭晓｜材质与纹理",
+        "法国问答｜外文先出，中文后揭晓｜配色",
+        "法国问答｜外文先出，中文后揭晓｜构图与空间",
+        "法国问答｜外文先出，中文后揭晓｜动效方式",
+        "法国问答｜外文先出，中文后揭晓｜运动节奏",
+        "法国问答｜外文先出，中文后揭晓｜整体审美气质",
+        "法国问答｜外文先出，中文后揭晓｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "与新文案对应的明确人物／物件、透明剪贴素材和经核对的短文案；可用于术语、人名和产品命名；先核对拼写与译义，文字独立后期制作。"
+      },
+      "search_aliases": [
+        "姓名",
+        "词义",
+        "翻译",
+        "揭晓",
+        "双标签",
+        "法国高考",
+        "法欣社",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/evidence/france-exam-c08-2.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/france-exam-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/france-exam.html#france-exam-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=france-exam&case=france-exam-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/preview-web.mp4",
+        "start": 208.833333,
+        "end": 214.583333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看全片0–336.583秒1秒源PTS取样、全部候选镜段前后帧；84–93、98–102、146–155、209–215、294–301秒另看0.25秒取样。未完成播放器全程连续回看；声音按用户习惯不分析。",
+      "pending": "全片实时连续观看与精确曲线待核对；声音不分析；知识事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "france-exam-c09",
+      "film_id": "france-exam",
+      "case_id": "france-exam-c09",
+      "title": "医生“危险”与打电话小剧场",
+      "work": "法国高考｜综艺包装与 B 镜",
+      "source_range": {
+        "label": "03:43.375–04:00.417",
+        "note": "本次原片参考区间；完整同轴轻量预览",
+        "start": 223.375,
+        "end": 240.416667
+      },
+      "purpose_ids": [
+        "fun",
+        "explain"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "在文字包袱之后补“如果真的这么说会怎样”的小情境；演员、道具与动作要对应上文。"
+      },
+      "observation": "先医院、医生、danger完成角色与名字说明，再翻成“危险”；随后主讲人接电话，左侧学生配温度计，医生再出现接话。",
+      "understanding": "先让观众理解双关，再把双关带进生活场景。笑点由词语走向人物关系，形成一个短小故事。",
+      "scene": "把词义反差演成情境",
+      "fun": "设计趣味归纳：医生“危险”与打电话小剧场。先让观众理解双关，再把双关带进生活场景。笑点由词语走向人物关系，形成一个短小故事。",
+      "visual_observations": {
+        "视觉风格": "知识口播与二维剪贴拼贴；医生“危险”与打电话小剧场",
+        "人物与物件造型": "先医院、医生、danger完成角色与名字说明，再翻成“危险”；随后主讲人接电话，左侧学生配温度计，医生再出现接话。",
+        "材质与纹理": "可见蓝色纸纹或黑网格底与剪贴边缘；成片外观不证明立体折纸、实物拍摄或AI制作。",
+        "配色": "蓝底与黄色重点字／色块构成主对比，白色轮廓、白卡黑字辅助阅读；属于视觉归纳，未测量色值与面积。",
+        "构图与空间": "先医院、医生、danger完成角色与名字说明，再翻成“危险”；随后主讲人接电话，左侧学生配温度计，医生再出现接话。",
+        "整体审美气质": "审美归纳：知识解释与俏皮反应并置。先让观众理解双关，再把双关带进生活场景。笑点由词语走向人物关系，形成一个短小故事。",
+        "文字与图形设计": "普通黄色底部字幕与大字／短词分层；未知具体字体名，精确中文建议后期排版。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "法国问答｜医生“危险”与打电话小剧场｜视觉风格",
+        "法国问答｜医生“危险”与打电话小剧场｜人物与物件造型",
+        "法国问答｜医生“危险”与打电话小剧场｜材质与纹理",
+        "法国问答｜医生“危险”与打电话小剧场｜配色",
+        "法国问答｜医生“危险”与打电话小剧场｜构图与空间",
+        "法国问答｜医生“危险”与打电话小剧场｜整体审美气质",
+        "法国问答｜医生“危险”与打电话小剧场｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "与新文案对应的明确人物／物件、透明剪贴素材和经核对的短文案；在文字包袱之后补“如果真的这么说会怎样”的小情境；演员、道具与动作要对应上文。"
+      },
+      "search_aliases": [
+        "危险大夫",
+        "医生",
+        "双关",
+        "小故事",
+        "电话",
+        "法国高考",
+        "法欣社",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/evidence/france-exam-c09-3.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/france-exam-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/france-exam.html#france-exam-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=france-exam&case=france-exam-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/preview-web.mp4",
+        "start": 223.375,
+        "end": 240.416667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看全片0–336.583秒1秒源PTS取样、全部候选镜段前后帧；84–93、98–102、146–155、209–215、294–301秒另看0.25秒取样。未完成播放器全程连续回看；声音按用户习惯不分析。",
+      "pending": "全片实时连续观看与精确曲线待核对；声音不分析；知识事实未外部核查",
+      "prompt_available": true
+    },
+    {
+      "id": "france-exam-c10",
+      "film_id": "france-exam",
+      "case_id": "france-exam-c10",
+      "title": "长名字逐行直译",
+      "work": "法国高考｜综艺包装与 B 镜",
+      "source_range": {
+        "label": "04:53.208–05:00.583",
+        "note": "本次原片参考区间；完整同轴轻量预览",
+        "start": 293.208333,
+        "end": 300.583333
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合术语拆解、缩写展开、流程释义。先固定原对象，再逐行增加解释，字阶和基线保持。"
+      },
+      "observation": "左侧人物和白色全名保持，黄字先逐字写地名关系，再延续第二行称呼解释，右侧主讲人继续手势。",
+      "understanding": "固定原文作为锚点，动态解释只增不乱跳；观众能持续对照原名与解释层。",
+      "scene": "分解复杂名称、分步解释",
+      "fun": "设计趣味归纳：长名字逐行直译。固定原文作为锚点，动态解释只增不乱跳；观众能持续对照原名与解释层。",
+      "visual_observations": {
+        "视觉风格": "知识口播与二维剪贴拼贴；长名字逐行直译",
+        "人物与物件造型": "左侧人物和白色全名保持，黄字先逐字写地名关系，再延续第二行称呼解释，右侧主讲人继续手势。",
+        "材质与纹理": "可见蓝色纸纹或黑网格底与剪贴边缘；成片外观不证明立体折纸、实物拍摄或AI制作。",
+        "配色": "蓝底与黄色重点字／色块构成主对比，白色轮廓、白卡黑字辅助阅读；属于视觉归纳，未测量色值与面积。",
+        "构图与空间": "左侧人物和白色全名保持，黄字先逐字写地名关系，再延续第二行称呼解释，右侧主讲人继续手势。",
+        "动效方式": "左侧人物和白色全名保持，黄字先逐字写地名关系，再延续第二行称呼解释，右侧主讲人继续手势。",
+        "运动节奏": "先建立对象或容器，再改变状态／补文字，最后保留可读结果。固定原文作为锚点，动态解释只增不乱跳；观众能持续对照原名与解释层。",
+        "整体审美气质": "审美归纳：知识解释与俏皮反应并置。固定原文作为锚点，动态解释只增不乱跳；观众能持续对照原名与解释层。",
+        "文字与图形设计": "普通黄色底部字幕与大字／短词分层；未知具体字体名，精确中文建议后期排版。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "法国问答｜长名字逐行直译｜视觉风格",
+        "法国问答｜长名字逐行直译｜人物与物件造型",
+        "法国问答｜长名字逐行直译｜材质与纹理",
+        "法国问答｜长名字逐行直译｜配色",
+        "法国问答｜长名字逐行直译｜构图与空间",
+        "法国问答｜长名字逐行直译｜动效方式",
+        "法国问答｜长名字逐行直译｜运动节奏",
+        "法国问答｜长名字逐行直译｜整体审美气质",
+        "法国问答｜长名字逐行直译｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "与新文案对应的明确人物／物件、透明剪贴素材和经核对的短文案；适合术语拆解、缩写展开、流程释义。先固定原对象，再逐行增加解释，字阶和基线保持。"
+      },
+      "search_aliases": [
+        "长名字",
+        "直译",
+        "文字递增",
+        "术语拆解",
+        "法国高考",
+        "法欣社",
+        "综艺包装",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/evidence/france-exam-c10-2.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/france-exam-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/france-exam.html#france-exam-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=france-exam&case=france-exam-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/france-exam/preview-web.mp4",
+        "start": 293.208333,
+        "end": 300.583333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看全片0–336.583秒1秒源PTS取样、全部候选镜段前后帧；84–93、98–102、146–155、209–215、294–301秒另看0.25秒取样。未完成播放器全程连续回看；声音按用户习惯不分析。",
+      "pending": "全片实时连续观看与精确曲线待核对；声音不分析；知识事实未外部核查",
       "prompt_available": true
     },
     {

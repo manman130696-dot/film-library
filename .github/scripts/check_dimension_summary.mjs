@@ -13,7 +13,7 @@ const {MODEL:m,LIBRARY_SUMMARY:s}=context.result;
 const records=new Map(m.records.map(r=>[r.id,r]));
 assert.equal(records.size,m.records.length,'Duplicate record IDs');
 assert.equal(m.groups.length,12);
-assert.equal(s.coverage.length,28);
+assert.equal(s.coverage.length,29);
 const linked=new Set();
 for(let di=0;di<12;di++){
   assert(m.groups[di].length>0,`Empty dimension ${di}`);
@@ -32,13 +32,13 @@ for(const film of s.coverage){
   assert.equal(film.caseCount,original.cases.length);
   for(const id of film.recordIds)assert(records.has(id));
 }
-assert.equal(s.coverage.reduce((n,f)=>n+f.caseCount,0),358);
+assert.equal(s.coverage.reduce((n,f)=>n+f.caseCount,0),368);
 const paletteWindows=s.records.filter(r=>r.parentRecordId);
 assert.equal(paletteWindows.length,27);
-assert.equal(m.records.length,387);
+assert.equal(m.records.length,397);
 const reviewed=s.records.filter(r=>r.caseId&&!r.palette);
-assert.equal(reviewed.length,349);
-assert.equal(new Set(reviewed.map(r=>r.prompt)).size,349);
+assert.equal(reviewed.length,359);
+assert.equal(new Set(reviewed.map(r=>r.prompt)).size,359);
 for(const r of reviewed){
   assert.notEqual(r.scene,r.understand,`Scene duplicates benefit: ${r.id}`);
   assert.notEqual(r.fun,r.understand,`Amusement duplicates benefit: ${r.id}`);
@@ -78,4 +78,4 @@ assert.equal(records.get('AF02').playbackStart,0);
 assert.match(records.get('AF02').video,/media\/legacy\/africa\//);
 assert.equal(s.coverage.find(f=>f.id==='deepseek').recordIds.length,0);
 assert(m.groups[10].some(g=>g.ids.includes('cityride-b08')));
-console.log(`PASS: 358 source cases, 349 individual editorials, 27 palette windows; classifications, timing and source links checked.`);
+console.log(`PASS: 368 source cases, 359 individual editorials, 27 palette windows; classifications, timing and source links checked.`);

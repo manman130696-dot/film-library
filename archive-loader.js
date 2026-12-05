@@ -19,7 +19,7 @@ window.FILM_LIBRARY_READY = (async () => {
     video.subjects = [...video.categories];
     if (config.assignments[video.id]) video.categories = config.assignments[video.id];
   }
-  const entryPaths = ['entries/cityride.json', 'entries/cognition-gap.json', 'entries/casetify.json', 'entries/five-digit-rhythm.json', 'entries/amazonia.json', 'entries/ai-birds.json', 'entries/startup-debt.json', 'entries/two-million.json', 'entries/common-prosperity.json', 'entries/aesthetic-education.json', 'entries/commodity-economy.json', 'entries/business-packaging.json', 'entries/her-story.json', 'entries/ai-design.json', 'entries/xueliu.json', 'entries/spirit-motion.json'];
+  const entryPaths = ['entries/cityride.json', 'entries/cognition-gap.json', 'entries/casetify.json', 'entries/five-digit-rhythm.json', 'entries/amazonia.json', 'entries/ai-birds.json', 'entries/startup-debt.json', 'entries/two-million.json', 'entries/common-prosperity.json', 'entries/aesthetic-education.json', 'entries/commodity-economy.json', 'entries/business-packaging.json', 'entries/her-story.json', 'entries/ai-design.json', 'entries/xueliu.json', 'entries/spirit-motion.json', 'entries/france-exam.json'];
   const additions = await Promise.all(entryPaths.map(async path => {
     const addition = await fetch(new URL(path, document.baseURI));
     if (!addition.ok) throw new Error('Film entry HTTP ' + addition.status + ': ' + path);
@@ -71,7 +71,7 @@ window.FILM_LIBRARY_READY = (async () => {
     video.referenceClips = media.clips;
   }
   data.categories = config.categories;
-  data.updatedAt = '2026-12-04';
+  data.updatedAt = '2026-12-05';
   window.FILM_LIBRARY = data;
   window.FILM_PROMPTS = prompts;
   window.FILM_ASSETS = assets;
