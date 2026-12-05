@@ -26,8 +26,8 @@ jobs:
           parts=sorted(root.glob('bundle-*.part'))
           assert [p.name for p in parts]==manifest['parts']
           data=b''.join(p.read_bytes()for p in parts)
-          assert len(data)==9285012
-          assert hashlib.sha256(data).hexdigest()=='6b35555618881f4e8b443a18e3aecac3617b4288a1c1802dc8c37da691692c39'
+          assert len(data)==3929620
+          assert hashlib.sha256(data).hexdigest()=='252e7c699480a7adc2e9a6fdc2f5fae58fe68c798b3cc0e65eac2e130582469d'
           allowed=set(manifest['files'])
           assert all('source-original'not in p and not p.endswith('.zip')for p in allowed)
           with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz')as archive:
@@ -42,6 +42,7 @@ jobs:
       - name: Merge with current catalogue and rebuild all entry points
         run: |
           python3 scripts/integrate-child-funding.py .
+          python3 scripts/optimize-archive-loading.py .
           node scripts/build-reading-index.mjs
           node scripts/build-dimension-summary.mjs
           node scripts/build-reference-search.mjs
@@ -80,9 +81,9 @@ jobs:
           manifest=json.loads((root/'manifest.json').read_text())
           subprocess.run(['git','config','user.name','github-actions[bot]'],check=True)
           subprocess.run(['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'],check=True)
-          files=manifest['files']+['archive-loader.js','entries/cognition-gap.json','references/search-purpose-editorial.json','references/dimension-editorial.tsv','scripts/build-dimension-summary.mjs','.github/scripts/check_dimension_summary.mjs','README.md','read','dimensions-data.js','reference-search-data.js']
+          files=manifest['files']+['archive-loader.js','index.html','entries/cognition-gap.json','references/search-purpose-editorial.json','references/dimension-editorial.tsv','scripts/build-dimension-summary.mjs','.github/scripts/check_dimension_summary.mjs','README.md','read','dimensions-data.js','reference-search-data.js']
           subprocess.run(['git','add','--',*files],check=True)
           subprocess.run(['git','rm','--',*[str(root/p)for p in manifest['parts']]],check=True)
-          subprocess.run(['git','commit','-m','[child-funding-published] Add 17 packaging and B-roll references with cognition style comparison'],check=True)
+          subprocess.run(['git','commit','-m','[child-funding-published] Load catalogue without obsolete embedded video payloads'],check=True)
           subprocess.run(['git','push','origin','HEAD:main'],check=True)
           PYCODE
