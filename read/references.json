@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "a9b7dc8d02225c9d10b6e3b9f861fa9261ea53ed084e9af275fc1d33963a8aee",
+  "source_digest": "fc11e8c43ce85cc7526155499f7b4a5552733fbcced89db470a5bd370adddee7",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 388,
+  "entry_count": 400,
   "entries": [
     {
       "id": "travel-card",
@@ -21609,6 +21609,849 @@
         "video_url": "https://manman130696-dot.github.io/film-library/reports/cityride/preview-web.mp4",
         "start": 138.171505,
         "end": 139.305973,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "death-pepper-c01",
+      "film_id": "death-pepper",
+      "case_id": "death-pepper-c01",
+      "title": "通天河：把驱水放大成情境故事",
+      "work": "这是世界上最辣的死神辣椒，它有一个诡异的现象｜包装与B镜",
+      "source_range": {
+        "label": "00:53.453–01:01.061",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 53.453,
+        "end": 61.061
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "保持“驱开水”的关系，把小现象放大成可想象的事件。"
+      },
+      "observation": "河边人物拿出辣椒、转身撒向河面，随后出现河水分开的夸张结果。",
+      "understanding": "保持“驱开水”的关系，把小现象放大成可想象的事件。",
+      "scene": "科普、比喻、影响范围从小到大。",
+      "fun": "熟悉情境与实验逻辑相接，笑点帮助记住现象。",
+      "visual_observations": {
+        "视觉风格": "河边人物拿出辣椒、转身撒向河面，随后出现河水分开的夸张结果。；保持“驱开水”的关系，把小现象放大成可想象的事件。",
+        "人物与物件造型": "河边人物拿出辣椒、转身撒向河面，随后出现河水分开的夸张结果。；保持“驱开水”的关系，把小现象放大成可想象的事件。",
+        "构图与空间": "河边人物拿出辣椒、转身撒向河面，随后出现河水分开的夸张结果。；保持“驱开水”的关系，把小现象放大成可想象的事件。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间"
+      ],
+      "methods": [
+        "通天河：把驱水放大成情境故事｜视觉风格",
+        "通天河：把驱水放大成情境故事｜人物与物件造型",
+        "通天河：把驱水放大成情境故事｜构图与空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作对应的人物／物件素材、准确标签和明确的对象关系；科普、比喻、影响范围从小到大。"
+      },
+      "search_aliases": [
+        "夸张比喻",
+        "情境B镜",
+        "规模放大",
+        "死神辣椒",
+        "旁白结合B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/evidence/death-pepper-c01-1.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/death-pepper-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/death-pepper.html#death-pepper-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=death-pepper&case=death-pepper-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/preview-web.mp4",
+        "start": 53.453,
+        "end": 61.061,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "death-pepper-c02",
+      "film_id": "death-pepper",
+      "case_id": "death-pepper-c02",
+      "title": "吸走还是推开：保留对象，改变箭头",
+      "work": "这是世界上最辣的死神辣椒，它有一个诡异的现象｜包装与B镜",
+      "source_range": {
+        "label": "01:01.595–01:10.938",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 61.595,
+        "end": 70.938
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用同一对象上的方向变化让解释差别可见。"
+      },
+      "observation": "主讲人旁出现同一实验小窗，方向箭头区分向内的直觉和向外的解释。",
+      "understanding": "用同一对象上的方向变化让解释差别可见。",
+      "scene": "纠正误解、方向关系、因果解释。",
+      "fun": "人物反应与图形方向的反转共同形成揭示。",
+      "visual_observations": {
+        "构图与空间": "主讲人旁出现同一实验小窗，方向箭头区分向内的直觉和向外的解释。；用同一对象上的方向变化让解释差别可见。",
+        "文字与图形设计": "主讲人旁出现同一实验小窗，方向箭头区分向内的直觉和向外的解释。；用同一对象上的方向变化让解释差别可见。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "吸走还是推开：保留对象，改变箭头｜构图与空间",
+        "吸走还是推开：保留对象，改变箭头｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作对应的人物／物件素材、准确标签和明确的对象关系；纠正误解、方向关系、因果解释。"
+      },
+      "search_aliases": [
+        "方向箭头",
+        "纠正直觉",
+        "关系可视化",
+        "死神辣椒",
+        "旁白结合B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/evidence/death-pepper-c02-1.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/death-pepper-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/death-pepper.html#death-pepper-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=death-pepper&case=death-pepper-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/preview-web.mp4",
+        "start": 61.595,
+        "end": 70.938,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "death-pepper-c03",
+      "film_id": "death-pepper",
+      "case_id": "death-pepper-c03",
+      "title": "四格蔬菜：连续列举变成同时比较",
+      "work": "这是世界上最辣的死神辣椒，它有一个诡异的现象｜包装与B镜",
+      "source_range": {
+        "label": "01:38.732–01:45.239",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 98.732,
+        "end": 105.239
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把连续听到的对象放到可同时查看的面板中，减少记忆负担。"
+      },
+      "observation": "土豆、蘑菇、秋葵与辣椒实验依次进入四格，名称标签保留，共同背景保持可比。",
+      "understanding": "把连续听到的对象放到可同时查看的面板中，减少记忆负担。",
+      "scene": "多项对比、效果测试、方案比较。",
+      "fun": "逐格补齐形成期待，最后一眼读出差别。",
+      "visual_observations": {
+        "构图与空间": "土豆、蘑菇、秋葵与辣椒实验依次进入四格，名称标签保留，共同背景保持可比。；把连续听到的对象放到可同时查看的面板中，减少记忆负担。",
+        "文字与图形设计": "土豆、蘑菇、秋葵与辣椒实验依次进入四格，名称标签保留，共同背景保持可比。；把连续听到的对象放到可同时查看的面板中，减少记忆负担。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "四格蔬菜：连续列举变成同时比较｜构图与空间",
+        "四格蔬菜：连续列举变成同时比较｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作对应的人物／物件素材、准确标签和明确的对象关系；多项对比、效果测试、方案比较。"
+      },
+      "search_aliases": [
+        "四格比较",
+        "蔬菜标签",
+        "统一基底",
+        "死神辣椒",
+        "旁白结合B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/evidence/death-pepper-c03-1.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/death-pepper-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/death-pepper.html#death-pepper-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=death-pepper&case=death-pepper-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/preview-web.mp4",
+        "start": 98.732,
+        "end": 105.239,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "death-pepper-c04",
+      "film_id": "death-pepper",
+      "case_id": "death-pepper-c04",
+      "title": "不同辣椒：固定实验基底与圆形品名标",
+      "work": "这是世界上最辣的死神辣椒，它有一个诡异的现象｜包装与B镜",
+      "source_range": {
+        "label": "02:26.680–02:46.066",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 146.68,
+        "end": 166.066
+      },
+      "purpose_ids": [
+        "compare",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "稳定构图让观众只关注对象和结果差异。"
+      },
+      "observation": "培养皿俯拍反复换入辣椒，侧边同模板圆形图标、品名和颜色跟随对象更换。",
+      "understanding": "稳定构图让观众只关注对象和结果差异。",
+      "scene": "连续测试、产品分档、样本介绍。",
+      "fun": "重复规则使更换对象有节奏，结果差异本身成为重音。",
+      "visual_observations": {
+        "配色": "培养皿俯拍反复换入辣椒，侧边同模板圆形图标、品名和颜色跟随对象更换。；稳定构图让观众只关注对象和结果差异。",
+        "构图与空间": "培养皿俯拍反复换入辣椒，侧边同模板圆形图标、品名和颜色跟随对象更换。；稳定构图让观众只关注对象和结果差异。",
+        "文字与图形设计": "培养皿俯拍反复换入辣椒，侧边同模板圆形图标、品名和颜色跟随对象更换。；稳定构图让观众只关注对象和结果差异。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "不同辣椒：固定实验基底与圆形品名标｜配色",
+        "不同辣椒：固定实验基底与圆形品名标｜构图与空间",
+        "不同辣椒：固定实验基底与圆形品名标｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作对应的人物／物件素材、准确标签和明确的对象关系；连续测试、产品分档、样本介绍。"
+      },
+      "search_aliases": [
+        "圆形标识",
+        "品种比较",
+        "黑底实验",
+        "死神辣椒",
+        "旁白结合B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/evidence/death-pepper-c04-1.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/death-pepper-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/death-pepper.html#death-pepper-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=death-pepper&case=death-pepper-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/preview-web.mp4",
+        "start": 146.68,
+        "end": 166.066,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "death-pepper-c05",
+      "film_id": "death-pepper",
+      "case_id": "death-pepper-c05",
+      "title": "从水杯到表层：用尺度变化引入概念",
+      "work": "这是世界上最辣的死神辣椒，它有一个诡异的现象｜包装与B镜",
+      "source_range": {
+        "label": "04:59.333–05:07.107",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 299.333,
+        "end": 307.107
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "由整体对象缩小到需要解释的一层，给新名词建立空间位置。"
+      },
+      "observation": "窗边水杯先建立熟悉对象，继而出现蓝色水面与微观球体示意，橙色表层成为重点。",
+      "understanding": "由整体对象缩小到需要解释的一层，给新名词建立空间位置。",
+      "scene": "微观解释、结构介绍、从整体到局部。",
+      "fun": "熟悉物件通向陌生尺度带来探索感。",
+      "visual_observations": {
+        "视觉风格": "窗边水杯先建立熟悉对象，继而出现蓝色水面与微观球体示意，橙色表层成为重点。；由整体对象缩小到需要解释的一层，给新名词建立空间位置。",
+        "配色": "窗边水杯先建立熟悉对象，继而出现蓝色水面与微观球体示意，橙色表层成为重点。；由整体对象缩小到需要解释的一层，给新名词建立空间位置。",
+        "构图与空间": "窗边水杯先建立熟悉对象，继而出现蓝色水面与微观球体示意，橙色表层成为重点。；由整体对象缩小到需要解释的一层，给新名词建立空间位置。",
+        "文字与图形设计": "窗边水杯先建立熟悉对象，继而出现蓝色水面与微观球体示意，橙色表层成为重点。；由整体对象缩小到需要解释的一层，给新名词建立空间位置。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "从水杯到表层：用尺度变化引入概念｜视觉风格",
+        "从水杯到表层：用尺度变化引入概念｜配色",
+        "从水杯到表层：用尺度变化引入概念｜构图与空间",
+        "从水杯到表层：用尺度变化引入概念｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作对应的人物／物件素材、准确标签和明确的对象关系；微观解释、结构介绍、从整体到局部。"
+      },
+      "search_aliases": [
+        "微观示意",
+        "表层强调",
+        "尺度转换",
+        "死神辣椒",
+        "旁白结合B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/evidence/death-pepper-c05-1.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/death-pepper-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/death-pepper.html#death-pepper-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=death-pepper&case=death-pepper-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/preview-web.mp4",
+        "start": 299.333,
+        "end": 307.107,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "death-pepper-c06",
+      "film_id": "death-pepper",
+      "case_id": "death-pepper-c06",
+      "title": "肥皂拟人：脸部贴图、弧线与覆盖层",
+      "work": "这是世界上最辣的死神辣椒，它有一个诡异的现象｜包装与B镜",
+      "source_range": {
+        "label": "05:25.425–05:33.400",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 325.425,
+        "end": 333.4
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把覆盖与挤开转成能看见的面积变化，贴图提供拟人回应。"
+      },
+      "observation": "地砖上肥皂保持位置；白色弧线与人脸贴图出现，随后半透明区域覆盖周围。",
+      "understanding": "把覆盖与挤开转成能看见的面积变化，贴图提供拟人回应。",
+      "scene": "覆盖范围、对象关系、生活类比。",
+      "fun": "把水的状态拟人成主动请求，使抽象过程具有角色感。",
+      "visual_observations": {
+        "人物与物件造型": "地砖上肥皂保持位置；白色弧线与人脸贴图出现，随后半透明区域覆盖周围。；把覆盖与挤开转成能看见的面积变化，贴图提供拟人回应。",
+        "构图与空间": "地砖上肥皂保持位置；白色弧线与人脸贴图出现，随后半透明区域覆盖周围。；把覆盖与挤开转成能看见的面积变化，贴图提供拟人回应。",
+        "动效方式": "地砖上肥皂保持位置；白色弧线与人脸贴图出现，随后半透明区域覆盖周围。；把覆盖与挤开转成能看见的面积变化，贴图提供拟人回应。",
+        "文字与图形设计": "地砖上肥皂保持位置；白色弧线与人脸贴图出现，随后半透明区域覆盖周围。；把覆盖与挤开转成能看见的面积变化，贴图提供拟人回应。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "肥皂拟人：脸部贴图、弧线与覆盖层｜人物与物件造型",
+        "肥皂拟人：脸部贴图、弧线与覆盖层｜构图与空间",
+        "肥皂拟人：脸部贴图、弧线与覆盖层｜动效方式",
+        "肥皂拟人：脸部贴图、弧线与覆盖层｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作对应的人物／物件素材、准确标签和明确的对象关系；覆盖范围、对象关系、生活类比。"
+      },
+      "search_aliases": [
+        "物件拟人",
+        "覆盖表面",
+        "人脸贴图",
+        "死神辣椒",
+        "旁白结合B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/evidence/death-pepper-c06-1.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/death-pepper-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/death-pepper.html#death-pepper-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=death-pepper&case=death-pepper-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/preview-web.mp4",
+        "start": 325.425,
+        "end": 333.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "death-pepper-c07",
+      "film_id": "death-pepper",
+      "case_id": "death-pepper-c07",
+      "title": "四种粉末：统一盘面与短标签",
+      "work": "这是世界上最辣的死神辣椒，它有一个诡异的现象｜包装与B镜",
+      "source_range": {
+        "label": "05:41.742–05:51.000",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 341.742,
+        "end": 351
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "统一容器、尺度与标签，让列表可以横向查看。"
+      },
+      "observation": "胡椒、咖啡、可可、眼影粉逐格补齐，黑盘与暖色名称保持统一。",
+      "understanding": "统一容器、尺度与标签，让列表可以横向查看。",
+      "scene": "材料列举、多方案展示、实验归纳。",
+      "fun": "同一规则下不断换对象，信息累积形成满足感。",
+      "visual_observations": {
+        "配色": "胡椒、咖啡、可可、眼影粉逐格补齐，黑盘与暖色名称保持统一。；统一容器、尺度与标签，让列表可以横向查看。",
+        "构图与空间": "胡椒、咖啡、可可、眼影粉逐格补齐，黑盘与暖色名称保持统一。；统一容器、尺度与标签，让列表可以横向查看。",
+        "文字与图形设计": "胡椒、咖啡、可可、眼影粉逐格补齐，黑盘与暖色名称保持统一。；统一容器、尺度与标签，让列表可以横向查看。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "四种粉末：统一盘面与短标签｜配色",
+        "四种粉末：统一盘面与短标签｜构图与空间",
+        "四种粉末：统一盘面与短标签｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作对应的人物／物件素材、准确标签和明确的对象关系；材料列举、多方案展示、实验归纳。"
+      },
+      "search_aliases": [
+        "四格面板",
+        "材料比较",
+        "统一标签",
+        "死神辣椒",
+        "旁白结合B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/evidence/death-pepper-c07-1.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/death-pepper-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/death-pepper.html#death-pepper-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=death-pepper&case=death-pepper-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/preview-web.mp4",
+        "start": 341.742,
+        "end": 351,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "death-pepper-c08",
+      "film_id": "death-pepper",
+      "case_id": "death-pepper-c08",
+      "title": "桑拿房比喻：把占位关系变成人物动作",
+      "work": "这是世界上最辣的死神辣椒，它有一个诡异的现象｜包装与B镜",
+      "source_range": {
+        "label": "06:02.930–06:06.600",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 362.93,
+        "end": 366.6
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物之间争夺空间对应材料的铺展与挤开，保留关系而更换情境。"
+      },
+      "observation": "桑拿房座位间人物移动，头上叠表面能高／低标签，以让位和占位解释关系。",
+      "understanding": "人物之间争夺空间对应材料的铺展与挤开，保留关系而更换情境。",
+      "scene": "竞争、资源占位、挤出效应。",
+      "fun": "荒诞情境让概念拥有可记住的角色与动作。",
+      "visual_observations": {
+        "人物与物件造型": "桑拿房座位间人物移动，头上叠表面能高／低标签，以让位和占位解释关系。；人物之间争夺空间对应材料的铺展与挤开，保留关系而更换情境。",
+        "构图与空间": "桑拿房座位间人物移动，头上叠表面能高／低标签，以让位和占位解释关系。；人物之间争夺空间对应材料的铺展与挤开，保留关系而更换情境。",
+        "文字与图形设计": "桑拿房座位间人物移动，头上叠表面能高／低标签，以让位和占位解释关系。；人物之间争夺空间对应材料的铺展与挤开，保留关系而更换情境。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "桑拿房比喻：把占位关系变成人物动作｜人物与物件造型",
+        "桑拿房比喻：把占位关系变成人物动作｜构图与空间",
+        "桑拿房比喻：把占位关系变成人物动作｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作对应的人物／物件素材、准确标签和明确的对象关系；竞争、资源占位、挤出效应。"
+      },
+      "search_aliases": [
+        "占位比喻",
+        "角色标签",
+        "关系小故事",
+        "死神辣椒",
+        "旁白结合B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/evidence/death-pepper-c08-1.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/death-pepper-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/death-pepper.html#death-pepper-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=death-pepper&case=death-pepper-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/preview-web.mp4",
+        "start": 362.93,
+        "end": 366.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "death-pepper-c09",
+      "film_id": "death-pepper",
+      "case_id": "death-pepper-c09",
+      "title": "科学之门：把抽象动词做成场景",
+      "work": "这是世界上最辣的死神辣椒，它有一个诡异的现象｜包装与B镜",
+      "source_range": {
+        "label": "07:33.520–07:40.928",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 453.52,
+        "end": 460.928
+      },
+      "purpose_ids": [
+        "reveal",
+        "mood"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "门、光与人物站位承接“推开科学之门”的说法，连接日常观察与研究。"
+      },
+      "observation": "年代场景女性站在金光门口，随后回到研究桌与年长女性形象。",
+      "understanding": "门、光与人物站位承接“推开科学之门”的说法，连接日常观察与研究。",
+      "scene": "发现、突破、开启新阶段。",
+      "fun": "用具体门口回应抽象说法，现实处境获得更大的视觉尺度。",
+      "visual_observations": {
+        "视觉风格": "年代场景女性站在金光门口，随后回到研究桌与年长女性形象。；门、光与人物站位承接“推开科学之门”的说法，连接日常观察与研究。",
+        "人物与物件造型": "年代场景女性站在金光门口，随后回到研究桌与年长女性形象。；门、光与人物站位承接“推开科学之门”的说法，连接日常观察与研究。",
+        "配色": "年代场景女性站在金光门口，随后回到研究桌与年长女性形象。；门、光与人物站位承接“推开科学之门”的说法，连接日常观察与研究。",
+        "光影处理": "年代场景女性站在金光门口，随后回到研究桌与年长女性形象。；门、光与人物站位承接“推开科学之门”的说法，连接日常观察与研究。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "光影处理"
+      ],
+      "methods": [
+        "科学之门：把抽象动词做成场景｜视觉风格",
+        "科学之门：把抽象动词做成场景｜人物与物件造型",
+        "科学之门：把抽象动词做成场景｜配色",
+        "科学之门：把抽象动词做成场景｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作对应的人物／物件素材、准确标签和明确的对象关系；发现、突破、开启新阶段。"
+      },
+      "search_aliases": [
+        "视觉重构",
+        "动词具象化",
+        "门口金光",
+        "死神辣椒",
+        "旁白结合B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/evidence/death-pepper-c09-1.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/death-pepper-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/death-pepper.html#death-pepper-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=death-pepper&case=death-pepper-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/preview-web.mp4",
+        "start": 453.52,
+        "end": 460.928,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "death-pepper-c10",
+      "film_id": "death-pepper",
+      "case_id": "death-pepper-c10",
+      "title": "写信到读信：研究获得回应的过程",
+      "work": "这是世界上最辣的死神辣椒，它有一个诡异的现象｜包装与B镜",
+      "source_range": {
+        "label": "07:47.668–07:56.577",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 467.668,
+        "end": 476.577
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把研究被看见拆成记录、传递、阅读与回应。"
+      },
+      "observation": "女性伏案写信，男性姓名卡与读信场景依次出现，暖色木桌和纸张统一年代质感。",
+      "understanding": "把研究被看见拆成记录、传递、阅读与回应。",
+      "scene": "过程讲述、沟通、成果被认可。",
+      "fun": "让抽象的学术交流成为有动作、对象和回应的小故事。",
+      "visual_observations": {
+        "视觉风格": "女性伏案写信，男性姓名卡与读信场景依次出现，暖色木桌和纸张统一年代质感。；把研究被看见拆成记录、传递、阅读与回应。",
+        "材质与纹理": "女性伏案写信，男性姓名卡与读信场景依次出现，暖色木桌和纸张统一年代质感。；把研究被看见拆成记录、传递、阅读与回应。",
+        "构图与空间": "女性伏案写信，男性姓名卡与读信场景依次出现，暖色木桌和纸张统一年代质感。；把研究被看见拆成记录、传递、阅读与回应。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "构图与空间"
+      ],
+      "methods": [
+        "写信到读信：研究获得回应的过程｜视觉风格",
+        "写信到读信：研究获得回应的过程｜材质与纹理",
+        "写信到读信：研究获得回应的过程｜构图与空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作对应的人物／物件素材、准确标签和明确的对象关系；过程讲述、沟通、成果被认可。"
+      },
+      "search_aliases": [
+        "写信读信",
+        "研究过程",
+        "年代图卡",
+        "死神辣椒",
+        "旁白结合B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/evidence/death-pepper-c10-1.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/death-pepper-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/death-pepper.html#death-pepper-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=death-pepper&case=death-pepper-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/preview-web.mp4",
+        "start": 467.668,
+        "end": 476.577,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "death-pepper-c11",
+      "film_id": "death-pepper",
+      "case_id": "death-pepper-c11",
+      "title": "论文与14：用图卡压缩成果数量",
+      "work": "这是世界上最辣的死神辣椒，它有一个诡异的现象｜包装与B镜",
+      "source_range": {
+        "label": "08:08.522–08:10.524",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 488.522,
+        "end": 490.524
+      },
+      "purpose_ids": [
+        "emphasize",
+        "explain"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "纸页指明成果对象，数字承担数量重点，避免逐项列举。"
+      },
+      "observation": "暗底上多张论文页并列交叠，大号数字14占据视觉中心。",
+      "understanding": "纸页指明成果对象，数字承担数量重点，避免逐项列举。",
+      "scene": "成果总结、数量强调、报告归纳。",
+      "fun": "资料由少到多的排布与大数字形成成果感。",
+      "visual_observations": {
+        "材质与纹理": "暗底上多张论文页并列交叠，大号数字14占据视觉中心。；纸页指明成果对象，数字承担数量重点，避免逐项列举。",
+        "构图与空间": "暗底上多张论文页并列交叠，大号数字14占据视觉中心。；纸页指明成果对象，数字承担数量重点，避免逐项列举。",
+        "文字与图形设计": "暗底上多张论文页并列交叠，大号数字14占据视觉中心。；纸页指明成果对象，数字承担数量重点，避免逐项列举。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "论文与14：用图卡压缩成果数量｜材质与纹理",
+        "论文与14：用图卡压缩成果数量｜构图与空间",
+        "论文与14：用图卡压缩成果数量｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作对应的人物／物件素材、准确标签和明确的对象关系；成果总结、数量强调、报告归纳。"
+      },
+      "search_aliases": [
+        "论文图卡",
+        "数量强调",
+        "资料交叠",
+        "死神辣椒",
+        "旁白结合B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/evidence/death-pepper-c11-1.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/death-pepper-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/death-pepper.html#death-pepper-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=death-pepper&case=death-pepper-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/preview-web.mp4",
+        "start": 488.522,
+        "end": 490.524,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
+      "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "death-pepper-c12",
+      "film_id": "death-pepper",
+      "case_id": "death-pepper-c12",
+      "title": "水面之下：主题意象收束",
+      "work": "这是世界上最辣的死神辣椒，它有一个诡异的现象｜包装与B镜",
+      "source_range": {
+        "label": "08:35.249–08:40.020",
+        "note": "归档案例定位范围，可能包含多镜头或多次出现；未在本轮重测边界",
+        "start": 515.249,
+        "end": 520.02
+      },
+      "purpose_ids": [
+        "mood",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "复用水的意象，把实验物件提升为全文主题连接。"
+      },
+      "observation": "蓝色水下光线与暗部形成深浅对照，对应片内“表面之下”的主题说法。",
+      "understanding": "复用水的意象，把实验物件提升为全文主题连接。",
+      "scene": "主题结尾、由小见大、情绪收束。",
+      "fun": "让语言转义与熟悉材质相接，结尾保留想象。",
+      "visual_observations": {
+        "视觉风格": "蓝色水下光线与暗部形成深浅对照，对应片内“表面之下”的主题说法。；复用水的意象，把实验物件提升为全文主题连接。",
+        "配色": "蓝色水下光线与暗部形成深浅对照，对应片内“表面之下”的主题说法。；复用水的意象，把实验物件提升为全文主题连接。",
+        "光影处理": "蓝色水下光线与暗部形成深浅对照，对应片内“表面之下”的主题说法。；复用水的意象，把实验物件提升为全文主题连接。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "光影处理"
+      ],
+      "methods": [
+        "水面之下：主题意象收束｜视觉风格",
+        "水面之下：主题意象收束｜配色",
+        "水面之下：主题意象收束｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作对应的人物／物件素材、准确标签和明确的对象关系；主题结尾、由小见大、情绪收束。"
+      },
+      "search_aliases": [
+        "水下光线",
+        "主题回扣",
+        "蓝色氛围",
+        "死神辣椒",
+        "旁白结合B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/evidence/death-pepper-c12-1.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/death-pepper-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/death-pepper.html#death-pepper-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=death-pepper&case=death-pepper-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/death-pepper/preview-web.mp4",
+        "start": 515.249,
+        "end": 520.02,
         "preview_covers_range": true,
         "note": "视频按文件内时间播放；原片定位时间另列。"
       },
