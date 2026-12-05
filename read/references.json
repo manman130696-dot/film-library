@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "cbf3c572ee17cf6dbadba645368b9ccb71016a9853b740ff6344837f02ea9ad6",
+  "source_digest": "2c6b31145c242bfde91ed081b744e6aaed38663fa28d6b521c1463822fd6c46c",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 417,
+  "entry_count": 426,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,688 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "company-illness-c01",
+      "film_id": "company-illness",
+      "case_id": "company-illness-c01",
+      "title": "人物卡",
+      "work": "这家公司的人都有“病”",
+      "source_range": {
+        "label": "00:08.367–00:09.767",
+        "note": "原片同轴时间，完整720×540轻量预览",
+        "start": 8.366667,
+        "end": 9.766667
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让观众快速记住人物；真实人物姿态配猫脸和大名，建立轻松人物感。"
+      },
+      "observation": "实拍姿态→粗白描边→粉色纹理与猫脸→大号名字",
+      "understanding": "让观众快速记住人物：实拍姿态→粗白描边→粉色纹理与猫脸→大号名字",
+      "scene": "团队介绍、人物首次登场和性格短卡。",
+      "fun": "真实人物姿态配猫脸和大名，建立轻松人物感。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "照片抠像与粉色编辑拼贴。",
+        "人物与物件造型": "人物沿用靠坐姿态，外缘有粗白色轮廓。",
+        "材质与纹理": "背景呈粉色纸纹或刷痕，人物层边缘清楚。",
+        "配色": "粉色背景、白轮廓和洋红名字形成分工。",
+        "构图与空间": "人物位于前层，名字横跨下部，猫脸退居后方。",
+        "文字与图形设计": "yoyo大号手写感字形独立于底部常规字幕。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "这家公司的人都有病｜人物卡｜视觉风格",
+        "这家公司的人都有病｜人物卡｜人物与物件造型",
+        "这家公司的人都有病｜人物卡｜材质与纹理",
+        "这家公司的人都有病｜人物卡｜配色",
+        "这家公司的人都有病｜人物卡｜构图与空间",
+        "这家公司的人都有病｜人物卡｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的对应人物、工位或产品素材；按本条新作建议设计，参考原片不自动成为生成输入。"
+      },
+      "search_aliases": [
+        "这家公司的人都有病",
+        "同作者：欠下80w",
+        "人物卡",
+        "人物识别",
+        "综艺包装",
+        "照片抠像",
+        "粉色拼贴"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/evidence/company-illness-c01-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/company-illness-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/company-illness.html#company-illness-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=company-illness&case=company-illness-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/preview-web.mp4",
+        "start": 8.366667,
+        "end": 9.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": "连续动态审看、精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "company-illness-c02",
+      "film_id": "company-illness",
+      "case_id": "company-illness-c02",
+      "title": "重复心声",
+      "work": "这家公司的人都有“病”",
+      "source_range": {
+        "label": "00:18.700–00:21.133",
+        "note": "原片同轴时间，完整720×540轻量预览",
+        "start": 18.7,
+        "end": 21.133333
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让未说出口的状态被看见；人物仍在工作，头顶心声形成另一层吐槽。"
+      },
+      "observation": "头顶短句从少到多出现，人物脸与电脑仍保留",
+      "understanding": "让未说出口的状态被看见：头顶短句从少到多出现，人物脸与电脑仍保留",
+      "scene": "隐含心声、躲避、尴尬或自嘲状态。",
+      "fun": "人物仍在工作，头顶心声形成另一层吐槽。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "短句围绕人物头顶，电脑与脸仍可读。",
+        "动效方式": "看不见我字样从少到多累积，前项保持。",
+        "运动节奏": "0.2秒局部序列显示文字在18.7秒附近开始增加，随后形成密集层。",
+        "文字与图形设计": "同一句话使用不同字号，主要阅读区位于头部周围。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "这家公司的人都有病｜重复心声｜构图与空间",
+        "这家公司的人都有病｜重复心声｜动效方式",
+        "这家公司的人都有病｜重复心声｜运动节奏",
+        "这家公司的人都有病｜重复心声｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的对应人物、工位或产品素材；按本条新作建议设计，参考原片不自动成为生成输入。"
+      },
+      "search_aliases": [
+        "这家公司的人都有病",
+        "同作者：欠下80w",
+        "重复心声",
+        "心声可视化",
+        "重复文字",
+        "综艺吐槽"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/evidence/company-illness-c02-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/company-illness-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/company-illness.html#company-illness-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=company-illness&case=company-illness-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/preview-web.mp4",
+        "start": 18.7,
+        "end": 21.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": "连续动态审看、精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "company-illness-c03",
+      "film_id": "company-illness",
+      "case_id": "company-illness-c03",
+      "title": "姿态比喻与示意图",
+      "work": "这家公司的人都有“病”",
+      "source_range": {
+        "label": "00:22.900–00:27.400",
+        "note": "原片同轴时间，完整720×540轻量预览",
+        "start": 22.9,
+        "end": 27.4
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把抽象姿态变成直观而有趣的画面；弯曲虾形让姿态比喻直接可认，蓝白示意再补解释。"
+      },
+      "observation": "保持原沙发与电脑，将主体换成卡通虾；虾前倾后追加蓝白脊柱示意",
+      "understanding": "把抽象姿态变成直观而有趣的画面：保持原沙发与电脑，将主体换成卡通虾；虾前倾后追加蓝白脊柱示意",
+      "scene": "姿态或状态难以直说，需要直观比喻与轻量示意。",
+      "fun": "弯曲虾形让姿态比喻直接可认，蓝白示意再补解释。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "真人场景与二维插画合成的姿态比喻。",
+        "人物与物件造型": "卡通虾的弧形身体对应原人物蜷坐姿态。",
+        "配色": "虾的暖橙红与脊柱的蓝白发光示意区分两层含义。",
+        "构图与空间": "沙发、电脑、毯子位置保持，主体仅在原人物占位替换。",
+        "动效方式": "先显示虾并前倾抬回，后在躯干追加脊柱图层。",
+        "运动节奏": "22.9秒先认出比喻，26.1–26.3秒附近从无脊柱到有脊柱，分阶段补信息。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "methods": [
+        "这家公司的人都有病｜姿态比喻与示意图｜视觉风格",
+        "这家公司的人都有病｜姿态比喻与示意图｜人物与物件造型",
+        "这家公司的人都有病｜姿态比喻与示意图｜配色",
+        "这家公司的人都有病｜姿态比喻与示意图｜构图与空间",
+        "这家公司的人都有病｜姿态比喻与示意图｜动效方式",
+        "这家公司的人都有病｜姿态比喻与示意图｜运动节奏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的对应人物、工位或产品素材；按本条新作建议设计，参考原片不自动成为生成输入。"
+      },
+      "search_aliases": [
+        "这家公司的人都有病",
+        "同作者：欠下80w",
+        "姿态比喻与示意图",
+        "辅助理解",
+        "比喻B镜",
+        "实拍插画合成",
+        "状态替换"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/evidence/company-illness-c03-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/company-illness-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/company-illness.html#company-illness-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=company-illness&case=company-illness-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/preview-web.mp4",
+        "start": 22.9,
+        "end": 27.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": "连续动态审看、精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "company-illness-c04",
+      "film_id": "company-illness",
+      "case_id": "company-illness-c04",
+      "title": "前情回顾",
+      "work": "这家公司的人都有“病”",
+      "source_range": {
+        "label": "00:31.767–00:33.967",
+        "note": "原片同轴时间，完整720×540轻量预览",
+        "start": 31.766667,
+        "end": 33.966667
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "补充来由同时保持人物互动；旧情节在小窗补齐，当前两人互动不中断。"
+      },
+      "observation": "双人实拍保留，左上方出现撕边回顾小窗",
+      "understanding": "补充来由同时保持人物互动：双人实拍保留，左上方出现撕边回顾小窗",
+      "scene": "补前情但仍需保留当前互动。",
+      "fun": "旧情节在小窗补齐，当前两人互动不中断。（设计作用归纳）",
+      "visual_observations": {
+        "材质与纹理": "回顾画面带撕纸状白边。",
+        "构图与空间": "女子背影和老板保留在主实拍中，回顾窗口占左上留白。",
+        "文字与图形设计": "小窗与底部上期换椅子字幕对应，区分当前现场和回顾材料。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "这家公司的人都有病｜前情回顾｜材质与纹理",
+        "这家公司的人都有病｜前情回顾｜构图与空间",
+        "这家公司的人都有病｜前情回顾｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的对应人物、工位或产品素材；按本条新作建议设计，参考原片不自动成为生成输入。"
+      },
+      "search_aliases": [
+        "这家公司的人都有病",
+        "同作者：欠下80w",
+        "前情回顾",
+        "回顾小窗",
+        "撕纸边框",
+        "信息补充"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/evidence/company-illness-c04-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/company-illness-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/company-illness.html#company-illness-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=company-illness&case=company-illness-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/preview-web.mp4",
+        "start": 31.766667,
+        "end": 33.966667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": "连续动态审看、精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "company-illness-c05",
+      "film_id": "company-illness",
+      "case_id": "company-illness-c05",
+      "title": "安装动作快段",
+      "work": "这家公司的人都有“病”",
+      "source_range": {
+        "label": "00:44.333–01:01.233",
+        "note": "原片同轴时间，完整720×540轻量预览",
+        "start": 44.333333,
+        "end": 61.233333
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让安装过程和产品状态变化可读；密集操作后以手握边缘落定，动作重音有结果。"
+      },
+      "observation": "到货→零件全貌→接口固定→挂屏→转动调节→手握边缘收尾",
+      "understanding": "让安装过程和产品状态变化可读：到货→零件全貌→接口固定→挂屏→转动调节→手握边缘收尾",
+      "scene": "产品到货、安装、改造与过程说明。",
+      "fun": "密集操作后以手握边缘落定，动作重音有结果。（设计作用归纳）",
+      "visual_observations": {
+        "材质与纹理": "暖木桌面与金属支架反光提供不同质感。",
+        "配色": "木色和暖光占环境，黑灰金属与屏幕形成深色主体。",
+        "构图与空间": "从零件平铺全貌切到接口接触，再到屏幕与支臂关系。",
+        "运动节奏": "20个分析镜段平均0.845秒，开箱、固定、插接、挂屏和调节逐步推进。",
+        "光影处理": "强窗光形成屏框和支臂轮廓，遮挡时亮度和光斑明显改变。",
+        "镜头运动": "多数局部取景保持或小幅起伏，显示器自身移动不可一概归为相机运镜。",
+        "转场与画面衔接": "短镜按物件状态变化交接，末端接回真人使用。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "光影处理",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "这家公司的人都有病｜安装动作快段｜材质与纹理",
+        "这家公司的人都有病｜安装动作快段｜配色",
+        "这家公司的人都有病｜安装动作快段｜构图与空间",
+        "这家公司的人都有病｜安装动作快段｜运动节奏",
+        "这家公司的人都有病｜安装动作快段｜光影处理",
+        "这家公司的人都有病｜安装动作快段｜镜头运动",
+        "这家公司的人都有病｜安装动作快段｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的对应人物、工位或产品素材；按本条新作建议设计，参考原片不自动成为生成输入。"
+      },
+      "search_aliases": [
+        "这家公司的人都有病",
+        "同作者：欠下80w",
+        "安装动作快段",
+        "产品B镜",
+        "动作递进",
+        "安装过程",
+        "快慢对比",
+        "暖木色金属"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/evidence/company-illness-c05-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/company-illness-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/company-illness.html#company-illness-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=company-illness&case=company-illness-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/preview-web.mp4",
+        "start": 44.333333,
+        "end": 61.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": "连续动态审看、精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "company-illness-c06",
+      "film_id": "company-illness",
+      "case_id": "company-illness-c06",
+      "title": "使用段换气",
+      "work": "这家公司的人都有“病”",
+      "source_range": {
+        "label": "01:01.233–01:06.633",
+        "note": "原片同轴时间，完整720×540轻量预览",
+        "start": 61.233333,
+        "end": 66.633333
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让快段回到人物与实际用途；安装快段之后保留使用者反应，节奏主动松开。"
+      },
+      "observation": "女子调节屏幕后松手回到桌面，同事在后景反应",
+      "understanding": "让快段回到人物与实际用途：女子调节屏幕后松手回到桌面，同事在后景反应",
+      "scene": "操作快段后的实际使用和关系换气。",
+      "fun": "安装快段之后保留使用者反应，节奏主动松开。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "女子、显示器、双手与后方同事同时保留，动作有空间归属。",
+        "运动节奏": "安装密集段后保留约5.4秒完整使用段，松手回到桌面完成换气。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏"
+      ],
+      "methods": [
+        "这家公司的人都有病｜使用段换气｜构图与空间",
+        "这家公司的人都有病｜使用段换气｜运动节奏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的对应人物、工位或产品素材；按本条新作建议设计，参考原片不自动成为生成输入。"
+      },
+      "search_aliases": [
+        "这家公司的人都有病",
+        "同作者：欠下80w",
+        "使用段换气",
+        "节奏换气",
+        "实际使用",
+        "产品与人物关系"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/evidence/company-illness-c06-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/company-illness-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/company-illness.html#company-illness-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=company-illness&case=company-illness-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/preview-web.mp4",
+        "start": 61.233333,
+        "end": 66.633333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": "连续动态审看、精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "company-illness-c07",
+      "film_id": "company-illness",
+      "case_id": "company-illness-c07",
+      "title": "反应表情阵列",
+      "work": "这家公司的人都有“病”",
+      "source_range": {
+        "label": "01:14.200–01:15.867",
+        "note": "原片同轴时间，完整720×540轻量预览",
+        "start": 74.2,
+        "end": 75.866667
+      },
+      "purpose_ids": [
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "放大一瞬间的反应；停住的表情被重复猫脸放大，背景像替人物说话。"
+      },
+      "observation": "保留老板头肩抠像，背景切成重复猫脸阵列",
+      "understanding": "放大一瞬间的反应：保留老板头肩抠像，背景切成重复猫脸阵列",
+      "scene": "人物一瞬停顿、意外和无语反应。",
+      "fun": "停住的表情被重复猫脸放大，背景像替人物说话。（设计作用归纳）",
+      "visual_observations": {
+        "视觉风格": "人物抠像与重复表情图块形成二维反应拼贴。",
+        "人物与物件造型": "老板头肩维持主体，猫脸为背景图形。",
+        "构图与空间": "重复猫脸铺满背景，老板面部始终位于中心前层。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间"
+      ],
+      "methods": [
+        "这家公司的人都有病｜反应表情阵列｜视觉风格",
+        "这家公司的人都有病｜反应表情阵列｜人物与物件造型",
+        "这家公司的人都有病｜反应表情阵列｜构图与空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的对应人物、工位或产品素材；按本条新作建议设计，参考原片不自动成为生成输入。"
+      },
+      "search_aliases": [
+        "这家公司的人都有病",
+        "同作者：欠下80w",
+        "反应表情阵列",
+        "反应包装",
+        "表情墙",
+        "综艺吐槽",
+        "二维拼贴"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/evidence/company-illness-c07-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/company-illness-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/company-illness.html#company-illness-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=company-illness&case=company-illness-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/preview-web.mp4",
+        "start": 74.2,
+        "end": 75.866667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": "连续动态审看、精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "company-illness-c08",
+      "film_id": "company-illness",
+      "case_id": "company-illness-c08",
+      "title": "要求逐层加码",
+      "work": "这家公司的人都有“病”",
+      "source_range": {
+        "label": "01:23.867–01:27.167",
+        "note": "原片同轴时间，完整720×540轻量预览",
+        "start": 83.866667,
+        "end": 87.166667
+      },
+      "purpose_ids": [
+        "process",
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把要求升级做成有体积的笑点；要求越说越多，字块也越来越大，视觉量级升级。"
+      },
+      "observation": "先给人物要求，再依次17、PRO/MAX、ULTRA堆叠，字块越来越大",
+      "understanding": "把要求升级做成有体积的笑点：先给人物要求，再依次17、PRO/MAX、ULTRA堆叠，字块越来越大",
+      "scene": "要求、规格、条件或数量逐项加码。",
+      "fun": "要求越说越多，字块也越来越大，视觉量级升级。（设计作用归纳）",
+      "visual_observations": {
+        "构图与空间": "大字在左侧从上向下累积，人物与同事位于右侧和前景。",
+        "动效方式": "数字先出现，PRO和MAX随后补齐，ULTRA最后成为底部大字。",
+        "运动节奏": "86.0、86.5和87.0秒采样分别呈现递进阶段。",
+        "文字与图形设计": "浅暖色大号词组以大小和排列制造要求升级。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "这家公司的人都有病｜要求逐层加码｜构图与空间",
+        "这家公司的人都有病｜要求逐层加码｜动效方式",
+        "这家公司的人都有病｜要求逐层加码｜运动节奏",
+        "这家公司的人都有病｜要求逐层加码｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的对应人物、工位或产品素材；按本条新作建议设计，参考原片不自动成为生成输入。"
+      },
+      "search_aliases": [
+        "这家公司的人都有病",
+        "同作者：欠下80w",
+        "要求逐层加码",
+        "递进文字",
+        "型号堆叠",
+        "视觉重音",
+        "趣味性"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/evidence/company-illness-c08-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/company-illness-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/company-illness.html#company-illness-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=company-illness&case=company-illness-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/preview-web.mp4",
+        "start": 83.866667,
+        "end": 87.166667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": "连续动态审看、精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "company-illness-c09",
+      "film_id": "company-illness",
+      "case_id": "company-illness-c09",
+      "title": "群体规则兑现",
+      "work": "这家公司的人都有“病”",
+      "source_range": {
+        "label": "01:45.033–01:59.333",
+        "note": "原片同轴时间，完整720×540轻量预览",
+        "start": 105.033333,
+        "end": 119.333333
+      },
+      "purpose_ids": [
+        "reveal",
+        "fun",
+        "process"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "制造趣味与反差",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把一句话的后果落实为群体变化；口头规则变成多人服装与入场动作，重复后给总结果。"
+      },
+      "observation": "包扎同事逐个进门→老板反应→剩余同事入场→全员办公室总结果",
+      "understanding": "把一句话的后果落实为群体变化：包扎同事逐个进门→老板反应→剩余同事入场→全员办公室总结果",
+      "scene": "一句规则在多人身上重复兑现，形成段落结尾。",
+      "fun": "口头规则变成多人服装与入场动作，重复后给总结果。（设计作用归纳）",
+      "visual_observations": {
+        "人物与物件造型": "包扎、颈部支撑和吊带是片中角色造型，用于剧情演绎。",
+        "构图与空间": "同一门框下人物先后显露，再给整个工位群像。",
+        "运动节奏": "眼镜男先出，包扎同事接续，中间插老板反应，最后全员总结果。",
+        "转场与画面衔接": "门口展示与观察者反应交替，再回办公区建立兑现结果。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "这家公司的人都有病｜群体规则兑现｜人物与物件造型",
+        "这家公司的人都有病｜群体规则兑现｜构图与空间",
+        "这家公司的人都有病｜群体规则兑现｜运动节奏",
+        "这家公司的人都有病｜群体规则兑现｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自己的对应人物、工位或产品素材；按本条新作建议设计，参考原片不自动成为生成输入。"
+      },
+      "search_aliases": [
+        "这家公司的人都有病",
+        "同作者：欠下80w",
+        "群体规则兑现",
+        "剧情递进",
+        "重复升级",
+        "反应镜",
+        "群像兑现"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/evidence/company-illness-c09-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/company-illness-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/company-illness.html#company-illness-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=company-illness&case=company-illness-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/company-illness/preview-web.mp4",
+        "start": 105.033333,
+        "end": 119.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": "连续动态审看、精确缓动待核；声音不分析",
       "prompt_available": true
     },
     {

@@ -1,0 +1,934 @@
+[
+  {
+    "id": "company-illness-c01",
+    "videoId": "company-illness",
+    "kind": "packaging",
+    "title": "人物卡",
+    "start": 8.366667,
+    "end": 9.766667,
+    "image": "reports/company-illness/evidence/company-illness-c01-0.jpg",
+    "tags": [
+      "人物识别",
+      "综艺包装",
+      "照片抠像",
+      "粉色拼贴",
+      "B镜",
+      "综艺包装",
+      "让观众快速记住人物"
+    ],
+    "structure": "实拍姿态→粗白描边→粉色纹理与猫脸→大号名字",
+    "typography": "yoyo大号手写感字形独立于底部常规字幕。",
+    "motion": "本条按可见版式和状态记录，精确运动曲线未核对。",
+    "why": "让观众快速记住人物；真实人物姿态配猫脸和大名，建立轻松人物感。",
+    "apply": "以自己有权使用的办公实拍为底，暖木色与窗侧亮光保留；常规字幕位于底部，主包装避开脸、手与关键产品。人物卡采用照片抠像粗白边、粉色纸纹或刷痕色块、浅色名字；夸张反应另用二维图形。每段只选一个主包装任务。动作顺序、目标秒数与退场方案均为新作建议，字体与缓动不声称来自原工程。本次不设计声音。\n\n选自己人物靠坐或表情停顿的画面，保持原来占位；人物抠像加粗白描边，背景铺粉色纹理色块，加入一个合法可用的表情图块，大号手写感名字最后进入。先人物、再背景、再名字，读完后按原构图退回实拍。",
+    "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+    "visualAnnotations": {
+      "summary": "实拍姿态→粗白描边→粉色纹理与猫脸→大号名字",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "searchTags": [
+        "人物识别",
+        "综艺包装",
+        "照片抠像",
+        "粉色拼贴",
+        "节奏",
+        "B镜",
+        "综艺包装"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "照片抠像与粉色编辑拼贴。",
+          "tags": [
+            "视觉风格"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "人物沿用靠坐姿态，外缘有粗白色轮廓。",
+          "tags": [
+            "人物与物件造型"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "texture",
+          "description": "背景呈粉色纸纹或刷痕，人物层边缘清楚。",
+          "tags": [
+            "材质与纹理"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "粉色背景、白轮廓和洋红名字形成分工。",
+          "tags": [
+            "配色"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "人物位于前层，名字横跨下部，猫脸退居后方。",
+          "tags": [
+            "构图与空间"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "yoyo大号手写感字形独立于底部常规字幕。",
+          "tags": [
+            "文字与图形设计"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/company-illness/evidence/company-illness-c01-0.jpg",
+          "time": 8.5,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        },
+        {
+          "image": "reports/company-illness/evidence/company-illness-c01-1.jpg",
+          "time": 9.5,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        }
+      ],
+      "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": [
+        "连续动态审看、精确缓动待核对",
+        "声音按用户要求不分析"
+      ],
+      "source": {
+        "filmId": "company-illness",
+        "caseId": "company-illness-c01",
+        "start": 8.366667,
+        "end": 9.766667,
+        "report": "reports/company-illness/shots-report.html",
+        "sha256": "ae33ddbcb610a3c7fde20fd0440daceba4bda209f020dc0e154d30205005c83d"
+      }
+    }
+  },
+  {
+    "id": "company-illness-c02",
+    "videoId": "company-illness",
+    "kind": "packaging",
+    "title": "重复心声",
+    "start": 18.7,
+    "end": 21.133333,
+    "image": "reports/company-illness/evidence/company-illness-c02-0.jpg",
+    "tags": [
+      "心声可视化",
+      "重复文字",
+      "综艺吐槽",
+      "B镜",
+      "综艺包装",
+      "让未说出口的状态被看见"
+    ],
+    "structure": "头顶短句从少到多出现，人物脸与电脑仍保留",
+    "typography": "同一句话使用不同字号，主要阅读区位于头部周围。",
+    "motion": "看不见我字样从少到多累积，前项保持。",
+    "why": "让未说出口的状态被看见；人物仍在工作，头顶心声形成另一层吐槽。",
+    "apply": "以自己有权使用的办公实拍为底，暖木色与窗侧亮光保留；常规字幕位于底部，主包装避开脸、手与关键产品。人物卡采用照片抠像粗白边、粉色纸纹或刷痕色块、浅色名字；夸张反应另用二维图形。每段只选一个主包装任务。动作顺序、目标秒数与退场方案均为新作建议，字体与缓动不声称来自原工程。本次不设计声音。\n\n在人物头顶留白处错峰出现同一句短心声，字号有主次，逐步围绕头部形成疏密层次；眼睛、手和电脑不被遮挡。开始只有一条，后续逐渐增多，最后整体清走。",
+    "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+    "visualAnnotations": {
+      "summary": "头顶短句从少到多出现，人物脸与电脑仍保留",
+      "borrowScope": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "searchTags": [
+        "心声可视化",
+        "重复文字",
+        "综艺吐槽",
+        "节奏",
+        "B镜",
+        "综艺包装"
+      ],
+      "dimensions": [
+        {
+          "key": "composition",
+          "description": "短句围绕人物头顶，电脑与脸仍可读。",
+          "tags": [
+            "构图与空间"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "看不见我字样从少到多累积，前项保持。",
+          "tags": [
+            "动效方式"
+          ],
+          "status": "sequence_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "0.2秒局部序列显示文字在18.7秒附近开始增加，随后形成密集层。",
+          "tags": [
+            "运动节奏"
+          ],
+          "status": "sequence_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "同一句话使用不同字号，主要阅读区位于头部周围。",
+          "tags": [
+            "文字与图形设计"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/company-illness/evidence/company-illness-c02-0.jpg",
+          "time": 20.0,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        },
+        {
+          "image": "reports/company-illness/evidence/company-illness-c02-1.jpg",
+          "time": 21.0,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        }
+      ],
+      "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": [
+        "连续动态审看、精确缓动待核对",
+        "声音按用户要求不分析"
+      ],
+      "source": {
+        "filmId": "company-illness",
+        "caseId": "company-illness-c02",
+        "start": 18.7,
+        "end": 21.133333,
+        "report": "reports/company-illness/shots-report.html",
+        "sha256": "ae33ddbcb610a3c7fde20fd0440daceba4bda209f020dc0e154d30205005c83d"
+      }
+    }
+  },
+  {
+    "id": "company-illness-c03",
+    "videoId": "company-illness",
+    "kind": "packaging",
+    "title": "姿态比喻与示意图",
+    "start": 22.9,
+    "end": 27.4,
+    "image": "reports/company-illness/evidence/company-illness-c03-0.jpg",
+    "tags": [
+      "辅助理解",
+      "比喻B镜",
+      "实拍插画合成",
+      "状态替换",
+      "B镜",
+      "综艺包装",
+      "把抽象姿态变成直观而有趣的画面"
+    ],
+    "structure": "保持原沙发与电脑，将主体换成卡通虾；虾前倾后追加蓝白脊柱示意",
+    "typography": "本条不单独归纳常规字幕字体。",
+    "motion": "先显示虾并前倾抬回，后在躯干追加脊柱图层。",
+    "why": "把抽象姿态变成直观而有趣的画面；弯曲虾形让姿态比喻直接可认，蓝白示意再补解释。",
+    "apply": "以自己有权使用的办公实拍为底，暖木色与窗侧亮光保留；常规字幕位于底部，主包装避开脸、手与关键产品。人物卡采用照片抠像粗白边、粉色纸纹或刷痕色块、浅色名字；夸张反应另用二维图形。每段只选一个主包装任务。动作顺序、目标秒数与退场方案均为新作建议，字体与缓动不声称来自原工程。本次不设计声音。\n\n沿用自己的沙发空景、电脑位置和光向；将蜷坐主体的位置换成一只二维插画虾，尾部与上身弧度对应原姿态。先给观众认出姿态比喻，虾轻微前倾，再在躯干叠一个蓝白半透明脊柱示意，电脑和背景保持不动。示意仅为概念可视化，结束保持构图以便切回真人；不指令生成可作医学证据的图。",
+    "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+    "visualAnnotations": {
+      "summary": "保持原沙发与电脑，将主体换成卡通虾；虾前倾后追加蓝白脊柱示意",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "searchTags": [
+        "辅助理解",
+        "比喻B镜",
+        "实拍插画合成",
+        "状态替换",
+        "节奏",
+        "B镜",
+        "综艺包装"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "真人场景与二维插画合成的姿态比喻。",
+          "tags": [
+            "视觉风格"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "卡通虾的弧形身体对应原人物蜷坐姿态。",
+          "tags": [
+            "人物与物件造型"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "虾的暖橙红与脊柱的蓝白发光示意区分两层含义。",
+          "tags": [
+            "配色"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "沙发、电脑、毯子位置保持，主体仅在原人物占位替换。",
+          "tags": [
+            "构图与空间"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "先显示虾并前倾抬回，后在躯干追加脊柱图层。",
+          "tags": [
+            "动效方式"
+          ],
+          "status": "sequence_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "22.9秒先认出比喻，26.1–26.3秒附近从无脊柱到有脊柱，分阶段补信息。",
+          "tags": [
+            "运动节奏"
+          ],
+          "status": "sequence_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/company-illness/evidence/company-illness-c03-0.jpg",
+          "time": 26.5,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        },
+        {
+          "image": "reports/company-illness/evidence/company-illness-c03-1.jpg",
+          "time": 27.0,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        }
+      ],
+      "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": [
+        "连续动态审看、精确缓动待核对",
+        "声音按用户要求不分析"
+      ],
+      "source": {
+        "filmId": "company-illness",
+        "caseId": "company-illness-c03",
+        "start": 22.9,
+        "end": 27.4,
+        "report": "reports/company-illness/shots-report.html",
+        "sha256": "ae33ddbcb610a3c7fde20fd0440daceba4bda209f020dc0e154d30205005c83d"
+      }
+    }
+  },
+  {
+    "id": "company-illness-c04",
+    "videoId": "company-illness",
+    "kind": "packaging",
+    "title": "前情回顾",
+    "start": 31.766667,
+    "end": 33.966667,
+    "image": "reports/company-illness/evidence/company-illness-c04-0.jpg",
+    "tags": [
+      "回顾小窗",
+      "撕纸边框",
+      "信息补充",
+      "B镜",
+      "综艺包装",
+      "补充来由同时保持人物互动"
+    ],
+    "structure": "双人实拍保留，左上方出现撕边回顾小窗",
+    "typography": "小窗与底部上期换椅子字幕对应，区分当前现场和回顾材料。",
+    "motion": "本条按可见版式和状态记录，精确运动曲线未核对。",
+    "why": "补充来由同时保持人物互动；旧情节在小窗补齐，当前两人互动不中断。",
+    "apply": "以自己有权使用的办公实拍为底，暖木色与窗侧亮光保留；常规字幕位于底部，主包装避开脸、手与关键产品。人物卡采用照片抠像粗白边、粉色纸纹或刷痕色块、浅色名字；夸张反应另用二维图形。每段只选一个主包装任务。动作顺序、目标秒数与退场方案均为新作建议，字体与缓动不声称来自原工程。本次不设计声音。\n\n保留自己的双人实拍连续进行；把一张前情画面放入侧上方撕纸白边小窗，避开双方脸和手势，短停供认人后收回，主画面不中断。",
+    "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+    "visualAnnotations": {
+      "summary": "双人实拍保留，左上方出现撕边回顾小窗",
+      "borrowScope": [
+        "材质与纹理",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "searchTags": [
+        "回顾小窗",
+        "撕纸边框",
+        "信息补充",
+        "节奏",
+        "B镜",
+        "综艺包装"
+      ],
+      "dimensions": [
+        {
+          "key": "texture",
+          "description": "回顾画面带撕纸状白边。",
+          "tags": [
+            "材质与纹理"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "女子背影和老板保留在主实拍中，回顾窗口占左上留白。",
+          "tags": [
+            "构图与空间"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "小窗与底部上期换椅子字幕对应，区分当前现场和回顾材料。",
+          "tags": [
+            "文字与图形设计"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/company-illness/evidence/company-illness-c04-0.jpg",
+          "time": 33.0,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        },
+        {
+          "image": "reports/company-illness/evidence/company-illness-c04-1.jpg",
+          "time": 33.5,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        }
+      ],
+      "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": [
+        "连续动态审看、精确缓动待核对",
+        "声音按用户要求不分析"
+      ],
+      "source": {
+        "filmId": "company-illness",
+        "caseId": "company-illness-c04",
+        "start": 31.766667,
+        "end": 33.966667,
+        "report": "reports/company-illness/shots-report.html",
+        "sha256": "ae33ddbcb610a3c7fde20fd0440daceba4bda209f020dc0e154d30205005c83d"
+      }
+    }
+  },
+  {
+    "id": "company-illness-c05",
+    "videoId": "company-illness",
+    "kind": "packaging",
+    "title": "安装动作快段",
+    "start": 44.333333,
+    "end": 61.233333,
+    "image": "reports/company-illness/evidence/company-illness-c05-0.jpg",
+    "tags": [
+      "产品B镜",
+      "动作递进",
+      "安装过程",
+      "快慢对比",
+      "暖木色金属",
+      "B镜",
+      "综艺包装",
+      "让安装过程和产品状态变化可读"
+    ],
+    "structure": "到货→零件全貌→接口固定→挂屏→转动调节→手握边缘收尾",
+    "typography": "本条不单独归纳常规字幕字体。",
+    "motion": "20个分析镜段平均0.845秒，开箱、固定、插接、挂屏和调节逐步推进。",
+    "why": "让安装过程和产品状态变化可读；密集操作后以手握边缘落定，动作重音有结果。",
+    "apply": "【实拍剪辑参考】普通实拍按已有素材保留，不生成画面提示词。剪辑按到货、零件关系、固定接触、挂屏、调节、实际使用排列；每刀带来新的状态，不把操作顺序打乱。保留一条全貌和一个动作落点，密集之后接使用者。",
+    "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+    "visualAnnotations": {
+      "summary": "到货→零件全貌→接口固定→挂屏→转动调节→手握边缘收尾",
+      "borrowScope": [
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "光影处理",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "产品B镜",
+        "动作递进",
+        "安装过程",
+        "快慢对比",
+        "暖木色金属",
+        "节奏",
+        "B镜",
+        "综艺包装"
+      ],
+      "dimensions": [
+        {
+          "key": "texture",
+          "description": "暖木桌面与金属支架反光提供不同质感。",
+          "tags": [
+            "材质与纹理"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "color",
+          "description": "木色和暖光占环境，黑灰金属与屏幕形成深色主体。",
+          "tags": [
+            "配色"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "从零件平铺全貌切到接口接触，再到屏幕与支臂关系。",
+          "tags": [
+            "构图与空间"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "20个分析镜段平均0.845秒，开箱、固定、插接、挂屏和调节逐步推进。",
+          "tags": [
+            "运动节奏"
+          ],
+          "status": "sequence_reviewed"
+        },
+        {
+          "key": "lighting",
+          "description": "强窗光形成屏框和支臂轮廓，遮挡时亮度和光斑明显改变。",
+          "tags": [
+            "光影处理"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "camera",
+          "description": "多数局部取景保持或小幅起伏，显示器自身移动不可一概归为相机运镜。",
+          "tags": [
+            "镜头运动"
+          ],
+          "status": "sequence_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "短镜按物件状态变化交接，末端接回真人使用。",
+          "tags": [
+            "转场与画面衔接"
+          ],
+          "status": "sequence_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/company-illness/evidence/company-illness-c05-0.jpg",
+          "time": 48.5,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        },
+        {
+          "image": "reports/company-illness/evidence/company-illness-c05-1.jpg",
+          "time": 61.0,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        }
+      ],
+      "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": [
+        "连续动态审看、精确缓动待核对",
+        "声音按用户要求不分析"
+      ],
+      "source": {
+        "filmId": "company-illness",
+        "caseId": "company-illness-c05",
+        "start": 44.333333,
+        "end": 61.233333,
+        "report": "reports/company-illness/shots-report.html",
+        "sha256": "ae33ddbcb610a3c7fde20fd0440daceba4bda209f020dc0e154d30205005c83d"
+      }
+    }
+  },
+  {
+    "id": "company-illness-c06",
+    "videoId": "company-illness",
+    "kind": "packaging",
+    "title": "使用段换气",
+    "start": 61.233333,
+    "end": 66.633333,
+    "image": "reports/company-illness/evidence/company-illness-c06-0.jpg",
+    "tags": [
+      "节奏换气",
+      "实际使用",
+      "产品与人物关系",
+      "B镜",
+      "综艺包装",
+      "让快段回到人物与实际用途"
+    ],
+    "structure": "女子调节屏幕后松手回到桌面，同事在后景反应",
+    "typography": "本条不单独归纳常规字幕字体。",
+    "motion": "安装密集段后保留约5.4秒完整使用段，松手回到桌面完成换气。",
+    "why": "让快段回到人物与实际用途；安装快段之后保留使用者反应，节奏主动松开。",
+    "apply": "【实拍剪辑参考】普通实拍按已有素材保留，不生成画面提示词。快段结束后接一条人物实际调屏的较完整镜头，让手接触、屏幕变化、松手回到桌面依次完成；保留后景真实反应。",
+    "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+    "visualAnnotations": {
+      "summary": "女子调节屏幕后松手回到桌面，同事在后景反应",
+      "borrowScope": [
+        "构图与空间",
+        "运动节奏"
+      ],
+      "searchTags": [
+        "节奏换气",
+        "实际使用",
+        "产品与人物关系",
+        "节奏",
+        "B镜",
+        "综艺包装"
+      ],
+      "dimensions": [
+        {
+          "key": "composition",
+          "description": "女子、显示器、双手与后方同事同时保留，动作有空间归属。",
+          "tags": [
+            "构图与空间"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "安装密集段后保留约5.4秒完整使用段，松手回到桌面完成换气。",
+          "tags": [
+            "运动节奏"
+          ],
+          "status": "sequence_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/company-illness/evidence/company-illness-c06-0.jpg",
+          "time": 63.0,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        },
+        {
+          "image": "reports/company-illness/evidence/company-illness-c06-1.jpg",
+          "time": 66.5,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        }
+      ],
+      "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": [
+        "连续动态审看、精确缓动待核对",
+        "声音按用户要求不分析"
+      ],
+      "source": {
+        "filmId": "company-illness",
+        "caseId": "company-illness-c06",
+        "start": 61.233333,
+        "end": 66.633333,
+        "report": "reports/company-illness/shots-report.html",
+        "sha256": "ae33ddbcb610a3c7fde20fd0440daceba4bda209f020dc0e154d30205005c83d"
+      }
+    }
+  },
+  {
+    "id": "company-illness-c07",
+    "videoId": "company-illness",
+    "kind": "packaging",
+    "title": "反应表情阵列",
+    "start": 74.2,
+    "end": 75.866667,
+    "image": "reports/company-illness/evidence/company-illness-c07-0.jpg",
+    "tags": [
+      "反应包装",
+      "表情墙",
+      "综艺吐槽",
+      "二维拼贴",
+      "B镜",
+      "综艺包装",
+      "放大一瞬间的反应"
+    ],
+    "structure": "保留老板头肩抠像，背景切成重复猫脸阵列",
+    "typography": "本条不单独归纳常规字幕字体。",
+    "motion": "本条按可见版式和状态记录，精确运动曲线未核对。",
+    "why": "放大一瞬间的反应；停住的表情被重复猫脸放大，背景像替人物说话。",
+    "apply": "以自己有权使用的办公实拍为底，暖木色与窗侧亮光保留；常规字幕位于底部，主包装避开脸、手与关键产品。人物卡采用照片抠像粗白边、粉色纸纹或刷痕色块、浅色名字；夸张反应另用二维图形。每段只选一个主包装任务。动作顺序、目标秒数与退场方案均为新作建议，字体与缓动不声称来自原工程。本次不设计声音。\n\n从自己的正面反应画面取人物抠像，人物大小与位置保持稳定，背景瞬间切换成一张合法可用表情图的平铺阵列。先留原表情，后换背景；阵列不持续乱跳，最后清掉背景接回现场。",
+    "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+    "visualAnnotations": {
+      "summary": "保留老板头肩抠像，背景切成重复猫脸阵列",
+      "borrowScope": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间"
+      ],
+      "searchTags": [
+        "反应包装",
+        "表情墙",
+        "综艺吐槽",
+        "二维拼贴",
+        "节奏",
+        "B镜",
+        "综艺包装"
+      ],
+      "dimensions": [
+        {
+          "key": "style",
+          "description": "人物抠像与重复表情图块形成二维反应拼贴。",
+          "tags": [
+            "视觉风格"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "subjects",
+          "description": "老板头肩维持主体，猫脸为背景图形。",
+          "tags": [
+            "人物与物件造型"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "重复猫脸铺满背景，老板面部始终位于中心前层。",
+          "tags": [
+            "构图与空间"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/company-illness/evidence/company-illness-c07-0.jpg",
+          "time": 75.0,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        },
+        {
+          "image": "reports/company-illness/evidence/company-illness-c07-1.jpg",
+          "time": 75.5,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        }
+      ],
+      "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": [
+        "连续动态审看、精确缓动待核对",
+        "声音按用户要求不分析"
+      ],
+      "source": {
+        "filmId": "company-illness",
+        "caseId": "company-illness-c07",
+        "start": 74.2,
+        "end": 75.866667,
+        "report": "reports/company-illness/shots-report.html",
+        "sha256": "ae33ddbcb610a3c7fde20fd0440daceba4bda209f020dc0e154d30205005c83d"
+      }
+    }
+  },
+  {
+    "id": "company-illness-c08",
+    "videoId": "company-illness",
+    "kind": "packaging",
+    "title": "要求逐层加码",
+    "start": 83.866667,
+    "end": 87.166667,
+    "image": "reports/company-illness/evidence/company-illness-c08-0.jpg",
+    "tags": [
+      "递进文字",
+      "型号堆叠",
+      "视觉重音",
+      "趣味性",
+      "B镜",
+      "综艺包装",
+      "把要求升级做成有体积的笑点"
+    ],
+    "structure": "先给人物要求，再依次17、PRO/MAX、ULTRA堆叠，字块越来越大",
+    "typography": "浅暖色大号词组以大小和排列制造要求升级。",
+    "motion": "数字先出现，PRO和MAX随后补齐，ULTRA最后成为底部大字。",
+    "why": "把要求升级做成有体积的笑点；要求越说越多，字块也越来越大，视觉量级升级。",
+    "apply": "以自己有权使用的办公实拍为底，暖木色与窗侧亮光保留；常规字幕位于底部，主包装避开脸、手与关键产品。人物卡采用照片抠像粗白边、粉色纸纹或刷痕色块、浅色名字；夸张反应另用二维图形。每段只选一个主包装任务。动作顺序、目标秒数与退场方案均为新作建议，字体与缓动不声称来自原工程。本次不设计声音。\n\n在自己提出递进要求的双人画面左侧留白制作三层型号词：数字先入、修饰词再入、最大一级最后压住重音，整体字块从上到下增长。用浅暖色粗大字与深边缘提高可读性，避开人物脸；最后整组退出回到普通双人对话。词语换成自己的创作内容。",
+    "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+    "visualAnnotations": {
+      "summary": "先给人物要求，再依次17、PRO/MAX、ULTRA堆叠，字块越来越大",
+      "borrowScope": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "searchTags": [
+        "递进文字",
+        "型号堆叠",
+        "视觉重音",
+        "趣味性",
+        "节奏",
+        "B镜",
+        "综艺包装"
+      ],
+      "dimensions": [
+        {
+          "key": "composition",
+          "description": "大字在左侧从上向下累积，人物与同事位于右侧和前景。",
+          "tags": [
+            "构图与空间"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "animation",
+          "description": "数字先出现，PRO和MAX随后补齐，ULTRA最后成为底部大字。",
+          "tags": [
+            "动效方式"
+          ],
+          "status": "sequence_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "86.0、86.5和87.0秒采样分别呈现递进阶段。",
+          "tags": [
+            "运动节奏"
+          ],
+          "status": "sequence_reviewed"
+        },
+        {
+          "key": "typography",
+          "description": "浅暖色大号词组以大小和排列制造要求升级。",
+          "tags": [
+            "文字与图形设计"
+          ],
+          "status": "source_frames_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/company-illness/evidence/company-illness-c08-0.jpg",
+          "time": 87.0,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        },
+        {
+          "image": "reports/company-illness/evidence/company-illness-c08-1.jpg",
+          "time": 87.0,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        }
+      ],
+      "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": [
+        "连续动态审看、精确缓动待核对",
+        "声音按用户要求不分析"
+      ],
+      "source": {
+        "filmId": "company-illness",
+        "caseId": "company-illness-c08",
+        "start": 83.866667,
+        "end": 87.166667,
+        "report": "reports/company-illness/shots-report.html",
+        "sha256": "ae33ddbcb610a3c7fde20fd0440daceba4bda209f020dc0e154d30205005c83d"
+      }
+    }
+  },
+  {
+    "id": "company-illness-c09",
+    "videoId": "company-illness",
+    "kind": "packaging",
+    "title": "群体规则兑现",
+    "start": 105.033333,
+    "end": 119.333333,
+    "image": "reports/company-illness/evidence/company-illness-c09-0.jpg",
+    "tags": [
+      "剧情递进",
+      "重复升级",
+      "反应镜",
+      "群像兑现",
+      "B镜",
+      "综艺包装",
+      "把一句话的后果落实为群体变化"
+    ],
+    "structure": "包扎同事逐个进门→老板反应→剩余同事入场→全员办公室总结果",
+    "typography": "本条不单独归纳常规字幕字体。",
+    "motion": "眼镜男先出，包扎同事接续，中间插老板反应，最后全员总结果。",
+    "why": "把一句话的后果落实为群体变化；口头规则变成多人服装与入场动作，重复后给总结果。",
+    "apply": "【剧情剪辑参考】普通实拍按已有素材保留，不生成画面提示词。先保留前段规则，再让多个角色在同一门框下先后显露，穿插观察者反应，最后用全员群像交代总结果。新内容另定表演与造型，不将剧情包扎当成实际健康记录。",
+    "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+    "visualAnnotations": {
+      "summary": "包扎同事逐个进门→老板反应→剩余同事入场→全员办公室总结果",
+      "borrowScope": [
+        "人物与物件造型",
+        "构图与空间",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "searchTags": [
+        "剧情递进",
+        "重复升级",
+        "反应镜",
+        "群像兑现",
+        "节奏",
+        "B镜",
+        "综艺包装"
+      ],
+      "dimensions": [
+        {
+          "key": "subjects",
+          "description": "包扎、颈部支撑和吊带是片中角色造型，用于剧情演绎。",
+          "tags": [
+            "人物与物件造型"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "composition",
+          "description": "同一门框下人物先后显露，再给整个工位群像。",
+          "tags": [
+            "构图与空间"
+          ],
+          "status": "source_frames_reviewed"
+        },
+        {
+          "key": "rhythm",
+          "description": "眼镜男先出，包扎同事接续，中间插老板反应，最后全员总结果。",
+          "tags": [
+            "运动节奏"
+          ],
+          "status": "sequence_reviewed"
+        },
+        {
+          "key": "transition",
+          "description": "门口展示与观察者反应交替，再回办公区建立兑现结果。",
+          "tags": [
+            "转场与画面衔接"
+          ],
+          "status": "sequence_reviewed"
+        }
+      ],
+      "evidenceFrames": [
+        {
+          "image": "reports/company-illness/evidence/company-illness-c09-0.jpg",
+          "time": 116.0,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        },
+        {
+          "image": "reports/company-illness/evidence/company-illness-c09-1.jpg",
+          "time": 119.0,
+          "caption": "源PTS采样代表画面，非严格边界帧"
+        }
+      ],
+      "evidenceBasis": "全片135.2秒；已查看全片0.5秒PTS采样、全部镜段代表帧、重点0.2/0.1秒序列及42、55秒局部源帧。68个分析镜段与75个时间窗；连续动态审看、精确缓动仍待核对；声音按用户要求不分析。",
+      "pending": [
+        "连续动态审看、精确缓动待核对",
+        "声音按用户要求不分析"
+      ],
+      "source": {
+        "filmId": "company-illness",
+        "caseId": "company-illness-c09",
+        "start": 105.033333,
+        "end": 119.333333,
+        "report": "reports/company-illness/shots-report.html",
+        "sha256": "ae33ddbcb610a3c7fde20fd0440daceba4bda209f020dc0e154d30205005c83d"
+      }
+    }
+  }
+]
