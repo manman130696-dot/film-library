@@ -31,7 +31,8 @@ const fs = require('node:fs');
       cases: window.FILM_LIBRARY.cases.length,
       prompts: window.FILM_PROMPTS.songmont.length,
     }));
-    assert.equal(integrity.assets, 107);
+    const expectedAssetCount = Object.keys(JSON.parse(fs.readFileSync('archive-bootstrap.json', 'utf8')).assets).length;
+    assert.equal(integrity.assets, expectedAssetCount);
     assert.equal(integrity.validAssets, true);
     assert.equal(integrity.prompts, 3);
     assert.ok(integrity.cases > 50);
