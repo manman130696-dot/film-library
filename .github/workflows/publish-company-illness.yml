@@ -1,0 +1,77 @@
+name: Publish company illness reference
+on:
+  push:
+    branches: [main]
+    paths: ['reports/company-illness/upload-parts/**']
+permissions:
+  contents: write
+concurrency:
+  group: film-library-company-illness-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: "!contains(github.event.head_commit.message, '[company-illness-published]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify approved assets and unpack
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import json,hashlib,tarfile,io
+          root=Path('reports/company-illness/upload-parts')
+          m=json.loads((root/'manifest.json').read_text())
+          assert m['videoId']=='company-illness' and not m['sourceOriginalPublished']
+          parts=sorted(root.glob('bundle-*.part'))
+          assert [p.name for p in parts]==m['parts']
+          data=b''.join(p.read_bytes() for p in parts)
+          assert len(data)==19494202 and hashlib.sha256(data).hexdigest()=='d95949b25abc58b12e91ab7f9027059709c05761f7f0fc570aa2364a3a8cce4a'
+          allowed=set(m['files'])
+          assert all('source-original' not in p and not p.endswith('.zip') for p in allowed)
+          with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz') as archive:
+              members=archive.getmembers()
+              assert {x.name for x in members}==allowed
+              assert all(x.isfile() and not Path(x.name).is_absolute() and '..' not in Path(x.name).parts for x in members)
+              archive.extractall('.',members=members,filter='data')
+          PYCODE
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check catalogue, dimensions, search and related author
+        run: |
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node .github/scripts/check_dimension_summary.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs tests/startup-debt.test.mjs tests/commodity-economy.test.mjs
+          node - <<'JS'
+          const fs=require('node:fs');const a=require('node:assert/strict');
+          const e=JSON.parse(fs.readFileSync('entries/company-illness.json'));
+          const old=JSON.parse(fs.readFileSync('entries/startup-debt.json'));
+          const index=JSON.parse(fs.readFileSync('read/index.json'));
+          const detail=JSON.parse(fs.readFileSync('read/films/company-illness.json'));
+          const refs=JSON.parse(fs.readFileSync('read/references.json'));
+          a.equal(e.cases.length,9);a.equal(e.prompts.length,9);a.equal(e.shots.length,68);
+          a.equal(e.fullPreview,true);a.equal(e.duration,135.2);a.equal(e.previewDuration,135.2);
+          a.equal(index.films.length,32);a.ok(index.films.some(f=>f.id===e.id));a.equal(detail.cases.length,9);
+          a.ok(old.relatedWorks.some(f=>f.id===e.id));a.ok(e.relatedWorks.some(f=>f.id===old.id));
+          for(const c of e.cases){a.ok(c.start>=0&&c.end>c.start&&c.end<=e.duration);a.ok(fs.existsSync(c.image));a.ok(c.visualAnnotations.dimensions.length);for(const f of c.visualAnnotations.evidenceFrames){a.ok(fs.existsSync(f.image));a.ok(f.time>=c.start&&f.time<c.end)}}
+          a.equal(refs.entries.filter(c=>c.film_id===e.id).length,9);
+          for(const p of [e.preview,e.poster,e.report])a.ok(fs.existsSync(p));
+          a.ok(!fs.existsSync('reports/company-illness/source-original.mp4'));
+          console.log('Company illness: 9 references, 32 works, complete preview and reciprocal author links checked.');
+          JS
+      - name: Commit verified publication
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import subprocess,json
+          root=Path('reports/company-illness/upload-parts');m=json.loads((root/'manifest.json').read_text())
+          subprocess.run(['git','config','user.name','github-actions[bot]'],check=True)
+          subprocess.run(['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'],check=True)
+          subprocess.run(['git','add','--',*m['files']],check=True)
+          subprocess.run(['git','rm','--',*[str(root/n) for n in m['parts']]],check=True)
+          subprocess.run(['git','commit','-m','[company-illness-published] Add company illness preview, 9 references and author comparison'],check=True)
+          subprocess.run(['git','push','origin','HEAD:main'],check=True)
+          PYCODE
