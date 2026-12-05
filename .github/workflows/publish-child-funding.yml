@@ -1,0 +1,88 @@
+name: Publish child funding visual reference
+on:
+  push:
+    branches: [main]
+    paths: ['reports/child-funding/upload-parts/**']
+permissions:
+  contents: write
+concurrency:
+  group: film-library-child-funding-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: "!contains(github.event.head_commit.message, '[child-funding-published]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and unpack approved derived assets
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import hashlib,io,json,tarfile
+          root=Path('reports/child-funding/upload-parts')
+          manifest=json.loads((root/'manifest.json').read_text())
+          assert manifest['videoId']=='child-funding'
+          parts=sorted(root.glob('bundle-*.part'))
+          assert [p.name for p in parts]==manifest['parts']
+          data=b''.join(p.read_bytes()for p in parts)
+          assert len(data)==9285012
+          assert hashlib.sha256(data).hexdigest()=='6b35555618881f4e8b443a18e3aecac3617b4288a1c1802dc8c37da691692c39'
+          allowed=set(manifest['files'])
+          assert all('source-original'not in p and not p.endswith('.zip')for p in allowed)
+          with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz')as archive:
+              members=archive.getmembers()
+              assert {m.name for m in members}==allowed
+              assert all(m.isfile()and not Path(m.name).is_absolute()and '..'not in Path(m.name).parts for m in members)
+              archive.extractall('.',members=members,filter='data')
+          PYCODE
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Merge with current catalogue and rebuild all entry points
+        run: |
+          python3 scripts/integrate-child-funding.py .
+          node scripts/build-reading-index.mjs
+          node scripts/build-dimension-summary.mjs
+          node scripts/build-reference-search.mjs
+      - name: Verify catalogue, search, dimensions and media references
+        run: |
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node .github/scripts/check_dimension_summary.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
+          node - <<'JS'
+          const fs=require('node:fs'), assert=require('node:assert/strict');
+          const e=JSON.parse(fs.readFileSync('entries/child-funding.json'));
+          const other=JSON.parse(fs.readFileSync('entries/cognition-gap.json'));
+          const index=JSON.parse(fs.readFileSync('read/index.json'));
+          assert.equal(e.cases.length,17);assert.equal(e.prompts.length,20);
+          assert.equal(e.fullPreview,true);assert.ok(e.duration>241&&e.duration<242);
+          assert.ok(index.films.some(f=>f.id===e.id));
+          assert.ok(other.relatedWorks.some(f=>f.id===e.id));
+          assert.ok(e.relatedWorks[0].relationship.includes('待核实'));
+          for(const c of e.cases){
+            assert.ok(c.start>=0&&c.end>c.start&&c.end<=e.duration);
+            assert.ok(fs.existsSync(c.image));
+            for(const f of c.visualAnnotations.evidenceFrames){assert.ok(fs.existsSync(f.image));assert.ok(f.time>=c.start&&f.time<c.end)}
+          }
+          for(const p of [e.preview,e.poster,e.report])assert.ok(fs.existsSync(p));
+          assert.ok(!fs.existsSync('reports/child-funding/source-original.mp4'));
+          console.log('Child funding: 17 playable references and all entry points verified.');
+          JS
+      - name: Commit verified publication
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import json,subprocess
+          root=Path('reports/child-funding/upload-parts')
+          manifest=json.loads((root/'manifest.json').read_text())
+          subprocess.run(['git','config','user.name','github-actions[bot]'],check=True)
+          subprocess.run(['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'],check=True)
+          files=manifest['files']+['archive-loader.js','entries/cognition-gap.json','references/search-purpose-editorial.json','references/dimension-editorial.tsv','scripts/build-dimension-summary.mjs','.github/scripts/check_dimension_summary.mjs','README.md','read','dimensions-data.js','reference-search-data.js']
+          subprocess.run(['git','add','--',*files],check=True)
+          subprocess.run(['git','rm','--',*[str(root/p)for p in manifest['parts']]],check=True)
+          subprocess.run(['git','commit','-m','[child-funding-published] Add 17 packaging and B-roll references with cognition style comparison'],check=True)
+          subprocess.run(['git','push','origin','HEAD:main'],check=True)
+          PYCODE
