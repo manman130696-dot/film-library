@@ -1,0 +1,87 @@
+name: Publish listening generation visual references
+on:
+  push:
+    branches: [main]
+    paths: ['listening-generation-bundle-*.part', 'listening-generation-manifest.json', '.github/workflows/publish-listening-generation.yml']
+permissions:
+  contents: write
+concurrency:
+  group: film-library-listening-generation-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: "!contains(github.event.head_commit.message, '[listening-generation-published]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and unpack approved derived assets
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import hashlib,io,json,tarfile,base64
+          root=Path('.')
+          manifest=json.loads((root/'listening-generation-manifest.json').read_text())
+          assert manifest['videoId']=='listening-generation' and manifest['originalPublished'] is False
+          parts=sorted(root.glob('listening-generation-bundle-*.part'))
+          assert [p.name for p in parts]==manifest['parts']
+          data=b''.join(base64.b64decode(p.read_text(),validate=True)for p in parts)
+          assert len(data)==manifest['bytes'] and hashlib.sha256(data).hexdigest()==manifest['sha256']
+          allowed=set(manifest['files'])
+          assert all('source-original'not in p and not p.endswith('.zip')for p in allowed)
+          with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz')as archive:
+              members=archive.getmembers()
+              assert {m.name for m in members}==allowed
+              assert all(m.isfile()and not Path(m.name).is_absolute()and '..'not in Path(m.name).parts for m in members)
+              archive.extractall('.',members=members,filter='data')
+          PYCODE
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Integrate and rebuild all catalogue entry points
+        run: |
+          python3 scripts/integrate-listening-generation.py .
+          node scripts/build-reading-index.mjs
+          node scripts/build-dimension-summary.mjs
+          node scripts/build-reference-search.mjs
+      - name: Validate publication
+        run: |
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node .github/scripts/check_dimension_summary.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
+          node - <<'JS'
+          const fs=require('node:fs'),assert=require('node:assert/strict');
+          const e=JSON.parse(fs.readFileSync('entries/listening-generation.json'));
+          assert.equal(e.cases.length,31);assert.equal(e.prompts.length,31);assert.equal(e.fullPreview,true);
+          assert.ok(Math.abs(e.duration-1186.85352)<.001);
+          const index=JSON.parse(fs.readFileSync('read/index.json'));
+          assert.ok(index.films.some(f=>f.id==='listening-generation'));
+          for(const c of e.cases){
+            assert.ok(c.start>=0&&c.end>c.start&&c.end<=e.duration+.001);assert.ok(fs.existsSync(c.image));
+            for(const f of c.evidenceFrames){assert.ok(fs.existsSync(f.image));assert.ok(f.time>=c.start&&f.time<c.end)}
+          }
+          for(const s of e.shots)for(const f of Object.values(s.frames))assert.ok(fs.existsSync(f.src));
+          for(const p of [e.preview,e.poster,e.report])assert.ok(fs.existsSync(p));
+          assert.ok(!fs.existsSync('reports/listening-generation/source-original.mp4'));
+          const search=JSON.parse(fs.readFileSync('read/references.json'));
+          const found=search.entries.filter(x=>x.film_id==='listening-generation');
+          assert.equal(found.length,31);assert.ok(found.every(x=>x.playback.available));
+          console.log('31 references, full preview and all catalogue entry points validated.');
+          JS
+      - name: Commit verified publication
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import json,subprocess
+          manifest=json.loads(Path('listening-generation-manifest.json').read_text())
+          subprocess.run(['git','config','user.name','github-actions[bot]'],check=True)
+          subprocess.run(['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'],check=True)
+          files=manifest['files']+['archive-loader.js','index.html','references/search-purpose-editorial.json','references/dimension-editorial.tsv','scripts/build-dimension-summary.mjs','README.md','read','dimensions-data.js','reference-search-data.js']
+          subprocess.run(['git','add','--',*files],check=True)
+          subprocess.run(['git','rm','--ignore-unmatch','--',*manifest['parts']],check=True)
+          subprocess.run(['git','commit','-m','[listening-generation-published] Add 31 motion and B-roll references'],check=True)
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          subprocess.run(['git','push','origin','HEAD:main'],check=True)
+          PYCODE
