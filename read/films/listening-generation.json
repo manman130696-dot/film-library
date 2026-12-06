@@ -1,0 +1,4373 @@
+{
+  "id": "listening-generation",
+  "title": "最听劝的一代｜动效设计与B镜",
+  "summary": "19分46.854秒全片同轴轻量预览；31组动效设计、B镜和解释型包装参考，366个候选回看单元、447个时间窗与34份提示词。重点看实物、机制图、操作和结果如何接力。",
+  "subtitle": "实物与图解接力 · 电量对照 · 像素机制 · 散热剖面 · AI任务演示",
+  "categories": [
+    "知识解说",
+    "视觉动效"
+  ],
+  "tags": [
+    "动效设计",
+    "B镜",
+    "数据可视化",
+    "实物标注",
+    "剖面图解",
+    "对比",
+    "概念演示"
+  ],
+  "preference": "用户原话：“动效设计b镜不错”。重点借鉴动效设计、B镜及图形如何辅助理解；未确认不希望借鉴的具体元素，不扩大为喜欢全片所有视觉或认可测评观点。按既定偏好不分析声音。",
+  "visual_annotation_count": 31,
+  "reference_clips": [],
+  "duration": 1186.85352,
+  "preview_duration": 1186.85352,
+  "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation",
+  "report_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html",
+  "preview_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+  "preview_access": "direct_file",
+  "poster_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c05-0.jpg",
+  "details_json": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.json",
+  "details_html": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html",
+  "cases": [
+    {
+      "id": "listening-generation-c01",
+      "videoId": "listening-generation",
+      "title": "同桌双机轮廓与刷新率预告",
+      "start": 6,
+      "end": 10,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "compare"
+      ],
+      "observation": "手机轮廓上方分别标60Hz、120Hz，黄色球在实物桌面区域出现。",
+      "scene": "产品功能引出、两个对象的差异比较",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c01-0.jpg",
+          "time": 6.006006,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c01-1.jpg",
+          "time": 8.008008,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c01",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c01",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c01-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 6,
+      "playback_end": 10,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "手机轮廓上方分别标60Hz、120Hz，黄色球在实物桌面区域出现。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "手机轮廓上方分别标60Hz、120Hz，黄色球在实物桌面区域出现。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "真实桌面作为坐标基准，线框将比较项先摆出来。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n建立{两个对象}同一基线，先显轮廓和名称，再演示{同一测试动作}；保持同尺度、同方向。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "真实桌面作为坐标基准，线框将比较项先摆出来。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "同桌双机轮廓与刷新率预告"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：同桌双机轮廓与刷新率预告",
+            "tags": [
+              "同桌双机轮廓与刷新率预告"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "白色台面、黑底、蓝紫轮廓与一点黄。目视归纳，非官方色值。",
+            "tags": [
+              "同桌双机轮廓与刷新率预告"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "手机轮廓上方分别标60Hz、120Hz，黄色球在实物桌面区域出现。",
+            "tags": [
+              "同桌双机轮廓与刷新率预告"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "手机轮廓上方分别标60Hz、120Hz，黄色球在实物桌面区域出现。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "同桌双机轮廓与刷新率预告"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "真实桌面作为坐标基准，线框将比较项先摆出来。（设计归纳）",
+            "tags": [
+              "同桌双机轮廓与刷新率预告"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "同桌双机轮廓与刷新率预告"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c01",
+          "start": 6,
+          "end": 10,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c01-0.jpg",
+            "time": 6.006006,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c01-1.jpg",
+            "time": 8.008008,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c02",
+      "videoId": "listening-generation",
+      "title": "历代机型装置：物件阵列建立时间跨度",
+      "start": 24,
+      "end": 42,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "introduce",
+        "process"
+      ],
+      "observation": "历代机背与屏幕细节交替，装置出现分散构件的复合画面。",
+      "scene": "产品进化、历史回顾、系列作品集合",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c02-0.jpg",
+          "time": 28.028028,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c02-1.jpg",
+          "time": 38.038038,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c02",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c02",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c02-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 24,
+      "playback_end": 42,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "历代机背与屏幕细节交替，装置出现分散构件的复合画面。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "历代机背与屏幕细节交替，装置出现分散构件的复合画面。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "以真实物件形状和色彩变化讲时间，装置整体作为记忆点。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n围绕{历代物件}统一轴线排列；先看整体阵列，再切代表局部，最后回到新物件。分散构件效果作为独立新设计，不能据原片断言制作工艺。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "以真实物件形状和色彩变化讲时间，装置整体作为记忆点。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "历代机型装置：物件阵列建立时间跨度"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：历代机型装置：物件阵列建立时间跨度",
+            "tags": [
+              "历代机型装置：物件阵列建立时间跨度"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "黑底、机身各自颜色、冷白线灯。目视归纳，非官方色值。",
+            "tags": [
+              "历代机型装置：物件阵列建立时间跨度"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "历代机背与屏幕细节交替，装置出现分散构件的复合画面。",
+            "tags": [
+              "历代机型装置：物件阵列建立时间跨度"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "历代机背与屏幕细节交替，装置出现分散构件的复合画面。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "历代机型装置：物件阵列建立时间跨度"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "以真实物件形状和色彩变化讲时间，装置整体作为记忆点。（设计归纳）",
+            "tags": [
+              "历代机型装置：物件阵列建立时间跨度"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "历代机型装置：物件阵列建立时间跨度"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c02",
+          "start": 24,
+          "end": 42,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c02-0.jpg",
+            "time": 28.028028,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c02-1.jpg",
+            "time": 38.038038,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c03",
+      "videoId": "listening-generation",
+      "title": "实物局部与材质标签对位",
+      "start": 58,
+      "end": 76,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "emphasize"
+      ],
+      "observation": "镜头模组、背部区块与机身侧面交替；材质标签贴近侧面手机。",
+      "scene": "材质说明、零件特征、外观设计介绍",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c03-0.jpg",
+          "time": 62.062062,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c03-1.jpg",
+          "time": 72.072072,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c03",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c03",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c03-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 58,
+      "playback_end": 76,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "镜头模组、背部区块与机身侧面交替；材质标签贴近侧面手机。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "镜头模组、背部区块与机身侧面交替；材质标签贴近侧面手机。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "标注紧跟具体部位，观众不用在远处找对应物。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n对{产品局部}取近景，只在旁边空位放{材质或部位短词}；用细线或贴片建立明确对应，主体轮廓保持干净。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "标注紧跟具体部位，观众不用在远处找对应物。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "实物局部与材质标签对位"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：实物局部与材质标签对位",
+            "tags": [
+              "实物局部与材质标签对位"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "浅灰桌面、橙色机身与黑白标签。目视归纳，非官方色值。",
+            "tags": [
+              "实物局部与材质标签对位"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "镜头模组、背部区块与机身侧面交替；材质标签贴近侧面手机。",
+            "tags": [
+              "实物局部与材质标签对位"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "镜头模组、背部区块与机身侧面交替；材质标签贴近侧面手机。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "实物局部与材质标签对位"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "标注紧跟具体部位，观众不用在远处找对应物。（设计归纳）",
+            "tags": [
+              "实物局部与材质标签对位"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "实物局部与材质标签对位"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c03",
+          "start": 58,
+          "end": 76,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c03-0.jpg",
+            "time": 62.062062,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c03-1.jpg",
+            "time": 72.072072,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c04",
+      "videoId": "listening-generation",
+      "title": "薄侧面两侧放参数",
+      "start": 104,
+      "end": 108,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "compare"
+      ],
+      "observation": "手机侧边在手中竖立，165g与5.6mm字样分别位于两侧。",
+      "scene": "尺寸、重量、厚度与空间占用说明",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c04-0.jpg",
+          "time": 104.104104,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c04-1.jpg",
+          "time": 106.106106,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c04",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c04",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c04-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 104,
+      "playback_end": 108,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "手机侧边在手中竖立，165g与5.6mm字样分别位于两侧。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "手机侧边在手中竖立，165g与5.6mm字样分别位于两侧。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "用实物薄边配左右数字，把两个不同维度同时讲清。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n主体用{最能说明尺寸的角度}居中，左右分别放{参数A}和{参数B}；数字比说明大，单位紧邻数字，避免两列挤在同侧。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "用实物薄边配左右数字，把两个不同维度同时讲清。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "薄侧面两侧放参数"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：薄侧面两侧放参数",
+            "tags": [
+              "薄侧面两侧放参数"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "灰色环境与白色参数。目视归纳，非官方色值。",
+            "tags": [
+              "薄侧面两侧放参数"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "手机侧边在手中竖立，165g与5.6mm字样分别位于两侧。",
+            "tags": [
+              "薄侧面两侧放参数"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "手机侧边在手中竖立，165g与5.6mm字样分别位于两侧。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "薄侧面两侧放参数"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "用实物薄边配左右数字，把两个不同维度同时讲清。（设计归纳）",
+            "tags": [
+              "薄侧面两侧放参数"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "薄侧面两侧放参数"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c04",
+          "start": 104,
+          "end": 108,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c04-0.jpg",
+            "time": 104.104104,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c04-1.jpg",
+            "time": 106.106106,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c05",
+      "videoId": "listening-generation",
+      "title": "电池图标＋实物：统一位置做多轮比较",
+      "start": 120,
+      "end": 142,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "compare",
+        "emphasize"
+      ],
+      "observation": "手机背面与电池轮廓并列，绿色填充及百分比可见，后续差值被暖色大字强调。",
+      "scene": "续航、完成率、剩余量、资源消耗对比",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c05-0.jpg",
+          "time": 124.524525,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c05-1.jpg",
+          "time": 137.537538,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c05",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c05",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c05-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 120,
+      "playback_end": 142,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "手机背面与电池轮廓并列，绿色填充及百分比可见，后续差值被暖色大字强调。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "手机背面与电池轮廓并列，绿色填充及百分比可见，后续差值被暖色大字强调。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "先看各自结果，再强调差距；统一位置降低多组比较的认知成本。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n每个{对象}旁固定一只电池或容量容器，先显示名称与测试条件，再显{结果}，最后只强调{差值}；禁止用未测数值冒充测试。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "先看各自结果，再强调差距；统一位置降低多组比较的认知成本。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "电池图标＋实物：统一位置做多轮比较"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：电池图标＋实物：统一位置做多轮比较",
+            "tags": [
+              "电池图标＋实物：统一位置做多轮比较"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "黑棚、白字、绿色状态条与橙黄差值。目视归纳，非官方色值。",
+            "tags": [
+              "电池图标＋实物：统一位置做多轮比较"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "手机背面与电池轮廓并列，绿色填充及百分比可见，后续差值被暖色大字强调。",
+            "tags": [
+              "电池图标＋实物：统一位置做多轮比较"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "手机背面与电池轮廓并列，绿色填充及百分比可见，后续差值被暖色大字强调。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "电池图标＋实物：统一位置做多轮比较"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "先看各自结果，再强调差距；统一位置降低多组比较的认知成本。（设计归纳）",
+            "tags": [
+              "电池图标＋实物：统一位置做多轮比较"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "电池图标＋实物：统一位置做多轮比较"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c05",
+          "start": 120,
+          "end": 142,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c05-0.jpg",
+            "time": 124.524525,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c05-1.jpg",
+            "time": 137.537538,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c06",
+      "videoId": "listening-generation",
+      "title": "功率闪电与时间结果分开落点",
+      "start": 142,
+      "end": 156,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "emphasize"
+      ],
+      "observation": "手机旁出现闪电和20W、28W、35W等字样，另一镜头在屏幕上方写出-30min。",
+      "scene": "速度提升、效率比较、测试结论",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c06-0.jpg",
+          "time": 145.045045,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c06-1.jpg",
+          "time": 153.053053,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c06",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c06",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c06-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 142,
+      "playback_end": 156,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "手机旁出现闪电和20W、28W、35W等字样，另一镜头在屏幕上方写出-30min。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "手机旁出现闪电和20W、28W、35W等字样，另一镜头在屏幕上方写出-30min。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "功率与耗时各占独立视觉节拍，不把不同单位混为同一指标。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n先让{对象}完整可见，再在空位建立{功率类数字}，时间结果另用一张近景表达；闪电只作类别图标，不能替代解释。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "功率与耗时各占独立视觉节拍，不把不同单位混为同一指标。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "功率闪电与时间结果分开落点"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：功率闪电与时间结果分开落点",
+            "tags": [
+              "功率闪电与时间结果分开落点"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "白字与亮黄闪电，背景灰白或暗色。目视归纳，非官方色值。",
+            "tags": [
+              "功率闪电与时间结果分开落点"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "手机旁出现闪电和20W、28W、35W等字样，另一镜头在屏幕上方写出-30min。",
+            "tags": [
+              "功率闪电与时间结果分开落点"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "手机旁出现闪电和20W、28W、35W等字样，另一镜头在屏幕上方写出-30min。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "功率闪电与时间结果分开落点"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "功率与耗时各占独立视觉节拍，不把不同单位混为同一指标。（设计归纳）",
+            "tags": [
+              "功率闪电与时间结果分开落点"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "功率闪电与时间结果分开落点"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c06",
+          "start": 142,
+          "end": 156,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c06-0.jpg",
+            "time": 145.045045,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c06-1.jpg",
+            "time": 153.053053,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c07",
+      "videoId": "listening-generation",
+      "title": "预约大数与评论卡群像",
+      "start": 178,
+      "end": 186,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "emphasize",
+        "mood"
+      ],
+      "observation": "红色页面的大预约数字被放大，随后多张白色评论卡聚集在人物周围。",
+      "scene": "讨论热度、用户反馈、反响汇总",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c07-0.jpg",
+          "time": 180.18018,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c07-1.jpg",
+          "time": 184.184184,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c07",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c07",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c07-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 178,
+      "playback_end": 186,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "红色页面的大预约数字被放大，随后多张白色评论卡聚集在人物周围。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "红色页面的大预约数字被放大，随后多张白色评论卡聚集在人物周围。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "大数给规模，评论给群体声音，人物作为回扣中心。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n用{可核实总数}占单独版面，再将{经授权匿名反馈卡}错位排列；每卡保留短句，不让所有卡同时移动或遮住主体脸。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "大数给规模，评论给群体声音，人物作为回扣中心。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "预约大数与评论卡群像"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：预约大数与评论卡群像",
+            "tags": [
+              "预约大数与评论卡群像"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "红色界面与白卡、黑蓝人物底。目视归纳，非官方色值。",
+            "tags": [
+              "预约大数与评论卡群像"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "红色页面的大预约数字被放大，随后多张白色评论卡聚集在人物周围。",
+            "tags": [
+              "预约大数与评论卡群像"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "红色页面的大预约数字被放大，随后多张白色评论卡聚集在人物周围。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "预约大数与评论卡群像"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "大数给规模，评论给群体声音，人物作为回扣中心。（设计归纳）",
+            "tags": [
+              "预约大数与评论卡群像"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "预约大数与评论卡群像"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c07",
+          "start": 178,
+          "end": 186,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c07-0.jpg",
+            "time": 180.18018,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c07-1.jpg",
+            "time": 184.184184,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c08",
+      "videoId": "listening-generation",
+      "title": "参数贴近屏幕，局部再接资料",
+      "start": 188,
+      "end": 200,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "compare"
+      ],
+      "observation": "两台正面手机同框，上方与屏幕内出现刷新率及显示参数，随后进入玻璃表面近景。",
+      "scene": "硬件部位、规格说明与测试前铺垫",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c08-0.jpg",
+          "time": 190.19019,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c08-1.jpg",
+          "time": 198.198198,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c08",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c08",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c08-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 188,
+      "playback_end": 200,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "两台正面手机同框，上方与屏幕内出现刷新率及显示参数，随后进入玻璃表面近景。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "两台正面手机同框，上方与屏幕内出现刷新率及显示参数，随后进入玻璃表面近景。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "先建立完整产品，再将视线压缩到部件。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n让{两台产品}保持同高度同尺度，参数在各自对象内或上方对齐；解释部件时再切该部件局部，避免同时放全部规格。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "先建立完整产品，再将视线压缩到部件。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "参数贴近屏幕，局部再接资料"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：参数贴近屏幕，局部再接资料",
+            "tags": [
+              "参数贴近屏幕，局部再接资料"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "白色屏幕底、深色字与蓝白标签。目视归纳，非官方色值。",
+            "tags": [
+              "参数贴近屏幕，局部再接资料"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "两台正面手机同框，上方与屏幕内出现刷新率及显示参数，随后进入玻璃表面近景。",
+            "tags": [
+              "参数贴近屏幕，局部再接资料"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "两台正面手机同框，上方与屏幕内出现刷新率及显示参数，随后进入玻璃表面近景。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "参数贴近屏幕，局部再接资料"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "先建立完整产品，再将视线压缩到部件。（设计归纳）",
+            "tags": [
+              "参数贴近屏幕，局部再接资料"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "参数贴近屏幕，局部再接资料"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c08",
+          "start": 188,
+          "end": 200,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c08-0.jpg",
+            "time": 190.19019,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c08-1.jpg",
+            "time": 198.198198,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c09",
+      "videoId": "listening-generation",
+      "title": "测试工具＋大数字：行为与结果绑定",
+      "start": 202,
+      "end": 214,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "process",
+        "compare"
+      ],
+      "observation": "工具靠近屏幕，大字呈现3.3N与8.4N等结果，局部痕迹随后出现。",
+      "scene": "压力、承重、强度等测试结果",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c09-0.jpg",
+          "time": 204.204204,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c09-1.jpg",
+          "time": 212.212212,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c09",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c09",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c09-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 202,
+      "playback_end": 214,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "工具靠近屏幕，大字呈现3.3N与8.4N等结果，局部痕迹随后出现。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "工具靠近屏幕，大字呈现3.3N与8.4N等结果，局部痕迹随后出现。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "观众先看动作，再读结果，数字不会成为脱离证据的装饰。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n拍清{工具与对象接触}，结果字落在不遮接触点的位置；下一画面展示{可见结果}，同时标注{条件与单位}。普通测试B镜按实拍保留。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "观众先看动作，再读结果，数字不会成为脱离证据的装饰。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "测试工具＋大数字：行为与结果绑定"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：测试工具＋大数字：行为与结果绑定",
+            "tags": [
+              "测试工具＋大数字：行为与结果绑定"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "暖木背景、黑工具与白色数字。目视归纳，非官方色值。",
+            "tags": [
+              "测试工具＋大数字：行为与结果绑定"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "工具靠近屏幕，大字呈现3.3N与8.4N等结果，局部痕迹随后出现。",
+            "tags": [
+              "测试工具＋大数字：行为与结果绑定"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "工具靠近屏幕，大字呈现3.3N与8.4N等结果，局部痕迹随后出现。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "测试工具＋大数字：行为与结果绑定"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "观众先看动作，再读结果，数字不会成为脱离证据的装饰。（设计归纳）",
+            "tags": [
+              "测试工具＋大数字：行为与结果绑定"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "测试工具＋大数字：行为与结果绑定"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c09",
+          "start": 202,
+          "end": 214,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c09-0.jpg",
+            "time": 204.204204,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c09-1.jpg",
+            "time": 212.212212,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c10",
+      "videoId": "listening-generation",
+      "title": "微观像素—开关—脉冲：跨尺度机制图解",
+      "start": 226,
+      "end": 242,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "process"
+      ],
+      "observation": "圆形区域内RGB色块明暗切换，右侧开关切换100%和10%，下方出现窄脉冲与坐标线。",
+      "scene": "肉眼不可见机制、周期变化、占空比例",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c10-0.jpg",
+          "time": 229.229229,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c10-1.jpg",
+          "time": 238.838839,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c10",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c10",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c10-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 226,
+      "playback_end": 242,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "圆形区域内RGB色块明暗切换，右侧开关切换100%和10%，下方出现窄脉冲与坐标线。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "圆形区域内RGB色块明暗切换，右侧开关切换100%和10%，下方出现窄脉冲与坐标线。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "微观对象、控制输入与时间变化分区显示，一个变化在另一层得到解释。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n深色底分成{放大对象}与{控制区}，先显示{初始状态}，操作{开关}后让放大对象改变，再给简洁时间图；对{机制}需另行核实，图形只展示已确认关系。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "微观对象、控制输入与时间变化分区显示，一个变化在另一层得到解释。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "微观像素—开关—脉冲：跨尺度机制图解"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：微观像素—开关—脉冲：跨尺度机制图解",
+            "tags": [
+              "微观像素—开关—脉冲：跨尺度机制图解"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "深蓝黑底、RGB像素、白框及少量亮色控制。目视归纳，非官方色值。",
+            "tags": [
+              "微观像素—开关—脉冲：跨尺度机制图解"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "圆形区域内RGB色块明暗切换，右侧开关切换100%和10%，下方出现窄脉冲与坐标线。",
+            "tags": [
+              "微观像素—开关—脉冲：跨尺度机制图解"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "圆形区域内RGB色块明暗切换，右侧开关切换100%和10%，下方出现窄脉冲与坐标线。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "微观像素—开关—脉冲：跨尺度机制图解"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "微观对象、控制输入与时间变化分区显示，一个变化在另一层得到解释。（设计归纳）",
+            "tags": [
+              "微观像素—开关—脉冲：跨尺度机制图解"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "微观像素—开关—脉冲：跨尺度机制图解"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c10",
+          "start": 226,
+          "end": 242,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c10-0.jpg",
+            "time": 229.229229,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c10-1.jpg",
+            "time": 238.838839,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c11",
+      "videoId": "listening-generation",
+      "title": "并排条带：图解后回到真实验证",
+      "start": 254,
+      "end": 266,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "compare",
+        "process"
+      ],
+      "observation": "两组手机设置状态与屏幕条带画面并排，随后手指操作单机。",
+      "scene": "原理图与实验画面的交接",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c11-0.jpg",
+          "time": 256.256256,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c11-1.jpg",
+          "time": 264.264264,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c11",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c11",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c11-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 254,
+      "playback_end": 266,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "两组手机设置状态与屏幕条带画面并排，随后手指操作单机。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "两组手机设置状态与屏幕条带画面并排，随后手指操作单机。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "机制解释后给真实观察，抽象图与实际现象互相对应。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n图解结束时保留{对象名称}，切到{同条件真实记录}并排展示；状态标签固定位置，不用图形替代未做的实验。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "机制解释后给真实观察，抽象图与实际现象互相对应。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "并排条带：图解后回到真实验证"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：并排条带：图解后回到真实验证",
+            "tags": [
+              "并排条带：图解后回到真实验证"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "黑底双栏、真实屏幕亮暗条带。目视归纳，非官方色值。",
+            "tags": [
+              "并排条带：图解后回到真实验证"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "两组手机设置状态与屏幕条带画面并排，随后手指操作单机。",
+            "tags": [
+              "并排条带：图解后回到真实验证"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "两组手机设置状态与屏幕条带画面并排，随后手指操作单机。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "并排条带：图解后回到真实验证"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "机制解释后给真实观察，抽象图与实际现象互相对应。（设计归纳）",
+            "tags": [
+              "并排条带：图解后回到真实验证"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "并排条带：图解后回到真实验证"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c11",
+          "start": 254,
+          "end": 266,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c11-0.jpg",
+            "time": 256.256256,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c11-1.jpg",
+            "time": 264.264264,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c12",
+      "videoId": "listening-generation",
+      "title": "操作姿势与相同结果前后对照",
+      "start": 282,
+      "end": 302,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "process",
+        "compare"
+      ],
+      "observation": "手机横握、竖握自拍后，两张人物结果左右并列。",
+      "scene": "功能解释、使用方式变化、结果保持",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c12-0.jpg",
+          "time": 286.286286,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c12-1.jpg",
+          "time": 298.031365,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c12",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c12",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c12-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 282,
+      "playback_end": 302,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "手机横握、竖握自拍后，两张人物结果左右并列。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "手机横握、竖握自拍后，两张人物结果左右并列。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "把使用方式与输出结果连成短因果链。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n先拍{动作A}与{动作B}，再把{结果A/B}同尺度并排；保留相同主体和背景，控制干扰变量。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "把使用方式与输出结果连成短因果链。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "操作姿势与相同结果前后对照"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：操作姿势与相同结果前后对照",
+            "tags": [
+              "操作姿势与相同结果前后对照"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "自然色实拍、白色标签。目视归纳，非官方色值。",
+            "tags": [
+              "操作姿势与相同结果前后对照"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "手机横握、竖握自拍后，两张人物结果左右并列。",
+            "tags": [
+              "操作姿势与相同结果前后对照"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "手机横握、竖握自拍后，两张人物结果左右并列。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "操作姿势与相同结果前后对照"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "把使用方式与输出结果连成短因果链。（设计归纳）",
+            "tags": [
+              "操作姿势与相同结果前后对照"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "操作姿势与相同结果前后对照"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c12",
+          "start": 282,
+          "end": 302,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c12-0.jpg",
+            "time": 286.286286,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c12-1.jpg",
+            "time": 298.031365,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c13",
+      "videoId": "listening-generation",
+      "title": "方形传感器与横竖裁切框",
+      "start": 302,
+      "end": 324,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "compare"
+      ],
+      "observation": "1:1标记落在方形区域，矩形框随横竖画面关系改变。",
+      "scene": "画幅变化、空间利用、裁切边界",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c13-0.jpg",
+          "time": 306.306306,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c13-1.jpg",
+          "time": 319.552886,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c13",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c13",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c13-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 302,
+      "playback_end": 324,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "1:1标记落在方形区域，矩形框随横竖画面关系改变。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "1:1标记落在方形区域，矩形框随横竖画面关系改变。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "用边界与面积解释构图自由度，减少抽象术语负担。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n在{真实对象}一侧放{完整可用区域}的方形示意，依次套入{横框}和{竖框}；共同边界固定，仅改变当前裁切范围。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "用边界与面积解释构图自由度，减少抽象术语负担。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "方形传感器与横竖裁切框"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：方形传感器与横竖裁切框",
+            "tags": [
+              "方形传感器与横竖裁切框"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "柔和彩色边框、白色比例字、暗底。目视归纳，非官方色值。",
+            "tags": [
+              "方形传感器与横竖裁切框"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "1:1标记落在方形区域，矩形框随横竖画面关系改变。",
+            "tags": [
+              "方形传感器与横竖裁切框"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "1:1标记落在方形区域，矩形框随横竖画面关系改变。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "方形传感器与横竖裁切框"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "用边界与面积解释构图自由度，减少抽象术语负担。（设计归纳）",
+            "tags": [
+              "方形传感器与横竖裁切框"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "方形传感器与横竖裁切框"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c13",
+          "start": 302,
+          "end": 324,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c13-0.jpg",
+            "time": 306.306306,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c13-1.jpg",
+            "time": 319.552886,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c14",
+      "videoId": "listening-generation",
+      "title": "镜头局部与参数清单逐项对应",
+      "start": 344,
+      "end": 366,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "compare"
+      ],
+      "observation": "两代模组上下排列，长焦镜头旁逐项出现参数文本和简洁小图标。",
+      "scene": "零部件清单、局部升级说明",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c14-0.jpg",
+          "time": 348.348348,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c14-1.jpg",
+          "time": 362.362362,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c14",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c14",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c14-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 344,
+      "playback_end": 366,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "两代模组上下排列，长焦镜头旁逐项出现参数文本和简洁小图标。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "两代模组上下排列，长焦镜头旁逐项出现参数文本和简洁小图标。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "图形靠近被描述部位，层级从整体对照进入单镜头细节。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n先给{新旧局部}对照，再放大{本次要讲的部件}，让{三项以内特征}逐条进入同一文字列；单位与图标统一。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "图形靠近被描述部位，层级从整体对照进入单镜头细节。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "镜头局部与参数清单逐项对应"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：镜头局部与参数清单逐项对应",
+            "tags": [
+              "镜头局部与参数清单逐项对应"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "橙色机身、白字、灰白线框。目视归纳，非官方色值。",
+            "tags": [
+              "镜头局部与参数清单逐项对应"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "两代模组上下排列，长焦镜头旁逐项出现参数文本和简洁小图标。",
+            "tags": [
+              "镜头局部与参数清单逐项对应"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "两代模组上下排列，长焦镜头旁逐项出现参数文本和简洁小图标。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "镜头局部与参数清单逐项对应"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "图形靠近被描述部位，层级从整体对照进入单镜头细节。（设计归纳）",
+            "tags": [
+              "镜头局部与参数清单逐项对应"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "镜头局部与参数清单逐项对应"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c14",
+          "start": 344,
+          "end": 366,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c14-0.jpg",
+            "time": 348.348348,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c14-1.jpg",
+            "time": 362.362362,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c15",
+      "videoId": "listening-generation",
+      "title": "从实物到芯片结构的层级推进",
+      "start": 430,
+      "end": 440,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "compare"
+      ],
+      "observation": "四部手机旁出现芯片标记，两张芯片结构图进一步并排并强调局部。",
+      "scene": "内部结构、层级关系、组件比较",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c15-0.jpg",
+          "time": 432.432432,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c15-1.jpg",
+          "time": 438.438438,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c15",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c15",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c15-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 430,
+      "playback_end": 440,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "四部手机旁出现芯片标记，两张芯片结构图进一步并排并强调局部。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "四部手机旁出现芯片标记，两张芯片结构图进一步并排并强调局部。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "先知道哪台对象，再看内部哪一块发生差异。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n先显示{整机或系统}，用{部件标签}接到{结构图}，再只亮起{差异区域}；真实照片与示意图应清楚区分。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "先知道哪台对象，再看内部哪一块发生差异。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "从实物到芯片结构的层级推进"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：从实物到芯片结构的层级推进",
+            "tags": [
+              "从实物到芯片结构的层级推进"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "黑底、白色结构线与微弱蓝绿亮边。目视归纳，非官方色值。",
+            "tags": [
+              "从实物到芯片结构的层级推进"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "四部手机旁出现芯片标记，两张芯片结构图进一步并排并强调局部。",
+            "tags": [
+              "从实物到芯片结构的层级推进"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "四部手机旁出现芯片标记，两张芯片结构图进一步并排并强调局部。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "从实物到芯片结构的层级推进"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "先知道哪台对象，再看内部哪一块发生差异。（设计归纳）",
+            "tags": [
+              "从实物到芯片结构的层级推进"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "从实物到芯片结构的层级推进"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c15",
+          "start": 430,
+          "end": 440,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c15-0.jpg",
+            "time": 432.432432,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c15-1.jpg",
+            "time": 438.438438,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c16",
+      "videoId": "listening-generation",
+      "title": "多行数据条先排序再强调差距",
+      "start": 440,
+      "end": 458,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "compare",
+        "emphasize"
+      ],
+      "observation": "横条、型号和数值逐项建立，弧线及百分比补充差值。",
+      "scene": "多方案评估、性能数据、统计比较",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c16-0.jpg",
+          "time": 444.444444,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c16-1.jpg",
+          "time": 454.454454,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c16",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c16",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c16-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 440,
+      "playback_end": 458,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "横条、型号和数值逐项建立，弧线及百分比补充差值。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "横条、型号和数值逐项建立，弧线及百分比补充差值。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "统一标尺负责比较，少量强调负责结论。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n建立统一零点的{水平条形图}，名称与数值分列，先出现基准组再加入当前对象；差值仅连接被比较两项，不用透视夸大长度。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "统一标尺负责比较，少量强调负责结论。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "多行数据条先排序再强调差距"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：多行数据条先排序再强调差距",
+            "tags": [
+              "多行数据条先排序再强调差距"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "暗背景、低亮旧数据与亮色当前数据。目视归纳，非官方色值。",
+            "tags": [
+              "多行数据条先排序再强调差距"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "横条、型号和数值逐项建立，弧线及百分比补充差值。",
+            "tags": [
+              "多行数据条先排序再强调差距"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "横条、型号和数值逐项建立，弧线及百分比补充差值。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "多行数据条先排序再强调差距"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "统一标尺负责比较，少量强调负责结论。（设计归纳）",
+            "tags": [
+              "多行数据条先排序再强调差距"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "多行数据条先排序再强调差距"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c16",
+          "start": 440,
+          "end": 458,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c16-0.jpg",
+            "time": 444.444444,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c16-1.jpg",
+            "time": 454.454454,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c17",
+      "videoId": "listening-generation",
+      "title": "散热剖面：定位、流动、扩散",
+      "start": 470,
+      "end": 482,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "process"
+      ],
+      "observation": "手机内部轮廓先出现，蓝色结构内有白点，再由局部红黄热点向更多区域扩展。",
+      "scene": "传递、扩散、循环、冷却等机制",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c17-0.jpg",
+          "time": 472.405739,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c17-1.jpg",
+          "time": 479.612946,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c17",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c17",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c17-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 470,
+      "playback_end": 482,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "手机内部轮廓先出现，蓝色结构内有白点，再由局部红黄热点向更多区域扩展。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "手机内部轮廓先出现，蓝色结构内有白点，再由局部红黄热点向更多区域扩展。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "看不见的变化有了位置和方向，物理对象与抽象热量建立联系。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n先给{设备轮廓}，显出{内部结构}，再由{源点}产生单向变化，最后显示{分布结果}；颜色与粒子为示意，不能声称还原真实工程。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "看不见的变化有了位置和方向，物理对象与抽象热量建立联系。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "散热剖面：定位、流动、扩散"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：散热剖面：定位、流动、扩散",
+            "tags": [
+              "散热剖面：定位、流动、扩散"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "蓝色结构、白点与红黄热点。目视归纳，非官方色值。",
+            "tags": [
+              "散热剖面：定位、流动、扩散"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "手机内部轮廓先出现，蓝色结构内有白点，再由局部红黄热点向更多区域扩展。",
+            "tags": [
+              "散热剖面：定位、流动、扩散"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "手机内部轮廓先出现，蓝色结构内有白点，再由局部红黄热点向更多区域扩展。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "散热剖面：定位、流动、扩散"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "看不见的变化有了位置和方向，物理对象与抽象热量建立联系。（设计归纳）",
+            "tags": [
+              "散热剖面：定位、流动、扩散"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "散热剖面：定位、流动、扩散"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c17",
+          "start": 470,
+          "end": 482,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c17-0.jpg",
+            "time": 472.405739,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c17-1.jpg",
+            "time": 479.612946,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c18",
+      "videoId": "listening-generation",
+      "title": "热成像矩阵与温度大字",
+      "start": 482,
+      "end": 510,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "compare",
+        "emphasize"
+      ],
+      "observation": "双机热像接四机矩阵，热点颜色和温度数字对应设备位置。",
+      "scene": "热点、区域分布、检测对照",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c18-0.jpg",
+          "time": 488.488488,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c18-1.jpg",
+          "time": 504.504505,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c18",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c18",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c18-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 482,
+      "playback_end": 510,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "双机热像接四机矩阵，热点颜色和温度数字对应设备位置。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "双机热像接四机矩阵，热点颜色和温度数字对应设备位置。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "同条件、同位置的图像比较比多段口述更容易读。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n按{固定顺序}排列{同条件检测图}，每图保留同样色标和设备名；先看分布，再在旁边写{结果值}，不改变色阶制造差异。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "同条件、同位置的图像比较比多段口述更容易读。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "热成像矩阵与温度大字"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：热成像矩阵与温度大字",
+            "tags": [
+              "热成像矩阵与温度大字"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "紫底、黄红热点、白色温度。目视归纳，非官方色值。",
+            "tags": [
+              "热成像矩阵与温度大字"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "双机热像接四机矩阵，热点颜色和温度数字对应设备位置。",
+            "tags": [
+              "热成像矩阵与温度大字"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "双机热像接四机矩阵，热点颜色和温度数字对应设备位置。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "热成像矩阵与温度大字"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "同条件、同位置的图像比较比多段口述更容易读。（设计归纳）",
+            "tags": [
+              "热成像矩阵与温度大字"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "热成像矩阵与温度大字"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c18",
+          "start": 482,
+          "end": 510,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c18-0.jpg",
+            "time": 488.488488,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c18-1.jpg",
+            "time": 504.504505,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c19",
+      "videoId": "listening-generation",
+      "title": "圆形局部窗放大操作细节",
+      "start": 510,
+      "end": 526,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "emphasize"
+      ],
+      "observation": "手持游戏画面上方有圆形放大窗口，保留手、设备与被强调的界面局部。",
+      "scene": "界面变化、微小操作、卡顿或细节解释",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c19-0.jpg",
+          "time": 512.512513,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c19-1.jpg",
+          "time": 522.522523,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c19",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c19",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c19-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 510,
+      "playback_end": 526,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "手持游戏画面上方有圆形放大窗口，保留手、设备与被强调的界面局部。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "手持游戏画面上方有圆形放大窗口，保留手、设备与被强调的界面局部。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "全局看情景，局部窗看难以察觉的变化。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n完整{操作场景}作为底图，以一只圆形窗放大{关键局部}，用短引线或邻近位置表明来源；结果看清后收回放大窗。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "全局看情景，局部窗看难以察觉的变化。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "圆形局部窗放大操作细节"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：圆形局部窗放大操作细节",
+            "tags": [
+              "圆形局部窗放大操作细节"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "木桌自然色、白色圆形轮廓。目视归纳，非官方色值。",
+            "tags": [
+              "圆形局部窗放大操作细节"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "手持游戏画面上方有圆形放大窗口，保留手、设备与被强调的界面局部。",
+            "tags": [
+              "圆形局部窗放大操作细节"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "手持游戏画面上方有圆形放大窗口，保留手、设备与被强调的界面局部。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "圆形局部窗放大操作细节"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "全局看情景，局部窗看难以察觉的变化。（设计归纳）",
+            "tags": [
+              "圆形局部窗放大操作细节"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "圆形局部窗放大操作细节"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c19",
+          "start": 510,
+          "end": 526,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c19-0.jpg",
+            "time": 512.512513,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c19-1.jpg",
+            "time": 522.522523,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c20",
+      "videoId": "listening-generation",
+      "title": "重复表情矩阵中只留一个不同",
+      "start": 604,
+      "end": 622,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "emphasize",
+        "mood"
+      ],
+      "observation": "大量墨镜表情排为规则阵列，其中一个换成不同表情；前后接真实界面。",
+      "scene": "突出异类、意外问题、少数例外",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c20-0.jpg",
+          "time": 606.606607,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c20-1.jpg",
+          "time": 618.618619,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c20",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c20",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c20-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 604,
+      "playback_end": 622,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "大量墨镜表情排为规则阵列，其中一个换成不同表情；前后接真实界面。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "大量墨镜表情排为规则阵列，其中一个换成不同表情；前后接真实界面。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "先建立同一，再让一个异常成为焦点，趣味来自差异而非装饰数量。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n把{同类符号}排为整齐矩阵，保持大部分不变，仅替换{当前重点}一个；短暂停留后拉近该处，再回到真实对象。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "先建立同一，再让一个异常成为焦点，趣味来自差异而非装饰数量。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "重复表情矩阵中只留一个不同"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：重复表情矩阵中只留一个不同",
+            "tags": [
+              "重复表情矩阵中只留一个不同"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "白底、黄色表情与黑色眼镜。目视归纳，非官方色值。",
+            "tags": [
+              "重复表情矩阵中只留一个不同"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "大量墨镜表情排为规则阵列，其中一个换成不同表情；前后接真实界面。",
+            "tags": [
+              "重复表情矩阵中只留一个不同"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "大量墨镜表情排为规则阵列，其中一个换成不同表情；前后接真实界面。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "重复表情矩阵中只留一个不同"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "先建立同一，再让一个异常成为焦点，趣味来自差异而非装饰数量。（设计归纳）",
+            "tags": [
+              "重复表情矩阵中只留一个不同"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "重复表情矩阵中只留一个不同"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c20",
+          "start": 604,
+          "end": 622,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c20-0.jpg",
+            "time": 606.606607,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c20-1.jpg",
+            "time": 618.618619,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c21",
+      "videoId": "listening-generation",
+      "title": "文档局部高亮与阅读聚焦",
+      "start": 646,
+      "end": 652,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "emphasize"
+      ],
+      "observation": "白底文档上蓝色高亮选出几段文字，未选部分仍保留上下文。",
+      "scene": "政策说明、设计规范、资料引用",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c21-0.jpg",
+          "time": 646.646647,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c21-1.jpg",
+          "time": 650.650651,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c21",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c21",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c21-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 646,
+      "playback_end": 652,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "白底文档上蓝色高亮选出几段文字，未选部分仍保留上下文。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "白底文档上蓝色高亮选出几段文字，未选部分仍保留上下文。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "把引用材料变成可跟随的证据，不需要观众阅读整页。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n保留{来源与上下文}，只高亮{本次论点相关的一句}；先整页定位，再裁到局部，文字留足阅读时间，引用需确认授权与准确性。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "把引用材料变成可跟随的证据，不需要观众阅读整页。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "文档局部高亮与阅读聚焦"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：文档局部高亮与阅读聚焦",
+            "tags": [
+              "文档局部高亮与阅读聚焦"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "白底黑字与浅蓝高亮。目视归纳，非官方色值。",
+            "tags": [
+              "文档局部高亮与阅读聚焦"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "白底文档上蓝色高亮选出几段文字，未选部分仍保留上下文。",
+            "tags": [
+              "文档局部高亮与阅读聚焦"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "白底文档上蓝色高亮选出几段文字，未选部分仍保留上下文。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "文档局部高亮与阅读聚焦"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "把引用材料变成可跟随的证据，不需要观众阅读整页。（设计归纳）",
+            "tags": [
+              "文档局部高亮与阅读聚焦"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "文档局部高亮与阅读聚焦"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c21",
+          "start": 646,
+          "end": 652,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c21-0.jpg",
+            "time": 646.646647,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c21-1.jpg",
+            "time": 650.650651,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c22",
+      "videoId": "listening-generation",
+      "title": "评论聚集接历代物件阵列",
+      "start": 700,
+      "end": 716,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "introduce",
+        "compare"
+      ],
+      "observation": "彩色底白色评论卡片聚集后，历代全面屏设备由少到多并排。",
+      "scene": "群体反馈、历史演变、阶段汇总",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c22-0.jpg",
+          "time": 702.702703,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c22-1.jpg",
+          "time": 712.712713,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c22",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c22",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c22-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 700,
+      "playback_end": 716,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "彩色底白色评论卡片聚集后，历代全面屏设备由少到多并排。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "彩色底白色评论卡片聚集后，历代全面屏设备由少到多并排。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "群体反馈转到时间发展，画面从无序讨论落回整齐对象。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n先汇总{短反馈卡}，再切到{历代对象}的统一阵列，标签按时间排列；每段只回答一个问题，避免将评论当作事实结论。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "群体反馈转到时间发展，画面从无序讨论落回整齐对象。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "评论聚集接历代物件阵列"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：评论聚集接历代物件阵列",
+            "tags": [
+              "评论聚集接历代物件阵列"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "粉蓝渐变、白色评论与暗底产品。目视归纳，非官方色值。",
+            "tags": [
+              "评论聚集接历代物件阵列"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "彩色底白色评论卡片聚集后，历代全面屏设备由少到多并排。",
+            "tags": [
+              "评论聚集接历代物件阵列"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "彩色底白色评论卡片聚集后，历代全面屏设备由少到多并排。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "评论聚集接历代物件阵列"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "群体反馈转到时间发展，画面从无序讨论落回整齐对象。（设计归纳）",
+            "tags": [
+              "评论聚集接历代物件阵列"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "评论聚集接历代物件阵列"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c22",
+          "start": 700,
+          "end": 716,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c22-0.jpg",
+            "time": 702.702703,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c22-1.jpg",
+            "time": 712.712713,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c23",
+      "videoId": "listening-generation",
+      "title": "电池图标落地与通话气泡串联",
+      "start": 792,
+      "end": 812,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "process",
+        "explain"
+      ],
+      "observation": "两个绿色电池图标后接实物数据，通话手机旁白色消息卡逐条出现。",
+      "scene": "资源变化、远程沟通、任务对话",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c23-0.jpg",
+          "time": 796.796797,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c23-1.jpg",
+          "time": 808.808809,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c23",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c23",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c23-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 792,
+      "playback_end": 812,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "两个绿色电池图标后接实物数据，通话手机旁白色消息卡逐条出现。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "两个绿色电池图标后接实物数据，通话手机旁白色消息卡逐条出现。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "图标做概括，实物做落地；对白可读化让看图也能跟上任务。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n用{资源图标}引出状态，再接{真实对象数据}；通话旁只显示经确认的{短对话内容}，一条出现一条，当前重点比历史卡更亮。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "图标做概括，实物做落地；对白可读化让看图也能跟上任务。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "电池图标落地与通话气泡串联"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：电池图标落地与通话气泡串联",
+            "tags": [
+              "电池图标落地与通话气泡串联"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "绿色状态与白色消息卡、自然实拍底。目视归纳，非官方色值。",
+            "tags": [
+              "电池图标落地与通话气泡串联"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "两个绿色电池图标后接实物数据，通话手机旁白色消息卡逐条出现。",
+            "tags": [
+              "电池图标落地与通话气泡串联"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "两个绿色电池图标后接实物数据，通话手机旁白色消息卡逐条出现。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "电池图标落地与通话气泡串联"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "图标做概括，实物做落地；对白可读化让看图也能跟上任务。（设计归纳）",
+            "tags": [
+              "电池图标落地与通话气泡串联"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "电池图标落地与通话气泡串联"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c23",
+          "start": 792,
+          "end": 812,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c23-0.jpg",
+            "time": 796.796797,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c23-1.jpg",
+            "time": 808.808809,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c24",
+      "videoId": "listening-generation",
+      "title": "历代产品与群体反馈做升级小结",
+      "start": 880,
+      "end": 896,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "compare",
+        "emphasize"
+      ],
+      "observation": "不同年份手机被并列，储存等标签在上方，后接白色评论卡群。",
+      "scene": "阶段回顾、版本升级、产品总结",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c24-0.jpg",
+          "time": 882.882883,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c24-1.jpg",
+          "time": 892.892893,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c24",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c24",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c24-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 880,
+      "playback_end": 896,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "不同年份手机被并列，储存等标签在上方，后接白色评论卡群。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "不同年份手机被并列，储存等标签在上方，后接白色评论卡群。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "时间轴对象先建立变化，再用反馈回扣议题。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n按年份排{历代对象}，同一行展示{唯一比较指标}，最后用{少量反馈}收束；每个数值注明来源，屏幕不同时承载多种量纲。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "时间轴对象先建立变化，再用反馈回扣议题。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "历代产品与群体反馈做升级小结"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：历代产品与群体反馈做升级小结",
+            "tags": [
+              "历代产品与群体反馈做升级小结"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "深蓝底、彩色机身与白卡。目视归纳，非官方色值。",
+            "tags": [
+              "历代产品与群体反馈做升级小结"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "不同年份手机被并列，储存等标签在上方，后接白色评论卡群。",
+            "tags": [
+              "历代产品与群体反馈做升级小结"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "不同年份手机被并列，储存等标签在上方，后接白色评论卡群。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "历代产品与群体反馈做升级小结"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "时间轴对象先建立变化，再用反馈回扣议题。（设计归纳）",
+            "tags": [
+              "历代产品与群体反馈做升级小结"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "历代产品与群体反馈做升级小结"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c24",
+          "start": 880,
+          "end": 896,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c24-0.jpg",
+            "time": 882.882883,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c24-1.jpg",
+            "time": 892.892893,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c25",
+      "videoId": "listening-generation",
+      "title": "缺项清单接剪贴参数卡和End",
+      "start": 900,
+      "end": 920,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "emphasize",
+        "emphasize"
+      ],
+      "observation": "薄机侧旁列表列出取舍，白底彩色机身上叠黑色参数条，接圆形产品与End字。",
+      "scene": "取舍清单、产品总结、段落结尾",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c25-0.jpg",
+          "time": 904.904905,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c25-1.jpg",
+          "time": 916.916917,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c25",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c25",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c25-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 900,
+      "playback_end": 920,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "薄机侧旁列表列出取舍，白底彩色机身上叠黑色参数条，接圆形产品与End字。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "薄机侧旁列表列出取舍，白底彩色机身上叠黑色参数条，接圆形产品与End字。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "条目归纳、风格切换和结束符号让一个子话题明确收口。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n先让{对象}与{取舍列表}并列，再用黑色短贴条总结{三项关键参数}；末尾独立一张{结束符号}，不在正文未读完时抢切。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "条目归纳、风格切换和结束符号让一个子话题明确收口。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "缺项清单接剪贴参数卡和End"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：缺项清单接剪贴参数卡和End",
+            "tags": [
+              "缺项清单接剪贴参数卡和End"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "白底、紫色机身与黑色粗字贴条。目视归纳，非官方色值。",
+            "tags": [
+              "缺项清单接剪贴参数卡和End"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "薄机侧旁列表列出取舍，白底彩色机身上叠黑色参数条，接圆形产品与End字。",
+            "tags": [
+              "缺项清单接剪贴参数卡和End"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "薄机侧旁列表列出取舍，白底彩色机身上叠黑色参数条，接圆形产品与End字。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "缺项清单接剪贴参数卡和End"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "条目归纳、风格切换和结束符号让一个子话题明确收口。（设计归纳）",
+            "tags": [
+              "缺项清单接剪贴参数卡和End"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "缺项清单接剪贴参数卡和End"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c25",
+          "start": 900,
+          "end": 920,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c25-0.jpg",
+            "time": 904.904905,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c25-1.jpg",
+            "time": 916.916917,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c26",
+      "videoId": "listening-generation",
+      "title": "新闻日期叠层与吃豆人比喻",
+      "start": 962,
+      "end": 974,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "process",
+        "mood"
+      ],
+      "observation": "引用片段上叠新闻标题与日期，随后迷宫游戏图形中出现苹果形对象。",
+      "scene": "时间延误、竞争关系、叙事转折",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c26-0.jpg",
+          "time": 964.964965,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c26-1.jpg",
+          "time": 970.970971,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c26",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c26",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c26-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 962,
+      "playback_end": 974,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "引用片段上叠新闻标题与日期，随后迷宫游戏图形中出现苹果形对象。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "引用片段上叠新闻标题与日期，随后迷宫游戏图形中出现苹果形对象。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "日期给时间关系，游戏给追赶或受阻的可视化隐喻。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n先用{已核实日期卡}交代先后，再设计{原创迷宫角色}表达{追赶或受阻}；比喻应单独标示，不冒充实录或实际产品功能。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "日期给时间关系，游戏给追赶或受阻的可视化隐喻。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "新闻日期叠层与吃豆人比喻"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：新闻日期叠层与吃豆人比喻",
+            "tags": [
+              "新闻日期叠层与吃豆人比喻"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "白底新闻、蓝紫迷宫与黄色焦点。目视归纳，非官方色值。",
+            "tags": [
+              "新闻日期叠层与吃豆人比喻"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "引用片段上叠新闻标题与日期，随后迷宫游戏图形中出现苹果形对象。",
+            "tags": [
+              "新闻日期叠层与吃豆人比喻"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "引用片段上叠新闻标题与日期，随后迷宫游戏图形中出现苹果形对象。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "新闻日期叠层与吃豆人比喻"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "日期给时间关系，游戏给追赶或受阻的可视化隐喻。（设计归纳）",
+            "tags": [
+              "新闻日期叠层与吃豆人比喻"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "新闻日期叠层与吃豆人比喻"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c26",
+          "start": 962,
+          "end": 974,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c26-0.jpg",
+            "time": 964.964965,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c26-1.jpg",
+            "time": 970.970971,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c27",
+      "videoId": "listening-generation",
+      "title": "助手球进入设备与应用生态",
+      "start": 994,
+      "end": 1008,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "introduce",
+        "explain"
+      ],
+      "observation": "黑色空间中发光球、透明感立方体与手机交替，应用图标围绕实物手机出现。",
+      "scene": "抽象能力、系统入口、工具集合",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c27-0.jpg",
+          "time": 996.996997,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c27-1.jpg",
+          "time": 1005.005005,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c27",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c27",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c27-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 994,
+      "playback_end": 1008,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "黑色空间中发光球、透明感立方体与手机交替，应用图标围绕实物手机出现。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "黑色空间中发光球、透明感立方体与手机交替，应用图标围绕实物手机出现。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "从抽象能力回到设备入口，图标表示使用范围。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n用一个{发光抽象对象}代表{能力}，在暗底保持单焦点；随后落到{真实设备}，少量{应用图标}环绕，最后只保留当前任务相关图标。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "从抽象能力回到设备入口，图标表示使用范围。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "助手球进入设备与应用生态"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：助手球进入设备与应用生态",
+            "tags": [
+              "助手球进入设备与应用生态"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "黑底、柔彩光、白灰设备与彩色图标。目视归纳，非官方色值。",
+            "tags": [
+              "助手球进入设备与应用生态"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "黑色空间中发光球、透明感立方体与手机交替，应用图标围绕实物手机出现。",
+            "tags": [
+              "助手球进入设备与应用生态"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "黑色空间中发光球、透明感立方体与手机交替，应用图标围绕实物手机出现。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "助手球进入设备与应用生态"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "从抽象能力回到设备入口，图标表示使用范围。（设计归纳）",
+            "tags": [
+              "助手球进入设备与应用生态"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "助手球进入设备与应用生态"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c27",
+          "start": 994,
+          "end": 1008,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c27-0.jpg",
+            "time": 996.996997,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c27-1.jpg",
+            "time": 1005.005005,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c28",
+      "videoId": "listening-generation",
+      "title": "跨应用文字焦点的假设演示",
+      "start": 1078,
+      "end": 1090,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "process"
+      ],
+      "observation": "长文本与聊天短句中局部被聚焦，周围内容变暗，紫色发光区域限定当前阅读范围。",
+      "scene": "跨资料读取、重点提取、概念演示",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c28-0.jpg",
+          "time": 1081.081081,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c28-1.jpg",
+          "time": 1087.087087,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c28",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c28",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c28-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 1078,
+      "playback_end": 1090,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "长文本与聊天短句中局部被聚焦，周围内容变暗，紫色发光区域限定当前阅读范围。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "长文本与聊天短句中局部被聚焦，周围内容变暗，紫色发光区域限定当前阅读范围。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "把读整屏变成读当前句，帮助理解设想中的跨应用取用信息。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n明确写出“概念演示”，在{文档A}中定位{关键句}再进入{应用B}，保留同一高亮色与关键词；未被读取的内容压暗，不能把设想包装成已上线功能。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "把读整屏变成读当前句，帮助理解设想中的跨应用取用信息。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "跨应用文字焦点的假设演示"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：跨应用文字焦点的假设演示",
+            "tags": [
+              "跨应用文字焦点的假设演示"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "白底文本与紫色柔光边界。目视归纳，非官方色值。",
+            "tags": [
+              "跨应用文字焦点的假设演示"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "长文本与聊天短句中局部被聚焦，周围内容变暗，紫色发光区域限定当前阅读范围。",
+            "tags": [
+              "跨应用文字焦点的假设演示"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "长文本与聊天短句中局部被聚焦，周围内容变暗，紫色发光区域限定当前阅读范围。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "跨应用文字焦点的假设演示"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "把读整屏变成读当前句，帮助理解设想中的跨应用取用信息。（设计归纳）",
+            "tags": [
+              "跨应用文字焦点的假设演示"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "跨应用文字焦点的假设演示"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c28",
+          "start": 1078,
+          "end": 1090,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c28-0.jpg",
+            "time": 1081.081081,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c28-1.jpg",
+            "time": 1087.087087,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c29",
+      "videoId": "listening-generation",
+      "title": "提问—找人—读消息—摘要四步接力",
+      "start": 1096,
+      "end": 1110,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "process",
+        "explain"
+      ],
+      "observation": "紫色提问条进入文字，头像接替，绿色消息显示内容，再出现紫色摘要卡与应用图标。",
+      "scene": "搜索流程、任务助手、信息提取与汇总",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c29-0.jpg",
+          "time": 1099.032366,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c29-1.jpg",
+          "time": 1107.107107,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c29",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c29",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c29-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 1096,
+      "playback_end": 1110,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "紫色提问条进入文字，头像接替，绿色消息显示内容，再出现紫色摘要卡与应用图标。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "紫色提问条进入文字，头像接替，绿色消息显示内容，再出现紫色摘要卡与应用图标。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "每一页只新增一个动作，观众能追踪信息从何处来、到哪里去。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n概念演示：先出现{问题}，再标{检索对象}，显示{授权消息样本}，最后生成{短摘要}；保持同一关键词和紫色焦点，任何内容均用虚构或获授权样本。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "每一页只新增一个动作，观众能追踪信息从何处来、到哪里去。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "提问—找人—读消息—摘要四步接力"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：提问—找人—读消息—摘要四步接力",
+            "tags": [
+              "提问—找人—读消息—摘要四步接力"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "深紫底、紫色发光卡与绿色消息。目视归纳，非官方色值。",
+            "tags": [
+              "提问—找人—读消息—摘要四步接力"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "紫色提问条进入文字，头像接替，绿色消息显示内容，再出现紫色摘要卡与应用图标。",
+            "tags": [
+              "提问—找人—读消息—摘要四步接力"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "紫色提问条进入文字，头像接替，绿色消息显示内容，再出现紫色摘要卡与应用图标。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "提问—找人—读消息—摘要四步接力"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "每一页只新增一个动作，观众能追踪信息从何处来、到哪里去。（设计归纳）",
+            "tags": [
+              "提问—找人—读消息—摘要四步接力"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "提问—找人—读消息—摘要四步接力"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c29",
+          "start": 1096,
+          "end": 1110,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c29-0.jpg",
+            "time": 1099.032366,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c29-1.jpg",
+            "time": 1107.107107,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c30",
+      "videoId": "listening-generation",
+      "title": "少量应用扩为节点关系网",
+      "start": 1116,
+      "end": 1128,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "explain",
+        "emphasize"
+      ],
+      "observation": "发光助手球在透视网格上连接少量图标，随后白点和连线铺满空间。",
+      "scene": "关系扩张、规模增长、系统复杂性",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c30-0.jpg",
+          "time": 1118.551885,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c30-1.jpg",
+          "time": 1125.558892,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c30",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c30",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c30-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 1116,
+      "playback_end": 1128,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "发光助手球在透视网格上连接少量图标，随后白点和连线铺满空间。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "发光助手球在透视网格上连接少量图标，随后白点和连线铺满空间。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "先读懂少数关系，再感受规模扩张，表达复杂度与边界问题。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n概念演示：从{中心对象}连接{三项能力}，停留让人读懂，再扩展到更多节点；当前路径保持高亮，其余降亮，最后回到一个具体任务。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "先读懂少数关系，再感受规模扩张，表达复杂度与边界问题。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "少量应用扩为节点关系网"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：少量应用扩为节点关系网",
+            "tags": [
+              "少量应用扩为节点关系网"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "黑紫底、白色节点与彩色应用锚点。目视归纳，非官方色值。",
+            "tags": [
+              "少量应用扩为节点关系网"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "发光助手球在透视网格上连接少量图标，随后白点和连线铺满空间。",
+            "tags": [
+              "少量应用扩为节点关系网"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "发光助手球在透视网格上连接少量图标，随后白点和连线铺满空间。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "少量应用扩为节点关系网"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "先读懂少数关系，再感受规模扩张，表达复杂度与边界问题。（设计归纳）",
+            "tags": [
+              "少量应用扩为节点关系网"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "少量应用扩为节点关系网"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c30",
+          "start": 1116,
+          "end": 1128,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c30-0.jpg",
+            "time": 1118.551885,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c30-1.jpg",
+            "time": 1125.558892,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "listening-generation-c31",
+      "videoId": "listening-generation",
+      "title": "蓝紫霓虹片尾的统一边框语言",
+      "start": 1176,
+      "end": 1186.85352,
+      "kind": "visual",
+      "tags": [
+        "B镜",
+        "镜头包装",
+        "动效设计",
+        "emphasize",
+        "introduce"
+      ],
+      "observation": "描边署名、双栏Credits与BGM清单、商品框和方向箭头连续出现。",
+      "scene": "片尾署名、栏目尾板、内容导航",
+      "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "evidenceFrames": [
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c31-0.jpg",
+          "time": 1177.177177,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        },
+        {
+          "image": "reports/listening-generation/evidence/listening-generation-c31-1.jpg",
+          "time": 1185.185185,
+          "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "caption": "实际解码源PTS采样；非严格首尾帧"
+        }
+      ],
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c31",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c31",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c31-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+      "playback_start": 1176,
+      "playback_end": 1186.85352,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "描边署名、双栏Credits与BGM清单、商品框和方向箭头连续出现。",
+        "typography": "主对象、指标和结果分层，文字靠近对应物件；字体名未核。",
+        "motion": "描边署名、双栏Credits与BGM清单、商品框和方向箭头连续出现。 状态顺序基于源PTS取样；精确缓动待核。",
+        "why": "字体、框线与箭头共享光色，片尾多个功能保持系列识别。"
+      },
+      "adaptation_suggestion": "新作适配共同设定：16:9画幅可调整；真实产品或原创物件作为证据，图标只解释已确认的关系。文字分为对象名、指标和结果；同一段固定对象位置与颜色角色。比较不改尺度，机制演示注明示意，AI设想注明概念演示。普通实拍与引用素材不生成复刻镜头，使用已有合法素材。默认无声音；原片具体软件、插件和精确缓动未知。\n黑底搭{蓝紫主光与少量粉色辅光}，标题用描边、正文用清楚实字；署名分栏、商品单独成卡，箭头只在需要导航时出现。文字先保证可读再加辉光。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "字体、框线与箭头共享光色，片尾多个功能保持系列识别。",
+        "searchTags": [
+          "B镜",
+          "动效设计",
+          "解释型包装",
+          "蓝紫霓虹片尾的统一边框语言"
+        ],
+        "borrowScope": [
+          "动效设计",
+          "B镜与包装交接",
+          "信息层级"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实物评测与解释型图形混合；本段具体做法：蓝紫霓虹片尾的统一边框语言",
+            "tags": [
+              "蓝紫霓虹片尾的统一边框语言"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "color",
+            "description": "黑底、蓝紫霓虹与粉色描边。目视归纳，非官方色值。",
+            "tags": [
+              "蓝紫霓虹片尾的统一边框语言"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "composition",
+            "description": "描边署名、双栏Credits与BGM清单、商品框和方向箭头连续出现。",
+            "tags": [
+              "蓝紫霓虹片尾的统一边框语言"
+            ],
+            "status": "archived_frames"
+          },
+          {
+            "key": "animation",
+            "description": "描边署名、双栏Credits与BGM清单、商品框和方向箭头连续出现。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+            "tags": [
+              "蓝紫霓虹片尾的统一边框语言"
+            ],
+            "status": "sequence_and_record"
+          },
+          {
+            "key": "aesthetic",
+            "description": "字体、框线与箭头共享光色，片尾多个功能保持系列识别。（设计归纳）",
+            "tags": [
+              "蓝紫霓虹片尾的统一边框语言"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "typography",
+            "description": "对象名、指标与结果分层；未知字体名称不猜测。",
+            "tags": [
+              "蓝紫霓虹片尾的统一边框语言"
+            ],
+            "status": "archived_frames"
+          }
+        ],
+        "pending": [
+          "连续实时观感与精确缓动待核",
+          "不分析声音",
+          "测试与产品事实未外核"
+        ],
+        "evidenceBasis": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+        "source": {
+          "filmId": "listening-generation",
+          "caseId": "listening-generation-c31",
+          "start": 1176,
+          "end": 1186.85352,
+          "sha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+          "report": "https://manman130696-dot.github.io/film-library/reports/listening-generation/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c31-0.jpg",
+            "time": 1177.177177,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c31-1.jpg",
+            "time": 1185.185185,
+            "sourceSha256": "d3d388297dc4395c372054b0925fbe506bbe0f489525a64918c032fa87c368f5",
+            "caption": "实际解码源PTS采样；非严格首尾帧"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "41a3244a552bcf5f93634a93daac857f4e384919f79f838fb5a55623e1f3fb8a",
+  "source_digest": "3aa21925dacaf2fefd6462e0efdd3b2ae2c7b15654c52ae1a2b68850a3f46f98",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 622,
+  "entry_count": 653,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,2453 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c01",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c01",
+      "title": "同桌双机轮廓与刷新率预告",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "00:06.000–00:10.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 6,
+        "end": 10
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "真实桌面作为坐标基准，线框将比较项先摆出来。"
+      },
+      "observation": "手机轮廓上方分别标60Hz、120Hz，黄色球在实物桌面区域出现。",
+      "understanding": "真实桌面作为坐标基准，线框将比较项先摆出来。",
+      "scene": "产品功能引出、两个对象的差异比较",
+      "fun": "视觉趣味来自：真实桌面作为坐标基准，线框将比较项先摆出来。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：同桌双机轮廓与刷新率预告",
+        "配色": "白色台面、黑底、蓝紫轮廓与一点黄。目视归纳，非官方色值。",
+        "构图与空间": "手机轮廓上方分别标60Hz、120Hz，黄色球在实物桌面区域出现。",
+        "动效方式": "手机轮廓上方分别标60Hz、120Hz，黄色球在实物桌面区域出现。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "真实桌面作为坐标基准，线框将比较项先摆出来。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜同桌双机轮廓与刷新率预告｜style",
+        "最听劝的一代｜同桌双机轮廓与刷新率预告｜color",
+        "最听劝的一代｜同桌双机轮廓与刷新率预告｜composition",
+        "最听劝的一代｜同桌双机轮廓与刷新率预告｜animation",
+        "最听劝的一代｜同桌双机轮廓与刷新率预告｜aesthetic",
+        "最听劝的一代｜同桌双机轮廓与刷新率预告｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "建立{两个对象}同一基线，先显轮廓和名称，再演示{同一测试动作}；保持同尺度、同方向。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "同桌双机轮廓与刷新率预告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c01-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 6,
+        "end": 10,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c02",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c02",
+      "title": "历代机型装置：物件阵列建立时间跨度",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "00:24.000–00:42.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 24,
+        "end": 42
+      },
+      "purpose_ids": [
+        "introduce",
+        "process"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "以真实物件形状和色彩变化讲时间，装置整体作为记忆点。"
+      },
+      "observation": "历代机背与屏幕细节交替，装置出现分散构件的复合画面。",
+      "understanding": "以真实物件形状和色彩变化讲时间，装置整体作为记忆点。",
+      "scene": "产品进化、历史回顾、系列作品集合",
+      "fun": "视觉趣味来自：以真实物件形状和色彩变化讲时间，装置整体作为记忆点。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：历代机型装置：物件阵列建立时间跨度",
+        "配色": "黑底、机身各自颜色、冷白线灯。目视归纳，非官方色值。",
+        "构图与空间": "历代机背与屏幕细节交替，装置出现分散构件的复合画面。",
+        "动效方式": "历代机背与屏幕细节交替，装置出现分散构件的复合画面。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "以真实物件形状和色彩变化讲时间，装置整体作为记忆点。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜历代机型装置：物件阵列建立时间跨度｜style",
+        "最听劝的一代｜历代机型装置：物件阵列建立时间跨度｜color",
+        "最听劝的一代｜历代机型装置：物件阵列建立时间跨度｜composition",
+        "最听劝的一代｜历代机型装置：物件阵列建立时间跨度｜animation",
+        "最听劝的一代｜历代机型装置：物件阵列建立时间跨度｜aesthetic",
+        "最听劝的一代｜历代机型装置：物件阵列建立时间跨度｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "围绕{历代物件}统一轴线排列；先看整体阵列，再切代表局部，最后回到新物件。分散构件效果作为独立新设计，不能据原片断言制作工艺。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "历代机型装置：物件阵列建立时间跨度"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c02-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 24,
+        "end": 42,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c03",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c03",
+      "title": "实物局部与材质标签对位",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "00:58.000–01:16.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 58,
+        "end": 76
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "标注紧跟具体部位，观众不用在远处找对应物。"
+      },
+      "observation": "镜头模组、背部区块与机身侧面交替；材质标签贴近侧面手机。",
+      "understanding": "标注紧跟具体部位，观众不用在远处找对应物。",
+      "scene": "材质说明、零件特征、外观设计介绍",
+      "fun": "视觉趣味来自：标注紧跟具体部位，观众不用在远处找对应物。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：实物局部与材质标签对位",
+        "配色": "浅灰桌面、橙色机身与黑白标签。目视归纳，非官方色值。",
+        "构图与空间": "镜头模组、背部区块与机身侧面交替；材质标签贴近侧面手机。",
+        "动效方式": "镜头模组、背部区块与机身侧面交替；材质标签贴近侧面手机。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "标注紧跟具体部位，观众不用在远处找对应物。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜实物局部与材质标签对位｜style",
+        "最听劝的一代｜实物局部与材质标签对位｜color",
+        "最听劝的一代｜实物局部与材质标签对位｜composition",
+        "最听劝的一代｜实物局部与材质标签对位｜animation",
+        "最听劝的一代｜实物局部与材质标签对位｜aesthetic",
+        "最听劝的一代｜实物局部与材质标签对位｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对{产品局部}取近景，只在旁边空位放{材质或部位短词}；用细线或贴片建立明确对应，主体轮廓保持干净。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "实物局部与材质标签对位"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c03-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 58,
+        "end": 76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c04",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c04",
+      "title": "薄侧面两侧放参数",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "01:44.000–01:48.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 104,
+        "end": 108
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用实物薄边配左右数字，把两个不同维度同时讲清。"
+      },
+      "observation": "手机侧边在手中竖立，165g与5.6mm字样分别位于两侧。",
+      "understanding": "用实物薄边配左右数字，把两个不同维度同时讲清。",
+      "scene": "尺寸、重量、厚度与空间占用说明",
+      "fun": "视觉趣味来自：用实物薄边配左右数字，把两个不同维度同时讲清。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：薄侧面两侧放参数",
+        "配色": "灰色环境与白色参数。目视归纳，非官方色值。",
+        "构图与空间": "手机侧边在手中竖立，165g与5.6mm字样分别位于两侧。",
+        "动效方式": "手机侧边在手中竖立，165g与5.6mm字样分别位于两侧。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "用实物薄边配左右数字，把两个不同维度同时讲清。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜薄侧面两侧放参数｜style",
+        "最听劝的一代｜薄侧面两侧放参数｜color",
+        "最听劝的一代｜薄侧面两侧放参数｜composition",
+        "最听劝的一代｜薄侧面两侧放参数｜animation",
+        "最听劝的一代｜薄侧面两侧放参数｜aesthetic",
+        "最听劝的一代｜薄侧面两侧放参数｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "主体用{最能说明尺寸的角度}居中，左右分别放{参数A}和{参数B}；数字比说明大，单位紧邻数字，避免两列挤在同侧。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "薄侧面两侧放参数"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c04-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 104,
+        "end": 108,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c05",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c05",
+      "title": "电池图标＋实物：统一位置做多轮比较",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "02:00.000–02:22.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 120,
+        "end": 142
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先看各自结果，再强调差距；统一位置降低多组比较的认知成本。"
+      },
+      "observation": "手机背面与电池轮廓并列，绿色填充及百分比可见，后续差值被暖色大字强调。",
+      "understanding": "先看各自结果，再强调差距；统一位置降低多组比较的认知成本。",
+      "scene": "续航、完成率、剩余量、资源消耗对比",
+      "fun": "视觉趣味来自：先看各自结果，再强调差距；统一位置降低多组比较的认知成本。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：电池图标＋实物：统一位置做多轮比较",
+        "配色": "黑棚、白字、绿色状态条与橙黄差值。目视归纳，非官方色值。",
+        "构图与空间": "手机背面与电池轮廓并列，绿色填充及百分比可见，后续差值被暖色大字强调。",
+        "动效方式": "手机背面与电池轮廓并列，绿色填充及百分比可见，后续差值被暖色大字强调。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "先看各自结果，再强调差距；统一位置降低多组比较的认知成本。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜电池图标＋实物：统一位置做多轮比较｜style",
+        "最听劝的一代｜电池图标＋实物：统一位置做多轮比较｜color",
+        "最听劝的一代｜电池图标＋实物：统一位置做多轮比较｜composition",
+        "最听劝的一代｜电池图标＋实物：统一位置做多轮比较｜animation",
+        "最听劝的一代｜电池图标＋实物：统一位置做多轮比较｜aesthetic",
+        "最听劝的一代｜电池图标＋实物：统一位置做多轮比较｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "每个{对象}旁固定一只电池或容量容器，先显示名称与测试条件，再显{结果}，最后只强调{差值}；禁止用未测数值冒充测试。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "电池图标＋实物：统一位置做多轮比较"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c05-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 120,
+        "end": 142,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c06",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c06",
+      "title": "功率闪电与时间结果分开落点",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "02:22.000–02:36.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 142,
+        "end": 156
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "功率与耗时各占独立视觉节拍，不把不同单位混为同一指标。"
+      },
+      "observation": "手机旁出现闪电和20W、28W、35W等字样，另一镜头在屏幕上方写出-30min。",
+      "understanding": "功率与耗时各占独立视觉节拍，不把不同单位混为同一指标。",
+      "scene": "速度提升、效率比较、测试结论",
+      "fun": "视觉趣味来自：功率与耗时各占独立视觉节拍，不把不同单位混为同一指标。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：功率闪电与时间结果分开落点",
+        "配色": "白字与亮黄闪电，背景灰白或暗色。目视归纳，非官方色值。",
+        "构图与空间": "手机旁出现闪电和20W、28W、35W等字样，另一镜头在屏幕上方写出-30min。",
+        "动效方式": "手机旁出现闪电和20W、28W、35W等字样，另一镜头在屏幕上方写出-30min。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "功率与耗时各占独立视觉节拍，不把不同单位混为同一指标。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜功率闪电与时间结果分开落点｜style",
+        "最听劝的一代｜功率闪电与时间结果分开落点｜color",
+        "最听劝的一代｜功率闪电与时间结果分开落点｜composition",
+        "最听劝的一代｜功率闪电与时间结果分开落点｜animation",
+        "最听劝的一代｜功率闪电与时间结果分开落点｜aesthetic",
+        "最听劝的一代｜功率闪电与时间结果分开落点｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "先让{对象}完整可见，再在空位建立{功率类数字}，时间结果另用一张近景表达；闪电只作类别图标，不能替代解释。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "功率闪电与时间结果分开落点"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c06-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 142,
+        "end": 156,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c07",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c07",
+      "title": "预约大数与评论卡群像",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "02:58.000–03:06.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 178,
+        "end": 186
+      },
+      "purpose_ids": [
+        "emphasize",
+        "mood"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "大数给规模，评论给群体声音，人物作为回扣中心。"
+      },
+      "observation": "红色页面的大预约数字被放大，随后多张白色评论卡聚集在人物周围。",
+      "understanding": "大数给规模，评论给群体声音，人物作为回扣中心。",
+      "scene": "讨论热度、用户反馈、反响汇总",
+      "fun": "视觉趣味来自：大数给规模，评论给群体声音，人物作为回扣中心。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：预约大数与评论卡群像",
+        "配色": "红色界面与白卡、黑蓝人物底。目视归纳，非官方色值。",
+        "构图与空间": "红色页面的大预约数字被放大，随后多张白色评论卡聚集在人物周围。",
+        "动效方式": "红色页面的大预约数字被放大，随后多张白色评论卡聚集在人物周围。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "大数给规模，评论给群体声音，人物作为回扣中心。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜预约大数与评论卡群像｜style",
+        "最听劝的一代｜预约大数与评论卡群像｜color",
+        "最听劝的一代｜预约大数与评论卡群像｜composition",
+        "最听劝的一代｜预约大数与评论卡群像｜animation",
+        "最听劝的一代｜预约大数与评论卡群像｜aesthetic",
+        "最听劝的一代｜预约大数与评论卡群像｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "用{可核实总数}占单独版面，再将{经授权匿名反馈卡}错位排列；每卡保留短句，不让所有卡同时移动或遮住主体脸。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "预约大数与评论卡群像"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c07-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 178,
+        "end": 186,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c08",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c08",
+      "title": "参数贴近屏幕，局部再接资料",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "03:08.000–03:20.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 188,
+        "end": 200
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先建立完整产品，再将视线压缩到部件。"
+      },
+      "observation": "两台正面手机同框，上方与屏幕内出现刷新率及显示参数，随后进入玻璃表面近景。",
+      "understanding": "先建立完整产品，再将视线压缩到部件。",
+      "scene": "硬件部位、规格说明与测试前铺垫",
+      "fun": "视觉趣味来自：先建立完整产品，再将视线压缩到部件。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：参数贴近屏幕，局部再接资料",
+        "配色": "白色屏幕底、深色字与蓝白标签。目视归纳，非官方色值。",
+        "构图与空间": "两台正面手机同框，上方与屏幕内出现刷新率及显示参数，随后进入玻璃表面近景。",
+        "动效方式": "两台正面手机同框，上方与屏幕内出现刷新率及显示参数，随后进入玻璃表面近景。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "先建立完整产品，再将视线压缩到部件。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜参数贴近屏幕，局部再接资料｜style",
+        "最听劝的一代｜参数贴近屏幕，局部再接资料｜color",
+        "最听劝的一代｜参数贴近屏幕，局部再接资料｜composition",
+        "最听劝的一代｜参数贴近屏幕，局部再接资料｜animation",
+        "最听劝的一代｜参数贴近屏幕，局部再接资料｜aesthetic",
+        "最听劝的一代｜参数贴近屏幕，局部再接资料｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "让{两台产品}保持同高度同尺度，参数在各自对象内或上方对齐；解释部件时再切该部件局部，避免同时放全部规格。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "参数贴近屏幕，局部再接资料"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c08-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 188,
+        "end": 200,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c09",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c09",
+      "title": "测试工具＋大数字：行为与结果绑定",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "03:22.000–03:34.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 202,
+        "end": 214
+      },
+      "purpose_ids": [
+        "process",
+        "compare"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众先看动作，再读结果，数字不会成为脱离证据的装饰。"
+      },
+      "observation": "工具靠近屏幕，大字呈现3.3N与8.4N等结果，局部痕迹随后出现。",
+      "understanding": "观众先看动作，再读结果，数字不会成为脱离证据的装饰。",
+      "scene": "压力、承重、强度等测试结果",
+      "fun": "视觉趣味来自：观众先看动作，再读结果，数字不会成为脱离证据的装饰。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：测试工具＋大数字：行为与结果绑定",
+        "配色": "暖木背景、黑工具与白色数字。目视归纳，非官方色值。",
+        "构图与空间": "工具靠近屏幕，大字呈现3.3N与8.4N等结果，局部痕迹随后出现。",
+        "动效方式": "工具靠近屏幕，大字呈现3.3N与8.4N等结果，局部痕迹随后出现。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "观众先看动作，再读结果，数字不会成为脱离证据的装饰。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜测试工具＋大数字：行为与结果绑定｜style",
+        "最听劝的一代｜测试工具＋大数字：行为与结果绑定｜color",
+        "最听劝的一代｜测试工具＋大数字：行为与结果绑定｜composition",
+        "最听劝的一代｜测试工具＋大数字：行为与结果绑定｜animation",
+        "最听劝的一代｜测试工具＋大数字：行为与结果绑定｜aesthetic",
+        "最听劝的一代｜测试工具＋大数字：行为与结果绑定｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "拍清{工具与对象接触}，结果字落在不遮接触点的位置；下一画面展示{可见结果}，同时标注{条件与单位}。普通测试B镜按实拍保留。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "测试工具＋大数字：行为与结果绑定"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c09-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 202,
+        "end": 214,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c10",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c10",
+      "title": "微观像素—开关—脉冲：跨尺度机制图解",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "03:46.000–04:02.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 226,
+        "end": 242
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "微观对象、控制输入与时间变化分区显示，一个变化在另一层得到解释。"
+      },
+      "observation": "圆形区域内RGB色块明暗切换，右侧开关切换100%和10%，下方出现窄脉冲与坐标线。",
+      "understanding": "微观对象、控制输入与时间变化分区显示，一个变化在另一层得到解释。",
+      "scene": "肉眼不可见机制、周期变化、占空比例",
+      "fun": "视觉趣味来自：微观对象、控制输入与时间变化分区显示，一个变化在另一层得到解释。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：微观像素—开关—脉冲：跨尺度机制图解",
+        "配色": "深蓝黑底、RGB像素、白框及少量亮色控制。目视归纳，非官方色值。",
+        "构图与空间": "圆形区域内RGB色块明暗切换，右侧开关切换100%和10%，下方出现窄脉冲与坐标线。",
+        "动效方式": "圆形区域内RGB色块明暗切换，右侧开关切换100%和10%，下方出现窄脉冲与坐标线。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "微观对象、控制输入与时间变化分区显示，一个变化在另一层得到解释。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜微观像素—开关—脉冲：跨尺度机制图解｜style",
+        "最听劝的一代｜微观像素—开关—脉冲：跨尺度机制图解｜color",
+        "最听劝的一代｜微观像素—开关—脉冲：跨尺度机制图解｜composition",
+        "最听劝的一代｜微观像素—开关—脉冲：跨尺度机制图解｜animation",
+        "最听劝的一代｜微观像素—开关—脉冲：跨尺度机制图解｜aesthetic",
+        "最听劝的一代｜微观像素—开关—脉冲：跨尺度机制图解｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "深色底分成{放大对象}与{控制区}，先显示{初始状态}，操作{开关}后让放大对象改变，再给简洁时间图；对{机制}需另行核实，图形只展示已确认关系。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "微观像素—开关—脉冲：跨尺度机制图解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c10-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 226,
+        "end": 242,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c11",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c11",
+      "title": "并排条带：图解后回到真实验证",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "04:14.000–04:26.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 254,
+        "end": 266
+      },
+      "purpose_ids": [
+        "compare",
+        "process"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "机制解释后给真实观察，抽象图与实际现象互相对应。"
+      },
+      "observation": "两组手机设置状态与屏幕条带画面并排，随后手指操作单机。",
+      "understanding": "机制解释后给真实观察，抽象图与实际现象互相对应。",
+      "scene": "原理图与实验画面的交接",
+      "fun": "视觉趣味来自：机制解释后给真实观察，抽象图与实际现象互相对应。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：并排条带：图解后回到真实验证",
+        "配色": "黑底双栏、真实屏幕亮暗条带。目视归纳，非官方色值。",
+        "构图与空间": "两组手机设置状态与屏幕条带画面并排，随后手指操作单机。",
+        "动效方式": "两组手机设置状态与屏幕条带画面并排，随后手指操作单机。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "机制解释后给真实观察，抽象图与实际现象互相对应。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜并排条带：图解后回到真实验证｜style",
+        "最听劝的一代｜并排条带：图解后回到真实验证｜color",
+        "最听劝的一代｜并排条带：图解后回到真实验证｜composition",
+        "最听劝的一代｜并排条带：图解后回到真实验证｜animation",
+        "最听劝的一代｜并排条带：图解后回到真实验证｜aesthetic",
+        "最听劝的一代｜并排条带：图解后回到真实验证｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "图解结束时保留{对象名称}，切到{同条件真实记录}并排展示；状态标签固定位置，不用图形替代未做的实验。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "并排条带：图解后回到真实验证"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c11-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 254,
+        "end": 266,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c12",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c12",
+      "title": "操作姿势与相同结果前后对照",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "04:42.000–05:02.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 282,
+        "end": 302
+      },
+      "purpose_ids": [
+        "process",
+        "compare"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把使用方式与输出结果连成短因果链。"
+      },
+      "observation": "手机横握、竖握自拍后，两张人物结果左右并列。",
+      "understanding": "把使用方式与输出结果连成短因果链。",
+      "scene": "功能解释、使用方式变化、结果保持",
+      "fun": "视觉趣味来自：把使用方式与输出结果连成短因果链。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：操作姿势与相同结果前后对照",
+        "配色": "自然色实拍、白色标签。目视归纳，非官方色值。",
+        "构图与空间": "手机横握、竖握自拍后，两张人物结果左右并列。",
+        "动效方式": "手机横握、竖握自拍后，两张人物结果左右并列。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "把使用方式与输出结果连成短因果链。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜操作姿势与相同结果前后对照｜style",
+        "最听劝的一代｜操作姿势与相同结果前后对照｜color",
+        "最听劝的一代｜操作姿势与相同结果前后对照｜composition",
+        "最听劝的一代｜操作姿势与相同结果前后对照｜animation",
+        "最听劝的一代｜操作姿势与相同结果前后对照｜aesthetic",
+        "最听劝的一代｜操作姿势与相同结果前后对照｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "先拍{动作A}与{动作B}，再把{结果A/B}同尺度并排；保留相同主体和背景，控制干扰变量。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "操作姿势与相同结果前后对照"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c12-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 282,
+        "end": 302,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c13",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c13",
+      "title": "方形传感器与横竖裁切框",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "05:02.000–05:24.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 302,
+        "end": 324
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用边界与面积解释构图自由度，减少抽象术语负担。"
+      },
+      "observation": "1:1标记落在方形区域，矩形框随横竖画面关系改变。",
+      "understanding": "用边界与面积解释构图自由度，减少抽象术语负担。",
+      "scene": "画幅变化、空间利用、裁切边界",
+      "fun": "视觉趣味来自：用边界与面积解释构图自由度，减少抽象术语负担。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：方形传感器与横竖裁切框",
+        "配色": "柔和彩色边框、白色比例字、暗底。目视归纳，非官方色值。",
+        "构图与空间": "1:1标记落在方形区域，矩形框随横竖画面关系改变。",
+        "动效方式": "1:1标记落在方形区域，矩形框随横竖画面关系改变。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "用边界与面积解释构图自由度，减少抽象术语负担。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜方形传感器与横竖裁切框｜style",
+        "最听劝的一代｜方形传感器与横竖裁切框｜color",
+        "最听劝的一代｜方形传感器与横竖裁切框｜composition",
+        "最听劝的一代｜方形传感器与横竖裁切框｜animation",
+        "最听劝的一代｜方形传感器与横竖裁切框｜aesthetic",
+        "最听劝的一代｜方形传感器与横竖裁切框｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "在{真实对象}一侧放{完整可用区域}的方形示意，依次套入{横框}和{竖框}；共同边界固定，仅改变当前裁切范围。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "方形传感器与横竖裁切框"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c13-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 302,
+        "end": 324,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c14",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c14",
+      "title": "镜头局部与参数清单逐项对应",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "05:44.000–06:06.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 344,
+        "end": 366
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "图形靠近被描述部位，层级从整体对照进入单镜头细节。"
+      },
+      "observation": "两代模组上下排列，长焦镜头旁逐项出现参数文本和简洁小图标。",
+      "understanding": "图形靠近被描述部位，层级从整体对照进入单镜头细节。",
+      "scene": "零部件清单、局部升级说明",
+      "fun": "视觉趣味来自：图形靠近被描述部位，层级从整体对照进入单镜头细节。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：镜头局部与参数清单逐项对应",
+        "配色": "橙色机身、白字、灰白线框。目视归纳，非官方色值。",
+        "构图与空间": "两代模组上下排列，长焦镜头旁逐项出现参数文本和简洁小图标。",
+        "动效方式": "两代模组上下排列，长焦镜头旁逐项出现参数文本和简洁小图标。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "图形靠近被描述部位，层级从整体对照进入单镜头细节。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜镜头局部与参数清单逐项对应｜style",
+        "最听劝的一代｜镜头局部与参数清单逐项对应｜color",
+        "最听劝的一代｜镜头局部与参数清单逐项对应｜composition",
+        "最听劝的一代｜镜头局部与参数清单逐项对应｜animation",
+        "最听劝的一代｜镜头局部与参数清单逐项对应｜aesthetic",
+        "最听劝的一代｜镜头局部与参数清单逐项对应｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "先给{新旧局部}对照，再放大{本次要讲的部件}，让{三项以内特征}逐条进入同一文字列；单位与图标统一。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "镜头局部与参数清单逐项对应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c14-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 344,
+        "end": 366,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c15",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c15",
+      "title": "从实物到芯片结构的层级推进",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "07:10.000–07:20.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 430,
+        "end": 440
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先知道哪台对象，再看内部哪一块发生差异。"
+      },
+      "observation": "四部手机旁出现芯片标记，两张芯片结构图进一步并排并强调局部。",
+      "understanding": "先知道哪台对象，再看内部哪一块发生差异。",
+      "scene": "内部结构、层级关系、组件比较",
+      "fun": "视觉趣味来自：先知道哪台对象，再看内部哪一块发生差异。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：从实物到芯片结构的层级推进",
+        "配色": "黑底、白色结构线与微弱蓝绿亮边。目视归纳，非官方色值。",
+        "构图与空间": "四部手机旁出现芯片标记，两张芯片结构图进一步并排并强调局部。",
+        "动效方式": "四部手机旁出现芯片标记，两张芯片结构图进一步并排并强调局部。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "先知道哪台对象，再看内部哪一块发生差异。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜从实物到芯片结构的层级推进｜style",
+        "最听劝的一代｜从实物到芯片结构的层级推进｜color",
+        "最听劝的一代｜从实物到芯片结构的层级推进｜composition",
+        "最听劝的一代｜从实物到芯片结构的层级推进｜animation",
+        "最听劝的一代｜从实物到芯片结构的层级推进｜aesthetic",
+        "最听劝的一代｜从实物到芯片结构的层级推进｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "先显示{整机或系统}，用{部件标签}接到{结构图}，再只亮起{差异区域}；真实照片与示意图应清楚区分。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "从实物到芯片结构的层级推进"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c15-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 430,
+        "end": 440,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c16",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c16",
+      "title": "多行数据条先排序再强调差距",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "07:20.000–07:38.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 440,
+        "end": 458
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "统一标尺负责比较，少量强调负责结论。"
+      },
+      "observation": "横条、型号和数值逐项建立，弧线及百分比补充差值。",
+      "understanding": "统一标尺负责比较，少量强调负责结论。",
+      "scene": "多方案评估、性能数据、统计比较",
+      "fun": "视觉趣味来自：统一标尺负责比较，少量强调负责结论。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：多行数据条先排序再强调差距",
+        "配色": "暗背景、低亮旧数据与亮色当前数据。目视归纳，非官方色值。",
+        "构图与空间": "横条、型号和数值逐项建立，弧线及百分比补充差值。",
+        "动效方式": "横条、型号和数值逐项建立，弧线及百分比补充差值。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "统一标尺负责比较，少量强调负责结论。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜多行数据条先排序再强调差距｜style",
+        "最听劝的一代｜多行数据条先排序再强调差距｜color",
+        "最听劝的一代｜多行数据条先排序再强调差距｜composition",
+        "最听劝的一代｜多行数据条先排序再强调差距｜animation",
+        "最听劝的一代｜多行数据条先排序再强调差距｜aesthetic",
+        "最听劝的一代｜多行数据条先排序再强调差距｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "建立统一零点的{水平条形图}，名称与数值分列，先出现基准组再加入当前对象；差值仅连接被比较两项，不用透视夸大长度。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "多行数据条先排序再强调差距"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c16-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 440,
+        "end": 458,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c17",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c17",
+      "title": "散热剖面：定位、流动、扩散",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "07:50.000–08:02.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 470,
+        "end": 482
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "看不见的变化有了位置和方向，物理对象与抽象热量建立联系。"
+      },
+      "observation": "手机内部轮廓先出现，蓝色结构内有白点，再由局部红黄热点向更多区域扩展。",
+      "understanding": "看不见的变化有了位置和方向，物理对象与抽象热量建立联系。",
+      "scene": "传递、扩散、循环、冷却等机制",
+      "fun": "视觉趣味来自：看不见的变化有了位置和方向，物理对象与抽象热量建立联系。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：散热剖面：定位、流动、扩散",
+        "配色": "蓝色结构、白点与红黄热点。目视归纳，非官方色值。",
+        "构图与空间": "手机内部轮廓先出现，蓝色结构内有白点，再由局部红黄热点向更多区域扩展。",
+        "动效方式": "手机内部轮廓先出现，蓝色结构内有白点，再由局部红黄热点向更多区域扩展。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "看不见的变化有了位置和方向，物理对象与抽象热量建立联系。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜散热剖面：定位、流动、扩散｜style",
+        "最听劝的一代｜散热剖面：定位、流动、扩散｜color",
+        "最听劝的一代｜散热剖面：定位、流动、扩散｜composition",
+        "最听劝的一代｜散热剖面：定位、流动、扩散｜animation",
+        "最听劝的一代｜散热剖面：定位、流动、扩散｜aesthetic",
+        "最听劝的一代｜散热剖面：定位、流动、扩散｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "先给{设备轮廓}，显出{内部结构}，再由{源点}产生单向变化，最后显示{分布结果}；颜色与粒子为示意，不能声称还原真实工程。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "散热剖面：定位、流动、扩散"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c17-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 470,
+        "end": 482,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c18",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c18",
+      "title": "热成像矩阵与温度大字",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "08:02.000–08:30.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 482,
+        "end": 510
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同条件、同位置的图像比较比多段口述更容易读。"
+      },
+      "observation": "双机热像接四机矩阵，热点颜色和温度数字对应设备位置。",
+      "understanding": "同条件、同位置的图像比较比多段口述更容易读。",
+      "scene": "热点、区域分布、检测对照",
+      "fun": "视觉趣味来自：同条件、同位置的图像比较比多段口述更容易读。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：热成像矩阵与温度大字",
+        "配色": "紫底、黄红热点、白色温度。目视归纳，非官方色值。",
+        "构图与空间": "双机热像接四机矩阵，热点颜色和温度数字对应设备位置。",
+        "动效方式": "双机热像接四机矩阵，热点颜色和温度数字对应设备位置。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "同条件、同位置的图像比较比多段口述更容易读。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜热成像矩阵与温度大字｜style",
+        "最听劝的一代｜热成像矩阵与温度大字｜color",
+        "最听劝的一代｜热成像矩阵与温度大字｜composition",
+        "最听劝的一代｜热成像矩阵与温度大字｜animation",
+        "最听劝的一代｜热成像矩阵与温度大字｜aesthetic",
+        "最听劝的一代｜热成像矩阵与温度大字｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "按{固定顺序}排列{同条件检测图}，每图保留同样色标和设备名；先看分布，再在旁边写{结果值}，不改变色阶制造差异。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "热成像矩阵与温度大字"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c18-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 482,
+        "end": 510,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c19",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c19",
+      "title": "圆形局部窗放大操作细节",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "08:30.000–08:46.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 510,
+        "end": 526
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "全局看情景，局部窗看难以察觉的变化。"
+      },
+      "observation": "手持游戏画面上方有圆形放大窗口，保留手、设备与被强调的界面局部。",
+      "understanding": "全局看情景，局部窗看难以察觉的变化。",
+      "scene": "界面变化、微小操作、卡顿或细节解释",
+      "fun": "视觉趣味来自：全局看情景，局部窗看难以察觉的变化。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：圆形局部窗放大操作细节",
+        "配色": "木桌自然色、白色圆形轮廓。目视归纳，非官方色值。",
+        "构图与空间": "手持游戏画面上方有圆形放大窗口，保留手、设备与被强调的界面局部。",
+        "动效方式": "手持游戏画面上方有圆形放大窗口，保留手、设备与被强调的界面局部。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "全局看情景，局部窗看难以察觉的变化。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜圆形局部窗放大操作细节｜style",
+        "最听劝的一代｜圆形局部窗放大操作细节｜color",
+        "最听劝的一代｜圆形局部窗放大操作细节｜composition",
+        "最听劝的一代｜圆形局部窗放大操作细节｜animation",
+        "最听劝的一代｜圆形局部窗放大操作细节｜aesthetic",
+        "最听劝的一代｜圆形局部窗放大操作细节｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "完整{操作场景}作为底图，以一只圆形窗放大{关键局部}，用短引线或邻近位置表明来源；结果看清后收回放大窗。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "圆形局部窗放大操作细节"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c19-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 510,
+        "end": 526,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c20",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c20",
+      "title": "重复表情矩阵中只留一个不同",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "10:04.000–10:22.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 604,
+        "end": 622
+      },
+      "purpose_ids": [
+        "emphasize",
+        "mood"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先建立同一，再让一个异常成为焦点，趣味来自差异而非装饰数量。"
+      },
+      "observation": "大量墨镜表情排为规则阵列，其中一个换成不同表情；前后接真实界面。",
+      "understanding": "先建立同一，再让一个异常成为焦点，趣味来自差异而非装饰数量。",
+      "scene": "突出异类、意外问题、少数例外",
+      "fun": "视觉趣味来自：先建立同一，再让一个异常成为焦点，趣味来自差异而非装饰数量。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：重复表情矩阵中只留一个不同",
+        "配色": "白底、黄色表情与黑色眼镜。目视归纳，非官方色值。",
+        "构图与空间": "大量墨镜表情排为规则阵列，其中一个换成不同表情；前后接真实界面。",
+        "动效方式": "大量墨镜表情排为规则阵列，其中一个换成不同表情；前后接真实界面。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "先建立同一，再让一个异常成为焦点，趣味来自差异而非装饰数量。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜重复表情矩阵中只留一个不同｜style",
+        "最听劝的一代｜重复表情矩阵中只留一个不同｜color",
+        "最听劝的一代｜重复表情矩阵中只留一个不同｜composition",
+        "最听劝的一代｜重复表情矩阵中只留一个不同｜animation",
+        "最听劝的一代｜重复表情矩阵中只留一个不同｜aesthetic",
+        "最听劝的一代｜重复表情矩阵中只留一个不同｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "把{同类符号}排为整齐矩阵，保持大部分不变，仅替换{当前重点}一个；短暂停留后拉近该处，再回到真实对象。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "重复表情矩阵中只留一个不同"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c20-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 604,
+        "end": 622,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c21",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c21",
+      "title": "文档局部高亮与阅读聚焦",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "10:46.000–10:52.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 646,
+        "end": 652
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把引用材料变成可跟随的证据，不需要观众阅读整页。"
+      },
+      "observation": "白底文档上蓝色高亮选出几段文字，未选部分仍保留上下文。",
+      "understanding": "把引用材料变成可跟随的证据，不需要观众阅读整页。",
+      "scene": "政策说明、设计规范、资料引用",
+      "fun": "视觉趣味来自：把引用材料变成可跟随的证据，不需要观众阅读整页。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：文档局部高亮与阅读聚焦",
+        "配色": "白底黑字与浅蓝高亮。目视归纳，非官方色值。",
+        "构图与空间": "白底文档上蓝色高亮选出几段文字，未选部分仍保留上下文。",
+        "动效方式": "白底文档上蓝色高亮选出几段文字，未选部分仍保留上下文。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "把引用材料变成可跟随的证据，不需要观众阅读整页。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜文档局部高亮与阅读聚焦｜style",
+        "最听劝的一代｜文档局部高亮与阅读聚焦｜color",
+        "最听劝的一代｜文档局部高亮与阅读聚焦｜composition",
+        "最听劝的一代｜文档局部高亮与阅读聚焦｜animation",
+        "最听劝的一代｜文档局部高亮与阅读聚焦｜aesthetic",
+        "最听劝的一代｜文档局部高亮与阅读聚焦｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "保留{来源与上下文}，只高亮{本次论点相关的一句}；先整页定位，再裁到局部，文字留足阅读时间，引用需确认授权与准确性。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "文档局部高亮与阅读聚焦"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c21-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 646,
+        "end": 652,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c22",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c22",
+      "title": "评论聚集接历代物件阵列",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "11:40.000–11:56.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 700,
+        "end": 716
+      },
+      "purpose_ids": [
+        "introduce",
+        "compare"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "群体反馈转到时间发展，画面从无序讨论落回整齐对象。"
+      },
+      "observation": "彩色底白色评论卡片聚集后，历代全面屏设备由少到多并排。",
+      "understanding": "群体反馈转到时间发展，画面从无序讨论落回整齐对象。",
+      "scene": "群体反馈、历史演变、阶段汇总",
+      "fun": "视觉趣味来自：群体反馈转到时间发展，画面从无序讨论落回整齐对象。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：评论聚集接历代物件阵列",
+        "配色": "粉蓝渐变、白色评论与暗底产品。目视归纳，非官方色值。",
+        "构图与空间": "彩色底白色评论卡片聚集后，历代全面屏设备由少到多并排。",
+        "动效方式": "彩色底白色评论卡片聚集后，历代全面屏设备由少到多并排。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "群体反馈转到时间发展，画面从无序讨论落回整齐对象。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜评论聚集接历代物件阵列｜style",
+        "最听劝的一代｜评论聚集接历代物件阵列｜color",
+        "最听劝的一代｜评论聚集接历代物件阵列｜composition",
+        "最听劝的一代｜评论聚集接历代物件阵列｜animation",
+        "最听劝的一代｜评论聚集接历代物件阵列｜aesthetic",
+        "最听劝的一代｜评论聚集接历代物件阵列｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "先汇总{短反馈卡}，再切到{历代对象}的统一阵列，标签按时间排列；每段只回答一个问题，避免将评论当作事实结论。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "评论聚集接历代物件阵列"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c22-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 700,
+        "end": 716,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c23",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c23",
+      "title": "电池图标落地与通话气泡串联",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "13:12.000–13:32.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 792,
+        "end": 812
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "图标做概括，实物做落地；对白可读化让看图也能跟上任务。"
+      },
+      "observation": "两个绿色电池图标后接实物数据，通话手机旁白色消息卡逐条出现。",
+      "understanding": "图标做概括，实物做落地；对白可读化让看图也能跟上任务。",
+      "scene": "资源变化、远程沟通、任务对话",
+      "fun": "视觉趣味来自：图标做概括，实物做落地；对白可读化让看图也能跟上任务。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：电池图标落地与通话气泡串联",
+        "配色": "绿色状态与白色消息卡、自然实拍底。目视归纳，非官方色值。",
+        "构图与空间": "两个绿色电池图标后接实物数据，通话手机旁白色消息卡逐条出现。",
+        "动效方式": "两个绿色电池图标后接实物数据，通话手机旁白色消息卡逐条出现。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "图标做概括，实物做落地；对白可读化让看图也能跟上任务。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜电池图标落地与通话气泡串联｜style",
+        "最听劝的一代｜电池图标落地与通话气泡串联｜color",
+        "最听劝的一代｜电池图标落地与通话气泡串联｜composition",
+        "最听劝的一代｜电池图标落地与通话气泡串联｜animation",
+        "最听劝的一代｜电池图标落地与通话气泡串联｜aesthetic",
+        "最听劝的一代｜电池图标落地与通话气泡串联｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "用{资源图标}引出状态，再接{真实对象数据}；通话旁只显示经确认的{短对话内容}，一条出现一条，当前重点比历史卡更亮。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "电池图标落地与通话气泡串联"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c23-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 792,
+        "end": 812,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c24",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c24",
+      "title": "历代产品与群体反馈做升级小结",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "14:40.000–14:56.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 880,
+        "end": 896
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "时间轴对象先建立变化，再用反馈回扣议题。"
+      },
+      "observation": "不同年份手机被并列，储存等标签在上方，后接白色评论卡群。",
+      "understanding": "时间轴对象先建立变化，再用反馈回扣议题。",
+      "scene": "阶段回顾、版本升级、产品总结",
+      "fun": "视觉趣味来自：时间轴对象先建立变化，再用反馈回扣议题。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：历代产品与群体反馈做升级小结",
+        "配色": "深蓝底、彩色机身与白卡。目视归纳，非官方色值。",
+        "构图与空间": "不同年份手机被并列，储存等标签在上方，后接白色评论卡群。",
+        "动效方式": "不同年份手机被并列，储存等标签在上方，后接白色评论卡群。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "时间轴对象先建立变化，再用反馈回扣议题。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜历代产品与群体反馈做升级小结｜style",
+        "最听劝的一代｜历代产品与群体反馈做升级小结｜color",
+        "最听劝的一代｜历代产品与群体反馈做升级小结｜composition",
+        "最听劝的一代｜历代产品与群体反馈做升级小结｜animation",
+        "最听劝的一代｜历代产品与群体反馈做升级小结｜aesthetic",
+        "最听劝的一代｜历代产品与群体反馈做升级小结｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "按年份排{历代对象}，同一行展示{唯一比较指标}，最后用{少量反馈}收束；每个数值注明来源，屏幕不同时承载多种量纲。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "历代产品与群体反馈做升级小结"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c24-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 880,
+        "end": 896,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c25",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c25",
+      "title": "缺项清单接剪贴参数卡和End",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "15:00.000–15:20.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 900,
+        "end": 920
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "条目归纳、风格切换和结束符号让一个子话题明确收口。"
+      },
+      "observation": "薄机侧旁列表列出取舍，白底彩色机身上叠黑色参数条，接圆形产品与End字。",
+      "understanding": "条目归纳、风格切换和结束符号让一个子话题明确收口。",
+      "scene": "取舍清单、产品总结、段落结尾",
+      "fun": "视觉趣味来自：条目归纳、风格切换和结束符号让一个子话题明确收口。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：缺项清单接剪贴参数卡和End",
+        "配色": "白底、紫色机身与黑色粗字贴条。目视归纳，非官方色值。",
+        "构图与空间": "薄机侧旁列表列出取舍，白底彩色机身上叠黑色参数条，接圆形产品与End字。",
+        "动效方式": "薄机侧旁列表列出取舍，白底彩色机身上叠黑色参数条，接圆形产品与End字。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "条目归纳、风格切换和结束符号让一个子话题明确收口。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜缺项清单接剪贴参数卡和End｜style",
+        "最听劝的一代｜缺项清单接剪贴参数卡和End｜color",
+        "最听劝的一代｜缺项清单接剪贴参数卡和End｜composition",
+        "最听劝的一代｜缺项清单接剪贴参数卡和End｜animation",
+        "最听劝的一代｜缺项清单接剪贴参数卡和End｜aesthetic",
+        "最听劝的一代｜缺项清单接剪贴参数卡和End｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "先让{对象}与{取舍列表}并列，再用黑色短贴条总结{三项关键参数}；末尾独立一张{结束符号}，不在正文未读完时抢切。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "缺项清单接剪贴参数卡和End"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c25-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c25",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c25",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c25",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 900,
+        "end": 920,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c26",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c26",
+      "title": "新闻日期叠层与吃豆人比喻",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "16:02.000–16:14.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 962,
+        "end": 974
+      },
+      "purpose_ids": [
+        "process",
+        "mood"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "日期给时间关系，游戏给追赶或受阻的可视化隐喻。"
+      },
+      "observation": "引用片段上叠新闻标题与日期，随后迷宫游戏图形中出现苹果形对象。",
+      "understanding": "日期给时间关系，游戏给追赶或受阻的可视化隐喻。",
+      "scene": "时间延误、竞争关系、叙事转折",
+      "fun": "视觉趣味来自：日期给时间关系，游戏给追赶或受阻的可视化隐喻。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：新闻日期叠层与吃豆人比喻",
+        "配色": "白底新闻、蓝紫迷宫与黄色焦点。目视归纳，非官方色值。",
+        "构图与空间": "引用片段上叠新闻标题与日期，随后迷宫游戏图形中出现苹果形对象。",
+        "动效方式": "引用片段上叠新闻标题与日期，随后迷宫游戏图形中出现苹果形对象。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "日期给时间关系，游戏给追赶或受阻的可视化隐喻。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜新闻日期叠层与吃豆人比喻｜style",
+        "最听劝的一代｜新闻日期叠层与吃豆人比喻｜color",
+        "最听劝的一代｜新闻日期叠层与吃豆人比喻｜composition",
+        "最听劝的一代｜新闻日期叠层与吃豆人比喻｜animation",
+        "最听劝的一代｜新闻日期叠层与吃豆人比喻｜aesthetic",
+        "最听劝的一代｜新闻日期叠层与吃豆人比喻｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "先用{已核实日期卡}交代先后，再设计{原创迷宫角色}表达{追赶或受阻}；比喻应单独标示，不冒充实录或实际产品功能。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "新闻日期叠层与吃豆人比喻"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c26-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c26",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c26",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c26",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 962,
+        "end": 974,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c27",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c27",
+      "title": "助手球进入设备与应用生态",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "16:34.000–16:48.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 994,
+        "end": 1008
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从抽象能力回到设备入口，图标表示使用范围。"
+      },
+      "observation": "黑色空间中发光球、透明感立方体与手机交替，应用图标围绕实物手机出现。",
+      "understanding": "从抽象能力回到设备入口，图标表示使用范围。",
+      "scene": "抽象能力、系统入口、工具集合",
+      "fun": "视觉趣味来自：从抽象能力回到设备入口，图标表示使用范围。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：助手球进入设备与应用生态",
+        "配色": "黑底、柔彩光、白灰设备与彩色图标。目视归纳，非官方色值。",
+        "构图与空间": "黑色空间中发光球、透明感立方体与手机交替，应用图标围绕实物手机出现。",
+        "动效方式": "黑色空间中发光球、透明感立方体与手机交替，应用图标围绕实物手机出现。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "从抽象能力回到设备入口，图标表示使用范围。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜助手球进入设备与应用生态｜style",
+        "最听劝的一代｜助手球进入设备与应用生态｜color",
+        "最听劝的一代｜助手球进入设备与应用生态｜composition",
+        "最听劝的一代｜助手球进入设备与应用生态｜animation",
+        "最听劝的一代｜助手球进入设备与应用生态｜aesthetic",
+        "最听劝的一代｜助手球进入设备与应用生态｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "用一个{发光抽象对象}代表{能力}，在暗底保持单焦点；随后落到{真实设备}，少量{应用图标}环绕，最后只保留当前任务相关图标。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "助手球进入设备与应用生态"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c27-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c27",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c27",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c27",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 994,
+        "end": 1008,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c28",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c28",
+      "title": "跨应用文字焦点的假设演示",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "17:58.000–18:10.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 1078,
+        "end": 1090
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把读整屏变成读当前句，帮助理解设想中的跨应用取用信息。"
+      },
+      "observation": "长文本与聊天短句中局部被聚焦，周围内容变暗，紫色发光区域限定当前阅读范围。",
+      "understanding": "把读整屏变成读当前句，帮助理解设想中的跨应用取用信息。",
+      "scene": "跨资料读取、重点提取、概念演示",
+      "fun": "视觉趣味来自：把读整屏变成读当前句，帮助理解设想中的跨应用取用信息。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：跨应用文字焦点的假设演示",
+        "配色": "白底文本与紫色柔光边界。目视归纳，非官方色值。",
+        "构图与空间": "长文本与聊天短句中局部被聚焦，周围内容变暗，紫色发光区域限定当前阅读范围。",
+        "动效方式": "长文本与聊天短句中局部被聚焦，周围内容变暗，紫色发光区域限定当前阅读范围。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "把读整屏变成读当前句，帮助理解设想中的跨应用取用信息。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜跨应用文字焦点的假设演示｜style",
+        "最听劝的一代｜跨应用文字焦点的假设演示｜color",
+        "最听劝的一代｜跨应用文字焦点的假设演示｜composition",
+        "最听劝的一代｜跨应用文字焦点的假设演示｜animation",
+        "最听劝的一代｜跨应用文字焦点的假设演示｜aesthetic",
+        "最听劝的一代｜跨应用文字焦点的假设演示｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "明确写出“概念演示”，在{文档A}中定位{关键句}再进入{应用B}，保留同一高亮色与关键词；未被读取的内容压暗，不能把设想包装成已上线功能。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "跨应用文字焦点的假设演示"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c28-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c28",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c28",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c28",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 1078,
+        "end": 1090,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c29",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c29",
+      "title": "提问—找人—读消息—摘要四步接力",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "18:16.000–18:30.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 1096,
+        "end": 1110
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "每一页只新增一个动作，观众能追踪信息从何处来、到哪里去。"
+      },
+      "observation": "紫色提问条进入文字，头像接替，绿色消息显示内容，再出现紫色摘要卡与应用图标。",
+      "understanding": "每一页只新增一个动作，观众能追踪信息从何处来、到哪里去。",
+      "scene": "搜索流程、任务助手、信息提取与汇总",
+      "fun": "视觉趣味来自：每一页只新增一个动作，观众能追踪信息从何处来、到哪里去。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：提问—找人—读消息—摘要四步接力",
+        "配色": "深紫底、紫色发光卡与绿色消息。目视归纳，非官方色值。",
+        "构图与空间": "紫色提问条进入文字，头像接替，绿色消息显示内容，再出现紫色摘要卡与应用图标。",
+        "动效方式": "紫色提问条进入文字，头像接替，绿色消息显示内容，再出现紫色摘要卡与应用图标。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "每一页只新增一个动作，观众能追踪信息从何处来、到哪里去。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜提问—找人—读消息—摘要四步接力｜style",
+        "最听劝的一代｜提问—找人—读消息—摘要四步接力｜color",
+        "最听劝的一代｜提问—找人—读消息—摘要四步接力｜composition",
+        "最听劝的一代｜提问—找人—读消息—摘要四步接力｜animation",
+        "最听劝的一代｜提问—找人—读消息—摘要四步接力｜aesthetic",
+        "最听劝的一代｜提问—找人—读消息—摘要四步接力｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "概念演示：先出现{问题}，再标{检索对象}，显示{授权消息样本}，最后生成{短摘要}；保持同一关键词和紫色焦点，任何内容均用虚构或获授权样本。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "提问—找人—读消息—摘要四步接力"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c29-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c29",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c29",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c29",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 1096,
+        "end": 1110,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c30",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c30",
+      "title": "少量应用扩为节点关系网",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "18:36.000–18:48.000",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 1116,
+        "end": 1128
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先读懂少数关系，再感受规模扩张，表达复杂度与边界问题。"
+      },
+      "observation": "发光助手球在透视网格上连接少量图标，随后白点和连线铺满空间。",
+      "understanding": "先读懂少数关系，再感受规模扩张，表达复杂度与边界问题。",
+      "scene": "关系扩张、规模增长、系统复杂性",
+      "fun": "视觉趣味来自：先读懂少数关系，再感受规模扩张，表达复杂度与边界问题。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：少量应用扩为节点关系网",
+        "配色": "黑紫底、白色节点与彩色应用锚点。目视归纳，非官方色值。",
+        "构图与空间": "发光助手球在透视网格上连接少量图标，随后白点和连线铺满空间。",
+        "动效方式": "发光助手球在透视网格上连接少量图标，随后白点和连线铺满空间。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "先读懂少数关系，再感受规模扩张，表达复杂度与边界问题。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜少量应用扩为节点关系网｜style",
+        "最听劝的一代｜少量应用扩为节点关系网｜color",
+        "最听劝的一代｜少量应用扩为节点关系网｜composition",
+        "最听劝的一代｜少量应用扩为节点关系网｜animation",
+        "最听劝的一代｜少量应用扩为节点关系网｜aesthetic",
+        "最听劝的一代｜少量应用扩为节点关系网｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "概念演示：从{中心对象}连接{三项能力}，停留让人读懂，再扩展到更多节点；当前路径保持高亮，其余降亮，最后回到一个具体任务。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "少量应用扩为节点关系网"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c30-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c30",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c30",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c30",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 1116,
+        "end": 1128,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
+      "prompt_available": true
+    },
+    {
+      "id": "listening-generation-c31",
+      "film_id": "listening-generation",
+      "case_id": "listening-generation-c31",
+      "title": "蓝紫霓虹片尾的统一边框语言",
+      "work": "最听劝的一代｜动效设计与B镜",
+      "source_range": {
+        "label": "19:36.000–19:46.854",
+        "note": "原片同轴参考区间；回看候选不是摄影硬切穷尽数",
+        "start": 1176,
+        "end": 1186.85352
+      },
+      "purpose_ids": [
+        "emphasize",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "字体、框线与箭头共享光色，片尾多个功能保持系列识别。"
+      },
+      "observation": "描边署名、双栏Credits与BGM清单、商品框和方向箭头连续出现。",
+      "understanding": "字体、框线与箭头共享光色，片尾多个功能保持系列识别。",
+      "scene": "片尾署名、栏目尾板、内容导航",
+      "fun": "视觉趣味来自：字体、框线与箭头共享光色，片尾多个功能保持系列识别。（设计归纳）",
+      "visual_observations": {
+        "视觉风格": "实物评测与解释型图形混合；本段具体做法：蓝紫霓虹片尾的统一边框语言",
+        "配色": "黑底、蓝紫霓虹与粉色描边。目视归纳，非官方色值。",
+        "构图与空间": "描边署名、双栏Credits与BGM清单、商品框和方向箭头连续出现。",
+        "动效方式": "描边署名、双栏Credits与BGM清单、商品框和方向箭头连续出现。 变化顺序依据已查看取样，精确缓动与连续观感待核。",
+        "整体审美气质": "字体、框线与箭头共享光色，片尾多个功能保持系列识别。（设计归纳）",
+        "文字与图形设计": "对象名、指标与结果分层；未知字体名称不猜测。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "最听劝的一代｜蓝紫霓虹片尾的统一边框语言｜style",
+        "最听劝的一代｜蓝紫霓虹片尾的统一边框语言｜color",
+        "最听劝的一代｜蓝紫霓虹片尾的统一边框语言｜composition",
+        "最听劝的一代｜蓝紫霓虹片尾的统一边框语言｜animation",
+        "最听劝的一代｜蓝紫霓虹片尾的统一边框语言｜aesthetic",
+        "最听劝的一代｜蓝紫霓虹片尾的统一边框语言｜typography"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑底搭{蓝紫主光与少量粉色辅光}，标题用描边、正文用清楚实字；署名分栏、商品单独成卡，箭头只在需要导航时出现。文字先保证可读再加辉光。"
+      },
+      "search_aliases": [
+        "最听劝的一代",
+        "iPhone17评测",
+        "动效设计",
+        "B镜",
+        "蓝紫霓虹片尾的统一边框语言"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/evidence/listening-generation-c31-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/listening-generation-c31",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/listening-generation.html#listening-generation-c31",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=listening-generation&case=listening-generation-c31",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/listening-generation/preview-web.mp4",
+        "start": 1176,
+        "end": 1186.85352,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–1186.854秒每约2秒的593张源PTS取样、全部366组前后代表帧；120–156、298–324、1094–1128秒每约0.50秒序列，222–242、470–482秒每约0.267秒序列共312帧已查看。366个单元由测量候选形成，包含图层变换误触发与内部次级换画，不能当作已确认的摄影硬切总数。参考区间按表达任务定位，不是严格切点。浏览器本地file协议被策略阻止，本地服务端口受限，连续实时播放、精确缓动和完整交互尚未验收。声音不分析。",
+      "pending": "实时连续动态与精确缓动待核；不分析声音；AI段含概念演示",
       "prompt_available": true
     },
     {
