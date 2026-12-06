@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "3f77d5828342235e0c7775612f439c03a1e8f91504d48a03e56c7b8fc8f373e5",
+  "source_digest": "80f44ef2b6dcf36d0809412e40bbd5e5a2e4e1f9da37d49821817ccb1c8635e9",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 561,
+  "entry_count": 580,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1371 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c01",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c01",
+      "title": "整片创意：小秘密变成共同事件",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "00:00.000–07:36.000",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 0,
+        "end": 456
+      },
+      "purpose_ids": [
+        "process",
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一个“偷喝／干杯”动作，从个人发展到多人，再以职场消息回扣。"
+      },
+      "observation": "从桌面对谈、酒瓶参会、策划筹备到线上与现场参与，最后回到聊天问号。",
+      "understanding": "用一个能持续升级的动作串起不同形式，形成整片叙事。",
+      "scene": "整片创意：小秘密变成共同事件；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "同一个“偷喝／干杯”动作，从个人发展到多人，再以职场消息回扣。",
+      "visual_observations": {
+        "视觉风格": "屏幕界面叙事与实拍内容并置；从桌面对谈、酒瓶参会、策划筹备到线上与现场参与，最后回到聊天问号。",
+        "构图与空间": "从桌面对谈、酒瓶参会、策划筹备到线上与现场参与，最后回到聊天问号。",
+        "运动节奏": "同一个“偷喝／干杯”动作，从个人发展到多人，再以职场消息回扣。这属于信息及剪辑节奏归纳，未确认声音卡点。",
+        "整体审美气质": "同一个“偷喝／干杯”动作，从个人发展到多人，再以职场消息回扣。",
+        "转场与画面衔接": "从桌面对谈、酒瓶参会、策划筹备到线上与现场参与，最后回到聊天问号。起止为参考范围，不等于独立转场的每源帧边界。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "运动节奏",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "如果被发现｜整片创意：小秘密变成共同事件｜视觉风格",
+        "如果被发现｜整片创意：小秘密变成共同事件｜构图与空间",
+        "如果被发现｜整片创意：小秘密变成共同事件｜运动节奏",
+        "如果被发现｜整片创意：小秘密变成共同事件｜整体审美气质",
+        "如果被发现｜整片创意：小秘密变成共同事件｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "整片创意",
+        "桌面叙事",
+        "创意广告",
+        "职场反差",
+        "首尾回扣"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c01-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 0,
+        "end": 456,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c02",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c02",
+      "title": "电脑桌面成为故事空间",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "00:00.000–00:15.640",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 0,
+        "end": 15.64
+      },
+      "purpose_ids": [
+        "introduce",
+        "process"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "界面的进入顺序把联系人变成故事人物，前一个窗口保留在后层。"
+      },
+      "observation": "绿色桌面中出现手机镜像、视频窗、通知与来电，双人会议窗口后来居前。",
+      "understanding": "观众通过操作理解人物关系，不依靠另加解释图解。",
+      "scene": "电脑桌面成为故事空间；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "界面的进入顺序把联系人变成故事人物，前一个窗口保留在后层。",
+      "visual_observations": {
+        "视觉风格": "屏幕界面叙事与实拍内容并置；绿色桌面中出现手机镜像、视频窗、通知与来电，双人会议窗口后来居前。",
+        "构图与空间": "绿色桌面中出现手机镜像、视频窗、通知与来电，双人会议窗口后来居前。",
+        "动效方式": "绿色桌面中出现手机镜像、视频窗、通知与来电，双人会议窗口后来居前。状态顺序已采样核对，精确缓动未验。",
+        "转场与画面衔接": "绿色桌面中出现手机镜像、视频窗、通知与来电，双人会议窗口后来居前。起止为参考范围，不等于独立转场的每源帧边界。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "如果被发现｜电脑桌面成为故事空间｜视觉风格",
+        "如果被发现｜电脑桌面成为故事空间｜构图与空间",
+        "如果被发现｜电脑桌面成为故事空间｜动效方式",
+        "如果被发现｜电脑桌面成为故事空间｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "桌面叙事",
+        "多窗口",
+        "通知入场",
+        "层级"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c02-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 0,
+        "end": 15.64,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c03",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c03",
+      "title": "绿色杯子成为情境线索",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "00:23.520–00:29.720",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 23.52,
+        "end": 29.72
+      },
+      "purpose_ids": [
+        "reveal",
+        "fun"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "杯子先作为普通办公物件，随后与酒瓶和群体举杯形成呼应。"
+      },
+      "observation": "双窗对谈中，绿衫人物举绿色杯子到嘴边，再放下继续看向屏幕。",
+      "understanding": "用同一动作提前埋下后续主题。",
+      "scene": "绿色杯子成为情境线索；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "杯子先作为普通办公物件，随后与酒瓶和群体举杯形成呼应。",
+      "visual_observations": {
+        "人物与物件造型": "双窗对谈中，绿衫人物举绿色杯子到嘴边，再放下继续看向屏幕。",
+        "配色": "草绿桌面、绿衫与杯子呼应；色彩为视觉归纳，未测官方色号。",
+        "运动节奏": "杯子先作为普通办公物件，随后与酒瓶和群体举杯形成呼应。这属于信息及剪辑节奏归纳，未确认声音卡点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "运动节奏"
+      ],
+      "methods": [
+        "如果被发现｜绿色杯子成为情境线索｜人物与物件造型",
+        "如果被发现｜绿色杯子成为情境线索｜配色",
+        "如果被发现｜绿色杯子成为情境线索｜运动节奏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "道具线索",
+        "动作母题",
+        "绿色杯子",
+        "创意铺垫"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c03-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 23.52,
+        "end": 29.72,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c04",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c04",
+      "title": "让酒瓶正式加入视频会议",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "00:58.320–01:09.080",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 58.32,
+        "end": 69.08
+      },
+      "purpose_ids": [
+        "fun",
+        "introduce",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "介绍人物、物品与地点",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "产品占据人的参会席位，人物仍正常回应；正式软件外壳包住反常对象。"
+      },
+      "observation": "邀请卡先出现，摄像头预览开启，加入后右侧出现戴墨镜、坐办公椅的酒瓶。",
+      "understanding": "产品从展示物变成角色，反差一眼可见。",
+      "scene": "让酒瓶正式加入视频会议；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "产品占据人的参会席位，人物仍正常回应；正式软件外壳包住反常对象。",
+      "visual_observations": {
+        "人物与物件造型": "邀请卡先出现，摄像头预览开启，加入后右侧出现戴墨镜、坐办公椅的酒瓶。",
+        "构图与空间": "邀请卡先出现，摄像头预览开启，加入后右侧出现戴墨镜、坐办公椅的酒瓶。",
+        "整体审美气质": "产品占据人的参会席位，人物仍正常回应；正式软件外壳包住反常对象。",
+        "转场与画面衔接": "邀请卡先出现，摄像头预览开启，加入后右侧出现戴墨镜、坐办公椅的酒瓶。起止为参考范围，不等于独立转场的每源帧边界。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "如果被发现｜让酒瓶正式加入视频会议｜人物与物件造型",
+        "如果被发现｜让酒瓶正式加入视频会议｜构图与空间",
+        "如果被发现｜让酒瓶正式加入视频会议｜整体审美气质",
+        "如果被发现｜让酒瓶正式加入视频会议｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "产品拟人",
+        "一本正经的荒诞",
+        "视频会议",
+        "揭示"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c04-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 58.32,
+        "end": 69.08,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c05",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c05",
+      "title": "酒瓶静置与真人反应对切",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "01:02.920–01:34.920",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 62.92,
+        "end": 94.92
+      },
+      "purpose_ids": [
+        "fun",
+        "compare"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "产品不依靠复杂动作，角色感由位置和对方反应建立。"
+      },
+      "observation": "酒瓶的正面静置与绿衫人物近景、双窗交替出现，瓶子轮廓和标签基本保持。",
+      "understanding": "把趣味建立在关系上，降低依赖复杂特效的程度。",
+      "scene": "酒瓶静置与真人反应对切；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "产品不依靠复杂动作，角色感由位置和对方反应建立。",
+      "visual_observations": {
+        "人物与物件造型": "酒瓶的正面静置与绿衫人物近景、双窗交替出现，瓶子轮廓和标签基本保持。",
+        "构图与空间": "酒瓶的正面静置与绿衫人物近景、双窗交替出现，瓶子轮廓和标签基本保持。",
+        "运动节奏": "产品不依靠复杂动作，角色感由位置和对方反应建立。这属于信息及剪辑节奏归纳，未确认声音卡点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "运动节奏"
+      ],
+      "methods": [
+        "如果被发现｜酒瓶静置与真人反应对切｜人物与物件造型",
+        "如果被发现｜酒瓶静置与真人反应对切｜构图与空间",
+        "如果被发现｜酒瓶静置与真人反应对切｜运动节奏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "反应剪辑",
+        "产品拟人",
+        "固定产品",
+        "表演反差"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c05-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 62.92,
+        "end": 94.92,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c06",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c06",
+      "title": "同事经过，画面有了第二层压力",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "01:36.200–01:45.000",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 96.2,
+        "end": 105
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前景会议与后景真实办公室同时发生，和“偷偷”的主题构成关系。"
+      },
+      "observation": "菜单叠在会议上，后景同事经过；画面局部放大到绿衫人物身旁，再缩回完整窗口。",
+      "understanding": "同一镜头里让主角行为与环境形成反差。",
+      "scene": "同事经过，画面有了第二层压力；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "前景会议与后景真实办公室同时发生，和“偷偷”的主题构成关系。",
+      "visual_observations": {
+        "构图与空间": "菜单叠在会议上，后景同事经过；画面局部放大到绿衫人物身旁，再缩回完整窗口。",
+        "整体审美气质": "前景会议与后景真实办公室同时发生，和“偷偷”的主题构成关系。",
+        "镜头运动": "桌面画面局部放大到后景同事，再回完整窗口；这是屏幕取景变化，不据此判断真实摄影机参数。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "整体审美气质",
+        "镜头运动"
+      ],
+      "methods": [
+        "如果被发现｜同事经过，画面有了第二层压力｜构图与空间",
+        "如果被发现｜同事经过，画面有了第二层压力｜整体审美气质",
+        "如果被发现｜同事经过，画面有了第二层压力｜镜头运动"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "前后景叙事",
+        "环境反差",
+        "被发现",
+        "局部放大"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c06-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 96.2,
+        "end": 105,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c07",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c07",
+      "title": "聊天气泡也能当反应镜头",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "01:45.000–02:09.480",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 105,
+        "end": 129.48
+      },
+      "purpose_ids": [
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "短消息和问号承担对人的回应，输入过程制造等待。"
+      },
+      "observation": "聊天窗口压到视频通话前，局部放大消息、输入栏与问号，随后回到桌面双层画面。",
+      "understanding": "不出新人物镜头也能建立一来一回。",
+      "scene": "聊天气泡也能当反应镜头；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "短消息和问号承担对人的回应，输入过程制造等待。",
+      "visual_observations": {
+        "构图与空间": "聊天窗口压到视频通话前，局部放大消息、输入栏与问号，随后回到桌面双层画面。",
+        "动效方式": "聊天窗口压到视频通话前，局部放大消息、输入栏与问号，随后回到桌面双层画面。状态顺序已采样核对，精确缓动未验。",
+        "文字与图形设计": "聊天窗口压到视频通话前，局部放大消息、输入栏与问号，随后回到桌面双层画面。具体字体名称未确认。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "如果被发现｜聊天气泡也能当反应镜头｜构图与空间",
+        "如果被发现｜聊天气泡也能当反应镜头｜动效方式",
+        "如果被发现｜聊天气泡也能当反应镜头｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "聊天叙事",
+        "输入等待",
+        "问号",
+        "文字反应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c07-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 105,
+        "end": 129.48,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c08",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c08",
+      "title": "策划文档和文件操作成为过程蒙太奇",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "02:09.480–02:34.000",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 129.48,
+        "end": 154
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "日常办公操作被压缩为创意从想法到方案的过程。"
+      },
+      "observation": "策划文档、演示文档、艺术字、文件选择和聊天通知连续出现，人物窗口仍留在桌面一侧。",
+      "understanding": "每次换页都新增一项准备结果。",
+      "scene": "策划文档和文件操作成为过程蒙太奇；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "日常办公操作被压缩为创意从想法到方案的过程。",
+      "visual_observations": {
+        "构图与空间": "策划文档、演示文档、艺术字、文件选择和聊天通知连续出现，人物窗口仍留在桌面一侧。",
+        "运动节奏": "日常办公操作被压缩为创意从想法到方案的过程。这属于信息及剪辑节奏归纳，未确认声音卡点。",
+        "文字与图形设计": "策划文档、演示文档、艺术字、文件选择和聊天通知连续出现，人物窗口仍留在桌面一侧。具体字体名称未确认。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "如果被发现｜策划文档和文件操作成为过程蒙太奇｜构图与空间",
+        "如果被发现｜策划文档和文件操作成为过程蒙太奇｜运动节奏",
+        "如果被发现｜策划文档和文件操作成为过程蒙太奇｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "过程蒙太奇",
+        "办公界面",
+        "策划文档",
+        "信息递进"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c08-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 129.48,
+        "end": 154,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c09",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c09",
+      "title": "暗室通话改变段落气氛",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "02:46.200–03:30.720",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 166.2,
+        "end": 210.72
+      },
+      "purpose_ids": [
+        "mood",
+        "process"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "由白天多窗口切到低亮近景，构成新阶段的情绪变化。"
+      },
+      "observation": "主角在暗室中通话，小窗另一人物有暖灯背景；杯子被举近镜头，后又回到完整人像。",
+      "understanding": "用实拍的明暗与空间变化区分时间和关系。",
+      "scene": "暗室通话改变段落气氛；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "由白天多窗口切到低亮近景，构成新阶段的情绪变化。",
+      "visual_observations": {
+        "构图与空间": "主角在暗室中通话，小窗另一人物有暖灯背景；杯子被举近镜头，后又回到完整人像。",
+        "整体审美气质": "由白天多窗口切到低亮近景，构成新阶段的情绪变化。",
+        "光影处理": "暗室低亮主画面与角落暖灯小窗形成冷暖、明暗层次。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "整体审美气质",
+        "光影处理"
+      ],
+      "methods": [
+        "如果被发现｜暗室通话改变段落气氛｜构图与空间",
+        "如果被发现｜暗室通话改变段落气氛｜整体审美气质",
+        "如果被发现｜暗室通话改变段落气氛｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "暗室",
+        "画中画",
+        "明暗变化",
+        "举杯"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c09-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 166.2,
+        "end": 210.72,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c10",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c10",
+      "title": "加载圈为第三位出场留一拍",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "03:59.120–04:13.760",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 239.12,
+        "end": 253.76
+      },
+      "purpose_ids": [
+        "reveal",
+        "fun"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "在已建立的正常会议里重复产品参会规则，加载制造短暂期待。"
+      },
+      "observation": "双人会议下方先出现加载圈，随后第三席显出坐椅子的墨镜酒瓶；之后切到产品单窗。",
+      "understanding": "旧笑点通过新位置获得一次升级。",
+      "scene": "加载圈为第三位出场留一拍；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "在已建立的正常会议里重复产品参会规则，加载制造短暂期待。",
+      "visual_observations": {
+        "构图与空间": "双人会议下方先出现加载圈，随后第三席显出坐椅子的墨镜酒瓶；之后切到产品单窗。",
+        "动效方式": "双人会议下方先出现加载圈，随后第三席显出坐椅子的墨镜酒瓶；之后切到产品单窗。状态顺序已采样核对，精确缓动未验。",
+        "运动节奏": "在已建立的正常会议里重复产品参会规则，加载制造短暂期待。这属于信息及剪辑节奏归纳，未确认声音卡点。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "methods": [
+        "如果被发现｜加载圈为第三位出场留一拍｜构图与空间",
+        "如果被发现｜加载圈为第三位出场留一拍｜动效方式",
+        "如果被发现｜加载圈为第三位出场留一拍｜运动节奏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "加载揭示",
+        "三方会议",
+        "产品拟人",
+        "重复升级"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c10-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 239.12,
+        "end": 253.76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c11",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c11",
+      "title": "亮黄粗字与线描人物的招募页",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "04:23.960–04:41.120",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 263.96,
+        "end": 281.12
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "海报视觉成为后续现场与线上会议的统一标识。"
+      },
+      "observation": "社交发布页里的亮黄海报配黑色粗标题、少量线描人物与日期说明；左右保留人物和评论信息。",
+      "understanding": "传播页面既交代活动，也为现场视觉预埋识别点。",
+      "scene": "亮黄粗字与线描人物的招募页；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "海报视觉成为后续现场与线上会议的统一标识。",
+      "visual_observations": {
+        "视觉风格": "屏幕界面叙事与实拍内容并置；社交发布页里的亮黄海报配黑色粗标题、少量线描人物与日期说明；左右保留人物和评论信息。",
+        "配色": "亮黄色信息面与黑字形成强对比；色彩为视觉归纳，未测官方色号。",
+        "文字与图形设计": "社交发布页里的亮黄海报配黑色粗标题、少量线描人物与日期说明；左右保留人物和评论信息。具体字体名称未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "如果被发现｜亮黄粗字与线描人物的招募页｜视觉风格",
+        "如果被发现｜亮黄粗字与线描人物的招募页｜配色",
+        "如果被发现｜亮黄粗字与线描人物的招募页｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "黄黑配色",
+        "线描人物",
+        "活动海报",
+        "视觉统一"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c11-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 263.96,
+        "end": 281.12,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c12",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c12",
+      "title": "日历与消息把准备跳到活动日",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "04:41.120–04:51.560",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 281.12,
+        "end": 291.56
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "时间推进由观众熟悉的工具状态完成。"
+      },
+      "observation": "日历日期区域、日程色条、通知与现场视频列表接替出现。",
+      "understanding": "无需另做复杂时间轴就能从筹备进入执行。",
+      "scene": "日历与消息把准备跳到活动日；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "时间推进由观众熟悉的工具状态完成。",
+      "visual_observations": {
+        "动效方式": "日历日期区域、日程色条、通知与现场视频列表接替出现。状态顺序已采样核对，精确缓动未验。",
+        "转场与画面衔接": "日历日期区域、日程色条、通知与现场视频列表接替出现。起止为参考范围，不等于独立转场的每源帧边界。"
+      },
+      "dimensions": [
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "如果被发现｜日历与消息把准备跳到活动日｜动效方式",
+        "如果被发现｜日历与消息把准备跳到活动日｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "日历转场",
+        "时间推进",
+        "日程",
+        "桌面叙事"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c12-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 281.12,
+        "end": 291.56,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c13",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c13",
+      "title": "用资料袋演示活动玩法",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "04:55.040–05:05.320",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 295.04,
+        "end": 305.32
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "文字笑点被落在可见、可操作的实物上。"
+      },
+      "observation": "主持人在黄色海报包围的现场展示透明文件袋，近景看到物品放入，随后回到人物中景。",
+      "understanding": "观众能看懂物件怎么用，而不只看到一个概念海报。",
+      "scene": "把想法做成能演示的资料袋；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "文字笑点被落在可见、可操作的实物上。",
+      "visual_observations": {
+        "人物与物件造型": "主持人在黄色海报包围的现场展示透明文件袋，近景看到物品放入，随后回到人物中景。",
+        "构图与空间": "主持人在黄色海报包围的现场展示透明文件袋，近景看到物品放入，随后回到人物中景。",
+        "整体审美气质": "文字笑点被落在可见、可操作的实物上。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "整体审美气质"
+      ],
+      "methods": [
+        "如果被发现｜用资料袋演示活动玩法｜人物与物件造型",
+        "如果被发现｜用资料袋演示活动玩法｜构图与空间",
+        "如果被发现｜用资料袋演示活动玩法｜整体审美气质"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "实物创意",
+        "文件袋",
+        "演示",
+        "创意落地"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c13-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 295.04,
+        "end": 305.32,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c14",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c14",
+      "title": "黄色主视觉从屏幕走进真实现场",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "05:16.880–05:48.120",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 316.88,
+        "end": 348.12
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一套视觉跨越招募图、现场布置和视频记录，形成可识别的整体。"
+      },
+      "observation": "围桌群体、主持人和采访区域背后布满黄色黑字海报，暖色室内与浅绿服装共同出现。",
+      "understanding": "不同拍摄方式的实拍仍属于同一创意事件。",
+      "scene": "黄色主视觉从屏幕走进真实现场；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "一套视觉跨越招募图、现场布置和视频记录，形成可识别的整体。",
+      "visual_observations": {
+        "视觉风格": "屏幕界面叙事与实拍内容并置；围桌群体、主持人和采访区域背后布满黄色黑字海报，暖色室内与浅绿服装共同出现。",
+        "配色": "亮黄色信息面与黑字形成强对比；色彩为视觉归纳，未测官方色号。",
+        "构图与空间": "围桌群体、主持人和采访区域背后布满黄色黑字海报，暖色室内与浅绿服装共同出现。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间"
+      ],
+      "methods": [
+        "如果被发现｜黄色主视觉从屏幕走进真实现场｜视觉风格",
+        "如果被发现｜黄色主视觉从屏幕走进真实现场｜配色",
+        "如果被发现｜黄色主视觉从屏幕走进真实现场｜构图与空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "跨媒介视觉",
+        "活动空间",
+        "亮黄海报",
+        "暖绿"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c14-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 316.88,
+        "end": 348.12,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c15",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c15",
+      "title": "采访、聊天列表和退出动作形成证据链",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "05:48.120–06:09.720",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 348.12,
+        "end": 369.72
+      },
+      "purpose_ids": [
+        "process",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "实拍像是故事人物拿到的执行证据，仍处于桌面叙事内部。"
+      },
+      "observation": "几位参与者与主持人对谈，离开时挥手；内嵌播放器退出后，聊天列表重新出现这些视频。",
+      "understanding": "从真实参与回到屏幕记录，保持叙事视角连续。",
+      "scene": "采访、聊天列表和退出动作形成证据链；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "实拍像是故事人物拿到的执行证据，仍处于桌面叙事内部。",
+      "visual_observations": {
+        "构图与空间": "几位参与者与主持人对谈，离开时挥手；内嵌播放器退出后，聊天列表重新出现这些视频。",
+        "转场与画面衔接": "几位参与者与主持人对谈，离开时挥手；内嵌播放器退出后，聊天列表重新出现这些视频。起止为参考范围，不等于独立转场的每源帧边界。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "如果被发现｜采访、聊天列表和退出动作形成证据链｜构图与空间",
+        "如果被发现｜采访、聊天列表和退出动作形成证据链｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "画中画",
+        "执行证据",
+        "现场反应",
+        "嵌入视频"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c15-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 348.12,
+        "end": 369.72,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c16",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c16",
+      "title": "正经入会规则承载不正经主题",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "06:10.240–06:35.040",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 370.24,
+        "end": 395.04
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "日常会议规则被移用到偷偷喝酒主题，语气和行为产生反差。"
+      },
+      "observation": "加入页后出现亮黄色入会规则；可读文字包括“开启摄像头／关闭麦克风”“如果在会议上碰巧看到同事，也要帮对方保密”。",
+      "understanding": "规则页同时说明玩法和制造笑点。",
+      "scene": "正经入会规则承载不正经主题；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "日常会议规则被移用到偷偷喝酒主题，语气和行为产生反差。",
+      "visual_observations": {
+        "视觉风格": "屏幕界面叙事与实拍内容并置；加入页后出现亮黄色入会规则；可读文字包括“开启摄像头／关闭麦克风”“如果在会议上碰巧看到同事，也要帮对方保密”。",
+        "配色": "亮黄色信息面与黑字形成强对比；色彩为视觉归纳，未测官方色号。",
+        "文字与图形设计": "加入页后出现亮黄色入会规则；可读文字包括“开启摄像头／关闭麦克风”“如果在会议上碰巧看到同事，也要帮对方保密”。具体字体名称未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "如果被发现｜正经入会规则承载不正经主题｜视觉风格",
+        "如果被发现｜正经入会规则承载不正经主题｜配色",
+        "如果被发现｜正经入会规则承载不正经主题｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "规则反差",
+        "假正经",
+        "会议包装",
+        "注意事项"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c16-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 370.24,
+        "end": 395.04,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c17",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c17",
+      "title": "聊天吐槽接在规则之后",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "06:35.040–07:03.880",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 395.04,
+        "end": 423.88
+      },
+      "purpose_ids": [
+        "fun",
+        "compare"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "群体反应改变纯说明的节奏，文字长度与出现密度形成差别。"
+      },
+      "observation": "数字投票、下班时间、问号、表情接连出现在聊天局部；规则页和成员数量穿插。",
+      "understanding": "同一玩法允许观众给出不同回应。",
+      "scene": "聊天吐槽接在规则之后；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "群体反应改变纯说明的节奏，文字长度与出现密度形成差别。",
+      "visual_observations": {
+        "构图与空间": "数字投票、下班时间、问号、表情接连出现在聊天局部；规则页和成员数量穿插。",
+        "运动节奏": "群体反应改变纯说明的节奏，文字长度与出现密度形成差别。这属于信息及剪辑节奏归纳，未确认声音卡点。",
+        "文字与图形设计": "数字投票、下班时间、问号、表情接连出现在聊天局部；规则页和成员数量穿插。具体字体名称未确认。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "如果被发现｜聊天吐槽接在规则之后｜构图与空间",
+        "如果被发现｜聊天吐槽接在规则之后｜运动节奏",
+        "如果被发现｜聊天吐槽接在规则之后｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "群体反应",
+        "文字吐槽",
+        "聊天节奏",
+        "规则回应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c17-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 395.04,
+        "end": 423.88,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c18",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c18",
+      "title": "从单人举杯切到多人响应",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "07:03.880–07:16.840",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 423.88,
+        "end": 436.84
+      },
+      "purpose_ids": [
+        "emphasize",
+        "process",
+        "mood"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "展示过程与变化",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用一个可重复动作连接发起者与所有参与者。"
+      },
+      "observation": "主持人举绿色杯子，接多人宫格中举杯和展示酒瓶，后回主持人喝下与示意。",
+      "understanding": "群体规模由同一个动作的重复获得可见的兑现。",
+      "scene": "从单人举杯切到多人响应；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "用一个可重复动作连接发起者与所有参与者。",
+      "visual_observations": {
+        "构图与空间": "主持人举绿色杯子，接多人宫格中举杯和展示酒瓶，后回主持人喝下与示意。",
+        "运动节奏": "用一个可重复动作连接发起者与所有参与者。这属于信息及剪辑节奏归纳，未确认声音卡点。",
+        "整体审美气质": "用一个可重复动作连接发起者与所有参与者。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "整体审美气质"
+      ],
+      "methods": [
+        "如果被发现｜从单人举杯切到多人响应｜构图与空间",
+        "如果被发现｜从单人举杯切到多人响应｜运动节奏",
+        "如果被发现｜从单人举杯切到多人响应｜整体审美气质"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "共同动作",
+        "群体兑现",
+        "多人宫格",
+        "举杯"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c18-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 423.88,
+        "end": 436.84,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "if-discovered-c19",
+      "film_id": "if-discovered",
+      "case_id": "if-discovered-c19",
+      "title": "末尾“我不干了”与干杯的歧义",
+      "work": "如果被发现｜办公室偷偷喝酒不被发现大会",
+      "source_range": {
+        "label": "07:27.600–07:34.440",
+        "note": "原片同轴参考区间；回看单元不等于摄影硬切",
+        "start": 447.6,
+        "end": 454.44
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "干杯语境与职场的“不干了”形成文字误读；问号让观众自行补完笑点。"
+      },
+      "observation": "持瓶照片下有“做得不错，干了！”；输入框先出现“好的老板，我不干了”，继续输入并带碰杯表情，随后对方只回问号。",
+      "understanding": "把大事件压回私人消息，以一个小反应结束。",
+      "scene": "末尾“我不干了”与干杯的歧义；适用于职场小故事、品牌事件或内容创意。",
+      "fun": "干杯语境与职场的“不干了”形成文字误读；问号让观众自行补完笑点。",
+      "visual_observations": {
+        "运动节奏": "干杯语境与职场的“不干了”形成文字误读；问号让观众自行补完笑点。这属于信息及剪辑节奏归纳，未确认声音卡点。",
+        "整体审美气质": "干杯语境与职场的“不干了”形成文字误读；问号让观众自行补完笑点。",
+        "文字与图形设计": "持瓶照片下有“做得不错，干了！”；输入框先出现“好的老板，我不干了”，继续输入并带碰杯表情，随后对方只回问号。具体字体名称未确认。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "如果被发现｜末尾“我不干了”与干杯的歧义｜运动节奏",
+        "如果被发现｜末尾“我不干了”与干杯的歧义｜整体审美气质",
+        "如果被发现｜末尾“我不干了”与干杯的歧义｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权人物实拍、原创界面与准确短文案；产品和活动物料随新故事更新。"
+      },
+      "search_aliases": [
+        "如果被发现",
+        "整片创意",
+        "文字双关",
+        "我不干了",
+        "干杯",
+        "首尾回扣",
+        "问号结尾"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/evidence/if-discovered-c19-0.svg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/if-discovered-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/if-discovered.html#if-discovered-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=if-discovered&case=if-discovered-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/if-discovered/preview-web.mp4",
+        "start": 447.6,
+        "end": 454.44,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–456秒每1秒源PTS采样、全部146组前后代表帧，以及58–64、94–106、441–455秒0.2秒源PTS序列。146段是测量候选形成的回看索引，包含窗口内部次级换画和短暂黑帧，不能作为摄影硬切穷尽数。本地服务器端口受限，浏览器file协议被策略阻止；连续实时播放、网页交互与精确缓动未验收。声音按既定偏好不分析。",
+      "pending": "连续实时播放和精确缓动待核；不分析声音",
       "prompt_available": true
     },
     {

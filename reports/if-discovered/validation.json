@@ -1,0 +1,20 @@
+{
+  "brand": "Fredtalk Shots",
+  "ok": true,
+  "shotCount": 146,
+  "windowCount": 146,
+  "sourceSeconds": 456.0,
+  "errors": [],
+  "warnings": [
+    "engine: S93: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S94: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S113: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S114: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S116: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S139: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S142: 固定机位标注的画面差分较高；复核稳定背景与主体运动。"
+  ],
+  "skippedMachineGates": [],
+  "visualReviewRequired": true,
+  "validationBoundary": "Machine checks cover measured source data, local assets, report structure and prompt timing. They do not verify visual identity, action interpretation, sound understanding or continuous playback; visual review is still required."
+}
