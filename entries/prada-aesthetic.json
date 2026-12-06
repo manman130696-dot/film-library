@@ -1,0 +1,2588 @@
+{
+  "id": "prada-aesthetic",
+  "title": "普拉达审美",
+  "subtitle": "蜜桃粉与湖蓝棚景｜产品配色、条纹道具与留白",
+  "summary": "61.9秒完整轻量预览，8组视觉参考：暖粉与浅蓝作冷暖对照，湖蓝与黑色作明暗对照，黄白条纹椅连接系列。",
+  "preference": "用户原话：“这个片子审美配色不错”。重点为审美、配色；构图、材质与光影为本次辅助分析，不推定喜欢全部表演与字幕。不分析声音。",
+  "categories": [
+    "审美短片",
+    "商业与音乐影像"
+  ],
+  "subjects": [
+    "人物展示",
+    "产品配色"
+  ],
+  "tags": [
+    "普拉达",
+    "Prada",
+    "审美配色",
+    "蜜桃粉",
+    "湖蓝",
+    "条纹道具",
+    "纯色棚景",
+    "留白构图"
+  ],
+  "status": "report",
+  "statusLabel": "8组视觉参考 · 实时动态待核",
+  "duration": 61.9,
+  "previewDuration": 61.9,
+  "fullPreview": true,
+  "preview": "reports/prada-aesthetic/preview-web.mp4",
+  "poster": "reports/prada-aesthetic/evidence/prada-c01.jpg",
+  "report": "reports/prada-aesthetic/shots-report.html",
+  "audioStatus": "保留原混音；按用户既有偏好不分析声音。",
+  "shots": [
+    {
+      "id": "S01",
+      "title": "粉底中景，浅蓝织物包成为前景色块",
+      "start": 0.0,
+      "end": 1.666667,
+      "seconds": 1.666667,
+      "motion": 5.265,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+      "fight": "人物开口、微笑，手机在手边，包留在椅侧前景。",
+      "beats": [
+        [
+          "0.000–1.667秒｜源PTS序列",
+          "人物开口、微笑，手机在手边，包留在椅侧前景。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "hook",
+      "rhythmNote": "粉底中景，浅蓝织物包成为前景色块；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S01a.jpg",
+          "time": 0.25,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 5120,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 0.26666666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x132005f20] n:   0 pts:   5120 pts_time:0.266667 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:6BEA4395 plane_checksum:[A6CA3136 E1FF0600 2E510C5F] mean:[149 115 152] stdev:[33.7 9.7 11.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.266666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.25,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S01b.jpg",
+          "time": 1.42,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 27520,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 1.4333333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x112704540] n:   0 pts:  27520 pts_time:1.433333 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:098BCCA3 plane_checksum:[0D43C11A 491422A7 4540E8D3] mean:[149 115 152] stdev:[33.9 9.8 11.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.42,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "title": "拉开到全身，展示粉色留白",
+      "start": 1.666667,
+      "end": 5.466667,
+      "seconds": 3.8,
+      "motion": 0.545,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "人物坐在画面下部，腿、黑鞋、木椅与粉色地面完整露出。",
+      "fight": "人物抬手后回到坐姿，浅蓝包仍靠椅侧，背景大面积保持纯粉。",
+      "beats": [
+        [
+          "1.667–5.467秒｜源PTS序列",
+          "人物抬手后回到坐姿，浅蓝包仍靠椅侧，背景大面积保持纯粉。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "人物坐在画面下部，腿、黑鞋、木椅与粉色地面完整露出。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "setup",
+      "rhythmNote": "拉开到全身，展示粉色留白；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S02a.jpg",
+          "time": 2.24,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 43520,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 2.2666666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x11f7044a0] n:   0 pts:  43520 pts_time:2.266667 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:6931A4EA plane_checksum:[1C601427 B3E0427E 6A4B4E45] mean:[155 112 154] stdev:[28.2 4.1 5.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 2.266666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 2.24,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S02b.jpg",
+          "time": 4.9,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 94080,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 4.9,
+            "log": "[Parsed_showinfo_0 @ 0x108404220] n:   0 pts:  94080 pts_time:4.9     duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:F670DC70 plane_checksum:[B4E3BF5D 9672A696 32F0766E] mean:[155 112 154] stdev:[28.3 4.1 5.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 4.9,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 4.9,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "title": "回到中景，手机与包保持邻近",
+      "start": 5.466667,
+      "end": 7.333333,
+      "seconds": 1.866666,
+      "motion": 1.365,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "手机抬到身体一侧，浅蓝包与衣袖形成近距离材质对照。",
+      "fight": "人物看向画外，持手机的手抬起；椅框斜线仍从前景指向肩部。",
+      "beats": [
+        [
+          "5.467–7.333秒｜源PTS序列",
+          "人物看向画外，持手机的手抬起；椅框斜线仍从前景指向肩部。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "手机抬到身体一侧，浅蓝包与衣袖形成近距离材质对照。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "build",
+      "rhythmNote": "回到中景，手机与包保持邻近；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S03a.jpg",
+          "time": 5.75,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 110720,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 5.766666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x148e1cd60] n:   0 pts: 110720 pts_time:5.766667 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:E7CD0371 plane_checksum:[C85F1297 C420FE5E C695F25E] mean:[142 117 149] stdev:[36.3 11.6 12.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 5.766666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 5.75,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S03b.jpg",
+          "time": 7.05,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 135680,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 7.066666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x108604e70] n:   0 pts: 135680 pts_time:7.066667 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:29D7F047 plane_checksum:[87F9B552 8298252D 8C2D15C8] mean:[143 117 149] stdev:[36.2 11.6 12.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 7.066666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 7.05,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "title": "全身交代持手机状态",
+      "start": 7.333333,
+      "end": 9.266667,
+      "seconds": 1.933334,
+      "motion": 0.443,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "粉色地面与背景连续，人物、手机和包共同落在画面下半部。",
+      "fight": "人物把手机靠近面部，保持交腿坐姿；远景留出脚与椅脚位置。",
+      "beats": [
+        [
+          "7.333–9.267秒｜源PTS序列",
+          "人物把手机靠近面部，保持交腿坐姿；远景留出脚与椅脚位置。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "粉色地面与背景连续，人物、手机和包共同落在画面下半部。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "breath",
+      "rhythmNote": "全身交代持手机状态；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S04a.jpg",
+          "time": 7.62,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 146560,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 7.633333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x1085053f0] n:   0 pts: 146560 pts_time:7.633333 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:EAB01465 plane_checksum:[8E0373DC C211B251 52CCEE1A] mean:[155 112 154] stdev:[28.2 4.0 5.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 7.633333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 7.62,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S04b.jpg",
+          "time": 8.98,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 172800,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 9.0,
+            "log": "[Parsed_showinfo_0 @ 0x106704b60] n:   0 pts: 172800 pts_time:9       duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:956A0C43 plane_checksum:[FA5FBF49 BFD7E6AD 3861662F] mean:[155 112 154] stdev:[28.1 4.1 5.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 9.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 8.98,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "title": "短中景强调面部与手机",
+      "start": 9.266667,
+      "end": 10.2,
+      "seconds": 0.933333,
+      "motion": 1.321,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "面部、浅色衣袖、手机及包的上部同时入镜，粉底不变。",
+      "fight": "人物靠着椅背微笑，手机停在面前；只用取景变化强调反应。",
+      "beats": [
+        [
+          "9.267–10.200秒｜源PTS序列",
+          "人物靠着椅背微笑，手机停在面前；只用取景变化强调反应。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "面部、浅色衣袖、手机及包的上部同时入镜，粉底不变。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "beat",
+      "rhythmNote": "短中景强调面部与手机；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S05a.jpg",
+          "time": 9.41,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 181120,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 9.433333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x1166047c0] n:   0 pts: 181120 pts_time:9.433333 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:C4F17F00 plane_checksum:[6EB4E680 83646EA7 D05F29CA] mean:[147 118 146] stdev:[35.6 12.8 12.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 9.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 9.41,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S05b.jpg",
+          "time": 10.06,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 193280,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 10.066666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x12c90f0b0] n:   0 pts: 193280 pts_time:10.066667 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:246C1F09 plane_checksum:[496A20A3 3671B90B E011454C] mean:[148 119 146] stdev:[35.4 12.8 12.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 10.066666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 10.06,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "title": "全身前倾再坐回",
+      "start": 10.2,
+      "end": 14.866667,
+      "seconds": 4.666667,
+      "motion": 0.844,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "粉色大留白中，条纹椅、黑鞋、浅蓝包维持既有位置关系。",
+      "fight": "人物从靠坐变为前倾，随后再次倚回；姿态变化由静态序列确认，速度观感未核。",
+      "beats": [
+        [
+          "10.200–14.867秒｜源PTS序列",
+          "人物从靠坐变为前倾，随后再次倚回；姿态变化由静态序列确认，速度观感未核。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "粉色大留白中，条纹椅、黑鞋、浅蓝包维持既有位置关系。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "build",
+      "rhythmNote": "全身前倾再坐回；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S06a.jpg",
+          "time": 10.9,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 209280,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 10.9,
+            "log": "[Parsed_showinfo_0 @ 0x107e04310] n:   0 pts: 209280 pts_time:10.9    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:6441620D plane_checksum:[D46972C0 03F8FBB9 938CF376] mean:[154 112 154] stdev:[28.3 4.0 5.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 10.9,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 10.9,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S06b.jpg",
+          "time": 14.17,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 272640,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 14.2,
+            "log": "[Parsed_showinfo_0 @ 0x10e704220] n:   0 pts: 272640 pts_time:14.2    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:DDB73392 plane_checksum:[17DF07DA DA80A72E 70DF847B] mean:[155 112 154] stdev:[28.3 4.1 5.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 14.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 14.17,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "title": "正面近景告别粉色段",
+      "start": 14.866667,
+      "end": 16.9,
+      "seconds": 2.033333,
+      "motion": 17.338,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "画面换成更正面的半身人物，粉底仍保持，衣料细条纹更明显。",
+      "fight": "人物面向镜头微笑，举起手机，随后向画侧离开；不据开口推断对白。",
+      "beats": [
+        [
+          "14.867–16.900秒｜源PTS序列",
+          "人物面向镜头微笑，举起手机，随后向画侧离开；不据开口推断对白。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "画面换成更正面的半身人物，粉底仍保持，衣料细条纹更明显。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "close",
+      "rhythmNote": "正面近景告别粉色段；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S07a.jpg",
+          "time": 15.17,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 291840,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 15.2,
+            "log": "[Parsed_showinfo_0 @ 0x108b04370] n:   0 pts: 291840 pts_time:15.2    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:5B979368 plane_checksum:[08B93F7E 9C8CA27F 8FDFB15C] mean:[140 117 146] stdev:[45.9 6.2 9.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 15.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 15.17,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S07b.jpg",
+          "time": 16.6,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 318720,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 16.6,
+            "log": "[Parsed_showinfo_0 @ 0x108f04090] n:   0 pts: 318720 pts_time:16.6    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:74553F47 plane_checksum:[28C03F22 09613D0C 9C07C30A] mean:[170 113 152] stdev:[23.7 4.8 7.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 16.6,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 16.6,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S08",
+      "title": "湖蓝场景，全身与黑包并列",
+      "start": 16.9,
+      "end": 20.766667,
+      "seconds": 3.866667,
+      "motion": 0.55,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "黑色上衣、蓝牛仔裤人物坐在条纹椅上，黑色包落在画面左下。",
+      "fight": "人物在靠坐状态中调整手与头的位置，包保持在地面前景。",
+      "beats": [
+        [
+          "16.900–20.767秒｜源PTS序列",
+          "人物在靠坐状态中调整手与头的位置，包保持在地面前景。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "黑色上衣、蓝牛仔裤人物坐在条纹椅上，黑色包落在画面左下。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "setup",
+      "rhythmNote": "湖蓝场景，全身与黑包并列；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S08a.jpg",
+          "time": 17.48,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 336000,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 17.5,
+            "log": "[Parsed_showinfo_0 @ 0x14f8086a0] n:   0 pts: 336000 pts_time:17.5    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:1BF187B9 plane_checksum:[C5EEFE8E D45A9B38 136FEDD5] mean:[135 143 103] stdev:[50.5 10.7 18.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.5,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.48,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S08b.jpg",
+          "time": 20.19,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 387840,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 20.2,
+            "log": "[Parsed_showinfo_0 @ 0x10de06c40] n:   0 pts: 387840 pts_time:20.2    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:9B00F976 plane_checksum:[97D1C06D BB5849A9 7CD3EF51] mean:[135 143 103] stdev:[50.8 10.7 18.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 20.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 20.19,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S09",
+      "title": "蓝底中景，椅框包围身体",
+      "start": 20.766667,
+      "end": 26.766667,
+      "seconds": 6.0,
+      "motion": 1.827,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "人物半身、黄白椅布、浅木椅框与黑包上缘形成多层斜线。",
+      "fight": "人物手部在腹前交握并调整，脸朝向镜头；背景几何基本保持。",
+      "beats": [
+        [
+          "20.767–26.767秒｜源PTS序列",
+          "人物手部在腹前交握并调整，脸朝向镜头；背景几何基本保持。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "人物半身、黄白椅布、浅木椅框与黑包上缘形成多层斜线。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "build",
+      "rhythmNote": "蓝底中景，椅框包围身体；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S09a.jpg",
+          "time": 21.67,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 416640,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 21.7,
+            "log": "[Parsed_showinfo_0 @ 0x136e04090] n:   0 pts: 416640 pts_time:21.7    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:128D5B17 plane_checksum:[8B6D2B18 03C17614 ED25B9DC] mean:[100 134 121] stdev:[56.8 13.1 20.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 21.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 21.67,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S09b.jpg",
+          "time": 25.87,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 497280,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 25.9,
+            "log": "[Parsed_showinfo_0 @ 0x104104be0] n:   0 pts: 497280 pts_time:25.9    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:AA245681 plane_checksum:[0FC46C7C 0DE39B2D 59924EC9] mean:[101 134 121] stdev:[57.1 13.1 20.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 25.9,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 25.87,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S10",
+      "title": "回到全身，蓝底托出深色轮廓",
+      "start": 26.766667,
+      "end": 31.066667,
+      "seconds": 4.3,
+      "motion": 0.587,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "浅亮湖蓝与黑衣、黑包形成明暗对照，裤装比黑衣略亮。",
+      "fight": "人物看向一侧并调整腿与手，包持续留在地面；上下留白保持安静。",
+      "beats": [
+        [
+          "26.767–31.067秒｜源PTS序列",
+          "人物看向一侧并调整腿与手，包持续留在地面；上下留白保持安静。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "浅亮湖蓝与黑衣、黑包形成明暗对照，裤装比黑衣略亮。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "breath",
+      "rhythmNote": "回到全身，蓝底托出深色轮廓；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S10a.jpg",
+          "time": 27.41,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 526720,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 27.433333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x14a606900] n:   0 pts: 526720 pts_time:27.433333 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:22E074BC plane_checksum:[54FE9F53 09E6B359 CEFE2201] mean:[135 143 103] stdev:[51.0 10.4 18.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 27.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 27.41,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S10b.jpg",
+          "time": 30.42,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 584320,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 30.433333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x110205010] n:   0 pts: 584320 pts_time:30.433333 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:A983F77B plane_checksum:[7EE97922 52F41D72 3B1B60E7] mean:[134 143 103] stdev:[51.0 10.3 18.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 30.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 30.42,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S11",
+      "title": "较长中景，手势承担变化",
+      "start": 31.066667,
+      "end": 40.366667,
+      "seconds": 9.3,
+      "motion": 3.597,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "黑衣压住画面中心，手臂与面部明度更高，条纹椅布在头后。",
+      "fight": "人物由手部交握变为抬手、并掌、分开与指向画侧，再回到身前。",
+      "beats": [
+        [
+          "31.067–40.367秒｜源PTS序列",
+          "人物由手部交握变为抬手、并掌、分开与指向画侧，再回到身前。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "黑衣压住画面中心，手臂与面部明度更高，条纹椅布在头后。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "build",
+      "rhythmNote": "较长中景，手势承担变化；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S11a.jpg",
+          "time": 32.46,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 623360,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 32.46666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x11d6043a0] n:   0 pts: 623360 pts_time:32.466667 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:B8BAAB67 plane_checksum:[1B62F2C5 B88022D5 307195BE] mean:[102 135 120] stdev:[57.3 12.9 20.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 32.466666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 32.46,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S11b.jpg",
+          "time": 38.97,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 748800,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 39.0,
+            "log": "[Parsed_showinfo_0 @ 0x14ca06140] n:   0 pts: 748800 pts_time:39      duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:5C3FE4ED plane_checksum:[8FE967B8 4D0CEA94 F1029292] mean:[103 133 121] stdev:[57.6 14.0 19.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 39.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 38.97,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S12",
+      "title": "短全身段，恢复环境尺度",
+      "start": 40.366667,
+      "end": 42.6,
+      "seconds": 2.233333,
+      "motion": 0.506,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "黑包、双脚、椅脚重新完整可见，湖蓝背景上方留出大面积空白。",
+      "fight": "人物坐姿基本保持，手靠近面部；剪辑恢复人物与产品的空间关系。",
+      "beats": [
+        [
+          "40.367–42.600秒｜源PTS序列",
+          "人物坐姿基本保持，手靠近面部；剪辑恢复人物与产品的空间关系。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "黑包、双脚、椅脚重新完整可见，湖蓝背景上方留出大面积空白。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "breath",
+      "rhythmNote": "短全身段，恢复环境尺度；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S12a.jpg",
+          "time": 40.7,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 781440,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 40.7,
+            "log": "[Parsed_showinfo_0 @ 0x135704440] n:   0 pts: 781440 pts_time:40.7    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:A59F255E plane_checksum:[807C3D3B 7BCC4242 B43BA5D2] mean:[134 143 103] stdev:[50.7 10.2 18.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 40.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 40.7,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S12b.jpg",
+          "time": 42.27,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 812160,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 42.3,
+            "log": "[Parsed_showinfo_0 @ 0x114805010] n:   0 pts: 812160 pts_time:42.3    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:B72EF1A6 plane_checksum:[181155D6 66A9E505 5D96B6BC] mean:[135 143 103] stdev:[50.4 10.1 18.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 42.3,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 42.27,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S13",
+      "title": "蓝底长中景，保留表情停留",
+      "start": 42.6,
+      "end": 53.266667,
+      "seconds": 10.666667,
+      "motion": 1.53,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "面部与双手位于中部，黑包绳把与金属孔在前景形成局部亮点。",
+      "fight": "人物以手部交握为主，伴随视线和表情变化，末段出现抬手动作。",
+      "beats": [
+        [
+          "42.600–53.267秒｜源PTS序列",
+          "人物以手部交握为主，伴随视线和表情变化，末段出现抬手动作。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "面部与双手位于中部，黑包绳把与金属孔在前景形成局部亮点。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "build",
+      "rhythmNote": "蓝底长中景，保留表情停留；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S13a.jpg",
+          "time": 44.2,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 848640,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 44.2,
+            "log": "[Parsed_showinfo_0 @ 0x106c04220] n:   0 pts: 848640 pts_time:44.2    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:3D88CE9D plane_checksum:[E0DC65A1 4FCDFF90 363C695D] mean:[101 134 120] stdev:[56.8 13.0 20.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 44.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 44.2,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S13b.jpg",
+          "time": 51.67,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 992640,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 51.7,
+            "log": "[Parsed_showinfo_0 @ 0x12690b8b0] n:   0 pts: 992640 pts_time:51.7    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:0D1FDA19 plane_checksum:[751DB3E3 005AF4BC 06F1316B] mean:[101 134 120] stdev:[56.6 13.0 20.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 51.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 51.67,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S14",
+      "title": "更远全景，人物尺度缩小",
+      "start": 53.266667,
+      "end": 55.5,
+      "seconds": 2.233333,
+      "motion": 0.148,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "人物与椅子占比下降，黑包仍在前景，蓝色空间占据更多画幅。",
+      "fight": "人物摊开双手作短暂表示，坐姿仍稳定；背景没有新增图形层。",
+      "beats": [
+        [
+          "53.267–55.500秒｜源PTS序列",
+          "人物摊开双手作短暂表示，坐姿仍稳定；背景没有新增图形层。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "人物与椅子占比下降，黑包仍在前景，蓝色空间占据更多画幅。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "turn",
+      "rhythmNote": "更远全景，人物尺度缩小；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S14a.jpg",
+          "time": 53.6,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1029120,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 53.6,
+            "log": "[Parsed_showinfo_0 @ 0x10a6042e0] n:   0 pts:1029120 pts_time:53.6    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:B9ADC7CD plane_checksum:[53A53155 BF9F4DB7 98CB48C1] mean:[140 147 99] stdev:[37.5 8.0 13.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 53.6,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 53.6,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S14b.jpg",
+          "time": 55.17,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1059840,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 55.2,
+            "log": "[Parsed_showinfo_0 @ 0x151709e50] n:   0 pts:1059840 pts_time:55.2    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:BF081C01 plane_checksum:[5ED76D57 54C83638 31F37863] mean:[140 147 99] stdev:[37.6 8.1 13.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 55.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 55.17,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S15",
+      "title": "短中景，以手势提示结束",
+      "start": 55.5,
+      "end": 56.3,
+      "seconds": 0.8,
+      "motion": 6.285,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "人物面部、手与黑包再次拉近，黄白条纹保持后景识别。",
+      "fight": "人物短暂抬起手指后放低，随后切到起身段。",
+      "beats": [
+        [
+          "55.500–56.300秒｜源PTS序列",
+          "人物短暂抬起手指后放低，随后切到起身段。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "人物面部、手与黑包再次拉近，黄白条纹保持后景识别。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "beat",
+      "rhythmNote": "短中景，以手势提示结束；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S15a.jpg",
+          "time": 55.62,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1068160,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 55.63333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x13bf06720] n:   0 pts:1068160 pts_time:55.633333 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:42E47247 plane_checksum:[BA597338 72D8AA2E 8E9054D2] mean:[104 134 120] stdev:[52.9 14.2 20.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 55.633333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 55.62,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S15b.jpg",
+          "time": 56.18,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1079040,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 56.2,
+            "log": "[Parsed_showinfo_0 @ 0x13a105590] n:   0 pts:1079040 pts_time:56.2    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:31D2F2B5 plane_checksum:[01165CDB 251182AB 16F9132F] mean:[102 134 121] stdev:[53.8 13.8 20.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 56.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 56.18,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S16",
+      "title": "人物起身离开，包被留下",
+      "start": 56.3,
+      "end": 59.5,
+      "seconds": 3.2,
+      "motion": 0.89,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "全身画面中人物离开椅子，条纹椅与黑包维持在蓝色棚景内。",
+      "fight": "人物站起并朝画面右侧走出，包留在地面；后半段成为椅与包的静物构图。 人物只在前半段出现。",
+      "beats": [
+        [
+          "56.300–59.500秒｜源PTS序列",
+          "人物站起并朝画面右侧走出，包留在地面；后半段成为椅与包的静物构图。 人物只在前半段出现。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "全身画面中人物离开椅子，条纹椅与黑包维持在蓝色棚景内。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "close",
+      "rhythmNote": "人物起身离开，包被留下；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S16a.jpg",
+          "time": 56.78,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1090560,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 56.8,
+            "log": "[Parsed_showinfo_0 @ 0x122a05570] n:   0 pts:1090560 pts_time:56.8    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:A43A45ED plane_checksum:[B56845E0 63D56B25 A89A94D9] mean:[134 144 104] stdev:[42.8 12.2 15.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 56.8,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 56.78,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S16b.jpg",
+          "time": 59.02,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1133440,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 59.03333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x1063055a0] n:   0 pts:1133440 pts_time:59.033333 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:2C3677DA plane_checksum:[BC4D026D A27A3380 C38B41ED] mean:[150 145 98] stdev:[32.1 11.6 12.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 59.033333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 59.02,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S17",
+      "title": "近处回身取包",
+      "start": 59.5,
+      "end": 60.566667,
+      "seconds": 1.066667,
+      "motion": 15.359,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "镜头贴近椅布和黑包，人物从画侧进入，身体部分被画框截去。",
+      "fight": "人物弯腰、手接近提把并抓起黑包；材质与手的接触比面部更突出。",
+      "beats": [
+        [
+          "59.500–60.567秒｜源PTS序列",
+          "人物弯腰、手接近提把并抓起黑包；材质与手的接触比面部更突出。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "镜头贴近椅布和黑包，人物从画侧进入，身体部分被画框截去。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "payoff",
+      "rhythmNote": "近处回身取包；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S17a.jpg",
+          "time": 59.66,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1145600,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 59.666666666666664,
+            "log": "[Parsed_showinfo_0 @ 0x106d05090] n:   0 pts:1145600 pts_time:59.666667 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:AD3B4099 plane_checksum:[EE53C537 368CA0DF 0482DA65] mean:[155 131 116] stdev:[43.5 20.9 20.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 59.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 59.66,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S17b.jpg",
+          "time": 60.41,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1160320,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 60.43333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x137705f80] n:   0 pts:1160320 pts_time:60.433333 duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:P checksum:E35A295A plane_checksum:[58340324 1890D5FE 9EA25029] mean:[128 131 119] stdev:[64.7 17.8 18.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 60.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 60.41,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    },
+    {
+      "id": "S18",
+      "title": "带包离开，只剩条纹椅",
+      "start": 60.566667,
+      "end": 61.9,
+      "seconds": 1.333333,
+      "motion": 17.384,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "回到远景，人物持黑包走向右侧，结尾空间只保留椅子。",
+      "fight": "人物拿包离开画框，空椅与蓝色留白形成结束状态；这是实拍行为与剪辑形成的收束。",
+      "beats": [
+        [
+          "60.567–61.900秒｜源PTS序列",
+          "人物拿包离开画框，空椅与蓝色留白形成结束状态；这是实拍行为与剪辑形成的收束。"
+        ]
+      ],
+      "cameraRead": "该区间代表帧与0.5秒序列取景基本保持；取景尺度切换见相邻镜。未以像素运动量推定摄影机运动。",
+      "spatial": "回到远景，人物持黑包走向右侧，结尾空间只保留椅子。",
+      "audio": "按用户既有偏好不分析声音；字幕不作为实际听辨。",
+      "onscreenText": "可见白色底部中文字幕，本次不逐字转写；无独立花字案例。",
+      "remake": "普通实拍段保留，不生成逐镜复刻提示词；静态色彩与版式的迁移建议见视觉参考条目。",
+      "note": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "rhythm": "close",
+      "rhythmNote": "带包离开，只剩条纹椅；该标签为依据画面顺序的剪辑作用归纳，非音乐卡点。",
+      "frames": {
+        "a": {
+          "src": "frames/S18a.jpg",
+          "time": 60.77,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1167360,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 60.8,
+            "log": "[Parsed_showinfo_0 @ 0x105104090] n:   0 pts:1167360 pts_time:60.8    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:1 type:I checksum:DB20E83C plane_checksum:[DCB1FF6C 6A7AC4B3 0E14240E] mean:[131 145 104] stdev:[44.9 10.7 14.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 60.8,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 60.77,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        },
+        "b": {
+          "src": "frames/S18b.jpg",
+          "time": 61.7,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1184640,
+            "timeBase": {
+              "num": 1,
+              "den": 19200
+            },
+            "sourcePtsTime": 61.7,
+            "log": "[Parsed_showinfo_0 @ 0x154767920] n:   0 pts:1184640 pts_time:61.7    duration:    640 duration_time:0.0333333 fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:B checksum:C610E108 plane_checksum:[1AFA8494 6766E910 53547355] mean:[154 146 98] stdev:[26.1 11.7 11.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 61.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 61.7,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf"
+          }
+        }
+      }
+    }
+  ],
+  "topics": [
+    {
+      "title": "两组颜色，分别建立人物与产品关系",
+      "tag": "行为因果",
+      "observed": "0–16.9秒浅蓝包依附人物与椅侧；16.9秒后黑包落地，56.3秒后先被留下，再被取走。",
+      "meaning": "产品既参与色块组织，也参与末尾的行为收束。",
+      "apply": "新作先确定产品与人物的实际关系，再决定它在画面里的颜色和位置。",
+      "times": [
+        0,
+        16.9,
+        56.3,
+        59.5
+      ]
+    },
+    {
+      "title": "一个椅子连接两种棚景",
+      "tag": "空间调度",
+      "observed": "两段均由斜置木框、黄白条纹椅布与坐姿人物组成；远景保留椅脚与地面。",
+      "meaning": "统一道具形状使换底色后仍像同一系列。",
+      "apply": "系列视觉可固定椅子与摆位，只换背景、服装或产品色。",
+      "times": [
+        2,
+        18,
+        54
+      ]
+    },
+    {
+      "title": "远近景分工明确",
+      "tag": "摄影与剪辑",
+      "observed": "多次在全身、半身之间切换；1.666667和7.333333秒是邻帧确认的漏检切点。",
+      "meaning": "远景展示色块与尺度，近景展示表情、编织和衣料细纹。",
+      "apply": "布局参考可成对使用远景与局部图；普通实拍不转写生成指令。",
+      "times": [
+        1.666667,
+        7.333333,
+        20.766667
+      ]
+    },
+    {
+      "title": "短强调与长停留并存",
+      "tag": "节奏",
+      "observed": "9.266667–10.2秒、55.5–56.3秒较短；31.066667–40.366667及42.6–53.266667秒明显较长。",
+      "meaning": "长段容纳表情和手势，短段承担视点变化。",
+      "apply": "新作按内容阅读需求安排停留；不照搬片长，也不臆测音乐卡点。",
+      "times": [
+        9.266667,
+        31.066667,
+        42.6,
+        55.5
+      ]
+    },
+    {
+      "title": "衣着、包与背景各有颜色角色",
+      "tag": "主体状态",
+      "observed": "粉底搭配浅条纹衬衫与浅蓝编织包；蓝底搭配黑上衣、牛仔裤、黑包。",
+      "meaning": "第一组以色相差区分，第二组以明度差区分；黄白椅布给出共同暖色锚点。",
+      "apply": "先选主底与产品对比方式，再统一衣物和道具。",
+      "times": [
+        0.833333,
+        18,
+        23
+      ]
+    },
+    {
+      "title": "结尾通过留下再取回完成收口",
+      "tag": "连续性",
+      "observed": "56.3–59.5秒人物起身离开但包留地面，59.5秒近处取包，60.566667秒回到远景带包离开。",
+      "meaning": "静物停留后重新发生行为，产品获得一次清楚的注意力。",
+      "apply": "可借鉴叙事关系；动作速度与接缝观感待连续播放确认。",
+      "times": [
+        56.3,
+        59.5,
+        60.566667
+      ]
+    },
+    {
+      "title": "画面变化主要来自人物与切镜",
+      "tag": "动效设计",
+      "observed": "全片取样未发现需要单列的图形动效；白色字幕位于画面下部。",
+      "meaning": "纯色背景、道具与行为已建立视觉吸引力，不需要将普通字幕扩记为包装案例。",
+      "apply": "适配时优先保持色彩与留白；若另加包装须作为新设计说明。",
+      "times": [
+        0,
+        17,
+        60
+      ]
+    },
+    {
+      "title": "配乐不在本次分析范围",
+      "tag": "配乐分析",
+      "observed": "原片含AAC音轨，轻量预览保留混音；未进行音乐听辨。",
+      "meaning": "音轨存在不能证明曲风或节拍。",
+      "apply": "本次无配乐建议。",
+      "times": [
+        0
+      ]
+    },
+    {
+      "title": "不评价声画卡点",
+      "tag": "音效与声画同步",
+      "observed": "本次未试听、不转写对白。",
+      "meaning": "无法判断效果音或声音触发点。",
+      "apply": "只登记视觉剪辑位置。",
+      "times": [
+        0
+      ]
+    },
+    {
+      "title": "粉与蓝采用不同的对比逻辑",
+      "tag": "配色",
+      "observed": "粉底、浅蓝包与浅衣形成温暖底上的凉色点；蓝底上黑衣与包成为暗色块。",
+      "meaning": "色相差与明度差分别成立，不能只概括为低饱和或高级。",
+      "apply": "将主背景、主体、强调色分工写进新作色板；数值是图像样本而非官方色。",
+      "times": [
+        0.833333,
+        18
+      ]
+    },
+    {
+      "title": "粗细纹理与柔和明暗",
+      "tag": "材质与光影",
+      "observed": "包有编织孔洞、衣料有细线、椅布有宽条纹、木框有平滑边缘；地面有柔边阴影。",
+      "meaning": "大底色克制，局部材质密度不同，形成近看信息。",
+      "apply": "保持纯底与三种不同尺度纹理的层级，不从画面倒推灯具型号或真实灯位。",
+      "times": [
+        0.833333,
+        23,
+        59.5
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "用户偏好与边界",
+      "text": "用户原话：“这个片子审美配色不错”。重点为审美、配色；构图、材质与光影为本次辅助分析，不推定喜欢全部表演与字幕。不分析声音。"
+    },
+    {
+      "title": "核心判断",
+      "text": "粉底、浅蓝包与浅衣形成温暖底上的凉色点；蓝底上黑衣与包成为暗色块。 色相差与明度差分别成立，不能只概括为低饱和或高级。"
+    },
+    {
+      "title": "依据与待核",
+      "text": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "prada-c01",
+      "label": "蜜桃粉＋浅蓝：暖背景上的冷色产品",
+      "title": "蜜桃粉＋浅蓝：暖背景上的冷色产品",
+      "kind": "reference",
+      "text": "静态产品情绪板。蜜桃粉作连续背景和地面，浅蓝织物产品形成冷色焦点，米白／淡灰衣物作缓冲；黄白条纹只作局部陪衬，保留自然柔影与材料孔洞。此为新作配色建议，不复刻片内人物。",
+      "content": "静态产品情绪板。蜜桃粉作连续背景和地面，浅蓝织物产品形成冷色焦点，米白／淡灰衣物作缓冲；黄白条纹只作局部陪衬，保留自然柔影与材料孔洞。此为新作配色建议，不复刻片内人物。",
+      "start": 0,
+      "end": 7.333333
+    },
+    {
+      "id": "prada-c02",
+      "label": "湖蓝＋黑色：用明度差托出主体",
+      "title": "湖蓝＋黑色：用明度差托出主体",
+      "kind": "reference",
+      "text": "静态产品或人物栏目版式。以明亮湖蓝为主底，黑色产品或黑衣形成主要暗块，少量浅木色与黄白条纹作暖色平衡。保留黑色表面的层次，避免压成无细节剪影。",
+      "content": "静态产品或人物栏目版式。以明亮湖蓝为主底，黑色产品或黑衣形成主要暗块，少量浅木色与黄白条纹作暖色平衡。保留黑色表面的层次，避免压成无细节剪影。",
+      "start": 16.9,
+      "end": 31.066667
+    },
+    {
+      "id": "prada-c03",
+      "label": "黄白条纹与木框：跨底色的统一道具",
+      "title": "黄白条纹与木框：跨底色的统一道具",
+      "kind": "reference",
+      "text": "为原创内容制作静态视觉版式：一个纯色主背景、一组人物或产品、一个黄白宽条纹道具与浅木色结构。背景细节克制，产品和人物有明确分离；颜色从真实素材中适配。不要加入无关品牌标识或生成文字。",
+      "content": "为原创内容制作静态视觉版式：一个纯色主背景、一组人物或产品、一个黄白宽条纹道具与浅木色结构。背景细节克制，产品和人物有明确分离；颜色从真实素材中适配。不要加入无关品牌标识或生成文字。",
+      "start": 0,
+      "end": 31.066667
+    },
+    {
+      "id": "prada-c04",
+      "label": "下部主体与上部留白：颜色成为空间",
+      "title": "下部主体与上部留白：颜色成为空间",
+      "kind": "reference",
+      "text": "为原创人物或产品做竖幅静态构图：主体放在下半部，斜向道具支撑视线，上部保留整块纯色空间；展示图与细节图各承担一种任务。具体比例按新素材可读性调整，不把空白自动写成标题区。",
+      "content": "为原创人物或产品做竖幅静态构图：主体放在下半部，斜向道具支撑视线，上部保留整块纯色空间；展示图与细节图各承担一种任务。具体比例按新素材可读性调整，不把空白自动写成标题区。",
+      "start": 1.666667,
+      "end": 5.466667
+    },
+    {
+      "id": "prada-c05",
+      "label": "织物、细条纹与木材：大色块内保留细节",
+      "title": "织物、细条纹与木材：大色块内保留细节",
+      "kind": "reference",
+      "text": "静态材质对照板：纯色哑光底面衬托编织孔洞、细条纹衣料、宽条纹椅布与浅木结构。各纹理尺度有明显差别，接触处保留柔边阴影，面部与产品都可辨；不添加闪光、金属爆亮或多余噪点。",
+      "content": "静态材质对照板：纯色哑光底面衬托编织孔洞、细条纹衣料、宽条纹椅布与浅木结构。各纹理尺度有明显差别，接触处保留柔边阴影，面部与产品都可辨；不添加闪光、金属爆亮或多余噪点。",
+      "start": 0,
+      "end": 1.666667
+    },
+    {
+      "id": "prada-c06",
+      "label": "柔边阴影与明亮底色：人物留在真实空间",
+      "title": "柔边阴影与明亮底色：人物留在真实空间",
+      "kind": "reference",
+      "text": "静态材质对照板：纯色哑光底面衬托编织孔洞、细条纹衣料、宽条纹椅布与浅木结构。各纹理尺度有明显差别，接触处保留柔边阴影，面部与产品都可辨；不添加闪光、金属爆亮或多余噪点。",
+      "content": "静态材质对照板：纯色哑光底面衬托编织孔洞、细条纹衣料、宽条纹椅布与浅木结构。各纹理尺度有明显差别，接触处保留柔边阴影，面部与产品都可辨；不添加闪光、金属爆亮或多余噪点。",
+      "start": 16.9,
+      "end": 20.766667
+    },
+    {
+      "id": "prada-c07",
+      "label": "远景与中景对照：空间、表情、产品各有任务",
+      "title": "远景与中景对照：空间、表情、产品各有任务",
+      "kind": "reference",
+      "text": "实拍段保留；只借鉴远近景分工，不生成普通实拍复刻提示词。",
+      "content": "实拍段保留；只借鉴远近景分工，不生成普通实拍复刻提示词。",
+      "start": 20.766667,
+      "end": 42.6
+    },
+    {
+      "id": "prada-c08",
+      "label": "先离开再取包：空椅参与产品收尾",
+      "title": "先离开再取包：空椅参与产品收尾",
+      "kind": "reference",
+      "text": "实拍段保留；可借鉴留下—取回—离开的关系，具体新作行为需结合文案另定。",
+      "content": "实拍段保留；可借鉴留下—取回—离开的关系，具体新作行为需结合文案另定。",
+      "start": 56.3,
+      "end": 61.9
+    }
+  ],
+  "cases": [
+    {
+      "id": "prada-c01",
+      "videoId": "prada-aesthetic",
+      "title": "蜜桃粉＋浅蓝：暖背景上的冷色产品",
+      "start": 0,
+      "end": 7.333333,
+      "kind": "visual",
+      "tags": [
+        "配色参考",
+        "蜜桃粉",
+        "浅蓝",
+        "冷暖对比"
+      ],
+      "image": "reports/prada-aesthetic/evidence/prada-c01.jpg",
+      "observation": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+      "structure": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+      "why": "暖粉占大底，浅蓝编织包形成冷色焦点，浅衣缓冲色彩，黑鞋压住底部。",
+      "scene": "产品展示、轻松访谈封面、春夏栏目色板。",
+      "apply": "静态产品情绪板。蜜桃粉作连续背景和地面，浅蓝织物产品形成冷色焦点，米白／淡灰衣物作缓冲；黄白条纹只作局部陪衬，保留自然柔影与材料孔洞。此为新作配色建议，不复刻片内人物。",
+      "typography": "底部普通白色字幕；不单列为文字包装参考。",
+      "motion": "原片为实拍；依据源PTS序列记录状态与剪辑顺序，连续速度观感未核。",
+      "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "evidenceFrames": [
+        {
+          "image": "reports/prada-aesthetic/evidence/prada-c01.jpg",
+          "time": 1.0,
+          "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "caption": "原片源PTS取样，不是生成示意图"
+        }
+      ],
+      "visualAnnotations": {
+        "summary": "暖粉占大底，浅蓝编织包形成冷色焦点，浅衣缓冲色彩，黑鞋压住底部。",
+        "searchTags": [
+          "配色参考",
+          "蜜桃粉",
+          "浅蓝",
+          "冷暖对比"
+        ],
+        "borrowScope": [
+          "本条明确的静态视觉关系与剪辑顺序",
+          "普通实拍不提供复刻提示词；动态速度与精确缓动待核"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+            "tags": [
+              "配色参考",
+              "蜜桃粉",
+              "浅蓝",
+              "冷暖对比"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "subjects",
+            "description": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+            "tags": [
+              "配色参考",
+              "蜜桃粉",
+              "浅蓝",
+              "冷暖对比"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+            "tags": [
+              "配色参考",
+              "蜜桃粉",
+              "浅蓝",
+              "冷暖对比"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "暖粉占大底，浅蓝编织包形成冷色焦点，浅衣缓冲色彩，黑鞋压住底部。",
+            "tags": [
+              "配色参考",
+              "蜜桃粉",
+              "浅蓝",
+              "冷暖对比"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+            "tags": [
+              "配色参考",
+              "蜜桃粉",
+              "浅蓝",
+              "冷暖对比"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "暖粉占大底，浅蓝编织包形成冷色焦点，浅衣缓冲色彩，黑鞋压住底部。",
+            "tags": [
+              "配色参考",
+              "蜜桃粉",
+              "浅蓝",
+              "冷暖对比"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "lighting",
+            "description": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+            "tags": [
+              "配色参考",
+              "蜜桃粉",
+              "浅蓝",
+              "冷暖对比"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。"
+        ],
+        "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+        "source": {
+          "filmId": "prada-aesthetic",
+          "caseId": "prada-c01",
+          "start": 0,
+          "end": 7.333333,
+          "sha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "report": "reports/prada-aesthetic/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "reports/prada-aesthetic/evidence/prada-c01.jpg",
+            "time": 1.0,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+            "caption": "原片源PTS取样，不是生成示意图"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prada-c02",
+      "videoId": "prada-aesthetic",
+      "title": "湖蓝＋黑色：用明度差托出主体",
+      "start": 16.9,
+      "end": 31.066667,
+      "kind": "visual",
+      "tags": [
+        "配色参考",
+        "湖蓝",
+        "黑色",
+        "明暗对比"
+      ],
+      "image": "reports/prada-aesthetic/evidence/prada-c02.jpg",
+      "observation": "湖蓝背景与地面包住黑衣人物、黑包和深蓝裤装，黄白椅布露在人物后方。",
+      "structure": "湖蓝背景与地面包住黑衣人物、黑包和深蓝裤装，黄白椅布露在人物后方。",
+      "why": "黑色承担视觉重心，明亮蓝底提供清楚轮廓；暖色椅布让冷色空间有局部变化。",
+      "scene": "深色产品、人像栏目、清爽棚拍色板。",
+      "apply": "静态产品或人物栏目版式。以明亮湖蓝为主底，黑色产品或黑衣形成主要暗块，少量浅木色与黄白条纹作暖色平衡。保留黑色表面的层次，避免压成无细节剪影。",
+      "typography": "底部普通白色字幕；不单列为文字包装参考。",
+      "motion": "原片为实拍；依据源PTS序列记录状态与剪辑顺序，连续速度观感未核。",
+      "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "evidenceFrames": [
+        {
+          "image": "reports/prada-aesthetic/evidence/prada-c02.jpg",
+          "time": 18.0,
+          "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "caption": "原片源PTS取样，不是生成示意图"
+        }
+      ],
+      "visualAnnotations": {
+        "summary": "黑色承担视觉重心，明亮蓝底提供清楚轮廓；暖色椅布让冷色空间有局部变化。",
+        "searchTags": [
+          "配色参考",
+          "湖蓝",
+          "黑色",
+          "明暗对比"
+        ],
+        "borrowScope": [
+          "本条明确的静态视觉关系与剪辑顺序",
+          "普通实拍不提供复刻提示词；动态速度与精确缓动待核"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "湖蓝背景与地面包住黑衣人物、黑包和深蓝裤装，黄白椅布露在人物后方。",
+            "tags": [
+              "配色参考",
+              "湖蓝",
+              "黑色",
+              "明暗对比"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "subjects",
+            "description": "湖蓝背景与地面包住黑衣人物、黑包和深蓝裤装，黄白椅布露在人物后方。",
+            "tags": [
+              "配色参考",
+              "湖蓝",
+              "黑色",
+              "明暗对比"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "黑色承担视觉重心，明亮蓝底提供清楚轮廓；暖色椅布让冷色空间有局部变化。",
+            "tags": [
+              "配色参考",
+              "湖蓝",
+              "黑色",
+              "明暗对比"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "湖蓝背景与地面包住黑衣人物、黑包和深蓝裤装，黄白椅布露在人物后方。",
+            "tags": [
+              "配色参考",
+              "湖蓝",
+              "黑色",
+              "明暗对比"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "黑色承担视觉重心，明亮蓝底提供清楚轮廓；暖色椅布让冷色空间有局部变化。",
+            "tags": [
+              "配色参考",
+              "湖蓝",
+              "黑色",
+              "明暗对比"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "lighting",
+            "description": "湖蓝背景与地面包住黑衣人物、黑包和深蓝裤装，黄白椅布露在人物后方。",
+            "tags": [
+              "配色参考",
+              "湖蓝",
+              "黑色",
+              "明暗对比"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。"
+        ],
+        "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+        "source": {
+          "filmId": "prada-aesthetic",
+          "caseId": "prada-c02",
+          "start": 16.9,
+          "end": 31.066667,
+          "sha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "report": "reports/prada-aesthetic/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "reports/prada-aesthetic/evidence/prada-c02.jpg",
+            "time": 18.0,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+            "caption": "原片源PTS取样，不是生成示意图"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prada-c03",
+      "videoId": "prada-aesthetic",
+      "title": "黄白条纹与木框：跨底色的统一道具",
+      "start": 0,
+      "end": 31.066667,
+      "kind": "visual",
+      "tags": [
+        "条纹道具",
+        "浅木色",
+        "系列统一"
+      ],
+      "image": "reports/prada-aesthetic/evidence/prada-c03.jpg",
+      "observation": "粉色段与蓝色段都出现黄白条纹椅布和浅木色斜框。",
+      "structure": "粉色段与蓝色段都出现黄白条纹椅布和浅木色斜框。",
+      "why": "同一种几何与材质保持系列识别，背景换色后仍有共同锚点。",
+      "scene": "多人物系列、同一栏目不同期、系列产品图。",
+      "apply": "为原创内容制作静态视觉版式：一个纯色主背景、一组人物或产品、一个黄白宽条纹道具与浅木色结构。背景细节克制，产品和人物有明确分离；颜色从真实素材中适配。不要加入无关品牌标识或生成文字。",
+      "typography": "底部普通白色字幕；不单列为文字包装参考。",
+      "motion": "原片为实拍；依据源PTS序列记录状态与剪辑顺序，连续速度观感未核。",
+      "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "evidenceFrames": [
+        {
+          "image": "reports/prada-aesthetic/evidence/prada-c03.jpg",
+          "time": 3.0,
+          "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "caption": "原片源PTS取样，不是生成示意图"
+        }
+      ],
+      "visualAnnotations": {
+        "summary": "同一种几何与材质保持系列识别，背景换色后仍有共同锚点。",
+        "searchTags": [
+          "条纹道具",
+          "浅木色",
+          "系列统一"
+        ],
+        "borrowScope": [
+          "本条明确的静态视觉关系与剪辑顺序",
+          "普通实拍不提供复刻提示词；动态速度与精确缓动待核"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "粉色段与蓝色段都出现黄白条纹椅布和浅木色斜框。",
+            "tags": [
+              "条纹道具",
+              "浅木色",
+              "系列统一"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "subjects",
+            "description": "粉色段与蓝色段都出现黄白条纹椅布和浅木色斜框。",
+            "tags": [
+              "条纹道具",
+              "浅木色",
+              "系列统一"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "粉色段与蓝色段都出现黄白条纹椅布和浅木色斜框。",
+            "tags": [
+              "条纹道具",
+              "浅木色",
+              "系列统一"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "同一种几何与材质保持系列识别，背景换色后仍有共同锚点。",
+            "tags": [
+              "条纹道具",
+              "浅木色",
+              "系列统一"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "粉色段与蓝色段都出现黄白条纹椅布和浅木色斜框。",
+            "tags": [
+              "条纹道具",
+              "浅木色",
+              "系列统一"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "同一种几何与材质保持系列识别，背景换色后仍有共同锚点。",
+            "tags": [
+              "条纹道具",
+              "浅木色",
+              "系列统一"
+            ],
+            "status": "interpretation"
+          }
+        ],
+        "pending": [
+          "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。"
+        ],
+        "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+        "source": {
+          "filmId": "prada-aesthetic",
+          "caseId": "prada-c03",
+          "start": 0,
+          "end": 31.066667,
+          "sha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "report": "reports/prada-aesthetic/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "reports/prada-aesthetic/evidence/prada-c03.jpg",
+            "time": 3.0,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+            "caption": "原片源PTS取样，不是生成示意图"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prada-c04",
+      "videoId": "prada-aesthetic",
+      "title": "下部主体与上部留白：颜色成为空间",
+      "start": 1.666667,
+      "end": 5.466667,
+      "kind": "visual",
+      "tags": [
+        "留白构图",
+        "竖幅",
+        "斜线"
+      ],
+      "image": "reports/prada-aesthetic/evidence/prada-c04.jpg",
+      "observation": "坐姿人物和椅子偏画面下部，上方大块粉色背景几乎没有杂项，脚和椅脚保持可见。",
+      "structure": "坐姿人物和椅子偏画面下部，上方大块粉色背景几乎没有杂项，脚和椅脚保持可见。",
+      "why": "主体尺度与空白形成轻松、安静的观感；斜椅防止画面过于僵直。",
+      "scene": "人物封面、产品栏目、安静陈列。",
+      "apply": "为原创人物或产品做竖幅静态构图：主体放在下半部，斜向道具支撑视线，上部保留整块纯色空间；展示图与细节图各承担一种任务。具体比例按新素材可读性调整，不把空白自动写成标题区。",
+      "typography": "底部普通白色字幕；不单列为文字包装参考。",
+      "motion": "原片为实拍；依据源PTS序列记录状态与剪辑顺序，连续速度观感未核。",
+      "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "evidenceFrames": [
+        {
+          "image": "reports/prada-aesthetic/evidence/prada-c04.jpg",
+          "time": 3.0,
+          "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "caption": "原片源PTS取样，不是生成示意图"
+        }
+      ],
+      "visualAnnotations": {
+        "summary": "主体尺度与空白形成轻松、安静的观感；斜椅防止画面过于僵直。",
+        "searchTags": [
+          "留白构图",
+          "竖幅",
+          "斜线"
+        ],
+        "borrowScope": [
+          "本条明确的静态视觉关系与剪辑顺序",
+          "普通实拍不提供复刻提示词；动态速度与精确缓动待核"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "坐姿人物和椅子偏画面下部，上方大块粉色背景几乎没有杂项，脚和椅脚保持可见。",
+            "tags": [
+              "留白构图",
+              "竖幅",
+              "斜线"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "坐姿人物和椅子偏画面下部，上方大块粉色背景几乎没有杂项，脚和椅脚保持可见。",
+            "tags": [
+              "留白构图",
+              "竖幅",
+              "斜线"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "主体尺度与空白形成轻松、安静的观感；斜椅防止画面过于僵直。",
+            "tags": [
+              "留白构图",
+              "竖幅",
+              "斜线"
+            ],
+            "status": "interpretation"
+          }
+        ],
+        "pending": [
+          "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。"
+        ],
+        "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+        "source": {
+          "filmId": "prada-aesthetic",
+          "caseId": "prada-c04",
+          "start": 1.666667,
+          "end": 5.466667,
+          "sha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "report": "reports/prada-aesthetic/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "reports/prada-aesthetic/evidence/prada-c04.jpg",
+            "time": 3.0,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+            "caption": "原片源PTS取样，不是生成示意图"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prada-c05",
+      "videoId": "prada-aesthetic",
+      "title": "织物、细条纹与木材：大色块内保留细节",
+      "start": 0,
+      "end": 1.666667,
+      "kind": "visual",
+      "tags": [
+        "编织材质",
+        "宽窄条纹",
+        "材质对照"
+      ],
+      "image": "reports/prada-aesthetic/evidence/prada-c05.jpg",
+      "observation": "浅蓝包的编织孔洞、衬衫细条纹、椅布宽条纹与平滑木框同时可见。",
+      "structure": "浅蓝包的编织孔洞、衬衫细条纹、椅布宽条纹与平滑木框同时可见。",
+      "why": "纹理从细到粗形成尺度差；背景简化以后材料本身获得注意力。",
+      "scene": "服饰、织物、手工产品的静态材质参考。",
+      "apply": "静态材质对照板：纯色哑光底面衬托编织孔洞、细条纹衣料、宽条纹椅布与浅木结构。各纹理尺度有明显差别，接触处保留柔边阴影，面部与产品都可辨；不添加闪光、金属爆亮或多余噪点。",
+      "typography": "底部普通白色字幕；不单列为文字包装参考。",
+      "motion": "原片为实拍；依据源PTS序列记录状态与剪辑顺序，连续速度观感未核。",
+      "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "evidenceFrames": [
+        {
+          "image": "reports/prada-aesthetic/evidence/prada-c05.jpg",
+          "time": 1.0,
+          "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "caption": "原片源PTS取样，不是生成示意图"
+        }
+      ],
+      "visualAnnotations": {
+        "summary": "纹理从细到粗形成尺度差；背景简化以后材料本身获得注意力。",
+        "searchTags": [
+          "编织材质",
+          "宽窄条纹",
+          "材质对照"
+        ],
+        "borrowScope": [
+          "本条明确的静态视觉关系与剪辑顺序",
+          "普通实拍不提供复刻提示词；动态速度与精确缓动待核"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "浅蓝包的编织孔洞、衬衫细条纹、椅布宽条纹与平滑木框同时可见。",
+            "tags": [
+              "编织材质",
+              "宽窄条纹",
+              "材质对照"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "浅蓝包的编织孔洞、衬衫细条纹、椅布宽条纹与平滑木框同时可见。",
+            "tags": [
+              "编织材质",
+              "宽窄条纹",
+              "材质对照"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "纹理从细到粗形成尺度差；背景简化以后材料本身获得注意力。",
+            "tags": [
+              "编织材质",
+              "宽窄条纹",
+              "材质对照"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "纹理从细到粗形成尺度差；背景简化以后材料本身获得注意力。",
+            "tags": [
+              "编织材质",
+              "宽窄条纹",
+              "材质对照"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "lighting",
+            "description": "浅蓝包的编织孔洞、衬衫细条纹、椅布宽条纹与平滑木框同时可见。",
+            "tags": [
+              "编织材质",
+              "宽窄条纹",
+              "材质对照"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。"
+        ],
+        "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+        "source": {
+          "filmId": "prada-aesthetic",
+          "caseId": "prada-c05",
+          "start": 0,
+          "end": 1.666667,
+          "sha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "report": "reports/prada-aesthetic/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "reports/prada-aesthetic/evidence/prada-c05.jpg",
+            "time": 1.0,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+            "caption": "原片源PTS取样，不是生成示意图"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prada-c06",
+      "videoId": "prada-aesthetic",
+      "title": "柔边阴影与明亮底色：人物留在真实空间",
+      "start": 16.9,
+      "end": 20.766667,
+      "kind": "visual",
+      "tags": [
+        "柔边阴影",
+        "接触阴影",
+        "光影"
+      ],
+      "image": "reports/prada-aesthetic/evidence/prada-c06.jpg",
+      "observation": "蓝色地面保留椅脚、鞋与包的接触阴影，皮肤有柔和明暗，黑包边缘可辨。",
+      "structure": "蓝色地面保留椅脚、鞋与包的接触阴影，皮肤有柔和明暗，黑包边缘可辨。",
+      "why": "背景简洁但不抹掉体积，人与产品不会像随意贴在纯色底上。",
+      "scene": "人像、产品静态合成和棚景光影参考。",
+      "apply": "静态材质对照板：纯色哑光底面衬托编织孔洞、细条纹衣料、宽条纹椅布与浅木结构。各纹理尺度有明显差别，接触处保留柔边阴影，面部与产品都可辨；不添加闪光、金属爆亮或多余噪点。",
+      "typography": "底部普通白色字幕；不单列为文字包装参考。",
+      "motion": "原片为实拍；依据源PTS序列记录状态与剪辑顺序，连续速度观感未核。",
+      "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "evidenceFrames": [
+        {
+          "image": "reports/prada-aesthetic/evidence/prada-c06.jpg",
+          "time": 18.0,
+          "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "caption": "原片源PTS取样，不是生成示意图"
+        }
+      ],
+      "visualAnnotations": {
+        "summary": "背景简洁但不抹掉体积，人与产品不会像随意贴在纯色底上。",
+        "searchTags": [
+          "柔边阴影",
+          "接触阴影",
+          "光影"
+        ],
+        "borrowScope": [
+          "本条明确的静态视觉关系与剪辑顺序",
+          "普通实拍不提供复刻提示词；动态速度与精确缓动待核"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "蓝色地面保留椅脚、鞋与包的接触阴影，皮肤有柔和明暗，黑包边缘可辨。",
+            "tags": [
+              "柔边阴影",
+              "接触阴影",
+              "光影"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "蓝色地面保留椅脚、鞋与包的接触阴影，皮肤有柔和明暗，黑包边缘可辨。",
+            "tags": [
+              "柔边阴影",
+              "接触阴影",
+              "光影"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "背景简洁但不抹掉体积，人与产品不会像随意贴在纯色底上。",
+            "tags": [
+              "柔边阴影",
+              "接触阴影",
+              "光影"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "lighting",
+            "description": "蓝色地面保留椅脚、鞋与包的接触阴影，皮肤有柔和明暗，黑包边缘可辨。",
+            "tags": [
+              "柔边阴影",
+              "接触阴影",
+              "光影"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。"
+        ],
+        "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+        "source": {
+          "filmId": "prada-aesthetic",
+          "caseId": "prada-c06",
+          "start": 16.9,
+          "end": 20.766667,
+          "sha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "report": "reports/prada-aesthetic/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "reports/prada-aesthetic/evidence/prada-c06.jpg",
+            "time": 18.0,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+            "caption": "原片源PTS取样，不是生成示意图"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prada-c07",
+      "videoId": "prada-aesthetic",
+      "title": "远景与中景对照：空间、表情、产品各有任务",
+      "start": 20.766667,
+      "end": 42.6,
+      "kind": "visual",
+      "tags": [
+        "远近景对照",
+        "剪辑节奏",
+        "人物与产品"
+      ],
+      "image": "reports/prada-aesthetic/evidence/prada-c07.jpg",
+      "observation": "同一蓝色棚景交替出现半身取景与全身取景，黑包在地面或画面下缘持续存在。",
+      "structure": "同一蓝色棚景交替出现半身取景与全身取景，黑包在地面或画面下缘持续存在。",
+      "why": "远景建立颜色与道具关系，中景读表情与材质；剪辑结构与镜内运动分开。",
+      "scene": "访谈或人物展示的剪辑组织参考。",
+      "apply": "实拍段保留；只借鉴远近景分工，不生成普通实拍复刻提示词。",
+      "typography": "底部普通白色字幕；不单列为文字包装参考。",
+      "motion": "原片为实拍；依据源PTS序列记录状态与剪辑顺序，连续速度观感未核。",
+      "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "evidenceFrames": [
+        {
+          "image": "reports/prada-aesthetic/evidence/prada-c07.jpg",
+          "time": 23.0,
+          "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "caption": "原片源PTS取样，不是生成示意图"
+        }
+      ],
+      "visualAnnotations": {
+        "summary": "远景建立颜色与道具关系，中景读表情与材质；剪辑结构与镜内运动分开。",
+        "searchTags": [
+          "远近景对照",
+          "剪辑节奏",
+          "人物与产品"
+        ],
+        "borrowScope": [
+          "本条明确的静态视觉关系与剪辑顺序",
+          "普通实拍不提供复刻提示词；动态速度与精确缓动待核"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "同一蓝色棚景交替出现半身取景与全身取景，黑包在地面或画面下缘持续存在。",
+            "tags": [
+              "远近景对照",
+              "剪辑节奏",
+              "人物与产品"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "同一蓝色棚景交替出现半身取景与全身取景，黑包在地面或画面下缘持续存在。",
+            "tags": [
+              "远近景对照",
+              "剪辑节奏",
+              "人物与产品"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "远景建立颜色与道具关系，中景读表情与材质；剪辑结构与镜内运动分开。",
+            "tags": [
+              "远近景对照",
+              "剪辑节奏",
+              "人物与产品"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "transition",
+            "description": "同一蓝色棚景交替出现半身取景与全身取景，黑包在地面或画面下缘持续存在。",
+            "tags": [
+              "远近景对照",
+              "剪辑节奏",
+              "人物与产品"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。"
+        ],
+        "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+        "source": {
+          "filmId": "prada-aesthetic",
+          "caseId": "prada-c07",
+          "start": 20.766667,
+          "end": 42.6,
+          "sha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "report": "reports/prada-aesthetic/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "reports/prada-aesthetic/evidence/prada-c07.jpg",
+            "time": 23.0,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+            "caption": "原片源PTS取样，不是生成示意图"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prada-c08",
+      "videoId": "prada-aesthetic",
+      "title": "先离开再取包：空椅参与产品收尾",
+      "start": 56.3,
+      "end": 61.9,
+      "kind": "visual",
+      "tags": [
+        "产品收尾",
+        "空椅",
+        "行为衔接"
+      ],
+      "image": "reports/prada-aesthetic/evidence/prada-c08.jpg",
+      "observation": "人物先起身离开，包留在椅边；近处取包后，回到远景带包离开，只剩条纹椅。",
+      "structure": "人物先起身离开，包留在椅边；近处取包后，回到远景带包离开，只剩条纹椅。",
+      "why": "把产品留在画面中的短暂停留，接到取回动作，让结束多一次可读变化。",
+      "scene": "人物品牌片、产品展示的结尾关系参考。",
+      "apply": "实拍段保留；可借鉴留下—取回—离开的关系，具体新作行为需结合文案另定。",
+      "typography": "底部普通白色字幕；不单列为文字包装参考。",
+      "motion": "原片为实拍；依据源PTS序列记录状态与剪辑顺序，连续速度观感未核。",
+      "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "evidenceFrames": [
+        {
+          "image": "reports/prada-aesthetic/evidence/prada-c08.jpg",
+          "time": 58.0,
+          "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "caption": "原片源PTS取样，不是生成示意图"
+        }
+      ],
+      "visualAnnotations": {
+        "summary": "把产品留在画面中的短暂停留，接到取回动作，让结束多一次可读变化。",
+        "searchTags": [
+          "产品收尾",
+          "空椅",
+          "行为衔接"
+        ],
+        "borrowScope": [
+          "本条明确的静态视觉关系与剪辑顺序",
+          "普通实拍不提供复刻提示词；动态速度与精确缓动待核"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "人物先起身离开，包留在椅边；近处取包后，回到远景带包离开，只剩条纹椅。",
+            "tags": [
+              "产品收尾",
+              "空椅",
+              "行为衔接"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "人物先起身离开，包留在椅边；近处取包后，回到远景带包离开，只剩条纹椅。",
+            "tags": [
+              "产品收尾",
+              "空椅",
+              "行为衔接"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "把产品留在画面中的短暂停留，接到取回动作，让结束多一次可读变化。",
+            "tags": [
+              "产品收尾",
+              "空椅",
+              "行为衔接"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "transition",
+            "description": "人物先起身离开，包留在椅边；近处取包后，回到远景带包离开，只剩条纹椅。",
+            "tags": [
+              "产品收尾",
+              "空椅",
+              "行为衔接"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。"
+        ],
+        "evidenceBasis": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+        "source": {
+          "filmId": "prada-aesthetic",
+          "caseId": "prada-c08",
+          "start": 56.3,
+          "end": 61.9,
+          "sha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+          "report": "reports/prada-aesthetic/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "reports/prada-aesthetic/evidence/prada-c08.jpg",
+            "time": 58.0,
+            "sourceSha256": "e0cfd3fb76c810f38b5f884732050ffe23e95ec97687092b6c268c65f357eaaf",
+            "caption": "原片源PTS取样，不是生成示意图"
+          }
+        ]
+      }
+    }
+  ]
+}

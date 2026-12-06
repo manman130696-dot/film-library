@@ -1,0 +1,10 @@
+{
+  "browser": "本地服务端口创建受限；IAB本地文件协议被阻止。",
+  "sourceSequenceReview": "124张0.5秒源PTS帧、全部a/b代表帧及两组切点源帧已查看。",
+  "realtimePlayback": "not_verified",
+  "desktopAndNarrowLayout": "not_verified",
+  "audio": "out_of_scope_by_user_preference",
+  "limits": [
+    "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "80f44ef2b6dcf36d0809412e40bbd5e5a2e4e1f9da37d49821817ccb1c8635e9",
+  "source_digest": "fb0982b745841778843e6de496948c5946bd01d37a2fa5603cca2dd120086d9d",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 580,
+  "entry_count": 588,
   "entries": [
     {
       "id": "travel-card",
@@ -36517,6 +36517,587 @@
       },
       "evidence": "已核对归档记录与本次归纳；未在本轮重新回看全部原片",
       "pending": "来源记录中的“本次”指此前归档过程。本轮核对分类与文字，不宣称重看全部原片。未核实的字体、数据、速度曲线和制作参数继续待定。",
+      "prompt_available": true
+    },
+    {
+      "id": "prada-c01",
+      "film_id": "prada-aesthetic",
+      "case_id": "prada-c01",
+      "title": "蜜桃粉＋浅蓝：暖背景上的冷色产品",
+      "work": "普拉达审美",
+      "source_range": {
+        "label": "00:00.000–00:07.333",
+        "note": "原片同轴参考范围；不是逐帧摄影切点穷尽声明",
+        "start": 0,
+        "end": 7.333333
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "产品展示、轻松访谈封面、春夏栏目色板。 暖粉占大底，浅蓝编织包形成冷色焦点，浅衣缓冲色彩，黑鞋压住底部。"
+      },
+      "observation": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+      "understanding": "暖粉占大底，浅蓝编织包形成冷色焦点，浅衣缓冲色彩，黑鞋压住底部。",
+      "scene": "产品展示、轻松访谈封面、春夏栏目色板。",
+      "fun": "暖粉占大底，浅蓝编织包形成冷色焦点，浅衣缓冲色彩，黑鞋压住底部。（审美归纳）",
+      "visual_observations": {
+        "视觉风格": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+        "人物与物件造型": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+        "材质与纹理": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+        "配色": "暖粉占大底，浅蓝编织包形成冷色焦点，浅衣缓冲色彩，黑鞋压住底部。",
+        "构图与空间": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。",
+        "整体审美气质": "暖粉占大底，浅蓝编织包形成冷色焦点，浅衣缓冲色彩，黑鞋压住底部。",
+        "光影处理": "人物斜倚黄白条纹躺椅，宽松细条纹衬衫与浅蓝编织包同时可见。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "光影处理"
+      ],
+      "methods": [
+        "蜜桃粉＋浅蓝：暖背景上的冷色产品",
+        "蜜桃粉＋浅蓝：暖背景上的冷色产品",
+        "蜜桃粉＋浅蓝：暖背景上的冷色产品",
+        "蜜桃粉＋浅蓝：暖背景上的冷色产品",
+        "蜜桃粉＋浅蓝：暖背景上的冷色产品",
+        "蜜桃粉＋浅蓝：暖背景上的冷色产品",
+        "蜜桃粉＋浅蓝：暖背景上的冷色产品"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：原创人物或产品素材、可适配的纯色背景；按本条色彩与空间关系选择道具。"
+      },
+      "search_aliases": [
+        "普拉达审美",
+        "Prada"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/evidence/prada-c01.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/prada-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/prada-aesthetic.html#prada-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=prada-aesthetic&case=prada-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/preview-web.mp4",
+        "start": 0,
+        "end": 7.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "pending": "实时连续播放与网页交互未验收；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "prada-c02",
+      "film_id": "prada-aesthetic",
+      "case_id": "prada-c02",
+      "title": "湖蓝＋黑色：用明度差托出主体",
+      "work": "普拉达审美",
+      "source_range": {
+        "label": "00:16.900–00:31.067",
+        "note": "原片同轴参考范围；不是逐帧摄影切点穷尽声明",
+        "start": 16.9,
+        "end": 31.066667
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "深色产品、人像栏目、清爽棚拍色板。 黑色承担视觉重心，明亮蓝底提供清楚轮廓；暖色椅布让冷色空间有局部变化。"
+      },
+      "observation": "湖蓝背景与地面包住黑衣人物、黑包和深蓝裤装，黄白椅布露在人物后方。",
+      "understanding": "黑色承担视觉重心，明亮蓝底提供清楚轮廓；暖色椅布让冷色空间有局部变化。",
+      "scene": "深色产品、人像栏目、清爽棚拍色板。",
+      "fun": "黑色承担视觉重心，明亮蓝底提供清楚轮廓；暖色椅布让冷色空间有局部变化。（审美归纳）",
+      "visual_observations": {
+        "视觉风格": "湖蓝背景与地面包住黑衣人物、黑包和深蓝裤装，黄白椅布露在人物后方。",
+        "人物与物件造型": "湖蓝背景与地面包住黑衣人物、黑包和深蓝裤装，黄白椅布露在人物后方。",
+        "配色": "黑色承担视觉重心，明亮蓝底提供清楚轮廓；暖色椅布让冷色空间有局部变化。",
+        "构图与空间": "湖蓝背景与地面包住黑衣人物、黑包和深蓝裤装，黄白椅布露在人物后方。",
+        "整体审美气质": "黑色承担视觉重心，明亮蓝底提供清楚轮廓；暖色椅布让冷色空间有局部变化。",
+        "光影处理": "湖蓝背景与地面包住黑衣人物、黑包和深蓝裤装，黄白椅布露在人物后方。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "光影处理"
+      ],
+      "methods": [
+        "湖蓝＋黑色：用明度差托出主体",
+        "湖蓝＋黑色：用明度差托出主体",
+        "湖蓝＋黑色：用明度差托出主体",
+        "湖蓝＋黑色：用明度差托出主体",
+        "湖蓝＋黑色：用明度差托出主体",
+        "湖蓝＋黑色：用明度差托出主体"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：原创人物或产品素材、可适配的纯色背景；按本条色彩与空间关系选择道具。"
+      },
+      "search_aliases": [
+        "普拉达审美",
+        "Prada"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/evidence/prada-c02.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/prada-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/prada-aesthetic.html#prada-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=prada-aesthetic&case=prada-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/preview-web.mp4",
+        "start": 16.9,
+        "end": 31.066667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "pending": "实时连续播放与网页交互未验收；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "prada-c03",
+      "film_id": "prada-aesthetic",
+      "case_id": "prada-c03",
+      "title": "黄白条纹与木框：跨底色的统一道具",
+      "work": "普拉达审美",
+      "source_range": {
+        "label": "00:00.000–00:31.067",
+        "note": "原片同轴参考范围；不是逐帧摄影切点穷尽声明",
+        "start": 0,
+        "end": 31.066667
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "多人物系列、同一栏目不同期、系列产品图。 同一种几何与材质保持系列识别，背景换色后仍有共同锚点。"
+      },
+      "observation": "粉色段与蓝色段都出现黄白条纹椅布和浅木色斜框。",
+      "understanding": "同一种几何与材质保持系列识别，背景换色后仍有共同锚点。",
+      "scene": "多人物系列、同一栏目不同期、系列产品图。",
+      "fun": "同一种几何与材质保持系列识别，背景换色后仍有共同锚点。（审美归纳）",
+      "visual_observations": {
+        "视觉风格": "粉色段与蓝色段都出现黄白条纹椅布和浅木色斜框。",
+        "人物与物件造型": "粉色段与蓝色段都出现黄白条纹椅布和浅木色斜框。",
+        "材质与纹理": "粉色段与蓝色段都出现黄白条纹椅布和浅木色斜框。",
+        "配色": "同一种几何与材质保持系列识别，背景换色后仍有共同锚点。",
+        "构图与空间": "粉色段与蓝色段都出现黄白条纹椅布和浅木色斜框。",
+        "整体审美气质": "同一种几何与材质保持系列识别，背景换色后仍有共同锚点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "整体审美气质"
+      ],
+      "methods": [
+        "黄白条纹与木框：跨底色的统一道具",
+        "黄白条纹与木框：跨底色的统一道具",
+        "黄白条纹与木框：跨底色的统一道具",
+        "黄白条纹与木框：跨底色的统一道具",
+        "黄白条纹与木框：跨底色的统一道具",
+        "黄白条纹与木框：跨底色的统一道具"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：原创人物或产品素材、可适配的纯色背景；按本条色彩与空间关系选择道具。"
+      },
+      "search_aliases": [
+        "普拉达审美",
+        "Prada"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/evidence/prada-c03.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/prada-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/prada-aesthetic.html#prada-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=prada-aesthetic&case=prada-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/preview-web.mp4",
+        "start": 0,
+        "end": 31.066667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "pending": "实时连续播放与网页交互未验收；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "prada-c04",
+      "film_id": "prada-aesthetic",
+      "case_id": "prada-c04",
+      "title": "下部主体与上部留白：颜色成为空间",
+      "work": "普拉达审美",
+      "source_range": {
+        "label": "00:01.667–00:05.467",
+        "note": "原片同轴参考范围；不是逐帧摄影切点穷尽声明",
+        "start": 1.666667,
+        "end": 5.466667
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物封面、产品栏目、安静陈列。 主体尺度与空白形成轻松、安静的观感；斜椅防止画面过于僵直。"
+      },
+      "observation": "坐姿人物和椅子偏画面下部，上方大块粉色背景几乎没有杂项，脚和椅脚保持可见。",
+      "understanding": "主体尺度与空白形成轻松、安静的观感；斜椅防止画面过于僵直。",
+      "scene": "人物封面、产品栏目、安静陈列。",
+      "fun": "主体尺度与空白形成轻松、安静的观感；斜椅防止画面过于僵直。（审美归纳）",
+      "visual_observations": {
+        "视觉风格": "坐姿人物和椅子偏画面下部，上方大块粉色背景几乎没有杂项，脚和椅脚保持可见。",
+        "构图与空间": "坐姿人物和椅子偏画面下部，上方大块粉色背景几乎没有杂项，脚和椅脚保持可见。",
+        "整体审美气质": "主体尺度与空白形成轻松、安静的观感；斜椅防止画面过于僵直。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "整体审美气质"
+      ],
+      "methods": [
+        "下部主体与上部留白：颜色成为空间",
+        "下部主体与上部留白：颜色成为空间",
+        "下部主体与上部留白：颜色成为空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：原创人物或产品素材、可适配的纯色背景；按本条色彩与空间关系选择道具。"
+      },
+      "search_aliases": [
+        "普拉达审美",
+        "Prada"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/evidence/prada-c04.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/prada-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/prada-aesthetic.html#prada-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=prada-aesthetic&case=prada-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/preview-web.mp4",
+        "start": 1.666667,
+        "end": 5.466667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "pending": "实时连续播放与网页交互未验收；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "prada-c05",
+      "film_id": "prada-aesthetic",
+      "case_id": "prada-c05",
+      "title": "织物、细条纹与木材：大色块内保留细节",
+      "work": "普拉达审美",
+      "source_range": {
+        "label": "00:00.000–00:01.667",
+        "note": "原片同轴参考范围；不是逐帧摄影切点穷尽声明",
+        "start": 0,
+        "end": 1.666667
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "服饰、织物、手工产品的静态材质参考。 纹理从细到粗形成尺度差；背景简化以后材料本身获得注意力。"
+      },
+      "observation": "浅蓝包的编织孔洞、衬衫细条纹、椅布宽条纹与平滑木框同时可见。",
+      "understanding": "纹理从细到粗形成尺度差；背景简化以后材料本身获得注意力。",
+      "scene": "服饰、织物、手工产品的静态材质参考。",
+      "fun": "纹理从细到粗形成尺度差；背景简化以后材料本身获得注意力。（审美归纳）",
+      "visual_observations": {
+        "人物与物件造型": "浅蓝包的编织孔洞、衬衫细条纹、椅布宽条纹与平滑木框同时可见。",
+        "材质与纹理": "浅蓝包的编织孔洞、衬衫细条纹、椅布宽条纹与平滑木框同时可见。",
+        "配色": "纹理从细到粗形成尺度差；背景简化以后材料本身获得注意力。",
+        "整体审美气质": "纹理从细到粗形成尺度差；背景简化以后材料本身获得注意力。",
+        "光影处理": "浅蓝包的编织孔洞、衬衫细条纹、椅布宽条纹与平滑木框同时可见。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "整体审美气质",
+        "光影处理"
+      ],
+      "methods": [
+        "织物、细条纹与木材：大色块内保留细节",
+        "织物、细条纹与木材：大色块内保留细节",
+        "织物、细条纹与木材：大色块内保留细节",
+        "织物、细条纹与木材：大色块内保留细节",
+        "织物、细条纹与木材：大色块内保留细节"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：原创人物或产品素材、可适配的纯色背景；按本条色彩与空间关系选择道具。"
+      },
+      "search_aliases": [
+        "普拉达审美",
+        "Prada"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/evidence/prada-c05.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/prada-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/prada-aesthetic.html#prada-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=prada-aesthetic&case=prada-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/preview-web.mp4",
+        "start": 0,
+        "end": 1.666667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "pending": "实时连续播放与网页交互未验收；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "prada-c06",
+      "film_id": "prada-aesthetic",
+      "case_id": "prada-c06",
+      "title": "柔边阴影与明亮底色：人物留在真实空间",
+      "work": "普拉达审美",
+      "source_range": {
+        "label": "00:16.900–00:20.767",
+        "note": "原片同轴参考范围；不是逐帧摄影切点穷尽声明",
+        "start": 16.9,
+        "end": 20.766667
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人像、产品静态合成和棚景光影参考。 背景简洁但不抹掉体积，人与产品不会像随意贴在纯色底上。"
+      },
+      "observation": "蓝色地面保留椅脚、鞋与包的接触阴影，皮肤有柔和明暗，黑包边缘可辨。",
+      "understanding": "背景简洁但不抹掉体积，人与产品不会像随意贴在纯色底上。",
+      "scene": "人像、产品静态合成和棚景光影参考。",
+      "fun": "背景简洁但不抹掉体积，人与产品不会像随意贴在纯色底上。（审美归纳）",
+      "visual_observations": {
+        "材质与纹理": "蓝色地面保留椅脚、鞋与包的接触阴影，皮肤有柔和明暗，黑包边缘可辨。",
+        "构图与空间": "蓝色地面保留椅脚、鞋与包的接触阴影，皮肤有柔和明暗，黑包边缘可辨。",
+        "整体审美气质": "背景简洁但不抹掉体积，人与产品不会像随意贴在纯色底上。",
+        "光影处理": "蓝色地面保留椅脚、鞋与包的接触阴影，皮肤有柔和明暗，黑包边缘可辨。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "整体审美气质",
+        "光影处理"
+      ],
+      "methods": [
+        "柔边阴影与明亮底色：人物留在真实空间",
+        "柔边阴影与明亮底色：人物留在真实空间",
+        "柔边阴影与明亮底色：人物留在真实空间",
+        "柔边阴影与明亮底色：人物留在真实空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：原创人物或产品素材、可适配的纯色背景；按本条色彩与空间关系选择道具。"
+      },
+      "search_aliases": [
+        "普拉达审美",
+        "Prada"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/evidence/prada-c06.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/prada-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/prada-aesthetic.html#prada-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=prada-aesthetic&case=prada-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/preview-web.mp4",
+        "start": 16.9,
+        "end": 20.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "pending": "实时连续播放与网页交互未验收；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "prada-c07",
+      "film_id": "prada-aesthetic",
+      "case_id": "prada-c07",
+      "title": "远景与中景对照：空间、表情、产品各有任务",
+      "work": "普拉达审美",
+      "source_range": {
+        "label": "00:20.767–00:42.600",
+        "note": "原片同轴参考范围；不是逐帧摄影切点穷尽声明",
+        "start": 20.766667,
+        "end": 42.6
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "访谈或人物展示的剪辑组织参考。 远景建立颜色与道具关系，中景读表情与材质；剪辑结构与镜内运动分开。"
+      },
+      "observation": "同一蓝色棚景交替出现半身取景与全身取景，黑包在地面或画面下缘持续存在。",
+      "understanding": "远景建立颜色与道具关系，中景读表情与材质；剪辑结构与镜内运动分开。",
+      "scene": "访谈或人物展示的剪辑组织参考。",
+      "fun": "远景建立颜色与道具关系，中景读表情与材质；剪辑结构与镜内运动分开。（审美归纳）",
+      "visual_observations": {
+        "构图与空间": "同一蓝色棚景交替出现半身取景与全身取景，黑包在地面或画面下缘持续存在。",
+        "运动节奏": "同一蓝色棚景交替出现半身取景与全身取景，黑包在地面或画面下缘持续存在。",
+        "整体审美气质": "远景建立颜色与道具关系，中景读表情与材质；剪辑结构与镜内运动分开。",
+        "转场与画面衔接": "同一蓝色棚景交替出现半身取景与全身取景，黑包在地面或画面下缘持续存在。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "远景与中景对照：空间、表情、产品各有任务",
+        "远景与中景对照：空间、表情、产品各有任务",
+        "远景与中景对照：空间、表情、产品各有任务",
+        "远景与中景对照：空间、表情、产品各有任务"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：原创人物或产品素材、可适配的纯色背景；按本条色彩与空间关系选择道具。"
+      },
+      "search_aliases": [
+        "普拉达审美",
+        "Prada"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/evidence/prada-c07.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/prada-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/prada-aesthetic.html#prada-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=prada-aesthetic&case=prada-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/preview-web.mp4",
+        "start": 20.766667,
+        "end": 42.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "pending": "实时连续播放与网页交互未验收；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "prada-c08",
+      "film_id": "prada-aesthetic",
+      "case_id": "prada-c08",
+      "title": "先离开再取包：空椅参与产品收尾",
+      "work": "普拉达审美",
+      "source_range": {
+        "label": "00:56.300–01:01.900",
+        "note": "原片同轴参考范围；不是逐帧摄影切点穷尽声明",
+        "start": 56.3,
+        "end": 61.9
+      },
+      "purpose_ids": [
+        "fun",
+        "process"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物品牌片、产品展示的结尾关系参考。 把产品留在画面中的短暂停留，接到取回动作，让结束多一次可读变化。"
+      },
+      "observation": "人物先起身离开，包留在椅边；近处取包后，回到远景带包离开，只剩条纹椅。",
+      "understanding": "把产品留在画面中的短暂停留，接到取回动作，让结束多一次可读变化。",
+      "scene": "人物品牌片、产品展示的结尾关系参考。",
+      "fun": "把产品留在画面中的短暂停留，接到取回动作，让结束多一次可读变化。（审美归纳）",
+      "visual_observations": {
+        "构图与空间": "人物先起身离开，包留在椅边；近处取包后，回到远景带包离开，只剩条纹椅。",
+        "运动节奏": "人物先起身离开，包留在椅边；近处取包后，回到远景带包离开，只剩条纹椅。",
+        "整体审美气质": "把产品留在画面中的短暂停留，接到取回动作，让结束多一次可读变化。",
+        "转场与画面衔接": "人物先起身离开，包留在椅边；近处取包后，回到远景带包离开，只剩条纹椅。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "先离开再取包：空椅参与产品收尾",
+        "先离开再取包：空椅参与产品收尾",
+        "先离开再取包：空椅参与产品收尾",
+        "先离开再取包：空椅参与产品收尾"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作建议：原创人物或产品素材、可适配的纯色背景；按本条色彩与空间关系选择道具。"
+      },
+      "search_aliases": [
+        "普拉达审美",
+        "Prada"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/evidence/prada-c08.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/prada-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/prada-aesthetic.html#prada-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=prada-aesthetic&case=prada-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/preview-web.mp4",
+        "start": 56.3,
+        "end": 61.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "已查看0–61.9秒每0.5秒源PTS取样共124帧、全部镜段前后帧；1.666667和7.333333秒切点另看源帧邻帧。全片连续实时播放和网页交互未验收：本地服务端口与浏览器本地文件受限。未核实精确灯位、焦段、品牌官方色值；按用户既有偏好不分析声音。",
+      "pending": "实时连续播放与网页交互未验收；声音不分析",
       "prompt_available": true
     },
     {
