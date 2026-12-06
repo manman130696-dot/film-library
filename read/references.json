@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "920ef37540e55a798cf3fd254175ae0c7d99628004c4835de7ee05f55481b7cc",
+  "source_digest": "5bee75056824a6b23ae1518afff770197ead6404d7b5c873ad6a913946e826ce",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 482,
+  "entry_count": 506,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1808 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c01",
+      "film_id": "decameron",
+      "case_id": "decameron-c01",
+      "title": "奶油底三张资料图逐次叠放",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "00:00.901–00:03.237",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 0.901,
+        "end": 3.237
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物经历介绍、陌生环境、资料预览；照片各有尺寸和先后，抽象的“世界”被真实资料具体化；暖底让黑白和彩色图可以共处。"
+      },
+      "observation": "先有左侧彩色投影照片，右上增加黑白合影，前景再叠一张较小黑白图；蓝句留在左上，橙色“世界”落在右下。",
+      "understanding": "照片各有尺寸和先后，抽象的“世界”被真实资料具体化；暖底让黑白和彩色图可以共处。",
+      "scene": "人物经历介绍、陌生环境、资料预览",
+      "fun": "设计与趣味归纳：照片各有尺寸和先后，抽象的“世界”被真实资料具体化；暖底让黑白和彩色图可以共处。",
+      "visual_observations": {
+        "视觉风格": "奶油底编辑式资料拼贴，黑白与彩色照片并置。",
+        "配色": "奶油大底承托黑白和彩色照片；蓝句与橙色主题词分工。",
+        "构图与空间": "左侧主图、右上次图与前景小图重叠，尺寸区分主次。",
+        "动效方式": "照片依次加入，旧图保留，形成累积。",
+        "运动节奏": "先建主图，再加次图，最后补主题词并停读。",
+        "文字与图形设计": "蓝色引句位于左上，橙色主题词位于右下。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜奶油底三张资料图逐次叠放｜视觉风格",
+        "十日谈｜奶油底三张资料图逐次叠放｜配色",
+        "十日谈｜奶油底三张资料图逐次叠放｜构图与空间",
+        "十日谈｜奶油底三张资料图逐次叠放｜动效方式",
+        "十日谈｜奶油底三张资料图逐次叠放｜运动节奏",
+        "十日谈｜奶油底三张资料图逐次叠放｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "16:9奶油底。用三张自有资料照片，先放主图，再在右上与前景错位加入两张次图，保留黑色细边与主体不被压住的重叠关系。蓝色短句先成立，橙色主题词最后补齐；整组停读后切回采访。不要给照片内部强加动画。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "资料叠放",
+        "奶油底",
+        "蓝橙配色",
+        "资料B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c01-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 0.901,
+        "end": 3.237,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c02",
+      "film_id": "decameron",
+      "case_id": "decameron-c02",
+      "title": "人物两侧的双段花字",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "00:03.237–00:05.205",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 3.237,
+        "end": 5.205
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "短句强调、身份印象、片头钩子；把一句话拆成铺垫与重点，人物脸始终可读；蓝字与暖现场形成清晰对比。"
+      },
+      "observation": "男嘉宾位于中间，两侧先后出现白蓝花字“他给人一种”和“导师的感觉”；黑色圆角外框与白色细斑点叠在实拍之上。",
+      "understanding": "把一句话拆成铺垫与重点，人物脸始终可读；蓝字与暖现场形成清晰对比。",
+      "scene": "短句强调、身份印象、片头钩子",
+      "fun": "设计与趣味归纳：把一句话拆成铺垫与重点，人物脸始终可读；蓝字与暖现场形成清晰对比。",
+      "visual_observations": {
+        "配色": "蓝白文字与暖色采访实景形成对比。",
+        "构图与空间": "嘉宾居中，两侧留白分别承托短句。",
+        "动效方式": "一句话分两段先后补齐，人物持续可见。",
+        "文字与图形设计": "白蓝花字分为铺垫与身份印象，边框不遮脸。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜人物两侧的双段花字｜配色",
+        "十日谈｜人物两侧的双段花字｜构图与空间",
+        "十日谈｜人物两侧的双段花字｜动效方式",
+        "十日谈｜人物两侧的双段花字｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "在自有中近景中预留头部两侧空间。第一短句在一侧出现，第二个核心词组在另一侧补入，保持同一基线及蓝白描边外观，停留后随段落退出。黑色圆角框和少量细斑点仅用于回顾片头，避免盖脸。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "人物两侧花字",
+        "蓝白描边",
+        "片头钩子"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c02-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 3.237,
+        "end": 5.205,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c03",
+      "film_id": "decameron",
+      "case_id": "decameron-c03",
+      "title": "蓝底引句分三级揭示",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "00:05.205–00:08.075",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 5.205,
+        "end": 8.075
+      },
+      "purpose_ids": [
+        "emphasize",
+        "explain"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "事件揭示、信息反转、片头悬念；先留出未知，再增加事件与数量，信息重音来自文字层级和先后。"
+      },
+      "observation": "蓝底先有“然后我发现”，再补人物事件句，最后增加方括号数量词；背景有细斑点，画面下方另有小字幕。",
+      "understanding": "先留出未知，再增加事件与数量，信息重音来自文字层级和先后。",
+      "scene": "事件揭示、信息反转、片头悬念",
+      "fun": "设计与趣味归纳：先留出未知，再增加事件与数量，信息重音来自文字层级和先后。",
+      "visual_observations": {
+        "配色": "蓝色大底配暖白文字，画面低干扰。",
+        "动效方式": "引句、事件、方括号数量词依次增加，旧项保留。",
+        "运动节奏": "由未知到事件再到数量，阅读重音逐层形成。",
+        "文字与图形设计": "小引句、事件句和方括号重点形成三级。"
+      },
+      "dimensions": [
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜蓝底引句分三级揭示｜配色",
+        "十日谈｜蓝底引句分三级揭示｜动效方式",
+        "十日谈｜蓝底引句分三级揭示｜运动节奏",
+        "十日谈｜蓝底引句分三级揭示｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "采用深蓝底与暖白文字。先用较小引句建立悬念，下一行补事件，最后将本次真实数量放入方括号突出。旧文字保留，最终形成可一次读完的句组；不要用不实数字制造冲突。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "蓝底字卡",
+        "三级揭示",
+        "数量强调"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c03-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 5.205,
+        "end": 8.075,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c04",
+      "film_id": "decameron",
+      "case_id": "decameron-c04",
+      "title": "嘉宾抠像与线描作品介绍卡",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "00:10.511–00:13.814",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 10.511,
+        "end": 13.814
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物出场、职业背景、采访嘉宾介绍；真人建立认识，作品轮廓补充职业语境；抠像白边与线描把两类材料装进同一页。"
+      },
+      "observation": "主持人画面叠淡到奶油底，嘉宾白色描边抠像居左，右侧蓝色姓名和身份说明，下方灰线描纸偶成为陪衬。",
+      "understanding": "真人建立认识，作品轮廓补充职业语境；抠像白边与线描把两类材料装进同一页。",
+      "scene": "人物出场、职业背景、采访嘉宾介绍",
+      "fun": "设计与趣味归纳：真人建立认识，作品轮廓补充职业语境；抠像白边与线描把两类材料装进同一页。",
+      "visual_observations": {
+        "视觉风格": "真人抠像、白边和作品线描共处编辑式人物页。",
+        "人物与物件造型": "嘉宾半身抠像与纸偶线描说明人物及作品关系。",
+        "配色": "奶油底、蓝色姓名与灰色线描分工，白边分离人像。",
+        "构图与空间": "人物在左，姓名身份在右上，作品线描在右下。",
+        "文字与图形设计": "姓名、身份与作品分别占层级，来源字标不作新作模板。",
+        "转场与画面衔接": "现场叠淡进入资料式介绍卡，再回到采访。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "十日谈｜嘉宾抠像与线描作品介绍卡｜视觉风格",
+        "十日谈｜嘉宾抠像与线描作品介绍卡｜人物与物件造型",
+        "十日谈｜嘉宾抠像与线描作品介绍卡｜配色",
+        "十日谈｜嘉宾抠像与线描作品介绍卡｜构图与空间",
+        "十日谈｜嘉宾抠像与线描作品介绍卡｜文字与图形设计",
+        "十日谈｜嘉宾抠像与线描作品介绍卡｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "先准备自有人像半身抠像、姓名与准确身份、本人作品局部。奶油底上把人像放左侧，保留细白边，蓝色姓名在右上，次级身份在其下，灰色作品线描在右下形成陪衬。由现场轻叠化进入，信息稳定后回到采访。使用原创姓名与作品，不照抄他人栏目字标。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "嘉宾介绍卡",
+        "抠像",
+        "线描作品",
+        "奶油底"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c04-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 10.511,
+        "end": 13.814,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c05",
+      "film_id": "decameron",
+      "case_id": "decameron-c05",
+      "title": "开场回顾的圆角旧影像框",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "00:13.814–00:26.760",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 13.814,
+        "end": 26.76
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "访谈冷开场、故事预览、冲突对照；回顾层与正面叙述的视觉差异，让长访谈开头先展示冲突；并非整个正片都要加纹理。"
+      },
+      "observation": "嘉宾实拍和蓝色警告卡使用黑色圆角框与斑点；中间插主持人正面交代，再回带框嘉宾，短句在头部两侧展开。",
+      "understanding": "回顾层与正面叙述的视觉差异，让长访谈开头先展示冲突；并非整个正片都要加纹理。",
+      "scene": "访谈冷开场、故事预览、冲突对照",
+      "fun": "设计与趣味归纳：回顾层与正面叙述的视觉差异，让长访谈开头先展示冲突；并非整个正片都要加纹理。",
+      "visual_observations": {
+        "视觉风格": "回顾层用旧影像外框，与无框的正面叙述区别。",
+        "材质与纹理": "黑色圆角外框与细斑点提供旧影像外观，工艺未核实。",
+        "配色": "暖色实拍与蓝色警告卡交替，蓝白短词统一强调。",
+        "文字与图形设计": "短词放在头侧，每次强调一个重点。",
+        "转场与画面衔接": "带框嘉宾、蓝卡与无框主持人交替，区分回顾和交代。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "十日谈｜开场回顾的圆角旧影像框｜视觉风格",
+        "十日谈｜开场回顾的圆角旧影像框｜材质与纹理",
+        "十日谈｜开场回顾的圆角旧影像框｜配色",
+        "十日谈｜开场回顾的圆角旧影像框｜文字与图形设计",
+        "十日谈｜开场回顾的圆角旧影像框｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "为自有访谈选几句真正形成问题的短内容。回顾片段统一加黑色圆角边与少量颗粒斑点，保持自然暖色；头部两侧依次放蓝白短词。叙述补充段撤去外框，回到回顾时恢复同套组件。每次只强调一个重点。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "冷开场",
+        "回顾框",
+        "颗粒",
+        "综艺包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c05-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 13.814,
+        "end": 26.76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c06",
+      "film_id": "decameron",
+      "case_id": "decameron-c06",
+      "title": "问题文字跨实拍转奶油底",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "00:29.029–00:32.533",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 29.029,
+        "end": 32.533
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "片头主题、提出问题、从人物转议题；先看提问者再只读问题，阅读焦点自然从人移到文字；两种颜色区分两个层次。"
+      },
+      "observation": "蓝色提问先放在主持人左侧，实拍逐渐淡去后问题留在奶油底，右侧再出现橙色的保护自己问题。",
+      "understanding": "先看提问者再只读问题，阅读焦点自然从人移到文字；两种颜色区分两个层次。",
+      "scene": "片头主题、提出问题、从人物转议题",
+      "fun": "设计与趣味归纳：先看提问者再只读问题，阅读焦点自然从人移到文字；两种颜色区分两个层次。",
+      "visual_observations": {
+        "配色": "奶油底上蓝色主问题、橙色延伸问题区分层次。",
+        "构图与空间": "先在人物旁阅读，人物退去后沿横向阅读线补第二问。",
+        "动效方式": "文字位置保持，底层实拍退淡，再加入橙色问题。",
+        "文字与图形设计": "两个问题保留可读间距，分别承担主问与延伸。",
+        "转场与画面衔接": "人物退去、问题保留，把视线从人交给议题。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "十日谈｜问题文字跨实拍转奶油底｜配色",
+        "十日谈｜问题文字跨实拍转奶油底｜构图与空间",
+        "十日谈｜问题文字跨实拍转奶油底｜动效方式",
+        "十日谈｜问题文字跨实拍转奶油底｜文字与图形设计",
+        "十日谈｜问题文字跨实拍转奶油底｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "先把蓝色主问题排在自有人物旁的空白区；保持文字位置，让底层实拍叠淡为奶油色。主体退去后在同一横向阅读线上加入橙色延伸问题，保留足够间距，停读再进入章节。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "问题转场",
+        "实拍退淡",
+        "蓝橙接力"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c06-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 29.029,
+        "end": 32.533,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c07",
+      "film_id": "decameron",
+      "case_id": "decameron-c07",
+      "title": "字标退淡后出现章名",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "00:32.533–00:36.970",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 32.533,
+        "end": 36.97
+      },
+      "purpose_ids": [
+        "process",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "系列分章、访谈开篇、主题转换；同一画面完成节目识别和章节定位；退淡让章名接过主导。"
+      },
+      "observation": "奶油底中央先有蓝橙手写节目字标，随后字标退为淡色背景，蓝色章序和章名出现在中部。",
+      "understanding": "同一画面完成节目识别和章节定位；退淡让章名接过主导。",
+      "scene": "系列分章、访谈开篇、主题转换",
+      "fun": "设计与趣味归纳：同一画面完成节目识别和章节定位；退淡让章名接过主导。",
+      "visual_observations": {
+        "视觉风格": "原创手写外观的栏目识别与简洁章序共享一页。",
+        "配色": "奶油底与蓝橙字标关联片头片尾，章名用蓝色。",
+        "动效方式": "系列字标先清晰，退淡后章序章名接管。",
+        "文字与图形设计": "系列标识、章序与章名有先后和字阶区别。",
+        "转场与画面衔接": "在同一底面从系列识别交接到章节，再切回双人现场。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "十日谈｜字标退淡后出现章名｜视觉风格",
+        "十日谈｜字标退淡后出现章名｜配色",
+        "十日谈｜字标退淡后出现章名｜动效方式",
+        "十日谈｜字标退淡后出现章名｜文字与图形设计",
+        "十日谈｜字标退淡后出现章名｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "用原创手写系列标识，蓝与橙组成主字，奶油底大留白。字标先清晰展示，再降低强度成为后层，前方加入较小章序与较大章名。保持层级清楚，结束后切双人现场。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "章节卡",
+        "字标退淡",
+        "蓝橙标识"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c07-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 32.533,
+        "end": 36.97,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c08",
+      "film_id": "decameron",
+      "case_id": "decameron-c08",
+      "title": "大Q问题卡与渐暗下缘",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "00:54.121–00:59.393",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 54.121,
+        "end": 59.393
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "采访提问、长内容分节、问题提示；问题、人物与逐句字幕各占一层；渐暗区域解决暖色衣服和沙发上的白字对比。"
+      },
+      "observation": "双人访谈下缘渐暗，大写Q与小型英文修饰位于左边，两行白色问题向右展开；人物脸部仍亮，底部另留中英字幕。",
+      "understanding": "问题、人物与逐句字幕各占一层；渐暗区域解决暖色衣服和沙发上的白字对比。",
+      "scene": "采访提问、长内容分节、问题提示",
+      "fun": "设计与趣味归纳：问题、人物与逐句字幕各占一层；渐暗区域解决暖色衣服和沙发上的白字对比。",
+      "visual_observations": {
+        "构图与空间": "下缘放问题区，人物脸部与底部逐句字幕各有位置。",
+        "文字与图形设计": "大Q为识别，两行主问题向右展开，关键词用方括号。",
+        "光影处理": "下缘局部渐暗托住白字，脸部保留亮度；不反推灯位。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "文字与图形设计",
+        "光影处理"
+      ],
+      "methods": [
+        "十日谈｜大Q问题卡与渐暗下缘｜构图与空间",
+        "十日谈｜大Q问题卡与渐暗下缘｜文字与图形设计",
+        "十日谈｜大Q问题卡与渐暗下缘｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "为自有采访建立固定问题组件：只在下缘加柔和暗渐变，Q作左侧识别，主问题限制两行，关键词用方括号。脸部与手势主体保持可见，字幕放更低处。提问后保留一段阅读时间，回答进入时退出或短暂跨镜保持。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "大Q问题卡",
+        "渐暗下缘",
+        "采访提问"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c08-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 54.121,
+        "end": 59.393,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c09",
+      "film_id": "decameron",
+      "case_id": "decameron-c09",
+      "title": "人物旁三项特征逐次累积",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "01:08.836–01:13.440",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 68.836,
+        "end": 73.44
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物特征、条件枚举、概括印象；把一串形容压缩为可回看的清单；文字不追着手跑，读者位置稳定。"
+      },
+      "observation": "嘉宾右上空白处先“有魅力”，随后补“英俊”和“干净整洁”，前项不退去，最终形成一行三项。",
+      "understanding": "把一串形容压缩为可回看的清单；文字不追着手跑，读者位置稳定。",
+      "scene": "人物特征、条件枚举、概括印象",
+      "fun": "设计与趣味归纳：把一串形容压缩为可回看的清单；文字不追着手跑，读者位置稳定。",
+      "visual_observations": {
+        "构图与空间": "嘉宾头部右上留白形成稳定短词基线。",
+        "动效方式": "三项特征逐项加入，前项不退去。",
+        "运动节奏": "每加入一项后仍可回看上一项，句末形成总览。",
+        "文字与图形设计": "简短特征与细分隔符组成一行，不跟随手势移动。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜人物旁三项特征逐次累积｜构图与空间",
+        "十日谈｜人物旁三项特征逐次累积｜动效方式",
+        "十日谈｜人物旁三项特征逐次累积｜运动节奏",
+        "十日谈｜人物旁三项特征逐次累积｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "在自有人物头侧留白设一条短词基线，按实际叙述先后加入三项已核实特征，用细竖分隔符隔开。保留原有词至句末，整组退出。避免给每词添加不同弹跳，以免分散注意。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "特征清单",
+        "逐项累积",
+        "头侧关键词"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c09-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 68.836,
+        "end": 73.44,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c10",
+      "film_id": "decameron",
+      "case_id": "decameron-c10",
+      "title": "一行事实发展为三行摘要",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "01:38.098–01:45.138",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 98.098,
+        "end": 105.138
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "经历介绍、补充事实、反差铺垫；逐层补充改变人物印象，右侧摘要同时保留上下文；片内叙述不是本次外部事实核验。"
+      },
+      "observation": "嘉宾右侧先出现“他是个囚犯”，后补罪行说明，最后补“七颗子弹”数量，三行同轴排列并保留。",
+      "understanding": "逐层补充改变人物印象，右侧摘要同时保留上下文；片内叙述不是本次外部事实核验。",
+      "scene": "经历介绍、补充事实、反差铺垫",
+      "fun": "设计与趣味归纳：逐层补充改变人物印象，右侧摘要同时保留上下文；片内叙述不是本次外部事实核验。",
+      "visual_observations": {
+        "构图与空间": "嘉宾右侧三行同轴，摘要与表情同时可读。",
+        "动效方式": "身份、事件、数量先后加入并保留。",
+        "运动节奏": "信息逐层增加改变印象，句末保留上下文。",
+        "文字与图形设计": "以小斜线和左对齐区分三层摘要；片内叙述未外核。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜一行事实发展为三行摘要｜构图与空间",
+        "十日谈｜一行事实发展为三行摘要｜动效方式",
+        "十日谈｜一行事实发展为三行摘要｜运动节奏",
+        "十日谈｜一行事实发展为三行摘要｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "以自有真实资料建立三层事实摘要。第一行说明身份，第二行补关键事件，第三行给准确数量；每次只加一行，左对齐，用小斜线作项目识别，放人物头侧空白。句末停读再整组撤下。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "三行摘要",
+        "事实递进",
+        "数量"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c10-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 98.098,
+        "end": 105.138,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c11",
+      "film_id": "decameron",
+      "case_id": "decameron-c11",
+      "title": "正面评价保持，再补反差信息",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "02:04.791–02:19.373",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 124.791,
+        "end": 139.373
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物复杂性、认知反转、故事转折；反差发生在同一版面里，观众无需回忆前句；表情与文本同时可读。"
+      },
+      "observation": "“非常温暖”“非常有礼貌”先在嘉宾头侧形成一行；末段蓝色方括号信息出现在下面，上一层评价还在。",
+      "understanding": "反差发生在同一版面里，观众无需回忆前句；表情与文本同时可读。",
+      "scene": "人物复杂性、认知反转、故事转折",
+      "fun": "设计与趣味归纳：反差发生在同一版面里，观众无需回忆前句；表情与文本同时可读。",
+      "visual_observations": {
+        "构图与空间": "头侧正面评价在上，后补的反向事实在下。",
+        "动效方式": "旧评价保持，随后新增蓝色方括号信息。",
+        "运动节奏": "先给评价停留，再补反差，避免一次铺满。",
+        "文字与图形设计": "正向短词与蓝色反差句靠层级而非复杂运动区分。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜正面评价保持，再补反差信息｜构图与空间",
+        "十日谈｜正面评价保持，再补反差信息｜动效方式",
+        "十日谈｜正面评价保持，再补反差信息｜运动节奏",
+        "十日谈｜正面评价保持，再补反差信息｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "用两条确有依据但形成反差的信息。先给正向特征短词并停留，下一拍在其下加入蓝色反向事实，保持上方旧词和人物画面。让反差由内容成立，文字不要过早一次铺满。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "反差信息",
+        "旧词保持",
+        "人物复杂性"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c11-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 124.791,
+        "end": 139.373,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c12",
+      "film_id": "decameron",
+      "case_id": "decameron-c12",
+      "title": "左右引文重演一次对话",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "03:54.334–03:56.470",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 234.334,
+        "end": 236.47
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "回忆对话、相互回应、双向关系；不需要新增表演镜头，也能把一次相互认出转为可见关系。"
+      },
+      "observation": "蓝底上先有左侧“我认识你”，右侧随后出现“我也认识你”；两个短引文都留在画面中。",
+      "understanding": "不需要新增表演镜头，也能把一次相互认出转为可见关系。",
+      "scene": "回忆对话、相互回应、双向关系",
+      "fun": "设计与趣味归纳：不需要新增表演镜头，也能把一次相互认出转为可见关系。",
+      "visual_observations": {
+        "配色": "蓝色纯底与浅色引文构成低干扰页面。",
+        "构图与空间": "左右两栏各承一句相互回应，大小相近。",
+        "动效方式": "左句先成立，右句随后回应，两句都保留。",
+        "文字与图形设计": "双引号与左右位置界定对话关系，不补未确认对白。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜左右引文重演一次对话｜配色",
+        "十日谈｜左右引文重演一次对话｜构图与空间",
+        "十日谈｜左右引文重演一次对话｜动效方式",
+        "十日谈｜左右引文重演一次对话｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝色纯底中央分左右两栏。先在左栏显示一句准确引文，随后在右栏显示回应，两栏大小相近，双引号清楚，旧句保留到回应读完。用真实引文或明确原创对话，结束后切回人物反应。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "对话重演",
+        "左右引文",
+        "蓝底"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c12-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 234.334,
+        "end": 236.47,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c13",
+      "film_id": "decameron",
+      "case_id": "decameron-c13",
+      "title": "蓝底固定资料窗：活动与作品",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "05:38.839–05:44.945",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 338.839,
+        "end": 344.945
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "作品举例、活动过程、访谈补资料；外部版式保持，内部资料变化；不同画幅和色彩的资料被统一成同一个章节。"
+      },
+      "observation": "蓝底左侧竖排“监狱里的活动”，黑色圆角资料窗内依次切室内作品、表演、拍摄设备、蓝光舞台和黑白合影。",
+      "understanding": "外部版式保持，内部资料变化；不同画幅和色彩的资料被统一成同一个章节。",
+      "scene": "作品举例、活动过程、访谈补资料",
+      "fun": "设计与趣味归纳：外部版式保持，内部资料变化；不同画幅和色彩的资料被统一成同一个章节。",
+      "visual_observations": {
+        "视觉风格": "统一外底与圆角资料窗收纳不同来源的资料。",
+        "配色": "蓝底、黑色窗口与不同色彩的资料保持层次。",
+        "构图与空间": "左竖题固定，资料在主窗口内切换。",
+        "运动节奏": "外部版式保持，内部资料以剪辑依次更换，不推断照片内动画。",
+        "文字与图形设计": "竖排活动标题、顶部章节和底部说明分区。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜蓝底固定资料窗：活动与作品｜视觉风格",
+        "十日谈｜蓝底固定资料窗：活动与作品｜配色",
+        "十日谈｜蓝底固定资料窗：活动与作品｜构图与空间",
+        "十日谈｜蓝底固定资料窗：活动与作品｜运动节奏",
+        "十日谈｜蓝底固定资料窗：活动与作品｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用已获使用许可的自有资料，设统一蓝底和黑色圆角框，左侧竖排章节名，逐张更换资料。每张保留必要内容，避免为了铺满而裁掉关键人物。顶部章节进度与底部说明独立排布，资料切换优先干净利落。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "固定资料窗",
+        "资料B镜",
+        "活动作品"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c13-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 338.839,
+        "end": 344.945,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c14",
+      "film_id": "decameron",
+      "case_id": "decameron-c14",
+      "title": "先展示纸偶媒介，再给作品与人物",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "06:41.902–06:48.442",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 401.902,
+        "end": 408.442
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "手作过程、制作记录、作品与作者关系；从“怎么做”到“做出了什么”再到“谁参与”，资料有可理解的顺序；纸偶外观不是本报告生成的B镜。"
+      },
+      "observation": "蓝底资料窗先给双手拿纸偶的照片，再给作品全貌、线描局部，最后切到原片已遮眼的黑白人物合影。",
+      "understanding": "从“怎么做”到“做出了什么”再到“谁参与”，资料有可理解的顺序；纸偶外观不是本报告生成的B镜。",
+      "scene": "手作过程、制作记录、作品与作者关系",
+      "fun": "设计与趣味归纳：从“怎么做”到“做出了什么”再到“谁参与”，资料有可理解的顺序；纸偶外观不是本报告生成的B镜。",
+      "visual_observations": {
+        "人物与物件造型": "手持纸偶、作品全貌、线描和参与者资料各说明不同信息。",
+        "配色": "蓝色外底统一彩色作品与黑白人物资料。",
+        "构图与空间": "同一资料窗先看媒介，再看全貌、局部和参与者。",
+        "运动节奏": "资料按制作到成果再到参与者的顺序切换；匿名遮挡保持。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "运动节奏"
+      ],
+      "methods": [
+        "十日谈｜先展示纸偶媒介，再给作品与人物｜人物与物件造型",
+        "十日谈｜先展示纸偶媒介，再给作品与人物｜配色",
+        "十日谈｜先展示纸偶媒介，再给作品与人物｜构图与空间",
+        "十日谈｜先展示纸偶媒介，再给作品与人物｜运动节奏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "选三至四张自有制作记录：手与材料、完整作品、能说明细节的局部、参与者。统一蓝底黑框，保持作品与人物来源一致；按上述顺序切换，局部只用于解释细节。保护原有匿名处理，禁止补全被遮挡的身份。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "制作资料",
+        "纸偶",
+        "作品与作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c14-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 401.902,
+        "end": 408.442,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c15",
+      "film_id": "decameron",
+      "case_id": "decameron-c15",
+      "title": "展览照片按观看关系串联",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "07:01.922–07:11.365",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 421.922,
+        "end": 431.365
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "项目回顾、展览介绍、资料补充；给出空间、作品尺度和观看行为，资料B镜不只用一张人物照代替所有信息。"
+      },
+      "observation": "蓝底黑框依次给参观者、场外合影、大幅投影、被细线遮住的画框肖像，再到黑白展览观看者；左竖题与外底保持。",
+      "understanding": "给出空间、作品尺度和观看行为，资料B镜不只用一张人物照代替所有信息。",
+      "scene": "项目回顾、展览介绍、资料补充",
+      "fun": "设计与趣味归纳：给出空间、作品尺度和观看行为，资料B镜不只用一张人物照代替所有信息。",
+      "visual_observations": {
+        "配色": "蓝色外底保持，彩色与黑白展览资料在内窗更换。",
+        "构图与空间": "人物、投影尺度、作品细节与观看者先后建立空间关系。",
+        "运动节奏": "每张资料补一个新信息，固定外框连接多组素材。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "运动节奏"
+      ],
+      "methods": [
+        "十日谈｜展览照片按观看关系串联｜配色",
+        "十日谈｜展览照片按观看关系串联｜构图与空间",
+        "十日谈｜展览照片按观看关系串联｜运动节奏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "准备自有展览或项目资料，按环境观看者、多人关系、大件作品、肖像细节、观看反应排序。统一外框与蓝底，竖题保持不动。每张选择能补一个新信息的照片，避免同内容反复切换。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "展览资料",
+        "观看关系",
+        "资料剪辑"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c15-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 421.922,
+        "end": 431.365,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c16",
+      "film_id": "decameron",
+      "case_id": "decameron-c16",
+      "title": "蓝底整句观点停读",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "07:41.528–07:46.900",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 461.528,
+        "end": 466.9
+      },
+      "purpose_ids": [
+        "emphasize",
+        "explain"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观点提炼、解释段换气、议题小结；在大量人像中暂时撤去人物，给抽象观点一段独立阅读时间。"
+      },
+      "observation": "蓝底上方偏左白色小签标出“参加监狱活动”，下方是一句较长观点，全文先建立并保持；字幕更新不改变主句。",
+      "understanding": "在大量人像中暂时撤去人物，给抽象观点一段独立阅读时间。",
+      "scene": "观点提炼、解释段换气、议题小结",
+      "fun": "设计与趣味归纳：在大量人像中暂时撤去人物，给抽象观点一段独立阅读时间。",
+      "visual_observations": {
+        "配色": "蓝色低干扰底面让浅色观点句可读。",
+        "构图与空间": "上方偏左小签标议题，下方整句观点，字幕另留底部。",
+        "文字与图形设计": "反白小标签与较长观点句区分层级，主句保持。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜蓝底整句观点停读｜配色",
+        "十日谈｜蓝底整句观点停读｜构图与空间",
+        "十日谈｜蓝底整句观点停读｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝底上用小型反白标签写当前议题，下一行排一条准确观点，保持稳定位置。长句不加复杂运动；底部字幕与主句留开，读完再回到访谈反应。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "观点停读",
+        "蓝底",
+        "小标签"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c16-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 461.528,
+        "end": 466.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c17",
+      "film_id": "decameron",
+      "case_id": "decameron-c17",
+      "title": "两个小问题之后补大结论",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "08:25.873–08:29.309",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 505.873,
+        "end": 509.309
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "问题归纳、困难解释、观点递进；先让观众代入具体处境，再看抽象判断；大小层级说明前提和结论的关系。"
+      },
+      "observation": "蓝底先显示两个并排小问题，下一行随后出现更大的结论，前面的两个问题继续保留。",
+      "understanding": "先让观众代入具体处境，再看抽象判断；大小层级说明前提和结论的关系。",
+      "scene": "问题归纳、困难解释、观点递进",
+      "fun": "设计与趣味归纳：先让观众代入具体处境，再看抽象判断；大小层级说明前提和结论的关系。",
+      "visual_observations": {
+        "配色": "蓝底上浅色问题与结论以字阶区分。",
+        "构图与空间": "上方并列两个具体问题，下一行大结论。",
+        "动效方式": "先问题后结论，旧问题保留。",
+        "运动节奏": "具体处境先停读，再增加抽象结论。",
+        "文字与图形设计": "小问题与大结论构成前提和判断层级。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜两个小问题之后补大结论｜配色",
+        "十日谈｜两个小问题之后补大结论｜构图与空间",
+        "十日谈｜两个小问题之后补大结论｜动效方式",
+        "十日谈｜两个小问题之后补大结论｜运动节奏",
+        "十日谈｜两个小问题之后补大结论｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "以自有议题写两个简短具体问题，蓝底中央并列小字显示；停留后在下面加入一条更大的结论，前提保留。保持中心对齐与足够行距，避免结论盖住前提。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "前提结论",
+        "两个问题",
+        "字阶"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c17-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 505.873,
+        "end": 509.309,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c18",
+      "film_id": "decameron",
+      "case_id": "decameron-c18",
+      "title": "奶油底蓝句与橙色原因接力",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "08:38.151–08:43.023",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 518.151,
+        "end": 523.023
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "原因补充、引用解释、观点反转；颜色区分被引用的说法和随后补充的原因，横向接力保持句意关联。"
+      },
+      "observation": "奶油底左边先有蓝色警告标签与引句；右边后来加入橙色“因为我们谁也不是”，左句始终保留。",
+      "understanding": "颜色区分被引用的说法和随后补充的原因，横向接力保持句意关联。",
+      "scene": "原因补充、引用解释、观点反转",
+      "fun": "设计与趣味归纳：颜色区分被引用的说法和随后补充的原因，横向接力保持句意关联。",
+      "visual_observations": {
+        "配色": "奶油底上蓝色引用与橙色原因区分语义角色。",
+        "构图与空间": "左句和右侧原因共享横向重心，保留间距。",
+        "动效方式": "先建立左引句，后加入右原因，前句保持。",
+        "文字与图形设计": "蓝色小签说明语境，蓝引句和橙原因各自成组。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜奶油底蓝句与橙色原因接力｜配色",
+        "十日谈｜奶油底蓝句与橙色原因接力｜构图与空间",
+        "十日谈｜奶油底蓝句与橙色原因接力｜动效方式",
+        "十日谈｜奶油底蓝句与橙色原因接力｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "奶油底先在左侧排蓝色议题小签和引用短句，读清后在右侧补橙色原因句。两组保持同一横向重心，前句不消失。只使用本次真实引文或明确标注的原创文案，最终整组停留。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "原因接力",
+        "蓝橙分工",
+        "奶油底"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c18-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 518.151,
+        "end": 523.023,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c19",
+      "film_id": "decameron",
+      "case_id": "decameron-c19",
+      "title": "小问题牌跨切镜保持",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "08:44.758–08:53.534",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 524.758,
+        "end": 533.534
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "跟进追问、补充问题、轻量提示；问题较轻、不占整页，追问可持续留在角落；不同机位仍有同一个阅读锚点。"
+      },
+      "observation": "左下奶油矩形牌有蓝色边缘、细小花形装饰和短问题；它从主持人侧面跨到嘉宾近景，嘉宾旁又补关键词。",
+      "understanding": "问题较轻、不占整页，追问可持续留在角落；不同机位仍有同一个阅读锚点。",
+      "scene": "跟进追问、补充问题、轻量提示",
+      "fun": "设计与趣味归纳：问题较轻、不占整页，追问可持续留在角落；不同机位仍有同一个阅读锚点。",
+      "visual_observations": {
+        "配色": "奶油色小牌配蓝色细边，局部对比低于人物。",
+        "构图与空间": "小问题牌固定左下，回答关键词另放头侧。",
+        "动效方式": "小牌内容位置保持，机位改变时不随脸漂移。",
+        "文字与图形设计": "一行追问、小花形与蓝边构成轻量组件。",
+        "转场与画面衔接": "同一问题牌跨主持人和嘉宾镜头保持，延续同一追问。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "十日谈｜小问题牌跨切镜保持｜配色",
+        "十日谈｜小问题牌跨切镜保持｜构图与空间",
+        "十日谈｜小问题牌跨切镜保持｜动效方式",
+        "十日谈｜小问题牌跨切镜保持｜文字与图形设计",
+        "十日谈｜小问题牌跨切镜保持｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "做一条奶油小问题牌，蓝色细边和一处小装饰，问题控制一行。固定在左下安全区，切采访角度时保持屏幕位置与内容，嘉宾回答的新重点另放头侧。回答结束再同时收起。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "追问小牌",
+        "跨镜保持",
+        "轻量提示"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c19-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 524.758,
+        "end": 533.534,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c20",
+      "film_id": "decameron",
+      "case_id": "decameron-c20",
+      "title": "主持人小结中的关键词到结论",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "08:57.538–09:16.590",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 537.538,
+        "end": 556.59
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "总结口播、抽象概念解释、观点提炼；同一旁白段分成假设、例子、判断与概括；包装结构跟随信息组织。"
+      },
+      "observation": "主持人正面讲述，左侧先强调“默认”，随后换成关系、工作、困境的累积列表，再补“也许会变得更好”，末段用蓝签概括希望。",
+      "understanding": "同一旁白段分成假设、例子、判断与概括；包装结构跟随信息组织。",
+      "scene": "总结口播、抽象概念解释、观点提炼",
+      "fun": "设计与趣味归纳：同一旁白段分成假设、例子、判断与概括；包装结构跟随信息组织。",
+      "visual_observations": {
+        "构图与空间": "主持人脸侧使用一块固定阅读区，人物画面持续。",
+        "动效方式": "前提词先强调，换为累积例子，再补判断，最后收为主题签。",
+        "运动节奏": "假设、例子、判断、概括分阶段交接，信息密度有变化。",
+        "文字与图形设计": "关键词、例子清单和蓝色小签轮流承担主导。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜主持人小结中的关键词到结论｜构图与空间",
+        "十日谈｜主持人小结中的关键词到结论｜动效方式",
+        "十日谈｜主持人小结中的关键词到结论｜运动节奏",
+        "十日谈｜主持人小结中的关键词到结论｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "在自有总结口播的脸侧预留一块固定区域。先强调一个前提词，再切换为三个具体例子逐项累积；下一行补判断，最后撤去列表，只留下主题小签和核心结论。保持人物画面连续，不为每个词另造B镜。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "总结口播",
+        "假设到结论",
+        "关键词替换"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c20-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 537.538,
+        "end": 556.59,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c21",
+      "film_id": "decameron",
+      "case_id": "decameron-c21",
+      "title": "条件固定，后果逐行增加",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "09:47.654–09:53.327",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 587.654,
+        "end": 593.327
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "解释选择、后果枚举、决策过程；把一个选择的后果堆叠成可见结构；观众同时看到条件和所有后果。"
+      },
+      "observation": "蓝底左侧固定继续工作的条件句，右侧从一条后果增加为两条、三条，每项前有蓝色斜线，末段整组保持。",
+      "understanding": "把一个选择的后果堆叠成可见结构；观众同时看到条件和所有后果。",
+      "scene": "解释选择、后果枚举、决策过程",
+      "fun": "设计与趣味归纳：把一个选择的后果堆叠成可见结构；观众同时看到条件和所有后果。",
+      "visual_observations": {
+        "配色": "蓝色底面统一条件句和后果清单。",
+        "构图与空间": "左侧条件固定，右侧后果逐行增加。",
+        "动效方式": "右侧从一条增到三条，旧项保留。",
+        "运动节奏": "每次只补一项，末段让条件与完整后果一起停读。",
+        "文字与图形设计": "右侧同轴项目与小斜线保持层级和行距。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜条件固定，后果逐行增加｜配色",
+        "十日谈｜条件固定，后果逐行增加｜构图与空间",
+        "十日谈｜条件固定，后果逐行增加｜动效方式",
+        "十日谈｜条件固定，后果逐行增加｜运动节奏",
+        "十日谈｜条件固定，后果逐行增加｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝底设左条件、右后果两区。先给条件与第一项，随后逐行加入第二、第三项，统一左对齐及行距，每项前用细斜线。保留旧项，最终整组停读；只列本次资料支持的后果。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "条件后果",
+        "逐行累积",
+        "决策解释"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c21-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 587.654,
+        "end": 593.327,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c22",
+      "film_id": "decameron",
+      "case_id": "decameron-c22",
+      "title": "访谈实景的暖米色与橙色锚点",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "00:36.970–00:54.121",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 36.97,
+        "end": 54.121
+      },
+      "purpose_ids": [
+        "mood",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "温暖访谈、人物关系、配色参考；低彩大底让皮肤和表情优先可读，橙色小面积提供温度；这是实拍配色参考。"
+      },
+      "observation": "白色沙发、米褐墙面、橙棕抱枕与暖色挂画构成背景，白衣主持人与深灰西装嘉宾一明一暗；礼物书红白外观成为局部亮点。",
+      "understanding": "低彩大底让皮肤和表情优先可读，橙色小面积提供温度；这是实拍配色参考。",
+      "scene": "温暖访谈、人物关系、配色参考",
+      "fun": "设计与趣味归纳：低彩大底让皮肤和表情优先可读，橙色小面积提供温度；这是实拍配色参考。",
+      "visual_observations": {
+        "配色": "大面积米白米褐、中面积深灰、小面积橙棕；红白书为局部亮点。",
+        "整体审美气质": "低彩背景与自然肤色形成温暖、克制的访谈观感；属于审美归纳。",
+        "光影处理": "脸部和背景保留明暗细节，不把全画面统一染橙；实际灯位未核。"
+      },
+      "dimensions": [
+        "配色",
+        "整体审美气质",
+        "光影处理"
+      ],
+      "methods": [
+        "十日谈｜访谈实景的暖米色与橙色锚点｜配色",
+        "十日谈｜访谈实景的暖米色与橙色锚点｜整体审美气质",
+        "十日谈｜访谈实景的暖米色与橙色锚点｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作美术建议：大面积米白与米褐，中等面积深灰服装，小面积橙棕道具形成稳定锚点。保留肤色与墙面细微层次，避免把全部画面统一染橙。此为配色和布景参考，普通实拍不生成复刻提示词。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "暖米色访谈",
+        "橙棕锚点",
+        "配色参考"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c22-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 36.97,
+        "end": 54.121,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c23",
+      "film_id": "decameron",
+      "case_id": "decameron-c23",
+      "title": "蓝底圆角预告窗与大字悬念",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "13:31.311–13:41.522",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 811.311,
+        "end": 821.522
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "系列预告、下一期引导、片尾悬念；用外框区分正片与预告，大字负责悬念、人物反应负责可信度；重点不一次讲完。"
+      },
+      "observation": "蓝底圆角窗装入访谈，左侧竖排“下集预告”保持，内部单人和双人切换；大字从铺垫补出关键词，部分留下问号。",
+      "understanding": "用外框区分正片与预告，大字负责悬念、人物反应负责可信度；重点不一次讲完。",
+      "scene": "系列预告、下一期引导、片尾悬念",
+      "fun": "设计与趣味归纳：用外框区分正片与预告，大字负责悬念、人物反应负责可信度；重点不一次讲完。",
+      "visual_observations": {
+        "配色": "蓝色外底与暖色访谈窗区分正片、预告。",
+        "构图与空间": "窄边栏竖题固定，圆角主窗容纳不同机位。",
+        "动效方式": "大字先铺垫再补关键词，部分用问号留悬念。",
+        "文字与图形设计": "预告竖题为栏目识别，蓝白大字为当前重点。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "十日谈｜蓝底圆角预告窗与大字悬念｜配色",
+        "十日谈｜蓝底圆角预告窗与大字悬念｜构图与空间",
+        "十日谈｜蓝底圆角预告窗与大字悬念｜动效方式",
+        "十日谈｜蓝底圆角预告窗与大字悬念｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝色外底预留窄边栏，竖排标注本次“下集预告”，圆角窗装入自有访谈片段。每句先给铺垫短词，再补一个蓝白重点，最后以准确问题或问号留悬念。内部机位切换时外框保持；避免大字遮住脸。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "下集预告",
+        "蓝底圆角窗",
+        "悬念"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c23-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 811.311,
+        "end": 821.522,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
+      "prompt_available": true
+    },
+    {
+      "id": "decameron-c24",
+      "film_id": "decameron",
+      "case_id": "decameron-c24",
+      "title": "预告叠淡到奶油片尾",
+      "work": "十日谈·人间偏门",
+      "source_range": {
+        "label": "13:41.522–13:46.260",
+        "note": "已保存分析的原片同轴参考区间；非摄影硬切边界",
+        "start": 821.522,
+        "end": 826.26
+      },
+      "purpose_ids": [
+        "process",
+        "mood"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "栏目片尾、系列收束、发布时间；撤去现场与高密度花字，留下系列识别和准确日程；配色回到片头。"
+      },
+      "observation": "预告先给主持人侧面，再叠淡到奶油背景，蓝橙手写节目字标、上线日期和署名排列在中央。",
+      "understanding": "撤去现场与高密度花字，留下系列识别和准确日程；配色回到片头。",
+      "scene": "栏目片尾、系列收束、发布时间",
+      "fun": "设计与趣味归纳：撤去现场与高密度花字，留下系列识别和准确日程；配色回到片头。",
+      "visual_observations": {
+        "视觉风格": "手写外观蓝橙标识与奶油底延续栏目识别。",
+        "配色": "从蓝色预告外底回到奶油色底和蓝橙字标。",
+        "构图与空间": "中央偏上字标，下方日期与署名分层排列。",
+        "文字与图形设计": "栏目名、上线日程与署名形成三个阅读层级；旧日期不作新作内容。",
+        "转场与画面衔接": "由预告窗口叠淡到稳定片尾，撤去高密度花字。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "十日谈｜预告叠淡到奶油片尾｜视觉风格",
+        "十日谈｜预告叠淡到奶油片尾｜配色",
+        "十日谈｜预告叠淡到奶油片尾｜构图与空间",
+        "十日谈｜预告叠淡到奶油片尾｜文字与图形设计",
+        "十日谈｜预告叠淡到奶油片尾｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "用原创蓝橙手写栏目字标，放奶油底中央偏上，下方依次排本次准确发布日期与署名。由预告窗口叠淡进入，最后保持完整片尾，不照抄来源的旧日期、姓名或标识。"
+      },
+      "search_aliases": [
+        "十日谈",
+        "人间偏门",
+        "访谈",
+        "片尾",
+        "奶油底",
+        "蓝橙字标",
+        "叠淡"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/decameron/evidence/decameron-c24-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/decameron-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/decameron.html#decameron-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=decameron&case=decameron-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/decameron/preview-web.mp4",
+        "start": 821.522,
+        "end": 826.26,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《十日谈｜访谈B镜、包装与配色分析》。此前报告记录：源片826.259593秒、3840×2160、29.97fps；已查看全片每2秒源PTS取样413帧、全部231组a/b代表帧，并查看12组重点区间的0.5秒同轴兼容预览PTS序列。231段为测量候选形成的回看段，含次级切镜与镜内包装变化，不是摄影硬切穷尽数。未完成浏览器实时连续播放和交互验收；精确缓动未核。按用户既定偏好不分析声音。 本次发布另从同一原片抽取48张源PTS代表帧并核对，与既有分析对应；参考区间与完整预览保持同一原片时间轴。",
+      "pending": "连续实时动态审看与精确缓动待核；不分析声音；画内事实未经外部核验",
       "prompt_available": true
     },
     {
