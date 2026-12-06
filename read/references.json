@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "67e88f4ab6ad9cef09509d8ed7561e1778e8879e65cd95cc0a64095391396929",
+  "source_digest": "33d06cc25d4e0581254b9ebe8d80089d7cfc0b723e6001be383018fb27d69405",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 588,
+  "entry_count": 610,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1744 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c01",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c01",
+      "title": "操作细节与短词一起建立小情境",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "00:00.000–00:03.800",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 0,
+        "end": 3.8
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众先认出工作，再看到预期结果，为问题出现建立原因。"
+      },
+      "observation": "存储卡、脸、键盘、鼠标和软件时间线交替出现，黑暗工作区里有局部暖光。",
+      "understanding": "观众先认出工作，再看到预期结果，为问题出现建立原因。",
+      "scene": "教程、创作过程或生活记录中表达：操作细节与短词一起建立小情境",
+      "fun": "镜头尺度在物件和人物间切换，关键词依信息更替，不把屏幕内容当装饰。",
+      "visual_observations": {
+        "视觉风格": "存储卡、脸、键盘、鼠标和软件时间线交替出现，黑暗工作区里有局部暖光。",
+        "配色": "白字承托“熬夜/剪好大片”，橙红字标出“拖入/音乐”等动作与对象。",
+        "构图与空间": "白字承托“熬夜/剪好大片”，橙红字标出“拖入/音乐”等动作与对象。",
+        "运动节奏": "镜头尺度在物件和人物间切换，关键词依信息更替，不把屏幕内容当装饰。",
+        "文字与图形设计": "白字承托“熬夜/剪好大片”，橙红字标出“拖入/音乐”等动作与对象。",
+        "转场与画面衔接": "镜头尺度在物件和人物间切换，关键词依信息更替，不把屏幕内容当装饰。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜操作细节与短词一起建立小情境｜视觉风格",
+        "视频质感｜操作细节与短词一起建立小情境｜配色",
+        "视频质感｜操作细节与短词一起建立小情境｜构图与空间",
+        "视频质感｜操作细节与短词一起建立小情境｜运动节奏",
+        "视频质感｜操作细节与短词一起建立小情境｜文字与图形设计",
+        "视频质感｜操作细节与短词一起建立小情境｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "用自有工作素材做3–5个短段：工具特写→操作→屏幕结果；白色陈述词与一处橙红动作词分工。字靠近对应物件，避免遮手和界面关键区域。只借鉴版式与接法，不生成普通实拍。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "操作细节与短词一起建立小情境",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c01-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 0,
+        "end": 3.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c02",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c02",
+      "title": "人物反应放大与灰阶红字",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "00:03.800–00:09.880",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 3.8,
+        "end": 9.88
+      },
+      "purpose_ids": [
+        "emphasize",
+        "mood"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从“发生了什么”转为“这件事让我怎样”，给教程建立情绪入口。"
+      },
+      "observation": "正面戴耳机人物、侧后抓头、脸部局部、器材与灰阶人像形成反应组。",
+      "understanding": "从“发生了什么”转为“这件事让我怎样”，给教程建立情绪入口。",
+      "scene": "教程、创作过程或生活记录中表达：人物反应放大与灰阶红字",
+      "fun": "先看表情，再给更近和更夸张的反应；灰阶人物与大红字替换暖色现场。",
+      "visual_observations": {
+        "视觉风格": "正面戴耳机人物、侧后抓头、脸部局部、器材与灰阶人像形成反应组。",
+        "配色": "前段短白字幕，后段斜排红字跨过灰阶人像，形成情绪递进。",
+        "构图与空间": "前段短白字幕，后段斜排红字跨过灰阶人像，形成情绪递进。",
+        "动效方式": "先看表情，再给更近和更夸张的反应；灰阶人物与大红字替换暖色现场。",
+        "运动节奏": "先看表情，再给更近和更夸张的反应；灰阶人物与大红字替换暖色现场。",
+        "文字与图形设计": "前段短白字幕，后段斜排红字跨过灰阶人像，形成情绪递进。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "视频质感｜人物反应放大与灰阶红字｜视觉风格",
+        "视频质感｜人物反应放大与灰阶红字｜配色",
+        "视频质感｜人物反应放大与灰阶红字｜构图与空间",
+        "视频质感｜人物反应放大与灰阶红字｜动效方式",
+        "视频质感｜人物反应放大与灰阶红字｜运动节奏",
+        "视频质感｜人物反应放大与灰阶红字｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对自有反应镜头先保持原色，再在需要强调的尾段去色，用最多两组红色短词错位进入。文字避开眼睛，最后短停后进入章节。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "人物反应放大与灰阶红字",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c02-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 3.8,
+        "end": 9.88,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c03",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c03",
+      "title": "砖红整版与变尺度片头",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "00:09.880–00:13.520",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 9.88,
+        "end": 13.52
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用短暂离开实拍来声明栏目和章节，观众知道叙事层级变化。"
+      },
+      "observation": "砖红纯底上先后出现“欢迎收看”“今天的声音设计”“声音处理的艺术”。",
+      "understanding": "用短暂离开实拍来声明栏目和章节，观众知道叙事层级变化。",
+      "scene": "教程、创作过程或生活记录中表达：砖红整版与变尺度片头",
+      "fun": "巨大局部字和较小完整标题交替；以尺寸和信息替换组织片头。",
+      "visual_observations": {
+        "视觉风格": "砖红纯底上先后出现“欢迎收看”“今天的声音设计”“声音处理的艺术”。",
+        "配色": "黑字由极大裁切字形到居中小字，纯底给字体充足对比。",
+        "构图与空间": "黑字由极大裁切字形到居中小字，纯底给字体充足对比。",
+        "动效方式": "巨大局部字和较小完整标题交替；以尺寸和信息替换组织片头。",
+        "运动节奏": "巨大局部字和较小完整标题交替；以尺寸和信息替换组织片头。",
+        "文字与图形设计": "黑字由极大裁切字形到居中小字，纯底给字体充足对比。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "视频质感｜砖红整版与变尺度片头｜视觉风格",
+        "视频质感｜砖红整版与变尺度片头｜配色",
+        "视频质感｜砖红整版与变尺度片头｜构图与空间",
+        "视频质感｜砖红整版与变尺度片头｜动效方式",
+        "视频质感｜砖红整版与变尺度片头｜运动节奏",
+        "视频质感｜砖红整版与变尺度片头｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "砖红底黑字。先用一个极大裁切词进入，再缩为居中可读标题，最后留本章主题。每次只改变一个文字层级；准确文字在后期排版，不依靠生成模型写字。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "砖红整版与变尺度片头",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c03-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 9.88,
+        "end": 13.52,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c04",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c04",
+      "title": "桌面物件接管章节标题",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "00:13.520–00:17.880",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 13.52,
+        "end": 17.88
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "标题在现场被“发现”，抽象话题有具体动作入口，带一点小惊喜。"
+      },
+      "observation": "暖色工作空间切向桌面，手把一张原有物件封面移开后露出“消失的音乐”字卡。",
+      "understanding": "标题在现场被“发现”，抽象话题有具体动作入口，带一点小惊喜。",
+      "scene": "教程、创作过程或生活记录中表达：桌面物件接管章节标题",
+      "fun": "总景建立场所，再缩向桌面，移开上层物件后显出下层标题纸。",
+      "visual_observations": {
+        "视觉风格": "暖色工作空间切向桌面，手把一张原有物件封面移开后露出“消失的音乐”字卡。",
+        "材质与纹理": "暖木桌面、绿植、红色灯具与暖白纸张形成真实桌面排版。",
+        "配色": "暖木桌面、绿植、红色灯具与暖白纸张形成真实桌面排版。",
+        "构图与空间": "暖木桌面、绿植、红色灯具与暖白纸张形成真实桌面排版。",
+        "动效方式": "总景建立场所，再缩向桌面，移开上层物件后显出下层标题纸。",
+        "转场与画面衔接": "总景建立场所，再缩向桌面，移开上层物件后显出下层标题纸。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜桌面物件接管章节标题｜视觉风格",
+        "视频质感｜桌面物件接管章节标题｜材质与纹理",
+        "视频质感｜桌面物件接管章节标题｜配色",
+        "视频质感｜桌面物件接管章节标题｜构图与空间",
+        "视频质感｜桌面物件接管章节标题｜动效方式",
+        "视频质感｜桌面物件接管章节标题｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "准备自有俯拍桌面、覆盖物和标题纸：先保留覆盖状态，手把上层物件移出，露出下层大字，再停读。相机和桌面边缘保持一致。普通原片动作仅作接法参考，提示词只用于标题纸与文字包装。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "桌面物件接管章节标题",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c04-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 13.52,
+        "end": 17.88,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c05",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c05",
+      "title": "裁切垫成为解释台面",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "00:17.880–00:19.720",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 17.88,
+        "end": 19.72
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "利用现成桌面承托示意图，保留操作感并增加趣味。"
+      },
+      "observation": "绿色裁切垫上有手、直尺、植物，淡色线框几何体位于操作区。",
+      "understanding": "利用现成桌面承托示意图，保留操作感并增加趣味。",
+      "scene": "教程、创作过程或生活记录中表达：裁切垫成为解释台面",
+      "fun": "手和尺在前景移动，线框与实物共处，具体合成跟踪参数未确认。",
+      "visual_observations": {
+        "视觉风格": "绿色裁切垫上有手、直尺、植物，淡色线框几何体位于操作区。",
+        "材质与纹理": "线框颜色低于真实手部亮度，裁切垫本身的网格帮助理解平面。",
+        "配色": "线框颜色低于真实手部亮度，裁切垫本身的网格帮助理解平面。",
+        "构图与空间": "线框颜色低于真实手部亮度，裁切垫本身的网格帮助理解平面。",
+        "动效方式": "手和尺在前景移动，线框与实物共处，具体合成跟踪参数未确认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "视频质感｜裁切垫成为解释台面｜视觉风格",
+        "视频质感｜裁切垫成为解释台面｜材质与纹理",
+        "视频质感｜裁切垫成为解释台面｜配色",
+        "视频质感｜裁切垫成为解释台面｜构图与空间",
+        "视频质感｜裁切垫成为解释台面｜动效方式"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "在自有俯拍桌面上加一组浅色几何线框。先给实物状态，再把线框放在手部操作附近，保持稳定锚点与合理遮挡；不要凭空增加复杂三维转动。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "裁切垫成为解释台面",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c05-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 17.88,
+        "end": 19.72,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c06",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c06",
+      "title": "人物与操作波形各占一区",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "00:19.720–00:22.680",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 19.72,
+        "end": 22.68
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把抽象操作与人的感受同时摆出，减少来回解释成本。"
+      },
+      "observation": "左侧人脸与右侧绿色波形同时可见，随后回到扶额反应。",
+      "understanding": "把抽象操作与人的感受同时摆出，减少来回解释成本。",
+      "scene": "教程、创作过程或生活记录中表达：人物与操作波形各占一区",
+      "fun": "并置人和界面后，撤去界面回到人物反应，注意力由证据交还给人。",
+      "visual_observations": {
+        "构图与空间": "垂直分区让脸、波形、底部短字幕各有位置。",
+        "动效方式": "并置人和界面后，撤去界面回到人物反应，注意力由证据交还给人。",
+        "运动节奏": "并置人和界面后，撤去界面回到人物反应，注意力由证据交还给人。",
+        "文字与图形设计": "垂直分区让脸、波形、底部短字幕各有位置。",
+        "转场与画面衔接": "并置人和界面后，撤去界面回到人物反应，注意力由证据交还给人。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜人物与操作波形各占一区｜构图与空间",
+        "视频质感｜人物与操作波形各占一区｜动效方式",
+        "视频质感｜人物与操作波形各占一区｜运动节奏",
+        "视频质感｜人物与操作波形各占一区｜文字与图形设计",
+        "视频质感｜人物与操作波形各占一区｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有人脸放左、操作界面放右，先给完整对照，关键区适度放大，讲述完成后撤去界面回到人。脸与波形不要互相覆盖。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "人物与操作波形各占一区",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c06-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 19.72,
+        "end": 22.68,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c07",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c07",
+      "title": "翻开的书页直接写出概念",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "00:25.560–00:28.800",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 25.56,
+        "end": 28.8
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "术语在道具中出现，把知识点转成小动作，避免连续硬字卡。"
+      },
+      "observation": "门边人物翻开书，纸上可见“混响”，最后由强亮画面接入引用窗。",
+      "understanding": "术语在道具中出现，把知识点转成小动作，避免连续硬字卡。",
+      "scene": "教程、创作过程或生活记录中表达：翻开的书页直接写出概念",
+      "fun": "人物和书建立对象关系，翻开露字，亮度覆盖后换到白框引用。",
+      "visual_observations": {
+        "视觉风格": "门边人物翻开书，纸上可见“混响”，最后由强亮画面接入引用窗。",
+        "材质与纹理": "浅色纸页和大号红色手写外观文字，与暖黄房间相配。",
+        "配色": "浅色纸页和大号红色手写外观文字，与暖黄房间相配。",
+        "构图与空间": "浅色纸页和大号红色手写外观文字，与暖黄房间相配。",
+        "动效方式": "人物和书建立对象关系，翻开露字，亮度覆盖后换到白框引用。",
+        "转场与画面衔接": "人物和书建立对象关系，翻开露字，亮度覆盖后换到白框引用。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜翻开的书页直接写出概念｜视觉风格",
+        "视频质感｜翻开的书页直接写出概念｜材质与纹理",
+        "视频质感｜翻开的书页直接写出概念｜配色",
+        "视频质感｜翻开的书页直接写出概念｜构图与空间",
+        "视频质感｜翻开的书页直接写出概念｜动效方式",
+        "视频质感｜翻开的书页直接写出概念｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "在自有书页上后期合成两字主题，先遮住再翻开露出。转场只让亮度短暂覆盖，再接入案例窗；不要把强亮过渡当成多次硬切。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "翻开的书页直接写出概念",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c07-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 25.56,
+        "end": 28.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c08",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c08",
+      "title": "灰阶引用与紫青柔化外底",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "00:28.800–00:35.240",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 28.8,
+        "end": 35.24
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "不同来源画面有统一容器，同时清楚说明它是一条示例。"
+      },
+      "observation": "灰阶人物影像在白细框内播放，外层紫、青、黄柔化色块保留。",
+      "understanding": "不同来源画面有统一容器，同时清楚说明它是一条示例。",
+      "scene": "教程、创作过程或生活记录中表达：灰阶引用与紫青柔化外底",
+      "fun": "外框位置稳定，内部人物与取景变化，外底的精确动态速度未核。",
+      "visual_observations": {
+        "视觉风格": "灰阶人物影像在白细框内播放，外层紫、青、黄柔化色块保留。",
+        "材质与纹理": "白边隔开引用与课程现场；内层黑白、外层高彩形成两层阅读。",
+        "配色": "白边隔开引用与课程现场；内层黑白、外层高彩形成两层阅读。",
+        "构图与空间": "白边隔开引用与课程现场；内层黑白、外层高彩形成两层阅读。",
+        "文字与图形设计": "白边隔开引用与课程现场；内层黑白、外层高彩形成两层阅读。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "视频质感｜灰阶引用与紫青柔化外底｜视觉风格",
+        "视频质感｜灰阶引用与紫青柔化外底｜材质与纹理",
+        "视频质感｜灰阶引用与紫青柔化外底｜配色",
+        "视频质感｜灰阶引用与紫青柔化外底｜构图与空间",
+        "视频质感｜灰阶引用与紫青柔化外底｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "做紫青黄柔化外底，将自有灰阶案例放在白细边横窗，保持完整画幅；字幕在外层另排。用统一窗口连接不同段落，不强加内部运镜。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "灰阶引用与紫青柔化外底",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c08-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 28.8,
+        "end": 35.24,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c09",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c09",
+      "title": "界面演示保留讲述小窗",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "00:35.240–00:43.480",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 35.24,
+        "end": 43.48
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "操作步骤与讲述者同时可见，减少理解中断。"
+      },
+      "observation": "绿色音轨和软件菜单成为主画面，人像小窗在右下持续可见。",
+      "understanding": "操作步骤与讲述者同时可见，减少理解中断。",
+      "scene": "教程、创作过程或生活记录中表达：界面演示保留讲述小窗",
+      "fun": "波形和菜单状态轮换，小窗不随主界面切换而消失。",
+      "visual_observations": {
+        "构图与空间": "白边小窗与深色界面分离，底部短字幕保留。",
+        "动效方式": "波形和菜单状态轮换，小窗不随主界面切换而消失。",
+        "文字与图形设计": "白边小窗与深色界面分离，底部短字幕保留。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "视频质感｜界面演示保留讲述小窗｜构图与空间",
+        "视频质感｜界面演示保留讲述小窗｜动效方式",
+        "视频质感｜界面演示保留讲述小窗｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "把自有屏幕录制放主区，人像放右下安全区，设细白边。只放大正在讲的操作范围，避免头像挡住参数或菜单。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "界面演示保留讲述小窗",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c09-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 35.24,
+        "end": 43.48,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c10",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c10",
+      "title": "网格底缩窗再用箭头点题",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "00:58.920–01:03.440",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 58.92,
+        "end": 63.44
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先说明对象在哪里，再指出需要看的参数，层级比全屏堆字清楚。"
+      },
+      "observation": "效果器界面缩在灰色网格底上，人像仍在右下，随后出现白色粗箭头指向蓝色曲线。",
+      "understanding": "先说明对象在哪里，再指出需要看的参数，层级比全屏堆字清楚。",
+      "scene": "教程、创作过程或生活记录中表达：网格底缩窗再用箭头点题",
+      "fun": "先完整呈现界面，再把箭头加入目标位置，停住让观众定位。",
+      "visual_observations": {
+        "视觉风格": "效果器界面缩在灰色网格底上，人像仍在右下，随后出现白色粗箭头指向蓝色曲线。",
+        "材质与纹理": "网格底是中性解释层；白箭头黑边与界面色彩分离。",
+        "配色": "网格底是中性解释层；白箭头黑边与界面色彩分离。",
+        "构图与空间": "网格底是中性解释层；白箭头黑边与界面色彩分离。",
+        "动效方式": "先完整呈现界面，再把箭头加入目标位置，停住让观众定位。",
+        "运动节奏": "先完整呈现界面，再把箭头加入目标位置，停住让观众定位。",
+        "文字与图形设计": "网格底是中性解释层；白箭头黑边与界面色彩分离。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "视频质感｜网格底缩窗再用箭头点题｜视觉风格",
+        "视频质感｜网格底缩窗再用箭头点题｜材质与纹理",
+        "视频质感｜网格底缩窗再用箭头点题｜配色",
+        "视频质感｜网格底缩窗再用箭头点题｜构图与空间",
+        "视频质感｜网格底缩窗再用箭头点题｜动效方式",
+        "视频质感｜网格底缩窗再用箭头点题｜运动节奏",
+        "视频质感｜网格底缩窗再用箭头点题｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "浅灰网格底，保留一张自有界面截图和人像小窗。先整体出现，再用一支白色黑边箭头标出唯一目标。停读后连同箭头一起退场。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "网格底缩窗再用箭头点题",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c10-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 58.92,
+        "end": 63.44,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c11",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c11",
+      "title": "同一网格位置比较波形状态",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "01:03.440–01:08.120",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 63.44,
+        "end": 68.12
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用同一位置的前后状态替换表达变化，视觉比较不靠记忆。"
+      },
+      "observation": "中央先为蓝色单波形窗，随后换成上下绿色双轨窗口，斜向包络清楚可见。",
+      "understanding": "用同一位置的前后状态替换表达变化，视觉比较不靠记忆。",
+      "scene": "教程、创作过程或生活记录中表达：同一网格位置比较波形状态",
+      "fun": "先展示单状态，再替换另一状态；此处不根据波形推断听感。",
+      "visual_observations": {
+        "配色": "外层网格不动，内部颜色、轨道数和包络形状区分状态。",
+        "构图与空间": "外层网格不动，内部颜色、轨道数和包络形状区分状态。",
+        "动效方式": "先展示单状态，再替换另一状态；此处不根据波形推断听感。",
+        "运动节奏": "先展示单状态，再替换另一状态；此处不根据波形推断听感。",
+        "文字与图形设计": "外层网格不动，内部颜色、轨道数和包络形状区分状态。",
+        "转场与画面衔接": "先展示单状态，再替换另一状态；此处不根据波形推断听感。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜同一网格位置比较波形状态｜配色",
+        "视频质感｜同一网格位置比较波形状态｜构图与空间",
+        "视频质感｜同一网格位置比较波形状态｜动效方式",
+        "视频质感｜同一网格位置比较波形状态｜运动节奏",
+        "视频质感｜同一网格位置比较波形状态｜文字与图形设计",
+        "视频质感｜同一网格位置比较波形状态｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "将两张自有前后状态截图统一尺度与锚点。先展示A，换B时保持主体位置，补一个简短状态标签；需要时停回A确认差异。只描述画面，不写未经试听的声音结论。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "同一网格位置比较波形状态",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c11-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 63.44,
+        "end": 68.12,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c12",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c12",
+      "title": "红底章节之后留一个断字",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "01:08.120–01:13.160",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 68.12,
+        "end": 73.16
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把“停顿”做成能看见的信息减少，让观众有一次视觉换气。"
+      },
+      "observation": "红底黑字TWO之后出现“停顿的艺术”，再进入渐变底竖窗，最后只留白色“断”。",
+      "understanding": "把“停顿”做成能看见的信息减少，让观众有一次视觉换气。",
+      "scene": "教程、创作过程或生活记录中表达：红底章节之后留一个断字",
+      "fun": "整版大字→可读主题→案例→单字，四种密度形成变化。",
+      "visual_observations": {
+        "视觉风格": "红底黑字TWO之后出现“停顿的艺术”，再进入渐变底竖窗，最后只留白色“断”。",
+        "配色": "红黑大字声明章节，渐变底单白字撤掉大量信息。",
+        "构图与空间": "红黑大字声明章节，渐变底单白字撤掉大量信息。",
+        "动效方式": "整版大字→可读主题→案例→单字，四种密度形成变化。",
+        "运动节奏": "整版大字→可读主题→案例→单字，四种密度形成变化。",
+        "文字与图形设计": "红黑大字声明章节，渐变底单白字撤掉大量信息。",
+        "转场与画面衔接": "整版大字→可读主题→案例→单字，四种密度形成变化。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜红底章节之后留一个断字｜视觉风格",
+        "视频质感｜红底章节之后留一个断字｜配色",
+        "视频质感｜红底章节之后留一个断字｜构图与空间",
+        "视频质感｜红底章节之后留一个断字｜动效方式",
+        "视频质感｜红底章节之后留一个断字｜运动节奏",
+        "视频质感｜红底章节之后留一个断字｜文字与图形设计",
+        "视频质感｜红底章节之后留一个断字｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作先用整版编号，再换短主题；案例结束撤去图片，仅留一个关键词。不要在单字出现时继续叠加图标或长字幕，保持短暂阅读空隙。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "红底章节之后留一个断字",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c12-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 68.12,
+        "end": 73.16,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c13",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c13",
+      "title": "网格纸统一竖屏碎片",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "01:28.960–01:33.120",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 88.96,
+        "end": 93.12
+      },
+      "purpose_ids": [
+        "introduce",
+        "compare"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "多条风格不同的案例可以快速浏览而不显散乱。"
+      },
+      "observation": "户外、鞋部、细工具、人物等短素材进入相同细黑边竖框。",
+      "understanding": "多条风格不同的案例可以快速浏览而不显散乱。",
+      "scene": "教程、创作过程或生活记录中表达：网格纸统一竖屏碎片",
+      "fun": "内容频繁替换但窗口位置不变，内部动势与外框稳定形成对照。",
+      "visual_observations": {
+        "视觉风格": "户外、鞋部、细工具、人物等短素材进入相同细黑边竖框。",
+        "材质与纹理": "纸网格大底吸收素材比例差异，框外留白稳定。",
+        "构图与空间": "纸网格大底吸收素材比例差异，框外留白稳定。",
+        "运动节奏": "内容频繁替换但窗口位置不变，内部动势与外框稳定形成对照。",
+        "文字与图形设计": "纸网格大底吸收素材比例差异，框外留白稳定。",
+        "转场与画面衔接": "内容频繁替换但窗口位置不变，内部动势与外框稳定形成对照。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜网格纸统一竖屏碎片｜视觉风格",
+        "视频质感｜网格纸统一竖屏碎片｜材质与纹理",
+        "视频质感｜网格纸统一竖屏碎片｜构图与空间",
+        "视频质感｜网格纸统一竖屏碎片｜运动节奏",
+        "视频质感｜网格纸统一竖屏碎片｜文字与图形设计",
+        "视频质感｜网格纸统一竖屏碎片｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "固定竖框位置与大小，依次放入自有短素材；每段只展示一个动作或结果，保持外底和边框，接法按动作起落剪。提示词只控制容器和图文，不生成普通实拍。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "网格纸统一竖屏碎片",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c13-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 88.96,
+        "end": 93.12,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c14",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c14",
+      "title": "生活片段用同一方框串起来",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "01:33.120–01:40.880",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 93.12,
+        "end": 100.88
+      },
+      "purpose_ids": [
+        "mood",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "细节共同建立生活状态，B镜承担人物与环境的补充。"
+      },
+      "observation": "室内物件、钥匙、咖啡角、照片纸条、挂饰、窗边阅读和沙发人物组成一串生活引用。",
+      "understanding": "细节共同建立生活状态，B镜承担人物与环境的补充。",
+      "scene": "教程、创作过程或生活记录中表达：生活片段用同一方框串起来",
+      "fun": "不同尺度与室内外素材交替，短静物间插入人物与空间。",
+      "visual_observations": {
+        "视觉风格": "室内物件、钥匙、咖啡角、照片纸条、挂饰、窗边阅读和沙发人物组成一串生活引用。",
+        "材质与纹理": "黑细边方窗与浅灰网格保持；木色、窗光与生活物件让内容有共同气质。",
+        "配色": "黑细边方窗与浅灰网格保持；木色、窗光与生活物件让内容有共同气质。",
+        "构图与空间": "黑细边方窗与浅灰网格保持；木色、窗光与生活物件让内容有共同气质。",
+        "运动节奏": "不同尺度与室内外素材交替，短静物间插入人物与空间。",
+        "整体审美气质": "审美归纳：细节共同建立生活状态，B镜承担人物与环境的补充。",
+        "转场与画面衔接": "不同尺度与室内外素材交替，短静物间插入人物与空间。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜生活片段用同一方框串起来｜视觉风格",
+        "视频质感｜生活片段用同一方框串起来｜材质与纹理",
+        "视频质感｜生活片段用同一方框串起来｜配色",
+        "视频质感｜生活片段用同一方框串起来｜构图与空间",
+        "视频质感｜生活片段用同一方框串起来｜运动节奏",
+        "视频质感｜生活片段用同一方框串起来｜整体审美气质",
+        "视频质感｜生活片段用同一方框串起来｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "选自有同一生活主题的物件、空间、人物三类素材，按“物件→环境→人物→细节”组织。统一外框和字幕位置，不只按色彩好看拼接；普通实拍不生成提示词。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "生活片段用同一方框串起来",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c14-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 93.12,
+        "end": 100.88,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c15",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c15",
+      "title": "高密度闪切之后主动留黑",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "01:42.000–01:50.240",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 102,
+        "end": 110.24
+      },
+      "purpose_ids": [
+        "emphasize",
+        "mood"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "节奏有密有疏，前段吸引注意，黑场和宽景给结果停留。"
+      },
+      "observation": "眼睛、海报、亮线、生活细节快速替换，随后黑底极小字，再回到较宽的卧室画面。",
+      "understanding": "节奏有密有疏，前段吸引注意，黑场和宽景给结果停留。",
+      "scene": "教程、创作过程或生活记录中表达：高密度闪切之后主动留黑",
+      "fun": "前段多个检测单元仅0.12–0.32秒；黑字卡保持约0.8秒，再用空间镜头收束。",
+      "visual_observations": {
+        "构图与空间": "网格外底与细黑框稳定，小英文始终在图像中线附近；黑场撤掉主体信息。",
+        "动效方式": "前段多个检测单元仅0.12–0.32秒；黑字卡保持约0.8秒，再用空间镜头收束。",
+        "运动节奏": "前段多个检测单元仅0.12–0.32秒；黑字卡保持约0.8秒，再用空间镜头收束。",
+        "文字与图形设计": "网格外底与细黑框稳定，小英文始终在图像中线附近；黑场撤掉主体信息。",
+        "转场与画面衔接": "前段多个检测单元仅0.12–0.32秒；黑字卡保持约0.8秒，再用空间镜头收束。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜高密度闪切之后主动留黑｜构图与空间",
+        "视频质感｜高密度闪切之后主动留黑｜动效方式",
+        "视频质感｜高密度闪切之后主动留黑｜运动节奏",
+        "视频质感｜高密度闪切之后主动留黑｜文字与图形设计",
+        "视频质感｜高密度闪切之后主动留黑｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对自有片段保留一个稳定文字锚点，连续短切后移去全部图片，仅留一句小字，再接较宽空间镜头。具体时长按内容可读性调整，别把均匀快切当全片节奏。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "高密度闪切之后主动留黑",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c15-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 102,
+        "end": 110.24,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c16",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c16",
+      "title": "圆形亮区集中到物件",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "01:43.480–01:45.840",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 103.48,
+        "end": 105.84
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "在素材很多的生活画面中指定观众应注意的对象。"
+      },
+      "observation": "玻璃罐在方框内居中偏左，亮圆区域落在罐体，外围压暗，随后切到标签细节。",
+      "understanding": "在素材很多的生活画面中指定观众应注意的对象。",
+      "scene": "教程、创作过程或生活记录中表达：圆形亮区集中到物件",
+      "fun": "从完整物件到标签局部，圆外暗化把目光限制在主题物。",
+      "visual_observations": {
+        "配色": "圆形亮区与玻璃反光叠合，外框、网格和细小文字继续保留。",
+        "构图与空间": "圆形亮区与玻璃反光叠合，外框、网格和细小文字继续保留。",
+        "动效方式": "从完整物件到标签局部，圆外暗化把目光限制在主题物。",
+        "光影处理": "圆形亮区与玻璃反光叠合，外框、网格和细小文字继续保留。",
+        "转场与画面衔接": "从完整物件到标签局部，圆外暗化把目光限制在主题物。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜圆形亮区集中到物件｜配色",
+        "视频质感｜圆形亮区集中到物件｜构图与空间",
+        "视频质感｜圆形亮区集中到物件｜动效方式",
+        "视频质感｜圆形亮区集中到物件｜光影处理",
+        "视频质感｜圆形亮区集中到物件｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "在自有静物画面上做柔边圆形亮区，圆外压暗；锚点锁定目标物，随后接目标细节。圆形只承担强调，不凭空让实物运动。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "圆形亮区集中到物件",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c16-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 103.48,
+        "end": 105.84,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c17",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c17",
+      "title": "绿黄章节卡与夜景主题横窗",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "01:50.240–01:52.320",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 110.24,
+        "end": 112.32
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "通过章节色与画幅同时改变，提示进入新部分。"
+      },
+      "observation": "荧光绿底上巨大黄字THREE，随后绿条承托夜景，两侧分别放“声音的”“空间设计”。",
+      "understanding": "通过章节色与画幅同时改变，提示进入新部分。",
+      "scene": "教程、创作过程或生活记录中表达：绿黄章节卡与夜景主题横窗",
+      "fun": "大编号整版先断开前章，再给横向真实画面和主题词。",
+      "visual_observations": {
+        "视觉风格": "荧光绿底上巨大黄字THREE，随后绿条承托夜景，两侧分别放“声音的”“空间设计”。",
+        "配色": "绿黄整版与蓝色夜景形成强烈配色转换。",
+        "构图与空间": "绿黄整版与蓝色夜景形成强烈配色转换。",
+        "动效方式": "大编号整版先断开前章，再给横向真实画面和主题词。",
+        "运动节奏": "大编号整版先断开前章，再给横向真实画面和主题词。",
+        "文字与图形设计": "绿黄整版与蓝色夜景形成强烈配色转换。",
+        "转场与画面衔接": "大编号整版先断开前章，再给横向真实画面和主题词。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜绿黄章节卡与夜景主题横窗｜视觉风格",
+        "视频质感｜绿黄章节卡与夜景主题横窗｜配色",
+        "视频质感｜绿黄章节卡与夜景主题横窗｜构图与空间",
+        "视频质感｜绿黄章节卡与夜景主题横窗｜动效方式",
+        "视频质感｜绿黄章节卡与夜景主题横窗｜运动节奏",
+        "视频质感｜绿黄章节卡与夜景主题横窗｜文字与图形设计",
+        "视频质感｜绿黄章节卡与夜景主题横窗｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "用绿黄整版编号做章节锚点，再换自有夜景横窗，上下绿条保留。两个主题词分列留白，避免压在最亮建筑上。配色仅为视觉近似，不称官方色值。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "绿黄章节卡与夜景主题横窗",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c17-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 110.24,
+        "end": 112.32,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c18",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c18",
+      "title": "术语先单独出现再并列补齐",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "02:02.200–02:04.960",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 122.2,
+        "end": 124.96
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "概念关系有先后，观众只需在原知识上加一项。"
+      },
+      "observation": "网格底先给橙红“空间感”，随后补入“纵深感”，前词保留。",
+      "understanding": "概念关系有先后，观众只需在原知识上加一项。",
+      "scene": "教程、创作过程或生活记录中表达：术语先单独出现再并列补齐",
+      "fun": "第一词成立后再加第二词，增加信息而不替换已读部分。",
+      "visual_observations": {
+        "视觉风格": "网格底先给橙红“空间感”，随后补入“纵深感”，前词保留。",
+        "配色": "中轴文字由单词组变成并列词组，底部字幕是次级层。",
+        "构图与空间": "中轴文字由单词组变成并列词组，底部字幕是次级层。",
+        "动效方式": "第一词成立后再加第二词，增加信息而不替换已读部分。",
+        "运动节奏": "第一词成立后再加第二词，增加信息而不替换已读部分。",
+        "文字与图形设计": "中轴文字由单词组变成并列词组，底部字幕是次级层。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "视频质感｜术语先单独出现再并列补齐｜视觉风格",
+        "视频质感｜术语先单独出现再并列补齐｜配色",
+        "视频质感｜术语先单独出现再并列补齐｜构图与空间",
+        "视频质感｜术语先单独出现再并列补齐｜动效方式",
+        "视频质感｜术语先单独出现再并列补齐｜运动节奏",
+        "视频质感｜术语先单独出现再并列补齐｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "灰色网格底，先放一个橙红术语，停读后在右边加入关联术语，旧词不动。最后共同保持；文字够大，底部解释与主词之间留空。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "术语先单独出现再并列补齐",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c18-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 122.2,
+        "end": 124.96,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c19",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c19",
+      "title": "影像与示意图同时给证据",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "01:57.320–02:01.400",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 117.32,
+        "end": 121.4
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众既看到效果也看到解释结构，适合过程、机制、位置关系。"
+      },
+      "observation": "竖向窗上层是影像，中层为绿色点阵空间示意，下层为参数区；网格底包围外窗。",
+      "understanding": "观众既看到效果也看到解释结构，适合过程、机制、位置关系。",
+      "scene": "教程、创作过程或生活记录中表达：影像与示意图同时给证据",
+      "fun": "上层画面变化，下层结构持续，形成结果和原理并置。",
+      "visual_observations": {
+        "视觉风格": "竖向窗上层是影像，中层为绿色点阵空间示意，下层为参数区；网格底包围外窗。",
+        "配色": "三层对齐同一轴，颜色让绿色示意图与灰色参数区区分。",
+        "构图与空间": "三层对齐同一轴，颜色让绿色示意图与灰色参数区区分。",
+        "动效方式": "上层画面变化，下层结构持续，形成结果和原理并置。",
+        "文字与图形设计": "三层对齐同一轴，颜色让绿色示意图与灰色参数区区分。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "视频质感｜影像与示意图同时给证据｜视觉风格",
+        "视频质感｜影像与示意图同时给证据｜配色",
+        "视频质感｜影像与示意图同时给证据｜构图与空间",
+        "视频质感｜影像与示意图同时给证据｜动效方式",
+        "视频质感｜影像与示意图同时给证据｜文字与图形设计"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "将自有结果画面、对应示意图和简短参数分三层对齐。上层先承担观看，中层指出关系，下层保留最少说明；图示必须与上方内容真的对应。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "影像与示意图同时给证据",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c19-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 117.32,
+        "end": 121.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c20",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c20",
+      "title": "黑白穿衣B镜按动作对象推进",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "02:14.640–02:31.680",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 134.64,
+        "end": 151.68
+      },
+      "purpose_ids": [
+        "mood",
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "通过具体准备过程传达人物状态，比随机插入漂亮特写更有组织。"
+      },
+      "observation": "唱针和唱片纹理之后，背面整理衣领、领巾、扣纽扣、外套、下颌和手触颈侧连续出现。",
+      "understanding": "通过具体准备过程传达人物状态，比随机插入漂亮特写更有组织。",
+      "scene": "教程、创作过程或生活记录中表达：黑白穿衣B镜按动作对象推进",
+      "fun": "器物→人物整体动作→局部接触→手持小瓶，动作对象逐项推进，未证明完整一镜动作路径。",
+      "visual_observations": {
+        "视觉风格": "唱针和唱片纹理之后，背面整理衣领、领巾、扣纽扣、外套、下颌和手触颈侧连续出现。",
+        "材质与纹理": "黑白统一人物、布料与器物，侧光和浅景深让接触处突出，左上短状态字跨镜保持。",
+        "配色": "黑白统一人物、布料与器物，侧光和浅景深让接触处突出，左上短状态字跨镜保持。",
+        "构图与空间": "黑白统一人物、布料与器物，侧光和浅景深让接触处突出，左上短状态字跨镜保持。",
+        "运动节奏": "器物→人物整体动作→局部接触→手持小瓶，动作对象逐项推进，未证明完整一镜动作路径。",
+        "整体审美气质": "审美归纳：通过具体准备过程传达人物状态，比随机插入漂亮特写更有组织。",
+        "文字与图形设计": "黑白统一人物、布料与器物，侧光和浅景深让接触处突出，左上短状态字跨镜保持。",
+        "光影处理": "黑白统一人物、布料与器物，侧光和浅景深让接触处突出，左上短状态字跨镜保持。",
+        "转场与画面衔接": "器物→人物整体动作→局部接触→手持小瓶，动作对象逐项推进，未证明完整一镜动作路径。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜黑白穿衣B镜按动作对象推进｜视觉风格",
+        "视频质感｜黑白穿衣B镜按动作对象推进｜材质与纹理",
+        "视频质感｜黑白穿衣B镜按动作对象推进｜配色",
+        "视频质感｜黑白穿衣B镜按动作对象推进｜构图与空间",
+        "视频质感｜黑白穿衣B镜按动作对象推进｜运动节奏",
+        "视频质感｜黑白穿衣B镜按动作对象推进｜整体审美气质",
+        "视频质感｜黑白穿衣B镜按动作对象推进｜文字与图形设计",
+        "视频质感｜黑白穿衣B镜按动作对象推进｜光影处理",
+        "视频质感｜黑白穿衣B镜按动作对象推进｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有实拍按“准备对象→操作→局部完成→下一步”剪辑，保持衣物状态、动作方向与接触点连续。统一黑白明暗，左上只保留必要标签。本卡提供剪辑逻辑和文字包装提示，不为普通实拍生成复刻指令。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "黑白穿衣B镜按动作对象推进",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c20-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 134.64,
+        "end": 151.68,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c21",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c21",
+      "title": "俯拍摆盘逐项累积到完成态",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "02:34.440–02:43.600",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 154.44,
+        "end": 163.6
+      },
+      "purpose_ids": [
+        "explain",
+        "mood",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "表现情绪与氛围",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把“准备好一件事”做成能跟随的过程，累积状态兼具理解和仪式感。"
+      },
+      "observation": "花盘、浅色餐巾、玻璃器皿、刀叉与花朵在同一花纹桌布上逐项加入或整理，最后给盘纹特写。",
+      "understanding": "把“准备好一件事”做成能跟随的过程，累积状态兼具理解和仪式感。",
+      "scene": "教程、创作过程或生活记录中表达：俯拍摆盘逐项累积到完成态",
+      "fun": "先放大物件，再铺中层，再加小配件，最后局部特写确认完成。",
+      "visual_observations": {
+        "视觉风格": "花盘、浅色餐巾、玻璃器皿、刀叉与花朵在同一花纹桌布上逐项加入或整理，最后给盘纹特写。",
+        "材质与纹理": "盘、餐巾是主要亮面，深色桌布承托，刀叉方向和花朵位置构成空间锚点。",
+        "配色": "盘、餐巾是主要亮面，深色桌布承托，刀叉方向和花朵位置构成空间锚点。",
+        "构图与空间": "盘、餐巾是主要亮面，深色桌布承托，刀叉方向和花朵位置构成空间锚点。",
+        "运动节奏": "先放大物件，再铺中层，再加小配件，最后局部特写确认完成。",
+        "整体审美气质": "审美归纳：把“准备好一件事”做成能跟随的过程，累积状态兼具理解和仪式感。",
+        "光影处理": "盘、餐巾是主要亮面，深色桌布承托，刀叉方向和花朵位置构成空间锚点。",
+        "转场与画面衔接": "先放大物件，再铺中层，再加小配件，最后局部特写确认完成。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "整体审美气质",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜俯拍摆盘逐项累积到完成态｜视觉风格",
+        "视频质感｜俯拍摆盘逐项累积到完成态｜材质与纹理",
+        "视频质感｜俯拍摆盘逐项累积到完成态｜配色",
+        "视频质感｜俯拍摆盘逐项累积到完成态｜构图与空间",
+        "视频质感｜俯拍摆盘逐项累积到完成态｜运动节奏",
+        "视频质感｜俯拍摆盘逐项累积到完成态｜整体审美气质",
+        "视频质感｜俯拍摆盘逐项累积到完成态｜光影处理",
+        "视频质感｜俯拍摆盘逐项累积到完成态｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "剪自有同一桌面的准备素材。按大物→中层→小配件→完成细节组织，每镜继承已摆好的物件，保持桌布、投影与方向。只给后期统一黑白和状态标签的包装提示，不生成摆盘实拍。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "俯拍摆盘逐项累积到完成态",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c21-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 154.44,
+        "end": 163.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
+      "prompt_available": true
+    },
+    {
+      "id": "creative-three-c22",
+      "film_id": "creative-three",
+      "case_id": "creative-three-c22",
+      "title": "黑场保留状态字作为段落落点",
+      "work": "3个提升视频质感必备创意短片",
+      "source_range": {
+        "label": "02:43.600–02:45.360",
+        "note": "原片同轴参考区间；86回看单元非摄影硬切穷尽数",
+        "start": 163.6,
+        "end": 165.36
+      },
+      "purpose_ids": [
+        "emphasize",
+        "mood"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "通过信息减少收束一个长例子，观众获得回到解释的缓冲。"
+      },
+      "observation": "盘子特写之后图像退出，剩黑底、左上状态字和底部小字幕。",
+      "understanding": "通过信息减少收束一个长例子，观众获得回到解释的缓冲。",
+      "scene": "教程、创作过程或生活记录中表达：黑场保留状态字作为段落落点",
+      "fun": "主体图像撤掉而文字暂留，再切回暖色讲述者。",
+      "visual_observations": {
+        "配色": "画面大部分为空，少量字位保持前面的空间锚点。",
+        "构图与空间": "画面大部分为空，少量字位保持前面的空间锚点。",
+        "动效方式": "主体图像撤掉而文字暂留，再切回暖色讲述者。",
+        "运动节奏": "主体图像撤掉而文字暂留，再切回暖色讲述者。",
+        "文字与图形设计": "画面大部分为空，少量字位保持前面的空间锚点。",
+        "转场与画面衔接": "主体图像撤掉而文字暂留，再切回暖色讲述者。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "视频质感｜黑场保留状态字作为段落落点｜配色",
+        "视频质感｜黑场保留状态字作为段落落点｜构图与空间",
+        "视频质感｜黑场保留状态字作为段落落点｜动效方式",
+        "视频质感｜黑场保留状态字作为段落落点｜运动节奏",
+        "视频质感｜黑场保留状态字作为段落落点｜文字与图形设计",
+        "视频质感｜黑场保留状态字作为段落落点｜转场与画面衔接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "示例结束后撤图保留极少文字，短停再回讲述。黑场用于结束一次明确的内容，不在每个小切点反复使用；本次不推断声音是否同步停止。"
+      },
+      "search_aliases": [
+        "声音处理教程",
+        "3个提升视频质感",
+        "黑场保留状态字作为段落落点",
+        "创意B镜",
+        "包装节奏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/evidence/creative-three-c22-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/creative-three-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/creative-three.html#creative-three-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=creative-three&case=creative-three-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/creative-three/preview-web.mp4",
+        "start": 163.6,
+        "end": 165.36,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片实测186.640秒，2880×2160，25fps，SHA-256为7b7ca270af5736a259097238b500fd1efbde49757252532cc7c093c1a10e1152。全片每1秒187帧、目标0.5秒、实取每0.52秒359帧源PTS序列与全部86组a/b代表帧做视觉核对；测量边界为回看单元，保留检测原始证据，不宣称86个真实硬切。普通实拍不生成提示词。浏览器本地播放受限，未完成实时连续审看和前端交互验收；不分析声音。",
+      "pending": "实时连续动态、精确缓动与引用来源待核；不分析声音",
       "prompt_available": true
     },
     {
