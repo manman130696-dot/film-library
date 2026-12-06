@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "bdf8fd98fdf003aa8c84132cfbee0a2eadd2e055d8314778d2fa432d974945a9",
+  "source_digest": "3f77d5828342235e0c7775612f439c03a1e8f91504d48a03e56c7b8fc8f373e5",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 549,
+  "entry_count": 561,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,856 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "dark-deco-c01",
+      "film_id": "dark-deco",
+      "case_id": "dark-deco-c01",
+      "title": "红、紫、黑：把城市变成压迫性的峡谷",
+      "work": "Dark Deco｜暗黑装饰艺术",
+      "source_range": {
+        "label": "00:00.000–00:11.000",
+        "note": "已保存专题分析的参考窗口；非逐帧确认切点",
+        "start": 0,
+        "end": 11
+      },
+      "purpose_ids": [
+        "mood",
+        "compare"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合表达都市压力、制度庞大、人物渺小。新作可把左右大楼换为文件、账单或商品盒，保留峡谷与远端消失点。；黑色构成主体体积，红色划开建筑面，紫色留下深度；小面积亮窗给出尺度。"
+      },
+      "observation": "黑红建筑围住紫色天空，细小黄窗散落其中；道路光带向深处收拢。建筑的竖线与尖顶比街面细节更突出。",
+      "understanding": "黑色构成主体体积，红色划开建筑面，紫色留下深度；小面积亮窗给出尺度。",
+      "scene": "适合表达都市压力、制度庞大、人物渺小。新作可把左右大楼换为文件、账单或商品盒，保留峡谷与远端消失点。",
+      "fun": "黑色构成主体体积，红色划开建筑面，紫色留下深度；小面积亮窗给出尺度。（视觉设计归纳）",
+      "visual_observations": {
+        "视觉风格": "黑红建筑围住紫色天空，细小黄窗散落其中；道路光带向深处收拢。建筑的竖线与尖顶比街面细节更突出。",
+        "配色": "黑色构成主体体积，红色划开建筑面，紫色留下深度；小面积亮窗给出尺度。 具体色值仅见报告建议色板，未当作实测标准。",
+        "构图与空间": "黑红建筑围住紫色天空，细小黄窗散落其中；道路光带向深处收拢。建筑的竖线与尖顶比街面细节更突出。 黑色构成主体体积，红色划开建筑面，紫色留下深度；小面积亮窗给出尺度。",
+        "整体审美气质": "黑色构成主体体积，红色划开建筑面，紫色留下深度；小面积亮窗给出尺度。（审美归纳）",
+        "光影处理": "黑红建筑围住紫色天空，细小黄窗散落其中；道路光带向深处收拢。建筑的竖线与尖顶比街面细节更突出。 黑色构成主体体积，红色划开建筑面，紫色留下深度；小面积亮窗给出尺度。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "光影处理"
+      ],
+      "methods": [
+        "Dark Deco｜红、紫、黑：把城市变成压迫性的峡谷｜视觉风格",
+        "Dark Deco｜红、紫、黑：把城市变成压迫性的峡谷｜配色",
+        "Dark Deco｜红、紫、黑：把城市变成压迫性的峡谷｜构图与空间",
+        "Dark Deco｜红、紫、黑：把城市变成压迫性的峡谷｜整体审美气质",
+        "Dark Deco｜红、紫、黑：把城市变成压迫性的峡谷｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作静态风格设计，非原片工艺还原：适合表达都市压力、制度庞大、人物渺小。新作可把左右大楼换为文件、账单或商品盒，保留峡谷与远端消失点。 先明确人物／物件与环境关系，保留本组轮廓、颜色分工与光区组织；采用原创人物和道具。画幅由新内容决定，不生成文字水印。需要动态时另作设计，不将本段截图推定为原片运镜。"
+      },
+      "search_aliases": [
+        "Dark Deco",
+        "暗黑装饰艺术",
+        "都市压迫",
+        "黑红紫",
+        "几何建筑",
+        "配色参考"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/evidence/dark-deco-c01.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/dark-deco-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/dark-deco.html#dark-deco-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=dark-deco&case=dark-deco-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/preview-web.mp4",
+        "start": 0,
+        "end": 11,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的Dark Deco视觉风格专题分析：此前已查看0–150秒每2秒76帧、53组候选区间前后联系表及95.5–104秒0.5秒采样。本次发布核对同源SHA-256，并按报告代表源PTS重新提取12张画面。参考时间窗用于查找，不是确认的摄影切点；静态构图与颜色判断不扩写为动态事实。",
+      "pending": "完整连续动态审看与精确切点待核；不分析声音；不同资料画面分组使用",
+      "prompt_available": true
+    },
+    {
+      "id": "dark-deco-c02",
+      "film_id": "dark-deco",
+      "case_id": "dark-deco-c02",
+      "title": "竖向招牌与复古汽车：少量道具建立时代气质",
+      "work": "Dark Deco｜暗黑装饰艺术",
+      "source_range": {
+        "label": "00:12.000–00:23.000",
+        "note": "已保存专题分析的参考窗口；非逐帧确认切点",
+        "start": 12,
+        "end": 23
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合城市栏目片头、酒店与夜生活主题。先确定汽车、门窗、招牌的形状，再统一色彩；道具数量不必多。；横向车身与高竖线形成尺度差；斜梯与栏杆在黑面中切出节奏。复古感来自轮廓和空间，不只来自颗粒。"
+      },
+      "observation": "紫蓝街巷中有竖排 MOTEL 招牌、外置楼梯、弧形车身；后续画面出现落地窗前的人影。",
+      "understanding": "横向车身与高竖线形成尺度差；斜梯与栏杆在黑面中切出节奏。复古感来自轮廓和空间，不只来自颗粒。",
+      "scene": "适合城市栏目片头、酒店与夜生活主题。先确定汽车、门窗、招牌的形状，再统一色彩；道具数量不必多。",
+      "fun": "横向车身与高竖线形成尺度差；斜梯与栏杆在黑面中切出节奏。复古感来自轮廓和空间，不只来自颗粒。（视觉设计归纳）",
+      "visual_observations": {
+        "人物与物件造型": "紫蓝街巷中有竖排 MOTEL 招牌、外置楼梯、弧形车身；后续画面出现落地窗前的人影。",
+        "配色": "横向车身与高竖线形成尺度差；斜梯与栏杆在黑面中切出节奏。复古感来自轮廓和空间，不只来自颗粒。 具体色值仅见报告建议色板，未当作实测标准。",
+        "构图与空间": "紫蓝街巷中有竖排 MOTEL 招牌、外置楼梯、弧形车身；后续画面出现落地窗前的人影。 横向车身与高竖线形成尺度差；斜梯与栏杆在黑面中切出节奏。复古感来自轮廓和空间，不只来自颗粒。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间"
+      ],
+      "methods": [
+        "Dark Deco｜竖向招牌与复古汽车：少量道具建立时代气质｜人物与物件造型",
+        "Dark Deco｜竖向招牌与复古汽车：少量道具建立时代气质｜配色",
+        "Dark Deco｜竖向招牌与复古汽车：少量道具建立时代气质｜构图与空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作静态风格设计，非原片工艺还原：适合城市栏目片头、酒店与夜生活主题。先确定汽车、门窗、招牌的形状，再统一色彩；道具数量不必多。 先明确人物／物件与环境关系，保留本组轮廓、颜色分工与光区组织；采用原创人物和道具。画幅由新内容决定，不生成文字水印。需要动态时另作设计，不将本段截图推定为原片运镜。"
+      },
+      "search_aliases": [
+        "Dark Deco",
+        "暗黑装饰艺术",
+        "复古招牌",
+        "汽车轮廓",
+        "竖向线条"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/evidence/dark-deco-c02.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/dark-deco-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/dark-deco.html#dark-deco-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=dark-deco&case=dark-deco-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/preview-web.mp4",
+        "start": 12,
+        "end": 23,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的Dark Deco视觉风格专题分析：此前已查看0–150秒每2秒76帧、53组候选区间前后联系表及95.5–104秒0.5秒采样。本次发布核对同源SHA-256，并按报告代表源PTS重新提取12张画面。参考时间窗用于查找，不是确认的摄影切点；静态构图与颜色判断不扩写为动态事实。",
+      "pending": "完整连续动态审看与精确切点待核；不分析声音；不同资料画面分组使用",
+      "prompt_available": true
+    },
+    {
+      "id": "dark-deco-c03",
+      "film_id": "dark-deco",
+      "case_id": "dark-deco-c03",
+      "title": "黑色人物剪影：用轮廓保持辨识",
+      "work": "Dark Deco｜暗黑装饰艺术",
+      "source_range": {
+        "label": "00:24.000–00:35.000",
+        "note": "已保存专题分析的参考窗口；非逐帧确认切点",
+        "start": 24,
+        "end": 35
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "新作可使用原创人物，先检验全黑轮廓能否看懂朝向、手势和道具；再加一侧轮廓光。不要把多个来源当作同一人物连续表演。；尖角、肩线、帽檐与大块衣形取代面部细节。纯黑与小块亮面保持清晰，人物容易成为叙事符号。"
+      },
+      "observation": "这一段包含多组动画资料画面：红背景上的黑色人物、帽檐与手部，蓝灰或浅黄的受光面。不同画面有不同动作和构图。",
+      "understanding": "尖角、肩线、帽檐与大块衣形取代面部细节。纯黑与小块亮面保持清晰，人物容易成为叙事符号。",
+      "scene": "新作可使用原创人物，先检验全黑轮廓能否看懂朝向、手势和道具；再加一侧轮廓光。不要把多个来源当作同一人物连续表演。",
+      "fun": "尖角、肩线、帽檐与大块衣形取代面部细节。纯黑与小块亮面保持清晰，人物容易成为叙事符号。（视觉设计归纳）",
+      "visual_observations": {
+        "人物与物件造型": "这一段包含多组动画资料画面：红背景上的黑色人物、帽檐与手部，蓝灰或浅黄的受光面。不同画面有不同动作和构图。",
+        "配色": "尖角、肩线、帽檐与大块衣形取代面部细节。纯黑与小块亮面保持清晰，人物容易成为叙事符号。 具体色值仅见报告建议色板，未当作实测标准。",
+        "光影处理": "这一段包含多组动画资料画面：红背景上的黑色人物、帽檐与手部，蓝灰或浅黄的受光面。不同画面有不同动作和构图。 尖角、肩线、帽檐与大块衣形取代面部细节。纯黑与小块亮面保持清晰，人物容易成为叙事符号。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "光影处理"
+      ],
+      "methods": [
+        "Dark Deco｜黑色人物剪影：用轮廓保持辨识｜人物与物件造型",
+        "Dark Deco｜黑色人物剪影：用轮廓保持辨识｜配色",
+        "Dark Deco｜黑色人物剪影：用轮廓保持辨识｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作静态风格设计，非原片工艺还原：新作可使用原创人物，先检验全黑轮廓能否看懂朝向、手势和道具；再加一侧轮廓光。不要把多个来源当作同一人物连续表演。 先明确人物／物件与环境关系，保留本组轮廓、颜色分工与光区组织；采用原创人物和道具。画幅由新内容决定，不生成文字水印。需要动态时另作设计，不将本段截图推定为原片运镜。"
+      },
+      "search_aliases": [
+        "Dark Deco",
+        "暗黑装饰艺术",
+        "黑色剪影",
+        "帽檐",
+        "人物造型"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/evidence/dark-deco-c03.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/dark-deco-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/dark-deco.html#dark-deco-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=dark-deco&case=dark-deco-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/preview-web.mp4",
+        "start": 24,
+        "end": 35,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的Dark Deco视觉风格专题分析：此前已查看0–150秒每2秒76帧、53组候选区间前后联系表及95.5–104秒0.5秒采样。本次发布核对同源SHA-256，并按报告代表源PTS重新提取12张画面。参考时间窗用于查找，不是确认的摄影切点；静态构图与颜色判断不扩写为动态事实。",
+      "pending": "完整连续动态审看与精确切点待核；不分析声音；不同资料画面分组使用",
+      "prompt_available": true
+    },
+    {
+      "id": "dark-deco-c04",
+      "film_id": "dark-deco",
+      "case_id": "dark-deco-c04",
+      "title": "阶梯、尖塔与长竖线：建筑承担性格",
+      "work": "Dark Deco｜暗黑装饰艺术",
+      "source_range": {
+        "label": "00:36.000–00:52.000",
+        "note": "已保存专题分析的参考窗口；非逐帧确认切点",
+        "start": 36,
+        "end": 52
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合宏大、权力、秩序、野心等主题。可用两至三组宽窄有别的楼体建立层次，再用几条长亮边强调高度。；大楼不是均匀填满的盒子：底座、竖向中段和顶部有清楚节奏。密集竖线把视线引向上方。"
+      },
+      "observation": "红色天空前的建筑以层叠长方体、退台和尖顶组织；另有俯视街区及紫色街道。",
+      "understanding": "大楼不是均匀填满的盒子：底座、竖向中段和顶部有清楚节奏。密集竖线把视线引向上方。",
+      "scene": "适合宏大、权力、秩序、野心等主题。可用两至三组宽窄有别的楼体建立层次，再用几条长亮边强调高度。",
+      "fun": "大楼不是均匀填满的盒子：底座、竖向中段和顶部有清楚节奏。密集竖线把视线引向上方。（视觉设计归纳）",
+      "visual_observations": {
+        "视觉风格": "红色天空前的建筑以层叠长方体、退台和尖顶组织；另有俯视街区及紫色街道。",
+        "人物与物件造型": "红色天空前的建筑以层叠长方体、退台和尖顶组织；另有俯视街区及紫色街道。",
+        "构图与空间": "红色天空前的建筑以层叠长方体、退台和尖顶组织；另有俯视街区及紫色街道。 大楼不是均匀填满的盒子：底座、竖向中段和顶部有清楚节奏。密集竖线把视线引向上方。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间"
+      ],
+      "methods": [
+        "Dark Deco｜阶梯、尖塔与长竖线：建筑承担性格｜视觉风格",
+        "Dark Deco｜阶梯、尖塔与长竖线：建筑承担性格｜人物与物件造型",
+        "Dark Deco｜阶梯、尖塔与长竖线：建筑承担性格｜构图与空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作静态风格设计，非原片工艺还原：适合宏大、权力、秩序、野心等主题。可用两至三组宽窄有别的楼体建立层次，再用几条长亮边强调高度。 先明确人物／物件与环境关系，保留本组轮廓、颜色分工与光区组织；采用原创人物和道具。画幅由新内容决定，不生成文字水印。需要动态时另作设计，不将本段截图推定为原片运镜。"
+      },
+      "search_aliases": [
+        "Dark Deco",
+        "暗黑装饰艺术",
+        "退台建筑",
+        "尖顶",
+        "权力与秩序"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/evidence/dark-deco-c04.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/dark-deco-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/dark-deco.html#dark-deco-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=dark-deco&case=dark-deco-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/preview-web.mp4",
+        "start": 36,
+        "end": 52,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的Dark Deco视觉风格专题分析：此前已查看0–150秒每2秒76帧、53组候选区间前后联系表及95.5–104秒0.5秒采样。本次发布核对同源SHA-256，并按报告代表源PTS重新提取12张画面。参考时间窗用于查找，不是确认的摄影切点；静态构图与颜色判断不扩写为动态事实。",
+      "pending": "完整连续动态审看与精确切点待核；不分析声音；不同资料画面分组使用",
+      "prompt_available": true
+    },
+    {
+      "id": "dark-deco-c05",
+      "film_id": "dark-deco",
+      "case_id": "dark-deco-c05",
+      "title": "对照片段：黑白与浅蓝资料画面不等于统一母风格",
+      "work": "Dark Deco｜暗黑装饰艺术",
+      "source_range": {
+        "label": "00:53.000–01:08.000",
+        "note": "已保存专题分析的参考窗口；非逐帧确认切点",
+        "start": 53,
+        "end": 68
+      },
+      "purpose_ids": [
+        "compare"
+      ],
+      "purpose_labels": [
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "挑参考时分开记录：黑白段借层次与建筑比例；浅蓝段借仰角和夸张高度；母色仍以当前项目选择的一组为准。；这里是在用不同资料作比较。整条视频是风格讲解与案例汇编，不能把每张图都归为完全相同的制作方式。"
+      },
+      "observation": "片中穿插黑白高楼、桥梁、雾气，以及浅蓝动画城市和卡通人物。其明暗、细节和色调与黑红紫插画不同。",
+      "understanding": "这里是在用不同资料作比较。整条视频是风格讲解与案例汇编，不能把每张图都归为完全相同的制作方式。",
+      "scene": "挑参考时分开记录：黑白段借层次与建筑比例；浅蓝段借仰角和夸张高度；母色仍以当前项目选择的一组为准。",
+      "fun": "这里是在用不同资料作比较。整条视频是风格讲解与案例汇编，不能把每张图都归为完全相同的制作方式。（视觉设计归纳）",
+      "visual_observations": {
+        "视觉风格": "片中穿插黑白高楼、桥梁、雾气，以及浅蓝动画城市和卡通人物。其明暗、细节和色调与黑红紫插画不同。",
+        "配色": "这里是在用不同资料作比较。整条视频是风格讲解与案例汇编，不能把每张图都归为完全相同的制作方式。 具体色值仅见报告建议色板，未当作实测标准。",
+        "构图与空间": "片中穿插黑白高楼、桥梁、雾气，以及浅蓝动画城市和卡通人物。其明暗、细节和色调与黑红紫插画不同。 这里是在用不同资料作比较。整条视频是风格讲解与案例汇编，不能把每张图都归为完全相同的制作方式。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间"
+      ],
+      "methods": [
+        "Dark Deco｜对照片段：黑白与浅蓝资料画面不等于统一母风格｜视觉风格",
+        "Dark Deco｜对照片段：黑白与浅蓝资料画面不等于统一母风格｜配色",
+        "Dark Deco｜对照片段：黑白与浅蓝资料画面不等于统一母风格｜构图与空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作静态风格设计，非原片工艺还原：挑参考时分开记录：黑白段借层次与建筑比例；浅蓝段借仰角和夸张高度；母色仍以当前项目选择的一组为准。 先明确人物／物件与环境关系，保留本组轮廓、颜色分工与光区组织；采用原创人物和道具。画幅由新内容决定，不生成文字水印。需要动态时另作设计，不将本段截图推定为原片运镜。"
+      },
+      "search_aliases": [
+        "Dark Deco",
+        "暗黑装饰艺术",
+        "风格对照",
+        "黑白资料",
+        "浅蓝卡通"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/evidence/dark-deco-c05.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/dark-deco-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/dark-deco.html#dark-deco-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=dark-deco&case=dark-deco-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/preview-web.mp4",
+        "start": 53,
+        "end": 68,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的Dark Deco视觉风格专题分析：此前已查看0–150秒每2秒76帧、53组候选区间前后联系表及95.5–104秒0.5秒采样。本次发布核对同源SHA-256，并按报告代表源PTS重新提取12张画面。参考时间窗用于查找，不是确认的摄影切点；静态构图与颜色判断不扩写为动态事实。",
+      "pending": "完整连续动态审看与精确切点待核；不分析声音；不同资料画面分组使用",
+      "prompt_available": true
+    },
+    {
+      "id": "dark-deco-c06",
+      "film_id": "dark-deco",
+      "case_id": "dark-deco-c06",
+      "title": "门口人影与楼梯：光把故事藏在空间里",
+      "work": "Dark Deco｜暗黑装饰艺术",
+      "source_range": {
+        "label": "01:09.000–01:18.000",
+        "note": "已保存专题分析的参考窗口；非逐帧确认切点",
+        "start": 69,
+        "end": 78
+      },
+      "purpose_ids": [
+        "mood"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合陌生地点、犹豫、等待或探索的 B 镜。先明确人物站位与去向，再决定被灯照亮的一级台阶或一扇门。；框景决定观众先看哪里，暖色台阶给出路径，黑暗让空间保留信息。人物无需正面特写也能形成悬念。"
+      },
+      "observation": "楼群间有高反差黄窗；门口的人影被蓝紫色门框包住；楼梯的橙色踏面从暗部逐级出现。",
+      "understanding": "框景决定观众先看哪里，暖色台阶给出路径，黑暗让空间保留信息。人物无需正面特写也能形成悬念。",
+      "scene": "适合陌生地点、犹豫、等待或探索的 B 镜。先明确人物站位与去向，再决定被灯照亮的一级台阶或一扇门。",
+      "fun": "框景决定观众先看哪里，暖色台阶给出路径，黑暗让空间保留信息。人物无需正面特写也能形成悬念。（视觉设计归纳）",
+      "visual_observations": {
+        "配色": "框景决定观众先看哪里，暖色台阶给出路径，黑暗让空间保留信息。人物无需正面特写也能形成悬念。 具体色值仅见报告建议色板，未当作实测标准。",
+        "构图与空间": "楼群间有高反差黄窗；门口的人影被蓝紫色门框包住；楼梯的橙色踏面从暗部逐级出现。 框景决定观众先看哪里，暖色台阶给出路径，黑暗让空间保留信息。人物无需正面特写也能形成悬念。",
+        "整体审美气质": "框景决定观众先看哪里，暖色台阶给出路径，黑暗让空间保留信息。人物无需正面特写也能形成悬念。（审美归纳）",
+        "光影处理": "楼群间有高反差黄窗；门口的人影被蓝紫色门框包住；楼梯的橙色踏面从暗部逐级出现。 框景决定观众先看哪里，暖色台阶给出路径，黑暗让空间保留信息。人物无需正面特写也能形成悬念。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "光影处理"
+      ],
+      "methods": [
+        "Dark Deco｜门口人影与楼梯：光把故事藏在空间里｜配色",
+        "Dark Deco｜门口人影与楼梯：光把故事藏在空间里｜构图与空间",
+        "Dark Deco｜门口人影与楼梯：光把故事藏在空间里｜整体审美气质",
+        "Dark Deco｜门口人影与楼梯：光把故事藏在空间里｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作静态风格设计，非原片工艺还原：适合陌生地点、犹豫、等待或探索的 B 镜。先明确人物站位与去向，再决定被灯照亮的一级台阶或一扇门。 先明确人物／物件与环境关系，保留本组轮廓、颜色分工与光区组织；采用原创人物和道具。画幅由新内容决定，不生成文字水印。需要动态时另作设计，不将本段截图推定为原片运镜。"
+      },
+      "search_aliases": [
+        "Dark Deco",
+        "暗黑装饰艺术",
+        "门口悬念",
+        "人景关系",
+        "冷暖光路"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/evidence/dark-deco-c06.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/dark-deco-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/dark-deco.html#dark-deco-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=dark-deco&case=dark-deco-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/preview-web.mp4",
+        "start": 69,
+        "end": 78,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的Dark Deco视觉风格专题分析：此前已查看0–150秒每2秒76帧、53组候选区间前后联系表及95.5–104秒0.5秒采样。本次发布核对同源SHA-256，并按报告代表源PTS重新提取12张画面。参考时间窗用于查找，不是确认的摄影切点；静态构图与颜色判断不扩写为动态事实。",
+      "pending": "完整连续动态审看与精确切点待核；不分析声音；不同资料画面分组使用",
+      "prompt_available": true
+    },
+    {
+      "id": "dark-deco-c07",
+      "film_id": "dark-deco",
+      "case_id": "dark-deco-c07",
+      "title": "倾斜仰视与几何透视：主动制造不安",
+      "work": "Dark Deco｜暗黑装饰艺术",
+      "source_range": {
+        "label": "01:19.000–01:35.000",
+        "note": "已保存专题分析的参考窗口；非逐帧确认切点",
+        "start": 79,
+        "end": 95
+      },
+      "purpose_ids": [
+        "mood"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合城市压迫、失控、迷失方向。先控制一个消失点和主楼轮廓，再安排窗格；避免所有直线都朝无关方向倾斜。；垂直向上与斜向收束分别提供威严和失衡。重复窗格把黑色大体块变得可感知。"
+      },
+      "observation": "钟楼、贴近楼面的竖向构图、明显倾斜的仰视街谷交替出现；一些墙面只保留明暗两至三层。",
+      "understanding": "垂直向上与斜向收束分别提供威严和失衡。重复窗格把黑色大体块变得可感知。",
+      "scene": "适合城市压迫、失控、迷失方向。先控制一个消失点和主楼轮廓，再安排窗格；避免所有直线都朝无关方向倾斜。",
+      "fun": "垂直向上与斜向收束分别提供威严和失衡。重复窗格把黑色大体块变得可感知。（视觉设计归纳）",
+      "visual_observations": {
+        "人物与物件造型": "钟楼、贴近楼面的竖向构图、明显倾斜的仰视街谷交替出现；一些墙面只保留明暗两至三层。",
+        "构图与空间": "钟楼、贴近楼面的竖向构图、明显倾斜的仰视街谷交替出现；一些墙面只保留明暗两至三层。 垂直向上与斜向收束分别提供威严和失衡。重复窗格把黑色大体块变得可感知。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间"
+      ],
+      "methods": [
+        "Dark Deco｜倾斜仰视与几何透视：主动制造不安｜人物与物件造型",
+        "Dark Deco｜倾斜仰视与几何透视：主动制造不安｜构图与空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作静态风格设计，非原片工艺还原：适合城市压迫、失控、迷失方向。先控制一个消失点和主楼轮廓，再安排窗格；避免所有直线都朝无关方向倾斜。 先明确人物／物件与环境关系，保留本组轮廓、颜色分工与光区组织；采用原创人物和道具。画幅由新内容决定，不生成文字水印。需要动态时另作设计，不将本段截图推定为原片运镜。"
+      },
+      "search_aliases": [
+        "Dark Deco",
+        "暗黑装饰艺术",
+        "倾斜仰视",
+        "失衡感",
+        "几何透视"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/evidence/dark-deco-c07.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/dark-deco-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/dark-deco.html#dark-deco-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=dark-deco&case=dark-deco-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/preview-web.mp4",
+        "start": 79,
+        "end": 95,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的Dark Deco视觉风格专题分析：此前已查看0–150秒每2秒76帧、53组候选区间前后联系表及95.5–104秒0.5秒采样。本次发布核对同源SHA-256，并按报告代表源PTS重新提取12张画面。参考时间窗用于查找，不是确认的摄影切点；静态构图与颜色判断不扩写为动态事实。",
+      "pending": "完整连续动态审看与精确切点待核；不分析声音；不同资料画面分组使用",
+      "prompt_available": true
+    },
+    {
+      "id": "dark-deco-c08",
+      "film_id": "dark-deco",
+      "case_id": "dark-deco-c08",
+      "title": "蓝夜与暖灯客厅：安静的奢华",
+      "work": "Dark Deco｜暗黑装饰艺术",
+      "source_range": {
+        "label": "01:36.000–01:40.000",
+        "note": "已保存专题分析的参考窗口；非逐帧确认切点",
+        "start": 96,
+        "end": 100
+      },
+      "purpose_ids": [
+        "mood"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合富足但孤独、夜晚等待、私人空间。借座椅、灯与窗的三角关系，保留一处暖光焦点。；冷色远景、暖色近物、黑色投影各有分工。奢华由材质色与有秩序的空间传达，家具数量很少。"
+      },
+      "observation": "高窗与窗帘框住大片深蓝夜景；酒红座椅、黄灯、小桌与紫色地面在画面下部形成生活尺度。窗框投影斜穿地面。",
+      "understanding": "冷色远景、暖色近物、黑色投影各有分工。奢华由材质色与有秩序的空间传达，家具数量很少。",
+      "scene": "适合富足但孤独、夜晚等待、私人空间。借座椅、灯与窗的三角关系，保留一处暖光焦点。",
+      "fun": "冷色远景、暖色近物、黑色投影各有分工。奢华由材质色与有秩序的空间传达，家具数量很少。（视觉设计归纳）",
+      "visual_observations": {
+        "配色": "冷色远景、暖色近物、黑色投影各有分工。奢华由材质色与有秩序的空间传达，家具数量很少。 具体色值仅见报告建议色板，未当作实测标准。",
+        "构图与空间": "高窗与窗帘框住大片深蓝夜景；酒红座椅、黄灯、小桌与紫色地面在画面下部形成生活尺度。窗框投影斜穿地面。 冷色远景、暖色近物、黑色投影各有分工。奢华由材质色与有秩序的空间传达，家具数量很少。",
+        "整体审美气质": "冷色远景、暖色近物、黑色投影各有分工。奢华由材质色与有秩序的空间传达，家具数量很少。（审美归纳）",
+        "光影处理": "高窗与窗帘框住大片深蓝夜景；酒红座椅、黄灯、小桌与紫色地面在画面下部形成生活尺度。窗框投影斜穿地面。 冷色远景、暖色近物、黑色投影各有分工。奢华由材质色与有秩序的空间传达，家具数量很少。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "光影处理"
+      ],
+      "methods": [
+        "Dark Deco｜蓝夜与暖灯客厅：安静的奢华｜配色",
+        "Dark Deco｜蓝夜与暖灯客厅：安静的奢华｜构图与空间",
+        "Dark Deco｜蓝夜与暖灯客厅：安静的奢华｜整体审美气质",
+        "Dark Deco｜蓝夜与暖灯客厅：安静的奢华｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作静态风格设计，非原片工艺还原：适合富足但孤独、夜晚等待、私人空间。借座椅、灯与窗的三角关系，保留一处暖光焦点。 先明确人物／物件与环境关系，保留本组轮廓、颜色分工与光区组织；采用原创人物和道具。画幅由新内容决定，不生成文字水印。需要动态时另作设计，不将本段截图推定为原片运镜。"
+      },
+      "search_aliases": [
+        "Dark Deco",
+        "暗黑装饰艺术",
+        "冷暖室内",
+        "奢华疏离",
+        "配色参考"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/evidence/dark-deco-c08.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/dark-deco-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/dark-deco.html#dark-deco-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=dark-deco&case=dark-deco-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/preview-web.mp4",
+        "start": 96,
+        "end": 100,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的Dark Deco视觉风格专题分析：此前已查看0–150秒每2秒76帧、53组候选区间前后联系表及95.5–104秒0.5秒采样。本次发布核对同源SHA-256，并按报告代表源PTS重新提取12张画面。参考时间窗用于查找，不是确认的摄影切点；静态构图与颜色判断不扩写为动态事实。",
+      "pending": "完整连续动态审看与精确切点待核；不分析声音；不同资料画面分组使用",
+      "prompt_available": true
+    },
+    {
+      "id": "dark-deco-c09",
+      "film_id": "dark-deco",
+      "case_id": "dark-deco-c09",
+      "title": "灯泡镜框与人物：让装饰图形有空间作用",
+      "work": "Dark Deco｜暗黑装饰艺术",
+      "source_range": {
+        "label": "01:40.000–01:45.000",
+        "note": "已保存专题分析的参考窗口；非逐帧确认切点",
+        "start": 100,
+        "end": 105
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合舞台、身份、表演与准备出场。包装可借重复点光与折线框，给标题或主体留一个明确区域。；重复圆点与硬折线组合；装饰不只是贴在外面，它同时是光源、框景与视线中心。"
+      },
+      "observation": "蓝紫镜面被橙金色多边形灯泡框围住；人物在镜框旁，深色桌面和垂下的布料形成前景。",
+      "understanding": "重复圆点与硬折线组合；装饰不只是贴在外面，它同时是光源、框景与视线中心。",
+      "scene": "适合舞台、身份、表演与准备出场。包装可借重复点光与折线框，给标题或主体留一个明确区域。",
+      "fun": "重复圆点与硬折线组合；装饰不只是贴在外面，它同时是光源、框景与视线中心。（视觉设计归纳）",
+      "visual_observations": {
+        "人物与物件造型": "蓝紫镜面被橙金色多边形灯泡框围住；人物在镜框旁，深色桌面和垂下的布料形成前景。",
+        "配色": "重复圆点与硬折线组合；装饰不只是贴在外面，它同时是光源、框景与视线中心。 具体色值仅见报告建议色板，未当作实测标准。",
+        "构图与空间": "蓝紫镜面被橙金色多边形灯泡框围住；人物在镜框旁，深色桌面和垂下的布料形成前景。 重复圆点与硬折线组合；装饰不只是贴在外面，它同时是光源、框景与视线中心。",
+        "光影处理": "蓝紫镜面被橙金色多边形灯泡框围住；人物在镜框旁，深色桌面和垂下的布料形成前景。 重复圆点与硬折线组合；装饰不只是贴在外面，它同时是光源、框景与视线中心。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "光影处理"
+      ],
+      "methods": [
+        "Dark Deco｜灯泡镜框与人物：让装饰图形有空间作用｜人物与物件造型",
+        "Dark Deco｜灯泡镜框与人物：让装饰图形有空间作用｜配色",
+        "Dark Deco｜灯泡镜框与人物：让装饰图形有空间作用｜构图与空间",
+        "Dark Deco｜灯泡镜框与人物：让装饰图形有空间作用｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作静态风格设计，非原片工艺还原：适合舞台、身份、表演与准备出场。包装可借重复点光与折线框，给标题或主体留一个明确区域。 先明确人物／物件与环境关系，保留本组轮廓、颜色分工与光区组织；采用原创人物和道具。画幅由新内容决定，不生成文字水印。需要动态时另作设计，不将本段截图推定为原片运镜。"
+      },
+      "search_aliases": [
+        "Dark Deco",
+        "暗黑装饰艺术",
+        "灯泡镜框",
+        "重复点光",
+        "装饰框景"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/evidence/dark-deco-c09.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/dark-deco-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/dark-deco.html#dark-deco-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=dark-deco&case=dark-deco-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/preview-web.mp4",
+        "start": 100,
+        "end": 105,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的Dark Deco视觉风格专题分析：此前已查看0–150秒每2秒76帧、53组候选区间前后联系表及95.5–104秒0.5秒采样。本次发布核对同源SHA-256，并按报告代表源PTS重新提取12张画面。参考时间窗用于查找，不是确认的摄影切点；静态构图与颜色判断不扩写为动态事实。",
+      "pending": "完整连续动态审看与精确切点待核；不分析声音；不同资料画面分组使用",
+      "prompt_available": true
+    },
+    {
+      "id": "dark-deco-c10",
+      "film_id": "dark-deco",
+      "case_id": "dark-deco-c10",
+      "title": "亮色变体：允许局部明亮，但保留硬形",
+      "work": "Dark Deco｜暗黑装饰艺术",
+      "source_range": {
+        "label": "01:46.000–02:04.000",
+        "note": "已保存专题分析的参考窗口；非逐帧确认切点",
+        "start": 106,
+        "end": 124
+      },
+      "purpose_ids": [
+        "mood"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合时尚、商业或更有活力的段落。提亮一至两个平面即可，避免同时提高全图亮度与饱和度。；并非每张图都同样暗。青色窗和黄色地面也可很亮，但黑色结构仍清楚，主辅色关系没有散。"
+      },
+      "observation": "段内有紫色台阶与金黄立柱、深蓝天际线、青色大窗与红色座椅，以及灰黑建筑视角。",
+      "understanding": "并非每张图都同样暗。青色窗和黄色地面也可很亮，但黑色结构仍清楚，主辅色关系没有散。",
+      "scene": "适合时尚、商业或更有活力的段落。提亮一至两个平面即可，避免同时提高全图亮度与饱和度。",
+      "fun": "并非每张图都同样暗。青色窗和黄色地面也可很亮，但黑色结构仍清楚，主辅色关系没有散。（视觉设计归纳）",
+      "visual_observations": {
+        "视觉风格": "段内有紫色台阶与金黄立柱、深蓝天际线、青色大窗与红色座椅，以及灰黑建筑视角。",
+        "配色": "并非每张图都同样暗。青色窗和黄色地面也可很亮，但黑色结构仍清楚，主辅色关系没有散。 具体色值仅见报告建议色板，未当作实测标准。",
+        "构图与空间": "段内有紫色台阶与金黄立柱、深蓝天际线、青色大窗与红色座椅，以及灰黑建筑视角。 并非每张图都同样暗。青色窗和黄色地面也可很亮，但黑色结构仍清楚，主辅色关系没有散。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间"
+      ],
+      "methods": [
+        "Dark Deco｜亮色变体：允许局部明亮，但保留硬形｜视觉风格",
+        "Dark Deco｜亮色变体：允许局部明亮，但保留硬形｜配色",
+        "Dark Deco｜亮色变体：允许局部明亮，但保留硬形｜构图与空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作静态风格设计，非原片工艺还原：适合时尚、商业或更有活力的段落。提亮一至两个平面即可，避免同时提高全图亮度与饱和度。 先明确人物／物件与环境关系，保留本组轮廓、颜色分工与光区组织；采用原创人物和道具。画幅由新内容决定，不生成文字水印。需要动态时另作设计，不将本段截图推定为原片运镜。"
+      },
+      "search_aliases": [
+        "Dark Deco",
+        "暗黑装饰艺术",
+        "亮色变体",
+        "青红配色",
+        "配色参考"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/evidence/dark-deco-c10.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/dark-deco-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/dark-deco.html#dark-deco-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=dark-deco&case=dark-deco-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/preview-web.mp4",
+        "start": 106,
+        "end": 124,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的Dark Deco视觉风格专题分析：此前已查看0–150秒每2秒76帧、53组候选区间前后联系表及95.5–104秒0.5秒采样。本次发布核对同源SHA-256，并按报告代表源PTS重新提取12张画面。参考时间窗用于查找，不是确认的摄影切点；静态构图与颜色判断不扩写为动态事实。",
+      "pending": "完整连续动态审看与精确切点待核；不分析声音；不同资料画面分组使用",
+      "prompt_available": true
+    },
+    {
+      "id": "dark-deco-c11",
+      "film_id": "dark-deco",
+      "case_id": "dark-deco-c11",
+      "title": "酒红沙发、黄桌面与玻璃：少量质感制造精致",
+      "work": "Dark Deco｜暗黑装饰艺术",
+      "source_range": {
+        "label": "02:05.000–02:19.000",
+        "note": "已保存专题分析的参考窗口；非逐帧确认切点",
+        "start": 125,
+        "end": 139
+      },
+      "purpose_ids": [
+        "mood",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合欲望、消费、上流生活与情绪性广告。将细节预算留给杯沿、金属边或一处台灯。；软曲线家具缓和建筑硬直线；桌面亮区、玻璃细线与大块暗面形成材质差异。不是所有物体都需要复杂反射。"
+      },
+      "observation": "后段出现冷色城景、黑色人物、酒红沙发、黄桌面、透明酒杯及深色弧线家具。桌面和杯体有局部高光。",
+      "understanding": "软曲线家具缓和建筑硬直线；桌面亮区、玻璃细线与大块暗面形成材质差异。不是所有物体都需要复杂反射。",
+      "scene": "适合欲望、消费、上流生活与情绪性广告。将细节预算留给杯沿、金属边或一处台灯。",
+      "fun": "软曲线家具缓和建筑硬直线；桌面亮区、玻璃细线与大块暗面形成材质差异。不是所有物体都需要复杂反射。（视觉设计归纳）",
+      "visual_observations": {
+        "人物与物件造型": "后段出现冷色城景、黑色人物、酒红沙发、黄桌面、透明酒杯及深色弧线家具。桌面和杯体有局部高光。",
+        "配色": "软曲线家具缓和建筑硬直线；桌面亮区、玻璃细线与大块暗面形成材质差异。不是所有物体都需要复杂反射。 具体色值仅见报告建议色板，未当作实测标准。",
+        "整体审美气质": "软曲线家具缓和建筑硬直线；桌面亮区、玻璃细线与大块暗面形成材质差异。不是所有物体都需要复杂反射。（审美归纳）",
+        "光影处理": "后段出现冷色城景、黑色人物、酒红沙发、黄桌面、透明酒杯及深色弧线家具。桌面和杯体有局部高光。 软曲线家具缓和建筑硬直线；桌面亮区、玻璃细线与大块暗面形成材质差异。不是所有物体都需要复杂反射。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "整体审美气质",
+        "光影处理"
+      ],
+      "methods": [
+        "Dark Deco｜酒红沙发、黄桌面与玻璃：少量质感制造精致｜人物与物件造型",
+        "Dark Deco｜酒红沙发、黄桌面与玻璃：少量质感制造精致｜配色",
+        "Dark Deco｜酒红沙发、黄桌面与玻璃：少量质感制造精致｜整体审美气质",
+        "Dark Deco｜酒红沙发、黄桌面与玻璃：少量质感制造精致｜光影处理"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作静态风格设计，非原片工艺还原：适合欲望、消费、上流生活与情绪性广告。将细节预算留给杯沿、金属边或一处台灯。 先明确人物／物件与环境关系，保留本组轮廓、颜色分工与光区组织；采用原创人物和道具。画幅由新内容决定，不生成文字水印。需要动态时另作设计，不将本段截图推定为原片运镜。"
+      },
+      "search_aliases": [
+        "Dark Deco",
+        "暗黑装饰艺术",
+        "酒红沙发",
+        "玻璃高光",
+        "曲直对照",
+        "配色参考"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/evidence/dark-deco-c11.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/dark-deco-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/dark-deco.html#dark-deco-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=dark-deco&case=dark-deco-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/preview-web.mp4",
+        "start": 125,
+        "end": 139,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的Dark Deco视觉风格专题分析：此前已查看0–150秒每2秒76帧、53组候选区间前后联系表及95.5–104秒0.5秒采样。本次发布核对同源SHA-256，并按报告代表源PTS重新提取12张画面。参考时间窗用于查找，不是确认的摄影切点；静态构图与颜色判断不扩写为动态事实。",
+      "pending": "完整连续动态审看与精确切点待核；不分析声音；不同资料画面分组使用",
+      "prompt_available": true
+    },
+    {
+      "id": "dark-deco-c12",
+      "film_id": "dark-deco",
+      "case_id": "dark-deco-c12",
+      "title": "金色尖顶与窗边城市：华丽感的另一端",
+      "work": "Dark Deco｜暗黑装饰艺术",
+      "source_range": {
+        "label": "02:20.000–02:28.000",
+        "note": "已保存专题分析的参考窗口；非逐帧确认切点",
+        "start": 140,
+        "end": 148
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "适合成熟商业、城市夜色、繁华主题。保留少数高密度区域，其余部分继续用大形支撑。；它展示更繁密、更具绘画感的变体。可以借金色线条与城市秩序，不能据此把全片统一描述成纯平涂。"
+      },
+      "observation": "后段大楼顶部有金色装饰，窗光密集；窗边画面中街道灯光形成向远端延伸的金色线。细节比前段剪影更多。",
+      "understanding": "它展示更繁密、更具绘画感的变体。可以借金色线条与城市秩序，不能据此把全片统一描述成纯平涂。",
+      "scene": "适合成熟商业、城市夜色、繁华主题。保留少数高密度区域，其余部分继续用大形支撑。",
+      "fun": "它展示更繁密、更具绘画感的变体。可以借金色线条与城市秩序，不能据此把全片统一描述成纯平涂。（视觉设计归纳）",
+      "visual_observations": {
+        "视觉风格": "后段大楼顶部有金色装饰，窗光密集；窗边画面中街道灯光形成向远端延伸的金色线。细节比前段剪影更多。",
+        "材质与纹理": "局部绘画感、细节密度与黑色主体并存；不据外观断言制作工艺。它展示更繁密、更具绘画感的变体。可以借金色线条与城市秩序，不能据此把全片统一描述成纯平涂。",
+        "配色": "它展示更繁密、更具绘画感的变体。可以借金色线条与城市秩序，不能据此把全片统一描述成纯平涂。 具体色值仅见报告建议色板，未当作实测标准。",
+        "构图与空间": "后段大楼顶部有金色装饰，窗光密集；窗边画面中街道灯光形成向远端延伸的金色线。细节比前段剪影更多。 它展示更繁密、更具绘画感的变体。可以借金色线条与城市秩序，不能据此把全片统一描述成纯平涂。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间"
+      ],
+      "methods": [
+        "Dark Deco｜金色尖顶与窗边城市：华丽感的另一端｜视觉风格",
+        "Dark Deco｜金色尖顶与窗边城市：华丽感的另一端｜材质与纹理",
+        "Dark Deco｜金色尖顶与窗边城市：华丽感的另一端｜配色",
+        "Dark Deco｜金色尖顶与窗边城市：华丽感的另一端｜构图与空间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新作静态风格设计，非原片工艺还原：适合成熟商业、城市夜色、繁华主题。保留少数高密度区域，其余部分继续用大形支撑。 先明确人物／物件与环境关系，保留本组轮廓、颜色分工与光区组织；采用原创人物和道具。画幅由新内容决定，不生成文字水印。需要动态时另作设计，不将本段截图推定为原片运镜。"
+      },
+      "search_aliases": [
+        "Dark Deco",
+        "暗黑装饰艺术",
+        "金色尖顶",
+        "城市繁华",
+        "局部细节密度"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/evidence/dark-deco-c12.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/dark-deco-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/dark-deco.html#dark-deco-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=dark-deco&case=dark-deco-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/dark-deco/preview-web.mp4",
+        "start": 140,
+        "end": 148,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的Dark Deco视觉风格专题分析：此前已查看0–150秒每2秒76帧、53组候选区间前后联系表及95.5–104秒0.5秒采样。本次发布核对同源SHA-256，并按报告代表源PTS重新提取12张画面。参考时间窗用于查找，不是确认的摄影切点；静态构图与颜色判断不扩写为动态事实。",
+      "pending": "完整连续动态审看与精确切点待核；不分析声音；不同资料画面分组使用",
       "prompt_available": true
     },
     {
