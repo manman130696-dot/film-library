@@ -724,7 +724,7 @@
         "motion": "原片为实拍；依据源PTS序列记录状态与剪辑顺序，连续速度观感未核。",
         "why": "背景简洁但不抹掉体积，人与产品不会像随意贴在纯色底上。"
       },
-      "adaptation_suggestion": "静态材质对照板：纯色哑光底面衬托编织孔洞、细条纹衣料、宽条纹椅布与浅木结构。各纹理尺度有明显差别，接触处保留柔边阴影，面部与产品都可辨；不添加闪光、金属爆亮或多余噪点。",
+      "adaptation_suggestion": "静态棚景光影设计：用明亮湖蓝连接背景与地面，深色产品保留可辨的边缘、绳把与表面层次；人物皮肤有柔和明暗，包底、鞋底和椅脚各有贴合位置的柔边接触阴影。按新素材的光向统一明暗关系，避免把黑包压成剪影，或让人物脚底悬浮；不凭参考倒推真实灯位。",
       "evidence_status": "existing_archive_record_not_reverified_by_this_build",
       "visual_annotations": {
         "summary": "背景简洁但不抹掉体积，人与产品不会像随意贴在纯色底上。",
@@ -824,6 +824,7 @@
           "caption": "原片源PTS取样，不是生成示意图"
         }
       ],
+      "noPrompt": true,
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/prada-aesthetic.html#prada-c07",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=prada-aesthetic&case=prada-c07",
       "image_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/evidence/prada-c07.jpg",
@@ -938,6 +939,7 @@
           "caption": "原片源PTS取样，不是生成示意图"
         }
       ],
+      "noPrompt": true,
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/prada-aesthetic.html#prada-c08",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=prada-aesthetic&case=prada-c08",
       "image_url": "https://manman130696-dot.github.io/film-library/reports/prada-aesthetic/evidence/prada-c08.jpg",

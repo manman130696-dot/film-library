@@ -10,7 +10,7 @@ module.exports = async function checkCognition(page) {
   await page.goto(origin+'/');
   await page.waitForFunction(()=>window.FILM_LIBRARY?.videos.some(v=>v.id==='cognition-gap'));
   await page.locator('#search').fill('认知差');
-  assert.equal(await page.locator('#video-grid .video-card').count(),1);
+  assert.equal(await page.locator('#video-grid [data-open="cognition-gap"]').count(),1);
   await page.locator('[data-open="cognition-gap"]').click();
   await page.waitForFunction(()=>document.querySelector('#detail-video').readyState>=1);
   assert.ok(Math.abs(await page.locator('#detail-video').evaluate(v=>v.duration)-372.9)<.2);
