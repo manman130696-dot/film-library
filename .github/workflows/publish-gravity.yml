@@ -2,7 +2,7 @@ name: Publish gravity aesthetic and diagram references
 on:
   push:
     branches: [main]
-    paths: ['gravity-bundle-*.part', 'gravity-manifest.json']
+    paths: ['gravity-bundle-*.part', 'gravity-manifest.json', '.github/workflows/publish-gravity.yml']
 permissions:
   contents: write
 concurrency:
@@ -16,6 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Verify and unpack approved derived assets
+        if: hashFiles('gravity-bundle-*.part') != ''
         run: |
           python3 - <<'PYCODE'
           from pathlib import Path
@@ -35,6 +36,23 @@ jobs:
               assert {m.name for m in members}==allowed
               assert all(m.isfile()and not Path(m.name).is_absolute()and '..'not in Path(m.name).parts for m in members)
               archive.extractall('.',members=members,filter='data')
+          PYCODE
+      - name: Normalize Gravity visual annotation fields
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import json
+          p=Path('entries/gravity.json')
+          e=json.loads(p.read_text())
+          assert e['id']=='gravity' and len(e['cases'])==12
+          for c in e['cases']:
+              for d in c['visualAnnotations']['dimensions']:
+                  if d['key']=='motion':
+                      d['key']='animation'
+                      d['status']='sequence_and_record'
+                  elif d['status']=='archived_observation':
+                      d['status']='archived_frames'
+          p.write_text(json.dumps(e,ensure_ascii=False,indent=2)+'\n')
           PYCODE
       - uses: actions/setup-node@v4
         with:
@@ -80,7 +98,7 @@ jobs:
           subprocess.run(['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'],check=True)
           files=manifest['files']+['archive-loader.js','index.html','references/search-purpose-editorial.json','references/dimension-editorial.tsv','scripts/build-dimension-summary.mjs','README.md','read','dimensions-data.js','reference-search-data.js']
           subprocess.run(['git','add','--',*files],check=True)
-          subprocess.run(['git','rm','--',*[str(root/p)for p in manifest['parts']]],check=True)
+          subprocess.run(['git','rm','--ignore-unmatch','--',*[str(root/p)for p in manifest['parts']]],check=True)
           subprocess.run(['git','commit','-m','[gravity-published] Add 12 aesthetic color and diagram references'],check=True)
           subprocess.run(['git','pull','--rebase','origin','main'],check=True)
           subprocess.run(['git','push','origin','HEAD:main'],check=True)
