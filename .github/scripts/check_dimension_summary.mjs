@@ -43,7 +43,9 @@ assert.equal(paletteWindows.length,sourcePaletteWindows);
 assert.equal(m.records.length,sourceCases.length+sourcePaletteWindows+2);
 const reviewed=s.records.filter(r=>r.caseId&&!r.palette);
 assert.equal(reviewed.length,sourceEditorials.length);
-assert.equal(new Set(reviewed.map(r=>r.prompt)).size,sourceEditorials.length);
+const promptEligible=reviewed.filter(r=>!r.noPrompt);
+assert.equal(new Set(promptEligible.map(r=>r.prompt)).size,sourceEditorials.filter(c=>!c.noPrompt).length);
+for(const r of reviewed)if(r.noPrompt){assert.equal(r.prompt,'');assert(sourceEditorials.some(c=>c.id===r.caseId&&c.noPrompt===true),'No-prompt boundary must come from source: '+r.id);}else assert(r.prompt,'Missing packaging prompt: '+r.id);
 for(const r of reviewed){
   assert.notEqual(r.scene,r.understand,`Scene duplicates benefit: ${r.id}`);
   assert.notEqual(r.fun,r.understand,`Amusement duplicates benefit: ${r.id}`);

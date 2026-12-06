@@ -1,0 +1,16 @@
+{
+  "brand": "Fredtalk Shots",
+  "ok": true,
+  "shotCount": 305,
+  "windowCount": 336,
+  "sourceSeconds": 1208.2,
+  "errors": [],
+  "warnings": [
+    "engine: S08: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S86: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S135: 固定机位标注的画面差分较高；复核稳定背景与主体运动。"
+  ],
+  "skippedMachineGates": [],
+  "visualReviewRequired": true,
+  "validationBoundary": "Machine checks cover measured source data, local assets, report structure and prompt timing. They do not verify visual identity, action interpretation, sound understanding or continuous playback; visual review is still required."
+}

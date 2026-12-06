@@ -1,0 +1,21 @@
+{
+  "browser": "Google Chrome native UI via CUA",
+  "desktop": "1587×907 CSS约值；截图原图3174×1814",
+  "checks": {
+    "localReportLoaded": true,
+    "originalPlayback": true,
+    "lightPreviewLoaded": true,
+    "nextSegmentSeek": true,
+    "searchChinese": "蝴蝶 -> 7 / 305",
+    "searchEmpty": "zzzz-no-result -> 0 / 305",
+    "clearFilter": true,
+    "frameModal": true,
+    "promptTabAndCopy": "蝴蝶联想方案切换，已复制✓"
+  },
+  "limitedChecks": [
+    "400%缩放检查了窄宽布局；未以DOM测量390px视口及全部时间窗几何关系。",
+    "本段播放与时间定位已操作；未全程动态审看。",
+    "媒体切换可用；未验证每个旧片的外链。"
+  ],
+  "continuousPlaybackReviewed": false
+}

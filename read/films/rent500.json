@@ -1,0 +1,4561 @@
+{
+  "id": "rent500",
+  "title": "月租500",
+  "summary": "20分8.2秒家访影像。37组B镜与包装参考＋6组独立配色：用土墙木色承接青绿、明黄和粉紫；窗洞、壁龛、手作、光斑与相册把生活方式变成可见细节。",
+  "subtitle": "Elaine《去她家》｜土墙与鲜色、异形窗框景、手作相册与来信",
+  "categories": [
+    "纪录片",
+    "Vlog",
+    "审美短片"
+  ],
+  "tags": [
+    "月租500",
+    "Elaine",
+    "去她家",
+    "B镜",
+    "配色",
+    "土墙",
+    "黄紫",
+    "青绿",
+    "窗洞框景",
+    "手作相册",
+    "纸张拼贴",
+    "手写信",
+    "蝴蝶光斑"
+  ],
+  "preference": "用户原话：“这条视频的b镜审美配色很好”。重点参考B镜的表达作用、审美配色、构图与光影。普通实拍只分析不生成复刻提示词，明确的图文包装保留适配提示词；声音不分析。未确认喜爱所有对白、生活观点和人物造型。",
+  "visual_annotation_count": 43,
+  "reference_clips": [],
+  "duration": 1208.2,
+  "preview_duration": 1208.2,
+  "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500",
+  "report_url": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html",
+  "preview_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+  "preview_access": "direct_file",
+  "poster_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c05-0.jpg",
+  "details_json": "https://manman130696-dot.github.io/film-library/read/films/rent500.json",
+  "details_html": "https://manman130696-dot.github.io/film-library/read/films/rent500.html",
+  "cases": [
+    {
+      "id": "rent500-c01",
+      "videoId": "rent500",
+      "title": "先给反差，再看空间的数字开场",
+      "start": 0,
+      "end": 10.12,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "数字强调",
+        "先结果后解释"
+      ],
+      "scene": "低成本改造、生活方式与反常选择的开场",
+      "dimensions": {
+        "style": "自然家访实拍与粗白数字花字并置。",
+        "typography": "大号粗白字分组呈现20年、12W，另有满幅短语强调；普通对白字幕较小。",
+        "composition": "数字避开面部，室内中景与院落大空间交替。",
+        "rhythm": "前10秒多次换画，先交代条件与结果，再转入走访。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c01",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c01",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c01-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 0,
+      "playback_end": 10.12,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "室内双人画面叠加粗白字租期、租金；接庭院俯看与木屋窗边人物，画面从数字条件切到生活结果。",
+        "typography": "大号粗白字分组呈现20年、12W，另有满幅短语强调；普通对白字幕较小。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "数字提供理解入口，房屋全貌和人物状态回答“住起来是什么样”。"
+      },
+      "adaptation_suggestion": "使用自有实拍，先在人物旁显示两项真实条件，逐组出现；换到空间全貌时撤去旧数值，只保留当前结果标签。短语强调只停留一次，随后恢复干净画面；白字保证可读，避开脸与高光。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "室内双人画面叠加粗白字租期、租金；接庭院俯看与木屋窗边人物，画面从数字条件切到生活结果。",
+        "borrowScope": [
+          "视觉风格",
+          "文字与图形设计",
+          "构图与空间",
+          "运动节奏"
+        ],
+        "searchTags": [
+          "B镜",
+          "数字强调",
+          "先结果后解释"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "自然家访实拍与粗白数字花字并置。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "大号粗白字分组呈现20年、12W，另有满幅短语强调；普通对白字幕较小。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "数字避开面部，室内中景与院落大空间交替。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "前10秒多次换画，先交代条件与结果，再转入走访。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c01",
+          "start": 0,
+          "end": 10.12,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c01-0.jpg",
+            "time": 2.6,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c01-1.jpg",
+            "time": 7.8,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c02",
+      "videoId": "rent500",
+      "title": "用走入与观看建立空间好奇",
+      "start": 10.12,
+      "end": 18.72,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "空间揭晓",
+        "人物尺度",
+        "异形窗"
+      ],
+      "scene": "家访、空间初见、陌生地点导览",
+      "dimensions": {
+        "composition": "人物与院墙、门洞、窗洞逐层组合；蓝色地面与白墙形成清楚平面。",
+        "color": "白墙、蓝色地面、绿色窗景；人物青绿与黄裤形成彩色重心。",
+        "aesthetic": "自然、好奇、带手作趣味的空间观察。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c02",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c02",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c02-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 10.12,
+      "playback_end": 18.72,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "人物从庭院走入房间；切到有双眼形窗洞与蓝色地面的房间，再看不规则大开口与主人举画。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "环境先建立尺度，再由人物的停步和观看确认空间的特别之处。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "人物从庭院走入房间；切到有双眼形窗洞与蓝色地面的房间，再看不规则大开口与主人举画。",
+        "borrowScope": [
+          "构图与空间",
+          "配色",
+          "整体审美气质"
+        ],
+        "searchTags": [
+          "B镜",
+          "空间揭晓",
+          "人物尺度",
+          "异形窗"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "人物与院墙、门洞、窗洞逐层组合；蓝色地面与白墙形成清楚平面。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "白墙、蓝色地面、绿色窗景；人物青绿与黄裤形成彩色重心。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "自然、好奇、带手作趣味的空间观察。",
+            "tags": [
+              "整体审美气质"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c02",
+          "start": 10.12,
+          "end": 18.72,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c02-0.jpg",
+            "time": 12.48,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c02-1.jpg",
+            "time": 16.64,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c03",
+      "videoId": "rent500",
+      "title": "性格短句成为人物周围的标签",
+      "start": 18.72,
+      "end": 24.32,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "人物标签",
+        "性格花字"
+      ],
+      "scene": "人物亮相、反常性格与栏目开场",
+      "dimensions": {
+        "typography": "粗白短语分布在人物左右，上下错开，正文字幕仍在底部。",
+        "composition": "人物周围的土墙提供字位，右后方绿果与粉色摆件保留识别点。",
+        "animation": "短句从单组增加为多组；切换至走访镜头后栏目标题接管。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c03",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c03",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c03-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 18.72,
+      "playback_end": 24.32,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "青绿上衣人物坐在土墙前，三组粗白短句先后占据周围留白，之后切回走访者并出现栏目标题。",
+        "typography": "粗白短语分布在人物左右，上下错开，正文字幕仍在底部。",
+        "motion": "短句从单组增加为多组；切换至走访镜头后栏目标题接管。",
+        "why": "先看人物状态，再用少量词组归纳性格；栏目名在场景转换时进入。"
+      },
+      "adaptation_suggestion": "保留人物实拍与自然表情；在不遮脸的左右留白逐组加入最多三条原创性格短句，每次只新增一个信息。转场到走访镜头时撤标签，再显示原创栏目名。不要沿用原人物评价或原栏目字标。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "青绿上衣人物坐在土墙前，三组粗白短句先后占据周围留白，之后切回走访者并出现栏目标题。",
+        "borrowScope": [
+          "文字与图形设计",
+          "构图与空间",
+          "动效方式"
+        ],
+        "searchTags": [
+          "B镜",
+          "人物标签",
+          "性格花字"
+        ],
+        "dimensions": [
+          {
+            "key": "typography",
+            "description": "粗白短语分布在人物左右，上下错开，正文字幕仍在底部。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "人物周围的土墙提供字位，右后方绿果与粉色摆件保留识别点。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "短句从单组增加为多组；切换至走访镜头后栏目标题接管。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c03",
+          "start": 18.72,
+          "end": 24.32,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c03-0.jpg",
+            "time": 20,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c03-1.jpg",
+            "time": 22.88,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c04",
+      "videoId": "rent500",
+      "title": "旧貌照片、白线抠像与现在对照",
+      "start": 36.52,
+      "end": 40.16,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "纸张拼贴",
+        "前后对照",
+        "白边抠像"
+      ],
+      "scene": "旧屋改造、人物与地点过往、前后对照",
+      "dimensions": {
+        "style": "带手工痕迹的相册式编辑拼贴。",
+        "texture": "蓝纸颗粒、棕纸底与白色排线纹理。",
+        "color": "粉蓝与纸棕为底，照片保留本色，白线勾勒人物。",
+        "animation": "先出现旧照，再叠白线标记与人物；底板保持。",
+        "transition": "由有框旧照切回全幅现状，过去与现在分开。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c04",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c04",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c04-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 36.52,
+      "playback_end": 40.16,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "蓝纸与牛皮纸的上下分区中，旧房照片被金棕细边框托住，白色线条与抠像人物依次叠入；随后切到现在的紫墙小屋。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "先出现旧照，再叠白线标记与人物；底板保持。",
+        "why": "旧图负责说明过去，抠像把人物与旧场所相连，回到全幅现状形成变化证据。"
+      },
+      "adaptation_suggestion": "制作蓝纸与棕纸分区底板，放一张自有旧照并加细棕边；用少量白线标记改造前的部位，再加入白描边人物切片。下一画面撤去底板，展示同地点现状；对比对象必须一致。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "蓝纸与牛皮纸的上下分区中，旧房照片被金棕细边框托住，白色线条与抠像人物依次叠入；随后切到现在的紫墙小屋。",
+        "borrowScope": [
+          "视觉风格",
+          "材质与纹理",
+          "配色",
+          "动效方式",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "B镜",
+          "纸张拼贴",
+          "前后对照",
+          "白边抠像"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "带手工痕迹的相册式编辑拼贴。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "蓝纸颗粒、棕纸底与白色排线纹理。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "粉蓝与纸棕为底，照片保留本色，白线勾勒人物。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "先出现旧照，再叠白线标记与人物；底板保持。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "source_sequence_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "由有框旧照切回全幅现状，过去与现在分开。",
+            "tags": [
+              "转场与画面衔接"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c04",
+          "start": 36.52,
+          "end": 40.16,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c04-0.jpg",
+            "time": 37.56,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c04-1.jpg",
+            "time": 39.12,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c05",
+      "videoId": "rent500",
+      "title": "黄框紫墙与人物衣色共同构成活泼感",
+      "start": 41.72,
+      "end": 59.76,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "黄紫搭配",
+        "自然木色",
+        "窗前人物"
+      ],
+      "scene": "人物与居所关系、活泼空间展示",
+      "dimensions": {
+        "color": "紫墙为大色块、黄色框线分隔、青绿人物居中，红棕木与草木绿作过渡。",
+        "composition": "墙板形成网格，窗洞框住双人，木栏杆在前景横向分层。",
+        "texture": "不均匀刷涂、木纹、枝干栏杆都可见。",
+        "aesthetic": "鲜艳但松弛，带个人手作痕迹。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c05",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c05",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c05-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 41.72,
+      "playback_end": 59.76,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "小屋外立面出现紫色墙板、黄色结构框线和红棕窗框；两位人物在窗前，青绿上衣、黄裤、白衣红裙进入同一画面。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "空间本身提供几何秩序，人物颜色让画面有重心，粗木栏杆缓和鲜艳墙面的精致感。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "小屋外立面出现紫色墙板、黄色结构框线和红棕窗框；两位人物在窗前，青绿上衣、黄裤、白衣红裙进入同一画面。",
+        "borrowScope": [
+          "配色",
+          "构图与空间",
+          "材质与纹理",
+          "整体审美气质"
+        ],
+        "searchTags": [
+          "B镜",
+          "黄紫搭配",
+          "自然木色",
+          "窗前人物"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "紫墙为大色块、黄色框线分隔、青绿人物居中，红棕木与草木绿作过渡。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "墙板形成网格，窗洞框住双人，木栏杆在前景横向分层。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "不均匀刷涂、木纹、枝干栏杆都可见。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "鲜艳但松弛，带个人手作痕迹。",
+            "tags": [
+              "整体审美气质"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c05",
+          "start": 41.72,
+          "end": 59.76,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c05-0.jpg",
+            "time": 46,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c05-1.jpg",
+            "time": 56,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c06",
+      "videoId": "rent500",
+      "title": "院落到窗洞的层层取景",
+      "start": 60,
+      "end": 92.6,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "框景",
+        "前景遮挡",
+        "空间层次"
+      ],
+      "scene": "空间导览、安静的生活感、展示内外关系",
+      "dimensions": {
+        "composition": "近处红粉门框，中部奶油色窗洞，远处草木；不同距离的框形成层次。",
+        "color": "红粉与青绿门窗、奶油墙面和天然草木绿互相衬托。",
+        "lighting": "室内较暗，窗外明亮；保留内外亮度差，个别窗景高光接近白。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c06",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c06",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c06-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 60,
+      "playback_end": 92.6,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "先看绿草院落与紫墙小屋，再穿过红粉门窗看内部弧形窗洞；前景门框、室内窗台、外部绿景形成三个层次。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "空间关系靠真实遮挡和连续环境锚点变清楚；门窗框景让观众先关注内部再看到远方。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "先看绿草院落与紫墙小屋，再穿过红粉门窗看内部弧形窗洞；前景门框、室内窗台、外部绿景形成三个层次。",
+        "borrowScope": [
+          "构图与空间",
+          "配色",
+          "光影处理"
+        ],
+        "searchTags": [
+          "B镜",
+          "框景",
+          "前景遮挡",
+          "空间层次"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "近处红粉门框，中部奶油色窗洞，远处草木；不同距离的框形成层次。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "红粉与青绿门窗、奶油墙面和天然草木绿互相衬托。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "室内较暗，窗外明亮；保留内外亮度差，个别窗景高光接近白。",
+            "tags": [
+              "光影处理"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c06",
+          "start": 60,
+          "end": 92.6,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c06-0.jpg",
+            "time": 68,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c06-1.jpg",
+            "time": 84,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c07",
+      "videoId": "rent500",
+      "title": "同一扇窗里的季节与光线",
+      "start": 94.16,
+      "end": 100.4,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "同窗不同季节",
+        "相册边框"
+      ],
+      "scene": "时间流逝、居住体验、同地点季节对比",
+      "dimensions": {
+        "texture": "棕纸底上有浅色密集排线，照片内缘为细棕色。",
+        "composition": "窗洞位置近似稳定，人物可坐卧于窗台；变化集中在框内。",
+        "transition": "窗边片段逐一替换，框外底板不换；不是严格同机位匹配。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c07",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c07",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c07-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 94.16,
+      "playback_end": 100.4,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "棕色纸纹外框里，窗台人物、晴天窗景与另一个季节的山景依次替换，弧形窗洞仍是稳定识别锚点。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "窗边片段逐一替换，框外底板不换；不是严格同机位匹配。",
+        "why": "同一空间承载不同时间，观众不用重新认识地点，就能感到光线和季节变化。"
+      },
+      "adaptation_suggestion": "使用同一地点的多时段照片或短片；保持纸纹底板和边框不动，只替换框内内容。优先按相近窗洞尺度对齐，再让季节和人物姿态变化被看见；不要把不同地点强行说成同一窗。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "棕色纸纹外框里，窗台人物、晴天窗景与另一个季节的山景依次替换，弧形窗洞仍是稳定识别锚点。",
+        "borrowScope": [
+          "材质与纹理",
+          "构图与空间",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "B镜",
+          "同窗不同季节",
+          "相册边框"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "棕纸底上有浅色密集排线，照片内缘为细棕色。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "窗洞位置近似稳定，人物可坐卧于窗台；变化集中在框内。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "窗边片段逐一替换，框外底板不换；不是严格同机位匹配。",
+            "tags": [
+              "转场与画面衔接"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c07",
+          "start": 94.16,
+          "end": 100.4,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c07-0.jpg",
+            "time": 95.72,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c07-1.jpg",
+            "time": 98.84,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c08",
+      "videoId": "rent500",
+      "title": "紫墙上的奶油小壁龛",
+      "start": 103.12,
+      "end": 111.64,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "壁龛",
+        "奶油紫",
+        "小物特写"
+      ],
+      "scene": "手作空间、收藏摆件、温柔细节",
+      "dimensions": {
+        "color": "低饱和紫色大底，奶油白边缘，陶土与黑色小物点缀。",
+        "texture": "不平整墙面、厚边轮廓与陶器质地。",
+        "composition": "大面积单色墙面包围小洞口，物件集中而非铺满。",
+        "lighting": "壁龛内部比墙面暗，凹入关系靠阴影可读。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c08",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c08",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c08-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 103.12,
+      "playback_end": 111.64,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "紫色室内墙面保留几个小型不规则壁龛，奶油色边缘包住陶器和小摆件；镜头在局部与环境间切换。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "小尺度物件把“家有个性”落到可辨细节，凹槽的明暗自然形成层次。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "紫色室内墙面保留几个小型不规则壁龛，奶油色边缘包住陶器和小摆件；镜头在局部与环境间切换。",
+        "borrowScope": [
+          "配色",
+          "材质与纹理",
+          "构图与空间",
+          "光影处理"
+        ],
+        "searchTags": [
+          "B镜",
+          "壁龛",
+          "奶油紫",
+          "小物特写"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "低饱和紫色大底，奶油白边缘，陶土与黑色小物点缀。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "不平整墙面、厚边轮廓与陶器质地。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "大面积单色墙面包围小洞口，物件集中而非铺满。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "壁龛内部比墙面暗，凹入关系靠阴影可读。",
+            "tags": [
+              "光影处理"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c08",
+          "start": 103.12,
+          "end": 111.64,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c08-0.jpg",
+            "time": 106,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c08-1.jpg",
+            "time": 110,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c09",
+      "videoId": "rent500",
+      "title": "费用关系用分式式样图文说明",
+      "start": 145.52,
+      "end": 148.32,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "数字关系",
+        "分式版式"
+      ],
+      "scene": "总量与周期关系、信息换算",
+      "dimensions": {
+        "typography": "粗白数字上下排列，横线、等号与年单位构成计算关系。",
+        "composition": "数字放在人物白衣外侧的可用位置，随对话出现。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c09",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c09",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c09-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 145.52,
+      "playback_end": 148.32,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "双人对谈画面右侧叠加12W、20年及6000/年，横线和等号把数字连接起来。",
+        "typography": "粗白数字上下排列，横线、等号与年单位构成计算关系。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "把总额与时间放在同一视觉算式里，降低观众心算负担；仅分析原片图文，不外核费用陈述。"
+      },
+      "adaptation_suggestion": "在自有画面留白处显示总量与周期，先让上下两项读清，再补等号与单位结果。数据由新内容提供且自行核对；字体字重统一，文字作为后期排版，不让生成模型承担算数。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "双人对谈画面右侧叠加12W、20年及6000/年，横线和等号把数字连接起来。",
+        "borrowScope": [
+          "文字与图形设计",
+          "构图与空间"
+        ],
+        "searchTags": [
+          "B镜",
+          "数字关系",
+          "分式版式"
+        ],
+        "dimensions": [
+          {
+            "key": "typography",
+            "description": "粗白数字上下排列，横线、等号与年单位构成计算关系。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "数字放在人物白衣外侧的可用位置，随对话出现。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c09",
+          "start": 145.52,
+          "end": 148.32,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c09-0.jpg",
+            "time": 146.24,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c09-1.jpg",
+            "time": 147.8,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c10",
+      "videoId": "rent500",
+      "title": "改造过程照片按步骤接力",
+      "start": 152.48,
+      "end": 164.8,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "过程蒙太奇",
+        "横竖素材适配"
+      ],
+      "scene": "改造过程、成长经历、投入与结果",
+      "dimensions": {
+        "style": "照片相册式过程插入。",
+        "color": "粉蓝纸、棕边与土墙本色统一底色，紫色改造结果作亮点。",
+        "animation": "每个步骤替换框内照片，横竖构图跟随素材；有个别前后图短暂叠合。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c10",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c10",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c10-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 152.48,
+      "playback_end": 164.8,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "蓝纸底上依次出现挖路、造门、施工、刷紫色、人物与庭院生活等旧素材，照片在横向和竖向之间切换。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "每个步骤替换框内照片，横竖构图跟随素材；有个别前后图短暂叠合。",
+        "why": "多张具体过程证据承接讲述，既证明变化又维持轻巧相册感。"
+      },
+      "adaptation_suggestion": "先按真实步骤整理自有资料，统一蓝纸底与细棕边；竖图保留竖向，不强裁满横屏。每次只突出一个步骤，步骤词贴近画框；结尾回到全幅现状。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "蓝纸底上依次出现挖路、造门、施工、刷紫色、人物与庭院生活等旧素材，照片在横向和竖向之间切换。",
+        "borrowScope": [
+          "视觉风格",
+          "配色",
+          "动效方式"
+        ],
+        "searchTags": [
+          "B镜",
+          "过程蒙太奇",
+          "横竖素材适配"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "照片相册式过程插入。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "粉蓝纸、棕边与土墙本色统一底色，紫色改造结果作亮点。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "每个步骤替换框内照片，横竖构图跟随素材；有个别前后图短暂叠合。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c10",
+          "start": 152.48,
+          "end": 164.8,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c10-0.jpg",
+            "time": 155.6,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c10-1.jpg",
+            "time": 161.84,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c11",
+      "videoId": "rent500",
+      "title": "明黄厨房用三组颜色建立生活感",
+      "start": 164.8,
+      "end": 186.52,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "明黄",
+        "粉青对照",
+        "生活陈列"
+      ],
+      "scene": "热闹生活空间、鲜艳审美、厨房日常",
+      "dimensions": {
+        "color": "明黄为大底，粉红与青绿为重复小色块，黑白绘画稳定视觉重心；自然木色压住饱和度。",
+        "composition": "墙面空白与壁龛、置物台分区，后墙绘画成为中心锚点。",
+        "texture": "粗墙、木顶、帘布和陶器杂陈，保留使用痕迹。",
+        "aesthetic": "明亮、亲切、略顽皮的生活气质。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c11",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c11",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c11-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 164.8,
+      "playback_end": 186.52,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "黄色墙面围住厨房，柜下帘布交替使用粉红与青绿，黑底白色鸟形画位于后墙；主人服装继续呼应黄与青绿。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "大色块、重复条带和少量黑白图案各有职责，密集日用品仍被统一底色组织。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "黄色墙面围住厨房，柜下帘布交替使用粉红与青绿，黑底白色鸟形画位于后墙；主人服装继续呼应黄与青绿。",
+        "borrowScope": [
+          "配色",
+          "构图与空间",
+          "材质与纹理",
+          "整体审美气质"
+        ],
+        "searchTags": [
+          "B镜",
+          "明黄",
+          "粉青对照",
+          "生活陈列"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "明黄为大底，粉红与青绿为重复小色块，黑白绘画稳定视觉重心；自然木色压住饱和度。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "墙面空白与壁龛、置物台分区，后墙绘画成为中心锚点。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "粗墙、木顶、帘布和陶器杂陈，保留使用痕迹。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "明亮、亲切、略顽皮的生活气质。",
+            "tags": [
+              "整体审美气质"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c11",
+          "start": 164.8,
+          "end": 186.52,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c11-0.jpg",
+            "time": 170,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c11-1.jpg",
+            "time": 182,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c12",
+      "videoId": "rent500",
+      "title": "做饭旧素材让空间拥有使用者",
+      "start": 186.52,
+      "end": 191.72,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "使用证据",
+        "相册回顾"
+      ],
+      "scene": "空间用途、聚会生活、朋友关系",
+      "dimensions": {
+        "composition": "同一厨房的不同角度与聚餐画面逐项出现，横竖素材均保留。",
+        "texture": "棕纸、蓝块和粉条保持共同手工底板。",
+        "transition": "对谈与有框资料交替，回顾层与当前层区分。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c12",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c12",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c12-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 186.52,
+      "playback_end": 191.72,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "回顾资料里厨房出现做饭、聚餐和多人围坐；统一纸底和边框下切换不同时间的使用画面。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "对谈与有框资料交替，回顾层与当前层区分。",
+        "why": "先看厨房设计，再看人真正使用它，空间从展示对象变成生活容器。"
+      },
+      "adaptation_suggestion": "使用自有空间旧素材，按做饭、摆桌、围坐的用途顺序排布；统一纹理底板和细边框，让每个片段以原比例出现。底板不遮住手部操作与人群关系。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "回顾资料里厨房出现做饭、聚餐和多人围坐；统一纸底和边框下切换不同时间的使用画面。",
+        "borrowScope": [
+          "构图与空间",
+          "材质与纹理",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "B镜",
+          "使用证据",
+          "相册回顾"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "同一厨房的不同角度与聚餐画面逐项出现，横竖素材均保留。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "棕纸、蓝块和粉条保持共同手工底板。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "对谈与有框资料交替，回顾层与当前层区分。",
+            "tags": [
+              "转场与画面衔接"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c12",
+          "start": 186.52,
+          "end": 191.72,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c12-0.jpg",
+            "time": 188,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c12-1.jpg",
+            "time": 190.68,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c13",
+      "videoId": "rent500",
+      "title": "房屋上的眼睛和嘴构成可读的脸",
+      "start": 193.28,
+      "end": 196.92,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "拟人建筑",
+        "局部到整体"
+      ],
+      "scene": "环境拟人、设计细节揭晓",
+      "dimensions": {
+        "subjects": "墙上两个椭圆开口与一个纵向开口组成脸的外观；不是后期叠加五官动画。",
+        "composition": "由局部双孔到含门框的整体，靠景别切换补齐关系。",
+        "color": "奶油墙、紫色弯线和红粉门框，草木绿在周边呼应。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c13",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c13",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c13-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 193.28,
+      "playback_end": 196.92,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "先看墙上两个椭圆洞和上方弯线，再以更广画面看到下方长水滴状洞口与旁边门框。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "局部先让观众识别“眼睛”，后退的尺度补齐整张脸，空间功能与拟人趣味同时可读。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "先看墙上两个椭圆洞和上方弯线，再以更广画面看到下方长水滴状洞口与旁边门框。",
+        "borrowScope": [
+          "人物与物件造型",
+          "构图与空间",
+          "配色"
+        ],
+        "searchTags": [
+          "B镜",
+          "拟人建筑",
+          "局部到整体"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "墙上两个椭圆开口与一个纵向开口组成脸的外观；不是后期叠加五官动画。",
+            "tags": [
+              "人物与物件造型"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "由局部双孔到含门框的整体，靠景别切换补齐关系。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "奶油墙、紫色弯线和红粉门框，草木绿在周边呼应。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c13",
+          "start": 193.28,
+          "end": 196.92,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c13-0.jpg",
+            "time": 194.32,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c13-1.jpg",
+            "time": 196,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c14",
+      "videoId": "rent500",
+      "title": "粗土墙与小壁龛表现触感",
+      "start": 203.52,
+      "end": 218.76,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "土墙",
+        "天然纹理",
+        "不规则凹槽"
+      ],
+      "scene": "手工空间、朴拙审美、细节补充",
+      "dimensions": {
+        "texture": "夯土般粗颗粒、崩边、石头与细植物并置；实际施工工艺未核验。",
+        "color": "土棕为底，草木绿、少量紫粉画作与青绿衣服点缀。",
+        "composition": "由整面墙到小物特写，洞口的凹入关系清楚。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c14",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c14",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c14-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 203.52,
+      "playback_end": 218.76,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "土墙、藤蔓、挂画和数个小凹槽交替出现；凹槽里只有石头或小物件，不同洞口保留不规则边缘。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "通过局部尺度和材质差异，把“亲手做出来”的感觉落到墙体和物件上。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "土墙、藤蔓、挂画和数个小凹槽交替出现；凹槽里只有石头或小物件，不同洞口保留不规则边缘。",
+        "borrowScope": [
+          "材质与纹理",
+          "配色",
+          "构图与空间"
+        ],
+        "searchTags": [
+          "B镜",
+          "土墙",
+          "天然纹理",
+          "不规则凹槽"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "夯土般粗颗粒、崩边、石头与细植物并置；实际施工工艺未核验。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "土棕为底，草木绿、少量紫粉画作与青绿衣服点缀。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "由整面墙到小物特写，洞口的凹入关系清楚。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c14",
+          "start": 203.52,
+          "end": 218.76,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c14-0.jpg",
+            "time": 208,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c14-1.jpg",
+            "time": 214,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c15",
+      "videoId": "rent500",
+      "title": "圆形壁龛把人物变成画中人",
+      "start": 218.76,
+      "end": 243.9,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "圆洞框景",
+        "画中人",
+        "土墙青绿"
+      ],
+      "scene": "人物与居所、亲密对谈、带趣味的亮相",
+      "dimensions": {
+        "composition": "圆洞居中，人物全身被圆形包住；藤蔓、红弧线与白色蝴蝶留在外围。",
+        "color": "大面积土棕与草木绿，人物青绿上衣、黄裤和粉橙裙构成小面积彩色重心。",
+        "aesthetic": "朴拙背景中的鲜活人物；归纳为松弛、顽皮的气质。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c15",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c15",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c15-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 218.76,
+      "playback_end": 243.9,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "主人站在圆形壁龛里，外圈有红色弧线，藤叶沿墙铺开；后来两人坐进同一个圆洞交谈。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "同一处几何框景先用于亮相，再用于双人关系，人物改变尺度和姿态，场所记忆更牢。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "主人站在圆形壁龛里，外圈有红色弧线，藤叶沿墙铺开；后来两人坐进同一个圆洞交谈。",
+        "borrowScope": [
+          "构图与空间",
+          "配色",
+          "整体审美气质"
+        ],
+        "searchTags": [
+          "B镜",
+          "圆洞框景",
+          "画中人",
+          "土墙青绿"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "圆洞居中，人物全身被圆形包住；藤蔓、红弧线与白色蝴蝶留在外围。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "大面积土棕与草木绿，人物青绿上衣、黄裤和粉橙裙构成小面积彩色重心。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "朴拙背景中的鲜活人物；归纳为松弛、顽皮的气质。",
+            "tags": [
+              "整体审美气质"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c15",
+          "start": 218.76,
+          "end": 243.9,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c15-0.jpg",
+            "time": 226,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c15-1.jpg",
+            "time": 237.8,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c16",
+      "videoId": "rent500",
+      "title": "横竖生活片段变成有层次的相册",
+      "start": 244.04,
+      "end": 260,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "错位照片",
+        "横竖混排",
+        "兴趣介绍"
+      ],
+      "scene": "人物兴趣、个人生活、作品与人的关系",
+      "dimensions": {
+        "style": "编辑式生活相册，不是平铺的资料截图。",
+        "animation": "一张变成多张错位叠放，随后有双竖框并列与单竖框接力。",
+        "composition": "横图适合环境与行为，竖图保留人像和手工局部，不强行拉伸。",
+        "color": "蓝纸与土棕底统一多来源素材，金棕边收住画面。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c16",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c16",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c16-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 244.04,
+      "playback_end": 260,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "跳舞片段先以多张错位照片叠放，接晒太阳、画画、做手工、相机与人像；蓝底不变，画框数量随信息改变。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "一张变成多张错位叠放，随后有双竖框并列与单竖框接力。",
+        "why": "把人物的兴趣和生活方式拆成可见行为，横竖素材通过共同底板自然共存。"
+      },
+      "adaptation_suggestion": "把自有生活素材按一项兴趣一个画框组织。先用一张横图建立场所，再错位叠入同场景短片；双竖图并列对照两种行为，最后用单张人像收束。底板和边框保持统一，变化集中在内容与数量。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "跳舞片段先以多张错位照片叠放，接晒太阳、画画、做手工、相机与人像；蓝底不变，画框数量随信息改变。",
+        "borrowScope": [
+          "视觉风格",
+          "动效方式",
+          "构图与空间",
+          "配色"
+        ],
+        "searchTags": [
+          "B镜",
+          "错位照片",
+          "横竖混排",
+          "兴趣介绍"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "编辑式生活相册，不是平铺的资料截图。",
+            "tags": [
+              "视觉风格"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "一张变成多张错位叠放，随后有双竖框并列与单竖框接力。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "source_sequence_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "横图适合环境与行为，竖图保留人像和手工局部，不强行拉伸。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "蓝纸与土棕底统一多来源素材，金棕边收住画面。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c16",
+          "start": 244.04,
+          "end": 260,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c16-0.jpg",
+            "time": 248,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c16-1.jpg",
+            "time": 256,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c17",
+      "videoId": "rent500",
+      "title": "共同创作的照片接在讲述后",
+      "start": 266.8,
+      "end": 276.4,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "共同活动",
+        "资料证明"
+      ],
+      "scene": "关系补充、共同创作、群体生活",
+      "dimensions": {
+        "composition": "竖图留出左右底板，横向合影保留全体，不把画内群众误当同一固定人物。",
+        "texture": "棕纸、蓝块、粉条形成重复的回顾底板。",
+        "transition": "回顾结束后回到当前对谈机位，人物状态继续。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c17",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c17",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c17-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 266.8,
+      "playback_end": 276.4,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "有框竖向聚会片段、山地劳作、庭院手作与室内多人合影先后出现；返回土墙前对谈。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "回顾结束后回到当前对谈机位，人物状态继续。",
+        "why": "把朋友支持从抽象感受转为共同活动，群体关系由具体物件与场所承接。"
+      },
+      "adaptation_suggestion": "使用自有共同活动资料，把创作、聚会、结果合影分开呈现；保持手作纸底与同一框线。人物与活动关系由实际素材决定，不凭相似服装认定身份。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "有框竖向聚会片段、山地劳作、庭院手作与室内多人合影先后出现；返回土墙前对谈。",
+        "borrowScope": [
+          "构图与空间",
+          "材质与纹理",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "B镜",
+          "共同活动",
+          "资料证明"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "竖图留出左右底板，横向合影保留全体，不把画内群众误当同一固定人物。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "棕纸、蓝块、粉条形成重复的回顾底板。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "回顾结束后回到当前对谈机位，人物状态继续。",
+            "tags": [
+              "转场与画面衔接"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c17",
+          "start": 266.8,
+          "end": 276.4,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c17-0.jpg",
+            "time": 269.12,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c17-1.jpg",
+            "time": 274,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c18",
+      "videoId": "rent500",
+      "title": "黑白资料与白线形成经历段落",
+      "start": 292.8,
+      "end": 297.6,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "黑白资料",
+        "深灰纸纹",
+        "白色曲线"
+      ],
+      "scene": "过往经历、短暂回忆、情绪降温",
+      "dimensions": {
+        "color": "深灰底、黑白照片与细白线为主，末幅出现局部原色。",
+        "composition": "竖向照片居中，左右留白给细线和呼吸。",
+        "animation": "照片逐项替换，白线位置随版面改变；不据采样判断精确绘制速度。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c18",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c18",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c18-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 292.8,
+      "playback_end": 297.6,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "纸纹变为深灰黑色，中央竖向资料照片多为黑白，细白曲线绕过照片；末图恢复部分色彩后切回当前。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "照片逐项替换，白线位置随版面改变；不据采样判断精确绘制速度。",
+        "why": "色彩收束让人物过往与当前鲜艳居所形成段落区分，照片仍是证据核心。"
+      },
+      "adaptation_suggestion": "用深灰纸纹底承载自有旧照片，优先统一为黑白；保留一条纤细白曲线，避开脸部和字幕。逐幅替换照片，最后一幅可恢复少量原色再回到当下。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "纸纹变为深灰黑色，中央竖向资料照片多为黑白，细白曲线绕过照片；末图恢复部分色彩后切回当前。",
+        "borrowScope": [
+          "配色",
+          "构图与空间",
+          "动效方式"
+        ],
+        "searchTags": [
+          "B镜",
+          "黑白资料",
+          "深灰纸纹",
+          "白色曲线"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "深灰底、黑白照片与细白线为主，末幅出现局部原色。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "竖向照片居中，左右留白给细线和呼吸。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "照片逐项替换，白线位置随版面改变；不据采样判断精确绘制速度。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c18",
+          "start": 292.8,
+          "end": 297.6,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c18-0.jpg",
+            "time": 294,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c18-1.jpg",
+            "time": 296.16,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c19",
+      "videoId": "rent500",
+      "title": "眼形双窗与蓝地面提供安静底色",
+      "start": 323.28,
+      "end": 342.84,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "蓝白绿",
+        "室内框景"
+      ],
+      "scene": "安静空间、放松、自然与室内相连",
+      "dimensions": {
+        "color": "奶油白墙与雾蓝地面为大底，绿树窗景和浅木点缀。",
+        "composition": "暗前景门框、亮室内与更远树景分层；双窗的轮廓是识别中心。",
+        "lighting": "窗光明显，开口边缘亮，房间保留柔和暗部。",
+        "aesthetic": "简净、透气，仍有异形窗的顽皮感。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c19",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c19",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c19-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 323.28,
+      "playback_end": 342.84,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "从门外的暗部看向白墙房间，两个眼形开口露出绿树；蓝色地面、浅色靠垫与木质楼梯让空间层次清楚。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "用较干净的大色面中和前段密集陈列，眼形开口把自然景观当作室内图案。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "从门外的暗部看向白墙房间，两个眼形开口露出绿树；蓝色地面、浅色靠垫与木质楼梯让空间层次清楚。",
+        "borrowScope": [
+          "配色",
+          "构图与空间",
+          "光影处理",
+          "整体审美气质"
+        ],
+        "searchTags": [
+          "B镜",
+          "蓝白绿",
+          "室内框景"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "奶油白墙与雾蓝地面为大底，绿树窗景和浅木点缀。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "暗前景门框、亮室内与更远树景分层；双窗的轮廓是识别中心。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "窗光明显，开口边缘亮，房间保留柔和暗部。",
+            "tags": [
+              "光影处理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "简净、透气，仍有异形窗的顽皮感。",
+            "tags": [
+              "整体审美气质"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c19",
+          "start": 323.28,
+          "end": 342.84,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c19-0.jpg",
+            "time": 328,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c19-1.jpg",
+            "time": 338,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c20",
+      "videoId": "rent500",
+      "title": "木屋、吊挂和画作组成居住细节",
+      "start": 351.52,
+      "end": 376.52,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "木色",
+        "织物",
+        "房间细节"
+      ],
+      "scene": "居住日常、手作空间、个人物件",
+      "dimensions": {
+        "texture": "木纹、布艺流苏、纸画与藤木件形成多种尺度的触感。",
+        "color": "蜂蜜木与奶油布为底，紫、黄、红橙画作分散在局部。",
+        "composition": "楼梯交代上下关系，局部细节与人物窗边位置接续。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c20",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c20",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c20-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 351.52,
+      "playback_end": 376.52,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "木梯、床沿、木墙、挂毯和小画作交替出现；人在窗边坐下，红棕窗框与远处山景构成背景。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "用结构、织物和个人物件补齐房间的使用方式，人物在空间里停留。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "木梯、床沿、木墙、挂毯和小画作交替出现；人在窗边坐下，红棕窗框与远处山景构成背景。",
+        "borrowScope": [
+          "材质与纹理",
+          "配色",
+          "构图与空间"
+        ],
+        "searchTags": [
+          "B镜",
+          "木色",
+          "织物",
+          "房间细节"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "木纹、布艺流苏、纸画与藤木件形成多种尺度的触感。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "蜂蜜木与奶油布为底，紫、黄、红橙画作分散在局部。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "楼梯交代上下关系，局部细节与人物窗边位置接续。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c20",
+          "start": 351.52,
+          "end": 376.52,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c20-0.jpg",
+            "time": 358,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c20-1.jpg",
+            "time": 370,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c21",
+      "videoId": "rent500",
+      "title": "从蝴蝶到窗洞再到光斑的联想",
+      "start": 376.96,
+      "end": 392.64,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "蝴蝶",
+        "形状接力",
+        "自然光斑"
+      ],
+      "scene": "创作灵感、形状联想、把想法落到空间",
+      "dimensions": {
+        "subjects": "手心蝴蝶、蝴蝶形建筑开口与室内光斑是不同对象，不能写成同一只蝴蝶连续飞行。",
+        "lighting": "强日光在木墙与床面留下清楚形状，不同资料显示不同落点；未把跨时段资料当实时日照移动。",
+        "composition": "单竖图、单横图交替，边框稳定而框内形状接力。",
+        "transition": "蝴蝶、窗洞、光斑通过剪辑关联，不宣称为无缝形变。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c21",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c21",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c21-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 376.96,
+      "playback_end": 392.64,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "竖图里的手心蝴蝶之后，切到室内蝴蝶形亮斑、窗洞、人物举臂和床上的亮斑；这些资料被同一棕纸框包住。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "蝴蝶、窗洞、光斑通过剪辑关联，不宣称为无缝形变。",
+        "why": "同一形状在自然、建筑、光影和人物之间接力，让设计缘由可视化，趣味来自真实对象的关联。"
+      },
+      "adaptation_suggestion": "用自有自然细节、设计开口和实际光影资料，按形状关联排列；保留统一纸纹框，先让自然形状可辨，再展示设计及结果。只替换框内内容，不生成蝴蝶飞进屋内的虚构连续动作。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "竖图里的手心蝴蝶之后，切到室内蝴蝶形亮斑、窗洞、人物举臂和床上的亮斑；这些资料被同一棕纸框包住。",
+        "borrowScope": [
+          "人物与物件造型",
+          "光影处理",
+          "构图与空间",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "B镜",
+          "蝴蝶",
+          "形状接力",
+          "自然光斑"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "手心蝴蝶、蝴蝶形建筑开口与室内光斑是不同对象，不能写成同一只蝴蝶连续飞行。",
+            "tags": [
+              "人物与物件造型"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "强日光在木墙与床面留下清楚形状，不同资料显示不同落点；未把跨时段资料当实时日照移动。",
+            "tags": [
+              "光影处理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "单竖图、单横图交替，边框稳定而框内形状接力。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "蝴蝶、窗洞、光斑通过剪辑关联，不宣称为无缝形变。",
+            "tags": [
+              "转场与画面衔接"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c21",
+          "start": 376.96,
+          "end": 392.64,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c21-0.jpg",
+            "time": 380.68,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c21-1.jpg",
+            "time": 388.48,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c22",
+      "videoId": "rent500",
+      "title": "画笔、木墙与小吊饰说明人怎样留下痕迹",
+      "start": 398,
+      "end": 417.88,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "绘画过程",
+        "物件特写"
+      ],
+      "scene": "个人创作、手工行为、作品落到生活",
+      "dimensions": {
+        "texture": "木板接缝、颜料色块、细笔与小木饰件均可见。",
+        "composition": "作品全貌、持笔局部与悬挂物特写逐级收紧；远景虚化突出小物。",
+        "color": "暖木为底，粉紫与草木绿进入画作，黑褐吊饰在亮窗景前突出。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c22",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c22",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c22-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 398,
+      "playback_end": 417.88,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "木墙上的抽象人物画后切到持笔绘画的旧片，再回当前人物与窗边小吊饰特写，室外山景虚化。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "先给作品，再给制作行为和使用位置，物件因此带上人的生活痕迹。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "木墙上的抽象人物画后切到持笔绘画的旧片，再回当前人物与窗边小吊饰特写，室外山景虚化。",
+        "borrowScope": [
+          "材质与纹理",
+          "构图与空间",
+          "配色"
+        ],
+        "searchTags": [
+          "B镜",
+          "绘画过程",
+          "物件特写"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "木板接缝、颜料色块、细笔与小木饰件均可见。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "作品全貌、持笔局部与悬挂物特写逐级收紧；远景虚化突出小物。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "暖木为底，粉紫与草木绿进入画作，黑褐吊饰在亮窗景前突出。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c22",
+          "start": 398,
+          "end": 417.88,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c22-0.jpg",
+            "time": 402,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c22-1.jpg",
+            "time": 412.68,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c23",
+      "videoId": "rent500",
+      "title": "土墙、雾山与紫黄窗前的情绪留白",
+      "start": 459.52,
+      "end": 504,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "雾山",
+        "土墙绿植",
+        "窗前对谈"
+      ],
+      "scene": "情绪沉淀、空间氛围、对谈段落",
+      "dimensions": {
+        "color": "土红棕对草木绿，雾气降低远山对比；窗前段另用紫黄配色，不能混成同一组。",
+        "composition": "院墙低于山景形成层次，窗前双人被格网与木栏杆包住。",
+        "rhythm": "较长对谈与短风景、资料插入交替，不能只用切镜密度概括全部节奏。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c23",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c23",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c23-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 459.52,
+      "playback_end": 504,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "院墙外的绿山与雾气插入窗前对谈；紫黄墙板、木栏杆与双人坐姿稳定，回顾片段短暂出现后回到同一窗。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "风景负责让情绪有呼吸，对谈负责延续关系；重复机位让长段信息保持稳定。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "院墙外的绿山与雾气插入窗前对谈；紫黄墙板、木栏杆与双人坐姿稳定，回顾片段短暂出现后回到同一窗。",
+        "borrowScope": [
+          "配色",
+          "构图与空间",
+          "运动节奏"
+        ],
+        "searchTags": [
+          "B镜",
+          "雾山",
+          "土墙绿植",
+          "窗前对谈"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "土红棕对草木绿，雾气降低远山对比；窗前段另用紫黄配色，不能混成同一组。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "院墙低于山景形成层次，窗前双人被格网与木栏杆包住。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "较长对谈与短风景、资料插入交替，不能只用切镜密度概括全部节奏。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c23",
+          "start": 459.52,
+          "end": 504,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c23-0.jpg",
+            "time": 470.84,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c23-1.jpg",
+            "time": 492,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c24",
+      "videoId": "rent500",
+      "title": "纸纹相册里的季节叠化",
+      "start": 504,
+      "end": 520.48,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "叠化",
+        "季节",
+        "棕纸相册"
+      ],
+      "scene": "时间流逝、地点记忆、情绪蒙太奇",
+      "dimensions": {
+        "texture": "浅色排线覆盖棕纸底，细棕边框收住不同尺寸资料。",
+        "animation": "框内照片的透明度交接可见，存在短暂双图重叠。",
+        "transition": "全幅当前画面叠入相册，部分框内资料也叠化；不把叠化中间态当独立硬切。",
+        "color": "纸棕保持，照片从明亮绿色过渡到枯枝灰与晚霞橙。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c24",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c24",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c24-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 504,
+      "playback_end": 520.48,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "窗前全幅画面叠入有框资料；举臂自拍、庭院逆光、枯枝、晚霞、花与黑白屋顶在纸纹底上交替，部分接缝出现两图重叠。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "框内照片的透明度交接可见，存在短暂双图重叠。",
+        "why": "同一底板承接不同季节和媒介，叠化让段落由信息转向感受。"
+      },
+      "adaptation_suggestion": "固定浅棕纸纹底与细框，用自有同地点不同季节影像；先用叠化进入相册，再让照片逐项替换，情绪段可有短暂透明度重叠。照片保持清楚，不把多次叠化累积成浑浊蒙层。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "窗前全幅画面叠入有框资料；举臂自拍、庭院逆光、枯枝、晚霞、花与黑白屋顶在纸纹底上交替，部分接缝出现两图重叠。",
+        "borrowScope": [
+          "材质与纹理",
+          "动效方式",
+          "转场与画面衔接",
+          "配色"
+        ],
+        "searchTags": [
+          "B镜",
+          "叠化",
+          "季节",
+          "棕纸相册"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "浅色排线覆盖棕纸底，细棕边框收住不同尺寸资料。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "框内照片的透明度交接可见，存在短暂双图重叠。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "source_sequence_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "全幅当前画面叠入相册，部分框内资料也叠化；不把叠化中间态当独立硬切。",
+            "tags": [
+              "转场与画面衔接"
+            ],
+            "status": "source_sequence_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "纸棕保持，照片从明亮绿色过渡到枯枝灰与晚霞橙。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c24",
+          "start": 504,
+          "end": 520.48,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c24-0.jpg",
+            "time": 508,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c24-1.jpg",
+            "time": 516.56,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c25",
+      "videoId": "rent500",
+      "title": "风景三联与人物切片带出旅行地图",
+      "start": 555.56,
+      "end": 571.56,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "地图",
+        "人物抠像",
+        "三联照片"
+      ],
+      "scene": "人物旅行、经历导航、地点与行动",
+      "dimensions": {
+        "composition": "地图在画面一侧稳定，另一侧承载横竖照片；三联照片用错位高度区分。",
+        "animation": "照片逐张加入；人物切片从照片关系中脱离，移到地图附近；地图之后保持，资料接力。",
+        "typography": "地图旁可见中英文地点文字，黑点和粉色点标记位置，来源信息未外核。",
+        "color": "纸棕、浅蓝和粉红为固定底板，照片保留丰富本色。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c25",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c25",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c25-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 555.56,
+      "playback_end": 571.56,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "竖向草地与土墙照片先叠成三联，生活小片后出现人物抠像与非洲轮廓地图；地图保留在一侧，另一侧不断换旅行资料。",
+        "typography": "地图旁可见中英文地点文字，黑点和粉色点标记位置，来源信息未外核。",
+        "motion": "照片逐张加入；人物切片从照片关系中脱离，移到地图附近；地图之后保持，资料接力。",
+        "why": "先展示景物素材，再用地图作为地点锚点，人物切片把主人带入新的旅行阶段。"
+      },
+      "adaptation_suggestion": "先用三张自有景物图逐张叠入，再以一张人物照片做描边切片；把人物切片转移到简化地图一侧，另一侧按真实行程展示照片。地图点位由新内容提供并核对，路线与国名不能由生成模型随意编造。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "竖向草地与土墙照片先叠成三联，生活小片后出现人物抠像与非洲轮廓地图；地图保留在一侧，另一侧不断换旅行资料。",
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "配色"
+        ],
+        "searchTags": [
+          "B镜",
+          "地图",
+          "人物抠像",
+          "三联照片"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "地图在画面一侧稳定，另一侧承载横竖照片；三联照片用错位高度区分。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "照片逐张加入；人物切片从照片关系中脱离，移到地图附近；地图之后保持，资料接力。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "source_sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "地图旁可见中英文地点文字，黑点和粉色点标记位置，来源信息未外核。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "纸棕、浅蓝和粉红为固定底板，照片保留丰富本色。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c25",
+          "start": 555.56,
+          "end": 571.56,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c25-0.jpg",
+            "time": 559.72,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c25-1.jpg",
+            "time": 567.52,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c26",
+      "videoId": "rent500",
+      "title": "实体相册接成多图资料墙",
+      "start": 582.96,
+      "end": 591.96,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "翻相册",
+        "照片累积",
+        "资料墙"
+      ],
+      "scene": "作品积累、旅行回顾、收藏展开",
+      "dimensions": {
+        "composition": "先俯看实体书页，再以不同大小的横图和竖图布满版面；主图大于补充图。",
+        "animation": "图块从少到多逐张加入，有局部遮挡；不是整屏等大网格。",
+        "texture": "实体纸页与后期棕纸底形成材质呼应。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c26",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c26",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c26-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 582.96,
+      "playback_end": 591.96,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "蓝色摄影集摆在地图和绿桌面上，手翻开照片页；随后棕纸底上陆续铺入多张旅行照片，形成有重叠的资料墙。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "图块从少到多逐张加入，有局部遮挡；不是整屏等大网格。",
+        "why": "实物书先建立来源，展开的照片数量让累积经历变得可见，仍保留大小层级。"
+      },
+      "adaptation_suggestion": "从自有实体相册或资料集镜头进入；切到纸纹底后，先放一张主图，再分批加入小图。保持主图可辨，允许局部叠压但不盖住关键信息，末尾保留一处视觉中心。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "蓝色摄影集摆在地图和绿桌面上，手翻开照片页；随后棕纸底上陆续铺入多张旅行照片，形成有重叠的资料墙。",
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "材质与纹理"
+        ],
+        "searchTags": [
+          "B镜",
+          "翻相册",
+          "照片累积",
+          "资料墙"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "先俯看实体书页，再以不同大小的横图和竖图布满版面；主图大于补充图。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "图块从少到多逐张加入，有局部遮挡；不是整屏等大网格。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "source_sequence_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "实体纸页与后期棕纸底形成材质呼应。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c26",
+          "start": 582.96,
+          "end": 591.96,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c26-0.jpg",
+            "time": 585.12,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c26-1.jpg",
+            "time": 589.8,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c27",
+      "videoId": "rent500",
+      "title": "手写信开页与照片相互印证",
+      "start": 615.04,
+      "end": 642.6,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "手写信",
+        "纸张",
+        "图文对照"
+      ],
+      "scene": "朋友来信、人物评价、情绪补充",
+      "dimensions": {
+        "texture": "浅棕纸面、铅笔般底层手写和黑色正文并存。",
+        "color": "纸米色、炭黑手写、极细的蓝线，照片保留本色。",
+        "typography": "手写字块为主体，照片位于另一侧；字迹不等于自动逐字书写动画。",
+        "animation": "亮底后照片和纸面逐渐显现，后续照片叠化替换；字块按段更换。",
+        "rhythm": "图文长时间停留供阅读，与前段资料快切形成速度差。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c27",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c27",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c27-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 615.04,
+      "playback_end": 642.6,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "当前画面经亮色交接进入浅纸底，蓝色细线与手写署名先出现；纸张纹理、笔记和照片随后显现，左图右字的版面维持较长阅读时间。",
+        "typography": "手写字块为主体，照片位于另一侧；字迹不等于自动逐字书写动画。",
+        "motion": "亮底后照片和纸面逐渐显现，后续照片叠化替换；字块按段更换。",
+        "why": "先显出“有人写来一封信”的材料感，再让人物、绘画与文字互相支持，信息速度明显放慢。"
+      },
+      "adaptation_suggestion": "使用自有来信与照片；先显示浅纸面、细蓝线和署名，再以淡入显出首张照片与一块真实文字。正文留足阅读时间，换照片时让文字段落保持或同步换段，不做逐字快速打字。手写文字后期排准，避免伪造真实署名。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "当前画面经亮色交接进入浅纸底，蓝色细线与手写署名先出现；纸张纹理、笔记和照片随后显现，左图右字的版面维持较长阅读时间。",
+        "borrowScope": [
+          "材质与纹理",
+          "配色",
+          "文字与图形设计",
+          "动效方式",
+          "运动节奏"
+        ],
+        "searchTags": [
+          "B镜",
+          "手写信",
+          "纸张",
+          "图文对照"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "浅棕纸面、铅笔般底层手写和黑色正文并存。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "纸米色、炭黑手写、极细的蓝线，照片保留本色。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "手写字块为主体，照片位于另一侧；字迹不等于自动逐字书写动画。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "亮底后照片和纸面逐渐显现，后续照片叠化替换；字块按段更换。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "source_sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "图文长时间停留供阅读，与前段资料快切形成速度差。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c27",
+          "start": 615.04,
+          "end": 642.6,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c27-0.jpg",
+            "time": 622,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c27-1.jpg",
+            "time": 635.84,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c28",
+      "videoId": "rent500",
+      "title": "左右换版的信件承接慢生活影像",
+      "start": 642.6,
+      "end": 692.52,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "左字右图",
+        "信件叠化",
+        "情绪留白"
+      ],
+      "scene": "书信叙事、生活记忆、朋友关系",
+      "dimensions": {
+        "composition": "文字和照片各占一侧，横竖比例变化留在图片区，字区不漂移。",
+        "transition": "照片之间多次透明度重叠；结尾纸页与当下画面叠合后退出。",
+        "color": "米纸与黑字保持低彩底，烛火暖橙、夕阳粉橙与衣服红色提供局部情绪色。",
+        "rhythm": "每幅画面停留数秒，照片中的主体运动与版面切换分开。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c28",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c28",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c28-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 642.6,
+      "playback_end": 692.52,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "信件改为左字右图，骑行、烛火、夕阳人物、海边和叶片下的笑脸依次在右侧替换；细蓝线穿过留白，末尾叠回土墙前当下。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "照片之间多次透明度重叠；结尾纸页与当下画面叠合后退出。",
+        "why": "真实生活片段承接文字感受，固定阅读区让照片的横竖变化不会打乱理解。"
+      },
+      "adaptation_suggestion": "固定左侧真实文字、右侧照片区域，让自有生活短片依次在右侧叠化。横图居中、竖图保留留白；细蓝线只做阅读引导，不穿过关键字。最后先让当下实拍透出，再撤去纸纹与字块。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "信件改为左字右图，骑行、烛火、夕阳人物、海边和叶片下的笑脸依次在右侧替换；细蓝线穿过留白，末尾叠回土墙前当下。",
+        "borrowScope": [
+          "构图与空间",
+          "转场与画面衔接",
+          "配色",
+          "运动节奏"
+        ],
+        "searchTags": [
+          "B镜",
+          "左字右图",
+          "信件叠化",
+          "情绪留白"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "文字和照片各占一侧，横竖比例变化留在图片区，字区不漂移。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "照片之间多次透明度重叠；结尾纸页与当下画面叠合后退出。",
+            "tags": [
+              "转场与画面衔接"
+            ],
+            "status": "source_sequence_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "米纸与黑字保持低彩底，烛火暖橙、夕阳粉橙与衣服红色提供局部情绪色。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "每幅画面停留数秒，照片中的主体运动与版面切换分开。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c28",
+          "start": 642.6,
+          "end": 692.52,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c28-0.jpg",
+            "time": 655.08,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c28-1.jpg",
+            "time": 680.04,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c29",
+      "videoId": "rent500",
+      "title": "花与蓝门给土墙增加小面积鲜色",
+      "start": 766.44,
+      "end": 786.52,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "土棕蓝紫绿",
+        "植物细节"
+      ],
+      "scene": "空间入口、手作生活、自然配色",
+      "dimensions": {
+        "color": "土红棕主导，旧蓝门是中等色块，草木绿与紫花作小面积强调。",
+        "texture": "土墙粗糙、木门刷痕和柔软叶片形成触感对比。",
+        "composition": "花藤沿门洞包边，挂画与人物分布在侧面，入口保持可读。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c29",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c29",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c29-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 766.44,
+      "playback_end": 786.52,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "土墙与蓝木门周围长出绿色藤蔓和紫花，画作与门牌挂在墙上；人物指向画作，之后以花叶细节补充。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "鲜色集中在入口附近，粗土墙留下大面积温暖背景；小物和植物说明空间被持续照料。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "土墙与蓝木门周围长出绿色藤蔓和紫花，画作与门牌挂在墙上；人物指向画作，之后以花叶细节补充。",
+        "borrowScope": [
+          "配色",
+          "材质与纹理",
+          "构图与空间"
+        ],
+        "searchTags": [
+          "B镜",
+          "土棕蓝紫绿",
+          "植物细节"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "土红棕主导，旧蓝门是中等色块，草木绿与紫花作小面积强调。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "土墙粗糙、木门刷痕和柔软叶片形成触感对比。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "花藤沿门洞包边，挂画与人物分布在侧面，入口保持可读。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c29",
+          "start": 766.44,
+          "end": 786.52,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c29-0.jpg",
+            "time": 772,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c29-1.jpg",
+            "time": 782,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c30",
+      "videoId": "rent500",
+      "title": "拼布从制作局部到完整作品",
+      "start": 792.96,
+      "end": 801.96,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "拼布",
+        "过程结果",
+        "并列照片"
+      ],
+      "scene": "手工艺、创作过程、成果与人物",
+      "dimensions": {
+        "texture": "彩布、图案片、布边与粗纸排线互相呼应。",
+        "animation": "先单张竖片，再双照片并列，状态由局部制作转向成品展示。",
+        "composition": "竖片保留手部动作，双图把作品尺度与使用者放到一起。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c30",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c30",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c30-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 792.96,
+      "playback_end": 801.96,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "棕纸底上的竖向材料堆叠与手部拼布片段后，接成品大布和拿着作品的照片，后两张并列。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "先单张竖片，再双照片并列，状态由局部制作转向成品展示。",
+        "why": "材料、制作、成品和使用者形成完整关系，作品不再只是单张好看的图。"
+      },
+      "adaptation_suggestion": "用自有制作局部、成品和人物展示图，保持棕纸细框；先单张竖片看手部，再切成双图同时看成品与使用场景。保留作品完整边缘，不把布纹误做成纸张撕边。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "棕纸底上的竖向材料堆叠与手部拼布片段后，接成品大布和拿着作品的照片，后两张并列。",
+        "borrowScope": [
+          "材质与纹理",
+          "动效方式",
+          "构图与空间"
+        ],
+        "searchTags": [
+          "B镜",
+          "拼布",
+          "过程结果",
+          "并列照片"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "彩布、图案片、布边与粗纸排线互相呼应。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "先单张竖片，再双照片并列，状态由局部制作转向成品展示。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "source_sequence_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "竖片保留手部动作，双图把作品尺度与使用者放到一起。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c30",
+          "start": 792.96,
+          "end": 801.96,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c30-0.jpg",
+            "time": 795.2,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c30-1.jpg",
+            "time": 799.88,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c31",
+      "videoId": "rent500",
+      "title": "画作、紫墙与荧光门的颜色呼应",
+      "start": 813.56,
+      "end": 819.04,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "黄绿紫粉",
+        "画作陈列"
+      ],
+      "scene": "艺术家居所、审美配色、作品陈列",
+      "dimensions": {
+        "color": "薰衣草紫、浅黄绿、淡粉与灰色互相呼应，黑白边缘少量稳定轮廓。",
+        "texture": "纸上绘画、织物和刷墙表面同时可见。",
+        "composition": "成组作品错层倚放，前后遮挡保留层次，门洞留在后方。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c31",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c31",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c31-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 813.56,
+      "playback_end": 819.04,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "紫边画框、浅黄画纸、粉绿抽象画、黄绿门与紫墙先后出现，后续手绘挂布仍保留类似浅黄与灰色。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "配色从建筑扩展到作品和摆件；大小色块不同而关系相近，形成整屋一致性。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "紫边画框、浅黄画纸、粉绿抽象画、黄绿门与紫墙先后出现，后续手绘挂布仍保留类似浅黄与灰色。",
+        "borrowScope": [
+          "配色",
+          "材质与纹理",
+          "构图与空间"
+        ],
+        "searchTags": [
+          "B镜",
+          "黄绿紫粉",
+          "画作陈列"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "薰衣草紫、浅黄绿、淡粉与灰色互相呼应，黑白边缘少量稳定轮廓。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "纸上绘画、织物和刷墙表面同时可见。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "成组作品错层倚放，前后遮挡保留层次，门洞留在后方。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c31",
+          "start": 813.56,
+          "end": 819.04,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c31-0.jpg",
+            "time": 815.12,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c31-1.jpg",
+            "time": 817.72,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c32",
+      "videoId": "rent500",
+      "title": "开门、走入、触摸让生活观念可见",
+      "start": 832.08,
+      "end": 846.64,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "开门揭晓",
+        "手部触感",
+        "暗前景框景"
+      ],
+      "scene": "让观念落地、空间进入、感官体验",
+      "dimensions": {
+        "composition": "蓝门占前景，门后院落逐渐可见；手部近景后回到隔窗景，尺度由大到小再放开。",
+        "color": "蓝门与土棕墙形成对照，院内绿植和紫墙延续前段。",
+        "transition": "开门为真实物体转动揭示，之后是多镜剪辑，不是后期蒙版穿越。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c32",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c32",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c32-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 832.08,
+      "playback_end": 846.64,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "蓝门由闭合到打开，门后露出绿院；切到主人走入庭院，再看两人低头触摸画纸和材料，最后隔着暗窗框看草地。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "开门为真实物体转动揭示，之后是多镜剪辑，不是后期蒙版穿越。",
+        "why": "由视觉空间、身体进入、手部触感到安静观察，抽象的生活体验有了具体行为和物件。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "蓝门由闭合到打开，门后露出绿院；切到主人走入庭院，再看两人低头触摸画纸和材料，最后隔着暗窗框看草地。",
+        "borrowScope": [
+          "构图与空间",
+          "配色",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "B镜",
+          "开门揭晓",
+          "手部触感",
+          "暗前景框景"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "蓝门占前景，门后院落逐渐可见；手部近景后回到隔窗景，尺度由大到小再放开。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "蓝门与土棕墙形成对照，院内绿植和紫墙延续前段。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "开门为真实物体转动揭示，之后是多镜剪辑，不是后期蒙版穿越。",
+            "tags": [
+              "转场与画面衔接"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c32",
+          "start": 832.08,
+          "end": 846.64,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c32-0.jpg",
+            "time": 835.72,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c32-1.jpg",
+            "time": 843,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c33",
+      "videoId": "rent500",
+      "title": "蝴蝶壁饰把立体与平面连在一起",
+      "start": 882,
+      "end": 896.6,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "蝴蝶壁饰",
+        "立体平面结合"
+      ],
+      "scene": "作品细节、生活符号、微小趣味",
+      "dimensions": {
+        "subjects": "白翼、紫色凸起身体与墙面黄红线共同构成蝴蝶外观；没有足够证据确认制作材料。",
+        "color": "土棕底、白翼为最亮块，紫色主体与黄红线小面积强调。",
+        "composition": "人物指向后用局部特写交代部件，切回人物保持空间关联。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c33",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c33",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c33-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 882,
+      "playback_end": 896.6,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "主人在圆形壁龛前指向墙上的蝴蝶，随后特写白色双翼、紫色立体身体和黄红线条，再回到人物讲述。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "先看人物指向再看局部，细节有明确来源；立体小物与墙面彩线共同塑造轻盈感。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "主人在圆形壁龛前指向墙上的蝴蝶，随后特写白色双翼、紫色立体身体和黄红线条，再回到人物讲述。",
+        "borrowScope": [
+          "人物与物件造型",
+          "配色",
+          "构图与空间"
+        ],
+        "searchTags": [
+          "B镜",
+          "蝴蝶壁饰",
+          "立体平面结合"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "白翼、紫色凸起身体与墙面黄红线共同构成蝴蝶外观；没有足够证据确认制作材料。",
+            "tags": [
+              "人物与物件造型"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "土棕底、白翼为最亮块，紫色主体与黄红线小面积强调。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "人物指向后用局部特写交代部件，切回人物保持空间关联。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c33",
+          "start": 882,
+          "end": 896.6,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c33-0.jpg",
+            "time": 885.56,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c33-1.jpg",
+            "time": 892,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c34",
+      "videoId": "rent500",
+      "title": "空椅、树叶和悬挂肖像留下人的痕迹",
+      "start": 897.64,
+      "end": 907.76,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "空椅",
+        "悬挂照片",
+        "植物前景"
+      ],
+      "scene": "人物缺席的情绪补镜、居住痕迹",
+      "dimensions": {
+        "composition": "小椅子放在大面积绿草中；照片被叶片包围，木栏杆提供横向层次。",
+        "lighting": "自然散射光为主，树叶遮挡形成局部明暗。",
+        "aesthetic": "含蓄、亲近自然，有人生活过的感觉。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c34",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c34",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c34-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 897.64,
+      "playback_end": 907.76,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "草地里的小木椅、树下彩布与夹在叶间的人像照片后，切到屋檐与木栏杆。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "暂时不见人物，物件仍指向生活与关系；小主体与大自然的比例提供轻盈和安静。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "草地里的小木椅、树下彩布与夹在叶间的人像照片后，切到屋檐与木栏杆。",
+        "borrowScope": [
+          "构图与空间",
+          "光影处理",
+          "整体审美气质"
+        ],
+        "searchTags": [
+          "B镜",
+          "空椅",
+          "悬挂照片",
+          "植物前景"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "小椅子放在大面积绿草中；照片被叶片包围，木栏杆提供横向层次。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "自然散射光为主，树叶遮挡形成局部明暗。",
+            "tags": [
+              "光影处理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "含蓄、亲近自然，有人生活过的感觉。",
+            "tags": [
+              "整体审美气质"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c34",
+          "start": 897.64,
+          "end": 907.76,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c34-0.jpg",
+            "time": 900,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c34-1.jpg",
+            "time": 906,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c35",
+      "videoId": "rent500",
+      "title": "实体相册里的家与旅行小屋接力",
+      "start": 983.56,
+      "end": 1001.96,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "相册内页",
+        "居所接力"
+      ],
+      "scene": "地点记忆、旅行中的家、收藏展开",
+      "dimensions": {
+        "composition": "实体书先建立来源，回顾照片逐幅居中，横竖比例随素材改变。",
+        "texture": "实物纸页与后期排线棕纸底呼应。",
+        "transition": "当下对谈与有框回顾分开，框内资料逐一替换。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c35",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c35",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c35-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 983.56,
+      "playback_end": 1001.96,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "实体相册页并排出现吃饭、瓶子、人物与床铺照片；之后棕纸底依次展示沙地小屋、蓝白房间、手影、吊床和卧室。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "当下对谈与有框回顾分开，框内资料逐一替换。",
+        "why": "先看到资料本体，再进入不同居住场景，旅行经历仍围绕“生活在怎样的空间里”。"
+      },
+      "adaptation_suggestion": "先保留自有相册翻阅镜头，再用棕纸底单图接力展示不同居所。每张突出一种空间特征，物件和人物尺度保留；不要将不同地点拼成同一间房。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "实体相册页并排出现吃饭、瓶子、人物与床铺照片；之后棕纸底依次展示沙地小屋、蓝白房间、手影、吊床和卧室。",
+        "borrowScope": [
+          "构图与空间",
+          "材质与纹理",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "B镜",
+          "相册内页",
+          "居所接力"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "实体书先建立来源，回顾照片逐幅居中，横竖比例随素材改变。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "实物纸页与后期排线棕纸底呼应。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "当下对谈与有框回顾分开，框内资料逐一替换。",
+            "tags": [
+              "转场与画面衔接"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c35",
+          "start": 983.56,
+          "end": 1001.96,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c35-0.jpg",
+            "time": 988.24,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c35-1.jpg",
+            "time": 997.6,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c36",
+      "videoId": "rent500",
+      "title": "蝴蝶形身体动作与空间回扣",
+      "start": 1154.6,
+      "end": 1183.84,
+      "kind": "broll",
+      "tags": [
+        "B镜",
+        "橙衣",
+        "身体意象",
+        "蝴蝶回扣"
+      ],
+      "scene": "人物情绪升起、意象回扣、片尾蒙太奇",
+      "dimensions": {
+        "color": "橙衣对土棕与草木绿，近景针织纹理明显；背光段人物偏暗，非整片统一橙色。",
+        "composition": "全身张臂、背面轮廓、手腕局部交替，动作尺度有变化。",
+        "rhythm": "从对谈过渡到短镜接力，再停回双人窗前。",
+        "aesthetic": "开放、自在，归纳为人物与环境呼应的情绪。"
+      },
+      "noPrompt": true,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c36",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c36",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c36-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 1154.6,
+      "playback_end": 1183.84,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "院落对谈后，橙衣人物张开双臂；接背光轮廓、交叉手腕特写、木屋窗边动作、土墙植物与紫黄窗前双人。",
+        "typography": "普通底部字幕不单独作为动效案例。",
+        "motion": "实拍或静态画面参考；不由单帧推断相机运动。",
+        "why": "手势和身体轮廓回扣前面的蝴蝶窗洞，材料与空间再次出现，前段视觉记忆得到收束。"
+      },
+      "adaptation_suggestion": "仅借鉴本段的真实空间、物件关系、配色与镜头用途；普通实拍不生成复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "院落对谈后，橙衣人物张开双臂；接背光轮廓、交叉手腕特写、木屋窗边动作、土墙植物与紫黄窗前双人。",
+        "borrowScope": [
+          "配色",
+          "构图与空间",
+          "运动节奏",
+          "整体审美气质"
+        ],
+        "searchTags": [
+          "B镜",
+          "橙衣",
+          "身体意象",
+          "蝴蝶回扣"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "橙衣对土棕与草木绿，近景针织纹理明显；背光段人物偏暗，非整片统一橙色。",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "全身张臂、背面轮廓、手腕局部交替，动作尺度有变化。",
+            "tags": [
+              "构图与空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "从对谈过渡到短镜接力，再停回双人窗前。",
+            "tags": [
+              "运动节奏"
+            ],
+            "status": "source_sequence_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "开放、自在，归纳为人物与环境呼应的情绪。",
+            "tags": [
+              "整体审美气质"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c36",
+          "start": 1154.6,
+          "end": 1183.84,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c36-0.jpg",
+            "time": 1161.88,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c36-1.jpg",
+            "time": 1176.44,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c37",
+      "videoId": "rent500",
+      "title": "拥抱留在纸页里，手写落款收束",
+      "start": 1184.24,
+      "end": 1208.2,
+      "kind": "packaging",
+      "tags": [
+        "B镜",
+        "纸页片尾",
+        "手写落款",
+        "合影"
+      ],
+      "scene": "温暖结尾、关系收束、记录感",
+      "dimensions": {
+        "texture": "褶皱棕纸、昆虫线描、手写文字和照片构成日记页。",
+        "typography": "照片下方的小段手写说明逐页更换，末段单行落款留白较大；署名与名单保留原样归档，适配时使用自有信息。",
+        "animation": "照片与文字按页叠化，末尾撤去照片只留落款，制作名单另起版。"
+      },
+      "noPrompt": false,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c37",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c37",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c37-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 1184.24,
+      "playback_end": 1208.2,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "拥抱与交流被放进棕纸相框，接旧照片、当日合影与圆洞双人照；照片退去后剩一行手写落款，再出现制作名单。",
+        "typography": "照片下方的小段手写说明逐页更换，末段单行落款留白较大；署名与名单保留原样归档，适配时使用自有信息。",
+        "motion": "照片与文字按页叠化，末尾撤去照片只留落款，制作名单另起版。",
+        "why": "关系先以实际动作呈现，再被保存成纸页记忆，观众有时间从人物回到文字。"
+      },
+      "adaptation_suggestion": "以自有拥抱或告别素材进入纸页边框，随后展示一至三张有关系的合影与原创短注。最后淡去照片，保留一行原创落款和大面积纸面；停留读完后再换制作名单，名单后期排版。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "拥抱与交流被放进棕纸相框，接旧照片、当日合影与圆洞双人照；照片退去后剩一行手写落款，再出现制作名单。",
+        "borrowScope": [
+          "材质与纹理",
+          "文字与图形设计",
+          "动效方式"
+        ],
+        "searchTags": [
+          "B镜",
+          "纸页片尾",
+          "手写落款",
+          "合影"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "褶皱棕纸、昆虫线描、手写文字和照片构成日记页。",
+            "tags": [
+              "材质与纹理"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "照片下方的小段手写说明逐页更换，末段单行落款留白较大；署名与名单保留原样归档，适配时使用自有信息。",
+            "tags": [
+              "文字与图形设计"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "照片与文字按页叠化，末尾撤去照片只留落款，制作名单另起版。",
+            "tags": [
+              "动效方式"
+            ],
+            "status": "source_sequence_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c37",
+          "start": 1184.24,
+          "end": 1208.2,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c37-0.jpg",
+            "time": 1190,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c37-1.jpg",
+            "time": 1202,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c38",
+      "videoId": "rent500",
+      "title": "配色参考｜黄框紫墙与青绿人物",
+      "start": 41.72,
+      "end": 59.76,
+      "kind": "broll",
+      "tags": [
+        "配色参考",
+        "B镜",
+        "独立色组",
+        "黄框紫墙与青绿人物"
+      ],
+      "scene": "B镜配色、空间氛围与静态版面参考",
+      "dimensions": {
+        "color": "紫黄分区提供秩序，青绿人物成为中间重心。 视觉近似：紫墙 #9D8EB2；黄色框线 #D2C048；青绿衣服 #3F9C98；红棕木 #9A6A44"
+      },
+      "noPrompt": true,
+      "paletteColors": [
+        {
+          "role": "紫墙",
+          "hex": "#9D8EB2",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "黄色框线",
+          "hex": "#D2C048",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "青绿衣服",
+          "hex": "#3F9C98",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "红棕木",
+          "hex": "#9A6A44",
+          "status": "visual_approximation"
+        }
+      ],
+      "representativeTime": 56,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c38",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c38",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c38-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 41.72,
+      "playback_end": 59.76,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "紫黄分区提供秩序，青绿人物成为中间重心。 色值为原帧视觉近似，非像素统计与官方标准。",
+        "typography": "近似参考色：紫墙 #9D8EB2；黄色框线 #D2C048；青绿衣服 #3F9C98；红棕木 #9A6A44",
+        "motion": "本条仅静态配色关系；动态另见对应案例。",
+        "why": "紫黄分区提供秩序，青绿人物成为中间重心。"
+      },
+      "adaptation_suggestion": "新作色彩适配建议：先确定背景、主体、强调色的职责，借本色组的关系；不把整部片子混成一套，不推定原片面积比例，不生成实拍复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "紫黄分区提供秩序，青绿人物成为中间重心。 色值为原帧视觉近似，非像素统计与官方标准。",
+        "borrowScope": [
+          "配色"
+        ],
+        "searchTags": [
+          "配色参考",
+          "B镜",
+          "独立色组",
+          "黄框紫墙与青绿人物"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "紫黄分区提供秩序，青绿人物成为中间重心。 视觉近似：紫墙 #9D8EB2；黄色框线 #D2C048；青绿衣服 #3F9C98；红棕木 #9A6A44",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c38",
+          "start": 41.72,
+          "end": 59.76,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c38-0.jpg",
+            "time": 56,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c38-1.jpg",
+            "time": 56,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c39",
+      "videoId": "rent500",
+      "title": "配色参考｜奶油窗洞与芥末帘",
+      "start": 78.92,
+      "end": 88.88,
+      "kind": "broll",
+      "tags": [
+        "配色参考",
+        "B镜",
+        "独立色组",
+        "奶油窗洞与芥末帘"
+      ],
+      "scene": "B镜配色、空间氛围与静态版面参考",
+      "dimensions": {
+        "color": "大面积浅暖底加柔紫与黄帘，窗外绿色留作自然补充。 视觉近似：奶油墙 #D9D3AA；柔紫墙 #AA93AB；芥末黄帘 #C5AF53；窗外绿 #7D985B"
+      },
+      "noPrompt": true,
+      "paletteColors": [
+        {
+          "role": "奶油墙",
+          "hex": "#D9D3AA",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "柔紫墙",
+          "hex": "#AA93AB",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "芥末黄帘",
+          "hex": "#C5AF53",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "窗外绿",
+          "hex": "#7D985B",
+          "status": "visual_approximation"
+        }
+      ],
+      "representativeTime": 80,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c39",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c39",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c39-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 78.92,
+      "playback_end": 88.88,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "大面积浅暖底加柔紫与黄帘，窗外绿色留作自然补充。 色值为原帧视觉近似，非像素统计与官方标准。",
+        "typography": "近似参考色：奶油墙 #D9D3AA；柔紫墙 #AA93AB；芥末黄帘 #C5AF53；窗外绿 #7D985B",
+        "motion": "本条仅静态配色关系；动态另见对应案例。",
+        "why": "大面积浅暖底加柔紫与黄帘，窗外绿色留作自然补充。"
+      },
+      "adaptation_suggestion": "新作色彩适配建议：先确定背景、主体、强调色的职责，借本色组的关系；不把整部片子混成一套，不推定原片面积比例，不生成实拍复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "大面积浅暖底加柔紫与黄帘，窗外绿色留作自然补充。 色值为原帧视觉近似，非像素统计与官方标准。",
+        "borrowScope": [
+          "配色"
+        ],
+        "searchTags": [
+          "配色参考",
+          "B镜",
+          "独立色组",
+          "奶油窗洞与芥末帘"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "大面积浅暖底加柔紫与黄帘，窗外绿色留作自然补充。 视觉近似：奶油墙 #D9D3AA；柔紫墙 #AA93AB；芥末黄帘 #C5AF53；窗外绿 #7D985B",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c39",
+          "start": 78.92,
+          "end": 88.88,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c39-0.jpg",
+            "time": 80,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c39-1.jpg",
+            "time": 86,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c40",
+      "videoId": "rent500",
+      "title": "配色参考｜明黄厨房与粉青柜帘",
+      "start": 164.64,
+      "end": 186.64,
+      "kind": "broll",
+      "tags": [
+        "配色参考",
+        "B镜",
+        "独立色组",
+        "明黄厨房与粉青柜帘"
+      ],
+      "scene": "B镜配色、空间氛围与静态版面参考",
+      "dimensions": {
+        "color": "黄色做大底，粉青重复小块提供趣味，黑白画作压住视觉重心。 视觉近似：黄色墙 #C9B829；青绿帘 #409D91；粉红帘 #CC6D96；黑画底 #36332B；暖白图形 #E7DDC7"
+      },
+      "noPrompt": true,
+      "paletteColors": [
+        {
+          "role": "黄色墙",
+          "hex": "#C9B829",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "青绿帘",
+          "hex": "#409D91",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "粉红帘",
+          "hex": "#CC6D96",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "黑画底",
+          "hex": "#36332B",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "暖白图形",
+          "hex": "#E7DDC7",
+          "status": "visual_approximation"
+        }
+      ],
+      "representativeTime": 166,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c40",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c40",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c40-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 164.64,
+      "playback_end": 186.64,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "黄色做大底，粉青重复小块提供趣味，黑白画作压住视觉重心。 色值为原帧视觉近似，非像素统计与官方标准。",
+        "typography": "近似参考色：黄色墙 #C9B829；青绿帘 #409D91；粉红帘 #CC6D96；黑画底 #36332B；暖白图形 #E7DDC7",
+        "motion": "本条仅静态配色关系；动态另见对应案例。",
+        "why": "黄色做大底，粉青重复小块提供趣味，黑白画作压住视觉重心。"
+      },
+      "adaptation_suggestion": "新作色彩适配建议：先确定背景、主体、强调色的职责，借本色组的关系；不把整部片子混成一套，不推定原片面积比例，不生成实拍复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "黄色做大底，粉青重复小块提供趣味，黑白画作压住视觉重心。 色值为原帧视觉近似，非像素统计与官方标准。",
+        "borrowScope": [
+          "配色"
+        ],
+        "searchTags": [
+          "配色参考",
+          "B镜",
+          "独立色组",
+          "明黄厨房与粉青柜帘"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "黄色做大底，粉青重复小块提供趣味，黑白画作压住视觉重心。 视觉近似：黄色墙 #C9B829；青绿帘 #409D91；粉红帘 #CC6D96；黑画底 #36332B；暖白图形 #E7DDC7",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c40",
+          "start": 164.64,
+          "end": 186.64,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c40-0.jpg",
+            "time": 166,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c40-1.jpg",
+            "time": 182,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c41",
+      "videoId": "rent500",
+      "title": "配色参考｜奶油白、雾蓝地面与浅木",
+      "start": 323.44,
+      "end": 342.44,
+      "kind": "broll",
+      "tags": [
+        "配色参考",
+        "B镜",
+        "独立色组",
+        "奶油白、雾蓝地面与浅木"
+      ],
+      "scene": "B镜配色、空间氛围与静态版面参考",
+      "dimensions": {
+        "color": "低彩大色面相邻，木与绿景保留自然感。 视觉近似：白墙 #DADAD0；蓝地面 #6E89A4；浅木 #B89164；窗景绿 #6C8B4A"
+      },
+      "noPrompt": true,
+      "paletteColors": [
+        {
+          "role": "白墙",
+          "hex": "#DADAD0",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "蓝地面",
+          "hex": "#6E89A4",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "浅木",
+          "hex": "#B89164",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "窗景绿",
+          "hex": "#6C8B4A",
+          "status": "visual_approximation"
+        }
+      ],
+      "representativeTime": 326,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c41",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c41",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c41-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 323.44,
+      "playback_end": 342.44,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "低彩大色面相邻，木与绿景保留自然感。 色值为原帧视觉近似，非像素统计与官方标准。",
+        "typography": "近似参考色：白墙 #DADAD0；蓝地面 #6E89A4；浅木 #B89164；窗景绿 #6C8B4A",
+        "motion": "本条仅静态配色关系；动态另见对应案例。",
+        "why": "低彩大色面相邻，木与绿景保留自然感。"
+      },
+      "adaptation_suggestion": "新作色彩适配建议：先确定背景、主体、强调色的职责，借本色组的关系；不把整部片子混成一套，不推定原片面积比例，不生成实拍复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "低彩大色面相邻，木与绿景保留自然感。 色值为原帧视觉近似，非像素统计与官方标准。",
+        "borrowScope": [
+          "配色"
+        ],
+        "searchTags": [
+          "配色参考",
+          "B镜",
+          "独立色组",
+          "奶油白、雾蓝地面与浅木"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "低彩大色面相邻，木与绿景保留自然感。 视觉近似：白墙 #DADAD0；蓝地面 #6E89A4；浅木 #B89164；窗景绿 #6C8B4A",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c41",
+          "start": 323.44,
+          "end": 342.44,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c41-0.jpg",
+            "time": 326,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c41-1.jpg",
+            "time": 338,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c42",
+      "videoId": "rent500",
+      "title": "配色参考｜土墙与青绿黄粉的人物重心",
+      "start": 219.28,
+      "end": 230,
+      "kind": "broll",
+      "tags": [
+        "配色参考",
+        "B镜",
+        "独立色组",
+        "土墙与青绿黄粉的人物重心"
+      ],
+      "scene": "B镜配色、空间氛围与静态版面参考",
+      "dimensions": {
+        "color": "土墙占大面，鲜色集中在人物与少数摆件，颜色重复但不平均分配。 视觉近似：土棕墙 #9A7657；青绿衣服 #3FA3A1；浅黄裤 #E9D677；粉橙裙 #D58B80；草木绿 #4F7443"
+      },
+      "noPrompt": true,
+      "paletteColors": [
+        {
+          "role": "土棕墙",
+          "hex": "#9A7657",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "青绿衣服",
+          "hex": "#3FA3A1",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "浅黄裤",
+          "hex": "#E9D677",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "粉橙裙",
+          "hex": "#D58B80",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "草木绿",
+          "hex": "#4F7443",
+          "status": "visual_approximation"
+        }
+      ],
+      "representativeTime": 226,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c42",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c42",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c42-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 219.28,
+      "playback_end": 230,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "土墙占大面，鲜色集中在人物与少数摆件，颜色重复但不平均分配。 色值为原帧视觉近似，非像素统计与官方标准。",
+        "typography": "近似参考色：土棕墙 #9A7657；青绿衣服 #3FA3A1；浅黄裤 #E9D677；粉橙裙 #D58B80；草木绿 #4F7443",
+        "motion": "本条仅静态配色关系；动态另见对应案例。",
+        "why": "土墙占大面，鲜色集中在人物与少数摆件，颜色重复但不平均分配。"
+      },
+      "adaptation_suggestion": "新作色彩适配建议：先确定背景、主体、强调色的职责，借本色组的关系；不把整部片子混成一套，不推定原片面积比例，不生成实拍复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "土墙占大面，鲜色集中在人物与少数摆件，颜色重复但不平均分配。 色值为原帧视觉近似，非像素统计与官方标准。",
+        "borrowScope": [
+          "配色"
+        ],
+        "searchTags": [
+          "配色参考",
+          "B镜",
+          "独立色组",
+          "土墙与青绿黄粉的人物重心"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "土墙占大面，鲜色集中在人物与少数摆件，颜色重复但不平均分配。 视觉近似：土棕墙 #9A7657；青绿衣服 #3FA3A1；浅黄裤 #E9D677；粉橙裙 #D58B80；草木绿 #4F7443",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c42",
+          "start": 219.28,
+          "end": 230,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c42-0.jpg",
+            "time": 226,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c42-1.jpg",
+            "time": 228,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rent500-c43",
+      "videoId": "rent500",
+      "title": "配色参考｜米纸、炭黑手写与细蓝线",
+      "start": 621.8,
+      "end": 642.6,
+      "kind": "broll",
+      "tags": [
+        "配色参考",
+        "B镜",
+        "独立色组",
+        "米纸、炭黑手写与细蓝线"
+      ],
+      "scene": "B镜配色、空间氛围与静态版面参考",
+      "dimensions": {
+        "color": "低彩纸底保证长文阅读，细蓝线引导，照片自带颜色。 视觉近似：米纸 #C1B69B；炭黑字 #504B3E；细蓝线 #86A6A8"
+      },
+      "noPrompt": true,
+      "paletteColors": [
+        {
+          "role": "米纸",
+          "hex": "#C1B69B",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "炭黑字",
+          "hex": "#504B3E",
+          "status": "visual_approximation"
+        },
+        {
+          "role": "细蓝线",
+          "hex": "#86A6A8",
+          "status": "visual_approximation"
+        }
+      ],
+      "representativeTime": 632,
+      "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/rent500.html#rent500-c43",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=rent500&case=rent500-c43",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c43-0.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/rent500/preview-web.mp4",
+      "playback_start": 621.8,
+      "playback_end": 642.6,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "低彩纸底保证长文阅读，细蓝线引导，照片自带颜色。 色值为原帧视觉近似，非像素统计与官方标准。",
+        "typography": "近似参考色：米纸 #C1B69B；炭黑字 #504B3E；细蓝线 #86A6A8",
+        "motion": "本条仅静态配色关系；动态另见对应案例。",
+        "why": "低彩纸底保证长文阅读，细蓝线引导，照片自带颜色。"
+      },
+      "adaptation_suggestion": "新作色彩适配建议：先确定背景、主体、强调色的职责，借本色组的关系；不把整部片子混成一套，不推定原片面积比例，不生成实拍复刻提示词。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "低彩纸底保证长文阅读，细蓝线引导，照片自带颜色。 色值为原帧视觉近似，非像素统计与官方标准。",
+        "borrowScope": [
+          "配色"
+        ],
+        "searchTags": [
+          "配色参考",
+          "B镜",
+          "独立色组",
+          "米纸、炭黑手写与细蓝线"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "低彩纸底保证长文阅读，细蓝线引导，照片自带颜色。 视觉近似：米纸 #C1B69B；炭黑字 #504B3E；细蓝线 #86A6A8",
+            "tags": [
+              "配色"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "pending": [
+          "全片持续动态审看与精确缓动待核；本次不分析声音。"
+        ],
+        "evidenceBasis": "原片3840×2160、25fps、1208.2秒。已查看0–1208.2秒每2秒的605张源PTS帧、315组前后代表帧与22组重点约0.52秒采样共840帧。用引擎合并10个亮色交接候选，留下305个回看段；部分段包含多次资料换画或复合场景，不是精确摄影硬切统计。已实际验证Chrome本地视频静音播放；全片持续动态审看与精确缓动尚未完成。声音按既定偏好不分析。",
+        "source": {
+          "filmId": "rent500",
+          "caseId": "rent500-c43",
+          "start": 621.8,
+          "end": 642.6,
+          "sha256": "0411ac36b156318e0bac7f2acd09a36b77f2b6c3bd9a1e8632dc14bc0cf9315d",
+          "report": "https://manman130696-dot.github.io/film-library/reports/rent500/shots-report.html"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c43-0.jpg",
+            "time": 632,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/rent500/evidence/rent500-c43-1.jpg",
+            "time": 637.4,
+            "caption": "本次已查看的源PTS序列帧；不是严格镜头首尾帧。"
+          }
+        ]
+      }
+    }
+  ]
+}
