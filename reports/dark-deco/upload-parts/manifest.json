@@ -1,0 +1,40 @@
+{
+  "videoId": "dark-deco",
+  "bytes": 4639474,
+  "sha256": "76bbcaa2b6a418ced7fa5ab28360298a204cd59f18ba16ae503b1ae47e74ba5f",
+  "parts": [
+    "bundle-000.part",
+    "bundle-001.part",
+    "bundle-002.part",
+    "bundle-003.part",
+    "bundle-004.part",
+    "bundle-005.part",
+    "bundle-006.part",
+    "bundle-007.part",
+    "bundle-008.part",
+    "bundle-009.part"
+  ],
+  "files": [
+    "entries/dark-deco.json",
+    "references/dark-deco-groups.json",
+    "references/dark-deco-integration.json",
+    "reports/dark-deco/analysis.md",
+    "reports/dark-deco/evidence/dark-deco-c01.jpg",
+    "reports/dark-deco/evidence/dark-deco-c02.jpg",
+    "reports/dark-deco/evidence/dark-deco-c03.jpg",
+    "reports/dark-deco/evidence/dark-deco-c04.jpg",
+    "reports/dark-deco/evidence/dark-deco-c05.jpg",
+    "reports/dark-deco/evidence/dark-deco-c06.jpg",
+    "reports/dark-deco/evidence/dark-deco-c07.jpg",
+    "reports/dark-deco/evidence/dark-deco-c08.jpg",
+    "reports/dark-deco/evidence/dark-deco-c09.jpg",
+    "reports/dark-deco/evidence/dark-deco-c10.jpg",
+    "reports/dark-deco/evidence/dark-deco-c11.jpg",
+    "reports/dark-deco/evidence/dark-deco-c12.jpg",
+    "reports/dark-deco/preview-web.mp4",
+    "reports/dark-deco/reference-cases.json",
+    "reports/dark-deco/shots-report.html",
+    "scripts/integrate-dark-deco.py"
+  ],
+  "sourceOriginalPublished": false
+}
