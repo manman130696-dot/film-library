@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "3aa21925dacaf2fefd6462e0efdd3b2ae2c7b15654c52ae1a2b68850a3f46f98",
+  "source_digest": "d6c6cb07b115cf1ee27b3d25fb5c38a32ce515bdc960688ebd542b034197c141",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 653,
+  "entry_count": 677,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1861 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c01",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c01",
+      "title": "演讲上下双窗：观点和出处同时可见",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "00:00.000–00:01.125",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 0,
+        "end": 1.125
+      },
+      "purpose_ids": [
+        "introduce",
+        "compare"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一块保留出处与场景，一块保留表情与手势，横屏里让竖向引用仍有阅读层级。"
+      },
+      "observation": "黑网格底上，用白边竖框上下放演讲全景和人物近景，来源标识留在外侧。",
+      "understanding": "理解作用：一块保留出处与场景，一块保留表情与手势，横屏里让竖向引用仍有阅读层级。",
+      "scene": "知识讲解、采访引用、观点对照。",
+      "fun": "双窗不同景别并置，外框保持黑白秩序。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；黑网格底上，用白边竖框上下放演讲全景和人物近景，来源标识留在外侧。",
+        "构图与空间": "黑网格底上，用白边竖框上下放演讲全景和人物近景，来源标识留在外侧。",
+        "文字与图形设计": "黑网格底上，用白边竖框上下放演讲全景和人物近景，来源标识留在外侧。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜演讲上下双窗：观点和出处同时可见",
+        "Tim剪辑方法论｜演讲上下双窗：观点和出处同时可见",
+        "Tim剪辑方法论｜演讲上下双窗：观点和出处同时可见"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "上下双窗",
+        "引用包装",
+        "来源标识"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c01-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 0,
+        "end": 1.125,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c02",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c02",
+      "title": "时间条图解：内容和段落对应",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "00:01.625–00:03.500",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 1.625,
+        "end": 3.5
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "真实内容与结构同屏，观众不用想象一段素材处在什么位置。"
+      },
+      "observation": "浅绿方格纸上方播放雪地人物，下方是洋红段落块、绿条和深蓝游标。",
+      "understanding": "理解作用：真实内容与结构同屏，观众不用想象一段素材处在什么位置。",
+      "scene": "解释流程、分段结构、片段组织。",
+      "fun": "洋红色块与深蓝游标把抽象进度变成醒目的图形。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；浅绿方格纸上方播放雪地人物，下方是洋红段落块、绿条和深蓝游标。",
+        "配色": "浅绿方格纸上方播放雪地人物，下方是洋红段落块、绿条和深蓝游标。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "浅绿方格纸上方播放雪地人物，下方是洋红段落块、绿条和深蓝游标。",
+        "动效方式": "浅绿方格纸上方播放雪地人物，下方是洋红段落块、绿条和深蓝游标。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "运动节奏": "真实内容与结构同屏，观众不用想象一段素材处在什么位置。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "文字与图形设计": "浅绿方格纸上方播放雪地人物，下方是洋红段落块、绿条和深蓝游标。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜时间条图解：内容和段落对应",
+        "Tim剪辑方法论｜时间条图解：内容和段落对应",
+        "Tim剪辑方法论｜时间条图解：内容和段落对应",
+        "Tim剪辑方法论｜时间条图解：内容和段落对应",
+        "Tim剪辑方法论｜时间条图解：内容和段落对应",
+        "Tim剪辑方法论｜时间条图解：内容和段落对应"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "方格纸",
+        "时间轴",
+        "段落可视化",
+        "深蓝游标"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c02-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 1.625,
+        "end": 3.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c03",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c03",
+      "title": "散字短卡：一句口语成为视觉重音",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "00:05.083–00:06.083",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 5.083333,
+        "end": 6.083333
+      },
+      "purpose_ids": [
+        "emphasize",
+        "fun"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "短句不只是字幕，错落大小给开场一次趣味强调。"
+      },
+      "observation": "黑底上“当然是可行的”拆成不同方位、大小与红蓝黄颜色，中央有短白线图形。",
+      "understanding": "理解作用：短句不只是字幕，错落大小给开场一次趣味强调。",
+      "scene": "短促判断、反问后的回答。",
+      "fun": "错落大字和红蓝黄强对比形成口语标点。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；黑底上“当然是可行的”拆成不同方位、大小与红蓝黄颜色，中央有短白线图形。",
+        "配色": "黑底上“当然是可行的”拆成不同方位、大小与红蓝黄颜色，中央有短白线图形。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "黑底上“当然是可行的”拆成不同方位、大小与红蓝黄颜色，中央有短白线图形。",
+        "动效方式": "黑底上“当然是可行的”拆成不同方位、大小与红蓝黄颜色，中央有短白线图形。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "运动节奏": "短句不只是字幕，错落大小给开场一次趣味强调。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "文字与图形设计": "黑底上“当然是可行的”拆成不同方位、大小与红蓝黄颜色，中央有短白线图形。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜散字短卡：一句口语成为视觉重音",
+        "Tim剪辑方法论｜散字短卡：一句口语成为视觉重音",
+        "Tim剪辑方法论｜散字短卡：一句口语成为视觉重音",
+        "Tim剪辑方法论｜散字短卡：一句口语成为视觉重音",
+        "Tim剪辑方法论｜散字短卡：一句口语成为视觉重音",
+        "Tim剪辑方法论｜散字短卡：一句口语成为视觉重音"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "动力文字",
+        "散字",
+        "红蓝黄",
+        "黑底字卡"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c03-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 5.083333,
+        "end": 6.083333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c04",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c04",
+      "title": "来源签：引用段落保持识别",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "00:06.833–00:10.792",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 6.833333,
+        "end": 10.791667
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "在不抢人物的前提下说明引用对象，让不同素材可顺畅进入讲解。"
+      },
+      "observation": "双人舞台访谈左下保留白蓝来源牌，字幕在下方中央，实拍是主画面。",
+      "understanding": "理解作用：在不抢人物的前提下说明引用对象，让不同素材可顺畅进入讲解。",
+      "scene": "访谈或创作者案例引用。",
+      "fun": "小来源牌与大人物画面的尺度差保持轻量。",
+      "visual_observations": {
+        "构图与空间": "双人舞台访谈左下保留白蓝来源牌，字幕在下方中央，实拍是主画面。",
+        "文字与图形设计": "双人舞台访谈左下保留白蓝来源牌，字幕在下方中央，实拍是主画面。 字体名称未核实。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜来源签：引用段落保持识别",
+        "Tim剪辑方法论｜来源签：引用段落保持识别"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "来源签",
+        "引用说明",
+        "白蓝标签"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c04-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 6.833333,
+        "end": 10.791667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c05",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c05",
+      "title": "红色大字从屏幕落到键盘",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "00:13.750–00:15.250",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 13.75,
+        "end": 15.25
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把两个步骤的先后关系变成两个不同空间层，物件B镜与文字共同解释。"
+      },
+      "observation": "红色“先选音乐”“再”在屏幕上分次出现，“剪辑”沿键盘平面透视展开。",
+      "understanding": "理解作用：把两个步骤的先后关系变成两个不同空间层，物件B镜与文字共同解释。",
+      "scene": "方法顺序、操作原则、两步流程。",
+      "fun": "文字跨屏幕与键盘两个平面，产生空间层次。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；红色“先选音乐”“再”在屏幕上分次出现，“剪辑”沿键盘平面透视展开。",
+        "配色": "红色“先选音乐”“再”在屏幕上分次出现，“剪辑”沿键盘平面透视展开。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "红色“先选音乐”“再”在屏幕上分次出现，“剪辑”沿键盘平面透视展开。",
+        "动效方式": "红色“先选音乐”“再”在屏幕上分次出现，“剪辑”沿键盘平面透视展开。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "运动节奏": "把两个步骤的先后关系变成两个不同空间层，物件B镜与文字共同解释。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "文字与图形设计": "红色“先选音乐”“再”在屏幕上分次出现，“剪辑”沿键盘平面透视展开。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜红色大字从屏幕落到键盘",
+        "Tim剪辑方法论｜红色大字从屏幕落到键盘",
+        "Tim剪辑方法论｜红色大字从屏幕落到键盘",
+        "Tim剪辑方法论｜红色大字从屏幕落到键盘",
+        "Tim剪辑方法论｜红色大字从屏幕落到键盘",
+        "Tim剪辑方法论｜红色大字从屏幕落到键盘"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "透视文字",
+        "屏幕键盘",
+        "分步显字",
+        "实拍包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c05-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 13.75,
+        "end": 15.25,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c06",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c06",
+      "title": "多窗蒙太奇：短时间增加证据密度",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "00:17.292–00:19.958",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 17.291667,
+        "end": 19.958333
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同时呈现多个具体使用细节，主窗负责人物状态，侧窗负责补证据。"
+      },
+      "observation": "写字人物作为大画面，手机、钟表、书页与电脑被分到周边窄栏和小格。",
+      "understanding": "理解作用：同时呈现多个具体使用细节，主窗负责人物状态，侧窗负责补证据。",
+      "scene": "创作流程、工作方式、资料总览。",
+      "fun": "一块主画面与多块细节窗构成信息节拍。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；写字人物作为大画面，手机、钟表、书页与电脑被分到周边窄栏和小格。",
+        "构图与空间": "写字人物作为大画面，手机、钟表、书页与电脑被分到周边窄栏和小格。",
+        "运动节奏": "同时呈现多个具体使用细节，主窗负责人物状态，侧窗负责补证据。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "文字与图形设计": "写字人物作为大画面，手机、钟表、书页与电脑被分到周边窄栏和小格。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜多窗蒙太奇：短时间增加证据密度",
+        "Tim剪辑方法论｜多窗蒙太奇：短时间增加证据密度",
+        "Tim剪辑方法论｜多窗蒙太奇：短时间增加证据密度",
+        "Tim剪辑方法论｜多窗蒙太奇：短时间增加证据密度"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "多窗口",
+        "分屏",
+        "证据密度",
+        "操作细节"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c06-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 17.291667,
+        "end": 19.958333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c07",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c07",
+      "title": "故障标题收稳与高反差主题页",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "00:19.958–00:22.250",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 19.958333,
+        "end": 22.25
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "短促变形负责吸引注意，稳定标题负责阅读，随后案例扩展视觉风格。"
+      },
+      "observation": "红色中文和白色英文先横向破碎放大，再收稳为主题；之后切到暗场人物与红色文字版面。",
+      "understanding": "理解作用：短促变形负责吸引注意，稳定标题负责阅读，随后案例扩展视觉风格。",
+      "scene": "章节开头、主题介绍。",
+      "fun": "破碎形态收成稳定标题，形成先动后停。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；红色中文和白色英文先横向破碎放大，再收稳为主题；之后切到暗场人物与红色文字版面。",
+        "配色": "红色中文和白色英文先横向破碎放大，再收稳为主题；之后切到暗场人物与红色文字版面。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "红色中文和白色英文先横向破碎放大，再收稳为主题；之后切到暗场人物与红色文字版面。",
+        "动效方式": "红色中文和白色英文先横向破碎放大，再收稳为主题；之后切到暗场人物与红色文字版面。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "运动节奏": "短促变形负责吸引注意，稳定标题负责阅读，随后案例扩展视觉风格。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "文字与图形设计": "红色中文和白色英文先横向破碎放大，再收稳为主题；之后切到暗场人物与红色文字版面。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜故障标题收稳与高反差主题页",
+        "Tim剪辑方法论｜故障标题收稳与高反差主题页",
+        "Tim剪辑方法论｜故障标题收稳与高反差主题页",
+        "Tim剪辑方法论｜故障标题收稳与高反差主题页",
+        "Tim剪辑方法论｜故障标题收稳与高反差主题页",
+        "Tim剪辑方法论｜故障标题收稳与高反差主题页"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "故障标题",
+        "红白绿",
+        "章节标题",
+        "暗场人像"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c07-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 19.958333,
+        "end": 22.25,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c08",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c08",
+      "title": "蓝黄问题卡改变信息密度",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "00:27.292–00:28.417",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 27.291667,
+        "end": 28.416667
+      },
+      "purpose_ids": [
+        "emphasize",
+        "fun"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从来源实拍突然切到纯字卡，问题被集中看见。"
+      },
+      "observation": "饱和蓝底配黄色大字，词语大小和位置错落，组成口语化问题。",
+      "understanding": "理解作用：从来源实拍突然切到纯字卡，问题被集中看见。",
+      "scene": "概念解释前的反问、观众疑问。",
+      "fun": "蓝黄互撞与字形大小差让问题醒目。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；饱和蓝底配黄色大字，词语大小和位置错落，组成口语化问题。",
+        "配色": "饱和蓝底配黄色大字，词语大小和位置错落，组成口语化问题。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "饱和蓝底配黄色大字，词语大小和位置错落，组成口语化问题。",
+        "动效方式": "饱和蓝底配黄色大字，词语大小和位置错落，组成口语化问题。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "文字与图形设计": "饱和蓝底配黄色大字，词语大小和位置错落，组成口语化问题。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜蓝黄问题卡改变信息密度",
+        "Tim剪辑方法论｜蓝黄问题卡改变信息密度",
+        "Tim剪辑方法论｜蓝黄问题卡改变信息密度",
+        "Tim剪辑方法论｜蓝黄问题卡改变信息密度",
+        "Tim剪辑方法论｜蓝黄问题卡改变信息密度"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "蓝黄配色",
+        "问题字卡",
+        "大字"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c08-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 27.291667,
+        "end": 28.416667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c09",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c09",
+      "title": "纸面书写与概念词叠合",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "00:28.958–00:29.958",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 28.958333,
+        "end": 29.958333
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "实物动作提供思考的情境，关键词负责确定含义。"
+      },
+      "observation": "双手在IDEAS纸面写字，红色“整体故事观”直接叠在留白处。",
+      "understanding": "理解作用：实物动作提供思考的情境，关键词负责确定含义。",
+      "scene": "策划、构思、整体计划。",
+      "fun": "真实写字动作与红字概念互相对应。",
+      "visual_observations": {
+        "构图与空间": "双手在IDEAS纸面写字，红色“整体故事观”直接叠在留白处。",
+        "文字与图形设计": "双手在IDEAS纸面写字，红色“整体故事观”直接叠在留白处。 字体名称未核实。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜纸面书写与概念词叠合",
+        "Tim剪辑方法论｜纸面书写与概念词叠合"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "情境B镜",
+        "实物比喻",
+        "纸面关键词"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c09-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 28.958333,
+        "end": 29.958333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c10",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c10",
+      "title": "纸感分层图像让讲述变成情景",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "00:29.958–00:31.792",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 29.958333,
+        "end": 31.791667
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一组可读物件和人物关系承接抽象叙述，风格变化帮助换气。"
+      },
+      "observation": "米白背景上叠山林、水岸、牛群与人物，形成横向分层的故事场景。",
+      "understanding": "理解作用：一组可读物件和人物关系承接抽象叙述，风格变化帮助换气。",
+      "scene": "故事传统、概念的情景化解释。",
+      "fun": "纸面层叠和不同尺度构成可读的小场景。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；米白背景上叠山林、水岸、牛群与人物，形成横向分层的故事场景。",
+        "人物与物件造型": "米白背景上叠山林、水岸、牛群与人物，形成横向分层的故事场景。",
+        "材质与纹理": "画中可见纸纹、方格或黑板粉笔等材质；米白背景上叠山林、水岸、牛群与人物，形成横向分层的故事场景。",
+        "配色": "米白背景上叠山林、水岸、牛群与人物，形成横向分层的故事场景。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "米白背景上叠山林、水岸、牛群与人物，形成横向分层的故事场景。",
+        "整体审美气质": "审美归纳：一组可读物件和人物关系承接抽象叙述，风格变化帮助换气。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "整体审美气质"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜纸感分层图像让讲述变成情景",
+        "Tim剪辑方法论｜纸感分层图像让讲述变成情景",
+        "Tim剪辑方法论｜纸感分层图像让讲述变成情景",
+        "Tim剪辑方法论｜纸感分层图像让讲述变成情景",
+        "Tim剪辑方法论｜纸感分层图像让讲述变成情景",
+        "Tim剪辑方法论｜纸感分层图像让讲述变成情景"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "编辑拼贴",
+        "纸感",
+        "分层情景",
+        "B镜"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c10-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 29.958333,
+        "end": 31.791667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c11",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c11",
+      "title": "三幕曲线分次补标签",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "00:36.167–00:37.792",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 36.166667,
+        "end": 37.791667
+      },
+      "purpose_ids": [
+        "process",
+        "compare"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先认形状，再读分段，最后理解各段比例，避免一次铺满。"
+      },
+      "observation": "黑网格上先有紫色曲线和分幕虚线，再逐次出现开始、中间、结束与黄色节点。",
+      "understanding": "理解作用：先认形状，再读分段，最后理解各段比例，避免一次铺满。",
+      "scene": "结构、发展阶段、趋势关系。",
+      "fun": "黄点逐次出现，曲线主体保持，形成清楚层级。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；黑网格上先有紫色曲线和分幕虚线，再逐次出现开始、中间、结束与黄色节点。",
+        "配色": "黑网格上先有紫色曲线和分幕虚线，再逐次出现开始、中间、结束与黄色节点。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "黑网格上先有紫色曲线和分幕虚线，再逐次出现开始、中间、结束与黄色节点。",
+        "动效方式": "黑网格上先有紫色曲线和分幕虚线，再逐次出现开始、中间、结束与黄色节点。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "运动节奏": "先认形状，再读分段，最后理解各段比例，避免一次铺满。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "文字与图形设计": "黑网格上先有紫色曲线和分幕虚线，再逐次出现开始、中间、结束与黄色节点。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜三幕曲线分次补标签",
+        "Tim剪辑方法论｜三幕曲线分次补标签",
+        "Tim剪辑方法论｜三幕曲线分次补标签",
+        "Tim剪辑方法论｜三幕曲线分次补标签",
+        "Tim剪辑方法论｜三幕曲线分次补标签",
+        "Tim剪辑方法论｜三幕曲线分次补标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "曲线图解",
+        "三幕结构",
+        "逐次标注"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c11-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 36.166667,
+        "end": 37.791667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c12",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c12",
+      "title": "同一曲线跨实拍机位",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "00:40.958–00:43.708",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 40.958333,
+        "end": 43.708333
+      },
+      "purpose_ids": [
+        "process",
+        "compare"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "图形保持位置，背景换视角，抽象结构与实际工作连续对应。"
+      },
+      "observation": "剪辑者眼部近景与背影工程镜头上保留同一紫色曲线，起段局部变成橙色。",
+      "understanding": "理解作用：图形保持位置，背景换视角，抽象结构与实际工作连续对应。",
+      "scene": "把规则落到人物、操作或现场。",
+      "fun": "图形不换位而实拍换视角，形成跨镜延续。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；剪辑者眼部近景与背影工程镜头上保留同一紫色曲线，起段局部变成橙色。",
+        "配色": "剪辑者眼部近景与背影工程镜头上保留同一紫色曲线，起段局部变成橙色。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "剪辑者眼部近景与背影工程镜头上保留同一紫色曲线，起段局部变成橙色。",
+        "动效方式": "剪辑者眼部近景与背影工程镜头上保留同一紫色曲线，起段局部变成橙色。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "运动节奏": "图形保持位置，背景换视角，抽象结构与实际工作连续对应。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "转场与画面衔接": "剪辑者眼部近景与背影工程镜头上保留同一紫色曲线，起段局部变成橙色。 图形跨镜保持与真实取景变化分开记录。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜同一曲线跨实拍机位",
+        "Tim剪辑方法论｜同一曲线跨实拍机位",
+        "Tim剪辑方法论｜同一曲线跨实拍机位",
+        "Tim剪辑方法论｜同一曲线跨实拍机位",
+        "Tim剪辑方法论｜同一曲线跨实拍机位",
+        "Tim剪辑方法论｜同一曲线跨实拍机位"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "图解叠实拍",
+        "跨镜连续",
+        "曲线高亮"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c12-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 40.958333,
+        "end": 43.708333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c13",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c13",
+      "title": "红字加反应面部，把失败变成一眼可见",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "00:47.833–00:50.833",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 47.833333,
+        "end": 50.833333
+      },
+      "purpose_ids": [
+        "emphasize",
+        "fun"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物反应和夸张文字互相补充，形成短促反例。"
+      },
+      "observation": "冷蓝面部近景两侧放巨大红色“故事”“塌了”，中间保留眼神。",
+      "understanding": "理解作用：人物反应和夸张文字互相补充，形成短促反例。",
+      "scene": "失败结果、逻辑出错、方法反面。",
+      "fun": "人脸被红色大字夹在中间，失败有了夸张反应。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；冷蓝面部近景两侧放巨大红色“故事”“塌了”，中间保留眼神。",
+        "配色": "冷蓝面部近景两侧放巨大红色“故事”“塌了”，中间保留眼神。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "冷蓝面部近景两侧放巨大红色“故事”“塌了”，中间保留眼神。",
+        "文字与图形设计": "冷蓝面部近景两侧放巨大红色“故事”“塌了”，中间保留眼神。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜红字加反应面部，把失败变成一眼可见",
+        "Tim剪辑方法论｜红字加反应面部，把失败变成一眼可见",
+        "Tim剪辑方法论｜红字加反应面部，把失败变成一眼可见",
+        "Tim剪辑方法论｜红字加反应面部，把失败变成一眼可见"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "失败可视化",
+        "面部反应",
+        "红蓝对比"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c13-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 47.833333,
+        "end": 50.833333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c14",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c14",
+      "title": "定位符在结构里移动",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "01:02.792–01:08.958",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 62.791667,
+        "end": 68.958333
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众持续看见整体，只需跟随定位符理解当前重点。"
+      },
+      "observation": "打字机上叠三幕曲线，黄色定位符先指第一转折，随后纯图中指向后续节点与高潮。",
+      "understanding": "理解作用：观众持续看见整体，只需跟随定位符理解当前重点。",
+      "scene": "分步说明、路线节点、关键阶段。",
+      "fun": "黄色定位符和圈线一次只强调一个位置。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；打字机上叠三幕曲线，黄色定位符先指第一转折，随后纯图中指向后续节点与高潮。",
+        "配色": "打字机上叠三幕曲线，黄色定位符先指第一转折，随后纯图中指向后续节点与高潮。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "打字机上叠三幕曲线，黄色定位符先指第一转折，随后纯图中指向后续节点与高潮。",
+        "动效方式": "打字机上叠三幕曲线，黄色定位符先指第一转折，随后纯图中指向后续节点与高潮。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "运动节奏": "观众持续看见整体，只需跟随定位符理解当前重点。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "文字与图形设计": "打字机上叠三幕曲线，黄色定位符先指第一转折，随后纯图中指向后续节点与高潮。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜定位符在结构里移动",
+        "Tim剪辑方法论｜定位符在结构里移动",
+        "Tim剪辑方法论｜定位符在结构里移动",
+        "Tim剪辑方法论｜定位符在结构里移动",
+        "Tim剪辑方法论｜定位符在结构里移动",
+        "Tim剪辑方法论｜定位符在结构里移动"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "黄色定位符",
+        "结构节点",
+        "范围圈线"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c14-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 62.791667,
+        "end": 68.958333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c15",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c15",
+      "title": "曲线先简化，再叠进观看情境",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "01:28.042–01:32.375",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 88.041667,
+        "end": 92.375
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先抽象解释，再用观看场景落地，减少凭空理解的负担。"
+      },
+      "observation": "黑底灰曲线上逐个标出红色音乐点，随后同一曲线覆盖暗室银幕画面。",
+      "understanding": "理解作用：先抽象解释，再用观看场景落地，减少凭空理解的负担。",
+      "scene": "阶段高点、体验结构、起伏关系。",
+      "fun": "红点从抽象曲线走到银幕情境，关系可见。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；黑底灰曲线上逐个标出红色音乐点，随后同一曲线覆盖暗室银幕画面。",
+        "配色": "黑底灰曲线上逐个标出红色音乐点，随后同一曲线覆盖暗室银幕画面。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "黑底灰曲线上逐个标出红色音乐点，随后同一曲线覆盖暗室银幕画面。",
+        "动效方式": "黑底灰曲线上逐个标出红色音乐点，随后同一曲线覆盖暗室银幕画面。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "运动节奏": "先抽象解释，再用观看场景落地，减少凭空理解的负担。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "文字与图形设计": "黑底灰曲线上逐个标出红色音乐点，随后同一曲线覆盖暗室银幕画面。 字体名称未核实。",
+        "转场与画面衔接": "黑底灰曲线上逐个标出红色音乐点，随后同一曲线覆盖暗室银幕画面。 图形跨镜保持与真实取景变化分开记录。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜曲线先简化，再叠进观看情境",
+        "Tim剪辑方法论｜曲线先简化，再叠进观看情境",
+        "Tim剪辑方法论｜曲线先简化，再叠进观看情境",
+        "Tim剪辑方法论｜曲线先简化，再叠进观看情境",
+        "Tim剪辑方法论｜曲线先简化，再叠进观看情境",
+        "Tim剪辑方法论｜曲线先简化，再叠进观看情境",
+        "Tim剪辑方法论｜曲线先简化，再叠进观看情境"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "简化图解",
+        "红色节点",
+        "抽象到具体"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c15-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 88.041667,
+        "end": 92.375,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c16",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c16",
+      "title": "抠像人物与OH字卡形成趣味标点",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "01:37.667–01:38.292",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 97.666667,
+        "end": 98.291667
+      },
+      "purpose_ids": [
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "极短色彩突变与人物反应打断解释密度，之后马上接案例。"
+      },
+      "observation": "蓝底上人物抠像占右侧，大红OH先出现，下方再补另一组字母。",
+      "understanding": "理解作用：极短色彩突变与人物反应打断解释密度，之后马上接案例。",
+      "scene": "小惊讶、反应、章节轻转折。",
+      "fun": "抠像人物与蓝红字形成短暂惊讶标点。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；蓝底上人物抠像占右侧，大红OH先出现，下方再补另一组字母。",
+        "人物与物件造型": "蓝底上人物抠像占右侧，大红OH先出现，下方再补另一组字母。",
+        "配色": "蓝底上人物抠像占右侧，大红OH先出现，下方再补另一组字母。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "蓝底上人物抠像占右侧，大红OH先出现，下方再补另一组字母。",
+        "动效方式": "蓝底上人物抠像占右侧，大红OH先出现，下方再补另一组字母。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "运动节奏": "极短色彩突变与人物反应打断解释密度，之后马上接案例。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "文字与图形设计": "蓝底上人物抠像占右侧，大红OH先出现，下方再补另一组字母。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜抠像人物与OH字卡形成趣味标点",
+        "Tim剪辑方法论｜抠像人物与OH字卡形成趣味标点",
+        "Tim剪辑方法论｜抠像人物与OH字卡形成趣味标点",
+        "Tim剪辑方法论｜抠像人物与OH字卡形成趣味标点",
+        "Tim剪辑方法论｜抠像人物与OH字卡形成趣味标点",
+        "Tim剪辑方法论｜抠像人物与OH字卡形成趣味标点",
+        "Tim剪辑方法论｜抠像人物与OH字卡形成趣味标点"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "抠像反应",
+        "蓝底红字",
+        "节奏标点"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c16-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 97.666667,
+        "end": 98.291667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c17",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c17",
+      "title": "网页外框把引用和幕后绑在一起",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "01:40.000–01:56.125",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 100,
+        "end": 116.125
+      },
+      "purpose_ids": [
+        "introduce",
+        "process",
+        "compare"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "展示过程与变化",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "出处稳定，内部镜头可变；先看结果再看过程，信息容易归属。"
+      },
+      "observation": "白色视频网页保留标题作者区，内部从模型车成品切到制作人员、白幕和效果画面。",
+      "understanding": "理解作用：出处稳定，内部镜头可变；先看结果再看过程，信息容易归属。",
+      "scene": "创作者案例、效果复盘、来源证据。",
+      "fun": "稳定白色网页壳内不断切换成品与幕后。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；白色视频网页保留标题作者区，内部从模型车成品切到制作人员、白幕和效果画面。",
+        "构图与空间": "白色视频网页保留标题作者区，内部从模型车成品切到制作人员、白幕和效果画面。",
+        "运动节奏": "出处稳定，内部镜头可变；先看结果再看过程，信息容易归属。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "文字与图形设计": "白色视频网页保留标题作者区，内部从模型车成品切到制作人员、白幕和效果画面。 字体名称未核实。",
+        "转场与画面衔接": "白色视频网页保留标题作者区，内部从模型车成品切到制作人员、白幕和效果画面。 图形跨镜保持与真实取景变化分开记录。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜网页外框把引用和幕后绑在一起",
+        "Tim剪辑方法论｜网页外框把引用和幕后绑在一起",
+        "Tim剪辑方法论｜网页外框把引用和幕后绑在一起",
+        "Tim剪辑方法论｜网页外框把引用和幕后绑在一起",
+        "Tim剪辑方法论｜网页外框把引用和幕后绑在一起"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "网页引用",
+        "成品与幕后",
+        "稳定外壳"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c17-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 100,
+        "end": 116.125,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c18",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c18",
+      "title": "总时间条让一组不同镜头仍属于同一段",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "02:01.208–02:11.333",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 121.208333,
+        "end": 131.333333
+      },
+      "purpose_ids": [
+        "process",
+        "compare"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "外层结构提供整体位置，内层镜头可以有自己的变化节奏。"
+      },
+      "observation": "暖色人物、火焰、模型等不同画面在上窗切换，下方多块洋红段落与游标持续可见。",
+      "understanding": "理解作用：外层结构提供整体位置，内层镜头可以有自己的变化节奏。",
+      "scene": "段落示范、分镜组织、案例解说。",
+      "fun": "稳定时间轴与上窗丰富切镜形成两个节奏层。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；暖色人物、火焰、模型等不同画面在上窗切换，下方多块洋红段落与游标持续可见。",
+        "配色": "暖色人物、火焰、模型等不同画面在上窗切换，下方多块洋红段落与游标持续可见。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "暖色人物、火焰、模型等不同画面在上窗切换，下方多块洋红段落与游标持续可见。",
+        "动效方式": "暖色人物、火焰、模型等不同画面在上窗切换，下方多块洋红段落与游标持续可见。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "运动节奏": "外层结构提供整体位置，内层镜头可以有自己的变化节奏。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "转场与画面衔接": "暖色人物、火焰、模型等不同画面在上窗切换，下方多块洋红段落与游标持续可见。 图形跨镜保持与真实取景变化分开记录。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜总时间条让一组不同镜头仍属于同一段",
+        "Tim剪辑方法论｜总时间条让一组不同镜头仍属于同一段",
+        "Tim剪辑方法论｜总时间条让一组不同镜头仍属于同一段",
+        "Tim剪辑方法论｜总时间条让一组不同镜头仍属于同一段",
+        "Tim剪辑方法论｜总时间条让一组不同镜头仍属于同一段",
+        "Tim剪辑方法论｜总时间条让一组不同镜头仍属于同一段"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "总览时间轴",
+        "镜内案例切换",
+        "结构保持"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c18-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 121.208333,
+        "end": 131.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c19",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c19",
+      "title": "总览缩成局部：一段里面也有开始中间",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "02:11.333–02:16.875",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 131.333333,
+        "end": 136.875
+      },
+      "purpose_ids": [
+        "process",
+        "compare"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "将整片与局部使用相同结构语言，解释每个小段也有内部组织。"
+      },
+      "observation": "滴管、硬币与人物观察交替，下方只显示一段长洋红块和两端短块，虚线连接开始中间标记。",
+      "understanding": "理解作用：将整片与局部使用相同结构语言，解释每个小段也有内部组织。",
+      "scene": "层级关系、局部展开、步骤细分。",
+      "fun": "总体语法缩成一个局部，层级变化本身可见。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；滴管、硬币与人物观察交替，下方只显示一段长洋红块和两端短块，虚线连接开始中间标记。",
+        "配色": "滴管、硬币与人物观察交替，下方只显示一段长洋红块和两端短块，虚线连接开始中间标记。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "滴管、硬币与人物观察交替，下方只显示一段长洋红块和两端短块，虚线连接开始中间标记。",
+        "动效方式": "滴管、硬币与人物观察交替，下方只显示一段长洋红块和两端短块，虚线连接开始中间标记。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "运动节奏": "将整片与局部使用相同结构语言，解释每个小段也有内部组织。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "文字与图形设计": "滴管、硬币与人物观察交替，下方只显示一段长洋红块和两端短块，虚线连接开始中间标记。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜总览缩成局部：一段里面也有开始中间",
+        "Tim剪辑方法论｜总览缩成局部：一段里面也有开始中间",
+        "Tim剪辑方法论｜总览缩成局部：一段里面也有开始中间",
+        "Tim剪辑方法论｜总览缩成局部：一段里面也有开始中间",
+        "Tim剪辑方法论｜总览缩成局部：一段里面也有开始中间",
+        "Tim剪辑方法论｜总览缩成局部：一段里面也有开始中间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "局部放大",
+        "层级图解",
+        "段内结构"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c19-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 131.333333,
+        "end": 136.875,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c20",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c20",
+      "title": "黑板章节卡只替换关键词",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "02:29.917–02:31.083",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 149.916667,
+        "end": 151.083333
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "与前面的红字章节共用材质，用颜色和关键词完成章节识别。"
+      },
+      "observation": "密集手写草图黑板上，中央白色粗字“旁白串联”完整出现。",
+      "understanding": "理解作用：与前面的红字章节共用材质，用颜色和关键词完成章节识别。",
+      "scene": "方法分章、知识拆解。",
+      "fun": "同一黑板材质上换成白色关键词，章节有统一感。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；密集手写草图黑板上，中央白色粗字“旁白串联”完整出现。",
+        "材质与纹理": "画中可见纸纹、方格或黑板粉笔等材质；密集手写草图黑板上，中央白色粗字“旁白串联”完整出现。",
+        "配色": "密集手写草图黑板上，中央白色粗字“旁白串联”完整出现。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "密集手写草图黑板上，中央白色粗字“旁白串联”完整出现。",
+        "文字与图形设计": "密集手写草图黑板上，中央白色粗字“旁白串联”完整出现。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜黑板章节卡只替换关键词",
+        "Tim剪辑方法论｜黑板章节卡只替换关键词",
+        "Tim剪辑方法论｜黑板章节卡只替换关键词",
+        "Tim剪辑方法论｜黑板章节卡只替换关键词",
+        "Tim剪辑方法论｜黑板章节卡只替换关键词"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "黑板字卡",
+        "章节统一",
+        "粗白字"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c20-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 149.916667,
+        "end": 151.083333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c21",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c21",
+      "title": "先展示缺口，再让黄色2补进来",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "02:45.083–02:48.208",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 165.083333,
+        "end": 168.208333
+      },
+      "purpose_ids": [
+        "process",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "缺口先可见，新增信息的职责更明确；关系本身就是动画。"
+      },
+      "observation": "黑底红标题下左右实拍缩略图标1和3，中间先空着，随后黄色2填入，箭头连成三步。",
+      "understanding": "理解作用：缺口先可见，新增信息的职责更明确；关系本身就是动画。",
+      "scene": "补充原因、连接两段、缺一步的流程。",
+      "fun": "先留中间缺口，黄色2出现时完成关系。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；黑底红标题下左右实拍缩略图标1和3，中间先空着，随后黄色2填入，箭头连成三步。",
+        "配色": "黑底红标题下左右实拍缩略图标1和3，中间先空着，随后黄色2填入，箭头连成三步。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "黑底红标题下左右实拍缩略图标1和3，中间先空着，随后黄色2填入，箭头连成三步。",
+        "动效方式": "黑底红标题下左右实拍缩略图标1和3，中间先空着，随后黄色2填入，箭头连成三步。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "运动节奏": "缺口先可见，新增信息的职责更明确；关系本身就是动画。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "文字与图形设计": "黑底红标题下左右实拍缩略图标1和3，中间先空着，随后黄色2填入，箭头连成三步。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜先展示缺口，再让黄色2补进来",
+        "Tim剪辑方法论｜先展示缺口，再让黄色2补进来",
+        "Tim剪辑方法论｜先展示缺口，再让黄色2补进来",
+        "Tim剪辑方法论｜先展示缺口，再让黄色2补进来",
+        "Tim剪辑方法论｜先展示缺口，再让黄色2补进来",
+        "Tim剪辑方法论｜先展示缺口，再让黄色2补进来"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "缺口填补",
+        "因果连接",
+        "编号图解",
+        "黄色2"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c21-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 165.083333,
+        "end": 168.208333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c22",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c22",
+      "title": "编号图解回到真实素材轨道",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "02:48.208–02:59.208",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 168.208333,
+        "end": 179.208333
+      },
+      "purpose_ids": [
+        "process",
+        "compare"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把抽象连接段的位置和它实际装入的内容对齐，资料成为有任务的B镜。"
+      },
+      "observation": "1/2/3标到洋红段落上，第二段标黄；上窗在人物、英文资料、雨滴细节之间切换。",
+      "understanding": "理解作用：把抽象连接段的位置和它实际装入的内容对齐，资料成为有任务的B镜。",
+      "scene": "解释如何用资料补逻辑、段落设计。",
+      "fun": "资料、眼神和雨滴快切，2号段始终保持高亮。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；1/2/3标到洋红段落上，第二段标黄；上窗在人物、英文资料、雨滴细节之间切换。",
+        "配色": "1/2/3标到洋红段落上，第二段标黄；上窗在人物、英文资料、雨滴细节之间切换。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "1/2/3标到洋红段落上，第二段标黄；上窗在人物、英文资料、雨滴细节之间切换。",
+        "动效方式": "1/2/3标到洋红段落上，第二段标黄；上窗在人物、英文资料、雨滴细节之间切换。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "运动节奏": "把抽象连接段的位置和它实际装入的内容对齐，资料成为有任务的B镜。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "文字与图形设计": "1/2/3标到洋红段落上，第二段标黄；上窗在人物、英文资料、雨滴细节之间切换。 字体名称未核实。",
+        "转场与画面衔接": "1/2/3标到洋红段落上，第二段标黄；上窗在人物、英文资料、雨滴细节之间切换。 图形跨镜保持与真实取景变化分开记录。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜编号图解回到真实素材轨道",
+        "Tim剪辑方法论｜编号图解回到真实素材轨道",
+        "Tim剪辑方法论｜编号图解回到真实素材轨道",
+        "Tim剪辑方法论｜编号图解回到真实素材轨道",
+        "Tim剪辑方法论｜编号图解回到真实素材轨道",
+        "Tim剪辑方法论｜编号图解回到真实素材轨道",
+        "Tim剪辑方法论｜编号图解回到真实素材轨道"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "资料B镜",
+        "编号时间轴",
+        "第二段高亮"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c22-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 168.208333,
+        "end": 179.208333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c23",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c23",
+      "title": "过程累积→结果停留",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "03:51.792–04:25.458",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 231.791667,
+        "end": 265.458333
+      },
+      "purpose_ids": [
+        "process",
+        "reveal",
+        "mood"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "忙碌先累积投入感，结果和观看反应随后获得时间，形成快慢反差。"
+      },
+      "observation": "图解先用洋红短块接橙色长块，前段幕后镜头较密，后段撤去包装看模型结果、对照与人物。",
+      "understanding": "理解作用：忙碌先累积投入感，结果和观看反应随后获得时间，形成快慢反差。",
+      "scene": "项目复盘、制作幕后、努力后的成果揭示。",
+      "fun": "密集动作后突然安静看成果，快慢反差留下余味。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；图解先用洋红短块接橙色长块，前段幕后镜头较密，后段撤去包装看模型结果、对照与人物。",
+        "配色": "图解先用洋红短块接橙色长块，前段幕后镜头较密，后段撤去包装看模型结果、对照与人物。 色彩为视觉归纳，无官方色号或比例测量。",
+        "构图与空间": "图解先用洋红短块接橙色长块，前段幕后镜头较密，后段撤去包装看模型结果、对照与人物。",
+        "运动节奏": "忙碌先累积投入感，结果和观看反应随后获得时间，形成快慢反差。 属于视觉信息与剪辑节奏判断，不确认声音卡点。",
+        "整体审美气质": "审美归纳：忙碌先累积投入感，结果和观看反应随后获得时间，形成快慢反差。",
+        "转场与画面衔接": "图解先用洋红短块接橙色长块，前段幕后镜头较密，后段撤去包装看模型结果、对照与人物。 图形跨镜保持与真实取景变化分开记录。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜过程累积→结果停留",
+        "Tim剪辑方法论｜过程累积→结果停留",
+        "Tim剪辑方法论｜过程累积→结果停留",
+        "Tim剪辑方法论｜过程累积→结果停留",
+        "Tim剪辑方法论｜过程累积→结果停留",
+        "Tim剪辑方法论｜过程累积→结果停留"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "快慢对照",
+        "过程蒙太奇",
+        "成果停留",
+        "情绪收束"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c23-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 231.791667,
+        "end": 265.458333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tim-editing-c24",
+      "film_id": "tim-editing",
+      "case_id": "tim-editing-c24",
+      "title": "工程实拍配手绘重点标记",
+      "work": "Tim剪辑方法论｜B镜、节奏与包装",
+      "source_range": {
+        "label": "04:29.583–04:33.542",
+        "note": "源时间同轴参考区间；149为测量回看单元，非摄影硬切穷尽统计",
+        "start": 269.583333,
+        "end": 273.541667
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "具体工程提供证据，手绘标记只引导看哪一处。"
+      },
+      "observation": "多轨剪辑界面上叠拿蓝笔的手，笔和绘制线索指向素材排列。",
+      "understanding": "理解作用：具体工程提供证据，手绘标记只引导看哪一处。",
+      "scene": "操作讲解、方法总结、重点定位。",
+      "fun": "手绘线条与真实软件界面形成轻量解释层。",
+      "visual_observations": {
+        "视觉风格": "编辑式知识解说包装；多轨剪辑界面上叠拿蓝笔的手，笔和绘制线索指向素材排列。",
+        "构图与空间": "多轨剪辑界面上叠拿蓝笔的手，笔和绘制线索指向素材排列。",
+        "动效方式": "多轨剪辑界面上叠拿蓝笔的手，笔和绘制线索指向素材排列。 只记录已查看序列的状态顺序，不反推插件或精确缓动参数。",
+        "文字与图形设计": "多轨剪辑界面上叠拿蓝笔的手，笔和绘制线索指向素材排列。 字体名称未核实。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "Tim剪辑方法论｜工程实拍配手绘重点标记",
+        "Tim剪辑方法论｜工程实拍配手绘重点标记",
+        "Tim剪辑方法论｜工程实拍配手绘重点标记",
+        "Tim剪辑方法论｜工程实拍配手绘重点标记"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "自有或授权的实际案例、人物反应、准确短文案和原创图解。普通实拍保留；不复制第三方标识。"
+      },
+      "search_aliases": [
+        "Tim剪辑方法论",
+        "音乐剪辑法",
+        "手绘标注",
+        "操作证据",
+        "工程时间线"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/evidence/tim-editing-c24-0.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tim-editing-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tim-editing.html#tim-editing-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tim-editing&case=tim-editing-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tim-editing/preview-web.mp4",
+        "start": 269.583333,
+        "end": 273.541667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源视频流实测284.166667秒、3840×2160、24fps；容器含音频尾部共284.235011秒。全片285张每1秒源PTS帧、初始112组代表帧、149组修正代表帧，以及长复合段64张局部场景候选和重点连续序列用于视觉复核。Chrome本地H.264预览已静音正常速播放到4:44；动态观察以逐段源帧为主，未声称全片逐帧人工穷尽所有硬切。声音按用户既有偏好不分析。",
+      "pending": "精确缓动与全部摄影切点未核；声音不分析",
       "prompt_available": true
     },
     {

@@ -1,0 +1,18 @@
+{
+  "browser": "Google Chrome native, file URL",
+  "desktop": "confirmed report displayed, video loaded, current-unit details visible",
+  "fullPlayback": "H264 compatibility preview played muted at normal speed from start to 4:44 end; no audio analysis",
+  "seeking": "next unit and analysis evidence 165.10s located S96 and matching title",
+  "singleUnitPlayback": "S02 stopped at about1.42s before1.458333s end, current unit remained S02",
+  "search": "nonsense query yielded0; clear restored; blue-cap character filter yielded7",
+  "imageZoom": "S43 source frame dialog opened with correct label and closed",
+  "prompts": "default full timeline, switched to1→2→3, text displayed; copy button reported success",
+  "copyExactClipboard": "text shown matches intended scheme; system clipboard was not read back",
+  "narrow390": "not_checked; desktop-first personal library",
+  "timeWindowOverlap": "CSS block time labels retained; exhaustive geometry test not run",
+  "sourceCheck": "local original bundle validation passed; public derived assets have separate identity note",
+  "limits": [
+    "precise easing and exhaustive physical source cuts not verified",
+    "source-frame review is the basis for motion observations; playback-to-end is a functional decode check"
+  ]
+}
