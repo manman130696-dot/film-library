@@ -262,7 +262,7 @@ ${c.apply||'根据新片的叙事重点调整元素、版式与节奏。'}
     const status=`<div class="status-note">${esc(selected.statusLabel)} · ${(selected.shots||[]).length} 个观察段落<br>声音分析状态：${esc(selected.audioStatus||'以原报告为准')}</div>`;
     if(tab==='overview'){
       panel.innerHTML=status+`<p class="intro-note">${esc(selected.summary)}</p>`+(selected.topics||selected.analysis?.topics||[]).map(t=>`<article class="topic"><span class="topic-tag">${esc(t.tag)}</span><h3>${esc(t.title)}</h3>${[['画面观察',t.observed],['为什么有效',t.meaning],['用于新作品',t.apply]].filter(x=>x[1]).map(([l,x])=>`<p><strong>${l}</strong>${esc(x)}</p>`).join('')}${times(t.times)}</article>`).join('');
-      if(!(selected.topics||selected.analysis?.topics||[]).length)panel.innerHTML+=`<p class="intro-note">这条目前保存了素材或初读资料。可以先播放、查看已有包装案例；尚未完成的分析不会显示为已完成。</p>`;
+      if(!(selected.topics||selected.analysis?.topics||[]).length){const count=data.cases.filter(c=>c.videoId===selected.id).length;panel.innerHTML+=count?`<p class="intro-note">已整理 ${count} 条片段参考，可在“视觉标注”“包装与 B 镜”及独立报告中查看原片位置、具体分析与新作建议。</p>`:`<p class="intro-note">这条目前保存了素材或初读资料。可以先播放、查看已有包装案例；尚未完成的分析不会显示为已完成。</p>`;}
     }else if(tab==='shots'){
       const shots=selected.shots||[];
       panel.innerHTML=`<p class="intro-note">${shots.length} 个已记录的观察段落；图形转场和分段研究不等同于精确实拍切镜。</p>`+shots.map(s=>`<article class="shot-item"><div class="shot-time"><button class="time-button" data-jump="${s.start}">${icon('play')}${clock(s.start)}–${clock(s.end)}</button><span>${esc(s.id)}</span></div><h3>${esc(s.title)}</h3><p>${esc(s.frame||s.fight)}</p>${s.fight&&s.fight!==s.frame?`<p>${esc(s.fight)}</p>`:''}${s.cameraRead||s.remake?`<details><summary>摄影与制作建议</summary><p>${esc(s.cameraRead)}</p><p>${esc(s.remake)}</p></details>`:''}</article>`).join('');
