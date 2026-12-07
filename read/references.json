@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "1969b21f157d5b10cbbe955e50378fb020f428fe2afbcb764cc835e584e21ffe",
+  "source_digest": "63245d8a89fdda86186cd526ef1d171f040676848ca9f57277dfb6347905bd91",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 716,
+  "entry_count": 749,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,2315 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c01",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c01",
+      "title": "空房分层完成＋橙白中英标题",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "00:00.000–00:03.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 0,
+        "end": 3
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用极短的前后差异先展示结果，再把注意力交给讲解，空间锚点让快速变化仍可读。"
+      },
+      "observation": "固定窗洞和地面透视，毛坯先变成暖色墙地，拱口、软装、家具陆续补齐；橙色中文与白色外文在中央叠排，随后撤走。",
+      "understanding": "用极短的前后差异先展示结果，再把注意力交给讲解，空间锚点让快速变化仍可读。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：约0.1秒墙地先变，0.3秒窗帘到位，0.5–0.9秒拱口、架子、灯具和餐桌组合迅速成立；1.0–1.9秒主标题保持，2秒后让位给价格信息。",
+      "visual_observations": {
+        "构图与空间": "固定窗洞和地面透视，毛坯先变成暖色墙地，拱口、软装、家具陆续补齐；橙色中文与白色外文在中央叠排，随后撤走。",
+        "动效方式": "约0.1秒墙地先变，0.3秒窗帘到位，0.5–0.9秒拱口、架子、灯具和餐桌组合迅速成立；1.0–1.9秒主标题保持，2秒后让位给价格信息。",
+        "文字与图形设计": "固定窗洞和地面透视，毛坯先变成暖色墙地，拱口、软装、家具陆续补齐；橙色中文与白色外文在中央叠排，随后撤走。 约0.1秒墙地先变，0.3秒窗帘到位，0.5–0.9秒拱口、架子、灯具和餐桌组合迅速成立；1.0–1.9秒主标题保持，2秒后让位给价格信息。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托斯卡纳｜空房分层完成＋橙白中英标题",
+        "托斯卡纳｜空房分层完成＋橙白中英标题",
+        "托斯卡纳｜空房分层完成＋橙白中英标题"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。保持房间透视与日照方向，按墙地、结构、软装、家具四组补齐；橙色主字与白色短外文短暂交叠，结果完成后撤标题；新稿标题后期合成。"
+      },
+      "search_aliases": [
+        "空间组装",
+        "中英标题",
+        "分层出现",
+        "片头",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c01-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 0,
+        "end": 3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c02",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c02",
+      "title": "价格标签依附物件，随视点巡游",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "00:03.000–00:20.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 3,
+        "end": 20
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "既给出清单，又保留物件所在的真实空间关系；读字顺序由观看路线组织。"
+      },
+      "observation": "白色家具名配红色RMB金额，分别贴近椅、餐桌、吊灯与架子，底部讲解字幕独立。",
+      "understanding": "既给出清单，又保留物件所在的真实空间关系；读字顺序由观看路线组织。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：标签逐项加入；画面向房间内靠近时，前景标签变大并越出画框，后方标签接管注意力，直到转看客厅。",
+      "visual_observations": {
+        "构图与空间": "白色家具名配红色RMB金额，分别贴近椅、餐桌、吊灯与架子，底部讲解字幕独立。",
+        "动效方式": "标签逐项加入；画面向房间内靠近时，前景标签变大并越出画框，后方标签接管注意力，直到转看客厅。",
+        "文字与图形设计": "白色家具名配红色RMB金额，分别贴近椅、餐桌、吊灯与架子，底部讲解字幕独立。 标签逐项加入；画面向房间内靠近时，前景标签变大并越出画框，后方标签接管注意力，直到转看客厅。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托斯卡纳｜价格标签依附物件，随视点巡游",
+        "托斯卡纳｜价格标签依附物件，随视点巡游",
+        "托斯卡纳｜价格标签依附物件，随视点巡游"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。先为每件物品设置稳定空间锚点；名称和金额两级排版，按讲解顺序错峰显出。视点移动时标签随目标透视变化，靠近边缘自然退出，避免所有标签同时占中心。"
+      },
+      "search_aliases": [
+        "空间标签",
+        "价格信息",
+        "错峰出现",
+        "虚拟巡游",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c02-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 3,
+        "end": 20,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c03",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c03",
+      "title": "材质球先列选择，再作用到整片地面",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "00:21.000–00:29.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 21,
+        "end": 29
+      },
+      "purpose_ids": [
+        "explain",
+        "compare",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "样本与最终使用效果之间形成明确因果，观众能把材质名和环境效果对应起来。"
+      },
+      "observation": "毛坯房中三颗样球分别呈红土、木纹、浅色石材外观，文字“土 木 石”放在对应球下。",
+      "understanding": "样本与最终使用效果之间形成明确因果，观众能把材质名和环境效果对应起来。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：三颗球按顺序出现并排齐；介绍土材时红色球移到前方，地面换成红砖，后两颗留在后方。",
+      "visual_observations": {
+        "材质与纹理": "毛坯房中三颗样球分别呈红土、木纹、浅色石材外观，文字“土 木 石”放在对应球下。",
+        "构图与空间": "毛坯房中三颗样球分别呈红土、木纹、浅色石材外观，文字“土 木 石”放在对应球下。",
+        "动效方式": "三颗球按顺序出现并排齐；介绍土材时红色球移到前方，地面换成红砖，后两颗留在后方。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜材质球先列选择，再作用到整片地面",
+        "托斯卡纳｜材质球先列选择，再作用到整片地面",
+        "托斯卡纳｜材质球先列选择，再作用到整片地面"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。用三颗同尺寸材质球建立选择菜单；当前项向前移动，其余后退保留。只切换目标表面的材质，锁定窗光、墙面和机位，完成后停留展示。"
+      },
+      "search_aliases": [
+        "材质样球",
+        "状态选择",
+        "整面替换",
+        "因果动效",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c03-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 21,
+        "end": 29,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c04",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c04",
+      "title": "参考截图像翻页一样替换",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "00:29.000–00:35.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 29,
+        "end": 35
+      },
+      "purpose_ids": [
+        "explain",
+        "compare",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "引用证据临时占据前景，讲解场景一直作为背景保留。"
+      },
+      "observation": "红砖地面仍可见，中央叠圆角竖向社交图卡，左侧图片和右侧文字形成固定栏位。",
+      "understanding": "引用证据临时占据前景，讲解场景一直作为背景保留。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：第一张图卡出现后，第二张内容从收窄、扭曲的中间状态展开，最后成为另一张完整参考；房间不随图卡切走。",
+      "visual_observations": {
+        "构图与空间": "红砖地面仍可见，中央叠圆角竖向社交图卡，左侧图片和右侧文字形成固定栏位。",
+        "动效方式": "第一张图卡出现后，第二张内容从收窄、扭曲的中间状态展开，最后成为另一张完整参考；房间不随图卡切走。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜参考截图像翻页一样替换",
+        "托斯卡纳｜参考截图像翻页一样替换"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。在主场景前叠一张圆角资料卡，保持图文栏位；换卡时旧卡收窄或弯曲，新卡展开并停读，结束后撤卡回场景。可用图层变形重做，不指定原片插件。"
+      },
+      "search_aliases": [
+        "参考图卡",
+        "翻页变形",
+        "前景叠图",
+        "证据展示",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c04-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 29,
+        "end": 35,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c05",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c05",
+      "title": "木球前移，红砖变旧木地板",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "00:40.000–00:43.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 40,
+        "end": 43
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把抽象的材质选择变成同一房间的可比状态。"
+      },
+      "observation": "墙面和窗光继续保持；三颗球中木纹球进入前侧，红色和石色球留在后排。",
+      "understanding": "把抽象的材质选择变成同一房间的可比状态。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：木纹成为前景主体后，地面由红砖替换成灰棕旧木板，样球与结果同框；末尾再进入参考图卡。",
+      "visual_observations": {
+        "材质与纹理": "墙面和窗光继续保持；三颗球中木纹球进入前侧，红色和石色球留在后排。",
+        "构图与空间": "墙面和窗光继续保持；三颗球中木纹球进入前侧，红色和石色球留在后排。",
+        "动效方式": "木纹成为前景主体后，地面由红砖替换成灰棕旧木板，样球与结果同框；末尾再进入参考图卡。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜木球前移，红砖变旧木地板",
+        "托斯卡纳｜木球前移，红砖变旧木地板",
+        "托斯卡纳｜木球前移，红砖变旧木地板"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。沿用同一房间与样球系统，让木材样本进入选择位；只替换地面为旧木纹，保持光斑、视角、墙体不动，再显示实际案例卡。"
+      },
+      "search_aliases": [
+        "材质替换",
+        "前后对照",
+        "选择反馈",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c05-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 40,
+        "end": 43,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c06",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c06",
+      "title": "石材从前沿接管地面",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "00:58.000–01:05.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 58,
+        "end": 65
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "过程中的分界线直接展示替换范围，比瞬间换图更容易比较。"
+      },
+      "observation": "浅色石球在前，木纹与红土球在后；毛坯墙、窗边光斑保持可见。",
+      "understanding": "过程中的分界线直接展示替换范围，比瞬间换图更容易比较。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：地面先是木板，随后浅色石材由画面下部推进，短暂形成前石后木的边界，最后覆盖整面。",
+      "visual_observations": {
+        "材质与纹理": "浅色石球在前，木纹与红土球在后；毛坯墙、窗边光斑保持可见。",
+        "构图与空间": "浅色石球在前，木纹与红土球在后；毛坯墙、窗边光斑保持可见。",
+        "动效方式": "地面先是木板，随后浅色石材由画面下部推进，短暂形成前石后木的边界，最后覆盖整面。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜石材从前沿接管地面",
+        "托斯卡纳｜石材从前沿接管地面",
+        "托斯卡纳｜石材从前沿接管地面"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。固定机位和三样本布局；让浅色石面从近端向远端接管地面，边界经过时只改目标区域，完成后保留原光照与投影。"
+      },
+      "search_aliases": [
+        "表面接管",
+        "材质对照",
+        "前后景",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c06-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 58,
+        "end": 65,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c07",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c07",
+      "title": "反例截图→拼法样板→排版图",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "01:07.000–01:16.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 67,
+        "end": 76
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从“不想要什么”过渡到“怎样组织”，每次只给一种证据层级。"
+      },
+      "observation": "整面石材背景上，反例照片、红绿提示字、大小不等的石片样板与小型平面排版图依次占据前景。",
+      "understanding": "从“不想要什么”过渡到“怎样组织”，每次只给一种证据层级。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：先展示反例，撤去照片后出现多规格石片组合；最后接平面排布示意，再退回三球场景。",
+      "visual_observations": {
+        "构图与空间": "整面石材背景上，反例照片、红绿提示字、大小不等的石片样板与小型平面排版图依次占据前景。",
+        "动效方式": "先展示反例，撤去照片后出现多规格石片组合；最后接平面排布示意，再退回三球场景。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜反例截图→拼法样板→排版图",
+        "托斯卡纳｜反例截图→拼法样板→排版图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。先用明确标注的反例图建立问题，再撤卡展示多规格石块样板，接一张排版图解释规则；各页保持同一中心与有限阅读时长，别把图片全部叠满。"
+      },
+      "search_aliases": [
+        "反例对照",
+        "样板展示",
+        "资料接力",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c07-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 67,
+        "end": 76,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c08",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c08",
+      "title": "墙面方案对照与“斑驳感”贴墙字",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "01:17.000–01:40.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 77,
+        "end": 100
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "参考资料解释差别，贴墙文字再把术语落到具体表面。"
+      },
+      "observation": "同一门洞周围先是毛坯，后变浅色完成墙；前景资料图卡比较墙面效果，末尾墙上出现白色“斑驳感”。",
+      "understanding": "参考资料解释差别，贴墙文字再把术语落到具体表面。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：视点转向门洞后，墙体完成态建立；两类资料卡轮换，撤卡后视点靠近墙面，关键词随墙面透视倾斜。",
+      "visual_observations": {
+        "材质与纹理": "同一门洞周围先是毛坯，后变浅色完成墙；前景资料图卡比较墙面效果，末尾墙上出现白色“斑驳感”。",
+        "构图与空间": "同一门洞周围先是毛坯，后变浅色完成墙；前景资料图卡比较墙面效果，末尾墙上出现白色“斑驳感”。",
+        "动效方式": "视点转向门洞后，墙体完成态建立；两类资料卡轮换，撤卡后视点靠近墙面，关键词随墙面透视倾斜。",
+        "文字与图形设计": "同一门洞周围先是毛坯，后变浅色完成墙；前景资料图卡比较墙面效果，末尾墙上出现白色“斑驳感”。 视点转向门洞后，墙体完成态建立；两类资料卡轮换，撤卡后视点靠近墙面，关键词随墙面透视倾斜。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托斯卡纳｜墙面方案对照与“斑驳感”贴墙字",
+        "托斯卡纳｜墙面方案对照与“斑驳感”贴墙字",
+        "托斯卡纳｜墙面方案对照与“斑驳感”贴墙字",
+        "托斯卡纳｜墙面方案对照与“斑驳感”贴墙字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。保留同一门洞和窗光，分阶段替换墙面方案；资料卡比较完后撤走，关键词贴合目标墙的透视和尺度，镜头靠近时仍依附表面。"
+      },
+      "search_aliases": [
+        "方案比较",
+        "透视文字",
+        "表面说明",
+        "资料图卡",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c08-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 77,
+        "end": 100,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c09",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c09",
+      "title": "吊顶边缘、色面和灯具分阶段出现",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "01:43.000–01:58.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 103,
+        "end": 118
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "结构、对象与参数分开讲，避免一个画面同时解释全部层级。"
+      },
+      "observation": "走廊尽端的门保持中轴；顶面先有细亮轮廓，后出现粉红色强调面，再加入吊灯和黄色“3000K暖光”。",
+      "understanding": "结构、对象与参数分开讲，避免一个画面同时解释全部层级。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：先指出顶面边缘，再高亮整片顶面；灯具从上部进入并落到中轴，参数字短暂出现后淡去。",
+      "visual_observations": {
+        "构图与空间": "走廊尽端的门保持中轴；顶面先有细亮轮廓，后出现粉红色强调面，再加入吊灯和黄色“3000K暖光”。",
+        "动效方式": "先指出顶面边缘，再高亮整片顶面；灯具从上部进入并落到中轴，参数字短暂出现后淡去。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜吊顶边缘、色面和灯具分阶段出现",
+        "托斯卡纳｜吊顶边缘、色面和灯具分阶段出现"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。固定走廊透视；先描目标边缘，再短暂覆盖半透明色面，随后收掉强调面让吊灯落位，最后显示暖光参数并撤字。参数换成新稿实际值。"
+      },
+      "search_aliases": [
+        "轮廓高亮",
+        "区域着色",
+        "灯具落位",
+        "参数强调",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c09-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 103,
+        "end": 118,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c10",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c10",
+      "title": "衣帽间组装、描边与环形动线",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "01:59.000–02:12.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 119,
+        "end": 132
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "emphasize",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "突出重点与结果",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先看布局，再看重点构件，最后理解绕行关系。"
+      },
+      "observation": "两扇拱窗作为远处锚点；两侧挂衣架、中间台和帘幕建立对称布局，黄色轮廓对应结构，青色光圈位于中岛底部。",
+      "understanding": "先看布局，再看重点构件，最后理解绕行关系。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：空间由空到满，黄色边线短时勾出架体与中岛，视点退回门外后青色椭圆环绕中岛。",
+      "visual_observations": {
+        "构图与空间": "两扇拱窗作为远处锚点；两侧挂衣架、中间台和帘幕建立对称布局，黄色轮廓对应结构，青色光圈位于中岛底部。",
+        "动效方式": "空间由空到满，黄色边线短时勾出架体与中岛，视点退回门外后青色椭圆环绕中岛。",
+        "文字与图形设计": "两扇拱窗作为远处锚点；两侧挂衣架、中间台和帘幕建立对称布局，黄色轮廓对应结构，青色光圈位于中岛底部。 空间由空到满，黄色边线短时勾出架体与中岛，视点退回门外后青色椭圆环绕中岛。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托斯卡纳｜衣帽间组装、描边与环形动线",
+        "托斯卡纳｜衣帽间组装、描边与环形动线",
+        "托斯卡纳｜衣帽间组装、描边与环形动线"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。锁定中轴与两窗位置；两侧衣架和中岛分批组装，完成后沿要解释的构件描黄色边线，撤描边，再在地面画一圈透视椭圆说明环绕动线。"
+      },
+      "search_aliases": [
+        "空间组装",
+        "轮廓强调",
+        "动线光圈",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c10-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 119,
+        "end": 132,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c11",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c11",
+      "title": "隔墙长出，三联拱口分步标号",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "02:13.000–02:31.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 133,
+        "end": 151
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先交代功能分隔，再强调形式秩序，同一视点能读清前后关系。"
+      },
+      "observation": "门前中轴先有矮墙，随后成为到顶实体隔断；两侧保留通行位置，正面最终成为三段拱形组合。",
+      "understanding": "先交代功能分隔，再强调形式秩序，同一视点能读清前后关系。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：墙体向上补齐后，台面、花器、画作陆续出现；两侧狭长区域被黄色短时覆盖，最后用1、2、3圆圈标注三联关系。",
+      "visual_observations": {
+        "构图与空间": "门前中轴先有矮墙，随后成为到顶实体隔断；两侧保留通行位置，正面最终成为三段拱形组合。",
+        "动效方式": "墙体向上补齐后，台面、花器、画作陆续出现；两侧狭长区域被黄色短时覆盖，最后用1、2、3圆圈标注三联关系。",
+        "文字与图形设计": "门前中轴先有矮墙，随后成为到顶实体隔断；两侧保留通行位置，正面最终成为三段拱形组合。 墙体向上补齐后，台面、花器、画作陆续出现；两侧狭长区域被黄色短时覆盖，最后用1、2、3圆圈标注三联关系。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托斯卡纳｜隔墙长出，三联拱口分步标号",
+        "托斯卡纳｜隔墙长出，三联拱口分步标号",
+        "托斯卡纳｜隔墙长出，三联拱口分步标号"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。从矮墙开始让隔断逐渐补到顶，保留两侧通道；陈设逐件进入，再短时高亮两侧拱形区域，最后用三个圆编号统一阅读顺序。"
+      },
+      "search_aliases": [
+        "构件生长",
+        "区域高亮",
+        "编号解释",
+        "对称构图",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c11-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 133,
+        "end": 151,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c12",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c12",
+      "title": "靠近细节后用双箭头锁定壁灯",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "02:33.000–02:45.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 153,
+        "end": 165
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让观众先辨认细节，再用明确指向把讲解对象锁定。"
+      },
+      "observation": "中间画作与柜体保持，左右狭长拱形区域有百叶状细节和壁灯。",
+      "understanding": "让观众先辨认细节，再用明确指向把讲解对象锁定。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：视点先靠近百叶和中央陈设，再退到完整对称布局，两只黄色箭头同时指向左右壁灯，随后退场。",
+      "visual_observations": {
+        "构图与空间": "中间画作与柜体保持，左右狭长拱形区域有百叶状细节和壁灯。",
+        "动效方式": "视点先靠近百叶和中央陈设，再退到完整对称布局，两只黄色箭头同时指向左右壁灯，随后退场。",
+        "文字与图形设计": "中间画作与柜体保持，左右狭长拱形区域有百叶状细节和壁灯。 视点先靠近百叶和中央陈设，再退到完整对称布局，两只黄色箭头同时指向左右壁灯，随后退场。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托斯卡纳｜靠近细节后用双箭头锁定壁灯",
+        "托斯卡纳｜靠近细节后用双箭头锁定壁灯",
+        "托斯卡纳｜靠近细节后用双箭头锁定壁灯"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。先给局部近看，退回能同时看到两处对应物的画幅；两支箭头同步出现并分别指向目标，停读后一起撤走，不遮挡主体。"
+      },
+      "search_aliases": [
+        "双箭头",
+        "局部到整体",
+        "对称强调",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c12-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 153,
+        "end": 165,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c13",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c13",
+      "title": "几何辅助线叠在真实拱口上",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "02:46.000–02:53.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 166,
+        "end": 173
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "在成品上解释几何生成规则，不需要跳到另一套陌生图纸。"
+      },
+      "observation": "中央方洞逐步变成圆拱开口，窗帘与后侧光线仍在；黄色弧线与浅色圆弧辅助网覆盖其上。",
+      "understanding": "在成品上解释几何生成规则，不需要跳到另一套陌生图纸。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：先出现拱口完成态，再叠圆弧构造线，几秒后全部撤去，继续转看厨房。",
+      "visual_observations": {
+        "构图与空间": "中央方洞逐步变成圆拱开口，窗帘与后侧光线仍在；黄色弧线与浅色圆弧辅助网覆盖其上。",
+        "动效方式": "先出现拱口完成态，再叠圆弧构造线，几秒后全部撤去，继续转看厨房。",
+        "文字与图形设计": "中央方洞逐步变成圆拱开口，窗帘与后侧光线仍在；黄色弧线与浅色圆弧辅助网覆盖其上。 先出现拱口完成态，再叠圆弧构造线，几秒后全部撤去，继续转看厨房。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托斯卡纳｜几何辅助线叠在真实拱口上",
+        "托斯卡纳｜几何辅助线叠在真实拱口上",
+        "托斯卡纳｜几何辅助线叠在真实拱口上"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。保持开口和透视；先展示拱形，再叠可读的辅助圆弧和主轮廓，主弧用强调色，辅助线降低强度，讲完直接撤线回到成品。"
+      },
+      "search_aliases": [
+        "几何辅助线",
+        "轮廓解释",
+        "实景叠图",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c13-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 166,
+        "end": 173,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c14",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c14",
+      "title": "空厨房装满，再用“洗切”和火苗分区",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "02:53.000–03:01.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 173,
+        "end": 181
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用空间位置直接解释操作分区，装饰图形有明确的信息任务。"
+      },
+      "observation": "两扇窗与后墙固定，橱柜、冰箱、灶台和烟机进入相应位置；浅色“洗切”字在左，火苗符号在炉灶附近。",
+      "understanding": "用空间位置直接解释操作分区，装饰图形有明确的信息任务。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：柜体和设备先分组到位；“洗切”先出现，火苗随后补上，两个操作区建立后图形撤走。",
+      "visual_observations": {
+        "构图与空间": "两扇窗与后墙固定，橱柜、冰箱、灶台和烟机进入相应位置；浅色“洗切”字在左，火苗符号在炉灶附近。",
+        "动效方式": "柜体和设备先分组到位；“洗切”先出现，火苗随后补上，两个操作区建立后图形撤走。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜空厨房装满，再用“洗切”和火苗分区",
+        "托斯卡纳｜空厨房装满，再用“洗切”和火苗分区"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。先搭空厨房，柜体与电器按安装组分别出现；左侧显示洗切短词，灶台处再补火苗符号，完成区分后撤图，不让标签常驻遮挡台面。"
+      },
+      "search_aliases": [
+        "设备组装",
+        "操作分区",
+        "错峰图标",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c14-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 173,
+        "end": 181,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c15",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c15",
+      "title": "厨房方案图卡弯曲翻面替换",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "03:01.000–03:10.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 181,
+        "end": 190
+      },
+      "purpose_ids": [
+        "explain",
+        "compare",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "引用内容改变，叙述空间保持连续。"
+      },
+      "observation": "完成厨房承底，中央前景为圆角资料页；两张厨房参考保留同一外框和图文分栏。",
+      "understanding": "引用内容改变，叙述空间保持连续。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：图卡进场时处于狭窄弯曲状态，展开后成为完整页面；下一张替换同一位置，阅读结束后背景厨房重新占主导。",
+      "visual_observations": {
+        "构图与空间": "完成厨房承底，中央前景为圆角资料页；两张厨房参考保留同一外框和图文分栏。",
+        "动效方式": "图卡进场时处于狭窄弯曲状态，展开后成为完整页面；下一张替换同一位置，阅读结束后背景厨房重新占主导。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜厨房方案图卡弯曲翻面替换",
+        "托斯卡纳｜厨房方案图卡弯曲翻面替换"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。在完成场景前安排固定图卡区域；新卡从薄且弯曲的轮廓展开，落位后停读；换图时复用同一外框，不移动底下空间。"
+      },
+      "search_aliases": [
+        "弯曲翻页",
+        "资料换卡",
+        "前景图层",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c15-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 181,
+        "end": 190,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c16",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c16",
+      "title": "柜门展开，内部收纳结构显露",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "03:10.000–03:23.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 190,
+        "end": 203
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "通过动作演示功能，避免只靠字幕解释柜门如何使用。"
+      },
+      "observation": "厨房侧面高柜与冰箱相邻；柜门关闭时保持完整立面，打开后能见多层物品。",
+      "understanding": "通过动作演示功能，避免只靠字幕解释柜门如何使用。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：视点转向高柜，窄门向两边打开并露出内部；视点再靠近俯看窄门的展开与通道关系，最后继续转向餐厅。",
+      "visual_observations": {
+        "构图与空间": "厨房侧面高柜与冰箱相邻；柜门关闭时保持完整立面，打开后能见多层物品。",
+        "动效方式": "视点转向高柜，窄门向两边打开并露出内部；视点再靠近俯看窄门的展开与通道关系，最后继续转向餐厅。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜柜门展开，内部收纳结构显露",
+        "托斯卡纳｜柜门展开，内部收纳结构显露"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。以关闭柜体建立完整外形，再让成对窄门绕铰接边转开，露出层架与物品；先看正面开启状态，再靠近俯看门扇与通道，保持铰点和内外遮挡正确。"
+      },
+      "search_aliases": [
+        "开合演示",
+        "内部揭示",
+        "结构功能",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c16-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 190,
+        "end": 203,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c17",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c17",
+      "title": "窗框高亮→椅柜补齐→箭头接力",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "03:23.000–03:38.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 203,
+        "end": 218
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "每一轮强调只对应一个讲解对象，旧空间保留作为比较基准。"
+      },
+      "observation": "餐厅两侧高拱窗先裸露，后有纱帘；中央柜体、两把高背椅与画作分阶段占位。",
+      "understanding": "每一轮强调只对应一个讲解对象，旧空间保留作为比较基准。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：先黄色勾窗，帘幕建立后椅柜陆续出现；双箭头指出两把椅子，随后黄色轮廓只保留中央柜体，最后撤强调。",
+      "visual_observations": {
+        "构图与空间": "餐厅两侧高拱窗先裸露，后有纱帘；中央柜体、两把高背椅与画作分阶段占位。",
+        "动效方式": "先黄色勾窗，帘幕建立后椅柜陆续出现；双箭头指出两把椅子，随后黄色轮廓只保留中央柜体，最后撤强调。",
+        "文字与图形设计": "餐厅两侧高拱窗先裸露，后有纱帘；中央柜体、两把高背椅与画作分阶段占位。 先黄色勾窗，帘幕建立后椅柜陆续出现；双箭头指出两把椅子，随后黄色轮廓只保留中央柜体，最后撤强调。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托斯卡纳｜窗框高亮→椅柜补齐→箭头接力",
+        "托斯卡纳｜窗框高亮→椅柜补齐→箭头接力",
+        "托斯卡纳｜窗框高亮→椅柜补齐→箭头接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。先突出采光开口，再补帘与家具；使用箭头点两侧对象，箭头撤走后改用轮廓圈中央对象，每个强调阶段只保留一种主提示。"
+      },
+      "search_aliases": [
+        "强调接力",
+        "分层组装",
+        "局部描边",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c17-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 203,
+        "end": 218,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c18",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c18",
+      "title": "拱口两侧架柜逐件建立并高亮",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "03:38.000–03:47.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 218,
+        "end": 227
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "组装过程交代陈设关系，高亮顺序对应分类讲解。"
+      },
+      "observation": "拱形门洞位于中轴，两侧出现木架，较大的开放餐柜位于右侧，材质与器皿保持暖棕体系。",
+      "understanding": "组装过程交代陈设关系，高亮顺序对应分类讲解。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：门洞先独立，架子、矮柜与器皿分批出现；黄色描边先指两侧架子，再转向右侧大柜，随后全部撤去。",
+      "visual_observations": {
+        "构图与空间": "拱形门洞位于中轴，两侧出现木架，较大的开放餐柜位于右侧，材质与器皿保持暖棕体系。",
+        "动效方式": "门洞先独立，架子、矮柜与器皿分批出现；黄色描边先指两侧架子，再转向右侧大柜，随后全部撤去。",
+        "文字与图形设计": "拱形门洞位于中轴，两侧出现木架，较大的开放餐柜位于右侧，材质与器皿保持暖棕体系。 门洞先独立，架子、矮柜与器皿分批出现；黄色描边先指两侧架子，再转向右侧大柜，随后全部撤去。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托斯卡纳｜拱口两侧架柜逐件建立并高亮",
+        "托斯卡纳｜拱口两侧架柜逐件建立并高亮",
+        "托斯卡纳｜拱口两侧架柜逐件建立并高亮"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。以中央开口为锚点，分批补两侧架体和大柜，器皿最后进入；讲到哪组就只描哪组轮廓，说明完成后恢复原材质外观。"
+      },
+      "search_aliases": [
+        "架柜组装",
+        "逐项强调",
+        "留白",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c18-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 218,
+        "end": 227,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c19",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c19",
+      "title": "中岛动线光圈、贴面标题与龙头放大框",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "03:48.000–04:09.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 228,
+        "end": 249
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "依次回答摆在哪里、怎么绕行、表面是什么、细节是什么。"
+      },
+      "observation": "中岛在厨房前部建立，三个高脚凳排在近侧；地面有青色椭圆，台面贴白色材质字，龙头另配圆形局部窗口。",
+      "understanding": "依次回答摆在哪里、怎么绕行、表面是什么、细节是什么。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：岛台与凳子到位，视点先靠近再回全景；青色光圈围绕底部，随后切到俯看台面并显示材质标题，再用圆形窗口放大龙头细节。",
+      "visual_observations": {
+        "构图与空间": "中岛在厨房前部建立，三个高脚凳排在近侧；地面有青色椭圆，台面贴白色材质字，龙头另配圆形局部窗口。",
+        "动效方式": "岛台与凳子到位，视点先靠近再回全景；青色光圈围绕底部，随后切到俯看台面并显示材质标题，再用圆形窗口放大龙头细节。",
+        "文字与图形设计": "中岛在厨房前部建立，三个高脚凳排在近侧；地面有青色椭圆，台面贴白色材质字，龙头另配圆形局部窗口。 岛台与凳子到位，视点先靠近再回全景；青色光圈围绕底部，随后切到俯看台面并显示材质标题，再用圆形窗口放大龙头细节。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托斯卡纳｜中岛动线光圈、贴面标题与龙头放大框",
+        "托斯卡纳｜中岛动线光圈、贴面标题与龙头放大框",
+        "托斯卡纳｜中岛动线光圈、贴面标题与龙头放大框"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。先组装岛台和坐具，地面透视椭圆只解释绕行；撤光圈后俯看台面，材质字贴合平面；最后用圆形放大窗对应龙头，避免同时保留全部提示。"
+      },
+      "search_aliases": [
+        "动线说明",
+        "透视标题",
+        "局部放大",
+        "信息接力",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c19-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 228,
+        "end": 249,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c20",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c20",
+      "title": "餐桌椅与吊灯从空位组装",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "04:10.000–04:16.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 250,
+        "end": 256
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "由大件到细节的过程能清楚说明一组搭配由哪些层次构成。"
+      },
+      "observation": "餐厨背景保持，近处餐桌、四把软包椅、餐具、地毯与吊灯按组补上。",
+      "understanding": "由大件到细节的过程能清楚说明一组搭配由哪些层次构成。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：先留空地，再餐桌椅出现，桌面细节与地毯形成完整陈设；吊灯在后续状态落位，视点继续巡游。",
+      "visual_observations": {
+        "构图与空间": "餐厨背景保持，近处餐桌、四把软包椅、餐具、地毯与吊灯按组补上。",
+        "动效方式": "先留空地，再餐桌椅出现，桌面细节与地毯形成完整陈设；吊灯在后续状态落位，视点继续巡游。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜餐桌椅与吊灯从空位组装",
+        "托斯卡纳｜餐桌椅与吊灯从空位组装"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。固定餐厨背景；先落餐桌与椅子，再加地毯、餐具和花器，吊灯最后落位；所有对象接地与遮挡关系一致，完整结果保留后再移动视点。"
+      },
+      "search_aliases": [
+        "家具组装",
+        "大件到细节",
+        "结果停留",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c20-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 250,
+        "end": 256,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c21",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c21",
+      "title": "壁炉墙组装与木梁黄色描边",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "04:17.000–04:28.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 257,
+        "end": 268
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先给整体风格结果，再单独解释改变空间比例的构件。"
+      },
+      "observation": "空白墙依次增加壁炉、两侧架柜、挂毯、灯和软椅；顶面木梁随后形成可见横向节奏。",
+      "understanding": "先给整体风格结果，再单独解释改变空间比例的构件。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：墙上与墙边物件分组建立；木梁完成后沿边缘出现黄色强调，停留几秒后退回原外观。",
+      "visual_observations": {
+        "构图与空间": "空白墙依次增加壁炉、两侧架柜、挂毯、灯和软椅；顶面木梁随后形成可见横向节奏。",
+        "动效方式": "墙上与墙边物件分组建立；木梁完成后沿边缘出现黄色强调，停留几秒后退回原外观。",
+        "文字与图形设计": "空白墙依次增加壁炉、两侧架柜、挂毯、灯和软椅；顶面木梁随后形成可见横向节奏。 墙上与墙边物件分组建立；木梁完成后沿边缘出现黄色强调，停留几秒后退回原外观。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托斯卡纳｜壁炉墙组装与木梁黄色描边",
+        "托斯卡纳｜壁炉墙组装与木梁黄色描边",
+        "托斯卡纳｜壁炉墙组装与木梁黄色描边"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。从空墙组装壁炉与架柜，再加布艺与灯；木梁独立一组进入，短时沿梁底和边缘描线，说明完撤线，不永久改变梁的本色。"
+      },
+      "search_aliases": [
+        "墙面组装",
+        "构件高亮",
+        "材质统一",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c21-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 257,
+        "end": 268,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c22",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c22",
+      "title": "沙发背景组装，箭头花字轮流标材质",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "04:29.000–04:43.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 269,
+        "end": 283
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "emphasize",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "突出重点与结果",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "文字直接对应可见材质，完整场景又能在撤字后恢复审美观看。"
+      },
+      "observation": "拱窗与纱帘围住沙发墙，后续加入沙发、植物、画作、茶几和两盏吊灯；黑白字分别指铁窗、沙发与油画。",
+      "understanding": "文字直接对应可见材质，完整场景又能在撤字后恢复审美观看。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：先空背景，沙发组件短暂处于未落定状态后形成完整摆放；“实腹铁窗”“棉麻布艺沙发”“油画”等说明错峰出现，最后一起撤走。",
+      "visual_observations": {
+        "材质与纹理": "拱窗与纱帘围住沙发墙，后续加入沙发、植物、画作、茶几和两盏吊灯；黑白字分别指铁窗、沙发与油画。",
+        "构图与空间": "拱窗与纱帘围住沙发墙，后续加入沙发、植物、画作、茶几和两盏吊灯；黑白字分别指铁窗、沙发与油画。",
+        "动效方式": "先空背景，沙发组件短暂处于未落定状态后形成完整摆放；“实腹铁窗”“棉麻布艺沙发”“油画”等说明错峰出现，最后一起撤走。",
+        "文字与图形设计": "拱窗与纱帘围住沙发墙，后续加入沙发、植物、画作、茶几和两盏吊灯；黑白字分别指铁窗、沙发与油画。 先空背景，沙发组件短暂处于未落定状态后形成完整摆放；“实腹铁窗”“棉麻布艺沙发”“油画”等说明错峰出现，最后一起撤走。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托斯卡纳｜沙发背景组装，箭头花字轮流标材质",
+        "托斯卡纳｜沙发背景组装，箭头花字轮流标材质",
+        "托斯卡纳｜沙发背景组装，箭头花字轮流标材质",
+        "托斯卡纳｜沙发背景组装，箭头花字轮流标材质"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。按沙发、植物、画作、茶几、灯具分组落位；用白字黑边与短箭头依次指出材质对象，箭头端点贴目标；全部说明撤走后留完整成果。"
+      },
+      "search_aliases": [
+        "材质标注",
+        "箭头花字",
+        "空间组装",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c22-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 269,
+        "end": 283,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c23",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c23",
+      "title": "第二套住宅：成品标题与价格标签，随后退回毛坯",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "05:27.300–05:38.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 327.3,
+        "end": 338
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先给成品期待，再回起点讲过程，标签体系与前一套一致。"
+      },
+      "observation": "海景门与客厅家具形成完成态，橙白混排标题位于中央；白名红价标签靠近柜、沙发和帘幕。",
+      "understanding": "先给成品期待，再回起点讲过程，标签体系与前一套一致。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：中央片名先出现再撤走；标签逐个补齐，视点向前移动；约337秒发生明显竖向模糊变化后回到毛坯视图。",
+      "visual_observations": {
+        "构图与空间": "海景门与客厅家具形成完成态，橙白混排标题位于中央；白名红价标签靠近柜、沙发和帘幕。",
+        "动效方式": "中央片名先出现再撤走；标签逐个补齐，视点向前移动；约337秒发生明显竖向模糊变化后回到毛坯视图。",
+        "文字与图形设计": "海景门与客厅家具形成完成态，橙白混排标题位于中央；白名红价标签靠近柜、沙发和帘幕。 中央片名先出现再撤走；标签逐个补齐，视点向前移动；约337秒发生明显竖向模糊变化后回到毛坯视图。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "托斯卡纳｜第二套住宅：成品标题与价格标签，随后退回毛坯",
+        "托斯卡纳｜第二套住宅：成品标题与价格标签，随后退回毛坯",
+        "托斯卡纳｜第二套住宅：成品标题与价格标签，随后退回毛坯"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。先展示完成客厅，橙白标题短停后撤；物件标签按观看路线出现，随后用快速模糊交接到同构图毛坯空间，保留门窗锚点。"
+      },
+      "search_aliases": [
+        "成品预告",
+        "价格标签",
+        "回到起点",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c23-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 327.3,
+        "end": 338,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c24",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c24",
+      "title": "材质板展开，红砖与木地板依次铺到房间",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "05:38.000–05:52.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 338,
+        "end": 352
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先展示材料本体，再展示使用结果，同一环境便于比较。"
+      },
+      "observation": "毛坯地面前后排有红砖样片、木板和浅石样板，后景海景门维持位置。",
+      "understanding": "先展示材料本体，再展示使用结果，同一环境便于比较。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：样板按土、木、石顺序出现；红砖先接管地面，随后木板样本短暂分离成多条构件，再切到木地板完成态。",
+      "visual_observations": {
+        "材质与纹理": "毛坯地面前后排有红砖样片、木板和浅石样板，后景海景门维持位置。",
+        "构图与空间": "毛坯地面前后排有红砖样片、木板和浅石样板，后景海景门维持位置。",
+        "动效方式": "样板按土、木、石顺序出现；红砖先接管地面，随后木板样本短暂分离成多条构件，再切到木地板完成态。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜材质板展开，红砖与木地板依次铺到房间",
+        "托斯卡纳｜材质板展开，红砖与木地板依次铺到房间",
+        "托斯卡纳｜材质板展开，红砖与木地板依次铺到房间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。用三个样板建立候选，当前材质板靠前；先铺第一种地面并保持，再将第二种板片分离展开，交接到整面第二种材质。地板纹理方向和投影保持一致。"
+      },
+      "search_aliases": [
+        "材质样板",
+        "构件展开",
+        "整面替换",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c24-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 338,
+        "end": 352,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c25",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c25",
+      "title": "同一房间轮换抛光石面与哑光铺法",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "05:52.000–06:06.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 352,
+        "end": 366
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "通过反射、纹理与铺缝展示材质差异，避免只报材料名。"
+      },
+      "observation": "三个浅色石板立在前方，地面由木纹到高反射浅石，再到低反射暖石；末尾可见不同规格铺缝。",
+      "understanding": "通过反射、纹理与铺缝展示材质差异，避免只报材料名。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：比较状态中机位和门洞保持大体对应，高反射状态有明显窗景倒影，后面撤样板并切换到哑光和不同拼缝。",
+      "visual_observations": {
+        "材质与纹理": "三个浅色石板立在前方，地面由木纹到高反射浅石，再到低反射暖石；末尾可见不同规格铺缝。",
+        "构图与空间": "三个浅色石板立在前方，地面由木纹到高反射浅石，再到低反射暖石；末尾可见不同规格铺缝。",
+        "动效方式": "比较状态中机位和门洞保持大体对应，高反射状态有明显窗景倒影，后面撤样板并切换到哑光和不同拼缝。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜同一房间轮换抛光石面与哑光铺法",
+        "托斯卡纳｜同一房间轮换抛光石面与哑光铺法",
+        "托斯卡纳｜同一房间轮换抛光石面与哑光铺法"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。保持同机位与光源，依次展示木纹、高反射石材、哑光石材三个状态；每次只改地面，样板退场后再改铺缝规则，停读时不同时移动相机。"
+      },
+      "search_aliases": [
+        "材质比较",
+        "反射对照",
+        "铺缝变化",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c25-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c25",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c25",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c25",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 352,
+        "end": 366,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c26",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c26",
+      "title": "墙面颜色与半墙石材逐段建立",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "06:08.000–06:26.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 368,
+        "end": 386
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "材质覆盖范围被过程展示，观众能理解“局部使用”与“整面使用”的区别。"
+      },
+      "observation": "灰墙变浅米墙，文字短暂贴墙；转到另一侧后，粗糙石材从下部形成半墙并延伸向走廊。",
+      "understanding": "材质覆盖范围被过程展示，观众能理解“局部使用”与“整面使用”的区别。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：先完成平整墙面，再给局部斑驳状态；另一面墙的石材先低位出现，逐渐补到固定高度，视点沿墙继续靠近。",
+      "visual_observations": {
+        "材质与纹理": "灰墙变浅米墙，文字短暂贴墙；转到另一侧后，粗糙石材从下部形成半墙并延伸向走廊。",
+        "构图与空间": "灰墙变浅米墙，文字短暂贴墙；转到另一侧后，粗糙石材从下部形成半墙并延伸向走廊。",
+        "动效方式": "先完成平整墙面，再给局部斑驳状态；另一面墙的石材先低位出现，逐渐补到固定高度，视点沿墙继续靠近。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜墙面颜色与半墙石材逐段建立",
+        "托斯卡纳｜墙面颜色与半墙石材逐段建立",
+        "托斯卡纳｜墙面颜色与半墙石材逐段建立"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。先锁定浅米墙的整体底色，再加少量表面变化；石材从墙脚向上补到限定高度，停止后沿墙查看纹理，始终保留门窗开口和收边。"
+      },
+      "search_aliases": [
+        "墙面替换",
+        "半墙生长",
+        "覆盖范围",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c26-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c26",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c26",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c26",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 368,
+        "end": 386,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c27",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c27",
+      "title": "方洞变圆拱，吊顶遮设备，木梁剖开说明",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "06:26.000–06:46.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 386,
+        "end": 406
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把看不见的构造拆开给观众看，变化顺序回答“里面有什么、外面怎么包”。"
+      },
+      "observation": "走廊方形门洞变圆拱；仰视可见设备与管线，吊顶面随后覆盖；木梁先完整，后局部显示内部层次。",
+      "understanding": "把看不见的构造拆开给观众看，变化顺序回答“里面有什么、外面怎么包”。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：开口轮廓先改变，视点抬向顶面，设备露出后被面板遮住；再加入几根木梁，并靠近其中一根展示基层与表皮关系。",
+      "visual_observations": {
+        "构图与空间": "走廊方形门洞变圆拱；仰视可见设备与管线，吊顶面随后覆盖；木梁先完整，后局部显示内部层次。",
+        "动效方式": "开口轮廓先改变，视点抬向顶面，设备露出后被面板遮住；再加入几根木梁，并靠近其中一根展示基层与表皮关系。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜方洞变圆拱，吊顶遮设备，木梁剖开说明",
+        "托斯卡纳｜方洞变圆拱，吊顶遮设备，木梁剖开说明"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。分三个段落演示开口、吊顶、装饰梁；设备先露出再盖面板，木梁先整体后局部拆层。保持每层位置对应；尺寸与工程做法须用新稿核实值。"
+      },
+      "search_aliases": [
+        "构造剖解",
+        "遮挡揭示",
+        "形态变化",
+        "分层说明",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c27-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c27",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c27",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c27",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 386,
+        "end": 406,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c28",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c28",
+      "title": "软装保持，地面连续比较四种气质",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "06:46.000–06:58.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 406,
+        "end": 418
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把变量限制在地面，材质变化对整体氛围的影响更清楚。"
+      },
+      "observation": "海景客厅完成态中沙发、圆桌、窗帘与门窗保持；地面轮换红土、亮石、鱼骨木纹和浅色石砖。",
+      "understanding": "把变量限制在地面，材质变化对整体氛围的影响更清楚。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：视点靠近后在相近构图下切换地面；亮石状态窗景反射明显，木纹和浅石状态继续保留同一套软装。",
+      "visual_observations": {
+        "材质与纹理": "海景客厅完成态中沙发、圆桌、窗帘与门窗保持；地面轮换红土、亮石、鱼骨木纹和浅色石砖。",
+        "构图与空间": "海景客厅完成态中沙发、圆桌、窗帘与门窗保持；地面轮换红土、亮石、鱼骨木纹和浅色石砖。",
+        "动效方式": "视点靠近后在相近构图下切换地面；亮石状态窗景反射明显，木纹和浅石状态继续保留同一套软装。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜软装保持，地面连续比较四种气质",
+        "托斯卡纳｜软装保持，地面连续比较四种气质",
+        "托斯卡纳｜软装保持，地面连续比较四种气质"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。锁住软装和机位，按红土、亮石、木纹、哑光浅石逐个替换地面；每种保持可比较的光照，阅读停顿足够后才换下一种。"
+      },
+      "search_aliases": [
+        "单变量比较",
+        "材质替换",
+        "空间对照",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c28-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c28",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c28",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c28",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 406,
+        "end": 418,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c29",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c29",
+      "title": "储物门打开，视点穿过后揭示空间占用",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "07:00.000–07:20.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 420,
+        "end": 440
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "功能不是孤立动画，而是在移动观看中展示门扇、储物和通道如何相处。"
+      },
+      "observation": "木柜和圆拱门构成过道；门扇打开后内侧能见浅色层架，另一边能看到书桌与半墙。",
+      "understanding": "功能不是孤立动画，而是在移动观看中展示门扇、储物和通道如何相处。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：视点先进入过道靠近木门，门扇打开露出储物内部，视点转看门内外，随后退回到能同时看柜体与通道的位置。",
+      "visual_observations": {
+        "构图与空间": "木柜和圆拱门构成过道；门扇打开后内侧能见浅色层架，另一边能看到书桌与半墙。",
+        "动效方式": "视点先进入过道靠近木门，门扇打开露出储物内部，视点转看门内外，随后退回到能同时看柜体与通道的位置。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜储物门打开，视点穿过后揭示空间占用",
+        "托斯卡纳｜储物门打开，视点穿过后揭示空间占用"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。先给关闭的柜门与通道，门扇绕固定铰边打开后显示层架；视点靠近观察内侧再退回全貌，严格保持门扇扫过范围与柜内物件不穿插。"
+      },
+      "search_aliases": [
+        "柜门开合",
+        "内部揭示",
+        "空间功能",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c29-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c29",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c29",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c29",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 420,
+        "end": 440,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c30",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c30",
+      "title": "电视墙方案在同一位置替换",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "08:10.000–08:28.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 490,
+        "end": 508
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一位置比较多个方案，每个完成态都能单独阅读。"
+      },
+      "observation": "电视与白墙先独立，随后有复古高低柜组合；后面改成低矮木台，再出现带拱形壁炉与搁板的完成墙。",
+      "understanding": "同一位置比较多个方案，每个完成态都能单独阅读。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：由简单电视开始加柜，改变柜体高度和体量；撤去大柜改低台，最后以壁炉方案替换同一墙面任务，视点靠近查看。",
+      "visual_observations": {
+        "构图与空间": "电视与白墙先独立，随后有复古高低柜组合；后面改成低矮木台，再出现带拱形壁炉与搁板的完成墙。",
+        "动效方式": "由简单电视开始加柜，改变柜体高度和体量；撤去大柜改低台，最后以壁炉方案替换同一墙面任务，视点靠近查看。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜电视墙方案在同一位置替换",
+        "托斯卡纳｜电视墙方案在同一位置替换"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。保持电视墙边界与邻接门窗；依次展示高低柜组合、轻量低台、拱形壁炉三案。旧案退出后新案进入，每案停留，避免同时混在一个不可实施的组合里。"
+      },
+      "search_aliases": [
+        "方案替换",
+        "状态比较",
+        "体量变化",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c30-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c30",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c30",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c30",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 490,
+        "end": 508,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c31",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c31",
+      "title": "茶几撤走，边几进入释放通道",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "08:30.000–08:44.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 510,
+        "end": 524
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用对象退出和替换直接说明空间变宽的结果。"
+      },
+      "observation": "白色软包沙发与后墙陈设保持，近处先有较大的茶几，后变成沙发侧边的小边几。",
+      "understanding": "用对象退出和替换直接说明空间变宽的结果。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：视点围绕沙发查看材质；大茶几短暂出现后变淡退去，小边几靠近沙发扶手落位，空出的地面通道重新可见。",
+      "visual_observations": {
+        "构图与空间": "白色软包沙发与后墙陈设保持，近处先有较大的茶几，后变成沙发侧边的小边几。",
+        "动效方式": "视点围绕沙发查看材质；大茶几短暂出现后变淡退去，小边几靠近沙发扶手落位，空出的地面通道重新可见。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜茶几撤走，边几进入释放通道",
+        "托斯卡纳｜茶几撤走，边几进入释放通道"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。锁住沙发与窗光，先给完整大茶几作为比较，再让其退场；小边几在扶手侧落位，视点退回能看到地面通道的画幅，突出空间变化。"
+      },
+      "search_aliases": [
+        "家具替换",
+        "空间释放",
+        "功能对照",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c31-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c31",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c31",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c31",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 510,
+        "end": 524,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c32",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c32",
+      "title": "圆桌与餐边柜逐案替换",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "08:44.000–09:04.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 524,
+        "end": 544
+      },
+      "purpose_ids": [
+        "explain",
+        "compare",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把搭配作为可切换的组合，观看者能比较体量与功能。"
+      },
+      "observation": "圆桌位于小餐区，椅子和后方微波炉柜保持参照；桌面从暖木到深色，餐边架柜则改变组合。",
+      "understanding": "把搭配作为可切换的组合，观看者能比较体量与功能。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：先比较不同圆桌与底座，再查看老木柜加木架的组合；视点靠近后，微波炉和架体位置发生方案替换。",
+      "visual_observations": {
+        "构图与空间": "圆桌位于小餐区，椅子和后方微波炉柜保持参照；桌面从暖木到深色，餐边架柜则改变组合。",
+        "动效方式": "先比较不同圆桌与底座，再查看老木柜加木架的组合；视点靠近后，微波炉和架体位置发生方案替换。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜圆桌与餐边柜逐案替换",
+        "托斯卡纳｜圆桌与餐边柜逐案替换"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。固定餐区边界和座椅参照，逐案替换圆桌的桌面及底座，完成态停留；转到餐边区后再比较柜加架的组合，一次只调整一个子系统。"
+      },
+      "search_aliases": [
+        "搭配方案",
+        "组合替换",
+        "局部比较",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c32-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c32",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c32",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c32",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 524,
+        "end": 544,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "tuscany-c33",
+      "film_id": "tuscany",
+      "case_id": "tuscany-c33",
+      "title": "餐边柜撤除与厨房台面材质切换",
+      "work": "托斯卡纳｜同作者空间动效参考",
+      "source_range": {
+        "label": "09:04.000–09:18.000",
+        "note": "原片同轴视觉任务区间；非摄影硬切",
+        "start": 544,
+        "end": 558
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先比较要不要物件，再比较表面材料，问题层级分得清楚。"
+      },
+      "observation": "同一餐区里柜体可撤去形成空墙，随后视点进入厨房，白色台面与有拼缝的浅色台面轮换，柜门保持旧木外观。",
+      "understanding": "先比较要不要物件，再比较表面材料，问题层级分得清楚。",
+      "scene": "需要展示变化、选择或功能的B镜与包装",
+      "fun": "趣味性归纳：先撤去餐边柜展示留白，再转到厨房俯看台面；平滑浅色表面切成带可见格缝的材质，最后回到整洁台面状态。",
+      "visual_observations": {
+        "材质与纹理": "同一餐区里柜体可撤去形成空墙，随后视点进入厨房，白色台面与有拼缝的浅色台面轮换，柜门保持旧木外观。",
+        "构图与空间": "同一餐区里柜体可撤去形成空墙，随后视点进入厨房，白色台面与有拼缝的浅色台面轮换，柜门保持旧木外观。",
+        "动效方式": "先撤去餐边柜展示留白，再转到厨房俯看台面；平滑浅色表面切成带可见格缝的材质，最后回到整洁台面状态。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "托斯卡纳｜餐边柜撤除与厨房台面材质切换",
+        "托斯卡纳｜餐边柜撤除与厨房台面材质切换",
+        "托斯卡纳｜餐边柜撤除与厨房台面材质切换"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要同一主体或空间的可控素材、明确起止状态和准确文字。先在餐区只切换柜体存在与否，展示通道差异；随后用单独厨房画幅比较平滑面与小规格拼缝面，锁定水槽、龙头和柜门位置。"
+      },
+      "search_aliases": [
+        "物件增减",
+        "台面替换",
+        "单变量对照",
+        "托斯卡纳",
+        "纯过日子时代同作者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/evidence/tuscany-c33-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/tuscany-c33",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/tuscany.html#tuscany-c33",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=tuscany&case=tuscany-c33",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/tuscany/preview-web.mp4",
+        "start": 544,
+        "end": 558,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片视频流576.700秒（9分36.7秒），1280×720、30fps；容器含音频尾部576.783673秒，SHA-256：085e818a9fc1dfc873fa180df5b59319db3111ce16f048bbe69e8b9d4ff1f5a2。全片每2秒289张源PTS概览、全部22组前后代表帧已查看；34组重点区间各选10张0.5秒采样来源的顺序帧核对，片头0–2.9秒另以0.1秒30张源PTS帧核对。全片0.5秒1154帧保留为证据，未将全部生成帧都算作人工查看。22个测量候选段仅作回看索引，长段含多次内部变化，不是摄影硬切数。未完成正常速全片连续审看与精确缓动核验；本地服务绑定被环境拒绝、浏览器本地文件被策略阻止。声音按既定偏好不分析。",
+      "pending": "正常速连续动态与精确缓动待核；声音不分析",
       "prompt_available": true
     },
     {
