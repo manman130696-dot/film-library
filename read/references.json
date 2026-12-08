@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "63245d8a89fdda86186cd526ef1d171f040676848ca9f57277dfb6347905bd91",
+  "source_digest": "0127084b1bb8f07684cc8f283ade71028e924b5bb60e7275b3c632ff5813b207",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 749,
+  "entry_count": 784,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,2497 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c01",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c01",
+      "title": "翻页日期引出手机证据",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "00:00.000–00:05.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 0,
+        "end": 5
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把事件时间和证据载体放在同一画面，开场迅速交代背景。"
+      },
+      "observation": "黑色网格窗口内，月份与日期分置两侧，手机列表位于中间。 数字从6月17日变到8月24日，手机列表随之显露；随后两侧日期变暗，注意力留给手机。",
+      "understanding": "把事件时间和证据载体放在同一画面，开场迅速交代背景。",
+      "scene": "需要日期翻页、手机证据、开场交代的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "黑色网格窗口内，月份与日期分置两侧，手机列表位于中间。 数字从6月17日变到8月24日，手机列表随之显露；随后两侧日期变暗，注意力留给手机。",
+        "动效方式": "黑色网格窗口内，月份与日期分置两侧，手机列表位于中间。 数字从6月17日变到8月24日，手机列表随之显露；随后两侧日期变暗，注意力留给手机。",
+        "文字与图形设计": "黑色网格窗口内，月份与日期分置两侧，手机列表位于中间。 数字从6月17日变到8月24日，手机列表随之显露；随后两侧日期变暗，注意力留给手机。",
+        "转场与画面衔接": "黑色网格窗口内，月份与日期分置两侧，手机列表位于中间。 数字从6月17日变到8月24日，手机列表随之显露；随后两侧日期变暗，注意力留给手机。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜翻页日期引出手机证据",
+        "帮忙跳过广告｜翻页日期引出手机证据",
+        "帮忙跳过广告｜翻页日期引出手机证据",
+        "帮忙跳过广告｜翻页日期引出手机证据"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。固定左右日期牌和中央手机框；日期逐次替换，证据图进入后压低日期亮度，保留阅读停顿。"
+      },
+      "search_aliases": [
+        "日期翻页",
+        "手机证据",
+        "开场交代",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c01-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 0,
+        "end": 5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c02",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c02",
+      "title": "手机演示与身份图标并排",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "00:05.000–00:16.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 5,
+        "end": 16
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "实测画面负责举例，固定身份图标负责说明“谁在做什么”。"
+      },
+      "observation": "手机在左，绿色应用头像和功能短句在右；底部为讲解字幕。 手机先显示启动页，右侧头像与定义出现；左侧连续换成不同应用的开屏画面，右侧身份保持。",
+      "understanding": "实测画面负责举例，固定身份图标负责说明“谁在做什么”。",
+      "scene": "需要屏幕演示、身份图标、分栏的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "手机在左，绿色应用头像和功能短句在右；底部为讲解字幕。 手机先显示启动页，右侧头像与定义出现；左侧连续换成不同应用的开屏画面，右侧身份保持。",
+        "动效方式": "手机在左，绿色应用头像和功能短句在右；底部为讲解字幕。 手机先显示启动页，右侧头像与定义出现；左侧连续换成不同应用的开屏画面，右侧身份保持。",
+        "文字与图形设计": "手机在左，绿色应用头像和功能短句在右；底部为讲解字幕。 手机先显示启动页，右侧头像与定义出现；左侧连续换成不同应用的开屏画面，右侧身份保持。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜手机演示与身份图标并排",
+        "帮忙跳过广告｜手机演示与身份图标并排",
+        "帮忙跳过广告｜手机演示与身份图标并排"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。将同一演示手机放左侧，右侧保持应用图标与一句用途说明；只替换屏幕内容，每例保留相同边界。"
+      },
+      "search_aliases": [
+        "屏幕演示",
+        "身份图标",
+        "分栏",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c02-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 5,
+        "end": 16,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c03",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c03",
+      "title": "头像下方补数据",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "00:16.000–00:19.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 16,
+        "end": 19
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用空间留白和单一数字形成一次信息停顿。"
+      },
+      "observation": "绿色头像居中，下方出现3.06M字样，周围大幅留黑。 手机与说明退去，头像保留；数值出现后短暂保持，再进入资料页。",
+      "understanding": "用空间留白和单一数字形成一次信息停顿。",
+      "scene": "需要单一数据、头像、留白的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "绿色头像居中，下方出现3.06M字样，周围大幅留黑。 手机与说明退去，头像保留；数值出现后短暂保持，再进入资料页。",
+        "动效方式": "绿色头像居中，下方出现3.06M字样，周围大幅留黑。 手机与说明退去，头像保留；数值出现后短暂保持，再进入资料页。",
+        "文字与图形设计": "绿色头像居中，下方出现3.06M字样，周围大幅留黑。 手机与说明退去，头像保留；数值出现后短暂保持，再进入资料页。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜头像下方补数据",
+        "帮忙跳过广告｜头像下方补数据",
+        "帮忙跳过广告｜头像下方补数据"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。上一段仅保留核心头像；在其下方加入经核对的一个数值和单位，显示后停留，勿同时堆入其他数据。"
+      },
+      "search_aliases": [
+        "单一数据",
+        "头像",
+        "留白",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c03-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 16,
+        "end": 19,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c04",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c04",
+      "title": "资料页局部放大与换证据",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "00:19.000–00:24.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 19,
+        "end": 24.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从“看见来源”走到“读到重点”，避免只展示一张看不清的网页。"
+      },
+      "observation": "头像缩在左侧，右侧先呈现游戏页面，再聚焦文字区域，随后换成搜索结果图。 同一右侧展示区由完整页面切到局部文字，再替换证据；外框与左侧头像延续。",
+      "understanding": "从“看见来源”走到“读到重点”，避免只展示一张看不清的网页。",
+      "scene": "需要资料放大、证据换页、固定锚点的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "头像缩在左侧，右侧先呈现游戏页面，再聚焦文字区域，随后换成搜索结果图。 同一右侧展示区由完整页面切到局部文字，再替换证据；外框与左侧头像延续。",
+        "动效方式": "头像缩在左侧，右侧先呈现游戏页面，再聚焦文字区域，随后换成搜索结果图。 同一右侧展示区由完整页面切到局部文字，再替换证据；外框与左侧头像延续。",
+        "文字与图形设计": "头像缩在左侧，右侧先呈现游戏页面，再聚焦文字区域，随后换成搜索结果图。 同一右侧展示区由完整页面切到局部文字，再替换证据；外框与左侧头像延续。",
+        "转场与画面衔接": "头像缩在左侧，右侧先呈现游戏页面，再聚焦文字区域，随后换成搜索结果图。 同一右侧展示区由完整页面切到局部文字，再替换证据；外框与左侧头像延续。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜资料页局部放大与换证据",
+        "帮忙跳过广告｜资料页局部放大与换证据",
+        "帮忙跳过广告｜资料页局部放大与换证据",
+        "帮忙跳过广告｜资料页局部放大与换证据"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。先展示完整资料页建立来源，再裁切放大关键段；换页保持外框锚点，并标注新来源。"
+      },
+      "search_aliases": [
+        "资料放大",
+        "证据换页",
+        "固定锚点",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c04-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 19,
+        "end": 24.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c05",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c05",
+      "title": "应用封装与皇冠状态变化",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "00:24.500–00:35.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 24.5,
+        "end": 35
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把身份、评价和后续反转连成同一套状态符号。"
+      },
+      "observation": "左侧绿色长条手机卡内是头像，上方有皇冠；右侧为评论与说明文档。 绿色长条包住头像，皇冠出现；右侧换卡展示，皇冠后段变灰白，再交给评论墙。",
+      "understanding": "把身份、评价和后续反转连成同一套状态符号。",
+      "scene": "需要状态徽记、皇冠、资料卡的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "左侧绿色长条手机卡内是头像，上方有皇冠；右侧为评论与说明文档。 绿色长条包住头像，皇冠出现；右侧换卡展示，皇冠后段变灰白，再交给评论墙。",
+        "动效方式": "左侧绿色长条手机卡内是头像，上方有皇冠；右侧为评论与说明文档。 绿色长条包住头像，皇冠出现；右侧换卡展示，皇冠后段变灰白，再交给评论墙。",
+        "文字与图形设计": "左侧绿色长条手机卡内是头像，上方有皇冠；右侧为评论与说明文档。 绿色长条包住头像，皇冠出现；右侧换卡展示，皇冠后段变灰白，再交给评论墙。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜应用封装与皇冠状态变化",
+        "帮忙跳过广告｜应用封装与皇冠状态变化",
+        "帮忙跳过广告｜应用封装与皇冠状态变化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。让头像进入统一卡槽，上方保留一个状态徽记；右侧资料逐张替换，状态改变时只改变徽记，避免主体身份跳变。"
+      },
+      "search_aliases": [
+        "状态徽记",
+        "皇冠",
+        "资料卡",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c05-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 24.5,
+        "end": 35,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c06",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c06",
+      "title": "评论墙累积后弹出表情",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "00:35.000–00:41.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 35,
+        "end": 41
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先交代群体反馈，再用一个视觉反应归纳情绪。"
+      },
+      "observation": "多张白底评论截图错位叠满窗口，中央为黄色愤怒表情。 评论由少到多覆盖原布局，表情从小尺度出现并放大，最后背景变暗准备突出单页长文。",
+      "understanding": "先交代群体反馈，再用一个视觉反应归纳情绪。",
+      "scene": "需要评论墙、错位叠加、情绪表情的包装或B镜",
+      "fun": "趣味性归纳：先交代群体反馈，再用一个视觉反应归纳情绪。",
+      "visual_observations": {
+        "构图与空间": "多张白底评论截图错位叠满窗口，中央为黄色愤怒表情。 评论由少到多覆盖原布局，表情从小尺度出现并放大，最后背景变暗准备突出单页长文。",
+        "动效方式": "多张白底评论截图错位叠满窗口，中央为黄色愤怒表情。 评论由少到多覆盖原布局，表情从小尺度出现并放大，最后背景变暗准备突出单页长文。",
+        "文字与图形设计": "多张白底评论截图错位叠满窗口，中央为黄色愤怒表情。 评论由少到多覆盖原布局，表情从小尺度出现并放大，最后背景变暗准备突出单页长文。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜评论墙累积后弹出表情",
+        "帮忙跳过广告｜评论墙累积后弹出表情",
+        "帮忙跳过广告｜评论墙累积后弹出表情"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。把真实反馈截图分层错位铺开，控制文字主次；中央新增一个反应图形，落定后降低背景亮度以引出下一张主卡。"
+      },
+      "search_aliases": [
+        "评论墙",
+        "错位叠加",
+        "情绪表情",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c06-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 35,
+        "end": 41,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c07",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c07",
+      "title": "长文前置与逐段上移",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "00:41.000–00:49.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 41,
+        "end": 49.5
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "既保留“很多人讨论”的语境，又给一份重点资料完整阅读路线。"
+      },
+      "observation": "暗下来的评论墙作为后景，竖向长文白卡在中央前景，部分句子带黄色强调。 前景长文向上移动，依次露出后续段落；背景评论不抢阅读位置。",
+      "understanding": "既保留“很多人讨论”的语境，又给一份重点资料完整阅读路线。",
+      "scene": "需要长文滚动、阅读高亮、前后层次的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "暗下来的评论墙作为后景，竖向长文白卡在中央前景，部分句子带黄色强调。 前景长文向上移动，依次露出后续段落；背景评论不抢阅读位置。",
+        "动效方式": "暗下来的评论墙作为后景，竖向长文白卡在中央前景，部分句子带黄色强调。 前景长文向上移动，依次露出后续段落；背景评论不抢阅读位置。",
+        "文字与图形设计": "暗下来的评论墙作为后景，竖向长文白卡在中央前景，部分句子带黄色强调。 前景长文向上移动，依次露出后续段落；背景评论不抢阅读位置。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜长文前置与逐段上移",
+        "帮忙跳过广告｜长文前置与逐段上移",
+        "帮忙跳过广告｜长文前置与逐段上移"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。后景保留低亮度反馈墙，中央用一张高亮长文卡；只沿竖直方向滚动，随当前重点移动高亮，保留足够阅读时长。"
+      },
+      "search_aliases": [
+        "长文滚动",
+        "阅读高亮",
+        "前后层次",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c07-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 41,
+        "end": 49.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c08",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c08",
+      "title": "手机夹在问题字之间",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "00:49.500–00:52.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 49.5,
+        "end": 52.5
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用一句问题收拢前面的资料，把观看任务从了解事件转为理解判断。"
+      },
+      "observation": "中央手机，两侧白色大字组成“不正当 竞争？”；原有资料墙撤去。 画面回到简洁黑底，手机与问题字共同保持，随后叠化进入街景人物。",
+      "understanding": "用一句问题收拢前面的资料，把观看任务从了解事件转为理解判断。",
+      "scene": "需要问题大字、手机、信息收拢的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "中央手机，两侧白色大字组成“不正当 竞争？”；原有资料墙撤去。 画面回到简洁黑底，手机与问题字共同保持，随后叠化进入街景人物。",
+        "动效方式": "中央手机，两侧白色大字组成“不正当 竞争？”；原有资料墙撤去。 画面回到简洁黑底，手机与问题字共同保持，随后叠化进入街景人物。",
+        "文字与图形设计": "中央手机，两侧白色大字组成“不正当 竞争？”；原有资料墙撤去。 画面回到简洁黑底，手机与问题字共同保持，随后叠化进入街景人物。",
+        "转场与画面衔接": "中央手机，两侧白色大字组成“不正当 竞争？”；原有资料墙撤去。 画面回到简洁黑底，手机与问题字共同保持，随后叠化进入街景人物。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜手机夹在问题字之间",
+        "帮忙跳过广告｜手机夹在问题字之间",
+        "帮忙跳过广告｜手机夹在问题字之间",
+        "帮忙跳过广告｜手机夹在问题字之间"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。先撤去多余资料，保留争议主体图；左右放短问题字，问号独立可读，后续通过主体位置衔接下一画面。"
+      },
+      "search_aliases": [
+        "问题大字",
+        "手机",
+        "信息收拢",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c08-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 49.5,
+        "end": 52.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c09",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c09",
+      "title": "街景B镜中的漫画头部",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "00:52.500–00:57.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 52.5,
+        "end": 57.5
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把抽象讨论落到“站在人群中思考”的情境，保持讲述者符号。"
+      },
+      "observation": "繁忙街景为底，中央人物身体相对稳定，脸部覆漫画头像；两侧路人呈拖影。 前一手机问题页淡出，街景占据窗口，中心人物持续作为稳定注视点，周边人流变化。",
+      "understanding": "把抽象讨论落到“站在人群中思考”的情境，保持讲述者符号。",
+      "scene": "需要实拍B镜、漫画换脸、身份连续的包装或B镜",
+      "fun": "趣味性归纳：把抽象讨论落到“站在人群中思考”的情境，保持讲述者符号。",
+      "visual_observations": {
+        "构图与空间": "繁忙街景为底，中央人物身体相对稳定，脸部覆漫画头像；两侧路人呈拖影。 前一手机问题页淡出，街景占据窗口，中心人物持续作为稳定注视点，周边人流变化。",
+        "动效方式": "繁忙街景为底，中央人物身体相对稳定，脸部覆漫画头像；两侧路人呈拖影。 前一手机问题页淡出，街景占据窗口，中心人物持续作为稳定注视点，周边人流变化。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "帮忙跳过广告｜街景B镜中的漫画头部",
+        "帮忙跳过广告｜街景B镜中的漫画头部"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。选择中心主体清晰、周边有流动感的合法街景素材；漫画头部随人物头部位置贴合，避免滑动和比例漂移。"
+      },
+      "search_aliases": [
+        "实拍B镜",
+        "漫画换脸",
+        "身份连续",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c09-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 52.5,
+        "end": 57.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c10",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c10",
+      "title": "字母重组与故障标题",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "00:57.500–01:01.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 57.5,
+        "end": 61.5
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用与网格窗口同属数字界面的视觉语气建立章节标识。"
+      },
+      "observation": "深蓝底，浅色英文字母分散后组成DEBUG THE WORLD，接中文“差评”与彩色横线。 散字从不同位置聚成字组，随后切中文标识；横线和色偏短时打断字形，再进入白色资料卡。",
+      "understanding": "用与网格窗口同属数字界面的视觉语气建立章节标识。",
+      "scene": "需要散字重组、故障标题、栏目标识的包装或B镜",
+      "fun": "趣味性归纳：用与网格窗口同属数字界面的视觉语气建立章节标识。",
+      "visual_observations": {
+        "构图与空间": "深蓝底，浅色英文字母分散后组成DEBUG THE WORLD，接中文“差评”与彩色横线。 散字从不同位置聚成字组，随后切中文标识；横线和色偏短时打断字形，再进入白色资料卡。",
+        "动效方式": "深蓝底，浅色英文字母分散后组成DEBUG THE WORLD，接中文“差评”与彩色横线。 散字从不同位置聚成字组，随后切中文标识；横线和色偏短时打断字形，再进入白色资料卡。",
+        "文字与图形设计": "深蓝底，浅色英文字母分散后组成DEBUG THE WORLD，接中文“差评”与彩色横线。 散字从不同位置聚成字组，随后切中文标识；横线和色偏短时打断字形，再进入白色资料卡。",
+        "转场与画面衔接": "深蓝底，浅色英文字母分散后组成DEBUG THE WORLD，接中文“差评”与彩色横线。 散字从不同位置聚成字组，随后切中文标识；横线和色偏短时打断字形，再进入白色资料卡。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜字母重组与故障标题",
+        "帮忙跳过广告｜字母重组与故障标题",
+        "帮忙跳过广告｜字母重组与故障标题",
+        "帮忙跳过广告｜字母重组与故障标题"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。设计独立原创栏目字标；散字收拢成完整标题，再以一次短色偏和横线扫描结束，读清字后切到资料。"
+      },
+      "search_aliases": [
+        "散字重组",
+        "故障标题",
+        "栏目标识",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c10-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 57.5,
+        "end": 61.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c11",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c11",
+      "title": "资料让位给应用头像",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "01:01.500–01:09.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 61.5,
+        "end": 69.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一头像完成从“证据被讨论”到“主体继续解释”的交接。"
+      },
+      "observation": "白底长段资料卡居中，重点句使用绿色；头像从资料卡前景出现。 头像先叠在资料上，资料随后向下退出，头像留在画面中央。",
+      "understanding": "同一头像完成从“证据被讨论”到“主体继续解释”的交接。",
+      "scene": "需要主体接管、资料退场、头像锚点的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "白底长段资料卡居中，重点句使用绿色；头像从资料卡前景出现。 头像先叠在资料上，资料随后向下退出，头像留在画面中央。",
+        "动效方式": "白底长段资料卡居中，重点句使用绿色；头像从资料卡前景出现。 头像先叠在资料上，资料随后向下退出，头像留在画面中央。",
+        "文字与图形设计": "白底长段资料卡居中，重点句使用绿色；头像从资料卡前景出现。 头像先叠在资料上，资料随后向下退出，头像留在画面中央。",
+        "转场与画面衔接": "白底长段资料卡居中，重点句使用绿色；头像从资料卡前景出现。 头像先叠在资料上，资料随后向下退出，头像留在画面中央。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜资料让位给应用头像",
+        "帮忙跳过广告｜资料让位给应用头像",
+        "帮忙跳过广告｜资料让位给应用头像",
+        "帮忙跳过广告｜资料让位给应用头像"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。先让证据可读，再把主体图标置于其前景；资料卡下移出画面时保留图标位置，作为下一段关系图起点。"
+      },
+      "search_aliases": [
+        "主体接管",
+        "资料退场",
+        "头像锚点",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c11-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 61.5,
+        "end": 69.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c12",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c12",
+      "title": "双主体对话气泡递进",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "01:09.500–01:23.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 69.5,
+        "end": 83
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用空间归属和轮次把利益冲突变成一段能看懂的小对话。"
+      },
+      "observation": "左侧绿色应用头像、右侧白色“某大厂”方块；气泡出现在各自一侧。 两端主体分开落位；“我要卖广告”“会员才能跳广告”“你抢了我的会员费”“你构成不正当竞争”等气泡逐条加入，较早气泡上移退出。",
+      "understanding": "用空间归属和轮次把利益冲突变成一段能看懂的小对话。",
+      "scene": "需要对话气泡、双主体、利益关系的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "左侧绿色应用头像、右侧白色“某大厂”方块；气泡出现在各自一侧。 两端主体分开落位；“我要卖广告”“会员才能跳广告”“你抢了我的会员费”“你构成不正当竞争”等气泡逐条加入，较早气泡上移退出。",
+        "动效方式": "左侧绿色应用头像、右侧白色“某大厂”方块；气泡出现在各自一侧。 两端主体分开落位；“我要卖广告”“会员才能跳广告”“你抢了我的会员费”“你构成不正当竞争”等气泡逐条加入，较早气泡上移退出。",
+        "文字与图形设计": "左侧绿色应用头像、右侧白色“某大厂”方块；气泡出现在各自一侧。 两端主体分开落位；“我要卖广告”“会员才能跳广告”“你抢了我的会员费”“你构成不正当竞争”等气泡逐条加入，较早气泡上移退出。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜双主体对话气泡递进",
+        "帮忙跳过广告｜双主体对话气泡递进",
+        "帮忙跳过广告｜双主体对话气泡递进"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。锁定两端主体；每轮只新增一条短气泡，尾角指向说话方；旧气泡上移为新信息腾位，最后停在双方分歧。"
+      },
+      "search_aliases": [
+        "对话气泡",
+        "双主体",
+        "利益关系",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c12-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 69.5,
+        "end": 83,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c13",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c13",
+      "title": "新闻资料以纸页质感接力",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "01:23.000–01:33.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 83,
+        "end": 93.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "引用内容既保留证据属性，也通过纸页语言连到下一段案例。"
+      },
+      "observation": "多页中外新闻与文章截图倾斜叠放，表面可见灰白纸纹和折皱外观。 先铺两页资料，再换成单页文章；文章放大保留标题，尾端纸角卷开，露出下方建筑。",
+      "understanding": "引用内容既保留证据属性，也通过纸页语言连到下一段案例。",
+      "scene": "需要纸页拼贴、新闻资料、卷页转场的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "材质与纹理": "多页中外新闻与文章截图倾斜叠放，表面可见灰白纸纹和折皱外观。 先铺两页资料，再换成单页文章；文章放大保留标题，尾端纸角卷开，露出下方建筑。",
+        "构图与空间": "多页中外新闻与文章截图倾斜叠放，表面可见灰白纸纹和折皱外观。 先铺两页资料，再换成单页文章；文章放大保留标题，尾端纸角卷开，露出下方建筑。",
+        "动效方式": "多页中外新闻与文章截图倾斜叠放，表面可见灰白纸纹和折皱外观。 先铺两页资料，再换成单页文章；文章放大保留标题，尾端纸角卷开，露出下方建筑。",
+        "文字与图形设计": "多页中外新闻与文章截图倾斜叠放，表面可见灰白纸纹和折皱外观。 先铺两页资料，再换成单页文章；文章放大保留标题，尾端纸角卷开，露出下方建筑。",
+        "转场与画面衔接": "多页中外新闻与文章截图倾斜叠放，表面可见灰白纸纹和折皱外观。 先铺两页资料，再换成单页文章；文章放大保留标题，尾端纸角卷开，露出下方建筑。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜新闻资料以纸页质感接力",
+        "帮忙跳过广告｜新闻资料以纸页质感接力",
+        "帮忙跳过广告｜新闻资料以纸页质感接力",
+        "帮忙跳过广告｜新闻资料以纸页质感接力",
+        "帮忙跳过广告｜新闻资料以纸页质感接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。资料截图加统一纸面外观，控制倾斜幅度；保留来源标题，用一处卷页揭示下一案例主图。纸面工艺属于新作选择。"
+      },
+      "search_aliases": [
+        "纸页拼贴",
+        "新闻资料",
+        "卷页转场",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c13-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 83,
+        "end": 93.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c14",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c14",
+      "title": "建筑抠像配逐行案例文字",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "01:33.500–01:43.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 93.5,
+        "end": 103.5
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "建筑提供地点联想，文字承担案例信息，两者互不挤占。"
+      },
+      "observation": "黑网格底部是横向建筑抠像，上方左对齐日期和案例文字，部分结论为绿色。 纸页卷去，建筑显出；上方文字分行补齐，绿色重点成为末端强调。",
+      "understanding": "建筑提供地点联想，文字承担案例信息，两者互不挤占。",
+      "scene": "需要建筑抠像、逐行文字、案例信息的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "黑网格底部是横向建筑抠像，上方左对齐日期和案例文字，部分结论为绿色。 纸页卷去，建筑显出；上方文字分行补齐，绿色重点成为末端强调。",
+        "动效方式": "黑网格底部是横向建筑抠像，上方左对齐日期和案例文字，部分结论为绿色。 纸页卷去，建筑显出；上方文字分行补齐，绿色重点成为末端强调。",
+        "文字与图形设计": "黑网格底部是横向建筑抠像，上方左对齐日期和案例文字，部分结论为绿色。 纸页卷去，建筑显出；上方文字分行补齐，绿色重点成为末端强调。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜建筑抠像配逐行案例文字",
+        "帮忙跳过广告｜建筑抠像配逐行案例文字",
+        "帮忙跳过广告｜建筑抠像配逐行案例文字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。下半部放经核对的地点图，上半部按时间、事件、重点三层排文字；重点句最后加强调色，不把建筑图当成事实证明。"
+      },
+      "search_aliases": [
+        "建筑抠像",
+        "逐行文字",
+        "案例信息",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c14-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 93.5,
+        "end": 103.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c15",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c15",
+      "title": "纸页叠加后由盾牌接管",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "01:48.000–01:58.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 108,
+        "end": 118.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "保持资料阅读连续，同时用图标给当前软件或功能建立识别点。"
+      },
+      "observation": "浏览器相关资料白页从下方进入，左后右前交叠；随后蓝色盾牌A图标位于前层。 两页先后上移并倾斜落位，前景再换一页资料与盾牌；后页降低存在感。",
+      "understanding": "保持资料阅读连续，同时用图标给当前软件或功能建立识别点。",
+      "scene": "需要图标接管、纸页叠加、证据阅读的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "材质与纹理": "浏览器相关资料白页从下方进入，左后右前交叠；随后蓝色盾牌A图标位于前层。 两页先后上移并倾斜落位，前景再换一页资料与盾牌；后页降低存在感。",
+        "构图与空间": "浏览器相关资料白页从下方进入，左后右前交叠；随后蓝色盾牌A图标位于前层。 两页先后上移并倾斜落位，前景再换一页资料与盾牌；后页降低存在感。",
+        "动效方式": "浏览器相关资料白页从下方进入，左后右前交叠；随后蓝色盾牌A图标位于前层。 两页先后上移并倾斜落位，前景再换一页资料与盾牌；后页降低存在感。",
+        "文字与图形设计": "浏览器相关资料白页从下方进入，左后右前交叠；随后蓝色盾牌A图标位于前层。 两页先后上移并倾斜落位，前景再换一页资料与盾牌；后页降低存在感。",
+        "转场与画面衔接": "浏览器相关资料白页从下方进入，左后右前交叠；随后蓝色盾牌A图标位于前层。 两页先后上移并倾斜落位，前景再换一页资料与盾牌；后页降低存在感。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜纸页叠加后由盾牌接管",
+        "帮忙跳过广告｜纸页叠加后由盾牌接管",
+        "帮忙跳过广告｜纸页叠加后由盾牌接管",
+        "帮忙跳过广告｜纸页叠加后由盾牌接管",
+        "帮忙跳过广告｜纸页叠加后由盾牌接管"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。新页进入时沿用纸张尺寸与阴影；图标放在主卡一角并保持可读，不遮关键证据句。"
+      },
+      "search_aliases": [
+        "图标接管",
+        "纸页叠加",
+        "证据阅读",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c15-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 108,
+        "end": 118.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c16",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c16",
+      "title": "数钱实拍转成拒收剪纸",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "02:05.500–02:10.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 125.5,
+        "end": 130.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把抽象的利益与拒绝合作变成明确的动作关系。"
+      },
+      "observation": "前段是西装人物数钱实拍；随后黑底上出现持钞票的灰白手，另一侧是竖立的拒绝手掌。 实拍先呈现数钱动作，再切到持钞手；右侧拒绝手掌进入并保持，两者之间留出间隔。",
+      "understanding": "把抽象的利益与拒绝合作变成明确的动作关系。",
+      "scene": "需要实拍转剪纸、拒收手势、动作比喻的包装或B镜",
+      "fun": "趣味性归纳：把抽象的利益与拒绝合作变成明确的动作关系。",
+      "visual_observations": {
+        "材质与纹理": "前段是西装人物数钱实拍；随后黑底上出现持钞票的灰白手，另一侧是竖立的拒绝手掌。 实拍先呈现数钱动作，再切到持钞手；右侧拒绝手掌进入并保持，两者之间留出间隔。",
+        "构图与空间": "前段是西装人物数钱实拍；随后黑底上出现持钞票的灰白手，另一侧是竖立的拒绝手掌。 实拍先呈现数钱动作，再切到持钞手；右侧拒绝手掌进入并保持，两者之间留出间隔。",
+        "动效方式": "前段是西装人物数钱实拍；随后黑底上出现持钞票的灰白手，另一侧是竖立的拒绝手掌。 实拍先呈现数钱动作，再切到持钞手；右侧拒绝手掌进入并保持，两者之间留出间隔。",
+        "转场与画面衔接": "前段是西装人物数钱实拍；随后黑底上出现持钞票的灰白手，另一侧是竖立的拒绝手掌。 实拍先呈现数钱动作，再切到持钞手；右侧拒绝手掌进入并保持，两者之间留出间隔。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜数钱实拍转成拒收剪纸",
+        "帮忙跳过广告｜数钱实拍转成拒收剪纸",
+        "帮忙跳过广告｜数钱实拍转成拒收剪纸",
+        "帮忙跳过广告｜数钱实拍转成拒收剪纸"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。先使用与主题相关的实拍作为语义起点；转到黑底抠像，一边持物伸出，另一边手掌阻挡，停在拒绝关系，不添加原片未展示的接触。"
+      },
+      "search_aliases": [
+        "实拍转剪纸",
+        "拒收手势",
+        "动作比喻",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c16-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 125.5,
+        "end": 130.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c17",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c17",
+      "title": "法条放大转成包含圆图",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "02:13.500–02:24.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 133.5,
+        "end": 144.5
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把长句中的集合关系转成可比较的大小与包含关系。"
+      },
+      "observation": "白色法条先为多页叠放，再放大为一页；左前方白色大圆与绿色小圆相套。 文档页归拢、放大，关键词先作绿色标记；白圆进入，绿色小圆随后补齐，文档保留在后层。",
+      "understanding": "把长句中的集合关系转成可比较的大小与包含关系。",
+      "scene": "需要法条、包含关系、圆图的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "白色法条先为多页叠放，再放大为一页；左前方白色大圆与绿色小圆相套。 文档页归拢、放大，关键词先作绿色标记；白圆进入，绿色小圆随后补齐，文档保留在后层。",
+        "动效方式": "白色法条先为多页叠放，再放大为一页；左前方白色大圆与绿色小圆相套。 文档页归拢、放大，关键词先作绿色标记；白圆进入，绿色小圆随后补齐，文档保留在后层。",
+        "文字与图形设计": "白色法条先为多页叠放，再放大为一页；左前方白色大圆与绿色小圆相套。 文档页归拢、放大，关键词先作绿色标记；白圆进入，绿色小圆随后补齐，文档保留在后层。",
+        "转场与画面衔接": "白色法条先为多页叠放，再放大为一页；左前方白色大圆与绿色小圆相套。 文档页归拢、放大，关键词先作绿色标记；白圆进入，绿色小圆随后补齐，文档保留在后层。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜法条放大转成包含圆图",
+        "帮忙跳过广告｜法条放大转成包含圆图",
+        "帮忙跳过广告｜法条放大转成包含圆图",
+        "帮忙跳过广告｜法条放大转成包含圆图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。先出示准确资料并标出关键词，再用大圆与内圆解释包含层级；图形文字与资料词语一一对应，阅读时压低后景正文。"
+      },
+      "search_aliases": [
+        "法条",
+        "包含关系",
+        "圆图",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c17-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 133.5,
+        "end": 144.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c18",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c18",
+      "title": "背景法条压暗后浮出关系框",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "02:24.500–02:35.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 144.5,
+        "end": 155.5
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把抽象主体关系从文档里提出来，同时保留依据仍在后方。"
+      },
+      "observation": "白色文档底上有绿色高亮；随后整体压暗，前景是绿色矩形框与两个不同颜色的角色图标。 资料先放大到重点句，再变暗；外框、经营者符号和服务提供者符号依次成形，文字靠近各自符号。",
+      "understanding": "把抽象主体关系从文档里提出来，同时保留依据仍在后方。",
+      "scene": "需要关系框、背景压暗、主次层级的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "白色文档底上有绿色高亮；随后整体压暗，前景是绿色矩形框与两个不同颜色的角色图标。 资料先放大到重点句，再变暗；外框、经营者符号和服务提供者符号依次成形，文字靠近各自符号。",
+        "动效方式": "白色文档底上有绿色高亮；随后整体压暗，前景是绿色矩形框与两个不同颜色的角色图标。 资料先放大到重点句，再变暗；外框、经营者符号和服务提供者符号依次成形，文字靠近各自符号。",
+        "文字与图形设计": "白色文档底上有绿色高亮；随后整体压暗，前景是绿色矩形框与两个不同颜色的角色图标。 资料先放大到重点句，再变暗；外框、经营者符号和服务提供者符号依次成形，文字靠近各自符号。",
+        "转场与画面衔接": "白色文档底上有绿色高亮；随后整体压暗，前景是绿色矩形框与两个不同颜色的角色图标。 资料先放大到重点句，再变暗；外框、经营者符号和服务提供者符号依次成形，文字靠近各自符号。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜背景法条压暗后浮出关系框",
+        "帮忙跳过广告｜背景法条压暗后浮出关系框",
+        "帮忙跳过广告｜背景法条压暗后浮出关系框",
+        "帮忙跳过广告｜背景法条压暗后浮出关系框"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。先保留出处，再压低正文亮度；在前景画一个关系框，逐项加入主体、身份和标签，层级稳定后停留。"
+      },
+      "search_aliases": [
+        "关系框",
+        "背景压暗",
+        "主次层级",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c18-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 144.5,
+        "end": 155.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c19",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c19",
+      "title": "术语字卡接双页高亮资料",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "02:49.000–02:55.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 169,
+        "end": 175.5
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先给术语名称，再把抽象词锚回出处。"
+      },
+      "observation": "黑底绿色轮廓术语“规避访问控制”，下方为小号英文；后接两张折皱纸面资料。 术语先独立出现，纸页自下进入覆盖字卡，绿色高亮落在两页对应文字上。",
+      "understanding": "先给术语名称，再把抽象词锚回出处。",
+      "scene": "需要术语字卡、双页资料、重点高亮的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "黑底绿色轮廓术语“规避访问控制”，下方为小号英文；后接两张折皱纸面资料。 术语先独立出现，纸页自下进入覆盖字卡，绿色高亮落在两页对应文字上。",
+        "动效方式": "黑底绿色轮廓术语“规避访问控制”，下方为小号英文；后接两张折皱纸面资料。 术语先独立出现，纸页自下进入覆盖字卡，绿色高亮落在两页对应文字上。",
+        "文字与图形设计": "黑底绿色轮廓术语“规避访问控制”，下方为小号英文；后接两张折皱纸面资料。 术语先独立出现，纸页自下进入覆盖字卡，绿色高亮落在两页对应文字上。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜术语字卡接双页高亮资料",
+        "帮忙跳过广告｜术语字卡接双页高亮资料",
+        "帮忙跳过广告｜术语字卡接双页高亮资料"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。术语使用大字与小注释分级；读清后让资料页接管，在对应句上补同一强调色，保持术语与证据的词语一致。"
+      },
+      "search_aliases": [
+        "术语字卡",
+        "双页资料",
+        "重点高亮",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c19-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 169,
+        "end": 175.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c20",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c20",
+      "title": "门禁钥匙小情境解释权限",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "02:55.500–03:10.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 175.5,
+        "end": 190.5
+      },
+      "purpose_ids": [
+        "explain",
+        "compare",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用门、钥匙和绕行路线把权限与规避的区别画成一段故事。"
+      },
+      "observation": "黑网格上，门框在中间、蓝色厂商在右，绿色用户在左，钥匙符号位于用户上方。 先出门和厂商，再加入持钥匙的用户；用户越过门；随后回到门外下方，以无钥匙状态绕行至另一侧；末尾完整术语重新变亮。",
+      "understanding": "用门、钥匙和绕行路线把权限与规避的区别画成一段故事。",
+      "scene": "需要门禁钥匙、权限比喻、情境图解的包装或B镜",
+      "fun": "趣味性归纳：用门、钥匙和绕行路线把权限与规避的区别画成一段故事。",
+      "visual_observations": {
+        "构图与空间": "黑网格上，门框在中间、蓝色厂商在右，绿色用户在左，钥匙符号位于用户上方。 先出门和厂商，再加入持钥匙的用户；用户越过门；随后回到门外下方，以无钥匙状态绕行至另一侧；末尾完整术语重新变亮。",
+        "动效方式": "黑网格上，门框在中间、蓝色厂商在右，绿色用户在左，钥匙符号位于用户上方。 先出门和厂商，再加入持钥匙的用户；用户越过门；随后回到门外下方，以无钥匙状态绕行至另一侧；末尾完整术语重新变亮。",
+        "转场与画面衔接": "黑网格上，门框在中间、蓝色厂商在右，绿色用户在左，钥匙符号位于用户上方。 先出门和厂商，再加入持钥匙的用户；用户越过门；随后回到门外下方，以无钥匙状态绕行至另一侧；末尾完整术语重新变亮。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜门禁钥匙小情境解释权限",
+        "帮忙跳过广告｜门禁钥匙小情境解释权限",
+        "帮忙跳过广告｜门禁钥匙小情境解释权限"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。新作先建立门和服务端，再让用户携带许可符号通过；对照段撤许可符号并走门外路线；用清晰轨迹说明不同条件，不把此比喻直接当成法律结论。"
+      },
+      "search_aliases": [
+        "门禁钥匙",
+        "权限比喻",
+        "情境图解",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c20-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 175.5,
+        "end": 190.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c21",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c21",
+      "title": "协议纸页连续叠入",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "03:10.500–03:19.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 190.5,
+        "end": 199
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "重复格式表示多个平台的共同规则，减少重新适应版面的负担。"
+      },
+      "observation": "左侧竖排“用户协议”，右侧先为暗色代码样文本卡，再叠白色协议页。 首张暗页落位，白页通过翻卷进入；第二张白页追加到前层，绿色标记随当前页出现。",
+      "understanding": "重复格式表示多个平台的共同规则，减少重新适应版面的负担。",
+      "scene": "需要协议叠入、资料累积、纸页的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "材质与纹理": "左侧竖排“用户协议”，右侧先为暗色代码样文本卡，再叠白色协议页。 首张暗页落位，白页通过翻卷进入；第二张白页追加到前层，绿色标记随当前页出现。",
+        "构图与空间": "左侧竖排“用户协议”，右侧先为暗色代码样文本卡，再叠白色协议页。 首张暗页落位，白页通过翻卷进入；第二张白页追加到前层，绿色标记随当前页出现。",
+        "动效方式": "左侧竖排“用户协议”，右侧先为暗色代码样文本卡，再叠白色协议页。 首张暗页落位，白页通过翻卷进入；第二张白页追加到前层，绿色标记随当前页出现。",
+        "文字与图形设计": "左侧竖排“用户协议”，右侧先为暗色代码样文本卡，再叠白色协议页。 首张暗页落位，白页通过翻卷进入；第二张白页追加到前层，绿色标记随当前页出现。",
+        "转场与画面衔接": "左侧竖排“用户协议”，右侧先为暗色代码样文本卡，再叠白色协议页。 首张暗页落位，白页通过翻卷进入；第二张白页追加到前层，绿色标记随当前页出现。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜协议纸页连续叠入",
+        "帮忙跳过广告｜协议纸页连续叠入",
+        "帮忙跳过广告｜协议纸页连续叠入",
+        "帮忙跳过广告｜协议纸页连续叠入",
+        "帮忙跳过广告｜协议纸页连续叠入"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。固定左侧栏目名，右侧同规格资料逐张翻入；每次只让当前页最高亮，来源与高亮句同时可辨。"
+      },
+      "search_aliases": [
+        "协议叠入",
+        "资料累积",
+        "纸页",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c21-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 190.5,
+        "end": 199,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c22",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c22",
+      "title": "蓝色人物与引语由近到远归位",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "03:19.000–03:24.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 199,
+        "end": 204.5
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用尺度变化突出关键词，再恢复整体句子理解上下文。"
+      },
+      "observation": "左侧蓝色办公人物图标，右侧同色引语与引号。 人物从资料前景独立出来；引语逐步补齐，中间出现超大局部字，随后整组缩回完整构图。",
+      "understanding": "用尺度变化突出关键词，再恢复整体句子理解上下文。",
+      "scene": "需要蓝色人物、引语、尺度归位的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "左侧蓝色办公人物图标，右侧同色引语与引号。 人物从资料前景独立出来；引语逐步补齐，中间出现超大局部字，随后整组缩回完整构图。",
+        "动效方式": "左侧蓝色办公人物图标，右侧同色引语与引号。 人物从资料前景独立出来；引语逐步补齐，中间出现超大局部字，随后整组缩回完整构图。",
+        "文字与图形设计": "左侧蓝色办公人物图标，右侧同色引语与引号。 人物从资料前景独立出来；引语逐步补齐，中间出现超大局部字，随后整组缩回完整构图。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜蓝色人物与引语由近到远归位",
+        "帮忙跳过广告｜蓝色人物与引语由近到远归位",
+        "帮忙跳过广告｜蓝色人物与引语由近到远归位"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。保留一个叙述主体图标，用同色引语逐行生成；强调时短时放大当前词，再缩回完整句组，尾部保留阅读停顿。"
+      },
+      "search_aliases": [
+        "蓝色人物",
+        "引语",
+        "尺度归位",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c22-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 199,
+        "end": 204.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c23",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c23",
+      "title": "密集协议抽成一句大白话",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "03:24.500–03:38.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 204.5,
+        "end": 218.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让资料负责可信度，再让大字负责阅读与概括，形成密到疏的节奏变化。"
+      },
+      "observation": "多页协议占据窗口，随后白色粗字与引号在黑底上逐段拼出“您知晓…可能会投放广告”。 协议页从少到多切换；资料暗去后，大字分行加入、局部放大，再缩成一组完整引语。",
+      "understanding": "让资料负责可信度，再让大字负责阅读与概括，形成密到疏的节奏变化。",
+      "scene": "需要协议提炼、大白话、信息压缩的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "多页协议占据窗口，随后白色粗字与引号在黑底上逐段拼出“您知晓…可能会投放广告”。 协议页从少到多切换；资料暗去后，大字分行加入、局部放大，再缩成一组完整引语。",
+        "动效方式": "多页协议占据窗口，随后白色粗字与引号在黑底上逐段拼出“您知晓…可能会投放广告”。 协议页从少到多切换；资料暗去后，大字分行加入、局部放大，再缩成一组完整引语。",
+        "文字与图形设计": "多页协议占据窗口，随后白色粗字与引号在黑底上逐段拼出“您知晓…可能会投放广告”。 协议页从少到多切换；资料暗去后，大字分行加入、局部放大，再缩成一组完整引语。",
+        "转场与画面衔接": "多页协议占据窗口，随后白色粗字与引号在黑底上逐段拼出“您知晓…可能会投放广告”。 协议页从少到多切换；资料暗去后，大字分行加入、局部放大，再缩成一组完整引语。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜密集协议抽成一句大白话",
+        "帮忙跳过广告｜密集协议抽成一句大白话",
+        "帮忙跳过广告｜密集协议抽成一句大白话",
+        "帮忙跳过广告｜密集协议抽成一句大白话"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。先显示资料来源，随后用原创准确概括替换为短句；每次强调一个信息块，完整句组最终归位，避免字大到一直读不全。"
+      },
+      "search_aliases": [
+        "协议提炼",
+        "大白话",
+        "信息压缩",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c23-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 204.5,
+        "end": 218.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c24",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c24",
+      "title": "漫画讲述者与律师身份叠层",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "03:38.500–03:52.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 218.5,
+        "end": 232
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "借同一讲述者外观切换叙述身份，最后把讨论重新交回应用主体。"
+      },
+      "observation": "戴帽墨镜漫画头部贴在灰衫身体上，后方另有深色人物层和“律师”圆形身份牌；左侧为应用头像与气泡。 讲述者先出现，后方角色与身份牌随后加入；左侧头像带着绿色气泡进入，随后人物层下移退出，头像留下。",
+      "understanding": "借同一讲述者外观切换叙述身份，最后把讨论重新交回应用主体。",
+      "scene": "需要漫画讲述者、律师身份、图层关系的包装或B镜",
+      "fun": "趣味性归纳：借同一讲述者外观切换叙述身份，最后把讨论重新交回应用主体。",
+      "visual_observations": {
+        "构图与空间": "戴帽墨镜漫画头部贴在灰衫身体上，后方另有深色人物层和“律师”圆形身份牌；左侧为应用头像与气泡。 讲述者先出现，后方角色与身份牌随后加入；左侧头像带着绿色气泡进入，随后人物层下移退出，头像留下。",
+        "动效方式": "戴帽墨镜漫画头部贴在灰衫身体上，后方另有深色人物层和“律师”圆形身份牌；左侧为应用头像与气泡。 讲述者先出现，后方角色与身份牌随后加入；左侧头像带着绿色气泡进入，随后人物层下移退出，头像留下。",
+        "文字与图形设计": "戴帽墨镜漫画头部贴在灰衫身体上，后方另有深色人物层和“律师”圆形身份牌；左侧为应用头像与气泡。 讲述者先出现，后方角色与身份牌随后加入；左侧头像带着绿色气泡进入，随后人物层下移退出，头像留下。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜漫画讲述者与律师身份叠层",
+        "帮忙跳过广告｜漫画讲述者与律师身份叠层",
+        "帮忙跳过广告｜漫画讲述者与律师身份叠层"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。使用新作已授权的人物外观；前后身份层错开，身份牌靠近对应层；对话结束先退出人物再保留议题图标。"
+      },
+      "search_aliases": [
+        "漫画讲述者",
+        "律师身份",
+        "图层关系",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c24-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 218.5,
+        "end": 232,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c25",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c25",
+      "title": "风险大字被聊天证据覆盖",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "03:43.000–03:51.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 223,
+        "end": 231.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "概括先建立问题，再用具体记录补充，主体贯穿避免散乱。"
+      },
+      "observation": "头像位于中央上方，白色“法律风险”大字在其下；随后白底聊天截图压到前景。 风险字从局部逐渐补全，聊天卡旋入或放大至中央，文字退到后层；之后聊天卡淡去，头像保留。",
+      "understanding": "概括先建立问题，再用具体记录补充，主体贯穿避免散乱。",
+      "scene": "需要风险大字、聊天证据、前景覆盖的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "头像位于中央上方，白色“法律风险”大字在其下；随后白底聊天截图压到前景。 风险字从局部逐渐补全，聊天卡旋入或放大至中央，文字退到后层；之后聊天卡淡去，头像保留。",
+        "动效方式": "头像位于中央上方，白色“法律风险”大字在其下；随后白底聊天截图压到前景。 风险字从局部逐渐补全，聊天卡旋入或放大至中央，文字退到后层；之后聊天卡淡去，头像保留。",
+        "文字与图形设计": "头像位于中央上方，白色“法律风险”大字在其下；随后白底聊天截图压到前景。 风险字从局部逐渐补全，聊天卡旋入或放大至中央，文字退到后层；之后聊天卡淡去，头像保留。",
+        "转场与画面衔接": "头像位于中央上方，白色“法律风险”大字在其下；随后白底聊天截图压到前景。 风险字从局部逐渐补全，聊天卡旋入或放大至中央，文字退到后层；之后聊天卡淡去，头像保留。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜风险大字被聊天证据覆盖",
+        "帮忙跳过广告｜风险大字被聊天证据覆盖",
+        "帮忙跳过广告｜风险大字被聊天证据覆盖",
+        "帮忙跳过广告｜风险大字被聊天证据覆盖"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。先出一个短风险标签，再用经核对的聊天记录卡覆盖到前景；记录结束退出卡片，留下同一主体继续叙述。"
+      },
+      "search_aliases": [
+        "风险大字",
+        "聊天证据",
+        "前景覆盖",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c25-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c25",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c25",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c25",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 223,
+        "end": 231.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c26",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c26",
+      "title": "四个图标与道德必要大字",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "04:01.500–04:04.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 241.5,
+        "end": 244.5
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把论点压成一眼能读懂的关键词组合，连接下一段实际界面。"
+      },
+      "observation": "四个不同应用或人物图标横排，白色“道德”“必要”大字分置上下。 图标先排开，大字从边缘进入并落在图标组上下，随后浏览器窗口接管。",
+      "understanding": "把论点压成一眼能读懂的关键词组合，连接下一段实际界面。",
+      "scene": "需要图标排列、论点大字、简洁版面的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "四个不同应用或人物图标横排，白色“道德”“必要”大字分置上下。 图标先排开，大字从边缘进入并落在图标组上下，随后浏览器窗口接管。",
+        "动效方式": "四个不同应用或人物图标横排，白色“道德”“必要”大字分置上下。 图标先排开，大字从边缘进入并落在图标组上下，随后浏览器窗口接管。",
+        "文字与图形设计": "四个不同应用或人物图标横排，白色“道德”“必要”大字分置上下。 图标先排开，大字从边缘进入并落在图标组上下，随后浏览器窗口接管。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜四个图标与道德必要大字",
+        "帮忙跳过广告｜四个图标与道德必要大字",
+        "帮忙跳过广告｜四个图标与道德必要大字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。同规格图标横向排列，以上下两组短词构成论点；短暂停留后用演示界面接管，避免保留无关标识。"
+      },
+      "search_aliases": [
+        "图标排列",
+        "论点大字",
+        "简洁版面",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c26-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c26",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c26",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c26",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 241.5,
+        "end": 244.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c27",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c27",
+      "title": "屏幕演示装入统一发光窗口",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "04:04.500–04:13.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 244.5,
+        "end": 253.5
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "多次录屏更换内容仍被看成同一轮操作说明。"
+      },
+      "observation": "浏览器与插件菜单、设置页、视频广告页面在中间展示，外侧带细绿色亮边与轻微倾斜。 显示插件菜单，切换设置，再换到实际网页和广告页面；同一外框维持当前“演示窗口”的身份。",
+      "understanding": "多次录屏更换内容仍被看成同一轮操作说明。",
+      "scene": "需要录屏窗口、统一边框、发光强调的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "浏览器与插件菜单、设置页、视频广告页面在中间展示，外侧带细绿色亮边与轻微倾斜。 显示插件菜单，切换设置，再换到实际网页和广告页面；同一外框维持当前“演示窗口”的身份。",
+        "动效方式": "浏览器与插件菜单、设置页、视频广告页面在中间展示，外侧带细绿色亮边与轻微倾斜。 显示插件菜单，切换设置，再换到实际网页和广告页面；同一外框维持当前“演示窗口”的身份。",
+        "文字与图形设计": "浏览器与插件菜单、设置页、视频广告页面在中间展示，外侧带细绿色亮边与轻微倾斜。 显示插件菜单，切换设置，再换到实际网页和广告页面；同一外框维持当前“演示窗口”的身份。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜屏幕演示装入统一发光窗口",
+        "帮忙跳过广告｜屏幕演示装入统一发光窗口",
+        "帮忙跳过广告｜屏幕演示装入统一发光窗口"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。将录屏装进统一透视框，边框只轻度发光；每次切换只改内部内容；菜单文字保持可读，不能用边框代替结果验证。"
+      },
+      "search_aliases": [
+        "录屏窗口",
+        "统一边框",
+        "发光强调",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c27-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c27",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c27",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c27",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 244.5,
+        "end": 253.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c28",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c28",
+      "title": "网页转角演示与ABP标志",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "04:13.500–04:26.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 253.5,
+        "end": 266
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用统一网页载体保持操作上下文，再以强对比图标结束演示段。"
+      },
+      "observation": "网页在黑网格中斜置，出现登录弹窗、内容列表和网站页面；末尾ABP红色图标置于灰白网页前景。 网页从窄到宽翻转进入，演示弹窗再切内容；页面去色并带横向扰动，红色标志放大后缩回中央。",
+      "understanding": "用统一网页载体保持操作上下文，再以强对比图标结束演示段。",
+      "scene": "需要网页翻转、功能图标、演示收束的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "网页在黑网格中斜置，出现登录弹窗、内容列表和网站页面；末尾ABP红色图标置于灰白网页前景。 网页从窄到宽翻转进入，演示弹窗再切内容；页面去色并带横向扰动，红色标志放大后缩回中央。",
+        "动效方式": "网页在黑网格中斜置，出现登录弹窗、内容列表和网站页面；末尾ABP红色图标置于灰白网页前景。 网页从窄到宽翻转进入，演示弹窗再切内容；页面去色并带横向扰动，红色标志放大后缩回中央。",
+        "文字与图形设计": "网页在黑网格中斜置，出现登录弹窗、内容列表和网站页面；末尾ABP红色图标置于灰白网页前景。 网页从窄到宽翻转进入，演示弹窗再切内容；页面去色并带横向扰动，红色标志放大后缩回中央。",
+        "转场与画面衔接": "网页在黑网格中斜置，出现登录弹窗、内容列表和网站页面；末尾ABP红色图标置于灰白网页前景。 网页从窄到宽翻转进入，演示弹窗再切内容；页面去色并带横向扰动，红色标志放大后缩回中央。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜网页转角演示与ABP标志",
+        "帮忙跳过广告｜网页转角演示与ABP标志",
+        "帮忙跳过广告｜网页转角演示与ABP标志",
+        "帮忙跳过广告｜网页转角演示与ABP标志"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。先建立倾斜网页容器，依操作顺序展示状态；结束时降低网页饱和度，将新作功能图标置前，避免过多抖动损失阅读。"
+      },
+      "search_aliases": [
+        "网页翻转",
+        "功能图标",
+        "演示收束",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c28-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c28",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c28",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c28",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 253.5,
+        "end": 266,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c29",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c29",
+      "title": "超市场景漫画换脸与推销标签",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "04:26.000–04:33.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 266,
+        "end": 273.5
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "B镜自身有具体行为，包装只补身份与立场，形成一个可理解的小情境。"
+      },
+      "observation": "超市货架与购物车实拍，左前景人物脸部覆盖漫画头，右侧人物脸前为椭圆“推销”文字牌。 实拍人物做伸手、手指等动作，漫画头跟随其头部；右侧标签持续遮住另一人的脸并标明角色。",
+      "understanding": "B镜自身有具体行为，包装只补身份与立场，形成一个可理解的小情境。",
+      "scene": "需要超市B镜、漫画换脸、角色标签的包装或B镜",
+      "fun": "趣味性归纳：B镜自身有具体行为，包装只补身份与立场，形成一个可理解的小情境。",
+      "visual_observations": {
+        "构图与空间": "超市货架与购物车实拍，左前景人物脸部覆盖漫画头，右侧人物脸前为椭圆“推销”文字牌。 实拍人物做伸手、手指等动作，漫画头跟随其头部；右侧标签持续遮住另一人的脸并标明角色。",
+        "动效方式": "超市货架与购物车实拍，左前景人物脸部覆盖漫画头，右侧人物脸前为椭圆“推销”文字牌。 实拍人物做伸手、手指等动作，漫画头跟随其头部；右侧标签持续遮住另一人的脸并标明角色。",
+        "文字与图形设计": "超市货架与购物车实拍，左前景人物脸部覆盖漫画头，右侧人物脸前为椭圆“推销”文字牌。 实拍人物做伸手、手指等动作，漫画头跟随其头部；右侧标签持续遮住另一人的脸并标明角色。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜超市场景漫画换脸与推销标签",
+        "帮忙跳过广告｜超市场景漫画换脸与推销标签",
+        "帮忙跳过广告｜超市场景漫画换脸与推销标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。选择动作与文案相符的双人场景；漫画头逐帧跟随头部转向，角色牌贴近另一人，禁止遮住正在说明的手势。"
+      },
+      "search_aliases": [
+        "超市B镜",
+        "漫画换脸",
+        "角色标签",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c29-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c29",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c29",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c29",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 266,
+        "end": 273.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c30",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c30",
+      "title": "人群剪纸与指向性命令",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "04:33.500–04:39.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 273.5,
+        "end": 279
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用位置和尺度呈现“一方对多数人发话”的关系。"
+      },
+      "observation": "底部白色简化人群分两侧补成一排，右上方灰白手指斜向人群，顶部横条出现“你们要习惯这一切”。 人群先合拢，手指出现指向，最后命令短句进入横条并保持。",
+      "understanding": "用位置和尺度呈现“一方对多数人发话”的关系。",
+      "scene": "需要人群剪纸、指向手势、群体关系的包装或B镜",
+      "fun": "趣味性归纳：用位置和尺度呈现“一方对多数人发话”的关系。",
+      "visual_observations": {
+        "材质与纹理": "底部白色简化人群分两侧补成一排，右上方灰白手指斜向人群，顶部横条出现“你们要习惯这一切”。 人群先合拢，手指出现指向，最后命令短句进入横条并保持。",
+        "构图与空间": "底部白色简化人群分两侧补成一排，右上方灰白手指斜向人群，顶部横条出现“你们要习惯这一切”。 人群先合拢，手指出现指向，最后命令短句进入横条并保持。",
+        "动效方式": "底部白色简化人群分两侧补成一排，右上方灰白手指斜向人群，顶部横条出现“你们要习惯这一切”。 人群先合拢，手指出现指向，最后命令短句进入横条并保持。",
+        "文字与图形设计": "底部白色简化人群分两侧补成一排，右上方灰白手指斜向人群，顶部横条出现“你们要习惯这一切”。 人群先合拢，手指出现指向，最后命令短句进入横条并保持。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜人群剪纸与指向性命令",
+        "帮忙跳过广告｜人群剪纸与指向性命令",
+        "帮忙跳过广告｜人群剪纸与指向性命令",
+        "帮忙跳过广告｜人群剪纸与指向性命令"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。先建立人群群体，再从上方加入指向手；最后出现短句并保留其来源或原创属性，不能把语义归给未经证实的人。"
+      },
+      "search_aliases": [
+        "人群剪纸",
+        "指向手势",
+        "群体关系",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c30-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c30",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c30",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c30",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 273.5,
+        "end": 279,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c31",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c31",
+      "title": "双手机转成收益分屏",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "04:39.000–04:53.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 279,
+        "end": 293
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "compare",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "比较差异",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从用户端体验切到收益端，把同一议题的两个视角对照。"
+      },
+      "observation": "先为两部暗色手机与后方“恶心”大字；随后斜分屏左侧是点钞手，右侧为西装人物。 双手机斜置，之后画面被两块倾斜区域接管；右侧钞票在人物前持续飘落，侧边出现“越来越好”等重复字。",
+      "understanding": "从用户端体验切到收益端，把同一议题的两个视角对照。",
+      "scene": "需要斜分屏、收益对照、飘落钞票的包装或B镜",
+      "fun": "趣味性归纳：从用户端体验切到收益端，把同一议题的两个视角对照。",
+      "visual_observations": {
+        "构图与空间": "先为两部暗色手机与后方“恶心”大字；随后斜分屏左侧是点钞手，右侧为西装人物。 双手机斜置，之后画面被两块倾斜区域接管；右侧钞票在人物前持续飘落，侧边出现“越来越好”等重复字。",
+        "动效方式": "先为两部暗色手机与后方“恶心”大字；随后斜分屏左侧是点钞手，右侧为西装人物。 双手机斜置，之后画面被两块倾斜区域接管；右侧钞票在人物前持续飘落，侧边出现“越来越好”等重复字。",
+        "文字与图形设计": "先为两部暗色手机与后方“恶心”大字；随后斜分屏左侧是点钞手，右侧为西装人物。 双手机斜置，之后画面被两块倾斜区域接管；右侧钞票在人物前持续飘落，侧边出现“越来越好”等重复字。",
+        "转场与画面衔接": "先为两部暗色手机与后方“恶心”大字；随后斜分屏左侧是点钞手，右侧为西装人物。 双手机斜置，之后画面被两块倾斜区域接管；右侧钞票在人物前持续飘落，侧边出现“越来越好”等重复字。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜双手机转成收益分屏",
+        "帮忙跳过广告｜双手机转成收益分屏",
+        "帮忙跳过广告｜双手机转成收益分屏",
+        "帮忙跳过广告｜双手机转成收益分屏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。使用两块斜分区分别表达行为与结果；每块保持一个主体，图层文字贴边，飘落物不遮挡脸与关键动作。属于新作比喻。"
+      },
+      "search_aliases": [
+        "斜分屏",
+        "收益对照",
+        "飘落钞票",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c31-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c31",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c31",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c31",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 279,
+        "end": 293,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c32",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c32",
+      "title": "纸纹片头与漫画头像",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "05:01.000–05:05.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 301,
+        "end": 305
+      },
+      "purpose_ids": [
+        "explain",
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用材质和短标题改变段落语气，头像让新风格仍属于同一讲述者。"
+      },
+      "observation": "灰白皱纸铺满窗口，左下漫画头像从画外进入，黑色“恰烂饭”字组位于上方；后接灰白网点人物。 纸纹先铺底，头像沿左下边缘显露，大字逐步补齐；随后切到同样粗粝质感的人物近景。",
+      "understanding": "用材质和短标题改变段落语气，头像让新风格仍属于同一讲述者。",
+      "scene": "需要纸纹、漫画头像、黑色大字的包装或B镜",
+      "fun": "趣味性归纳：用材质和短标题改变段落语气，头像让新风格仍属于同一讲述者。",
+      "visual_observations": {
+        "材质与纹理": "灰白皱纸铺满窗口，左下漫画头像从画外进入，黑色“恰烂饭”字组位于上方；后接灰白网点人物。 纸纹先铺底，头像沿左下边缘显露，大字逐步补齐；随后切到同样粗粝质感的人物近景。",
+        "构图与空间": "灰白皱纸铺满窗口，左下漫画头像从画外进入，黑色“恰烂饭”字组位于上方；后接灰白网点人物。 纸纹先铺底，头像沿左下边缘显露，大字逐步补齐；随后切到同样粗粝质感的人物近景。",
+        "动效方式": "灰白皱纸铺满窗口，左下漫画头像从画外进入，黑色“恰烂饭”字组位于上方；后接灰白网点人物。 纸纹先铺底，头像沿左下边缘显露，大字逐步补齐；随后切到同样粗粝质感的人物近景。",
+        "文字与图形设计": "灰白皱纸铺满窗口，左下漫画头像从画外进入，黑色“恰烂饭”字组位于上方；后接灰白网点人物。 纸纹先铺底，头像沿左下边缘显露，大字逐步补齐；随后切到同样粗粝质感的人物近景。",
+        "转场与画面衔接": "灰白皱纸铺满窗口，左下漫画头像从画外进入，黑色“恰烂饭”字组位于上方；后接灰白网点人物。 纸纹先铺底，头像沿左下边缘显露，大字逐步补齐；随后切到同样粗粝质感的人物近景。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜纸纹片头与漫画头像",
+        "帮忙跳过广告｜纸纹片头与漫画头像",
+        "帮忙跳过广告｜纸纹片头与漫画头像",
+        "帮忙跳过广告｜纸纹片头与漫画头像",
+        "帮忙跳过广告｜纸纹片头与漫画头像"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。一张纸纹作为底板，头像只占边缘区域，黑字留出阅读空位；下一张人物图使用一致纸纹或网点，文字改为新作内容。"
+      },
+      "search_aliases": [
+        "纸纹",
+        "漫画头像",
+        "黑色大字",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c32-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c32",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c32",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c32",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 301,
+        "end": 305,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c33",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c33",
+      "title": "文档扇开与身份图标换角色",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "05:05.000–05:13.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 305,
+        "end": 313
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "资料数量用扇形展示，角色替换把论述从规则带到对应用的拟人表达。"
+      },
+      "observation": "右侧多张法规白页扇形展开，左下是相关标题；后接绿色应用图标与“细节”“无法兼顾”字。 文档沿一个轴逐张扇开，保持同规格；随后字卡交接为头像，头像位置又被绿色武将形象接管。",
+      "understanding": "资料数量用扇形展示，角色替换把论述从规则带到对应用的拟人表达。",
+      "scene": "需要文档扇开、角色替换、中心锚点的包装或B镜",
+      "fun": "趣味性归纳：资料数量用扇形展示，角色替换把论述从规则带到对应用的拟人表达。",
+      "visual_observations": {
+        "材质与纹理": "右侧多张法规白页扇形展开，左下是相关标题；后接绿色应用图标与“细节”“无法兼顾”字。 文档沿一个轴逐张扇开，保持同规格；随后字卡交接为头像，头像位置又被绿色武将形象接管。",
+        "构图与空间": "右侧多张法规白页扇形展开，左下是相关标题；后接绿色应用图标与“细节”“无法兼顾”字。 文档沿一个轴逐张扇开，保持同规格；随后字卡交接为头像，头像位置又被绿色武将形象接管。",
+        "动效方式": "右侧多张法规白页扇形展开，左下是相关标题；后接绿色应用图标与“细节”“无法兼顾”字。 文档沿一个轴逐张扇开，保持同规格；随后字卡交接为头像，头像位置又被绿色武将形象接管。",
+        "文字与图形设计": "右侧多张法规白页扇形展开，左下是相关标题；后接绿色应用图标与“细节”“无法兼顾”字。 文档沿一个轴逐张扇开，保持同规格；随后字卡交接为头像，头像位置又被绿色武将形象接管。",
+        "转场与画面衔接": "右侧多张法规白页扇形展开，左下是相关标题；后接绿色应用图标与“细节”“无法兼顾”字。 文档沿一个轴逐张扇开，保持同规格；随后字卡交接为头像，头像位置又被绿色武将形象接管。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜文档扇开与身份图标换角色",
+        "帮忙跳过广告｜文档扇开与身份图标换角色",
+        "帮忙跳过广告｜文档扇开与身份图标换角色",
+        "帮忙跳过广告｜文档扇开与身份图标换角色",
+        "帮忙跳过广告｜文档扇开与身份图标换角色"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。文档以同轴扇形依次展开，标题保留左下；换角色时保留图标容器与中心锚点，明确替换只是新作比喻。"
+      },
+      "search_aliases": [
+        "文档扇开",
+        "角色替换",
+        "中心锚点",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c33-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c33",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c33",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c33",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 305,
+        "end": 313,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c34",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c34",
+      "title": "举拳群像与反对牌收束",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "05:13.000–05:16.000",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 313,
+        "end": 316
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把态度表达成有方向、有前后层次的群体动作。"
+      },
+      "observation": "灰白手臂拳头由底部占满前景，粗纸牌上写“反对”。 拳头先分层出现，牌子随后从人群中升起并放大，遮住后排局部。",
+      "understanding": "把态度表达成有方向、有前后层次的群体动作。",
+      "scene": "需要举拳群像、反对纸牌、态度表达的包装或B镜",
+      "fun": "趣味性归纳：把态度表达成有方向、有前后层次的群体动作。",
+      "visual_observations": {
+        "材质与纹理": "灰白手臂拳头由底部占满前景，粗纸牌上写“反对”。 拳头先分层出现，牌子随后从人群中升起并放大，遮住后排局部。",
+        "构图与空间": "灰白手臂拳头由底部占满前景，粗纸牌上写“反对”。 拳头先分层出现，牌子随后从人群中升起并放大，遮住后排局部。",
+        "动效方式": "灰白手臂拳头由底部占满前景，粗纸牌上写“反对”。 拳头先分层出现，牌子随后从人群中升起并放大，遮住后排局部。",
+        "文字与图形设计": "灰白手臂拳头由底部占满前景，粗纸牌上写“反对”。 拳头先分层出现，牌子随后从人群中升起并放大，遮住后排局部。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "帮忙跳过广告｜举拳群像与反对牌收束",
+        "帮忙跳过广告｜举拳群像与反对牌收束",
+        "帮忙跳过广告｜举拳群像与反对牌收束",
+        "帮忙跳过广告｜举拳群像与反对牌收束"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。先分前后层加入灰白手臂，再从中间升起一块大纸牌；牌上只保留一个原创态度词，结束时稳定保持。"
+      },
+      "search_aliases": [
+        "举拳群像",
+        "反对纸牌",
+        "态度表达",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c34-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c34",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c34",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c34",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 313,
+        "end": 316,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "skip-ad-c35",
+      "film_id": "skip-ad",
+      "case_id": "skip-ad-c35",
+      "title": "长文分页与荧光重点扫读",
+      "work": "帮忙跳过广告｜包装动效与B镜配合",
+      "source_range": {
+        "label": "05:30.000–05:41.500",
+        "note": "已保存分析的视觉任务区间，允许局部重叠；非摄影硬切统计",
+        "start": 330,
+        "end": 341.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "长段论述保持同一容器，重点的颜色接力承担总结作用。"
+      },
+      "observation": "白色长文卡略倾斜，黑底有重复小十字；黄色与绿色分别突出不同阶段的重点。 长文按内容切换片段，黄色重点先呈现；后段绿色横条逐行覆盖目标句，片尾卡片缩小退出到黑底。",
+      "understanding": "长段论述保持同一容器，重点的颜色接力承担总结作用。",
+      "scene": "需要长文分页、荧光高亮、总结退场的包装或B镜",
+      "fun": "本段以清楚交代信息为主，趣味性不另作扩大判断。",
+      "visual_observations": {
+        "构图与空间": "白色长文卡略倾斜，黑底有重复小十字；黄色与绿色分别突出不同阶段的重点。 长文按内容切换片段，黄色重点先呈现；后段绿色横条逐行覆盖目标句，片尾卡片缩小退出到黑底。",
+        "动效方式": "白色长文卡略倾斜，黑底有重复小十字；黄色与绿色分别突出不同阶段的重点。 长文按内容切换片段，黄色重点先呈现；后段绿色横条逐行覆盖目标句，片尾卡片缩小退出到黑底。",
+        "文字与图形设计": "白色长文卡略倾斜，黑底有重复小十字；黄色与绿色分别突出不同阶段的重点。 长文按内容切换片段，黄色重点先呈现；后段绿色横条逐行覆盖目标句，片尾卡片缩小退出到黑底。",
+        "转场与画面衔接": "白色长文卡略倾斜，黑底有重复小十字；黄色与绿色分别突出不同阶段的重点。 长文按内容切换片段，黄色重点先呈现；后段绿色横条逐行覆盖目标句，片尾卡片缩小退出到黑底。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "帮忙跳过广告｜长文分页与荧光重点扫读",
+        "帮忙跳过广告｜长文分页与荧光重点扫读",
+        "帮忙跳过广告｜长文分页与荧光重点扫读",
+        "帮忙跳过广告｜长文分页与荧光重点扫读"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "需要经核对的文字、合法素材及清楚的起止状态。把经核对的长文分成可读短页；底纹降低对比，先黄后绿只标当前重点，末尾整体缩小退出，保留结语阅读。"
+      },
+      "search_aliases": [
+        "长文分页",
+        "荧光高亮",
+        "总结退场",
+        "帮忙跳过广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/evidence/skip-ad-c35-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/skip-ad-c35",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/skip-ad.html#skip-ad-c35",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=skip-ad&case=skip-ad-c35",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/skip-ad/preview-web.mp4",
+        "start": 330,
+        "end": 341.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "沿用已保存的《帮忙跳过广告》分析：此前查看0–342秒每2秒172张源PTS概览、0.5秒685张全片顺序帧，以及7组测量回看单元代表帧。7个回看单元不是摄影硬切数；本次35组为视觉任务参考区间，允许局部重叠。全片正常速连续审看、精确缓动和运动模糊仍待核。发布时核对同源规格1080×1444、30fps、342.166667秒，并重新提取105张原片代表帧；不把新增静态截图视为动态复核。声音不分析。源文件SHA-256：ca5b93eb768b9814e53ccc317076b4b24c551ee5d6cd61b75e36d02c300ef8c5",
+      "pending": "正常速连续审看与精确缓动待核；声音不分析",
       "prompt_available": true
     },
     {
