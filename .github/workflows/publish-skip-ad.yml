@@ -1,0 +1,85 @@
+name: Publish Skip Ad motion references
+on:
+  push:
+    branches: [main]
+    paths: ['skip-ad-transfer-*.part', 'skip-ad-manifest.json']
+permissions:
+  contents: write
+concurrency:
+  group: film-library-skip-ad-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: "!contains(github.event.head_commit.message, '[skip-ad-published]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and unpack derived publication files
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import hashlib,io,json,tarfile
+          root=Path('.')
+          m=json.loads((root/'skip-ad-manifest.json').read_text())
+          assert m['videoId']=='skip-ad'
+          parts=sorted(root.glob('skip-ad-transfer-*.part'))
+          assert [p.name for p in parts]==m['parts']
+          data=b''.join(p.read_bytes()for p in parts)
+          assert len(data)==m['bytes'] and hashlib.sha256(data).hexdigest()==m['sha256']
+          allowed=set(m['files'])
+          exact={'entries/skip-ad.json','references/skip-ad-groups.json','references/skip-ad-integration.json','scripts/integrate-skip-ad.py'}
+          assert all((p.startswith('reports/skip-ad/')or p in exact)and 'source-original'not in p for p in allowed)
+          with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz')as t:
+              members=t.getmembers()
+              assert {p.name for p in members}==allowed
+              assert all(p.isfile()and not Path(p.name).is_absolute()and '..'not in Path(p.name).parts for p in members)
+              t.extractall('.',members=members,filter='data')
+          PYCODE
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Integrate and rebuild every catalogue entrance
+        run: |
+          python3 scripts/integrate-skip-ad.py .
+          node scripts/build-reading-index.mjs
+          node scripts/build-dimension-summary.mjs
+          node scripts/build-reference-search.mjs
+      - name: Verify reference data and website outputs
+        run: |
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node .github/scripts/check_dimension_summary.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
+          node - <<'JS'
+          const fs=require('node:fs'),a=require('node:assert/strict');
+          const e=JSON.parse(fs.readFileSync('entries/skip-ad.json'));
+          a.equal(e.cases.length,35);a.equal(e.prompts.length,35);
+          a.equal(e.duration,342.166667);a.equal(e.fullPreview,true);
+          for(const c of e.cases){
+            a.ok(c.start>=0&&c.start<c.end&&c.end<=e.duration);
+            a.ok(fs.existsSync(c.image));
+            for(const f of c.visualAnnotations.evidenceFrames){a.ok(f.time>=c.start&&f.time<c.end);a.ok(fs.existsSync(f.image));}
+          }
+          for(const p of [e.preview,e.poster,e.report])a.ok(fs.existsSync(p));
+          a.ok(!fs.existsSync('reports/skip-ad/source-original.mp4'));
+          console.log('35 references, source frames and full preview verified.');
+          JS
+      - name: Commit verified publication
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import json,subprocess
+          m=json.loads(Path('skip-ad-manifest.json').read_text())
+          def run(*args):subprocess.run(args,check=True)
+          run('git','config','user.name','github-actions[bot]')
+          run('git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com')
+          files=m['files']+['archive-loader.js','index.html','references/search-purpose-editorial.json','references/dimension-editorial.tsv','scripts/build-dimension-summary.mjs','README.md','read','dimensions-data.js','reference-search-data.js']
+          run('git','add','--',*files)
+          run('git','rm','--',*m['parts'])
+          run('git','commit','-m','[skip-ad-published] Add 35 packaging and B-roll references')
+          run('git','pull','--rebase','origin','main')
+          run('git','push','origin','HEAD:main')
+          PYCODE
+
