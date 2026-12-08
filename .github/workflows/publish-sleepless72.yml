@@ -2,7 +2,7 @@ name: Publish Sleepless72 motion references
 on:
   push:
     branches: [main]
-    paths: ['sleepless72-transfer-*.part', 'sleepless72-manifest.json']
+    paths: ['sleepless72-transfer-*.part', 'sleepless72-manifest.json', '.github/workflows/publish-sleepless72.yml']
 permissions:
   contents: write
 concurrency:
@@ -41,6 +41,15 @@ jobs:
           node-version: '22'
       - name: Integrate and rebuild every catalogue entrance
         run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import json
+          p=Path('references/sleepless72-integration.json')
+          data=json.loads(p.read_text())
+          for record in data['purposeRecords'].values():
+              record['purposes']=list(dict.fromkeys('explain' if x=='relationship' else x for x in record['purposes']))
+          p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+          PYCODE
           python3 scripts/integrate-sleepless72.py .
           node scripts/build-reading-index.mjs
           node scripts/build-dimension-summary.mjs
