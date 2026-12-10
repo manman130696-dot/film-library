@@ -90,7 +90,7 @@ assert.equal(s.coverage.find(f=>f.id==='deepseek').recordIds.length,0);
 assert(m.groups[10].some(g=>g.ids.includes('cityride-b08')));
 
 const collectionCount=m.groups.reduce((n,gs)=>n+gs.length,0);
-assert(collectionCount<=120,'Method collections expanded into per-case collections again');
+assert.equal(collectionCount,91,'Keep the original 91 method collections; add references to existing methods');
 for(const gs of m.groups){
  assert.equal(new Set(gs.map(g=>g.name)).size,gs.length,'Duplicate method names');
  for(const g of gs)assert.equal(new Set(g.ids).size,g.ids.length,'Duplicate record in a method');

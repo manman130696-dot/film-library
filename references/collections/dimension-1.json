@@ -53,7 +53,7 @@
       "kind": "visual"
     },
     {
-      "name": "纸艺、木偶与立体模型",
+      "name": "纸艺折面与 3D 立体模型",
       "description": "纸艺角色、灰白立体人物、提线木偶、纸偶与立体概念装置造型。",
       "ids": [
         "AD01",
@@ -124,7 +124,7 @@
     },
     {
       "name": "线稿插画与符号化小人",
-      "description": "照片人物配线稿身份卡、简笔小人、地标轮廓简化与有机字形轮廓。",
+      "description": "线稿、漫画人物、符号化群体与简化地标轮廓；每条保留其原画风与造型差异。",
       "ids": [
         "travel-card",
         "amazon-outline",
@@ -145,7 +145,21 @@
         "say-you-love-me-c02",
         "say-you-love-me-c10",
         "company-illness-c01",
-        "busy-vlog-c12"
+        "busy-vlog-c12",
+        "latepost-c04",
+        "latepost-c06",
+        "latepost-c10",
+        "latepost-c11",
+        "latepost-c12",
+        "latepost-c19",
+        "latepost-c21",
+        "latepost-c22",
+        "latepost-c23",
+        "latepost-c26",
+        "latepost-c27",
+        "latepost-c28",
+        "latepost-c30",
+        "latepost-c31"
       ],
       "note": "按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
       "kind": "visual"
@@ -287,28 +301,6 @@
       ],
       "note": "按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
       "kind": "visual"
-    },
-    {
-      "name": "漫画角色与符号化群体",
-      "description": "漫画人物、剪影与重复群体建立身份、状态或压力关系；具体造型以各片段截图为准。",
-      "ids": [
-        "latepost-c04",
-        "latepost-c06",
-        "latepost-c10",
-        "latepost-c11",
-        "latepost-c12",
-        "latepost-c19",
-        "latepost-c21",
-        "latepost-c22",
-        "latepost-c23",
-        "latepost-c26",
-        "latepost-c27",
-        "latepost-c28",
-        "latepost-c30",
-        "latepost-c31"
-      ],
-      "kind": "visual",
-      "note": "漫画外观与纸艺折面、微缩模型分别保留。"
     }
   ]
 }

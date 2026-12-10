@@ -39,9 +39,9 @@ City Ride 已经用户确认公开：172 秒完整预览、原片、114 个镜�
 
 [`dimensions.html`](https://manman130696-dot.github.io/film-library/dimensions.html) 正式接入侧栏和导航，取代「包装设计」「风格图片参考」独立入口，旧地址自动转向合集。现有底层素材与拉片保留，包装与 B 镜作为用途记录。
 
-按维度 → 方法合集 → 片段记录浏览。当前 50 部作品、874 条归档案例归入 93 个方法合集；同一片段在每个合集内只出现一次。漫画情景、灰白模型、纸艺折面分别保留外观差异。每条记录保留自己的来源、截图、时间、原有分析和提示词，配色色组保留独立 HEX 与定位范围。
+按维度 → 方法合集 → 片段记录浏览。当前 50 部作品、874 条归档案例归入 12 月 6 日原有的 91 个方法合集；同一片段在每个合集内只出现一次。漫画情景、灰白模型、纸艺折面分别保留外观差异。每条记录保留自己的来源、截图、时间、原有分析和提示词，配色色组保留独立 HEX 与定位范围。
 
-正式分组源为 `references/collections/dimension-0.json` 至 `dimension-11.json`。新增片段必须先归入合适的现有方法合集；只有确有新方法时才扩充分类。逐片的 `references/*-groups.json` 仅供提取原有维度依据，不直接追加为公开合集。生成器检测未归类记录并中止，防止把“一个片段”重新变成“一个合集”。
+正式分组源为 `references/collections/dimension-0.json` 至 `dimension-11.json`。新增片段归入这 91 个现有方法合集，默认不增加分类。逐片的 `references/*-groups.json` 仅供提取原有维度依据，不直接追加为公开合集。生成器检测未归类记录并中止，防止把“一个片段”重新变成“一个合集”。
 
 源资料更新后依次运行 `node scripts/build-reading-index.mjs`、`node scripts/build-dimension-summary.mjs`、`node scripts/build-reference-search.mjs`，并执行三个生成器的 `--check`、`node .github/scripts/check_dimension_summary.mjs` 与相关测试。更新日期来自读取目录与正式分组源，不写死在旧日期。
 
