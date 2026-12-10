@@ -6,6 +6,7 @@ on:
       - dimensions.html
       - dimensions-data.js
       - 'reference-search*'
+      - 'references/collections/**'
       - references/search-purpose-editorial.json
       - scripts/build-reference-search.mjs
       - tests/reference-search.test.mjs
@@ -37,6 +38,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Rebuild generated data before checking edited sources
+        run: |
+          node scripts/build-reading-index.mjs
+          node scripts/build-dimension-summary.mjs
+          node scripts/build-reference-search.mjs
       - run: npm install --no-save --package-lock=false playwright
       - run: npx playwright install --with-deps chromium
       - run: node --test tests/reference-search.test.mjs
