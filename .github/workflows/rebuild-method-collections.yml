@@ -1,0 +1,44 @@
+name: Rebuild reviewed method collections
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'references/collections/**'
+      - 'scripts/build-dimension-summary.mjs'
+      - '.github/scripts/check_dimension_summary.mjs'
+      - '.github/workflows/rebuild-method-collections.yml'
+permissions:
+  contents: write
+concurrency:
+  group: film-library-method-collections
+  cancel-in-progress: false
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild reading, method collections and search from source
+        run: |
+          node scripts/build-reading-index.mjs
+          node scripts/build-dimension-summary.mjs
+          node scripts/build-reference-search.mjs
+      - name: Verify coverage, grouping regressions and search
+        run: |
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node .github/scripts/check_dimension_summary.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs tests/legacy-clips.test.mjs
+      - name: Commit verified generated indexes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- read dimensions-data.js reference-search-data.js
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m '[method-collections] Publish consolidated methods and updated search'
+          git pull --rebase origin main
+          git push origin HEAD:main

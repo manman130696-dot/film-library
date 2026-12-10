@@ -53,19 +53,22 @@ for(const r of reviewed){
   for(const value of Object.values(r.observations))assert(value);
 }
 const memberships=(id,di)=>m.groups[di].filter(g=>g.ids.includes(id));
-assert.match(memberships('SO03',4)[0].name,/群像上方/);
+assert(memberships('SO03',4).length);
+assert.match(records.get('SO03').observations['构图与空间'],/群像|上方/);
 assert.match(records.get('SO03').prompt,/群像上方/);
 assert(!records.get('SO03').prompt.includes('两侧'));
-assert.match(memberships('SO02',4)[0].name,/竖排名字/);
-assert.match(memberships('AD29',1)[0].name,/提线木偶/);
+assert(memberships('SO02',4).length);
+assert.match(records.get('SO02').observations['构图与空间'],/竖|名字/);
+assert(memberships('AD29',1).length);
 assert(!records.get('AD29').observations['人物与物件造型'].includes('折面'));
 assert(memberships('cityride-b09',10).every(g=>g.kind==='focus'));
 assert(memberships('cityride-b02',10).every(g=>g.kind==='fixed'));
 assert(!records.get('cityride-b02').observations['镜头运动'].includes('水纹'));
-assert(memberships('AD02',10).every(g=>g.kind==='virtual'));
+assert.equal(memberships('AD02',10).length,0);
+assert(memberships('AD02',5).length,'Virtual layout motion belongs in animation');
 assert(memberships('casetify-c03',6).every(g=>g.kind==='editing'));
 assert(memberships('casetify-c08',6).every(g=>g.kind==='editing'));
-assert.notEqual(memberships('casetify-c03',6)[0].name,memberships('casetify-c08',6)[0].name);
+assert.notEqual(records.get('casetify-c03').observations['运动节奏'],records.get('casetify-c08').observations['运动节奏']);
 assert(!records.get('AD27').prompt.includes('霜纹'));
 assert.match(records.get('AD27').prompt,/漏光/);
 assert(!records.get('cognition-gap-c21').observations['文字与图形设计'].includes('折面人物'));
@@ -85,4 +88,17 @@ assert.equal(records.get('AF02').playbackStart,0);
 assert.match(records.get('AF02').video,/media\/legacy\/africa\//);
 assert.equal(s.coverage.find(f=>f.id==='deepseek').recordIds.length,0);
 assert(m.groups[10].some(g=>g.ids.includes('cityride-b08')));
+
+const collectionCount=m.groups.reduce((n,gs)=>n+gs.length,0);
+assert(collectionCount<=120,'Method collections expanded into per-case collections again');
+for(const gs of m.groups){
+ assert.equal(new Set(gs.map(g=>g.name)).size,gs.length,'Duplicate method names');
+ for(const g of gs)assert.equal(new Set(g.ids).size,g.ids.length,'Duplicate record in a method');
+}
+assert.equal(s.updatedAt,sourceIndex.updated_at,'Displayed update date is stale');
+for(const id of ['latepost-c06','latepost-c47']){assert.equal(memberships(id,10).length,0);assert(memberships(id,5).length);}
+for(const [a,b,di] of [['latepost-c06','AD02',5],['latepost-c41','AD01',1]]){
+ assert(m.groups[di].some(g=>g.ids.includes(a)&&g.ids.includes(b)),'Related cross-film method not consolidated: '+a);
+}
+
 console.log(`PASS: ${sourceCases.length} source cases, ${sourceEditorials.length} individual editorials, ${sourcePaletteWindows} palette windows; classifications, timing and source links checked.`);

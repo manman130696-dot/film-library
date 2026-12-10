@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "dimension": 10,
+  "updatedAt": "2026-12-10",
+  "groups": [
+    {
+      "name": "跟拍、平移与俯仰缓移",
+      "description": "真实拍摄中的低位跟随、同镜平移换主体、抬头轻移、高位航拍缓移与仰拍观察。",
+      "ids": [
+        "cityride-b01",
+        "cityride-b08",
+        "cityride-b05",
+        "cityride-b12",
+        "cityride-b15",
+        "startup-debt-c05",
+        "startup-debt-c22"
+      ],
+      "note": "按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
+      "kind": "camera"
+    },
+    {
+      "name": "广角、俯拍与特色视角",
+      "description": "广角畸变倾斜与床边/生活俯拍视角（当前来自实拍案例，后续可从其余作品继续补录）。",
+      "ids": [
+        "wedding-c01",
+        "wedding-c02"
+      ],
+      "note": "按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
+      "kind": "camera"
+    },
+    {
+      "name": "固定机位（静候主体与局部动作）",
+      "description": "相机保持不动，依靠人物穿行、桌面翻页或安装动作产生画面变化，作固定机位对照参考。",
+      "ids": [
+        "cityride-b02",
+        "cityride-b03",
+        "cityride-b14",
+        "common-prosperity-c13",
+        "common-prosperity-c15",
+        "company-illness-c05"
+      ],
+      "note": "固定机位对照参考：相机本身不运动，运动来自被摄主体或局部操作。 按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
+      "kind": "fixed"
+    },
+    {
+      "name": "焦点切换与景深变化",
+      "description": "机位保持不变，通过前景与后景虚实切换引导注意力（不混同于推拉运镜）。",
+      "ids": [
+        "cityride-b09",
+        "cityride-b11"
+      ],
+      "note": "对焦变化单列，不写成推镜；后续可继续从实拍片补录更多焦段案例。 按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
+      "kind": "focus"
+    }
+  ]
+}

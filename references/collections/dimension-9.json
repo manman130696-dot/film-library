@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "dimension": 9,
+  "updatedAt": "2026-12-10",
+  "groups": [
+    {
+      "name": "后期压暗、渐暗底缘与局部聚光",
+      "description": "压暗实拍背景、下缘渐暗、圆形亮区聚焦物件或明度差托出文字主体。",
+      "ids": [
+        "cognition-gap-c01",
+        "cognition-gap-c03",
+        "cognition-gap-c06",
+        "cognition-gap-c07",
+        "prada-c02",
+        "ai-birds-c18",
+        "decameron-c08",
+        "creative-three-c16",
+        "prada-c01",
+        "latepost-c51"
+      ],
+      "note": "按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
+      "kind": "visual"
+    },
+    {
+      "name": "自然光影、逆光与氛围光晕",
+      "description": "树叶透光、逆光长阴影、晚霞倒影、阴天冷调、水下低照度与柔焦光斑。",
+      "ids": [
+        "amazon-products",
+        "cityride-b05",
+        "cityride-b06",
+        "cityride-b15",
+        "aesthetic-education-c22",
+        "death-pepper-c12",
+        "wedding-c12",
+        "wedding-c15",
+        "wedding-c18",
+        "wedding-c26",
+        "rent500-c34",
+        "dark-deco-c11",
+        "creative-three-c20",
+        "creative-three-c21",
+        "say-you-love-me-c10",
+        "company-illness-c05"
+      ],
+      "note": "按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
+      "kind": "visual"
+    },
+    {
+      "name": "室内环境光、棚拍柔光与舞台布光",
+      "description": "台灯电脑明暗、访谈暖米光、棚拍自然漫射光、院落窗洞层次与立体模型舞台打光。",
+      "ids": [
+        "SA06",
+        "startup-debt-c07",
+        "startup-debt-c20",
+        "startup-debt-c22",
+        "common-prosperity-c17",
+        "her-story-c10",
+        "child-funding-c01",
+        "child-funding-c02",
+        "child-funding-c04",
+        "child-funding-c05",
+        "child-funding-c10",
+        "child-funding-c12",
+        "child-funding-c15",
+        "child-funding-c17",
+        "wedding-c02",
+        "wedding-c10",
+        "rent500-c06",
+        "rent500-c19",
+        "rent500-c21",
+        "decameron-c22",
+        "dark-deco-c06",
+        "prada-c05"
+      ],
+      "note": "按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
+      "kind": "visual"
+    },
+    {
+      "name": "暗底高反差、剪影与发光图形",
+      "description": "Dark Deco 装饰光效、人物轮廓剪影、发光成果展板与暗底荧光亮点。",
+      "ids": [
+        "startup-debt-c21",
+        "france-exam-c05",
+        "death-pepper-c09",
+        "child-funding-c06",
+        "wedding-c28",
+        "dark-deco-c01",
+        "dark-deco-c03",
+        "dark-deco-c09",
+        "if-discovered-c09",
+        "latepost-c22"
+      ],
+      "note": "按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
+      "kind": "visual"
+    },
+    {
+      "name": "平面贴纸与物件投影质感",
+      "description": "贴纸外投影、柔边接触阴影与示意物件长投影，用于分离主体与底色。",
+      "ids": [
+        "travel-card",
+        "AD20",
+        "prada-c06",
+        "rent500-c08",
+        "dark-deco-c08",
+        "latepost-c10",
+        "latepost-c39"
+      ],
+      "note": "按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
+      "kind": "visual"
+    }
+  ]
+}
