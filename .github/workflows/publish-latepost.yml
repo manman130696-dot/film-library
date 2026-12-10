@@ -1,0 +1,88 @@
+name: Publish Latepost visual references
+on:
+  push:
+    branches: [main]
+    paths: ['latepost-transfer-*.part', 'latepost-manifest.json']
+permissions:
+  contents: write
+concurrency:
+  group: film-library-latepost-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: "!contains(github.event.head_commit.message, '[latepost-published]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and unpack only derived publication files
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import hashlib,io,json,tarfile
+          root=Path('.');m=json.loads((root/'latepost-manifest.json').read_text())
+          assert m['videoId']=='latepost'
+          parts=sorted(root.glob('latepost-transfer-*.part'))
+          assert [p.name for p in parts]==m['parts']
+          data=b''.join(p.read_bytes()for p in parts)
+          assert len(data)==m['bytes']and hashlib.sha256(data).hexdigest()==m['sha256']
+          allowed=set(m['files'])
+          exact={'entries/latepost.json','references/latepost-groups.json','references/latepost-integration.json','references/latepost-related.json','scripts/integrate-latepost.py'}
+          assert all((p.startswith('reports/latepost/')or p in exact)and 'source-original'not in p for p in allowed)
+          with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz')as t:
+              members=t.getmembers()
+              assert {p.name for p in members}==allowed
+              assert all(p.isfile()and not Path(p.name).is_absolute()and '..'not in Path(p.name).parts for p in members)
+              assert all(p.size<40000000 for p in members)
+              t.extractall('.',members=members,filter='data')
+          for p,h in m['fileSha256'].items():assert hashlib.sha256(Path(p).read_bytes()).hexdigest()==h
+          PYCODE
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Integrate reciprocal references and rebuild all entrances
+        run: |
+          python3 scripts/integrate-latepost.py .
+          node scripts/build-reading-index.mjs
+          node scripts/build-dimension-summary.mjs
+          node scripts/build-reference-search.mjs
+      - name: Verify complete repository and new references
+        run: |
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node .github/scripts/check_dimension_summary.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
+          node - <<'JS'
+          const fs=require('node:fs'),a=require('node:assert/strict');
+          const e=JSON.parse(fs.readFileSync('entries/latepost.json'));
+          a.equal(e.cases.length,55);a.equal(e.prompts.length,55);
+          a.equal(e.duration,1260.133333);a.equal(e.fullPreview,true);
+          for(const c of e.cases){
+            a.ok(c.start>=0&&c.start<c.end&&c.end<=e.duration);a.ok(fs.existsSync(c.image));
+            for(const f of c.visualAnnotations.evidenceFrames){a.ok(f.time>=c.start&&f.time<c.end);a.ok(fs.existsSync(f.image));}
+          }
+          for(const id of ['cognition-gap','appads','child-funding','common-prosperity']){
+            const d=JSON.parse(fs.readFileSync('read/films/'+id+'.json'));
+            a.ok(d.related_works.some(r=>r.id==='latepost'));
+          }
+          for(const p of [e.preview,e.poster,e.report])a.ok(fs.existsSync(p));
+          a.ok(!fs.existsSync('reports/latepost/source-original.mp4'));
+          console.log('55 references, PTS evidence, full preview and reciprocal links verified.');
+          JS
+      - name: Commit verified publication
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import json,subprocess
+          m=json.loads(Path('latepost-manifest.json').read_text())
+          def run(*args):subprocess.run(args,check=True)
+          run('git','config','user.name','github-actions[bot]')
+          run('git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com')
+          files=m['files']+['archive-loader.js','index.html','references/search-purpose-editorial.json','references/dimension-editorial.tsv','scripts/build-reading-index.mjs','scripts/build-dimension-summary.mjs','README.md','read','dimensions-data.js','reference-search-data.js']
+          run('git','add','--',*files)
+          run('git','rm','--',*m['parts'])
+          run('git','commit','-m','[latepost-published] Add 55 visual references and cross-film collections')
+          run('git','pull','--rebase','origin','main')
+          run('git','push','origin','HEAD:main')
+          PYCODE
