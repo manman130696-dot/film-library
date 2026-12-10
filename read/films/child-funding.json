@@ -17,9 +17,22 @@
     "手机遮挡",
     "资料高亮",
     "模型舞台",
-    "认知差风格对照"
+    "认知差风格对照",
+    "跨片对照：晚点类型"
   ],
   "preference": "用户原话：“这个视频的包装设计动效很有特点，b镜也很好”。重点借鉴包装辅助理解、模型关系和B镜；与《父母辈和年轻一代的认知差》可能同作者为用户推测，待核实。",
+  "related_works": [
+    {
+      "id": "cognition-gap",
+      "relationship": "风格相近；用户推测可能同作者，待核实",
+      "url": "https://manman130696-dot.github.io/film-library/index.html?video=cognition-gap"
+    },
+    {
+      "id": "latepost",
+      "url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost",
+      "relationship": "编辑对照（旧片沿用现有归档）：人物索引、幕后任务分工和电脑情景可对照；强调色与叙述事实分别保留"
+    }
+  ],
   "visual_annotation_count": 17,
   "reference_clips": [],
   "duration": 241.633333,

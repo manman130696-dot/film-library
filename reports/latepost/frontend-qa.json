@@ -1,0 +1,7 @@
+{
+  "status": "pending",
+  "normalSpeedWholeReview": false,
+  "reason": "正常速全片连续审看未完成：本地端口绑定受环境限制，本地文件浏览器访问被策略阻止；本次只将源PTS顺序帧核对记为已完成，精确缓动、超调、运动模糊和逐帧硬切仍待核。",
+  "browserInteractions": "未完成；发布后可核对网页可达和结构，不能据此补写本地视频实时审看已完成。",
+  "audioReview": "not requested"
+}

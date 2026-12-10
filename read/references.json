@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "0219e227547d39209d1784e8c6b6a443be5bb4b012ec5d9a45ddf6f9aeb82027",
+  "source_digest": "c664af55c6e721af8dfdeaef64ab04b574911d381e656922cdd9f1dfbd383fab",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 839,
+  "entry_count": 894,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,4237 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c01",
+      "film_id": "latepost",
+      "case_id": "latepost-c01",
+      "title": "红色新闻条与金色金额形成开场对照",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "00:00.000–00:06.433",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 0,
+        "end": 6.433333
+      },
+      "purpose_ids": [
+        "compare",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先后两种版式把时间前后的状态变化做成可见对比，普通底部字幕不承担全部重点。"
+      },
+      "observation": "黑白人像上先加入一条斜红标题，再补第二条含金额的标题；切到白衣人物与纸钞背景，大号金色数字随后出现。",
+      "understanding": "先后两种版式把时间前后的状态变化做成可见对比，普通底部字幕不承担全部重点。",
+      "scene": "需要状态对照、斜红条、金额层级来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：黑白人像上先加入一条斜红标题，再补第二条含金额的标题；切到白衣人物与纸钞背景，大号金色数字随后出现。",
+      "visual_observations": {
+        "视觉风格": "黑灰场景、红白漫画人物和编辑式拼贴。黑白人像上先加入一条斜红标题，再补第二条含金额的标题；切到白衣人物与纸钞背景，大号金色数字随后出现。",
+        "配色": "黑灰、白与红承担环境、主体及重点；原片有局部反色或金色金额，不把全片当一种配色。",
+        "构图与空间": "黑白人像上先加入一条斜红标题，再补第二条含金额的标题；切到白衣人物与纸钞背景，大号金色数字随后出现。",
+        "动效方式": "黑白人像上先加入一条斜红标题，再补第二条含金额的标题；切到白衣人物与纸钞背景，大号金色数字随后出现。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。黑白人像上先加入一条斜红标题，再补第二条含金额的标题；切到白衣人物与纸钞背景，大号金色数字随后出现。",
+        "转场与画面衔接": "黑白人像上先加入一条斜红标题，再补第二条含金额的标题；切到白衣人物与纸钞背景，大号金色数字随后出现。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜红色新闻条与金色金额形成开场对照",
+        "黑红漫画｜红色新闻条与金色金额形成开场对照",
+        "黑红漫画｜红色新闻条与金色金额形成开场对照",
+        "黑红漫画｜红色新闻条与金色金额形成开场对照",
+        "黑红漫画｜红色新闻条与金色金额形成开场对照",
+        "黑红漫画｜红色新闻条与金色金额形成开场对照"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：把两段经核对的状态各放一个人像或物件；第一段用斜色条逐项进入，第二段换场景后才给主数字，末尾停留读单位。"
+      },
+      "search_aliases": [
+        "状态对照",
+        "斜红条",
+        "金额层级",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c01-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 0,
+        "end": 6.433333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c02",
+      "film_id": "latepost",
+      "case_id": "latepost-c02",
+      "title": "工牌从办公空间落入前景",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "00:06.433–00:09.500",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 6.433333,
+        "end": 9.5
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "身份被装进具体物件，比单独打一行姓名更有场景感。"
+      },
+      "observation": "黑灰办公空间先出现，白色挂绳工牌从上方进入并偏转，红色人像留在工牌中央，斜红条随后横跨上方。",
+      "understanding": "身份被装进具体物件，比单独打一行姓名更有场景感。",
+      "scene": "需要工牌、身份容器、前景接管来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：黑灰办公空间先出现，白色挂绳工牌从上方进入并偏转，红色人像留在工牌中央，斜红条随后横跨上方。",
+      "visual_observations": {
+        "人物与物件造型": "黑灰办公空间先出现，白色挂绳工牌从上方进入并偏转，红色人像留在工牌中央，斜红条随后横跨上方。",
+        "构图与空间": "黑灰办公空间先出现，白色挂绳工牌从上方进入并偏转，红色人像留在工牌中央，斜红条随后横跨上方。",
+        "动效方式": "黑灰办公空间先出现，白色挂绳工牌从上方进入并偏转，红色人像留在工牌中央，斜红条随后横跨上方。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。黑灰办公空间先出现，白色挂绳工牌从上方进入并偏转，红色人像留在工牌中央，斜红条随后横跨上方。",
+        "转场与画面衔接": "黑灰办公空间先出现，白色挂绳工牌从上方进入并偏转，红色人像留在工牌中央，斜红条随后横跨上方。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜工牌从办公空间落入前景",
+        "黑红漫画｜工牌从办公空间落入前景",
+        "黑红漫画｜工牌从办公空间落入前景",
+        "黑红漫画｜工牌从办公空间落入前景",
+        "黑红漫画｜工牌从办公空间落入前景"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：暗色办公空间中先留出前景，原创工牌由上方落入并轻转，稳住后再补身份条；锁定头像、牌框、绳结的连接位置。"
+      },
+      "search_aliases": [
+        "工牌",
+        "身份容器",
+        "前景接管",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c02-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 6.433333,
+        "end": 9.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c03",
+      "film_id": "latepost",
+      "case_id": "latepost-c03",
+      "title": "长资料按当前句逐段标红",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "00:24.000–00:32.433",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 24,
+        "end": 32.433333
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "来源和重点共存，观众知道看哪份材料、读哪一部分。"
+      },
+      "observation": "上方为大字号来源标题，下方为缩小的文字资料；红色横条在资料的不同行之间转移，最后几处重点同时可见。",
+      "understanding": "来源和重点共存，观众知道看哪份材料、读哪一部分。",
+      "scene": "需要资料带读、红条高亮、来源层级来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：上方为大字号来源标题，下方为缩小的文字资料；红色横条在资料的不同行之间转移，最后几处重点同时可见。",
+      "visual_observations": {
+        "构图与空间": "上方为大字号来源标题，下方为缩小的文字资料；红色横条在资料的不同行之间转移，最后几处重点同时可见。",
+        "动效方式": "上方为大字号来源标题，下方为缩小的文字资料；红色横条在资料的不同行之间转移，最后几处重点同时可见。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。上方为大字号来源标题，下方为缩小的文字资料；红色横条在资料的不同行之间转移，最后几处重点同时可见。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "黑红漫画｜长资料按当前句逐段标红",
+        "黑红漫画｜长资料按当前句逐段标红",
+        "黑红漫画｜长资料按当前句逐段标红"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：先给完整来源页，再按讲述顺序移动同一种高亮；用放大后的准确文字重排重点，保留上下文和来源，文字后期制作。"
+      },
+      "search_aliases": [
+        "资料带读",
+        "红条高亮",
+        "来源层级",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c03-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 24,
+        "end": 32.433333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c04",
+      "film_id": "latepost",
+      "case_id": "latepost-c04",
+      "title": "五个倾斜采访窗口组成群体",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "00:40.500–00:42.067",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 40.5,
+        "end": 42.066667
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用一组有空间层次的“受访者”替代名单，暗示信息来自多个观察位置。"
+      },
+      "observation": "红框窗口分布在不同高度和角度，窗口里为灰白人物，窗口之间保留黑色空隙和前后叠压。",
+      "understanding": "用一组有空间层次的“受访者”替代名单，暗示信息来自多个观察位置。",
+      "scene": "需要采访矩阵、倾斜窗口、群体叙述来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：红框窗口分布在不同高度和角度，窗口里为灰白人物，窗口之间保留黑色空隙和前后叠压。",
+      "visual_observations": {
+        "视觉风格": "黑灰场景、红白漫画人物和编辑式拼贴。红框窗口分布在不同高度和角度，窗口里为灰白人物，窗口之间保留黑色空隙和前后叠压。",
+        "人物与物件造型": "红框窗口分布在不同高度和角度，窗口里为灰白人物，窗口之间保留黑色空隙和前后叠压。",
+        "构图与空间": "红框窗口分布在不同高度和角度，窗口里为灰白人物，窗口之间保留黑色空隙和前后叠压。",
+        "动效方式": "红框窗口分布在不同高度和角度，窗口里为灰白人物，窗口之间保留黑色空隙和前后叠压。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "黑红漫画｜五个倾斜采访窗口组成群体",
+        "黑红漫画｜五个倾斜采访窗口组成群体",
+        "黑红漫画｜五个倾斜采访窗口组成群体",
+        "黑红漫画｜五个倾斜采访窗口组成群体"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：让三至五个原创人物引用窗先后进入，各自保持图像与引用归属；窗口只小幅转动，当前说话者提高亮度，其余退后。"
+      },
+      "search_aliases": [
+        "采访矩阵",
+        "倾斜窗口",
+        "群体叙述",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c04-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 40.5,
+        "end": 42.066667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c05",
+      "film_id": "latepost",
+      "case_id": "latepost-c05",
+      "title": "包装母题快闪后落到长影标题",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "00:42.067–00:53.500",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 42.066667,
+        "end": 53.5
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先预告后面会反复使用的视觉物件，再用一张可读标题收束密集蒙太奇。"
+      },
+      "observation": "笔记本、红色漫画人物、故障界面、代码细线、群体和工牌连续切换；随后白色长影向画面下方延伸，红白大字叠在影子上。",
+      "understanding": "先预告后面会反复使用的视觉物件，再用一张可读标题收束密集蒙太奇。",
+      "scene": "需要母题预告、密集转疏、长影字卡来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：笔记本、红色漫画人物、故障界面、代码细线、群体和工牌连续切换；随后白色长影向画面下方延伸，红白大字叠在影子上。",
+      "visual_observations": {
+        "构图与空间": "笔记本、红色漫画人物、故障界面、代码细线、群体和工牌连续切换；随后白色长影向画面下方延伸，红白大字叠在影子上。",
+        "动效方式": "笔记本、红色漫画人物、故障界面、代码细线、群体和工牌连续切换；随后白色长影向画面下方延伸，红白大字叠在影子上。",
+        "运动节奏": "信息阶段按先后推进：笔记本、红色漫画人物、故障界面、代码细线、群体和工牌连续切换；随后白色长影向画面下方延伸，红白大字叠在影子上。；正常速节奏与精确缓动仍待核。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。笔记本、红色漫画人物、故障界面、代码细线、群体和工牌连续切换；随后白色长影向画面下方延伸，红白大字叠在影子上。",
+        "转场与画面衔接": "笔记本、红色漫画人物、故障界面、代码细线、群体和工牌连续切换；随后白色长影向画面下方延伸，红白大字叠在影子上。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜包装母题快闪后落到长影标题",
+        "黑红漫画｜包装母题快闪后落到长影标题",
+        "黑红漫画｜包装母题快闪后落到长影标题",
+        "黑红漫画｜包装母题快闪后落到长影标题",
+        "黑红漫画｜包装母题快闪后落到长影标题"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：从本项目已建立的图形库抽取短预告，不新增无关图；最后回到一个人物与长影，标题落定后停止换景。"
+      },
+      "search_aliases": [
+        "母题预告",
+        "密集转疏",
+        "长影字卡",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c05-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 42.066667,
+        "end": 53.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c06",
+      "film_id": "latepost",
+      "case_id": "latepost-c06",
+      "title": "工作状态由中景推进到漫画面部",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "01:00.333–01:04.367",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 60.333333,
+        "end": 64.366667
+      },
+      "purpose_ids": [
+        "fun",
+        "explain"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用姿态与取景尺度表现投入或压力，趣味来自夸张的视觉演绎。"
+      },
+      "observation": "红衣漫画人物面对大显示器俯身工作，随后取景更靠近眼镜和面部；暗办公环境与红色主体持续。",
+      "understanding": "用姿态与取景尺度表现投入或压力，趣味来自夸张的视觉演绎。",
+      "scene": "需要漫画B镜、工作姿态、尺度推进来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：红衣漫画人物面对大显示器俯身工作，随后取景更靠近眼镜和面部；暗办公环境与红色主体持续。",
+      "visual_observations": {
+        "视觉风格": "黑灰场景、红白漫画人物和编辑式拼贴。红衣漫画人物面对大显示器俯身工作，随后取景更靠近眼镜和面部；暗办公环境与红色主体持续。",
+        "人物与物件造型": "红衣漫画人物面对大显示器俯身工作，随后取景更靠近眼镜和面部；暗办公环境与红色主体持续。",
+        "构图与空间": "红衣漫画人物面对大显示器俯身工作，随后取景更靠近眼镜和面部；暗办公环境与红色主体持续。",
+        "动效方式": "红衣漫画人物面对大显示器俯身工作，随后取景更靠近眼镜和面部；暗办公环境与红色主体持续。",
+        "镜头运动": "合成取景/尺度关系：红衣漫画人物面对大显示器俯身工作，随后取景更靠近眼镜和面部；暗办公环境与红色主体持续。；未确认为实机轨迹。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "镜头运动"
+      ],
+      "methods": [
+        "黑红漫画｜工作状态由中景推进到漫画面部",
+        "灰阶主体与强调色｜漫画和折面分支",
+        "黑红漫画｜工作状态由中景推进到漫画面部",
+        "黑红漫画｜工作状态由中景推进到漫画面部",
+        "黑红漫画｜工作状态由中景推进到漫画面部",
+        "黑红漫画｜工作状态由中景推进到漫画面部"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：先建立人和显示器的工作关系，再切到或推近面部；人物衣服、眼镜、屏幕方向保持一致，选择一种推进方式，不把合成缩放称作实机运镜。"
+      },
+      "search_aliases": [
+        "漫画B镜",
+        "工作姿态",
+        "尺度推进",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c06-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 60.333333,
+        "end": 64.366667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c07",
+      "film_id": "latepost",
+      "case_id": "latepost-c07",
+      "title": "双人物名片轮流主次后同屏",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "01:05.000–01:21.500",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 65,
+        "end": 81.5
+      },
+      "purpose_ids": [
+        "introduce",
+        "compare"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先认识每个人，再看二者关系；名片承担身份连续。"
+      },
+      "observation": "单张红色人像卡居前，姓名白牌和小号身份条分层加入；另一张卡进入，随后两张交换前后或左右主次，最后并列。",
+      "understanding": "先认识每个人，再看二者关系；名片承担身份连续。",
+      "scene": "需要人物名片、主次交换、关系介绍来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：单张红色人像卡居前，姓名白牌和小号身份条分层加入；另一张卡进入，随后两张交换前后或左右主次，最后并列。",
+      "visual_observations": {
+        "人物与物件造型": "单张红色人像卡居前，姓名白牌和小号身份条分层加入；另一张卡进入，随后两张交换前后或左右主次，最后并列。",
+        "构图与空间": "单张红色人像卡居前，姓名白牌和小号身份条分层加入；另一张卡进入，随后两张交换前后或左右主次，最后并列。",
+        "动效方式": "单张红色人像卡居前，姓名白牌和小号身份条分层加入；另一张卡进入，随后两张交换前后或左右主次，最后并列。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。单张红色人像卡居前，姓名白牌和小号身份条分层加入；另一张卡进入，随后两张交换前后或左右主次，最后并列。",
+        "转场与画面衔接": "单张红色人像卡居前，姓名白牌和小号身份条分层加入；另一张卡进入，随后两张交换前后或左右主次，最后并列。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜双人物名片轮流主次后同屏",
+        "黑红漫画｜双人物名片轮流主次后同屏",
+        "黑红漫画｜双人物名片轮流主次后同屏",
+        "黑红漫画｜双人物名片轮流主次后同屏",
+        "黑红漫画｜双人物名片轮流主次后同屏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：两套头像使用统一卡框与姓名条，介绍当前角色时让其前置，另一张退到旁侧；关系讲完回到并列，身份文字不跟着错误换位。"
+      },
+      "search_aliases": [
+        "人物名片",
+        "主次交换",
+        "关系介绍",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c07-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 65,
+        "end": 81.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c08",
+      "film_id": "latepost",
+      "case_id": "latepost-c08",
+      "title": "采访窗前叠引语纸条",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "01:28.000–01:37.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 88,
+        "end": 97
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把“谁提供信息”和“信息内容”分层，逐项增加资料密度。"
+      },
+      "observation": "红色采访窗保持为背景结构，灰白横纸逐条进入前景；后续纸条与窗口一起向下形成更长的信息队列。",
+      "understanding": "把“谁提供信息”和“信息内容”分层，逐项增加资料密度。",
+      "scene": "需要引语纸条、人物归属、信息累积来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：红色采访窗保持为背景结构，灰白横纸逐条进入前景；后续纸条与窗口一起向下形成更长的信息队列。",
+      "visual_observations": {
+        "构图与空间": "红色采访窗保持为背景结构，灰白横纸逐条进入前景；后续纸条与窗口一起向下形成更长的信息队列。",
+        "动效方式": "红色采访窗保持为背景结构，灰白横纸逐条进入前景；后续纸条与窗口一起向下形成更长的信息队列。",
+        "运动节奏": "信息阶段按先后推进：红色采访窗保持为背景结构，灰白横纸逐条进入前景；后续纸条与窗口一起向下形成更长的信息队列。；正常速节奏与精确缓动仍待核。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。红色采访窗保持为背景结构，灰白横纸逐条进入前景；后续纸条与窗口一起向下形成更长的信息队列。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "黑红漫画｜采访窗前叠引语纸条",
+        "黑红漫画｜采访窗前叠引语纸条",
+        "黑红漫画｜采访窗前叠引语纸条",
+        "黑红漫画｜采访窗前叠引语纸条"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：窗口保留说话人，引用纸条邻近对应窗口；一次出现一条，读清后再补下一条，旧引语压低对比，避免所有文字争抢。"
+      },
+      "search_aliases": [
+        "引语纸条",
+        "人物归属",
+        "信息累积",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c08-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 88,
+        "end": 97,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c09",
+      "film_id": "latepost",
+      "case_id": "latepost-c09",
+      "title": "桌前人物与灰纸逐行引语",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "01:51.700–02:01.467",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 111.7,
+        "end": 121.466667
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "在稳定人物场景中给长句阅读空间，情绪B镜与信息可以同时存在。"
+      },
+      "observation": "红色人物在显示器后方，灰白半透明纸横在前景；纸上字句逐行增加，右下保留红色身份小签。",
+      "understanding": "在稳定人物场景中给长句阅读空间，情绪B镜与信息可以同时存在。",
+      "scene": "需要前景引语、逐行显字、稳定锚点来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：红色人物在显示器后方，灰白半透明纸横在前景；纸上字句逐行增加，右下保留红色身份小签。",
+      "visual_observations": {
+        "构图与空间": "红色人物在显示器后方，灰白半透明纸横在前景；纸上字句逐行增加，右下保留红色身份小签。",
+        "动效方式": "红色人物在显示器后方，灰白半透明纸横在前景；纸上字句逐行增加，右下保留红色身份小签。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。红色人物在显示器后方，灰白半透明纸横在前景；纸上字句逐行增加，右下保留红色身份小签。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "黑红漫画｜桌前人物与灰纸逐行引语",
+        "人物、资料与环境的前后层级",
+        "黑红漫画｜桌前人物与灰纸逐行引语",
+        "黑红漫画｜桌前人物与灰纸逐行引语"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：固定人物和电脑，前景灰纸先建立再逐句显字；引用者名签独立，纸张不得盖住关键姿态或整张面孔。"
+      },
+      "search_aliases": [
+        "前景引语",
+        "逐行显字",
+        "稳定锚点",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c09-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 111.7,
+        "end": 121.466667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c10",
+      "film_id": "latepost",
+      "case_id": "latepost-c10",
+      "title": "双人关系由长影连接",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "02:01.467–02:06.967",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 121.466667,
+        "end": 126.966667
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把人物之间的张力放到影子和空间里，形成夸张而简洁的关系图。"
+      },
+      "observation": "两名红色人物分立上方暗空间，白色影子向下延展、交叠并占据大面积前景。",
+      "understanding": "把人物之间的张力放到影子和空间里，形成夸张而简洁的关系图。",
+      "scene": "需要长影比喻、双主体、空间关系来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：两名红色人物分立上方暗空间，白色影子向下延展、交叠并占据大面积前景。",
+      "visual_observations": {
+        "视觉风格": "黑灰场景、红白漫画人物和编辑式拼贴。两名红色人物分立上方暗空间，白色影子向下延展、交叠并占据大面积前景。",
+        "人物与物件造型": "两名红色人物分立上方暗空间，白色影子向下延展、交叠并占据大面积前景。",
+        "构图与空间": "两名红色人物分立上方暗空间，白色影子向下延展、交叠并占据大面积前景。",
+        "动效方式": "两名红色人物分立上方暗空间，白色影子向下延展、交叠并占据大面积前景。",
+        "光影处理": "亮暗与阴影用于图层分离：两名红色人物分立上方暗空间，白色影子向下延展、交叠并占据大面积前景。；不反推灯位。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "光影处理"
+      ],
+      "methods": [
+        "黑红漫画｜双人关系由长影连接",
+        "黑红漫画｜双人关系由长影连接",
+        "黑红漫画｜双人关系由长影连接",
+        "黑红漫画｜双人关系由长影连接",
+        "黑红漫画｜双人关系由长影连接"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：先确定两方站位和手势，再用同一方向长影连接下方留白；影子的关系表达需要在正文中解释，不把比喻当实际发生的画面。"
+      },
+      "search_aliases": [
+        "长影比喻",
+        "双主体",
+        "空间关系",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c10-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 121.466667,
+        "end": 126.966667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c11",
+      "film_id": "latepost",
+      "case_id": "latepost-c11",
+      "title": "文档人物接到红色电脑曲线",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "02:07.000–02:24.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 127,
+        "end": 144
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从人物任务转向数据状态，电脑成为连接叙述与图表的物件。"
+      },
+      "observation": "俯视漫画人物持白纸，周围暗办公单元环绕；随后画面转到红色电脑，白色折线在屏幕上变换，屏幕与机身保持识别。",
+      "understanding": "从人物任务转向数据状态，电脑成为连接叙述与图表的物件。",
+      "scene": "需要电脑图表、任务到数据、环绕空间来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：俯视漫画人物持白纸，周围暗办公单元环绕；随后画面转到红色电脑，白色折线在屏幕上变换，屏幕与机身保持识别。",
+      "visual_observations": {
+        "人物与物件造型": "俯视漫画人物持白纸，周围暗办公单元环绕；随后画面转到红色电脑，白色折线在屏幕上变换，屏幕与机身保持识别。",
+        "构图与空间": "俯视漫画人物持白纸，周围暗办公单元环绕；随后画面转到红色电脑，白色折线在屏幕上变换，屏幕与机身保持识别。",
+        "动效方式": "俯视漫画人物持白纸，周围暗办公单元环绕；随后画面转到红色电脑，白色折线在屏幕上变换，屏幕与机身保持识别。",
+        "镜头运动": "合成取景/尺度关系：俯视漫画人物持白纸，周围暗办公单元环绕；随后画面转到红色电脑，白色折线在屏幕上变换，屏幕与机身保持识别。；未确认为实机轨迹。",
+        "转场与画面衔接": "俯视漫画人物持白纸，周围暗办公单元环绕；随后画面转到红色电脑，白色折线在屏幕上变换，屏幕与机身保持识别。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜文档人物接到红色电脑曲线",
+        "黑红漫画｜文档人物接到红色电脑曲线",
+        "黑红漫画｜文档人物接到红色电脑曲线",
+        "黑红漫画｜文档人物接到红色电脑曲线",
+        "黑红漫画｜文档人物接到红色电脑曲线"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：持资料的人物先提出任务，再把同主题图表放进统一显示器；曲线使用新作真实数据，变化时保留坐标、单位和当前状态。"
+      },
+      "search_aliases": [
+        "电脑图表",
+        "任务到数据",
+        "环绕空间",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c11-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 127,
+        "end": 144,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c12",
+      "film_id": "latepost",
+      "case_id": "latepost-c12",
+      "title": "围观群体接面部波动线",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "02:24.000–02:30.800",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 144,
+        "end": 150.8
+      },
+      "purpose_ids": [
+        "fun",
+        "explain"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "群体位置交代协作，面部和波动线把状态变化转为情绪提示。"
+      },
+      "observation": "灰白同事围着红衣人物与红色显示器；之后切成红色人物近景，一条白色锯齿线横跨脸部。",
+      "understanding": "群体位置交代协作，面部和波动线把状态变化转为情绪提示。",
+      "scene": "需要群体围拢、反应特写、波动线来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：灰白同事围着红衣人物与红色显示器；之后切成红色人物近景，一条白色锯齿线横跨脸部。",
+      "visual_observations": {
+        "人物与物件造型": "灰白同事围着红衣人物与红色显示器；之后切成红色人物近景，一条白色锯齿线横跨脸部。",
+        "构图与空间": "灰白同事围着红衣人物与红色显示器；之后切成红色人物近景，一条白色锯齿线横跨脸部。",
+        "动效方式": "灰白同事围着红衣人物与红色显示器；之后切成红色人物近景，一条白色锯齿线横跨脸部。",
+        "运动节奏": "信息阶段按先后推进：灰白同事围着红衣人物与红色显示器；之后切成红色人物近景，一条白色锯齿线横跨脸部。；正常速节奏与精确缓动仍待核。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "methods": [
+        "黑红漫画｜围观群体接面部波动线",
+        "黑红漫画｜围观群体接面部波动线",
+        "黑红漫画｜围观群体接面部波动线",
+        "黑红漫画｜围观群体接面部波动线"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：先用围拢姿态交代多人共同看同一目标，再切单人反应；若用波动线，只作视觉情绪符号，别伪装成真实生理测量。"
+      },
+      "search_aliases": [
+        "群体围拢",
+        "反应特写",
+        "波动线",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c12-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 144,
+        "end": 150.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c13",
+      "film_id": "latepost",
+      "case_id": "latepost-c13",
+      "title": "办公空间后退成深井章节",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "02:37.300–02:43.533",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 157.3,
+        "end": 163.533333
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "尺度退远把“陷入问题”变成空间体验，再由标题命名新阶段。"
+      },
+      "observation": "人物持白纸位于中央，周边工位构成环状空间；取景退远，人物缩小，随后倒置人物和大字号章节字接管。",
+      "understanding": "尺度退远把“陷入问题”变成空间体验，再由标题命名新阶段。",
+      "scene": "需要空间深井、虚拟拉远、章节接管来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：人物持白纸位于中央，周边工位构成环状空间；取景退远，人物缩小，随后倒置人物和大字号章节字接管。",
+      "visual_observations": {
+        "视觉风格": "黑灰场景、红白漫画人物和编辑式拼贴。人物持白纸位于中央，周边工位构成环状空间；取景退远，人物缩小，随后倒置人物和大字号章节字接管。",
+        "构图与空间": "人物持白纸位于中央，周边工位构成环状空间；取景退远，人物缩小，随后倒置人物和大字号章节字接管。",
+        "动效方式": "人物持白纸位于中央，周边工位构成环状空间；取景退远，人物缩小，随后倒置人物和大字号章节字接管。",
+        "运动节奏": "信息阶段按先后推进：人物持白纸位于中央，周边工位构成环状空间；取景退远，人物缩小，随后倒置人物和大字号章节字接管。；正常速节奏与精确缓动仍待核。",
+        "镜头运动": "合成取景/尺度关系：人物持白纸位于中央，周边工位构成环状空间；取景退远，人物缩小，随后倒置人物和大字号章节字接管。；未确认为实机轨迹。",
+        "转场与画面衔接": "人物持白纸位于中央，周边工位构成环状空间；取景退远，人物缩小，随后倒置人物和大字号章节字接管。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜办公空间后退成深井章节",
+        "黑红漫画｜办公空间后退成深井章节",
+        "黑红漫画｜办公空间后退成深井章节",
+        "黑红漫画｜办公空间后退成深井章节",
+        "黑红漫画｜办公空间后退成深井章节",
+        "黑红漫画｜办公空间后退成深井章节"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：建立中心人物与工位环，虚拟取景沿中心退远；用人物同一姿态或方向接章节主图，标题在退远结束后清楚显示。"
+      },
+      "search_aliases": [
+        "空间深井",
+        "虚拟拉远",
+        "章节接管",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c13-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 157.3,
+        "end": 163.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c14",
+      "film_id": "latepost",
+      "case_id": "latepost-c14",
+      "title": "双人看资料转人物职责标签",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "02:43.533–02:56.533",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 163.533333,
+        "end": 176.533333
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先给具体工作情景，再给职责名称，标签有了可理解的行为依据。"
+      },
+      "observation": "红色双人俯身对着白色资料与电脑；之后转到统一显示器内的人物头像，头像下方几块红色短标签依次出现。",
+      "understanding": "先给具体工作情景，再给职责名称，标签有了可理解的行为依据。",
+      "scene": "需要情景到定义、职责标签、身份索引来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：红色双人俯身对着白色资料与电脑；之后转到统一显示器内的人物头像，头像下方几块红色短标签依次出现。",
+      "visual_observations": {
+        "人物与物件造型": "红色双人俯身对着白色资料与电脑；之后转到统一显示器内的人物头像，头像下方几块红色短标签依次出现。",
+        "构图与空间": "红色双人俯身对着白色资料与电脑；之后转到统一显示器内的人物头像，头像下方几块红色短标签依次出现。",
+        "动效方式": "红色双人俯身对着白色资料与电脑；之后转到统一显示器内的人物头像，头像下方几块红色短标签依次出现。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。红色双人俯身对着白色资料与电脑；之后转到统一显示器内的人物头像，头像下方几块红色短标签依次出现。",
+        "转场与画面衔接": "红色双人俯身对着白色资料与电脑；之后转到统一显示器内的人物头像，头像下方几块红色短标签依次出现。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜双人看资料转人物职责标签",
+        "黑红漫画｜双人看资料转人物职责标签",
+        "黑红漫画｜双人看资料转人物职责标签",
+        "黑红漫画｜双人看资料转人物职责标签",
+        "黑红漫画｜双人看资料转人物职责标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：先演示两人共同查看资料，再切到人物信息窗；角色头像固定，职责逐项加在同一基线，避免同时出现多套解释。"
+      },
+      "search_aliases": [
+        "情景到定义",
+        "职责标签",
+        "身份索引",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c14-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 163.533333,
+        "end": 176.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c15",
+      "film_id": "latepost",
+      "case_id": "latepost-c15",
+      "title": "发布会群体与巨型白屏",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "02:56.533–03:02.933",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 176.533333,
+        "end": 182.933333
+      },
+      "purpose_ids": [
+        "introduce",
+        "compare"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "大场面与个人任务形成尺度反差，图表被安置到可识别的发布场景。"
+      },
+      "observation": "红色观众面向大白屏，讲述者站屏幕一侧；取景逐渐更靠近前方，屏幕内灰色柱状形状保持。",
+      "understanding": "大场面与个人任务形成尺度反差，图表被安置到可识别的发布场景。",
+      "scene": "需要发布会、前中后景、场面反差来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：红色观众面向大白屏，讲述者站屏幕一侧；取景逐渐更靠近前方，屏幕内灰色柱状形状保持。",
+      "visual_observations": {
+        "人物与物件造型": "红色观众面向大白屏，讲述者站屏幕一侧；取景逐渐更靠近前方，屏幕内灰色柱状形状保持。",
+        "构图与空间": "红色观众面向大白屏，讲述者站屏幕一侧；取景逐渐更靠近前方，屏幕内灰色柱状形状保持。",
+        "动效方式": "红色观众面向大白屏，讲述者站屏幕一侧；取景逐渐更靠近前方，屏幕内灰色柱状形状保持。",
+        "镜头运动": "合成取景/尺度关系：红色观众面向大白屏，讲述者站屏幕一侧；取景逐渐更靠近前方，屏幕内灰色柱状形状保持。；未确认为实机轨迹。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "镜头运动"
+      ],
+      "methods": [
+        "黑红漫画｜发布会群体与巨型白屏",
+        "黑红漫画｜发布会群体与巨型白屏",
+        "黑红漫画｜发布会群体与巨型白屏",
+        "黑红漫画｜发布会群体与巨型白屏"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：锁定观众朝向、讲述者和屏幕三层，轻微推进到重点图表；若无准确数据则用明确示意图，不让装饰柱图冒充统计。"
+      },
+      "search_aliases": [
+        "发布会",
+        "前中后景",
+        "场面反差",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c15-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 176.533333,
+        "end": 182.933333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c16",
+      "film_id": "latepost",
+      "case_id": "latepost-c16",
+      "title": "头像顺序交换表现优先级",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "03:02.933–03:09.300",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 182.933333,
+        "end": 189.3
+      },
+      "purpose_ids": [
+        "compare",
+        "process"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用位置而非新增大段文字呈现优先顺序或分配变化。"
+      },
+      "observation": "统一电脑窗口中两个头像并列，红色标签随人物；两人位置从左到右交换，后段只留一侧头像，外部电脑不变。",
+      "understanding": "用位置而非新增大段文字呈现优先顺序或分配变化。",
+      "scene": "需要优先级、头像换位、固定容器来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：统一电脑窗口中两个头像并列，红色标签随人物；两人位置从左到右交换，后段只留一侧头像，外部电脑不变。",
+      "visual_observations": {
+        "人物与物件造型": "统一电脑窗口中两个头像并列，红色标签随人物；两人位置从左到右交换，后段只留一侧头像，外部电脑不变。",
+        "构图与空间": "统一电脑窗口中两个头像并列，红色标签随人物；两人位置从左到右交换，后段只留一侧头像，外部电脑不变。",
+        "动效方式": "统一电脑窗口中两个头像并列，红色标签随人物；两人位置从左到右交换，后段只留一侧头像，外部电脑不变。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。统一电脑窗口中两个头像并列，红色标签随人物；两人位置从左到右交换，后段只留一侧头像，外部电脑不变。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "黑红漫画｜头像顺序交换表现优先级",
+        "黑红漫画｜头像顺序交换表现优先级",
+        "黑红漫画｜头像顺序交换表现优先级",
+        "黑红漫画｜头像顺序交换表现优先级"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：先建立两方固定身份，再连同姓名牌整体交换左右；变更完成后停留，若对象离开，留下明确空位或状态说明。"
+      },
+      "search_aliases": [
+        "优先级",
+        "头像换位",
+        "固定容器",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c16-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 182.933333,
+        "end": 189.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c17",
+      "film_id": "latepost",
+      "case_id": "latepost-c17",
+      "title": "电脑正常到条纹到错误面板",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "03:09.300–03:25.500",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 189.3,
+        "end": 205.5
+      },
+      "purpose_ids": [
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "故障沿同一物件逐步升级，观众可以跟踪状态变化。"
+      },
+      "observation": "同一斜置笔记本先呈密集红色界面，随后出现竖向条纹，接到细进度条，再变成带error与警示符的复合面板；局部亮白闪现。",
+      "understanding": "故障沿同一物件逐步升级，观众可以跟踪状态变化。",
+      "scene": "需要故障状态机、界面接管、同物换状态来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：同一斜置笔记本先呈密集红色界面，随后出现竖向条纹，接到细进度条，再变成带error与警示符的复合面板；局部亮白闪现。",
+      "visual_observations": {
+        "人物与物件造型": "同一斜置笔记本先呈密集红色界面，随后出现竖向条纹，接到细进度条，再变成带error与警示符的复合面板；局部亮白闪现。",
+        "构图与空间": "同一斜置笔记本先呈密集红色界面，随后出现竖向条纹，接到细进度条，再变成带error与警示符的复合面板；局部亮白闪现。",
+        "动效方式": "同一斜置笔记本先呈密集红色界面，随后出现竖向条纹，接到细进度条，再变成带error与警示符的复合面板；局部亮白闪现。",
+        "运动节奏": "信息阶段按先后推进：同一斜置笔记本先呈密集红色界面，随后出现竖向条纹，接到细进度条，再变成带error与警示符的复合面板；局部亮白闪现。；正常速节奏与精确缓动仍待核。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。同一斜置笔记本先呈密集红色界面，随后出现竖向条纹，接到细进度条，再变成带error与警示符的复合面板；局部亮白闪现。",
+        "转场与画面衔接": "同一斜置笔记本先呈密集红色界面，随后出现竖向条纹，接到细进度条，再变成带error与警示符的复合面板；局部亮白闪现。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜电脑正常到条纹到错误面板",
+        "黑红漫画｜电脑正常到条纹到错误面板",
+        "黑红漫画｜电脑正常到条纹到错误面板",
+        "黑红漫画｜电脑正常到条纹到错误面板",
+        "黑红漫画｜电脑正常到条纹到错误面板",
+        "黑红漫画｜电脑正常到条纹到错误面板"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：固定电脑透视，按“运行—异常—诊断—失败”替换屏幕状态；每步只增加一层异常，最后留可读错误符号。精确闪帧与缓动需实播复核。"
+      },
+      "search_aliases": [
+        "故障状态机",
+        "界面接管",
+        "同物换状态",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c17-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 189.3,
+        "end": 205.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c18",
+      "film_id": "latepost",
+      "case_id": "latepost-c18",
+      "title": "聊天条目在屏幕内逐行补齐",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "03:25.533–03:28.100",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 205.533333,
+        "end": 208.1
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "在持续场景内用条目数量表现沟通与问题积累。"
+      },
+      "observation": "白色聊天窗口内灰色消息块由少变多，显示器、桌面与黑色椅背轮廓维持。",
+      "understanding": "在持续场景内用条目数量表现沟通与问题积累。",
+      "scene": "需要聊天累积、灰色占位、问题增长来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：白色聊天窗口内灰色消息块由少变多，显示器、桌面与黑色椅背轮廓维持。",
+      "visual_observations": {
+        "构图与空间": "白色聊天窗口内灰色消息块由少变多，显示器、桌面与黑色椅背轮廓维持。",
+        "动效方式": "白色聊天窗口内灰色消息块由少变多，显示器、桌面与黑色椅背轮廓维持。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。白色聊天窗口内灰色消息块由少变多，显示器、桌面与黑色椅背轮廓维持。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "黑红漫画｜聊天条目在屏幕内逐行补齐",
+        "黑红漫画｜聊天条目在屏幕内逐行补齐",
+        "黑红漫画｜聊天条目在屏幕内逐行补齐"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：让新消息沿同一列依次加入，旧消息上移但不改变对话归属；无需真实正文时明确用示意块，别编造聊天证据。"
+      },
+      "search_aliases": [
+        "聊天累积",
+        "灰色占位",
+        "问题增长",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c18-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 205.533333,
+        "end": 208.1,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c19",
+      "film_id": "latepost",
+      "case_id": "latepost-c19",
+      "title": "白色同事围拢后全场染红",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "03:40.867–03:57.300",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 220.866667,
+        "end": 237.3
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "强调色的覆盖范围改变，使“个人问题变团队问题”可见。"
+      },
+      "observation": "最初灰白同事围住红衣电脑人物；随后同事也转为红色，画面进一步切到会议与纸张飞散，压力扩展到整个团队。",
+      "understanding": "强调色的覆盖范围改变，使“个人问题变团队问题”可见。",
+      "scene": "需要颜色扩散、团队压力、纸张散落来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：最初灰白同事围住红衣电脑人物；随后同事也转为红色，画面进一步切到会议与纸张飞散，压力扩展到整个团队。",
+      "visual_observations": {
+        "视觉风格": "黑灰场景、红白漫画人物和编辑式拼贴。最初灰白同事围住红衣电脑人物；随后同事也转为红色，画面进一步切到会议与纸张飞散，压力扩展到整个团队。",
+        "人物与物件造型": "最初灰白同事围住红衣电脑人物；随后同事也转为红色，画面进一步切到会议与纸张飞散，压力扩展到整个团队。",
+        "配色": "黑灰、白与红承担环境、主体及重点；原片有局部反色或金色金额，不把全片当一种配色。",
+        "构图与空间": "最初灰白同事围住红衣电脑人物；随后同事也转为红色，画面进一步切到会议与纸张飞散，压力扩展到整个团队。",
+        "动效方式": "最初灰白同事围住红衣电脑人物；随后同事也转为红色，画面进一步切到会议与纸张飞散，压力扩展到整个团队。",
+        "运动节奏": "信息阶段按先后推进：最初灰白同事围住红衣电脑人物；随后同事也转为红色，画面进一步切到会议与纸张飞散，压力扩展到整个团队。；正常速节奏与精确缓动仍待核。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "methods": [
+        "黑红漫画｜白色同事围拢后全场染红",
+        "黑红漫画｜白色同事围拢后全场染红",
+        "黑红漫画｜白色同事围拢后全场染红",
+        "黑红漫画｜白色同事围拢后全场染红",
+        "黑红漫画｜白色同事围拢后全场染红",
+        "黑红漫画｜白色同事围拢后全场染红"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：同一组角色先保留中性灰，状态扩散时依次染成强调色；会议段沿用这些角色和桌面物件，不能靠随机换脸表现人数增加。"
+      },
+      "search_aliases": [
+        "颜色扩散",
+        "团队压力",
+        "纸张散落",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c19-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 220.866667,
+        "end": 237.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c20",
+      "film_id": "latepost",
+      "case_id": "latepost-c20",
+      "title": "围桌人物与轮次气泡",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "03:57.300–04:09.467",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 237.3,
+        "end": 249.466667
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把多人讨论拆成可跟随的发言轮次，群像无需同时表演复杂口型。"
+      },
+      "observation": "群体站坐围着电脑，先出现一条横向气泡，再在不同角色上方补两三条短气泡，尾角指向各自说话者。",
+      "understanding": "把多人讨论拆成可跟随的发言轮次，群像无需同时表演复杂口型。",
+      "scene": "需要群像对话、气泡归属、轮次来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：群体站坐围着电脑，先出现一条横向气泡，再在不同角色上方补两三条短气泡，尾角指向各自说话者。",
+      "visual_observations": {
+        "人物与物件造型": "群体站坐围着电脑，先出现一条横向气泡，再在不同角色上方补两三条短气泡，尾角指向各自说话者。",
+        "构图与空间": "群体站坐围着电脑，先出现一条横向气泡，再在不同角色上方补两三条短气泡，尾角指向各自说话者。",
+        "动效方式": "群体站坐围着电脑，先出现一条横向气泡，再在不同角色上方补两三条短气泡，尾角指向各自说话者。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。群体站坐围着电脑，先出现一条横向气泡，再在不同角色上方补两三条短气泡，尾角指向各自说话者。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "黑红漫画｜围桌人物与轮次气泡",
+        "黑红漫画｜围桌人物与轮次气泡",
+        "黑红漫画｜围桌人物与轮次气泡",
+        "黑红漫画｜围桌人物与轮次气泡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：人物保持主要姿态，每轮只突出一个气泡；先撤或压低上一句，再进入下一句，指向关系清楚，最后回到全体画面。"
+      },
+      "search_aliases": [
+        "群像对话",
+        "气泡归属",
+        "轮次",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c20-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 237.3,
+        "end": 249.466667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c21",
+      "film_id": "latepost",
+      "case_id": "latepost-c21",
+      "title": "红色群体中白色人物接管发言",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "04:09.467–04:20.600",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 249.466667,
+        "end": 260.6
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "通过色彩角色反转突出新的发言位置。"
+      },
+      "observation": "桌周角色为红色，中央一名灰白人物抬手；前景灰纸与黑字逐渐填入，该人物始终保持最高明度。",
+      "understanding": "通过色彩角色反转突出新的发言位置。",
+      "scene": "需要发言者高亮、色彩反转、引语来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：桌周角色为红色，中央一名灰白人物抬手；前景灰纸与黑字逐渐填入，该人物始终保持最高明度。",
+      "visual_observations": {
+        "人物与物件造型": "桌周角色为红色，中央一名灰白人物抬手；前景灰纸与黑字逐渐填入，该人物始终保持最高明度。",
+        "配色": "黑灰、白与红承担环境、主体及重点；原片有局部反色或金色金额，不把全片当一种配色。",
+        "构图与空间": "桌周角色为红色，中央一名灰白人物抬手；前景灰纸与黑字逐渐填入，该人物始终保持最高明度。",
+        "动效方式": "桌周角色为红色，中央一名灰白人物抬手；前景灰纸与黑字逐渐填入，该人物始终保持最高明度。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。桌周角色为红色，中央一名灰白人物抬手；前景灰纸与黑字逐渐填入，该人物始终保持最高明度。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "黑红漫画｜红色群体中白色人物接管发言",
+        "黑红漫画｜红色群体中白色人物接管发言",
+        "黑红漫画｜红色群体中白色人物接管发言",
+        "黑红漫画｜红色群体中白色人物接管发言",
+        "黑红漫画｜红色群体中白色人物接管发言"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：已有群体中只把当前发言者调为高明度，姓名牌与引用卡同时归属他；保持其他角色位置，别额外生成无关人物。"
+      },
+      "search_aliases": [
+        "发言者高亮",
+        "色彩反转",
+        "引语",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c21-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 249.466667,
+        "end": 260.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c22",
+      "film_id": "latepost",
+      "case_id": "latepost-c22",
+      "title": "办公场景黑白反转与主体保留",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "04:34.000–04:42.900",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 274,
+        "end": 282.9
+      },
+      "purpose_ids": [
+        "compare",
+        "fun"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用亮暗反转区分视点和状态，仍保留“同一类工作环境”的联系。"
+      },
+      "observation": "相邻画面在浅灰办公室与黑色办公室之间变化，红色人物、灰白人物各自被突出，显示器和工位继续作为场所锚点。",
+      "understanding": "用亮暗反转区分视点和状态，仍保留“同一类工作环境”的联系。",
+      "scene": "需要黑白反转、主体隔离、办公拼贴来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：相邻画面在浅灰办公室与黑色办公室之间变化，红色人物、灰白人物各自被突出，显示器和工位继续作为场所锚点。",
+      "visual_observations": {
+        "视觉风格": "黑灰场景、红白漫画人物和编辑式拼贴。相邻画面在浅灰办公室与黑色办公室之间变化，红色人物、灰白人物各自被突出，显示器和工位继续作为场所锚点。",
+        "人物与物件造型": "相邻画面在浅灰办公室与黑色办公室之间变化，红色人物、灰白人物各自被突出，显示器和工位继续作为场所锚点。",
+        "配色": "黑灰、白与红承担环境、主体及重点；原片有局部反色或金色金额，不把全片当一种配色。",
+        "构图与空间": "相邻画面在浅灰办公室与黑色办公室之间变化，红色人物、灰白人物各自被突出，显示器和工位继续作为场所锚点。",
+        "动效方式": "相邻画面在浅灰办公室与黑色办公室之间变化，红色人物、灰白人物各自被突出，显示器和工位继续作为场所锚点。",
+        "光影处理": "亮暗与阴影用于图层分离：相邻画面在浅灰办公室与黑色办公室之间变化，红色人物、灰白人物各自被突出，显示器和工位继续作为场所锚点。；不反推灯位。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "光影处理"
+      ],
+      "methods": [
+        "黑红漫画｜办公场景黑白反转与主体保留",
+        "黑红漫画｜办公场景黑白反转与主体保留",
+        "黑红漫画｜办公场景黑白反转与主体保留",
+        "黑红漫画｜办公场景黑白反转与主体保留",
+        "黑红漫画｜办公场景黑白反转与主体保留",
+        "黑红漫画｜办公场景黑白反转与主体保留"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：只改变环境明度和当前主角强调色，沿用工位布局；需要对照两方时先解释色彩图例，避免红色默认等同过错。"
+      },
+      "search_aliases": [
+        "黑白反转",
+        "主体隔离",
+        "办公拼贴",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c22-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 274,
+        "end": 282.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c23",
+      "film_id": "latepost",
+      "case_id": "latepost-c23",
+      "title": "围压人物接抱头漩涡再转章",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "04:42.900–05:03.767",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 282.9,
+        "end": 303.766667
+      },
+      "purpose_ids": [
+        "fun",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物关系先制造压迫，再用空间变形集中情绪，章节页承担换气。"
+      },
+      "observation": "灰白站立群体向红衣坐姿人物靠拢；切到抱头人物近景，后方工位形成旋涡，最后换白底红色主图与章节大字。",
+      "understanding": "人物关系先制造压迫，再用空间变形集中情绪，章节页承担换气。",
+      "scene": "需要压力比喻、办公漩涡、密转疏来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：灰白站立群体向红衣坐姿人物靠拢；切到抱头人物近景，后方工位形成旋涡，最后换白底红色主图与章节大字。",
+      "visual_observations": {
+        "视觉风格": "黑灰场景、红白漫画人物和编辑式拼贴。灰白站立群体向红衣坐姿人物靠拢；切到抱头人物近景，后方工位形成旋涡，最后换白底红色主图与章节大字。",
+        "人物与物件造型": "灰白站立群体向红衣坐姿人物靠拢；切到抱头人物近景，后方工位形成旋涡，最后换白底红色主图与章节大字。",
+        "构图与空间": "灰白站立群体向红衣坐姿人物靠拢；切到抱头人物近景，后方工位形成旋涡，最后换白底红色主图与章节大字。",
+        "动效方式": "灰白站立群体向红衣坐姿人物靠拢；切到抱头人物近景，后方工位形成旋涡，最后换白底红色主图与章节大字。",
+        "运动节奏": "信息阶段按先后推进：灰白站立群体向红衣坐姿人物靠拢；切到抱头人物近景，后方工位形成旋涡，最后换白底红色主图与章节大字。；正常速节奏与精确缓动仍待核。",
+        "镜头运动": "合成取景/尺度关系：灰白站立群体向红衣坐姿人物靠拢；切到抱头人物近景，后方工位形成旋涡，最后换白底红色主图与章节大字。；未确认为实机轨迹。",
+        "转场与画面衔接": "灰白站立群体向红衣坐姿人物靠拢；切到抱头人物近景，后方工位形成旋涡，最后换白底红色主图与章节大字。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜围压人物接抱头漩涡再转章",
+        "黑红漫画｜围压人物接抱头漩涡再转章",
+        "黑红漫画｜围压人物接抱头漩涡再转章",
+        "黑红漫画｜围压人物接抱头漩涡再转章",
+        "黑红漫画｜围压人物接抱头漩涡再转章",
+        "黑红漫画｜围压人物接抱头漩涡再转章",
+        "黑红漫画｜围压人物接抱头漩涡再转章"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：先建立被围住的空间，再让背景透视围绕中心收束；人物保持清楚轮廓，结束切到低密度章节页，让标题读完再继续。"
+      },
+      "search_aliases": [
+        "压力比喻",
+        "办公漩涡",
+        "密转疏",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c23-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 282.9,
+        "end": 303.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c24",
+      "film_id": "latepost",
+      "case_id": "latepost-c24",
+      "title": "代码页面与红线定位异常",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "05:03.767–05:33.500",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 303.766667,
+        "end": 333.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "实际材料与人物判断交替，屏幕外壳统一了来源不同的资料。"
+      },
+      "observation": "白框显示器内多次换代码页面，部分代码行被红色横线或底条突出；其间穿插人物操作与前景引语。",
+      "understanding": "实际材料与人物判断交替，屏幕外壳统一了来源不同的资料。",
+      "scene": "需要代码带读、证据容器、单行高亮来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：白框显示器内多次换代码页面，部分代码行被红色横线或底条突出；其间穿插人物操作与前景引语。",
+      "visual_observations": {
+        "构图与空间": "白框显示器内多次换代码页面，部分代码行被红色横线或底条突出；其间穿插人物操作与前景引语。",
+        "动效方式": "白框显示器内多次换代码页面，部分代码行被红色横线或底条突出；其间穿插人物操作与前景引语。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。白框显示器内多次换代码页面，部分代码行被红色横线或底条突出；其间穿插人物操作与前景引语。",
+        "转场与画面衔接": "白框显示器内多次换代码页面，部分代码行被红色横线或底条突出；其间穿插人物操作与前景引语。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜代码页面与红线定位异常",
+        "黑红漫画｜代码页面与红线定位异常",
+        "黑红漫画｜代码页面与红线定位异常",
+        "黑红漫画｜代码页面与红线定位异常"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：保留准确代码截图与上下文，先显示整体再定位单行；解释文字置于屏幕外或专门引用层，不用生成模型绘制不可读代码。"
+      },
+      "search_aliases": [
+        "代码带读",
+        "证据容器",
+        "单行高亮",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c24-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 303.766667,
+        "end": 333.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c25",
+      "film_id": "latepost",
+      "case_id": "latepost-c25",
+      "title": "登录记录放大后接人物长影",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "05:55.800–06:06.733",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 355.8,
+        "end": 366.733333
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从界面证据走向角色处境，视觉焦点由“哪一行”转成“哪一个人”。"
+      },
+      "observation": "白色电脑窗前弹出红色记录卡，卡内三行记录变清楚；随后整页放大，接到灰白办公室中一个黑色人物和红色长影。",
+      "understanding": "从界面证据走向角色处境，视觉焦点由“哪一行”转成“哪一个人”。",
+      "scene": "需要记录放大、证据转情景、红色长影来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：白色电脑窗前弹出红色记录卡，卡内三行记录变清楚；随后整页放大，接到灰白办公室中一个黑色人物和红色长影。",
+      "visual_observations": {
+        "人物与物件造型": "白色电脑窗前弹出红色记录卡，卡内三行记录变清楚；随后整页放大，接到灰白办公室中一个黑色人物和红色长影。",
+        "配色": "黑灰、白与红承担环境、主体及重点；原片有局部反色或金色金额，不把全片当一种配色。",
+        "构图与空间": "白色电脑窗前弹出红色记录卡，卡内三行记录变清楚；随后整页放大，接到灰白办公室中一个黑色人物和红色长影。",
+        "动效方式": "白色电脑窗前弹出红色记录卡，卡内三行记录变清楚；随后整页放大，接到灰白办公室中一个黑色人物和红色长影。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。白色电脑窗前弹出红色记录卡，卡内三行记录变清楚；随后整页放大，接到灰白办公室中一个黑色人物和红色长影。",
+        "转场与画面衔接": "白色电脑窗前弹出红色记录卡，卡内三行记录变清楚；随后整页放大，接到灰白办公室中一个黑色人物和红色长影。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜登录记录放大后接人物长影",
+        "黑红漫画｜登录记录放大后接人物长影",
+        "黑红漫画｜登录记录放大后接人物长影",
+        "黑红漫画｜登录记录放大后接人物长影",
+        "黑红漫画｜登录记录放大后接人物长影",
+        "黑红漫画｜登录记录放大后接人物长影"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：先出示记录卡并标定当前行，再以相同强调色连接到人物场景；身份结论只按已核实材料写，长影属于解释性比喻。"
+      },
+      "search_aliases": [
+        "记录放大",
+        "证据转情景",
+        "红色长影",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c25-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c25",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c25",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c25",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 355.8,
+        "end": 366.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c26",
+      "film_id": "latepost",
+      "case_id": "latepost-c26",
+      "title": "手握代码线的章节页",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "06:20.900–06:24.300",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 380.9,
+        "end": 384.3
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用一个动作物件将“寻找线索”压缩成章节主图。"
+      },
+      "observation": "白底上红色手臂伸向上方，抓住一束红灰细线；细高黑字章节标题叠在前景，少量英文编号在上。",
+      "understanding": "用一个动作物件将“寻找线索”压缩成章节主图。",
+      "scene": "需要抓线比喻、章节主图、细高字来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：白底上红色手臂伸向上方，抓住一束红灰细线；细高黑字章节标题叠在前景，少量英文编号在上。",
+      "visual_observations": {
+        "视觉风格": "黑灰场景、红白漫画人物和编辑式拼贴。白底上红色手臂伸向上方，抓住一束红灰细线；细高黑字章节标题叠在前景，少量英文编号在上。",
+        "人物与物件造型": "白底上红色手臂伸向上方，抓住一束红灰细线；细高黑字章节标题叠在前景，少量英文编号在上。",
+        "构图与空间": "白底上红色手臂伸向上方，抓住一束红灰细线；细高黑字章节标题叠在前景，少量英文编号在上。",
+        "动效方式": "白底上红色手臂伸向上方，抓住一束红灰细线；细高黑字章节标题叠在前景，少量英文编号在上。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。白底上红色手臂伸向上方，抓住一束红灰细线；细高黑字章节标题叠在前景，少量英文编号在上。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "黑红漫画｜手握代码线的章节页",
+        "黑红漫画｜手握代码线的章节页",
+        "黑红漫画｜手握代码线的章节页",
+        "黑红漫画｜手握代码线的章节页",
+        "黑红漫画｜手握代码线的章节页"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：原创手部抓取线束，线从手中向上分散；先让动作轮廓成立，再加一组短标题，字形和手指不要互相遮断。"
+      },
+      "search_aliases": [
+        "抓线比喻",
+        "章节主图",
+        "细高字",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c26-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c26",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c26",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c26",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 380.9,
+        "end": 384.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c27",
+      "film_id": "latepost",
+      "case_id": "latepost-c27",
+      "title": "群体发现接文件树与聊天反馈",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "06:24.300–06:44.067",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 384.3,
+        "end": 404.066667
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "将发现、材料位置和反馈分成三个步骤，形成有结果的小叙事。"
+      },
+      "observation": "红色会议群体中一张“我找到了”纸条出现，接到电脑文件树的局部定位，后面切白色聊天窗与单条表情反馈。",
+      "understanding": "将发现、材料位置和反馈分成三个步骤，形成有结果的小叙事。",
+      "scene": "需要发现过程、文件定位、反馈闭环来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：红色会议群体中一张“我找到了”纸条出现，接到电脑文件树的局部定位，后面切白色聊天窗与单条表情反馈。",
+      "visual_observations": {
+        "人物与物件造型": "红色会议群体中一张“我找到了”纸条出现，接到电脑文件树的局部定位，后面切白色聊天窗与单条表情反馈。",
+        "构图与空间": "红色会议群体中一张“我找到了”纸条出现，接到电脑文件树的局部定位，后面切白色聊天窗与单条表情反馈。",
+        "动效方式": "红色会议群体中一张“我找到了”纸条出现，接到电脑文件树的局部定位，后面切白色聊天窗与单条表情反馈。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。红色会议群体中一张“我找到了”纸条出现，接到电脑文件树的局部定位，后面切白色聊天窗与单条表情反馈。",
+        "转场与画面衔接": "红色会议群体中一张“我找到了”纸条出现，接到电脑文件树的局部定位，后面切白色聊天窗与单条表情反馈。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜群体发现接文件树与聊天反馈",
+        "黑红漫画｜群体发现接文件树与聊天反馈",
+        "黑红漫画｜群体发现接文件树与聊天反馈",
+        "黑红漫画｜群体发现接文件树与聊天反馈",
+        "黑红漫画｜群体发现接文件树与聊天反馈"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：群体中先给发现反应，再把准确文件位置放大，最后展示经核实的反馈或明确示意反馈；三个画面各只承担一项信息。"
+      },
+      "search_aliases": [
+        "发现过程",
+        "文件定位",
+        "反馈闭环",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c27-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c27",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c27",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c27",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 384.3,
+        "end": 404.066667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c28",
+      "film_id": "latepost",
+      "case_id": "latepost-c28",
+      "title": "群聊九宫格逐人补齐再转会议",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "06:47.700–06:57.033",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 407.7,
+        "end": 417.033333
+      },
+      "purpose_ids": [
+        "process",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把线上人数增长接到线下群体场面，增量和场景有对应。"
+      },
+      "observation": "显示器内头像格由少变多，填成更大的矩阵；随后转到人物围桌讨论，电脑窗口仍在前后段充当锚点。",
+      "understanding": "把线上人数增长接到线下群体场面，增量和场景有对应。",
+      "scene": "需要头像矩阵、线上到情景、增量来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：显示器内头像格由少变多，填成更大的矩阵；随后转到人物围桌讨论，电脑窗口仍在前后段充当锚点。",
+      "visual_observations": {
+        "人物与物件造型": "显示器内头像格由少变多，填成更大的矩阵；随后转到人物围桌讨论，电脑窗口仍在前后段充当锚点。",
+        "构图与空间": "显示器内头像格由少变多，填成更大的矩阵；随后转到人物围桌讨论，电脑窗口仍在前后段充当锚点。",
+        "动效方式": "显示器内头像格由少变多，填成更大的矩阵；随后转到人物围桌讨论，电脑窗口仍在前后段充当锚点。",
+        "运动节奏": "信息阶段按先后推进：显示器内头像格由少变多，填成更大的矩阵；随后转到人物围桌讨论，电脑窗口仍在前后段充当锚点。；正常速节奏与精确缓动仍待核。",
+        "转场与画面衔接": "显示器内头像格由少变多，填成更大的矩阵；随后转到人物围桌讨论，电脑窗口仍在前后段充当锚点。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜群聊九宫格逐人补齐再转会议",
+        "黑红漫画｜群聊九宫格逐人补齐再转会议",
+        "黑红漫画｜群聊九宫格逐人补齐再转会议",
+        "黑红漫画｜群聊九宫格逐人补齐再转会议",
+        "黑红漫画｜群聊九宫格逐人补齐再转会议"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：头像格按真实人数或明确示意逐项加入，最后用相近的群体构图接会议；不要凭网格个数推算未显示的实际人数。"
+      },
+      "search_aliases": [
+        "头像矩阵",
+        "线上到情景",
+        "增量",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c28-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c28",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c28",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c28",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 407.7,
+        "end": 417.033333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c29",
+      "film_id": "latepost",
+      "case_id": "latepost-c29",
+      "title": "文件与聊天双窗交接到空白记录",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "06:57.033–07:17.733",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 417.033333,
+        "end": 437.733333
+      },
+      "purpose_ids": [
+        "compare",
+        "process"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "在同一个容器里比较多份资料，最后让“缺失”也成为可见状态。"
+      },
+      "observation": "固定显示器里先文件目录，再聊天窗，局部代码卡压在聊天前；之后回到深色代码页，末尾大部分内容变成空屏。",
+      "understanding": "在同一个容器里比较多份资料，最后让“缺失”也成为可见状态。",
+      "scene": "需要多窗资料、空白状态、容器连续来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：固定显示器里先文件目录，再聊天窗，局部代码卡压在聊天前；之后回到深色代码页，末尾大部分内容变成空屏。",
+      "visual_observations": {
+        "构图与空间": "固定显示器里先文件目录，再聊天窗，局部代码卡压在聊天前；之后回到深色代码页，末尾大部分内容变成空屏。",
+        "动效方式": "固定显示器里先文件目录，再聊天窗，局部代码卡压在聊天前；之后回到深色代码页，末尾大部分内容变成空屏。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。固定显示器里先文件目录，再聊天窗，局部代码卡压在聊天前；之后回到深色代码页，末尾大部分内容变成空屏。",
+        "转场与画面衔接": "固定显示器里先文件目录，再聊天窗，局部代码卡压在聊天前；之后回到深色代码页，末尾大部分内容变成空屏。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜文件与聊天双窗交接到空白记录",
+        "黑红漫画｜文件与聊天双窗交接到空白记录",
+        "黑红漫画｜文件与聊天双窗交接到空白记录",
+        "黑红漫画｜文件与聊天双窗交接到空白记录"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：先列出资料A与B，前景只出现当前需要的局部；末端如果表达记录缺失，要明确显示缺失标记而不是把空白当证据。"
+      },
+      "search_aliases": [
+        "多窗资料",
+        "空白状态",
+        "容器连续",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c29-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c29",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c29",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c29",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 417.033333,
+        "end": 437.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c30",
+      "film_id": "latepost",
+      "case_id": "latepost-c30",
+      "title": "浅色办公室中的孤立红人和单格高亮",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "07:41.133–08:13.100",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 461.133333,
+        "end": 493.1
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "以相同的“少量强调色”跨情景与界面定位同一讨论对象。"
+      },
+      "observation": "大片灰白工位中出现少量红色人物；群体和单人近景交替，最后白色九宫格里只有一个头像格染红。",
+      "understanding": "以相同的“少量强调色”跨情景与界面定位同一讨论对象。",
+      "scene": "需要单人隔离、界面对应、少量红色来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：大片灰白工位中出现少量红色人物；群体和单人近景交替，最后白色九宫格里只有一个头像格染红。",
+      "visual_observations": {
+        "视觉风格": "黑灰场景、红白漫画人物和编辑式拼贴。大片灰白工位中出现少量红色人物；群体和单人近景交替，最后白色九宫格里只有一个头像格染红。",
+        "人物与物件造型": "大片灰白工位中出现少量红色人物；群体和单人近景交替，最后白色九宫格里只有一个头像格染红。",
+        "配色": "黑灰、白与红承担环境、主体及重点；原片有局部反色或金色金额，不把全片当一种配色。",
+        "构图与空间": "大片灰白工位中出现少量红色人物；群体和单人近景交替，最后白色九宫格里只有一个头像格染红。",
+        "动效方式": "大片灰白工位中出现少量红色人物；群体和单人近景交替，最后白色九宫格里只有一个头像格染红。",
+        "转场与画面衔接": "大片灰白工位中出现少量红色人物；群体和单人近景交替，最后白色九宫格里只有一个头像格染红。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红漫画｜浅色办公室中的孤立红人和单格高亮",
+        "灰阶主体与强调色｜漫画和折面分支",
+        "黑红漫画｜浅色办公室中的孤立红人和单格高亮",
+        "黑红漫画｜浅色办公室中的孤立红人和单格高亮",
+        "黑红漫画｜浅色办公室中的孤立红人和单格高亮",
+        "黑红漫画｜浅色办公室中的孤立红人和单格高亮",
+        "黑红漫画｜浅色办公室中的孤立红人和单格高亮"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：先用群体浅灰与单人强调色建立图例，再转到同规则头像矩阵；界面与情景用相同标识，但不同人物的真实身份不混同。"
+      },
+      "search_aliases": [
+        "单人隔离",
+        "界面对应",
+        "少量红色",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c30-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c30",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c30",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c30",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 461.133333,
+        "end": 493.1,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c31",
+      "film_id": "latepost",
+      "case_id": "latepost-c31",
+      "title": "红色细线缠绕身体与压力词累积",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "09:03.667–09:14.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 543.666667,
+        "end": 554
+      },
+      "purpose_ids": [
+        "fun",
+        "explain"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把多重压力变成逐层束缚的可见结构，文字给每层压力命名。"
+      },
+      "observation": "侧身漫画人物身前和身后交错穿过大量红色细线，白色短标签在胸侧逐条增加；主体轮廓仍清楚。",
+      "understanding": "把多重压力变成逐层束缚的可见结构，文字给每层压力命名。",
+      "scene": "需要细线束缚、压力累积、前后遮挡来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：侧身漫画人物身前和身后交错穿过大量红色细线，白色短标签在胸侧逐条增加；主体轮廓仍清楚。",
+      "visual_observations": {
+        "视觉风格": "黑灰场景、红白漫画人物和编辑式拼贴。侧身漫画人物身前和身后交错穿过大量红色细线，白色短标签在胸侧逐条增加；主体轮廓仍清楚。",
+        "人物与物件造型": "侧身漫画人物身前和身后交错穿过大量红色细线，白色短标签在胸侧逐条增加；主体轮廓仍清楚。",
+        "构图与空间": "侧身漫画人物身前和身后交错穿过大量红色细线，白色短标签在胸侧逐条增加；主体轮廓仍清楚。",
+        "动效方式": "侧身漫画人物身前和身后交错穿过大量红色细线，白色短标签在胸侧逐条增加；主体轮廓仍清楚。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。侧身漫画人物身前和身后交错穿过大量红色细线，白色短标签在胸侧逐条增加；主体轮廓仍清楚。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "黑红漫画｜红色细线缠绕身体与压力词累积",
+        "黑红漫画｜红色细线缠绕身体与压力词累积",
+        "黑红漫画｜红色细线缠绕身体与压力词累积",
+        "黑红漫画｜红色细线缠绕身体与压力词累积",
+        "黑红漫画｜红色细线缠绕身体与压力词累积"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定A｜黑红漫画情景】竖屏或按项目画幅重排；黑灰办公空间为底，灰白漫画人物作中性角色，当前主体用一种红色强调。人物、电脑、工牌、纸张与引语条有固定比例和归属；前景人物、中层资料、后层环境分清。每次变化必须新增信息，读完再转场。文字后期排版；素材和引语改成新作准确资料。此为新作设计，不是原片工程参数；不设计声音。\n本段适配：先保留人物姿态，再让线从画外跨过身体前后层；每层只配一个来源明确的短词，控制密度，避免完全遮脸或变成无意义光效。"
+      },
+      "search_aliases": [
+        "细线束缚",
+        "压力累积",
+        "前后遮挡",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c31-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c31",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c31",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c31",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 543.666667,
+        "end": 554,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c32",
+      "film_id": "latepost",
+      "case_id": "latepost-c32",
+      "title": "人群接大脑、输送带与红色接口",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "10:14.000–10:43.233",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 614,
+        "end": 643.233333
+      },
+      "purpose_ids": [
+        "explain",
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一脑形符号在“输入、批量、接入”几个关系中复用，抽象机制变成可见过程。"
+      },
+      "observation": "白色发光脑位于上方，细线连接下方红色群体；画面再换到密集人群、斜向输送带，最后脑轮廓周围与内部加入多个红色接口形状。",
+      "understanding": "同一脑形符号在“输入、批量、接入”几个关系中复用，抽象机制变成可见过程。",
+      "scene": "需要机制比喻、大脑母题、输送带来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：白色发光脑位于上方，细线连接下方红色群体；画面再换到密集人群、斜向输送带，最后脑轮廓周围与内部加入多个红色接口形状。",
+      "visual_observations": {
+        "视觉风格": "黑红机制物件、发光通路与资料拼贴。白色发光脑位于上方，细线连接下方红色群体；画面再换到密集人群、斜向输送带，最后脑轮廓周围与内部加入多个红色接口形状。",
+        "人物与物件造型": "白色发光脑位于上方，细线连接下方红色群体；画面再换到密集人群、斜向输送带，最后脑轮廓周围与内部加入多个红色接口形状。",
+        "配色": "黑灰、白与红承担环境、主体及重点；原片有局部反色或金色金额，不把全片当一种配色。",
+        "构图与空间": "白色发光脑位于上方，细线连接下方红色群体；画面再换到密集人群、斜向输送带，最后脑轮廓周围与内部加入多个红色接口形状。",
+        "动效方式": "白色发光脑位于上方，细线连接下方红色群体；画面再换到密集人群、斜向输送带，最后脑轮廓周围与内部加入多个红色接口形状。",
+        "转场与画面衔接": "白色发光脑位于上方，细线连接下方红色群体；画面再换到密集人群、斜向输送带，最后脑轮廓周围与内部加入多个红色接口形状。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红机制｜人群接大脑、输送带与红色接口",
+        "黑红机制｜人群接大脑、输送带与红色接口",
+        "黑红机制｜人群接大脑、输送带与红色接口",
+        "黑红机制｜人群接大脑、输送带与红色接口",
+        "黑红机制｜人群接大脑、输送带与红色接口",
+        "物件比喻把机制变成可见关系",
+        "黑红机制｜人群接大脑、输送带与红色接口"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定B｜黑红机制拼贴】黑底留出负空间，灰白核心物件与少量红色通路统一视觉；大脑、建筑、平台、钱币等只作为明确解释过的比喻。先建立两端与方向，再增加节点或层级，最后给摘要。文字、数据和图例后期合成；精确数值用真实资料。不设计声音。\n本段适配：先定义脑形主对象和输入角色，连线从来源指向接收端；批量阶段用阵列或输送带，接口只在解释接入时出现；保留每步箭头方向，勿把比喻写成真实脑机制。"
+      },
+      "search_aliases": [
+        "机制比喻",
+        "大脑母题",
+        "输送带",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c32-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c32",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c32",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c32",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 614,
+        "end": 643.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c33",
+      "film_id": "latepost",
+      "case_id": "latepost-c33",
+      "title": "上下双脑与连接通路",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "10:52.000–11:01.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 652,
+        "end": 661
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "通过位置和颜色区分两端角色，连接表达输入或转化关系。"
+      },
+      "observation": "上方红脑、下方白色发光脑上下排列，红色通路在两者之间连接，前景叠大字号关键词，局部再切回受访者。",
+      "understanding": "通过位置和颜色区分两端角色，连接表达输入或转化关系。",
+      "scene": "需要双主体、上下关系、发光连线来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：上方红脑、下方白色发光脑上下排列，红色通路在两者之间连接，前景叠大字号关键词，局部再切回受访者。",
+      "visual_observations": {
+        "视觉风格": "黑红机制物件、发光通路与资料拼贴。上方红脑、下方白色发光脑上下排列，红色通路在两者之间连接，前景叠大字号关键词，局部再切回受访者。",
+        "人物与物件造型": "上方红脑、下方白色发光脑上下排列，红色通路在两者之间连接，前景叠大字号关键词，局部再切回受访者。",
+        "配色": "黑灰、白与红承担环境、主体及重点；原片有局部反色或金色金额，不把全片当一种配色。",
+        "构图与空间": "上方红脑、下方白色发光脑上下排列，红色通路在两者之间连接，前景叠大字号关键词，局部再切回受访者。",
+        "动效方式": "上方红脑、下方白色发光脑上下排列，红色通路在两者之间连接，前景叠大字号关键词，局部再切回受访者。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。上方红脑、下方白色发光脑上下排列，红色通路在两者之间连接，前景叠大字号关键词，局部再切回受访者。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "黑红机制｜上下双脑与连接通路",
+        "黑红机制｜上下双脑与连接通路",
+        "黑红机制｜上下双脑与连接通路",
+        "黑红机制｜上下双脑与连接通路",
+        "黑红机制｜上下双脑与连接通路",
+        "黑红机制｜上下双脑与连接通路"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定B｜黑红机制拼贴】黑底留出负空间，灰白核心物件与少量红色通路统一视觉；大脑、建筑、平台、钱币等只作为明确解释过的比喻。先建立两端与方向，再增加节点或层级，最后给摘要。文字、数据和图例后期合成；精确数值用真实资料。不设计声音。\n本段适配：先给上下两端标注准确名称，按所需方向建立通路；最后再加简短结论，避免线、脑纹理和大字同时抢最高对比。"
+      },
+      "search_aliases": [
+        "双主体",
+        "上下关系",
+        "发光连线",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c33-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c33",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c33",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c33",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 652,
+        "end": 661,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c34",
+      "film_id": "latepost",
+      "case_id": "latepost-c34",
+      "title": "灰阶采访肖像上的红色引用条",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "11:14.000–11:28.433",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 674,
+        "end": 688.433333
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物负责“谁在说”，色条负责当前判断，资料页负责后续依据。"
+      },
+      "observation": "灰阶西装人物位于书架或办公室前，红色横条在胸前展开，白色引语从短句变成长句；之后交给深色资料页。",
+      "understanding": "人物负责“谁在说”，色条负责当前判断，资料页负责后续依据。",
+      "scene": "需要灰阶人物、红底引语、资料接管来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：灰阶西装人物位于书架或办公室前，红色横条在胸前展开，白色引语从短句变成长句；之后交给深色资料页。",
+      "visual_observations": {
+        "视觉风格": "黑红机制物件、发光通路与资料拼贴。灰阶西装人物位于书架或办公室前，红色横条在胸前展开，白色引语从短句变成长句；之后交给深色资料页。",
+        "人物与物件造型": "灰阶西装人物位于书架或办公室前，红色横条在胸前展开，白色引语从短句变成长句；之后交给深色资料页。",
+        "配色": "黑灰、白与红承担环境、主体及重点；原片有局部反色或金色金额，不把全片当一种配色。",
+        "构图与空间": "灰阶西装人物位于书架或办公室前，红色横条在胸前展开，白色引语从短句变成长句；之后交给深色资料页。",
+        "动效方式": "灰阶西装人物位于书架或办公室前，红色横条在胸前展开，白色引语从短句变成长句；之后交给深色资料页。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。灰阶西装人物位于书架或办公室前，红色横条在胸前展开，白色引语从短句变成长句；之后交给深色资料页。",
+        "转场与画面衔接": "灰阶西装人物位于书架或办公室前，红色横条在胸前展开，白色引语从短句变成长句；之后交给深色资料页。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红机制｜灰阶采访肖像上的红色引用条",
+        "黑红机制｜灰阶采访肖像上的红色引用条",
+        "黑红机制｜灰阶采访肖像上的红色引用条",
+        "黑红机制｜灰阶采访肖像上的红色引用条",
+        "黑红机制｜灰阶采访肖像上的红色引用条",
+        "黑红机制｜灰阶采访肖像上的红色引用条",
+        "黑红机制｜灰阶采访肖像上的红色引用条"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定B｜黑红机制拼贴】黑底留出负空间，灰白核心物件与少量红色通路统一视觉；大脑、建筑、平台、钱币等只作为明确解释过的比喻。先建立两端与方向，再增加节点或层级，最后给摘要。文字、数据和图例后期合成；精确数值用真实资料。不设计声音。\n本段适配：人物肖像保留灰阶，引用条避开面部和手部；姓名与职务独立小号，原话准确后再断句，引用结束让资料页接管。"
+      },
+      "search_aliases": [
+        "灰阶人物",
+        "红底引语",
+        "资料接管",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c34-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c34",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c34",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c34",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 674,
+        "end": 688.433333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c35",
+      "film_id": "latepost",
+      "case_id": "latepost-c35",
+      "title": "数据长卷从目录到红色关键词墙",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "11:28.433–11:57.900",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 688.433333,
+        "end": 717.9
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先建立信息量，再抽取关键词，最后用短结论压缩密集阅读。"
+      },
+      "observation": "多份深色文档组成纵向长卷，中央剪影双手朝前，手边发光；人物退去后继续展示整页资料，红色大词逐项铺上，再收敛成“冰山一角”。",
+      "understanding": "先建立信息量，再抽取关键词，最后用短结论压缩密集阅读。",
+      "scene": "需要资料长卷、关键词墙、密集到摘要来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：多份深色文档组成纵向长卷，中央剪影双手朝前，手边发光；人物退去后继续展示整页资料，红色大词逐项铺上，再收敛成“冰山一角”。",
+      "visual_observations": {
+        "视觉风格": "黑红机制物件、发光通路与资料拼贴。多份深色文档组成纵向长卷，中央剪影双手朝前，手边发光；人物退去后继续展示整页资料，红色大词逐项铺上，再收敛成“冰山一角”。",
+        "构图与空间": "多份深色文档组成纵向长卷，中央剪影双手朝前，手边发光；人物退去后继续展示整页资料，红色大词逐项铺上，再收敛成“冰山一角”。",
+        "动效方式": "多份深色文档组成纵向长卷，中央剪影双手朝前，手边发光；人物退去后继续展示整页资料，红色大词逐项铺上，再收敛成“冰山一角”。",
+        "运动节奏": "信息阶段按先后推进：多份深色文档组成纵向长卷，中央剪影双手朝前，手边发光；人物退去后继续展示整页资料，红色大词逐项铺上，再收敛成“冰山一角”。；正常速节奏与精确缓动仍待核。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。多份深色文档组成纵向长卷，中央剪影双手朝前，手边发光；人物退去后继续展示整页资料，红色大词逐项铺上，再收敛成“冰山一角”。",
+        "转场与画面衔接": "多份深色文档组成纵向长卷，中央剪影双手朝前，手边发光；人物退去后继续展示整页资料，红色大词逐项铺上，再收敛成“冰山一角”。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红机制｜数据长卷从目录到红色关键词墙",
+        "黑红机制｜数据长卷从目录到红色关键词墙",
+        "黑红机制｜数据长卷从目录到红色关键词墙",
+        "黑红机制｜数据长卷从目录到红色关键词墙",
+        "黑红机制｜数据长卷从目录到红色关键词墙",
+        "黑红机制｜数据长卷从目录到红色关键词墙"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定B｜黑红机制拼贴】黑底留出负空间，灰白核心物件与少量红色通路统一视觉；大脑、建筑、平台、钱币等只作为明确解释过的比喻。先建立两端与方向，再增加节点或层级，最后给摘要。文字、数据和图例后期合成；精确数值用真实资料。不设计声音。\n本段适配：资料总览、当前局部、摘要结论分三步；关键词不得遮掉出处，最后撤去词墙只保留一个总结，长卷缩放不当作真实摄影机。"
+      },
+      "search_aliases": [
+        "资料长卷",
+        "关键词墙",
+        "密集到摘要",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c35-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c35",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c35",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c35",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 688.433333,
+        "end": 717.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c36",
+      "film_id": "latepost",
+      "case_id": "latepost-c36",
+      "title": "抽象通路接到数据数量场",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "12:28.000–12:39.267",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 748,
+        "end": 759.266667
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先用极简位置给数值落点，再用阵列解释规模。"
+      },
+      "observation": "双脑连接画面之后，黑场中一条横向亮线和红色价格标签出现；随后背景扩展为密集文字或数据点，数值标签保持前景。",
+      "understanding": "先用极简位置给数值落点，再用阵列解释规模。",
+      "scene": "需要数值落点、数据阵列、规模来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：双脑连接画面之后，黑场中一条横向亮线和红色价格标签出现；随后背景扩展为密集文字或数据点，数值标签保持前景。",
+      "visual_observations": {
+        "配色": "黑灰、白与红承担环境、主体及重点；原片有局部反色或金色金额，不把全片当一种配色。",
+        "构图与空间": "双脑连接画面之后，黑场中一条横向亮线和红色价格标签出现；随后背景扩展为密集文字或数据点，数值标签保持前景。",
+        "动效方式": "双脑连接画面之后，黑场中一条横向亮线和红色价格标签出现；随后背景扩展为密集文字或数据点，数值标签保持前景。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。双脑连接画面之后，黑场中一条横向亮线和红色价格标签出现；随后背景扩展为密集文字或数据点，数值标签保持前景。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "黑红机制｜抽象通路接到数据数量场",
+        "黑红机制｜抽象通路接到数据数量场",
+        "黑红机制｜抽象通路接到数据数量场",
+        "黑红机制｜抽象通路接到数据数量场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定B｜黑红机制拼贴】黑底留出负空间，灰白核心物件与少量红色通路统一视觉；大脑、建筑、平台、钱币等只作为明确解释过的比喻。先建立两端与方向，再增加节点或层级，最后给摘要。文字、数据和图例后期合成；精确数值用真实资料。不设计声音。\n本段适配：一个数据先单独出现并写单位；背景阵列逐步加入说明样本量，前景保留主值；装饰点阵与严格数量编码分开标记。"
+      },
+      "search_aliases": [
+        "数值落点",
+        "数据阵列",
+        "规模",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c36-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c36",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c36",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c36",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 748,
+        "end": 759.266667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c37",
+      "film_id": "latepost",
+      "case_id": "latepost-c37",
+      "title": "资料屏、分流连线、上升箭头与脑剖层",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "13:01.267–13:21.900",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 781.266667,
+        "end": 801.9
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从信息类别、分配路径走到价值与深层结构，同一红线母题连接复杂话题。"
+      },
+      "observation": "多块信息屏围绕人群，接到一人向多方向分流的红线；上升箭头与大字之后，白脑抬到上半部，下方出现层层脑沟般的红灰结构。",
+      "understanding": "从信息类别、分配路径走到价值与深层结构，同一红线母题连接复杂话题。",
+      "scene": "需要信息分流、增长比喻、上下剖层来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：多块信息屏围绕人群，接到一人向多方向分流的红线；上升箭头与大字之后，白脑抬到上半部，下方出现层层脑沟般的红灰结构。",
+      "visual_observations": {
+        "视觉风格": "黑红机制物件、发光通路与资料拼贴。多块信息屏围绕人群，接到一人向多方向分流的红线；上升箭头与大字之后，白脑抬到上半部，下方出现层层脑沟般的红灰结构。",
+        "人物与物件造型": "多块信息屏围绕人群，接到一人向多方向分流的红线；上升箭头与大字之后，白脑抬到上半部，下方出现层层脑沟般的红灰结构。",
+        "构图与空间": "多块信息屏围绕人群，接到一人向多方向分流的红线；上升箭头与大字之后，白脑抬到上半部，下方出现层层脑沟般的红灰结构。",
+        "动效方式": "多块信息屏围绕人群，接到一人向多方向分流的红线；上升箭头与大字之后，白脑抬到上半部，下方出现层层脑沟般的红灰结构。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。多块信息屏围绕人群，接到一人向多方向分流的红线；上升箭头与大字之后，白脑抬到上半部，下方出现层层脑沟般的红灰结构。",
+        "转场与画面衔接": "多块信息屏围绕人群，接到一人向多方向分流的红线；上升箭头与大字之后，白脑抬到上半部，下方出现层层脑沟般的红灰结构。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红机制｜资料屏、分流连线、上升箭头与脑剖层",
+        "黑红机制｜资料屏、分流连线、上升箭头与脑剖层",
+        "黑红机制｜资料屏、分流连线、上升箭头与脑剖层",
+        "黑红机制｜资料屏、分流连线、上升箭头与脑剖层",
+        "黑红机制｜资料屏、分流连线、上升箭头与脑剖层",
+        "黑红机制｜资料屏、分流连线、上升箭头与脑剖层"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定B｜黑红机制拼贴】黑底留出负空间，灰白核心物件与少量红色通路统一视觉；大脑、建筑、平台、钱币等只作为明确解释过的比喻。先建立两端与方向，再增加节点或层级，最后给摘要。文字、数据和图例后期合成；精确数值用真实资料。不设计声音。\n本段适配：一次只展示一种关系，屏幕分类完成后撤去多余资料，分流用清楚接收端，增长用经核实图表；剖层仅作为新作比喻，不能证明真实商业结构。"
+      },
+      "search_aliases": [
+        "信息分流",
+        "增长比喻",
+        "上下剖层",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c37-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c37",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c37",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c37",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 781.266667,
+        "end": 801.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c38",
+      "film_id": "latepost",
+      "case_id": "latepost-c38",
+      "title": "两端机构逐步长成网络与钱币高塔",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "13:21.900–13:51.200",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 801.9,
+        "end": 831.2
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "关系从两端发展到多级网络，复杂度随叙述增加，观众无需一次读完整图。"
+      },
+      "observation": "左右灰色建筑之间先建立红色通路，中间加入转接节点，下方逐步增加多组小建筑；上方层叠结构和下方钱币随信息增量累积，局部数字最后补入。",
+      "understanding": "关系从两端发展到多级网络，复杂度随叙述增加，观众无需一次读完整图。",
+      "scene": "需要关系网络、分支增长、层级累积来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：左右灰色建筑之间先建立红色通路，中间加入转接节点，下方逐步增加多组小建筑；上方层叠结构和下方钱币随信息增量累积，局部数字最后补入。",
+      "visual_observations": {
+        "视觉风格": "黑红机制物件、发光通路与资料拼贴。左右灰色建筑之间先建立红色通路，中间加入转接节点，下方逐步增加多组小建筑；上方层叠结构和下方钱币随信息增量累积，局部数字最后补入。",
+        "人物与物件造型": "左右灰色建筑之间先建立红色通路，中间加入转接节点，下方逐步增加多组小建筑；上方层叠结构和下方钱币随信息增量累积，局部数字最后补入。",
+        "配色": "黑灰、白与红承担环境、主体及重点；原片有局部反色或金色金额，不把全片当一种配色。",
+        "构图与空间": "左右灰色建筑之间先建立红色通路，中间加入转接节点，下方逐步增加多组小建筑；上方层叠结构和下方钱币随信息增量累积，局部数字最后补入。",
+        "动效方式": "左右灰色建筑之间先建立红色通路，中间加入转接节点，下方逐步增加多组小建筑；上方层叠结构和下方钱币随信息增量累积，局部数字最后补入。",
+        "运动节奏": "信息阶段按先后推进：左右灰色建筑之间先建立红色通路，中间加入转接节点，下方逐步增加多组小建筑；上方层叠结构和下方钱币随信息增量累积，局部数字最后补入。；正常速节奏与精确缓动仍待核。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。左右灰色建筑之间先建立红色通路，中间加入转接节点，下方逐步增加多组小建筑；上方层叠结构和下方钱币随信息增量累积，局部数字最后补入。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "黑红机制｜两端机构逐步长成网络与钱币高塔",
+        "黑红机制｜两端机构逐步长成网络与钱币高塔",
+        "黑红机制｜两端机构逐步长成网络与钱币高塔",
+        "黑红机制｜两端机构逐步长成网络与钱币高塔",
+        "黑红机制｜两端机构逐步长成网络与钱币高塔",
+        "物件比喻把机制变成可见关系",
+        "黑红机制｜两端机构逐步长成网络与钱币高塔",
+        "黑红机制｜两端机构逐步长成网络与钱币高塔"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定B｜黑红机制拼贴】黑底留出负空间，灰白核心物件与少量红色通路统一视觉；大脑、建筑、平台、钱币等只作为明确解释过的比喻。先建立两端与方向，再增加节点或层级，最后给摘要。文字、数据和图例后期合成；精确数值用真实资料。不设计声音。\n本段适配：先画两端主体，再加中转与支路；每层出现后保留阅读，沿同一坐标增长，数字只填已核对值，未知关系明确为示意。"
+      },
+      "search_aliases": [
+        "关系网络",
+        "分支增长",
+        "层级累积",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c38-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c38",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c38",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c38",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 801.9,
+        "end": 831.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c39",
+      "film_id": "latepost",
+      "case_id": "latepost-c39",
+      "title": "合同分流到权力台阶与金字塔",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "13:58.000–14:21.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 838,
+        "end": 861
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一线条语法贯穿分成、上下关系和层级，动作物件替代空泛形容。"
+      },
+      "observation": "白色合同悬在上方，红线向下分到多个端点；换成高低台阶上的两个人物，再接层叠平台，最后多人前景后背连出红线到外围钱币。",
+      "understanding": "同一线条语法贯穿分成、上下关系和层级，动作物件替代空泛形容。",
+      "scene": "需要合同分流、权力台阶、层级平台来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：白色合同悬在上方，红线向下分到多个端点；换成高低台阶上的两个人物，再接层叠平台，最后多人前景后背连出红线到外围钱币。",
+      "visual_observations": {
+        "视觉风格": "黑红机制物件、发光通路与资料拼贴。白色合同悬在上方，红线向下分到多个端点；换成高低台阶上的两个人物，再接层叠平台，最后多人前景后背连出红线到外围钱币。",
+        "人物与物件造型": "白色合同悬在上方，红线向下分到多个端点；换成高低台阶上的两个人物，再接层叠平台，最后多人前景后背连出红线到外围钱币。",
+        "构图与空间": "白色合同悬在上方，红线向下分到多个端点；换成高低台阶上的两个人物，再接层叠平台，最后多人前景后背连出红线到外围钱币。",
+        "动效方式": "白色合同悬在上方，红线向下分到多个端点；换成高低台阶上的两个人物，再接层叠平台，最后多人前景后背连出红线到外围钱币。",
+        "光影处理": "亮暗与阴影用于图层分离：白色合同悬在上方，红线向下分到多个端点；换成高低台阶上的两个人物，再接层叠平台，最后多人前景后背连出红线到外围钱币。；不反推灯位。",
+        "转场与画面衔接": "白色合同悬在上方，红线向下分到多个端点；换成高低台阶上的两个人物，再接层叠平台，最后多人前景后背连出红线到外围钱币。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑红机制｜合同分流到权力台阶与金字塔",
+        "黑红机制｜合同分流到权力台阶与金字塔",
+        "黑红机制｜合同分流到权力台阶与金字塔",
+        "黑红机制｜合同分流到权力台阶与金字塔",
+        "黑红机制｜合同分流到权力台阶与金字塔",
+        "黑红机制｜合同分流到权力台阶与金字塔"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定B｜黑红机制拼贴】黑底留出负空间，灰白核心物件与少量红色通路统一视觉；大脑、建筑、平台、钱币等只作为明确解释过的比喻。先建立两端与方向，再增加节点或层级，最后给摘要。文字、数据和图例后期合成；精确数值用真实资料。不设计声音。\n本段适配：合同、端点、人物和平台分别承担不同关系；新段切换时先换标签再接线，不让一个红线无解释地同时表示钱、数据和命令。"
+      },
+      "search_aliases": [
+        "合同分流",
+        "权力台阶",
+        "层级平台",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c39-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c39",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c39",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c39",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 838,
+        "end": 861,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c40",
+      "film_id": "latepost",
+      "case_id": "latepost-c40",
+      "title": "劳动阵列、信息屏墙与左右收益对照",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "14:34.000–15:10.133",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 874,
+        "end": 910.133333
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "重复表达规模，屏墙归纳工作类别，左右对照表达差异，三种任务各用一种构图。"
+      },
+      "observation": "大量灰阶工位沿纵深重复，信息屏墙上红标签逐项增加；接采访引用，再用左右工作画面对比，两个红色数值牌分别落在两侧。",
+      "understanding": "重复表达规模，屏墙归纳工作类别，左右对照表达差异，三种任务各用一种构图。",
+      "scene": "需要劳动阵列、类别屏墙、收益对照来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：大量灰阶工位沿纵深重复，信息屏墙上红标签逐项增加；接采访引用，再用左右工作画面对比，两个红色数值牌分别落在两侧。",
+      "visual_observations": {
+        "人物与物件造型": "大量灰阶工位沿纵深重复，信息屏墙上红标签逐项增加；接采访引用，再用左右工作画面对比，两个红色数值牌分别落在两侧。",
+        "配色": "黑灰、白与红承担环境、主体及重点；原片有局部反色或金色金额，不把全片当一种配色。",
+        "构图与空间": "大量灰阶工位沿纵深重复，信息屏墙上红标签逐项增加；接采访引用，再用左右工作画面对比，两个红色数值牌分别落在两侧。",
+        "动效方式": "大量灰阶工位沿纵深重复，信息屏墙上红标签逐项增加；接采访引用，再用左右工作画面对比，两个红色数值牌分别落在两侧。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。大量灰阶工位沿纵深重复，信息屏墙上红标签逐项增加；接采访引用，再用左右工作画面对比，两个红色数值牌分别落在两侧。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "黑红机制｜劳动阵列、信息屏墙与左右收益对照",
+        "黑红机制｜劳动阵列、信息屏墙与左右收益对照",
+        "黑红机制｜劳动阵列、信息屏墙与左右收益对照",
+        "黑红机制｜劳动阵列、信息屏墙与左右收益对照",
+        "黑红机制｜劳动阵列、信息屏墙与左右收益对照"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定B｜黑红机制拼贴】黑底留出负空间，灰白核心物件与少量红色通路统一视觉；大脑、建筑、平台、钱币等只作为明确解释过的比喻。先建立两端与方向，再增加节点或层级，最后给摘要。文字、数据和图例后期合成；精确数值用真实资料。不设计声音。\n本段适配：阵列只说明大量，类别逐项高亮，比较数据单独做左右同尺度版式；来源、口径与单位写在数值附近，不沿用原片未核实金额。"
+      },
+      "search_aliases": [
+        "劳动阵列",
+        "类别屏墙",
+        "收益对照",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c40-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c40",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c40",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c40",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 874,
+        "end": 910.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c41",
+      "film_id": "latepost",
+      "case_id": "latepost-c41",
+      "title": "第二套栏目外框与模型采访索引",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "15:54.633–16:28.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 954.633333,
+        "end": 988
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "外框统一来源不同的画面；人物模型仅作讲述与案例索引。"
+      },
+      "observation": "画面切成“知危”外框，中部是正方形内容窗，下方白条摘要与常驻题目；实拍屏幕、聊天界面、小白人姓名牌及多人采访卡按顺序出现。",
+      "understanding": "外框统一来源不同的画面；人物模型仅作讲述与案例索引。",
+      "scene": "需要栏目外框、模型索引、方形内容窗来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：画面切成“知危”外框，中部是正方形内容窗，下方白条摘要与常驻题目；实拍屏幕、聊天界面、小白人姓名牌及多人采访卡按顺序出现。",
+      "visual_observations": {
+        "视觉风格": "灰白微缩模型、办公情景与平面界面组合。画面切成“知危”外框，中部是正方形内容窗，下方白条摘要与常驻题目；实拍屏幕、聊天界面、小白人姓名牌及多人采访卡按顺序出现。",
+        "人物与物件造型": "画面切成“知危”外框，中部是正方形内容窗，下方白条摘要与常驻题目；实拍屏幕、聊天界面、小白人姓名牌及多人采访卡按顺序出现。",
+        "配色": "后段灰白为底，强调色按本段对象分配，具体以源帧为准。",
+        "构图与空间": "画面切成“知危”外框，中部是正方形内容窗，下方白条摘要与常驻题目；实拍屏幕、聊天界面、小白人姓名牌及多人采访卡按顺序出现。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。画面切成“知危”外框，中部是正方形内容窗，下方白条摘要与常驻题目；实拍屏幕、聊天界面、小白人姓名牌及多人采访卡按顺序出现。",
+        "转场与画面衔接": "画面切成“知危”外框，中部是正方形内容窗，下方白条摘要与常驻题目；实拍屏幕、聊天界面、小白人姓名牌及多人采访卡按顺序出现。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "灰白办公｜第二套栏目外框与模型采访索引",
+        "灰白办公｜第二套栏目外框与模型采访索引",
+        "模型人物索引与真实资料分工",
+        "灰白办公｜第二套栏目外框与模型采访索引",
+        "灰白办公｜第二套栏目外框与模型采访索引",
+        "灰白办公｜第二套栏目外框与模型采访索引",
+        "灰白办公｜第二套栏目外框与模型采访索引"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：新作设计自己的栏目框，中央固定内容窗，底部摘要另层；人物模型与真实素材分工，引用换源时标注，勿把前一段黑红漫画套入这一套。"
+      },
+      "search_aliases": [
+        "栏目外框",
+        "模型索引",
+        "方形内容窗",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c41-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c41",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c41",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c41",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 954.633333,
+        "end": 988,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c42",
+      "film_id": "latepost",
+      "case_id": "latepost-c42",
+      "title": "蓝色操作人物到关系流程图",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "16:30.000–16:44.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 990,
+        "end": 1004
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "情景先交代角色，流程把具体工作拆成节点，最后回到当前结果。"
+      },
+      "observation": "蓝色坐姿人物在电脑前，灰白站立人物位于桌对面，姓名牌补入；之后转白底流程图，节点和连线从少量扩展成密集关系，再聚焦一张任务卡。",
+      "understanding": "情景先交代角色，流程把具体工作拆成节点，最后回到当前结果。",
+      "scene": "需要情景到流程、节点展开、任务聚焦来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：蓝色坐姿人物在电脑前，灰白站立人物位于桌对面，姓名牌补入；之后转白底流程图，节点和连线从少量扩展成密集关系，再聚焦一张任务卡。",
+      "visual_observations": {
+        "视觉风格": "灰白微缩模型、办公情景与平面界面组合。蓝色坐姿人物在电脑前，灰白站立人物位于桌对面，姓名牌补入；之后转白底流程图，节点和连线从少量扩展成密集关系，再聚焦一张任务卡。",
+        "人物与物件造型": "蓝色坐姿人物在电脑前，灰白站立人物位于桌对面，姓名牌补入；之后转白底流程图，节点和连线从少量扩展成密集关系，再聚焦一张任务卡。",
+        "构图与空间": "蓝色坐姿人物在电脑前，灰白站立人物位于桌对面，姓名牌补入；之后转白底流程图，节点和连线从少量扩展成密集关系，再聚焦一张任务卡。",
+        "动效方式": "蓝色坐姿人物在电脑前，灰白站立人物位于桌对面，姓名牌补入；之后转白底流程图，节点和连线从少量扩展成密集关系，再聚焦一张任务卡。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。蓝色坐姿人物在电脑前，灰白站立人物位于桌对面，姓名牌补入；之后转白底流程图，节点和连线从少量扩展成密集关系，再聚焦一张任务卡。",
+        "转场与画面衔接": "蓝色坐姿人物在电脑前，灰白站立人物位于桌对面，姓名牌补入；之后转白底流程图，节点和连线从少量扩展成密集关系，再聚焦一张任务卡。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "灰白办公｜蓝色操作人物到关系流程图",
+        "灰白办公｜蓝色操作人物到关系流程图",
+        "灰白办公｜蓝色操作人物到关系流程图",
+        "灰白办公｜蓝色操作人物到关系流程图",
+        "灰白办公｜蓝色操作人物到关系流程图",
+        "灰白办公｜蓝色操作人物到关系流程图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：先摆清操作者、工具与访谈者的位置；流程按真实步骤逐项展开，完成后缩回当前任务，保留入口和结果，避免把所有节点同时塞入。"
+      },
+      "search_aliases": [
+        "情景到流程",
+        "节点展开",
+        "任务聚焦",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c42-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c42",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c42",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c42",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 990,
+        "end": 1004,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c43",
+      "film_id": "latepost",
+      "case_id": "latepost-c43",
+      "title": "资料日历缩成两张日卡",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "16:56.000–17:02.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 1016,
+        "end": 1022
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用数量压缩和日历容器说明用时变化，信息落在具体物件上。"
+      },
+      "observation": "浅色透视平面散布资料小卡，上方出现一排月日历；后段只留下两张较大的日卡与少量资料。",
+      "understanding": "用数量压缩和日历容器说明用时变化，信息落在具体物件上。",
+      "scene": "需要日历比喻、时间压缩、资料卡来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：浅色透视平面散布资料小卡，上方出现一排月日历；后段只留下两张较大的日卡与少量资料。",
+      "visual_observations": {
+        "人物与物件造型": "浅色透视平面散布资料小卡，上方出现一排月日历；后段只留下两张较大的日卡与少量资料。",
+        "构图与空间": "浅色透视平面散布资料小卡，上方出现一排月日历；后段只留下两张较大的日卡与少量资料。",
+        "动效方式": "浅色透视平面散布资料小卡，上方出现一排月日历；后段只留下两张较大的日卡与少量资料。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。浅色透视平面散布资料小卡，上方出现一排月日历；后段只留下两张较大的日卡与少量资料。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "灰白办公｜资料日历缩成两张日卡",
+        "灰白办公｜资料日历缩成两张日卡",
+        "灰白办公｜资料日历缩成两张日卡",
+        "灰白办公｜资料日历缩成两张日卡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：将经核对的前后耗时分别装进日历卡；先给完整时间范围，再收拢为少量工作日，保留“示意”与单位说明，别让卡片个数冒充精确时长。"
+      },
+      "search_aliases": [
+        "日历比喻",
+        "时间压缩",
+        "资料卡",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c43-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c43",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c43",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c43",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 1016,
+        "end": 1022,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c44",
+      "film_id": "latepost",
+      "case_id": "latepost-c44",
+      "title": "人物引语切到棋子团队与外圈",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "17:12.000–17:25.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 1032,
+        "end": 1045
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从个人话语转到团队结构，用颜色和圈的范围区分“人员”和“覆盖面”。"
+      },
+      "observation": "灰白人物旁先出现气泡；白底上多个灰色棋子围着红色中心，外围棋子逐步变深，后段队伍缩小，红色大圆包住更大范围。",
+      "understanding": "从个人话语转到团队结构，用颜色和圈的范围区分“人员”和“覆盖面”。",
+      "scene": "需要棋子团队、范围圆、个人到组织来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：灰白人物旁先出现气泡；白底上多个灰色棋子围着红色中心，外围棋子逐步变深，后段队伍缩小，红色大圆包住更大范围。",
+      "visual_observations": {
+        "视觉风格": "灰白微缩模型、办公情景与平面界面组合。灰白人物旁先出现气泡；白底上多个灰色棋子围着红色中心，外围棋子逐步变深，后段队伍缩小，红色大圆包住更大范围。",
+        "人物与物件造型": "灰白人物旁先出现气泡；白底上多个灰色棋子围着红色中心，外围棋子逐步变深，后段队伍缩小，红色大圆包住更大范围。",
+        "配色": "后段灰白为底，强调色按本段对象分配，具体以源帧为准。",
+        "构图与空间": "灰白人物旁先出现气泡；白底上多个灰色棋子围着红色中心，外围棋子逐步变深，后段队伍缩小，红色大圆包住更大范围。",
+        "动效方式": "灰白人物旁先出现气泡；白底上多个灰色棋子围着红色中心，外围棋子逐步变深，后段队伍缩小，红色大圆包住更大范围。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。灰白人物旁先出现气泡；白底上多个灰色棋子围着红色中心，外围棋子逐步变深，后段队伍缩小，红色大圆包住更大范围。",
+        "转场与画面衔接": "灰白人物旁先出现气泡；白底上多个灰色棋子围着红色中心，外围棋子逐步变深，后段队伍缩小，红色大圆包住更大范围。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "灰白办公｜人物引语切到棋子团队与外圈",
+        "灰白办公｜人物引语切到棋子团队与外圈",
+        "灰白办公｜人物引语切到棋子团队与外圈",
+        "灰白办公｜人物引语切到棋子团队与外圈",
+        "灰白办公｜人物引语切到棋子团队与外圈",
+        "灰白办公｜人物引语切到棋子团队与外圈",
+        "灰白办公｜人物引语切到棋子团队与外圈"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：个人引语结束再上团队图，锁定棋子数量；先改变选中人员颜色，再画外圈，明确圈表示范围而非人数，不能偷换数据含义。"
+      },
+      "search_aliases": [
+        "棋子团队",
+        "范围圆",
+        "个人到组织",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c44-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c44",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c44",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c44",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 1032,
+        "end": 1045,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c45",
+      "film_id": "latepost",
+      "case_id": "latepost-c45",
+      "title": "分段条缩短后新增更多项目",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "17:25.000–17:36.033",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 1045,
+        "end": 1056.033333
+      },
+      "purpose_ids": [
+        "compare",
+        "process"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先看单个任务的结构变化，再看项目总量增多，因果分两步。"
+      },
+      "observation": "几条横向任务条先以黑灰分段逐步填满，后段灰色部分缩短，红色尾段更明显，随后行数增加，形成更多条目。",
+      "understanding": "先看单个任务的结构变化，再看项目总量增多，因果分两步。",
+      "scene": "需要任务分段、耗时对照、增行来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：几条横向任务条先以黑灰分段逐步填满，后段灰色部分缩短，红色尾段更明显，随后行数增加，形成更多条目。",
+      "visual_observations": {
+        "配色": "后段灰白为底，强调色按本段对象分配，具体以源帧为准。",
+        "构图与空间": "几条横向任务条先以黑灰分段逐步填满，后段灰色部分缩短，红色尾段更明显，随后行数增加，形成更多条目。",
+        "动效方式": "几条横向任务条先以黑灰分段逐步填满，后段灰色部分缩短，红色尾段更明显，随后行数增加，形成更多条目。",
+        "运动节奏": "信息阶段按先后推进：几条横向任务条先以黑灰分段逐步填满，后段灰色部分缩短，红色尾段更明显，随后行数增加，形成更多条目。；正常速节奏与精确缓动仍待核。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。几条横向任务条先以黑灰分段逐步填满，后段灰色部分缩短，红色尾段更明显，随后行数增加，形成更多条目。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "灰白办公｜分段条缩短后新增更多项目",
+        "灰白办公｜分段条缩短后新增更多项目",
+        "灰白办公｜分段条缩短后新增更多项目",
+        "灰白办公｜分段条缩短后新增更多项目",
+        "灰白办公｜分段条缩短后新增更多项目"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：固定任务行和图例，先说明各段含义，缩短相应耗时段后再新增行；原片为示意图，新作若报告真实效率需用真实数据。"
+      },
+      "search_aliases": [
+        "任务分段",
+        "耗时对照",
+        "增行",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c45-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c45",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c45",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c45",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 1045,
+        "end": 1056.033333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c46",
+      "film_id": "latepost",
+      "case_id": "latepost-c46",
+      "title": "个人团队组织三平台再到办公室",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "17:36.033–17:54.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 1056.033333,
+        "end": 1074
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "概念从个人到组织逐级扩展，模型场景给抽象层级一个具体落点。"
+      },
+      "observation": "白色人物旁出现“组织提效”标题和短标签，之后一个红棋子平台、一个团队平台和一个组织平台横向排开，接到完整微缩办公室。",
+      "understanding": "概念从个人到组织逐级扩展，模型场景给抽象层级一个具体落点。",
+      "scene": "需要三个层级、模型平台、微缩办公室来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：白色人物旁出现“组织提效”标题和短标签，之后一个红棋子平台、一个团队平台和一个组织平台横向排开，接到完整微缩办公室。",
+      "visual_observations": {
+        "视觉风格": "灰白微缩模型、办公情景与平面界面组合。白色人物旁出现“组织提效”标题和短标签，之后一个红棋子平台、一个团队平台和一个组织平台横向排开，接到完整微缩办公室。",
+        "人物与物件造型": "白色人物旁出现“组织提效”标题和短标签，之后一个红棋子平台、一个团队平台和一个组织平台横向排开，接到完整微缩办公室。",
+        "构图与空间": "白色人物旁出现“组织提效”标题和短标签，之后一个红棋子平台、一个团队平台和一个组织平台横向排开，接到完整微缩办公室。",
+        "动效方式": "白色人物旁出现“组织提效”标题和短标签，之后一个红棋子平台、一个团队平台和一个组织平台横向排开，接到完整微缩办公室。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。白色人物旁出现“组织提效”标题和短标签，之后一个红棋子平台、一个团队平台和一个组织平台横向排开，接到完整微缩办公室。",
+        "转场与画面衔接": "白色人物旁出现“组织提效”标题和短标签，之后一个红棋子平台、一个团队平台和一个组织平台横向排开，接到完整微缩办公室。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "灰白办公｜个人团队组织三平台再到办公室",
+        "灰白办公｜个人团队组织三平台再到办公室",
+        "灰白办公｜个人团队组织三平台再到办公室",
+        "灰白办公｜个人团队组织三平台再到办公室",
+        "灰白办公｜个人团队组织三平台再到办公室",
+        "灰白办公｜个人团队组织三平台再到办公室"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：按个人、团队、组织逐项加入平台与标签，保持统一灰白材质；第三层成立后才拉到办公室全貌，红色只标当前层。"
+      },
+      "search_aliases": [
+        "三个层级",
+        "模型平台",
+        "微缩办公室",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c46-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c46",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c46",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c46",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 1056.033333,
+        "end": 1074,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c47",
+      "film_id": "latepost",
+      "case_id": "latepost-c47",
+      "title": "双红工位退远显出其余灰工位",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "17:54.000–18:02.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 1074,
+        "end": 1082
+      },
+      "purpose_ids": [
+        "compare",
+        "fun"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让局部改善与整体范围同时可见，趣味来自“以为看全了”后的退远揭示。"
+      },
+      "observation": "最初画面集中两名红衣办公人物及其显示器，白色格框包住各工位；取景退远后显露更多灰色工位，红色两格仍在上方。",
+      "understanding": "让局部改善与整体范围同时可见，趣味来自“以为看全了”后的退远揭示。",
+      "scene": "需要局部到整体、退远揭示、工位矩阵来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：最初画面集中两名红衣办公人物及其显示器，白色格框包住各工位；取景退远后显露更多灰色工位，红色两格仍在上方。",
+      "visual_observations": {
+        "视觉风格": "灰白微缩模型、办公情景与平面界面组合。最初画面集中两名红衣办公人物及其显示器，白色格框包住各工位；取景退远后显露更多灰色工位，红色两格仍在上方。",
+        "人物与物件造型": "最初画面集中两名红衣办公人物及其显示器，白色格框包住各工位；取景退远后显露更多灰色工位，红色两格仍在上方。",
+        "配色": "后段灰白为底，强调色按本段对象分配，具体以源帧为准。",
+        "构图与空间": "最初画面集中两名红衣办公人物及其显示器，白色格框包住各工位；取景退远后显露更多灰色工位，红色两格仍在上方。",
+        "动效方式": "最初画面集中两名红衣办公人物及其显示器，白色格框包住各工位；取景退远后显露更多灰色工位，红色两格仍在上方。",
+        "镜头运动": "合成取景/尺度关系：最初画面集中两名红衣办公人物及其显示器，白色格框包住各工位；取景退远后显露更多灰色工位，红色两格仍在上方。；未确认为实机轨迹。",
+        "转场与画面衔接": "最初画面集中两名红衣办公人物及其显示器，白色格框包住各工位；取景退远后显露更多灰色工位，红色两格仍在上方。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "灰白办公｜双红工位退远显出其余灰工位",
+        "灰白办公｜双红工位退远显出其余灰工位",
+        "灰白办公｜双红工位退远显出其余灰工位",
+        "灰白办公｜双红工位退远显出其余灰工位",
+        "灰白办公｜双红工位退远显出其余灰工位",
+        "灰白办公｜双红工位退远显出其余灰工位",
+        "灰白办公｜双红工位退远显出其余灰工位"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：先让两格明确完成一项任务，再退远展示更大组织；保留两格的位置和颜色，不把新增灰格画成同一人物复制的身份结论。"
+      },
+      "search_aliases": [
+        "局部到整体",
+        "退远揭示",
+        "工位矩阵",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c47-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c47",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c47",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c47",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 1074,
+        "end": 1082,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c48",
+      "film_id": "latepost",
+      "case_id": "latepost-c48",
+      "title": "多张AI工作卡并排后人物前置解释",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "18:02.000–18:22.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 1082,
+        "end": 1102
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用实际工作容器展示多步过程，人物提炼结论而不替代过程。"
+      },
+      "observation": "白色圆角工作卡从一张变为多张并排，部分卡内出现红色图标与内容；随后灰白人物站在卡片前方，黑色气泡给出短句。",
+      "understanding": "用实际工作容器展示多步过程，人物提炼结论而不替代过程。",
+      "scene": "需要界面并排、人物接管、结果归纳来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：白色圆角工作卡从一张变为多张并排，部分卡内出现红色图标与内容；随后灰白人物站在卡片前方，黑色气泡给出短句。",
+      "visual_observations": {
+        "人物与物件造型": "白色圆角工作卡从一张变为多张并排，部分卡内出现红色图标与内容；随后灰白人物站在卡片前方，黑色气泡给出短句。",
+        "构图与空间": "白色圆角工作卡从一张变为多张并排，部分卡内出现红色图标与内容；随后灰白人物站在卡片前方，黑色气泡给出短句。",
+        "动效方式": "白色圆角工作卡从一张变为多张并排，部分卡内出现红色图标与内容；随后灰白人物站在卡片前方，黑色气泡给出短句。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。白色圆角工作卡从一张变为多张并排，部分卡内出现红色图标与内容；随后灰白人物站在卡片前方，黑色气泡给出短句。",
+        "转场与画面衔接": "白色圆角工作卡从一张变为多张并排，部分卡内出现红色图标与内容；随后灰白人物站在卡片前方，黑色气泡给出短句。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "灰白办公｜多张AI工作卡并排后人物前置解释",
+        "模型人物索引与真实资料分工",
+        "灰白办公｜多张AI工作卡并排后人物前置解释",
+        "人物、资料与环境的前后层级",
+        "灰白办公｜多张AI工作卡并排后人物前置解释",
+        "灰白办公｜多张AI工作卡并排后人物前置解释",
+        "灰白办公｜多张AI工作卡并排后人物前置解释"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：先演示完整输入输出，再把结果卡并排；人物只在归纳时前置，背景适度压暗，保留可读过程，不用空卡冒充软件实测。"
+      },
+      "search_aliases": [
+        "界面并排",
+        "人物接管",
+        "结果归纳",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c48-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c48",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c48",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c48",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 1082,
+        "end": 1102,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c49",
+      "film_id": "latepost",
+      "case_id": "latepost-c49",
+      "title": "单辆红车接到拥堵车流",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "18:22.000–18:31.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 1102,
+        "end": 1111
+      },
+      "purpose_ids": [
+        "compare",
+        "fun"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把单人能力与团队整体速度的差别变成交通比喻。"
+      },
+      "observation": "灰白人物旁出现一辆红车，车与道路占主要面积；之后转到俯视多车道，红车夹在大量灰白车辆之间。",
+      "understanding": "把单人能力与团队整体速度的差别变成交通比喻。",
+      "scene": "需要交通比喻、红车锚点、局部与整体来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：灰白人物旁出现一辆红车，车与道路占主要面积；之后转到俯视多车道，红车夹在大量灰白车辆之间。",
+      "visual_observations": {
+        "视觉风格": "灰白微缩模型、办公情景与平面界面组合。灰白人物旁出现一辆红车，车与道路占主要面积；之后转到俯视多车道，红车夹在大量灰白车辆之间。",
+        "人物与物件造型": "灰白人物旁出现一辆红车，车与道路占主要面积；之后转到俯视多车道，红车夹在大量灰白车辆之间。",
+        "配色": "后段灰白为底，强调色按本段对象分配，具体以源帧为准。",
+        "构图与空间": "灰白人物旁出现一辆红车，车与道路占主要面积；之后转到俯视多车道，红车夹在大量灰白车辆之间。",
+        "动效方式": "灰白人物旁出现一辆红车，车与道路占主要面积；之后转到俯视多车道，红车夹在大量灰白车辆之间。",
+        "转场与画面衔接": "灰白人物旁出现一辆红车，车与道路占主要面积；之后转到俯视多车道，红车夹在大量灰白车辆之间。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "灰白办公｜单辆红车接到拥堵车流",
+        "灰白办公｜单辆红车接到拥堵车流",
+        "灰白办公｜单辆红车接到拥堵车流",
+        "灰白办公｜单辆红车接到拥堵车流",
+        "灰白办公｜单辆红车接到拥堵车流",
+        "物件比喻把机制变成可见关系",
+        "灰白办公｜单辆红车接到拥堵车流"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：先给单车优势，再显露道路上其他车辆；锁定红车外观，用位置受限说明关系，文字直接说明这是类比，不把道路速度当实际组织数据。"
+      },
+      "search_aliases": [
+        "交通比喻",
+        "红车锚点",
+        "局部与整体",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c49-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c49",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c49",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c49",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 1102,
+        "end": 1111,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c50",
+      "film_id": "latepost",
+      "case_id": "latepost-c50",
+      "title": "应用图标组合到评价资料卡",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "19:00.000–19:12.800",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 1140,
+        "end": 1152.8
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把工具集合、组织评价与单项工具能力分开，图标承担稳定身份。"
+      },
+      "observation": "白色网格底中央摆应用图标，右侧出现考核表；之后只保留一个蓝色应用图标，下方层叠薄片，右侧两张资料卡依次出现。",
+      "understanding": "把工具集合、组织评价与单项工具能力分开，图标承担稳定身份。",
+      "scene": "需要工具矩阵、评价卡、图标锚点来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：白色网格底中央摆应用图标，右侧出现考核表；之后只保留一个蓝色应用图标，下方层叠薄片，右侧两张资料卡依次出现。",
+      "visual_observations": {
+        "人物与物件造型": "白色网格底中央摆应用图标，右侧出现考核表；之后只保留一个蓝色应用图标，下方层叠薄片，右侧两张资料卡依次出现。",
+        "构图与空间": "白色网格底中央摆应用图标，右侧出现考核表；之后只保留一个蓝色应用图标，下方层叠薄片，右侧两张资料卡依次出现。",
+        "动效方式": "白色网格底中央摆应用图标，右侧出现考核表；之后只保留一个蓝色应用图标，下方层叠薄片，右侧两张资料卡依次出现。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。白色网格底中央摆应用图标，右侧出现考核表；之后只保留一个蓝色应用图标，下方层叠薄片，右侧两张资料卡依次出现。",
+        "转场与画面衔接": "白色网格底中央摆应用图标，右侧出现考核表；之后只保留一个蓝色应用图标，下方层叠薄片，右侧两张资料卡依次出现。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "灰白办公｜应用图标组合到评价资料卡",
+        "灰白办公｜应用图标组合到评价资料卡",
+        "灰白办公｜应用图标组合到评价资料卡",
+        "灰白办公｜应用图标组合到评价资料卡",
+        "灰白办公｜应用图标组合到评价资料卡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：先交代工具清单，再显示同一任务的评价表；收束到一个工具时撤掉其他图标，后续资料卡沿统一边界进入。"
+      },
+      "search_aliases": [
+        "工具矩阵",
+        "评价卡",
+        "图标锚点",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c50-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c50",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c50",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c50",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 1140,
+        "end": 1152.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c51",
+      "film_id": "latepost",
+      "case_id": "latepost-c51",
+      "title": "办公室压暗留下黄色文件夹",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "19:18.000–19:27.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 1158,
+        "end": 1167
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从整体办公情景聚焦到当前共享资料，焦点变化本身承担解释。"
+      },
+      "observation": "灰白办公室群体保持，黄色文件夹悬在中央上方；背景随后变暗，文件夹继续最亮，深色业务界面进入后景。",
+      "understanding": "从整体办公情景聚焦到当前共享资料，焦点变化本身承担解释。",
+      "scene": "需要黄色焦点、环境压暗、资料接管来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：灰白办公室群体保持，黄色文件夹悬在中央上方；背景随后变暗，文件夹继续最亮，深色业务界面进入后景。",
+      "visual_observations": {
+        "视觉风格": "灰白微缩模型、办公情景与平面界面组合。灰白办公室群体保持，黄色文件夹悬在中央上方；背景随后变暗，文件夹继续最亮，深色业务界面进入后景。",
+        "人物与物件造型": "灰白办公室群体保持，黄色文件夹悬在中央上方；背景随后变暗，文件夹继续最亮，深色业务界面进入后景。",
+        "配色": "后段灰白为底，强调色按本段对象分配，具体以源帧为准。",
+        "构图与空间": "灰白办公室群体保持，黄色文件夹悬在中央上方；背景随后变暗，文件夹继续最亮，深色业务界面进入后景。",
+        "动效方式": "灰白办公室群体保持，黄色文件夹悬在中央上方；背景随后变暗，文件夹继续最亮，深色业务界面进入后景。",
+        "光影处理": "亮暗与阴影用于图层分离：灰白办公室群体保持，黄色文件夹悬在中央上方；背景随后变暗，文件夹继续最亮，深色业务界面进入后景。；不反推灯位。",
+        "转场与画面衔接": "灰白办公室群体保持，黄色文件夹悬在中央上方；背景随后变暗，文件夹继续最亮，深色业务界面进入后景。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "灰白办公｜办公室压暗留下黄色文件夹",
+        "灰白办公｜办公室压暗留下黄色文件夹",
+        "灰白办公｜办公室压暗留下黄色文件夹",
+        "灰白办公｜办公室压暗留下黄色文件夹",
+        "灰白办公｜办公室压暗留下黄色文件夹",
+        "灰白办公｜办公室压暗留下黄色文件夹",
+        "灰白办公｜办公室压暗留下黄色文件夹"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：先建立各岗位和资料位置，再压低背景只留目标文件夹；转到业务界面仍保留同一文件夹身份，指明共享对象和权限边界。"
+      },
+      "search_aliases": [
+        "黄色焦点",
+        "环境压暗",
+        "资料接管",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c51-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c51",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c51",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c51",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 1158,
+        "end": 1167,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c52",
+      "film_id": "latepost",
+      "case_id": "latepost-c52",
+      "title": "同一工位从蓝色桌面到空白窗口",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "19:27.000–19:38.700",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 1167,
+        "end": 1178.7
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先给具体人的使用结果，再退回整体环境讨论组织问题。"
+      },
+      "observation": "办公室中一台显示器更突出，取景靠近蓝色桌面屏；空白应用窗口出现，后段取景回到更大办公区域。",
+      "understanding": "先给具体人的使用结果，再退回整体环境讨论组织问题。",
+      "scene": "需要工位特写、空白窗口、整体回看来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：办公室中一台显示器更突出，取景靠近蓝色桌面屏；空白应用窗口出现，后段取景回到更大办公区域。",
+      "visual_observations": {
+        "人物与物件造型": "办公室中一台显示器更突出，取景靠近蓝色桌面屏；空白应用窗口出现，后段取景回到更大办公区域。",
+        "构图与空间": "办公室中一台显示器更突出，取景靠近蓝色桌面屏；空白应用窗口出现，后段取景回到更大办公区域。",
+        "动效方式": "办公室中一台显示器更突出，取景靠近蓝色桌面屏；空白应用窗口出现，后段取景回到更大办公区域。",
+        "镜头运动": "合成取景/尺度关系：办公室中一台显示器更突出，取景靠近蓝色桌面屏；空白应用窗口出现，后段取景回到更大办公区域。；未确认为实机轨迹。",
+        "转场与画面衔接": "办公室中一台显示器更突出，取景靠近蓝色桌面屏；空白应用窗口出现，后段取景回到更大办公区域。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "灰白办公｜同一工位从蓝色桌面到空白窗口",
+        "灰白办公｜同一工位从蓝色桌面到空白窗口",
+        "灰白办公｜同一工位从蓝色桌面到空白窗口",
+        "灰白办公｜同一工位从蓝色桌面到空白窗口",
+        "灰白办公｜同一工位从蓝色桌面到空白窗口"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：同一工位保持朝向与电脑位置，先演示真实操作结果，再拉回团队全景；空白窗口若仅为示意需标明，不能推断软件能力。"
+      },
+      "search_aliases": [
+        "工位特写",
+        "空白窗口",
+        "整体回看",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c52-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c52",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c52",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c52",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 1167,
+        "end": 1178.7,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c53",
+      "film_id": "latepost",
+      "case_id": "latepost-c53",
+      "title": "两份原文用红绿区域分别强调",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "19:38.700–19:46.167",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 1178.7,
+        "end": 1186.166667
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "保留出处的同时形成两份说法的对照，强调色随资料切换。"
+      },
+      "observation": "第一份网页保留整页版式，重点段落叠红色横带；之后另一份绿色页面上用黑色选区突出引文。",
+      "understanding": "保留出处的同时形成两份说法的对照，强调色随资料切换。",
+      "scene": "需要网页引用、双来源对照、选区高亮来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：第一份网页保留整页版式，重点段落叠红色横带；之后另一份绿色页面上用黑色选区突出引文。",
+      "visual_observations": {
+        "配色": "后段灰白为底，强调色按本段对象分配，具体以源帧为准。",
+        "构图与空间": "第一份网页保留整页版式，重点段落叠红色横带；之后另一份绿色页面上用黑色选区突出引文。",
+        "动效方式": "第一份网页保留整页版式，重点段落叠红色横带；之后另一份绿色页面上用黑色选区突出引文。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。第一份网页保留整页版式，重点段落叠红色横带；之后另一份绿色页面上用黑色选区突出引文。",
+        "转场与画面衔接": "第一份网页保留整页版式，重点段落叠红色横带；之后另一份绿色页面上用黑色选区突出引文。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "灰白办公｜两份原文用红绿区域分别强调",
+        "灰白办公｜两份原文用红绿区域分别强调",
+        "灰白办公｜两份原文用红绿区域分别强调",
+        "灰白办公｜两份原文用红绿区域分别强调",
+        "灰白办公｜两份原文用红绿区域分别强调"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：两份来源各保留标题和时间，重点区域逐条标记；比较共同口径，红绿仅区分来源，避免默认代表真伪。"
+      },
+      "search_aliases": [
+        "网页引用",
+        "双来源对照",
+        "选区高亮",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c53-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c53",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c53",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c53",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 1178.7,
+        "end": 1186.166667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c54",
+      "film_id": "latepost",
+      "case_id": "latepost-c54",
+      "title": "钱币中心向外围设备分配",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "19:53.000–20:05.000",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 1193,
+        "end": 1205
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用物件和连线表现资源投入分配，数值讨论回到资料页。"
+      },
+      "observation": "中央先是一堆钱币，外围陆续出现手机和其他设备，细线从中心向外连接；随后转到表格与更大资本支出字卡，再接API界面。",
+      "understanding": "用物件和连线表现资源投入分配，数值讨论回到资料页。",
+      "scene": "需要资源分配、中心辐射、物件类比来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：中央先是一堆钱币，外围陆续出现手机和其他设备，细线从中心向外连接；随后转到表格与更大资本支出字卡，再接API界面。",
+      "visual_observations": {
+        "人物与物件造型": "中央先是一堆钱币，外围陆续出现手机和其他设备，细线从中心向外连接；随后转到表格与更大资本支出字卡，再接API界面。",
+        "构图与空间": "中央先是一堆钱币，外围陆续出现手机和其他设备，细线从中心向外连接；随后转到表格与更大资本支出字卡，再接API界面。",
+        "动效方式": "中央先是一堆钱币，外围陆续出现手机和其他设备，细线从中心向外连接；随后转到表格与更大资本支出字卡，再接API界面。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。中央先是一堆钱币，外围陆续出现手机和其他设备，细线从中心向外连接；随后转到表格与更大资本支出字卡，再接API界面。",
+        "转场与画面衔接": "中央先是一堆钱币，外围陆续出现手机和其他设备，细线从中心向外连接；随后转到表格与更大资本支出字卡，再接API界面。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "灰白办公｜钱币中心向外围设备分配",
+        "灰白办公｜钱币中心向外围设备分配",
+        "灰白办公｜钱币中心向外围设备分配",
+        "灰白办公｜钱币中心向外围设备分配",
+        "灰白办公｜钱币中心向外围设备分配"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：中心资源先清楚建立，再按投入方向逐项加入设备与路径；图形用示意比例，精确金额回到准确表格，不能由钱币数量推算。"
+      },
+      "search_aliases": [
+        "资源分配",
+        "中心辐射",
+        "物件类比",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c54-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c54",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c54",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c54",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 1193,
+        "end": 1205,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
+      "prompt_available": true
+    },
+    {
+      "id": "latepost-c55",
+      "film_id": "latepost",
+      "case_id": "latepost-c55",
+      "title": "办公室人员减少与屏幕状态替换",
+      "work": "晚点类型｜黑红漫画与灰白模型包装",
+      "source_range": {
+        "label": "20:13.000–20:34.400",
+        "note": "源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数",
+        "start": 1213,
+        "end": 1234.4
+      },
+      "purpose_ids": [
+        "compare",
+        "process"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "保留场景、改变局部状态，使岗位变化与新工具进入能够被比较。"
+      },
+      "observation": "灰白工位群体完整出现后，部分人物变少而工位保留；随后各屏幕出现蓝色图标，灰白讲述人物前置，气泡逐条增加。",
+      "understanding": "保留场景、改变局部状态，使岗位变化与新工具进入能够被比较。",
+      "scene": "需要同场景换状态、人数对照、工具进入来表达关系的段落",
+      "fun": "趣味来自具体关系的视觉化：灰白工位群体完整出现后，部分人物变少而工位保留；随后各屏幕出现蓝色图标，灰白讲述人物前置，气泡逐条增加。",
+      "visual_observations": {
+        "视觉风格": "灰白微缩模型、办公情景与平面界面组合。灰白工位群体完整出现后，部分人物变少而工位保留；随后各屏幕出现蓝色图标，灰白讲述人物前置，气泡逐条增加。",
+        "人物与物件造型": "灰白工位群体完整出现后，部分人物变少而工位保留；随后各屏幕出现蓝色图标，灰白讲述人物前置，气泡逐条增加。",
+        "配色": "后段灰白为底，强调色按本段对象分配，具体以源帧为准。",
+        "构图与空间": "灰白工位群体完整出现后，部分人物变少而工位保留；随后各屏幕出现蓝色图标，灰白讲述人物前置，气泡逐条增加。",
+        "动效方式": "灰白工位群体完整出现后，部分人物变少而工位保留；随后各屏幕出现蓝色图标，灰白讲述人物前置，气泡逐条增加。",
+        "文字与图形设计": "短标题、人物名签、资料正文与普通字幕分层。未知字体不猜名称。灰白工位群体完整出现后，部分人物变少而工位保留；随后各屏幕出现蓝色图标，灰白讲述人物前置，气泡逐条增加。",
+        "转场与画面衔接": "灰白工位群体完整出现后，部分人物变少而工位保留；随后各屏幕出现蓝色图标，灰白讲述人物前置，气泡逐条增加。；此为视觉任务衔接，未逐刀确认全部内部摄影切点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "灰白办公｜办公室人员减少与屏幕状态替换",
+        "灰白办公｜办公室人员减少与屏幕状态替换",
+        "灰白办公｜办公室人员减少与屏幕状态替换",
+        "灰白办公｜办公室人员减少与屏幕状态替换",
+        "灰白办公｜办公室人员减少与屏幕状态替换",
+        "灰白办公｜办公室人员减少与屏幕状态替换",
+        "灰白办公｜办公室人员减少与屏幕状态替换"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "使用新作真实资料与统一角色资产；【新作设定C｜灰白微缩办公与界面】深灰栏目底、浅灰内容窗、白色圆角资料卡与统一姓名牌；灰白模型作人物索引，红色只标当前对象，黄色只标资料焦点，蓝色只标特定工具。模型、实拍证据、解释图分工；一段内保留相同工位布局、主体比例与界面锚点。文字后期制作，不冒充真实软件运行；不设计声音。\n本段适配：先锁定办公室布局，再按新作明确事实改变人数或状态；蓝色图标最后进入，讲述者归纳时保持原工位为后景，不生成未经依据的裁员结论。"
+      },
+      "search_aliases": [
+        "同场景换状态",
+        "人数对照",
+        "工具进入",
+        "晚点类型",
+        "解释型包装"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/latepost/evidence/latepost-c55-1.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/latepost-c55",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/latepost.html#latepost-c55",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=latepost&case=latepost-c55",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/latepost/preview-web.mp4",
+        "start": 1213,
+        "end": 1234.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。",
+      "pending": "正常速全片连续审看、精确缓动与全部硬切待核；声音不分析",
       "prompt_available": true
     },
     {
@@ -29543,6 +33774,7 @@
       "methods": [
         "8岁融资200万｜台前与幕后任务分工｜视觉风格",
         "8岁融资200万｜台前与幕后任务分工｜人物与物件造型",
+        "模型人物索引与真实资料分工",
         "8岁融资200万｜台前与幕后任务分工｜配色",
         "8岁融资200万｜台前与幕后任务分工｜构图与空间",
         "8岁融资200万｜台前与幕后任务分工｜动效方式",
@@ -43630,6 +47862,7 @@
         "电脑头人物与 TOKEN 劳动｜人物与物件造型",
         "电脑头人物与 TOKEN 劳动｜构图与空间",
         "电脑头人物与 TOKEN 劳动｜动效方式",
+        "物件比喻把机制变成可见关系",
         "电脑头人物与 TOKEN 劳动｜文字与图形设计"
       ],
       "suggested_materials": {
@@ -44470,6 +48703,7 @@
         "压机生产标准小人的流水线｜人物与物件造型",
         "压机生产标准小人的流水线｜构图与空间",
         "压机生产标准小人的流水线｜动效方式",
+        "物件比喻把机制变成可见关系",
         "压机生产标准小人的流水线｜镜头运动"
       ],
       "suggested_materials": {
@@ -51678,14 +55912,18 @@
       "fun": "来源先成立，人物补入，最后一条红矩形统一命名。",
       "visual_observations": {
         "视觉风格": "先大学建筑与来源标题，再让人物图进入；红条横向展开，承担概念的主标题。",
+        "构图与空间": "先大学建筑与来源标题，再让人物图进入；红条横向展开，承担概念的主标题。",
         "文字与图形设计": "先大学建筑与来源标题，再让人物图进入；红条横向展开，承担概念的主标题。"
       },
       "dimensions": [
         "视觉风格",
+        "构图与空间",
         "文字与图形设计"
       ],
       "methods": [
         "深蓝灰阶编辑拼贴",
+        "灰阶主体与强调色｜漫画和折面分支",
+        "人物、资料与环境的前后层级",
         "身份与对象标签"
       ],
       "suggested_materials": {
@@ -52127,6 +56365,7 @@
       ],
       "methods": [
         "深蓝灰阶编辑拼贴",
+        "灰阶主体与强调色｜漫画和折面分支",
         "灰阶人物与主题物件",
         "同底并列角色或物件",
         "身份与对象标签"
@@ -55919,7 +60158,9 @@
       ],
       "methods": [
         "灰白人物与实证分栏",
+        "灰阶主体与强调色｜漫画和折面分支",
         "灰白立体外观人物",
+        "模型人物索引与真实资料分工",
         "灰阶底与红色重点",
         "照片、抠像与资料分栏",
         "错峰动作与整组停读",
@@ -56524,16 +60765,19 @@
       "scene": "从共同概念进入资料依据与摘要解释。",
       "fun": "设备组让位给纸页，纸页再让位给解释卡，观看对象持续接力。",
       "visual_observations": {
+        "构图与空间": "手机扇形排列，中间最大，作为多个例子的共同归类；概念标题以中文大、英文小建立字阶，白字下部渐暗。资料页阶段先让观众知道是什么文件，再给原文局部；黑卡提供可读摘要，人物贴纸在卡片上缘形成层次。",
         "整体审美气质": "设备组让位给纸页，纸页再让位给解释卡，观看对象持续接力。（审美与设计归纳）",
         "文字与图形设计": "手机扇形排列，中间最大，作为多个例子的共同归类；概念标题以中文大、英文小建立字阶，白字下部渐暗。资料页阶段先让观众知道是什么文件，再给原文局部；黑卡提供可读摘要，人物贴纸在卡片上缘形成层次。",
         "转场与画面衔接": "约402.3秒手机整体下移并腾出标题区；403.7–404.2秒标题缩小、纸页从下方进入；404.7–405.2秒进入英文内页；约406秒解释卡与贴纸上升进入，高亮随后建立；约409.4秒摘要内容更换。"
       },
       "dimensions": [
+        "构图与空间",
         "整体审美气质",
         "文字与图形设计",
         "转场与画面衔接"
       ],
       "methods": [
+        "人物、资料与环境的前后层级",
         "有秩序的资料解释感",
         "资料来源与高亮摘要",
         "图解表示方式接力"
@@ -56597,6 +60841,7 @@
       ],
       "methods": [
         "中心对象与周围信息",
+        "人物、资料与环境的前后层级",
         "元素清单逐项累积"
       ],
       "suggested_materials": {
@@ -57644,16 +61889,19 @@
       "visual_observations": {
         "人物与物件造型": "浅绿人物和白线在暗蓝背景上最醒目，外围手部低对比退后。线条从各处向中心聚集，把“受到多方牵引”画成可见关系。四个图标在人物周围错位分布，避免全挤在脸部与底部字幕。\n蓝灰色画面中，浅绿色人物被来自四周和上方的细线连接；外围是暗色手部形状。人物摆动，评论气泡、点赞、图片与黄色购物袋图标依次加入。",
         "构图与空间": "浅绿人物和白线在暗蓝背景上最醒目，外围手部低对比退后。线条从各处向中心聚集，把“受到多方牵引”画成可见关系。四个图标在人物周围错位分布，避免全挤在脸部与底部字幕。",
+        "动效方式": "从944.3秒起人物姿态与线条持续变化；945.1秒左右气泡出现，945.9秒左右点赞加入，946.7秒左右图片加入，947.7秒左右购物袋加入。948.45秒切回A镜。",
         "文字与图形设计": "蓝灰色画面中，浅绿色人物被来自四周和上方的细线连接；外围是暗色手部形状。人物摆动，评论气泡、点赞、图片与黄色购物袋图标依次加入。"
       },
       "dimensions": [
         "人物与物件造型",
         "构图与空间",
+        "动效方式",
         "文字与图形设计"
       ],
       "methods": [
         "提线木偶与牵引端",
         "中心对象与周围信息",
+        "物件比喻把机制变成可见关系",
         "图标与符号的非文字说明"
       ],
       "suggested_materials": {
