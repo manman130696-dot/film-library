@@ -1,0 +1,125 @@
+name: Import AI practical guide motion and B-roll references
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-ai-share.yml', 'ai-share-*.part']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: "!contains(github.event.head_commit.message, '[ai-share-published]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify the silent preview, visual references and catalogue
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,io,json,re,tarfile
+          def read(p):return json.loads(Path(p).read_text())
+          def save(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
+          def joined(start,end,sha):
+              data=b''.join(Path(f'ai-share-{i}.part').read_bytes() for i in range(start,end))
+              assert hashlib.sha256(data).hexdigest()==sha
+              return data
+          def unpack(data):
+              with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz') as t:
+                  for m in t.getmembers():
+                      assert m.isfile() and '..' not in Path(m.name).parts
+                      assert m.name in ['entries/ai-share.json','references/ai-share-integration.json'] or m.name.startswith('reports/ai-share/')
+                      assert not Path(m.name).exists() and 'source-original' not in m.name and not m.name.endswith('.mp4')
+                  t.extractall('.',filter='data')
+          unpack(joined(12,21,'65f90b7ca2f8e26fb43bba6d072187432f0491d686a7c428cdf836703ca8f246'))
+          unpack(joined(21,22,'518bc2e53bc1899213176cc4516073a5deb8fde11b1227d74345d132848622ab'))
+          media=Path('reports/ai-share/preview-web.mp4')
+          assert not media.exists()
+          media.write_bytes(joined(0,12,'eee4d2bdee068541d977fa5374531efd160cb16b2ffb6e53a8f965c389caddbf'))
+          e=read('entries/ai-share.json')
+          assert e['id']=='ai-share' and e['duration']==526.666667 and e['fullPreview'] and len(e['cases'])==39
+          assert len(e["prompts"])==len(e["shots"])==39 and Path("reports/ai-share/shots-report.html").is_file()
+          assert Path(e['report']).is_file() and Path(e['poster']).is_file() and Path(e['preview'])==media
+          for c in e['cases']:
+              assert 0<=c['start']<c['end']<=526.666667 and Path(c['image']).is_file()
+              frames=c['visualAnnotations']['evidenceFrames']
+              assert len(frames)==5 and all(c['start']<=f['time']<c['end'] and Path(f['image']).is_file() for f in frames)
+          assert len(list(Path('reports/ai-share/evidence').glob('*.jpg')))==195
+          assert len(list(Path('reports/ai-share/frames').glob('*.jpg')))==178
+          p=Path('README.md')
+          p.write_text(p.read_text().rstrip()+'\n\n## 听完投资人判断，我对AI彻底不慌了｜AI实操分享\n\n[片库作品](index.html?video=ai-share) · [39 组包装与 B 镜提示词](reports/ai-share/transitions.html) · [逐镜拉片](reports/ai-share/shots-report.html)\n\n8 分 46.67 秒静音预览，89 个逐镜单元，39 组包装与 B 镜参考。可搜索柱状图变楼房、录屏转实拍和答案卡片。\n')
+          patch=read('references/ai-share-integration.json')
+          for i,names in [(9,['柱状图变楼房','柱形图变楼','数据具象化']),(15,['录屏转实拍','双屏计时']),(18,['黑白蒙太奇']),(27,['流程抽词']),(30,['答案卡片','文字出屏','录屏变卡片'])]:
+              rec=patch['purposeRecords'][e['cases'][i-1]['id']]
+              rec['aliases']=list(dict.fromkeys(rec.get('aliases',[])+names))
+          Path('references/ai-share-integration.json').unlink()
+          p=Path('archive-loader.js')
+          s=p.read_text()
+          assert s.count("'entries/feishu25.json'")==1 and 'entries/ai-share.json' not in s
+          s=s.replace("'entries/feishu25.json'","'entries/feishu25.json', 'entries/ai-share.json'")
+          s,n=re.subn(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-13';",s)
+          assert n==1
+          p.write_text(s)
+          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data'])]:
+              p=Path(name)
+              s=p.read_text()
+              for f in files:
+                  s,n=re.subn(f+r'\.js\?v=[\w-]+',f+'.js?v=20261213-ai-share',s)
+                  assert n>=1
+              p.write_text(s)
+          p=Path('references/search-purpose-editorial.json')
+          d=read(p)
+          d['records'].update(patch['purposeRecords'])
+          save(p,d)
+          p=Path('references/dimension-editorial.tsv')
+          p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
+          count=0
+          for i in range(12):
+              p=Path(f'references/collections/dimension-{i}.json')
+              d=read(p)
+              count+=len(d['groups'])
+              for di,name,cid in patch['links']:
+                  if di!=i:continue
+                  g=next(g for g in d['groups'] if g['name']==name)
+                  if cid not in g['ids']:g['ids'].append(cid)
+              d['updatedAt']='2026-12-13'
+              save(p,d)
+          assert count==91
+          p=Path('scripts/build-dimension-summary.mjs')
+          s=p.read_text()
+          old=' records.push(r);'
+          assert s.count(old)==1
+          p.write_text(s.replace(old," if(f.id==='ai-share'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}\n"+old))
+          PY
+      - name: Build and check all 91 existing collections and search
+        run: |
+          for action in '' '--check'; do
+            node scripts/build-reading-index.mjs $action
+            node scripts/build-dimension-summary.mjs $action
+            node scripts/build-reference-search.mjs $action
+          done
+          node .github/scripts/check_dimension_summary.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
+          node - <<'JS'
+          const assert = require('node:assert/strict');
+          const film=require('./read/films/ai-share.json');
+          assert.equal(film.visual_annotation_count,39);
+          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=3));
+          const body=require('node:fs').readFileSync('read/reference-index.json','utf8');
+          for(const c of film.cases)assert.ok(body.includes(c.id));
+          const search=require('./reference-search.js'),entries=require('./read/references.json').entries;
+          const mine=entries.filter(e=>e.film_id==='ai-share');
+          assert.equal(mine.length,39);
+          for (const e of mine) assert.ok(e.methods.length);
+          for(const [query,n] of [['柱状图变楼房',9],['录屏转实拍',15],['答案卡片',30]])assert.ok(search.search(entries,{query}).some(x=>x.entry.id===film.cases[n-1].id));
+          JS
+      - name: Publish the verified report and indexes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md reports/ai-share entries/ai-share.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js
+          git rm -- ai-share-{0..21}.part
+          git commit -m '[ai-share-published] Add 39 motion and B-roll references to 91 existing collections'
+          git push origin HEAD:main
