@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "098d4cd10585a1b318021cca1aa1f4bd6a4a73102f964205788576592543ee15",
+  "source_digest": "e8e048a9acdf456f18b062027be31552f4e10590131af281e703b4740c871e8a",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 920,
+  "entry_count": 960,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,2709 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c01",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c01",
+      "title": "把年份钉在原位",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "00:00.000–00:06.000",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 0,
+        "end": 6
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "画面先让观众认出年份，再给足近三秒读判断。若每页都停下来读，开篇就会变成资料汇报。"
+      },
+      "observation": "多页中英文报道以局部特写快速替换，较暗的边行围着清楚的一行字。",
+      "understanding": "画面先让观众认出年份，再给足近三秒读判断。若每页都停下来读，开篇就会变成资料汇报。",
+      "scene": "新闻密集开场",
+      "fun": "前段约每四帧换一页，“2025”在附近反复出现。第91帧转黑，两行白字留到第179帧。",
+      "visual_observations": {
+        "动效方式": "前段约每四帧换一页，“2025”在附近反复出现。第91帧转黑，两行白字留到第179帧。",
+        "运动节奏": "前段约每四帧换一页，“2025”在附近反复出现。第91帧转黑，两行白字留到第179帧。",
+        "文字与图形设计": "多页中英文报道以局部特写快速替换，较暗的边行围着清楚的一行字。",
+        "转场与画面衔接": "前段约每四帧换一页，“2025”在附近反复出现。第91帧转黑，两行白字留到第179帧。"
+      },
+      "dimensions": [
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "文字拆解、展开与局部变形",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "对举短词、判断符号与文字改写",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "多页中英文报道以局部特写快速替换，较暗的边行围着清楚的一行字。"
+      },
+      "search_aliases": [
+        "年份匹配",
+        "文字蒙太奇"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/0072.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 0,
+        "end": 6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c02",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c02",
+      "title": "人先走进输入框的世界",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "00:06.000–00:09.133",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 6,
+        "end": 9.133333
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先把看字的位置交代好，人物稍后出现，观众能把观点与发言者连起来。"
+      },
+      "observation": "下方白条中蓝色姓名靠左，正文续在右侧，发送符号贴右。",
+      "understanding": "先把看字的位置交代好，人物稍后出现，观众能把观点与发言者连起来。",
+      "scene": "跨地点引出发言者",
+      "fun": "黑场先给白条，暗处出现腿影，日出换了两种构图才切到举起双手的人。下沿一直可追踪。",
+      "visual_observations": {
+        "配色": "下方白条中蓝色姓名靠左，正文续在右侧，发送符号贴右。",
+        "动效方式": "黑场先给白条，暗处出现腿影，日出换了两种构图才切到举起双手的人。下沿一直可追踪。",
+        "文字与图形设计": "下方白条中蓝色姓名靠左，正文续在右侧，发送符号贴右。",
+        "转场与画面衔接": "黑场先给白条，暗处出现腿影，日出换了两种构图才切到举起双手的人。下沿一直可追踪。"
+      },
+      "dimensions": [
+        "配色",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗底/虚化实拍 + 高亮前景字图",
+        "UI 界面交互与弹窗反馈",
+        "非文字图标与界面框元素",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "下方白条中蓝色姓名靠左，正文续在右侧，发送符号贴右。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/0212.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 6,
+        "end": 9.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c03",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c03",
+      "title": "十四幅闪切，共用一条基线",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "00:09.133–00:21.600",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 9.133333,
+        "end": 21.6
+      },
+      "purpose_ids": [
+        "fun",
+        "process"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "快速段让人感觉行业很多，慢下来的两镜负责辨认。固定的是阅读位置，文字内容可以换。"
+      },
+      "observation": "白底细长输入条贴近画面下沿，背景从驾驶、餐饮切到仓储、舞台和客房。",
+      "understanding": "快速段让人感觉行业很多，慢下来的两镜负责辨认。固定的是阅读位置，文字内容可以换。",
+      "scene": "多个行业或地点压在一句话内",
+      "fun": "9.13至10.07秒间有14幅各两帧的画面，随后货架镜停38帧，舞台镜停58帧。蓝签与文字换人，白条仍在。",
+      "visual_observations": {
+        "动效方式": "9.13至10.07秒间有14幅各两帧的画面，随后货架镜停38帧，舞台镜停58帧。蓝签与文字换人，白条仍在。",
+        "运动节奏": "9.13至10.07秒间有14幅各两帧的画面，随后货架镜停38帧，舞台镜停58帧。蓝签与文字换人，白条仍在。",
+        "文字与图形设计": "白底细长输入条贴近画面下沿，背景从驾驶、餐饮切到仓储、舞台和客房。",
+        "转场与画面衔接": "9.13至10.07秒间有14幅各两帧的画面，随后货架镜停38帧，舞台镜停58帧。蓝签与文字换人，白条仍在。"
+      },
+      "dimensions": [
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前景锁定 + 背景动态切换",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "非文字图标与界面框元素",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白底细长输入条贴近画面下沿，背景从驾驶、餐饮切到仓储、舞台和客房。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/0298.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 9.133333,
+        "end": 21.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c04",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c04",
+      "title": "亮斑把两次点火连起来",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "00:21.600–00:27.667",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 21.6,
+        "end": 27.666667
+      },
+      "purpose_ids": [
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "闪白有前因，观众能把亮度变化和点火联系起来。底条没有一起闪掉。"
+      },
+      "observation": "蓝天下的金色喷口占中轴，底边仍有输入条。",
+      "understanding": "闪白有前因，观众能把亮度变化和点火联系起来。底条没有一起闪掉。",
+      "scene": "实物动作引出大场面",
+      "fun": "喷口扩大后亮到近白，蓝色光斑过渡到发射场远景。随后的设备、雪场与车身越换越快。",
+      "visual_observations": {
+        "配色": "蓝天下的金色喷口占中轴，底边仍有输入条。",
+        "运动节奏": "喷口扩大后亮到近白，蓝色光斑过渡到发射场远景。随后的设备、雪场与车身越换越快。",
+        "转场与画面衔接": "喷口扩大后亮到近白，蓝色光斑过渡到发射场远景。随后的设备、雪场与车身越换越快。"
+      },
+      "dimensions": [
+        "配色",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "冷暖与明暗情绪对照",
+        "密集之后留白/留黑呼吸",
+        "漏光、色彩与模糊过渡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝天下的金色喷口占中轴，底边仍有输入条。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/0668.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 21.6,
+        "end": 27.666667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c05",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c05",
+      "title": "把一串现场压成一句搜索",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "00:27.667–00:31.067",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 27.666667,
+        "end": 31.066667
+      },
+      "purpose_ids": [
+        "introduce",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "上段提出很多例子。搜索词把例子合成同一个问题，下一段才有逐个展开的理由。"
+      },
+      "observation": "会议、餐桌与活动现场被粉紫亮部逐渐淹没，中央只留下小图标和“飞书 in 2025”。",
+      "understanding": "上段提出很多例子。搜索词把例子合成同一个问题，下一段才有逐个展开的理由。",
+      "scene": "从混剪切入分章",
+      "fun": "约一秒的短切末端，搜索界面已浮在仍可见的浅色现场上。底图褪净后，白底停留两秒多。",
+      "visual_observations": {
+        "构图与空间": "会议、餐桌与活动现场被粉紫亮部逐渐淹没，中央只留下小图标和“飞书 in 2025”。",
+        "运动节奏": "约一秒的短切末端，搜索界面已浮在仍可见的浅色现场上。底图褪净后，白底停留两秒多。",
+        "文字与图形设计": "会议、餐桌与活动现场被粉紫亮部逐渐淹没，中央只留下小图标和“飞书 in 2025”。",
+        "转场与画面衔接": "约一秒的短切末端，搜索界面已浮在仍可见的浅色现场上。底图褪净后，白底停留两秒多。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "大面积留白与杂志版式",
+        "密集之后留白/留黑呼吸",
+        "非文字图标与界面框元素",
+        "漏光、色彩与模糊过渡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "会议、餐桌与活动现场被粉紫亮部逐渐淹没，中央只留下小图标和“飞书 in 2025”。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/0858.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 27.666667,
+        "end": 31.066667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c06",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c06",
+      "title": "车身中轴让给天窗",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "00:31.067–00:38.100",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 31.066667,
+        "end": 38.1
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "视线原本就在通道尽头，天窗顺势提供下一页的底色。实景里的方向和明度都被用到了。"
+      },
+      "observation": "车架夹在两列橙色机械臂之间，顶灯和轨道都指向中央。",
+      "understanding": "视线原本就在通道尽头，天窗顺势提供下一页的底色。实景里的方向和明度都被用到了。",
+      "scene": "由一间工厂引出整个行业",
+      "fun": "画面掠过焊花，沿车身轴线拉开、仰向顶灯。35.9秒前后字分列两侧，36.13秒亮窗占据大部，标志从白里显出。",
+      "visual_observations": {
+        "构图与空间": "车架夹在两列橙色机械臂之间，顶灯和轨道都指向中央。",
+        "动效方式": "画面掠过焊花，沿车身轴线拉开、仰向顶灯。35.9秒前后字分列两侧，36.13秒亮窗占据大部，标志从白里显出。",
+        "镜头运动": "画面掠过焊花，沿车身轴线拉开、仰向顶灯。35.9秒前后字分列两侧，36.13秒亮窗占据大部，标志从白里显出。",
+        "转场与画面衔接": "画面掠过焊花，沿车身轴线拉开、仰向顶灯。35.9秒前后字分列两侧，36.13秒亮窗占据大部，标志从白里显出。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "实拍联动与局部夸张变形",
+        "广角、俯拍与特色视角",
+        "漏光、色彩与模糊过渡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "车架夹在两列橙色机械臂之间，顶灯和轨道都指向中央。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/1035.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 31.066667,
+        "end": 38.1,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c07",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c07",
+      "title": "行业名单托起一份纪要",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "00:38.100–00:42.667",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 38.1,
+        "end": 42.666667
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "在同一张纸上既给出处又给结果，中间正文可以略过，观众知道这张表从哪里来。"
+      },
+      "observation": "浅蓝标志墙前升起带透视的白色文档，标题“智能纪要”在上，正文和表格排在下方。",
+      "understanding": "在同一张纸上既给出处又给结果，中间正文可以略过，观众知道这张表从哪里来。",
+      "scene": "由行业规模进入具体材料",
+      "fun": "文档从下面盖住标志，标题先可读，随后正文加速向上掠过，表格区减速。右上来源签稳定。",
+      "visual_observations": {
+        "视觉风格": "浅蓝标志墙前升起带透视的白色文档，标题“智能纪要”在上，正文和表格排在下方。",
+        "构图与空间": "浅蓝标志墙前升起带透视的白色文档，标题“智能纪要”在上，正文和表格排在下方。",
+        "动效方式": "文档从下面盖住标志，标题先可读，随后正文加速向上掠过，表格区减速。右上来源签稳定。",
+        "文字与图形设计": "浅蓝标志墙前升起带透视的白色文档，标题“智能纪要”在上，正文和表格排在下方。",
+        "转场与画面衔接": "文档从下面盖住标志，标题先可读，随后正文加速向上掠过，表格区减速。右上来源签稳定。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "前中后景遮挡与框式构图",
+        "虚拟画布推拉与层级缩放",
+        "数据图表、时间轴与条件图形",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "浅蓝标志墙前升起带透视的白色文档，标题“智能纪要”在上，正文和表格排在下方。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/1168.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 38.1,
+        "end": 42.666667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c08",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c08",
+      "title": "从会议纪要走进会场",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "00:42.667–00:47.133",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 42.666667,
+        "end": 47.133333
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先证明这段实拍属于这份记录，再去看讲者。边框的消失本身完成了从材料到现场的叙述。"
+      },
+      "observation": "左边是视频，右边是文字摘要。台上蓝色水纹屏和持麦人都能从小窗认出。",
+      "understanding": "先证明这段实拍属于这份记录，再去看讲者。边框的消失本身完成了从材料到现场的叙述。",
+      "scene": "从资料引出当事人",
+      "fun": "文档横向让开，视频页从右出现。先在播放器里换到讲者，再扩大到工具栏和摘要越过边界，最后切得更近。",
+      "visual_observations": {
+        "构图与空间": "左边是视频，右边是文字摘要。台上蓝色水纹屏和持麦人都能从小窗认出。",
+        "动效方式": "文档横向让开，视频页从右出现。先在播放器里换到讲者，再扩大到工具栏和摘要越过边界，最后切得更近。",
+        "文字与图形设计": "左边是视频，右边是文字摘要。台上蓝色水纹屏和持麦人都能从小窗认出。",
+        "转场与画面衔接": "文档横向让开，视频页从右出现。先在播放器里换到讲者，再扩大到工具栏和摘要越过边界，最后切得更近。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "虚拟画布推拉与层级缩放",
+        "非文字图标与界面框元素",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "左边是视频，右边是文字摘要。台上蓝色水纹屏和持麦人都能从小窗认出。"
+      },
+      "search_aliases": [
+        "纪要穿屏",
+        "从会议纪要走进会场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/1336.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 42.666667,
+        "end": 47.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c09",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c09",
+      "title": "舞台退远，工序卡迎面而来",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "00:47.133–00:52.533",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 47.133333,
+        "end": 52.533333
+      },
+      "purpose_ids": [
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "上一段越退越小，下一段越靠越近。多张卡同时露边，让一个抽象的“繁琐”有了厚度。"
+      },
+      "observation": "深蓝舞台缩向中央，夜色中的楼体与室内结构接续，白色步骤卡压在前景。",
+      "understanding": "上一段越退越小，下一段越靠越近。多张卡同时露边，让一个抽象的“繁琐”有了厚度。",
+      "scene": "由发言转入繁琐流程",
+      "fun": "先迅速拉远，接入厂房纵深。卡片斜着从下沿冒出，后来的卡盖住前卡一部分。背景变蓝，卡叠收齐。",
+      "visual_observations": {
+        "构图与空间": "深蓝舞台缩向中央，夜色中的楼体与室内结构接续，白色步骤卡压在前景。",
+        "动效方式": "先迅速拉远，接入厂房纵深。卡片斜着从下沿冒出，后来的卡盖住前卡一部分。背景变蓝，卡叠收齐。",
+        "运动节奏": "先迅速拉远，接入厂房纵深。卡片斜着从下沿冒出，后来的卡盖住前卡一部分。背景变蓝，卡叠收齐。",
+        "转场与画面衔接": "先迅速拉远，接入厂房纵深。卡片斜着从下沿冒出，后来的卡盖住前卡一部分。背景变蓝，卡叠收齐。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "图卡与元素错峰逐项入场",
+        "镜内重复与逐次递进",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "深蓝舞台缩向中央，夜色中的楼体与室内结构接续，白色步骤卡压在前景。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/1475.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 47.133333,
+        "end": 52.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c10",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c10",
+      "title": "一叠旧工序换成一条请求",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "00:52.533–00:58.000",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 52.533333,
+        "end": 58
+      },
+      "purpose_ids": [
+        "compare",
+        "process"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "原流程用多张卡，新入口只要一句话。卡片数量的变化先把差别说清，细节随后再交代。"
+      },
+      "observation": "蓝色底页与白底对话互换，蓝气泡写出“语音生成测量值＋智能决策分析”，随后竖向设置页出现。",
+      "understanding": "原流程用多张卡，新入口只要一句话。卡片数量的变化先把差别说清，细节随后再交代。",
+      "scene": "展示前后流程差异",
+      "fun": "卡叠从顶边退出，问题气泡自下方接上。气泡缩小，蓝底上出现窄面板，再推进到大段规则文字。",
+      "visual_observations": {
+        "动效方式": "卡叠从顶边退出，问题气泡自下方接上。气泡缩小，蓝底上出现窄面板，再推进到大段规则文字。",
+        "运动节奏": "卡叠从顶边退出，问题气泡自下方接上。气泡缩小，蓝底上出现窄面板，再推进到大段规则文字。",
+        "文字与图形设计": "蓝色底页与白底对话互换，蓝气泡写出“语音生成测量值＋智能决策分析”，随后竖向设置页出现。",
+        "转场与画面衔接": "卡叠从顶边退出，问题气泡自下方接上。气泡缩小，蓝底上出现窄面板，再推进到大段规则文字。"
+      },
+      "dimensions": [
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "UI 界面交互与弹窗反馈",
+        "因果工序、提问比对与反转揭晓",
+        "非文字图标与界面框元素",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝色底页与白底对话互换，蓝气泡写出“语音生成测量值＋智能决策分析”，随后竖向设置页出现。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/1618.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 52.533333,
+        "end": 58,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c11",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c11",
+      "title": "按下“确定”，诊室从字后出现",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "00:58.000–01:01.700",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 58,
+        "end": 61.7
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "“确定”既是软件动作，也是下一步开始的信号。底色和字分开退场，让一个动作横跨了两个空间。"
+      },
+      "observation": "蓝色按钮在面板右下，白色“确定”紧靠画面中心后持续放大。",
+      "understanding": "“确定”既是软件动作，也是下一步开始的信号。底色和字分开退场，让一个动作横跨了两个空间。",
+      "scene": "从操作跳到现场后果",
+      "fun": "58.93秒仍能看见按钮边缘，59.07秒已有诊室透出，59.17秒白字笔画仍盖在人物前，59.47秒诊室清楚。",
+      "visual_observations": {
+        "人物与物件造型": "蓝色按钮在面板右下，白色“确定”紧靠画面中心后持续放大。",
+        "动效方式": "58.93秒仍能看见按钮边缘，59.07秒已有诊室透出，59.17秒白字笔画仍盖在人物前，59.47秒诊室清楚。",
+        "转场与画面衔接": "58.93秒仍能看见按钮边缘，59.07秒已有诊室透出，59.17秒白字笔画仍盖在人物前，59.47秒诊室清楚。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息元件物件化与局部放大",
+        "文字拆解、展开与局部变形",
+        "实拍联动与局部夸张变形",
+        "物件遮挡与遮罩擦除"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝色按钮在面板右下，白色“确定”紧靠画面中心后持续放大。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/1775.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 58,
+        "end": 61.7,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c12",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c12",
+      "title": "把结果曲线变成下一个问题",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "01:01.700–01:08.300",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 61.7,
+        "end": 68.3
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "两段都围绕指标展开。画面相邻只能说明叙述顺序，不能把前图当成后一个问题的计算依据。"
+      },
+      "observation": "蓝橙两线和百分数在白底分开，后接同明度的问答界面。",
+      "understanding": "两段都围绕指标展开。画面相邻只能说明叙述顺序，不能把前图当成后一个问题的计算依据。",
+      "scene": "从一项结果引出新的分析任务",
+      "fun": "先推近曲线差异，再换到输入框“工厂设备稼动率”。窗口露出侧栏，答案占据正文区，接着回到讨论和设备。",
+      "visual_observations": {
+        "视觉风格": "蓝橙两线和百分数在白底分开，后接同明度的问答界面。",
+        "动效方式": "先推近曲线差异，再换到输入框“工厂设备稼动率”。窗口露出侧栏，答案占据正文区，接着回到讨论和设备。",
+        "文字与图形设计": "蓝橙两线和百分数在白底分开，后接同明度的问答界面。",
+        "转场与画面衔接": "先推近曲线差异，再换到输入框“工厂设备稼动率”。窗口露出侧栏，答案占据正文区，接着回到讨论和设备。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "UI 界面交互与弹窗反馈",
+        "数据图表、时间轴与条件图形",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝橙两线和百分数在白底分开，后接同明度的问答界面。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/1915.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 61.7,
+        "end": 68.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c13",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c13",
+      "title": "屏幕里的路延伸到全画幅",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "01:08.300–01:11.633",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 68.3,
+        "end": 71.633333
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把“汽车”缩小成“软件如何看路”只需穿过一块屏。观众先看见设备，才跟进设备里的空间。"
+      },
+      "observation": "实车、驾驶位和蓝色路径依次出现。车内中控屏给出第二重画框。",
+      "understanding": "把“汽车”缩小成“软件如何看路”只需穿过一块屏。观众先看见设备，才跟进设备里的空间。",
+      "scene": "从设备外观过渡到运行过程",
+      "fun": "短切不同车型后，视线落到中控。屏幕边缘放大退出，虚拟道路铺满，路面上方再泛白承接智能驾驶标题。",
+      "visual_observations": {
+        "构图与空间": "实车、驾驶位和蓝色路径依次出现。车内中控屏给出第二重画框。",
+        "动效方式": "短切不同车型后，视线落到中控。屏幕边缘放大退出，虚拟道路铺满，路面上方再泛白承接智能驾驶标题。",
+        "运动节奏": "短切不同车型后，视线落到中控。屏幕边缘放大退出，虚拟道路铺满，路面上方再泛白承接智能驾驶标题。",
+        "转场与画面衔接": "短切不同车型后，视线落到中控。屏幕边缘放大退出，虚拟道路铺满，路面上方再泛白承接智能驾驶标题。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "虚拟画布推拉与层级缩放",
+        "因果工序、提问比对与反转揭晓",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "实车、驾驶位和蓝色路径依次出现。车内中控屏给出第二重画框。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/2076.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 68.3,
+        "end": 71.633333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c14",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c14",
+      "title": "从车内抬高，再落到一个字",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "01:11.633–01:16.800",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 71.633333,
+        "end": 76.8
+      },
+      "purpose_ids": [
+        "fun",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先用车流给出行业规模，再把视线压回一个人的问题。两边的竖向线条相呼应，没有证据表明某辆车变成光标。"
+      },
+      "observation": "前挡风玻璃、车顶横梁和俯看车道依次出现。浅底大字“有”旁竖着光标。",
+      "understanding": "先用车流给出行业规模，再把视线压回一个人的问题。两边的竖向线条相呼应，没有证据表明某辆车变成光标。",
+      "scene": "从大场景落到一个提问",
+      "fun": "取景从车内升到路上方，车道转为接近垂直。74.70秒街道与黑色笔画短暂同框，随即拉开显示问句。",
+      "visual_observations": {
+        "构图与空间": "前挡风玻璃、车顶横梁和俯看车道依次出现。浅底大字“有”旁竖着光标。",
+        "动效方式": "取景从车内升到路上方，车道转为接近垂直。74.70秒街道与黑色笔画短暂同框，随即拉开显示问句。",
+        "文字与图形设计": "前挡风玻璃、车顶横梁和俯看车道依次出现。浅底大字“有”旁竖着光标。",
+        "转场与画面衔接": "取景从车内升到路上方，车道转为接近垂直。74.70秒街道与黑色笔画短暂同框，随即拉开显示问句。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "虚拟画布推拉与层级缩放",
+        "非文字图标与界面框元素",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "前挡风玻璃、车顶横梁和俯看车道依次出现。浅底大字“有”旁竖着光标。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/2238.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 71.633333,
+        "end": 76.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c15",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c15",
+      "title": "答案退成货架的纵深",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "01:16.800–01:22.067",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 76.8,
+        "end": 82.066667
+      },
+      "purpose_ids": [
+        "introduce",
+        "process"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让阅读结束，再靠方向和速度把视线带走。新行业靠真实道具辨认，标题晚一点出现也能理解。"
+      },
+      "observation": "“已完成深度思考”由大变小，白页上斜排的长文接上零售货架。",
+      "understanding": "先让阅读结束，再靠方向和速度把视线带走。新行业靠真实道具辨认，标题晚一点出现也能理解。",
+      "scene": "相邻行业题材差距大",
+      "fun": "结果段落沿斜向掠过，文字失去清晰边缘时切到理货动作，取景穿过衣架，章名留在两侧。",
+      "visual_observations": {
+        "构图与空间": "“已完成深度思考”由大变小，白页上斜排的长文接上零售货架。",
+        "动效方式": "结果段落沿斜向掠过，文字失去清晰边缘时切到理货动作，取景穿过衣架，章名留在两侧。",
+        "运动节奏": "结果段落沿斜向掠过，文字失去清晰边缘时切到理货动作，取景穿过衣架，章名留在两侧。",
+        "转场与画面衔接": "结果段落沿斜向掠过，文字失去清晰边缘时切到理货动作，取景穿过衣架，章名留在两侧。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "虚拟画布推拉与层级缩放",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "“已完成深度思考”由大变小，白页上斜排的长文接上零售货架。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/2390.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 76.8,
+        "end": 82.066667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c16",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c16",
+      "title": "从一墙品牌钻进一条新闻",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "01:22.067–01:27.200",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 82.066667,
+        "end": 87.2
+      },
+      "purpose_ids": [
+        "emphasize",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先从很多对象里找到一个，再从一篇文章里找到一句。连续两次缩小信息范围，第二次用平面高亮换掉推镜。"
+      },
+      "observation": "蓝白底多行品牌标志中，红色字样放大，随后新闻标题下出现黄色强调带。",
+      "understanding": "先从很多对象里找到一个，再从一篇文章里找到一句。连续两次缩小信息范围，第二次用平面高亮换掉推镜。",
+      "scene": "从众多样本引出一个证据",
+      "fun": "图阵先停住，中心区域急速逼近。红字和文章在模糊中接替。黄色从标题左端延展，停在关键事实上。",
+      "visual_observations": {
+        "构图与空间": "蓝白底多行品牌标志中，红色字样放大，随后新闻标题下出现黄色强调带。",
+        "动效方式": "图阵先停住，中心区域急速逼近。红字和文章在模糊中接替。黄色从标题左端延展，停在关键事实上。",
+        "文字与图形设计": "蓝白底多行品牌标志中，红色字样放大，随后新闻标题下出现黄色强调带。",
+        "转场与画面衔接": "图阵先停住，中心区域急速逼近。红字和文章在模糊中接替。黄色从标题左端延展，停在关键事实上。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "多格网格、三联与照片墙",
+        "描线、高亮迁移与原位淡化",
+        "引文排版与原文高亮摘要",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝白底多行品牌标志中，红色字样放大，随后新闻标题下出现黄色强调带。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/2559.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 82.066667,
+        "end": 87.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c17",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c17",
+      "title": "把报道翻回门店，再翻进后台",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "01:27.200–01:33.533",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 87.2,
+        "end": 93.533333
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一方向串起报道、客流和经营分析，方向改变时已经换了阅读任务。"
+      },
+      "observation": "新闻、门店现场和多列蓝色排行表以相近的横边界衔接。",
+      "understanding": "同一方向串起报道、客流和经营分析，方向改变时已经换了阅读任务。",
+      "scene": "用事实连接前台与后台",
+      "fun": "正文上移露出门店，门店短停后又被白页推走，数据从长表展开为多个相邻图块，最后整版横移。",
+      "visual_observations": {
+        "构图与空间": "新闻、门店现场和多列蓝色排行表以相近的横边界衔接。",
+        "动效方式": "正文上移露出门店，门店短停后又被白页推走，数据从长表展开为多个相邻图块，最后整版横移。",
+        "文字与图形设计": "新闻、门店现场和多列蓝色排行表以相近的横边界衔接。",
+        "转场与画面衔接": "正文上移露出门店，门店短停后又被白页推走，数据从长表展开为多个相邻图块，最后整版横移。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "多格网格、三联与照片墙",
+        "虚拟画布推拉与层级缩放",
+        "数据图表、时间轴与条件图形",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "新闻、门店现场和多列蓝色排行表以相近的横边界衔接。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/2669.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 87.2,
+        "end": 93.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c18",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c18",
+      "title": "会议桌上弹出一件红毛衣",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "01:33.533–01:37.000",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 93.533333,
+        "end": 97
+      },
+      "purpose_ids": [
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众先认商品，再认界面。背景更换时衣服一直可追踪，所以两次缩小读起来像同一次整理动作。"
+      },
+      "observation": "蓝边报表滑开，靠窗的人和会议桌先后出现。红毛衣照片带白边和黑色指针。",
+      "understanding": "观众先认商品，再认界面。背景更换时衣服一直可追踪，所以两次缩小读起来像同一次整理动作。",
+      "scene": "实物如何进入工作流程",
+      "fun": "95.37秒一件红衣几乎占满画面高度，95.50秒已收成会议桌前的一张卡。背景变白后它继续缩，96.83秒已经落在表格里。",
+      "visual_observations": {
+        "人物与物件造型": "蓝边报表滑开，靠窗的人和会议桌先后出现。红毛衣照片带白边和黑色指针。",
+        "构图与空间": "蓝边报表滑开，靠窗的人和会议桌先后出现。红毛衣照片带白边和黑色指针。",
+        "动效方式": "95.37秒一件红衣几乎占满画面高度，95.50秒已收成会议桌前的一张卡。背景变白后它继续缩，96.83秒已经落在表格里。",
+        "转场与画面衔接": "95.37秒一件红衣几乎占满画面高度，95.50秒已收成会议桌前的一张卡。背景变白后它继续缩，96.83秒已经落在表格里。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "前中后景遮挡与框式构图",
+        "虚拟画布推拉与层级缩放",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝边报表滑开，靠窗的人和会议桌先后出现。红毛衣照片带白边和黑色指针。"
+      },
+      "search_aliases": [
+        "红毛衣入表",
+        "商品入表",
+        "实物转表格"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/2861.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 93.533333,
+        "end": 97,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c19",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c19",
+      "title": "同一抹红从表格走进摄影棚",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "01:37.000–01:43.000",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 97,
+        "end": 103
+      },
+      "purpose_ids": [
+        "process",
+        "reveal",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "商品照负责输入，模特照负责结果，摄影棚负责交代场景。红色延续，主体的职责每次都在变。"
+      },
+      "observation": "红色单品、浅色上衣的模特和文字分列。下一张结果图里模特穿红色，背景是灰墙。",
+      "understanding": "商品照负责输入，模特照负责结果，摄影棚负责交代场景。红色延续，主体的职责每次都在变。",
+      "scene": "解释同一物件如何变成结果",
+      "fun": "表格横过提示文字，出现着装结果。页面沿竖边转向邻页，再回到红衣小图。102.03到102.53秒，图片边界越过画框，灯具显露。",
+      "visual_observations": {
+        "人物与物件造型": "红色单品、浅色上衣的模特和文字分列。下一张结果图里模特穿红色，背景是灰墙。",
+        "构图与空间": "红色单品、浅色上衣的模特和文字分列。下一张结果图里模特穿红色，背景是灰墙。",
+        "动效方式": "表格横过提示文字，出现着装结果。页面沿竖边转向邻页，再回到红衣小图。102.03到102.53秒，图片边界越过画框，灯具显露。",
+        "转场与画面衔接": "表格横过提示文字，出现着装结果。页面沿竖边转向邻页，再回到红衣小图。102.03到102.53秒，图片边界越过画框，灯具显露。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息元件物件化与局部放大",
+        "纵深透视与尺度缩放空间",
+        "虚拟画布推拉与层级缩放",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "红色单品、浅色上衣的模特和文字分列。下一张结果图里模特穿红色，背景是灰墙。"
+      },
+      "search_aliases": [
+        "红毛衣进摄影棚",
+        "同色匹配"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/3067.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 97,
+        "end": 103,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c20",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c20",
+      "title": "一根手指引出整张表",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "01:43.000–01:49.900",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 103,
+        "end": 109.9
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "手指交代看表的理由，回到人物让这张表和实际工作重新发生联系。"
+      },
+      "observation": "两人低头看电脑，页面里的多列亮色标签占满画面，后面是窗前黑衣人物。",
+      "understanding": "手指交代看表的理由，回到人物让这张表和实际工作重新发生联系。",
+      "scene": "对谈插入操作证据",
+      "fun": "视线由两人收至手指，表格从小屏放成满屏，横过绿色标签后先淡出一部分，人物从网格后显现。",
+      "visual_observations": {
+        "构图与空间": "两人低头看电脑，页面里的多列亮色标签占满画面，后面是窗前黑衣人物。",
+        "动效方式": "视线由两人收至手指，表格从小屏放成满屏，横过绿色标签后先淡出一部分，人物从网格后显现。",
+        "运动节奏": "视线由两人收至手指，表格从小屏放成满屏，横过绿色标签后先淡出一部分，人物从网格后显现。",
+        "转场与画面衔接": "视线由两人收至手指，表格从小屏放成满屏，横过绿色标签后先淡出一部分，人物从网格后显现。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实景叠合资料/地图/历史图",
+        "UI 界面交互与弹窗反馈",
+        "因果工序、提问比对与反转揭晓",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "两人低头看电脑，页面里的多列亮色标签占满画面，后面是窗前黑衣人物。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/3190.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 103,
+        "end": 109.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c21",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c21",
+      "title": "离开采访，穿窗俯冲进另一间厂房",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "01:49.900–01:53.400",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 109.9,
+        "end": 113.4
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "中途允许视角大变，出口一定要恢复水平。窗框、楼体和通道都给出可跟随的直边。"
+      },
+      "observation": "人物右侧出画，窗外亮部变大。楼群由平视偏向俯视，深色通道在中心接住运动。",
+      "understanding": "中途允许视角大变，出口一定要恢复水平。窗框、楼体和通道都给出可跟随的直边。",
+      "scene": "跨城市或跨场地换章",
+      "fun": "从109.90秒到约112.77秒，先掠过窗框，再转向楼下，穿入狭长空间后把厂房立柱扶正。",
+      "visual_observations": {
+        "构图与空间": "人物右侧出画，窗外亮部变大。楼群由平视偏向俯视，深色通道在中心接住运动。",
+        "动效方式": "从109.90秒到约112.77秒，先掠过窗框，再转向楼下，穿入狭长空间后把厂房立柱扶正。",
+        "镜头运动": "从109.90秒到约112.77秒，先掠过窗框，再转向楼下，穿入狭长空间后把厂房立柱扶正。",
+        "转场与画面衔接": "从109.90秒到约112.77秒，先掠过窗框，再转向楼下，穿入狭长空间后把厂房立柱扶正。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "实拍联动与局部夸张变形",
+        "广角、俯拍与特色视角",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "人物右侧出画，窗外亮部变大。楼群由平视偏向俯视，深色通道在中心接住运动。"
+      },
+      "search_aliases": [
+        "穿窗转场",
+        "穿窗俯冲"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/3315.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 109.9,
+        "end": 113.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c22",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c22",
+      "title": "一条检索分给一屋子人",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "01:53.400–01:58.000",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 113.4,
+        "end": 118
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先教观众读一个框，后面才允许多个一起出现。图形数量直接表达使用规模。"
+      },
+      "observation": "细白条压在车间上，白底放大镜与“公牛智服”出现，最后办公室不同工位上方各有白条。",
+      "understanding": "先教观众读一个框，后面才允许多个一起出现。图形数量直接表达使用规模。",
+      "scene": "从一个人的用法推广到多人",
+      "fun": "先在实景上放一个框，淡走厂房，放大关键词，给一次问答过程。切回办公室后，检索条改成多处不同问题。",
+      "visual_observations": {
+        "构图与空间": "细白条压在车间上，白底放大镜与“公牛智服”出现，最后办公室不同工位上方各有白条。",
+        "动效方式": "先在实景上放一个框，淡走厂房，放大关键词，给一次问答过程。切回办公室后，检索条改成多处不同问题。",
+        "运动节奏": "先在实景上放一个框，淡走厂房，放大关键词，给一次问答过程。切回办公室后，检索条改成多处不同问题。",
+        "转场与画面衔接": "先在实景上放一个框，淡走厂房，放大关键词，给一次问答过程。切回办公室后，检索条改成多处不同问题。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实景叠合资料/地图/历史图",
+        "UI 界面交互与弹窗反馈",
+        "镜内重复与逐次递进",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "细白条压在车间上，白底放大镜与“公牛智服”出现，最后办公室不同工位上方各有白条。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/3480.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 113.4,
+        "end": 118,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c23",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c23",
+      "title": "复选框打勾就换了行业",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "01:58.000–02:01.400",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 118,
+        "end": 121.4
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "上一章留给观众的是看界面的习惯。下一章先换任务词，再报行业名。读到“患者”时已经换题。"
+      },
+      "observation": "屏幕局部转成浅底，圆角空框由倾斜变正，字为“检查患者情况”，后接淡红中心光斑。",
+      "understanding": "上一章留给观众的是看界面的习惯。下一章先换任务词，再报行业名。读到“患者”时已经换题。",
+      "scene": "两个行业没有共同物件时",
+      "fun": "118.87秒方框仍压着屏幕，119.13秒指针靠近，119.27秒勾已出现。短句缩走后才展开大健康行业的分栏字。",
+      "visual_observations": {
+        "人物与物件造型": "屏幕局部转成浅底，圆角空框由倾斜变正，字为“检查患者情况”，后接淡红中心光斑。",
+        "动效方式": "118.87秒方框仍压着屏幕，119.13秒指针靠近，119.27秒勾已出现。短句缩走后才展开大健康行业的分栏字。",
+        "文字与图形设计": "屏幕局部转成浅底，圆角空框由倾斜变正，字为“检查患者情况”，后接淡红中心光斑。",
+        "转场与画面衔接": "118.87秒方框仍压着屏幕，119.13秒指针靠近，119.27秒勾已出现。短句缩走后才展开大健康行业的分栏字。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息元件物件化与局部放大",
+        "UI 界面交互与弹窗反馈",
+        "非文字图标与界面框元素",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "屏幕局部转成浅底，圆角空框由倾斜变正，字为“检查患者情况”，后接淡红中心光斑。"
+      },
+      "search_aliases": [
+        "勾选换行业"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/3578.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 118,
+        "end": 121.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c24",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c24",
+      "title": "输入条从两件白大褂中间穿过",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "02:01.400–02:07.500",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 121.4,
+        "end": 127.5
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一处遮挡就把界面放进空间里。看清近处人物时，远处仍能读到任务。"
+      },
+      "observation": "浅色实验室左后方有人坐着，右前方有人站着。白条从横向穿过，两个人和输入条并非同时处在最前面。",
+      "understanding": "一处遮挡就把界面放进空间里。看清近处人物时，远处仍能读到任务。",
+      "scene": "让说明文字进入现场",
+      "fun": "名单淡入现场，浮卡换作长条。右侧白大褂遮住长条中段，发送符号在右方露出。接着切到黑边电脑。",
+      "visual_observations": {
+        "构图与空间": "浅色实验室左后方有人坐着，右前方有人站着。白条从横向穿过，两个人和输入条并非同时处在最前面。",
+        "动效方式": "名单淡入现场，浮卡换作长条。右侧白大褂遮住长条中段，发送符号在右方露出。接着切到黑边电脑。",
+        "文字与图形设计": "浅色实验室左后方有人坐着，右前方有人站着。白条从横向穿过，两个人和输入条并非同时处在最前面。",
+        "转场与画面衔接": "名单淡入现场，浮卡换作长条。右侧白大褂遮住长条中段，发送符号在右方露出。接着切到黑边电脑。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "实拍联动与局部夸张变形",
+        "非文字图标与界面框元素",
+        "物件遮挡与遮罩擦除"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "浅色实验室左后方有人坐着，右前方有人站着。白条从横向穿过，两个人和输入条并非同时处在最前面。"
+      },
+      "search_aliases": [
+        "人像遮挡输入框"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/3751.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 121.4,
+        "end": 127.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c25",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c25",
+      "title": "屏幕里的清单回到讨论桌",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "02:07.500–02:15.133",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 127.5,
+        "end": 135.133333
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同类界面有三种尺度，分别回答谁录入、看什么、谁在共同使用。"
+      },
+      "observation": "黑色屏框叠回操作人员，白底表格一度占满画面，随后出现带蓝色反光的屏和指尖。",
+      "understanding": "同类界面有三种尺度，分别回答谁录入、看什么、谁在共同使用。",
+      "scene": "从个人操作引出团队协作",
+      "fun": "操作员正对屏幕，切入记录表。表格从近到远露出更多列，接到手指和会议室的大屏，视角由读细节转为看讨论。",
+      "visual_observations": {
+        "视觉风格": "黑色屏框叠回操作人员，白底表格一度占满画面，随后出现带蓝色反光的屏和指尖。",
+        "构图与空间": "黑色屏框叠回操作人员，白底表格一度占满画面，随后出现带蓝色反光的屏和指尖。",
+        "文字与图形设计": "黑色屏框叠回操作人员，白底表格一度占满画面，随后出现带蓝色反光的屏和指尖。",
+        "转场与画面衔接": "操作员正对屏幕，切入记录表。表格从近到远露出更多列，接到手指和会议室的大屏，视角由读细节转为看讨论。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "实景叠合资料/地图/历史图",
+        "数据图表、时间轴与条件图形",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑色屏框叠回操作人员，白底表格一度占满画面，随后出现带蓝色反光的屏和指尖。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/3896.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c25",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c25",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c25",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 127.5,
+        "end": 135.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c26",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c26",
+      "title": "把聊天头像还给现场的人",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "02:15.133–02:21.333",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 135.133333,
+        "end": 141.333333
+      },
+      "purpose_ids": [
+        "process",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众从文字找到联系人，再看到工作环境。画面衔接暗示关系，单凭剪辑无法确认头像和实拍是否同一人。"
+      },
+      "observation": "对话里的文件和文字退出，白色联系人卡留下。后方从白底换成办公桌和玻璃隔断。",
+      "understanding": "观众从文字找到联系人，再看到工作环境。画面衔接暗示关系，单凭剪辑无法确认头像和实拍是否同一人。",
+      "scene": "由线上沟通转到执行者",
+      "fun": "约138.5秒卡片居中，139.07秒左右实景从右边进入。名片压在现场上短停，向左退开，再切到桌前人物。",
+      "visual_observations": {
+        "构图与空间": "对话里的文件和文字退出，白色联系人卡留下。后方从白底换成办公桌和玻璃隔断。",
+        "动效方式": "约138.5秒卡片居中，139.07秒左右实景从右边进入。名片压在现场上短停，向左退开，再切到桌前人物。",
+        "文字与图形设计": "对话里的文件和文字退出，白色联系人卡留下。后方从白底换成办公桌和玻璃隔断。",
+        "转场与画面衔接": "约138.5秒卡片居中，139.07秒左右实景从右边进入。名片压在现场上短停，向左退开，再切到桌前人物。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "前景锁定 + 背景动态切换",
+        "身份、物件与价格标签",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "对话里的文件和文字退出，白色联系人卡留下。后方从白底换成办公桌和玻璃隔断。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/4172.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c26",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c26",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c26",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 135.133333,
+        "end": 141.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c27",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c27",
+      "title": "从办公室退到天空，再落进厂房",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "02:21.333–02:23.600",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 141.333333,
+        "end": 143.6
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同样是跨地点，这次先退后进。大面积亮色逐渐收成一束光，眼睛能适应明暗反差。"
+      },
+      "observation": "亮窗、蓝天和顶棚亮缝连续出现，暖色办公室变成冷暗工业空间，章名分列。",
+      "understanding": "同样是跨地点，这次先退后进。大面积亮色逐渐收成一束光，眼睛能适应明暗反差。",
+      "scene": "明亮室内转暗厂房",
+      "fun": "141.4秒人物还在桌前，约0.4秒后已掠过房间。画面抬向天空再压低到厂区，亮光留在暗顶棚中。",
+      "visual_observations": {
+        "配色": "亮窗、蓝天和顶棚亮缝连续出现，暖色办公室变成冷暗工业空间，章名分列。",
+        "构图与空间": "亮窗、蓝天和顶棚亮缝连续出现，暖色办公室变成冷暗工业空间，章名分列。",
+        "动效方式": "141.4秒人物还在桌前，约0.4秒后已掠过房间。画面抬向天空再压低到厂区，亮光留在暗顶棚中。",
+        "转场与画面衔接": "141.4秒人物还在桌前，约0.4秒后已掠过房间。画面抬向天空再压低到厂区，亮光留在暗顶棚中。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "冷暖与明暗情绪对照",
+        "纵深透视与尺度缩放空间",
+        "实拍联动与局部夸张变形",
+        "漏光、色彩与模糊过渡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "亮窗、蓝天和顶棚亮缝连续出现，暖色办公室变成冷暗工业空间，章名分列。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/4255.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c27",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c27",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c27",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 141.333333,
+        "end": 143.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c28",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c28",
+      "title": "标志墙装进屏幕，图标翻出黑表",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "02:23.600–02:29.333",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 143.6,
+        "end": 149.333333
+      },
+      "purpose_ids": [
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "中途经过一块近乎无字的颜色，避免白页和黑表两种文字同时抢眼。"
+      },
+      "observation": "工业现场上叠彩色标志，随后可见显示器边缘。白页中央是一枚彩色图标，黑表使用浅线和白字。",
+      "understanding": "中途经过一块近乎无字的颜色，避免白页和黑表两种文字同时抢眼。",
+      "scene": "白底资料切换到暗底界面",
+      "fun": "标志落在显示器范围内，推进白色界面，青绿色对勾急速扩张。约146.8秒色块掠过边缘，暗色表格在下方露出并转正。",
+      "visual_observations": {
+        "人物与物件造型": "工业现场上叠彩色标志，随后可见显示器边缘。白页中央是一枚彩色图标，黑表使用浅线和白字。",
+        "构图与空间": "工业现场上叠彩色标志，随后可见显示器边缘。白页中央是一枚彩色图标，黑表使用浅线和白字。",
+        "动效方式": "标志落在显示器范围内，推进白色界面，青绿色对勾急速扩张。约146.8秒色块掠过边缘，暗色表格在下方露出并转正。",
+        "转场与画面衔接": "标志落在显示器范围内，推进白色界面，青绿色对勾急速扩张。约146.8秒色块掠过边缘，暗色表格在下方露出并转正。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息元件物件化与局部放大",
+        "前中后景遮挡与框式构图",
+        "虚拟画布推拉与层级缩放",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "工业现场上叠彩色标志，随后可见显示器边缘。白页中央是一枚彩色图标，黑表使用浅线和白字。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/4399.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c28",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c28",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c28",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 143.6,
+        "end": 149.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c29",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c29",
+      "title": "“生成”两字打开仓库通道",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "02:29.333–02:35.500",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 149.333333,
+        "end": 155.5
+      },
+      "purpose_ids": [
+        "reveal",
+        "process"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "与“确定”那段一样，都是把操作送进现场。这里用暗格线对齐暗货架，读起来更像向前穿行。"
+      },
+      "observation": "暗色网格中白字逐列出现，蓝色“AI 生成”贴着表头，下一幕两排货架把黄帽人物夹在中间。",
+      "understanding": "与“确定”那段一样，都是把操作送进现场。这里用暗格线对齐暗货架，读起来更像向前穿行。",
+      "scene": "把生成结果落到工作现场",
+      "fun": "先把空格变成密列，约154.50秒突然冲向蓝字，154.80秒仓库已出现，字的蓝色残影还在左下。",
+      "visual_observations": {
+        "构图与空间": "暗色网格中白字逐列出现，蓝色“AI 生成”贴着表头，下一幕两排货架把黄帽人物夹在中间。",
+        "动效方式": "先把空格变成密列，约154.50秒突然冲向蓝字，154.80秒仓库已出现，字的蓝色残影还在左下。",
+        "运动节奏": "先把空格变成密列，约154.50秒突然冲向蓝字，154.80秒仓库已出现，字的蓝色残影还在左下。",
+        "转场与画面衔接": "先把空格变成密列，约154.50秒突然冲向蓝字，154.80秒仓库已出现，字的蓝色残影还在左下。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "UI 界面交互与弹窗反馈",
+        "因果工序、提问比对与反转揭晓",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "暗色网格中白字逐列出现，蓝色“AI 生成”贴着表头，下一幕两排货架把黄帽人物夹在中间。"
+      },
+      "search_aliases": [
+        "按钮转仓库"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/4635.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c29",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c29",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c29",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 149.333333,
+        "end": 155.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c30",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c30",
+      "title": "工厂上方长出一个按钮",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "02:35.500–02:40.500",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 155.5,
+        "end": 160.5
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一个位置轮流回答工具叫什么、从哪里开始、会得到什么。后一步出现时前一步已经读完。"
+      },
+      "observation": "工业建筑逐渐退成浅灰底图，醒目的黑色产品名和白色“创建智能体”按钮占用相近位置。",
+      "understanding": "同一个位置轮流回答工具叫什么、从哪里开始、会得到什么。后一步出现时前一步已经读完。",
+      "scene": "介绍一项工具的使用路径",
+      "fun": "大字放大离场，按钮从后面显出。按钮也向外扩张，底图褪净，头像、提问和回答依次出现。",
+      "visual_observations": {
+        "构图与空间": "工业建筑逐渐退成浅灰底图，醒目的黑色产品名和白色“创建智能体”按钮占用相近位置。",
+        "动效方式": "大字放大离场，按钮从后面显出。按钮也向外扩张，底图褪净，头像、提问和回答依次出现。",
+        "文字与图形设计": "工业建筑逐渐退成浅灰底图，醒目的黑色产品名和白色“创建智能体”按钮占用相近位置。",
+        "转场与画面衔接": "大字放大离场，按钮从后面显出。按钮也向外扩张，底图褪净，头像、提问和回答依次出现。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实景叠合资料/地图/历史图",
+        "UI 界面交互与弹窗反馈",
+        "非文字图标与界面框元素",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "工业建筑逐渐退成浅灰底图，醒目的黑色产品名和白色“创建智能体”按钮占用相近位置。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/4717.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c30",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c30",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c30",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 155.5,
+        "end": 160.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c31",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c31",
+      "title": "斜页掀走，把“未来”带到机器人身上",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "02:40.500–02:45.900",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 160.5,
+        "end": 165.9
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前半段的文字太密，留黑给眼睛休息。之后先说“未来”，再让机器人接住这个词，叙述由复盘转成展望。"
+      },
+      "observation": "白色报告斜边向上退出。黑场的短句先左右分开，后改成居中一行“引领我们迈向未来”。",
+      "understanding": "前半段的文字太密，留黑给眼睛休息。之后先说“未来”，再让机器人接住这个词，叙述由复盘转成展望。",
+      "scene": "章节立意改变",
+      "fun": "160.97秒白页尚未完全离开，黑底文字已露出。约164.90秒机器人出现，居中白字仍在，随后才淡去。",
+      "visual_observations": {
+        "配色": "白色报告斜边向上退出。黑场的短句先左右分开，后改成居中一行“引领我们迈向未来”。",
+        "动效方式": "160.97秒白页尚未完全离开，黑底文字已露出。约164.90秒机器人出现，居中白字仍在，随后才淡去。",
+        "运动节奏": "160.97秒白页尚未完全离开，黑底文字已露出。约164.90秒机器人出现，居中白字仍在，随后才淡去。",
+        "转场与画面衔接": "160.97秒白页尚未完全离开，黑底文字已露出。约164.90秒机器人出现，居中白字仍在，随后才淡去。"
+      },
+      "dimensions": [
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗底/虚化实拍 + 高亮前景字图",
+        "遮罩洗画、翻页与粒子爆发",
+        "密集之后留白/留黑呼吸",
+        "物件遮挡与遮罩擦除"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白色报告斜边向上退出。黑场的短句先左右分开，后改成居中一行“引领我们迈向未来”。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/4853.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c31",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c31",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c31",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 160.5,
+        "end": 165.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c32",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c32",
+      "title": "先看动作，最后才命名行业",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "02:45.900–02:53.167",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 165.9,
+        "end": 173.166667
+      },
+      "purpose_ids": [
+        "reveal",
+        "fun"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前面先报行业再给案例，后段改成先让人猜再给类名。同一套包装因为顺序变了，又能制造一次揭晓。"
+      },
+      "observation": "设备局部、草地上的机器、屏幕和穿戴体验交替。中间一行白字短暂跨镜，浅蓝标志页随后出现。",
+      "understanding": "前面先报行业再给案例，后段改成先让人猜再给类名。同一套包装因为顺序变了，又能制造一次揭晓。",
+      "scene": "一组新奇物件的共性",
+      "fun": "从设备近景切到人在使用，最后几镜变短，暗处轮廓只闪几帧。170.93秒切亮，搜索条把前面的例子归成一类。",
+      "visual_observations": {
+        "动效方式": "从设备近景切到人在使用，最后几镜变短，暗处轮廓只闪几帧。170.93秒切亮，搜索条把前面的例子归成一类。",
+        "运动节奏": "从设备近景切到人在使用，最后几镜变短，暗处轮廓只闪几帧。170.93秒切亮，搜索条把前面的例子归成一类。",
+        "文字与图形设计": "设备局部、草地上的机器、屏幕和穿戴体验交替。中间一行白字短暂跨镜，浅蓝标志页随后出现。",
+        "转场与画面衔接": "从设备近景切到人在使用，最后几镜变短，暗处轮廓只闪几帧。170.93秒切亮，搜索条把前面的例子归成一类。"
+      },
+      "dimensions": [
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前景锁定 + 背景动态切换",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "章节体系、列表导航与片名大字",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "设备局部、草地上的机器、屏幕和穿戴体验交替。中间一行白字短暂跨镜，浅蓝标志页随后出现。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/5107.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c32",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c32",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c32",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 165.9,
+        "end": 173.166667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c33",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c33",
+      "title": "靠向上的动作跨越尺度",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "02:53.167–03:02.667",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 173.166667,
+        "end": 182.666667
+      },
+      "purpose_ids": [
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "大小跨度很大，连续的飞行主题和向上趋势让它们能被读成一组。观众席提供一次尺度参照。"
+      },
+      "observation": "城市上空、旋翼、仰看喷口、升空轨迹与观众席交替，白色短句居中。",
+      "understanding": "大小跨度很大，连续的飞行主题和向上趋势让它们能被读成一组。观众席提供一次尺度参照。",
+      "scene": "从城市日常讲到更大空间",
+      "fun": "先在宽阔城市中跟住飞行物，再靠近旋翼和亮部，闪白后转到上升轨迹。掌声动作与手机屏插入，夜间亮点变小。",
+      "visual_observations": {
+        "配色": "城市上空、旋翼、仰看喷口、升空轨迹与观众席交替，白色短句居中。",
+        "运动节奏": "先在宽阔城市中跟住飞行物，再靠近旋翼和亮部，闪白后转到上升轨迹。掌声动作与手机屏插入，夜间亮点变小。",
+        "文字与图形设计": "城市上空、旋翼、仰看喷口、升空轨迹与观众席交替，白色短句居中。",
+        "转场与画面衔接": "先在宽阔城市中跟住飞行物，再靠近旋翼和亮部，闪白后转到上升轨迹。掌声动作与手机屏插入，夜间亮点变小。"
+      },
+      "dimensions": [
+        "配色",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "冷暖与明暗情绪对照",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "章节体系、列表导航与片名大字",
+        "漏光、色彩与模糊过渡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "城市上空、旋翼、仰看喷口、升空轨迹与观众席交替，白色短句居中。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/5299.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c33",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c33",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c33",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 173.166667,
+        "end": 182.666667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c34",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c34",
+      "title": "从看台走向台前，再回到名单",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "03:02.667–03:08.900",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 182.666667,
+        "end": 188.9
+      },
+      "purpose_ids": [
+        "introduce",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众、所看内容、行业归类构成完整的一句。表演结束动作给硬切一个自然落点。"
+      },
+      "observation": "剧场、户外观众与高饱和舞台交替，红黄节目字牌在中间短暂停住，最后出现“文化与娱乐”。",
+      "understanding": "观众、所看内容、行业归类构成完整的一句。表演结束动作给硬切一个自然落点。",
+      "scene": "活动回顾换章节",
+      "fun": "开头大厅暗部延续夜色，接近景观众和远处人群，再切节目字牌与表演。鞠躬后直接切回冷色标志墙。",
+      "visual_observations": {
+        "构图与空间": "剧场、户外观众与高饱和舞台交替，红黄节目字牌在中间短暂停住，最后出现“文化与娱乐”。",
+        "运动节奏": "开头大厅暗部延续夜色，接近景观众和远处人群，再切节目字牌与表演。鞠躬后直接切回冷色标志墙。",
+        "文字与图形设计": "剧场、户外观众与高饱和舞台交替，红黄节目字牌在中间短暂停住，最后出现“文化与娱乐”。",
+        "转场与画面衔接": "开头大厅暗部延续夜色，接近景观众和远处人群，再切节目字牌与表演。鞠躬后直接切回冷色标志墙。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "多格网格、三联与照片墙",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "章节体系、列表导航与片名大字",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "剧场、户外观众与高饱和舞台交替，红黄节目字牌在中间短暂停住，最后出现“文化与娱乐”。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/5553.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c34",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c34",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c34",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 182.666667,
+        "end": 188.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c35",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c35",
+      "title": "同一条搜索框换了两次读法",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "03:08.900–03:18.800",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 188.9,
+        "end": 198.8
+      },
+      "purpose_ids": [
+        "compare",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "第一次由现场回到概念，第二次直接在概念之间切换。观众学会版式以后，片子可以省下一次重新介绍。"
+      },
+      "observation": "街道、塔景、商店和彩色人群先后出现。回到浅蓝页，白色检索条居中，品牌行列退到外围。",
+      "understanding": "第一次由现场回到概念，第二次直接在概念之间切换。观众学会版式以后，片子可以省下一次重新介绍。",
+      "scene": "连续多个类别避免机械重复",
+      "fun": "先以“走向全球”一类的文字归纳实景，约196.3秒整组缩远，新一组“金融”放大回原位。两次阅读落在同一高度。",
+      "visual_observations": {
+        "构图与空间": "街道、塔景、商店和彩色人群先后出现。回到浅蓝页，白色检索条居中，品牌行列退到外围。",
+        "动效方式": "先以“走向全球”一类的文字归纳实景，约196.3秒整组缩远，新一组“金融”放大回原位。两次阅读落在同一高度。",
+        "运动节奏": "先以“走向全球”一类的文字归纳实景，约196.3秒整组缩远，新一组“金融”放大回原位。两次阅读落在同一高度。",
+        "转场与画面衔接": "先以“走向全球”一类的文字归纳实景，约196.3秒整组缩远，新一组“金融”放大回原位。两次阅读落在同一高度。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "多格网格、三联与照片墙",
+        "固定模板换项、分支与流程运转",
+        "镜内重复与逐次递进",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "街道、塔景、商店和彩色人群先后出现。回到浅蓝页，白色检索条居中，品牌行列退到外围。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/5790.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c35",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c35",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c35",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 188.9,
+        "end": 198.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c36",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c36",
+      "title": "搜索结果长成一排合影",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "03:18.800–03:23.767",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 198.8,
+        "end": 203.766667
+      },
+      "purpose_ids": [
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一套搜索框从行业名称变成一条条具体事件。连续合影因而有了可读的差别。"
+      },
+      "observation": "上一页浅蓝底淡成蓝色舞台，白条留在上半部。合影的头部大多排在其下。",
+      "understanding": "同一套搜索框从行业名称变成一条条具体事件。连续合影因而有了可读的差别。",
+      "scene": "从行业清单转到成果例证",
+      "fun": "198.8秒后标志和人群短暂重合，继而背景按企业更换。搜索文字随画面变化，白条与舞台标题保持上下层次。",
+      "visual_observations": {
+        "构图与空间": "上一页浅蓝底淡成蓝色舞台，白条留在上半部。合影的头部大多排在其下。",
+        "动效方式": "198.8秒后标志和人群短暂重合，继而背景按企业更换。搜索文字随画面变化，白条与舞台标题保持上下层次。",
+        "文字与图形设计": "上一页浅蓝底淡成蓝色舞台，白条留在上半部。合影的头部大多排在其下。",
+        "转场与画面衔接": "198.8秒后标志和人群短暂重合，继而背景按企业更换。搜索文字随画面变化，白条与舞台标题保持上下层次。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "前景锁定 + 背景动态切换",
+        "非文字图标与界面框元素",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "上一页浅蓝底淡成蓝色舞台，白条留在上半部。合影的头部大多排在其下。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/6002.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c36",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c36",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c36",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 198.8,
+        "end": 203.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c37",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c37",
+      "title": "十个回闪后，停在“人”",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "03:23.767–03:27.900",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 203.766667,
+        "end": 207.9
+      },
+      "purpose_ids": [
+        "emphasize",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "回闪多是先前见过的内容，不要求读新信息。速度停住时，短短三个字获得了比满屏大字更长的注意时间。"
+      },
+      "observation": "车机、仓库、工厂、人群和舞台回闪。淡蓝空页上，两行黑字最后变清楚。",
+      "understanding": "回闪多是先前见过的内容，不要求读新信息。速度停住时，短短三个字获得了比满屏大字更长的注意时间。",
+      "scene": "总结过往后改变叙述主语",
+      "fun": "203.77至205.73秒含十个极短单元，画面突然变暗，字由虚到实。第二行“而是人”单独占一行。",
+      "visual_observations": {
+        "构图与空间": "车机、仓库、工厂、人群和舞台回闪。淡蓝空页上，两行黑字最后变清楚。",
+        "运动节奏": "203.77至205.73秒含十个极短单元，画面突然变暗，字由虚到实。第二行“而是人”单独占一行。",
+        "文字与图形设计": "车机、仓库、工厂、人群和舞台回闪。淡蓝空页上，两行黑字最后变清楚。",
+        "转场与画面衔接": "203.77至205.73秒含十个极短单元，画面突然变暗，字由虚到实。第二行“而是人”单独占一行。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "大面积留白与杂志版式",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "对举短词、判断符号与文字改写",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "车机、仓库、工厂、人群和舞台回闪。淡蓝空页上，两行黑字最后变清楚。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/6148.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c37",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c37",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c37",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 203.766667,
+        "end": 207.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c38",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c38",
+      "title": "同一句话，换一批工作者",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "03:27.900–03:32.000",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 207.9,
+        "end": 212
+      },
+      "purpose_ids": [
+        "emphasize",
+        "process"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前面是输入条把行业绑在一起，结尾换成一句关于人的判断。版式习惯还在，观众的注意对象已经变了。"
+      },
+      "observation": "同一组白字覆盖办公室、讲解现场和工作台，人物镜头逐步带上统一的蓝紫色。",
+      "understanding": "前面是输入条把行业绑在一起，结尾换成一句关于人的判断。版式习惯还在，观众的注意对象已经变了。",
+      "scene": "从成果转到参与者",
+      "fun": "接近每十帧换一组人，居中白字跨镜，底图统一后，文字让位给下一段白底人群。",
+      "visual_observations": {
+        "配色": "同一组白字覆盖办公室、讲解现场和工作台，人物镜头逐步带上统一的蓝紫色。",
+        "动效方式": "接近每十帧换一组人，居中白字跨镜，底图统一后，文字让位给下一段白底人群。",
+        "运动节奏": "接近每十帧换一组人，居中白字跨镜，底图统一后，文字让位给下一段白底人群。",
+        "转场与画面衔接": "接近每十帧换一组人，居中白字跨镜，底图统一后，文字让位给下一段白底人群。"
+      },
+      "dimensions": [
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗底/虚化实拍 + 高亮前景字图",
+        "前景锁定 + 背景动态切换",
+        "匀速循环与流程节拍",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "同一组白字覆盖办公室、讲解现场和工作台，人物镜头逐步带上统一的蓝紫色。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/6289.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c38",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c38",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c38",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 207.9,
+        "end": 212,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c39",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c39",
+      "title": "从人群中央穿过去，露出数字",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "03:32.000–03:36.333",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 212,
+        "end": 216.333333
+      },
+      "purpose_ids": [
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让观众看到很多张脸，再把人数放在同一空间尽头。“50000”有了具体所指，也从人群动作中获得出场时机。"
+      },
+      "observation": "白底多人头像形成多排，前排越过边缘时更大、更虚，中央远处的人仍能看清。",
+      "understanding": "先让观众看到很多张脸，再把人数放在同一空间尽头。“50000”有了具体所指，也从人群动作中获得出场时机。",
+      "scene": "把参与规模变成可感画面",
+      "fun": "212秒后人像由小到大向两边散开，近处头部从边缘掠过。215秒中缝先露出数字，边缘的人最后离场。",
+      "visual_observations": {
+        "人物与物件造型": "白底多人头像形成多排，前排越过边缘时更大、更虚，中央远处的人仍能看清。",
+        "构图与空间": "白底多人头像形成多排，前排越过边缘时更大、更虚，中央远处的人仍能看清。",
+        "动效方式": "212秒后人像由小到大向两边散开，近处头部从边缘掠过。215秒中缝先露出数字，边缘的人最后离场。",
+        "转场与画面衔接": "212秒后人像由小到大向两边散开，近处头部从边缘掠过。215秒中缝先露出数字，边缘的人最后离场。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍抠像与拼贴组合",
+        "纵深透视与尺度缩放空间",
+        "虚拟画布推拉与层级缩放",
+        "物件遮挡与遮罩擦除"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白底多人头像形成多排，前排越过边缘时更大、更虚，中央远处的人仍能看清。"
+      },
+      "search_aliases": [
+        "人群露出数字",
+        "人像穿越"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/6392.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c39",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c39",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c39",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 212,
+        "end": 216.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "feishu25-c40",
+      "film_id": "feishu25",
+      "case_id": "feishu25-c40",
+      "title": "只拨动年份的最后一位",
+      "work": "飞书 2025 年度总结短片",
+      "source_range": {
+        "label": "03:36.333–03:42.800",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 216.333333,
+        "end": 222.8
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "开头反复换文章来保留年份，结尾反过来保留整行只换年份。观众能在同一位置读出时间往前走。"
+      },
+      "observation": "白底数字与搜索条缩离，居中一行“2025 飞书和AI 继续在场”，年末数字替换，最后出现短句和标记。",
+      "understanding": "开头反复换文章来保留年份，结尾反过来保留整行只换年份。观众能在同一位置读出时间往前走。",
+      "scene": "年度片结尾或阶段更新",
+      "fun": "约217.37秒末位5与6上下交错，其余字基本不动。2026停定，再以短句和蓝绿色标记收尾。",
+      "visual_observations": {
+        "构图与空间": "白底数字与搜索条缩离，居中一行“2025 飞书和AI 继续在场”，年末数字替换，最后出现短句和标记。",
+        "动效方式": "约217.37秒末位5与6上下交错，其余字基本不动。2026停定，再以短句和蓝绿色标记收尾。",
+        "运动节奏": "约217.37秒末位5与6上下交错，其余字基本不动。2026停定，再以短句和蓝绿色标记收尾。",
+        "文字与图形设计": "白底数字与搜索条缩离，居中一行“2025 飞书和AI 继续在场”，年末数字替换，最后出现短句和标记。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "大面积留白与杂志版式",
+        "文字拆解、展开与局部变形",
+        "密集之后留白/留黑呼吸",
+        "对举短词、判断符号与文字改写"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白底数字与搜索条缩离，居中一行“2025 飞书和AI 继续在场”，年末数字替换，最后出现短句和标记。"
+      },
+      "search_aliases": [
+        "年份滚动"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/evidence/6521.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/feishu25-c40",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/feishu25.html#feishu25-c40",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=feishu25&case=feishu25-c40",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/feishu25/preview-web.mp4",
+        "start": 216.333333,
+        "end": 222.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "1920×1080，30 fps。核对全片 6684 帧时间戳与帧间变化，结合半秒采样、前后代表帧和重点交接处的连续帧。40 个区间按设计任务划分，202 个逐镜单元含闪切、合成转场和黑尾。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
       "prompt_available": true
     },
     {

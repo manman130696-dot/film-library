@@ -177,3 +177,9 @@ GPT 先读轻量的 `read/reference-index.json` 定位候选，再读条目指�
 [片库作品](index.html?video=wanwu) · [逐段回放与提示词](reports/wanwu/shots-report.html)
 
 45.2 秒静音轻量预览，16 组包装动效，54 张关键帧。照片进入手机、方块擦字与同一商品换两套标签均可在已有方法合集中检索。
+
+## 飞书 2025 年度总结短片
+
+[片库作品](index.html?video=feishu25) · [40 组转场与提示词](reports/feishu25/transitions.html) · [逐镜拉片](reports/feishu25/shots-report.html)
+
+3 分 42.8 秒静音预览，202 个镜头，40 组动效与转场参考。可搜索红毛衣入表、穿窗转场和人群露出数字。

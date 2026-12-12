@@ -241,6 +241,7 @@ for(const [id,{film:f,case:c}] of byCase){
  if(f.id==='latepost'){r.evidence="输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。";r.range='源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数';r.pending='正常速全片连续审看、精确缓动与全部硬切待核；声音不分析';r.editorialStatus='source_pts_reviewed_realtime_pending';}
  if(f.id==='mantan'){r.evidence=c.evidenceBasis;r.range='按横窗内容与包装任务定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
  if(f.id==='wanwu'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
+ if(f.id==='feishu25'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
  records.push(r);
 }
 const rhythm=films.find(f=>f.id==='five-digit-rhythm');
