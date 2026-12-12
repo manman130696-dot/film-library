@@ -1,126 +1,66 @@
-name: Import Feishu 2025 motion and transition references
+name: Verify Feishu 2025 public playback
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/import-feishu25.yml', 'feishu25-*.part']
+    paths: ['.github/workflows/import-feishu25.yml']
+  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
-  import:
-    if: "!contains(github.event.head_commit.message, '[feishu25-published]')"
-    runs-on: ubuntu-latest
+  playback:
     timeout-minutes: 15
+    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify the silent preview, visual references and catalogue
+      - name: Check published site in Chrome
         run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import hashlib,io,json,re,tarfile
-          def read(p):return json.loads(Path(p).read_text())
-          def save(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
-          def joined(start,end,sha):
-              data=b''.join(Path(f'feishu25-{i}.part').read_bytes() for i in range(start,end))
-              assert hashlib.sha256(data).hexdigest()==sha
-              return data
-          def unpack(data):
-              with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz') as t:
-                  for m in t.getmembers():
-                      assert m.isfile() and '..' not in Path(m.name).parts
-                      assert m.name in ['entries/feishu25.json','references/feishu25-integration.json'] or m.name.startswith('reports/feishu25/')
-                      assert not Path(m.name).exists() and 'source-original' not in m.name and not m.name.endswith('.mp4')
-                  t.extractall('.',filter='data')
-          unpack(joined(18,28,'39a9050a0ff33aeec80dc5651951445fb9e7a43a1dd27680298f789420982f5b'))
-          unpack(joined(28,29,'4ee106fe08047452cc22fde07cee2efa9607aad094a006a4e491e3bf2a13d3a1'))
-          media=Path('reports/feishu25/preview-web.mp4')
-          assert not media.exists()
-          media.write_bytes(joined(0,18,'8e2191945e4d898bfbfbad21b3c0a8d510932ea30eda3e203a44df0fb37bb839'))
-          e=read('entries/feishu25.json')
-          assert e['id']=='feishu25' and e['duration']==222.8 and e['fullPreview'] and len(e['cases'])==40
-          assert len(e["prompts"])==len(e["shots"])==40 and Path("reports/feishu25/shots-report.html").is_file()
-          assert Path(e['report']).is_file() and Path(e['poster']).is_file() and Path(e['preview'])==media
-          for c in e['cases']:
-              assert 0<=c['start']<c['end']<=222.8 and Path(c['image']).is_file()
-              frames=c['visualAnnotations']['evidenceFrames']
-              assert len(frames)==5 and all(c['start']<=f['time']<c['end'] and Path(f['image']).is_file() for f in frames)
-          assert len(list(Path('reports/feishu25/evidence').glob('*.jpg')))==200
-          assert len(list(Path('reports/feishu25/frames').glob('*.jpg')))==404
-          p=Path('README.md')
-          p.write_text(p.read_text().rstrip()+'\n\n## 飞书 2025 年度总结短片\n\n[片库作品](index.html?video=feishu25) · [40 组转场与提示词](reports/feishu25/transitions.html) · [逐镜拉片](reports/feishu25/shots-report.html)\n\n3 分 42.8 秒静音预览，202 个镜头，40 组动效与转场参考。可搜索红毛衣入表、穿窗转场和人群露出数字。\n')
-          patch=read('references/feishu25-integration.json')
-          for i,names in [(1,['年份匹配','文字蒙太奇']),(8,['纪要穿屏','从会议纪要走进会场']),(18,['红毛衣入表','商品入表','实物转表格']),(19,['红毛衣进摄影棚','同色匹配']),(21,['穿窗转场','穿窗俯冲']),(23,['勾选换行业']),(24,['人像遮挡输入框']),(29,['按钮转仓库']),(39,['人群露出数字','人像穿越']),(40,['年份滚动'])]:
-              rec=patch['purposeRecords'][e['cases'][i-1]['id']]
-              rec['aliases']=list(dict.fromkeys(rec.get('aliases',[])+names))
-          Path('references/feishu25-integration.json').unlink()
-          p=Path('archive-loader.js')
-          s=p.read_text()
-          assert s.count("'entries/wanwu.json'")==1 and 'entries/feishu25.json' not in s
-          s=s.replace("'entries/wanwu.json'","'entries/wanwu.json', 'entries/feishu25.json'")
-          s,n=re.subn(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-12';",s)
-          assert n==1
-          p.write_text(s)
-          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data'])]:
-              p=Path(name)
-              s=p.read_text()
-              for f in files:
-                  s,n=re.subn(f+r'\.js\?v=[\w-]+',f+'.js?v=20261212-feishu25',s)
-                  assert n>=1
-              p.write_text(s)
-          p=Path('references/search-purpose-editorial.json')
-          d=read(p)
-          d['records'].update(patch['purposeRecords'])
-          save(p,d)
-          p=Path('references/dimension-editorial.tsv')
-          p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
-          count=0
-          for i in range(12):
-              p=Path(f'references/collections/dimension-{i}.json')
-              d=read(p)
-              count+=len(d['groups'])
-              for di,name,cid in patch['links']:
-                  if di!=i:continue
-                  g=next(g for g in d['groups'] if g['name']==name)
-                  if cid not in g['ids']:g['ids'].append(cid)
-              d['updatedAt']='2026-12-12'
-              save(p,d)
-          assert count==91
-          p=Path('scripts/build-dimension-summary.mjs')
-          s=p.read_text()
-          old=' records.push(r);'
-          assert s.count(old)==1
-          p.write_text(s.replace(old," if(f.id==='feishu25'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}\n"+old))
-          PY
-      - name: Build and check all 91 existing collections and search
-        run: |
-          for action in '' '--check'; do
-            node scripts/build-reading-index.mjs $action
-            node scripts/build-dimension-summary.mjs $action
-            node scripts/build-reference-search.mjs $action
-          done
-          node .github/scripts/check_dimension_summary.mjs
-          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
-          node - <<'JS'
-          const assert = require('node:assert/strict');
-          const film=require('./read/films/feishu25.json');
-          assert.equal(film.visual_annotation_count,40);
-          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=3));
-          const body=require('node:fs').readFileSync('read/reference-index.json','utf8');
-          for(const c of film.cases)assert.ok(body.includes(c.id));
-          const search=require('./reference-search.js'),entries=require('./read/references.json').entries;
-          const mine=entries.filter(e=>e.film_id==='feishu25');
-          assert.equal(mine.length,40);
-          for (const e of mine) assert.ok(e.methods.length);
-          for(const [query,n] of [['红毛衣入表',18],['穿窗转场',21],['人群露出数字',39]])assert.ok(search.search(entries,{query}).some(x=>x.entry.id===film.cases[n-1].id));
+          npm install --ignore-scripts --no-fund --no-audit --prefix "$RUNNER_TEMP/ui" playwright-core@1.56.1
+          NODE_PATH="$RUNNER_TEMP/ui/node_modules" node - <<'JS'
+          const {chromium}=require('playwright-core'),assert=require('node:assert/strict');
+          (async()=>{
+            const root='https://manman130696-dot.github.io/film-library/';
+            const report=root+'reports/feishu25/';
+            let ready=false;
+            for(let i=0;i<48;i++){
+              try{
+                const res=await fetch(root+'archive-loader.js?check=feishu25-'+Date.now(),{signal:AbortSignal.timeout(12000)});
+                if(res.ok&&(await res.text()).includes('entries/feishu25.json')){ready=true;break}
+              }catch(e){console.log(e.message)}
+              console.log('Waiting for Pages',i);
+              await new Promise(r=>setTimeout(r,12000));
+            }
+            assert.ok(ready);
+            const browser=await chromium.launch({channel:'chrome',headless:true});
+            try{
+              const p=await browser.newPage({permissions:['clipboard-read','clipboard-write'],viewport:{width:1440,height:900}});
+              p.on('pageerror',e=>console.error(e.message));
+              p.on('response',r=>{if(r.status()>=400)console.log(r.status(),r.url())});
+              await p.goto(report+'transitions.html#feishu25-c18',{waitUntil:'domcontentloaded'});
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').duration-222.8)<.04);
+              assert.equal(await p.locator('article').count(),40);
+              assert.equal(await p.locator('article img').count(),200);
+              const card=p.locator('#feishu25-c18');
+              await card.locator('[data-time]').nth(2).click();
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').currentTime-95.366667)<.04);
+              await p.locator('#rate').selectOption({label:'0.25×'});
+              await p.locator('#watch [data-go="17"]').click();
+              await p.waitForFunction(()=>{const v=document.querySelector('#film');return v.playbackRate===.25&&v.paused&&Math.abs(v.currentTime-97)<.05});
+              await card.locator('details').nth(1).locator('summary').click();
+              await card.locator('.copy').click();
+              await p.waitForFunction(async()=> (await navigator.clipboard.readText()).includes('白底卡'));
+              console.log('40 transitions, 200 frames, red sweater cue, 0.25x playback, stop and prompt copy OK');
+              await p.goto(report+'shots-report.html',{waitUntil:'domcontentloaded'});
+              await p.waitForFunction(()=>document.querySelectorAll('#shot-list .shot').length===202);
+              await p.locator('#next-shot').click();
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').currentTime-3.03333)<.1);
+              console.log('202 shots and next shot OK');
+              await p.goto(root+'index.html?video=feishu25',{waitUntil:'domcontentloaded',timeout:90000});
+              await p.waitForSelector('#detail-dialog[open]',{timeout:90000});
+              await p.locator('[data-analysis="shots"]').click();
+              assert.equal(await p.locator('.shot-item').count(),40);
+              console.log('Public work page OK');
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1});
           JS
-      - name: Publish the verified report and indexes
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- README.md reports/feishu25 entries/feishu25.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js
-          git rm -- feishu25-{0..28}.part
-          git commit -m '[feishu25-published] Add 40 motion design references to 91 existing collections'
-          git push origin HEAD:main
-
