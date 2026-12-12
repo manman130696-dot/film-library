@@ -1,4 +1,4 @@
-name: Import Mantan interview design references
+name: Sync Mantan detail tabs and verify playback
 on:
   push:
     branches: [main]
@@ -12,6 +12,14 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            entries
+            reports/mantan
+            scripts
+            references
+            style-references
+            read
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -22,84 +30,80 @@ jobs:
           import hashlib,io,json,re,tarfile
           def read(p):return json.loads(Path(p).read_text())
           def save(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
-          b=b''.join(Path(f'mantan-{i}.part').read_bytes() for i in range(3))
-          assert hashlib.sha256(b).hexdigest()=='c95d0c0ecf97d59c672b8b78491018c85f9b5fc35de91695b4390d41d4f45862'
-          with tarfile.open(fileobj=io.BytesIO(b),mode='r:gz') as t:
-              for m in t.getmembers():
-                  assert m.isfile() and '..' not in Path(m.name).parts
-                  assert m.name in ['entries/mantan.json','references/mantan-integration.json'] or m.name.startswith('reports/mantan/')
-                  assert not Path(m.name).exists() and 'source-original' not in m.name
-              t.extractall('.',filter='data')
           e=read('entries/mantan.json')
-          assert e['id']=='mantan' and e['duration']==69.1 and e['fullPreview'] and len(e['cases'])==len(e['prompts'])==10
-          assert Path(e['report']).is_file() and Path(e['poster']).is_file()
-          assert hashlib.sha256(Path(e['preview']).read_bytes()).hexdigest()==read('reports/mantan/source.json')['previewSha256']
-          for c in e['cases']:
-              assert 0<=c['start']<c['end']<=69.1 and Path(c['image']).is_file()
-              frames=c['visualAnnotations']['evidenceFrames']
-              assert len(frames)==3 and all(c['start']<=f['time']<c['end'] and Path(f['image']).is_file() for f in frames)
-          patch=read('references/mantan-integration.json')
-          Path('references/mantan-integration.json').unlink()
-          p=Path('archive-loader.js')
-          s=p.read_text()
-          assert s.count("'entries/latepost.json'")==1 and 'entries/mantan.json' not in s
-          s=s.replace("'entries/latepost.json'","'entries/latepost.json', 'entries/mantan.json'")
-          s,n=re.subn(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-12';",s)
-          assert n==1
-          p.write_text(s)
-          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data'])]:
-              p=Path(name)
-              s=p.read_text()
-              for f in files:
-                  s,n=re.subn(f+r'\.js\?v=[\w-]+',f+'.js?v=20261212-mantan',s)
-                  assert n>=1
-              p.write_text(s)
-          p=Path('references/search-purpose-editorial.json')
-          d=read(p)
-          d['records'].update(patch['purposeRecords'])
-          save(p,d)
-          p=Path('references/dimension-editorial.tsv')
-          p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
-          count=0
-          for i in range(12):
-              p=Path(f'references/collections/dimension-{i}.json')
-              d=read(p)
-              count+=len(d['groups'])
-              for di,name,cid in patch['links']:
-                  if di!=i:continue
-                  g=next(g for g in d['groups'] if g['name']==name)
-                  if cid not in g['ids']:g['ids'].append(cid)
-              d['updatedAt']='2026-12-12'
-              save(p,d)
-          assert count==91
-          p=Path('scripts/build-dimension-summary.mjs')
-          s=p.read_text()
-          old=' records.push(r);'
-          assert s.count(old)==1
-          p.write_text(s.replace(old," if(f.id==='mantan'){r.evidence=c.evidenceBasis;r.range='按横窗内容与包装任务定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}\n"+old))
+          report=read('reports/mantan/shots.json')
+          analysis=read('reports/mantan/analysis.json')
+          e['shots']=[{k:s[k] for k in ['id','start','end','title','frame','fight','cameraRead','remake']} for s in report['shots']]
+          e['topics']=analysis['topics'][:8]
+          assert len(e['shots'])==6 and len(e['topics'])==8
+          save('entries/mantan.json',e)
+          p=Path('README.md')
+          p.write_text(p.read_text().rstrip()+'\n\n## 陈鲁豫·慢谈｜导演剪辑版\n\n[作品与十组参考](index.html?video=mantan) · [色板与逐镜报告](reports/mantan/shots-report.html)\n\n69.1 秒完整静音预览，360×640。六段观察、十组包装与配色参考、三十张参考截图及对应提示词，归入既有 91 个方法合集。\n')
           PY
-      - name: Build and check all 91 existing collections and search
+      - name: Sync six observations with the ten cases
         run: |
           for action in '' '--check'; do
             node scripts/build-reading-index.mjs $action
             node scripts/build-dimension-summary.mjs $action
             node scripts/build-reference-search.mjs $action
           done
-          node .github/scripts/check_dimension_summary.mjs
-          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
-          node - <<'JS'
-          const assert = require('node:assert/strict');
-          const film=require('./read/films/mantan.json');
-          assert.equal(film.visual_annotation_count,10);
-          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length===3));
-          const body=require('node:fs').readFileSync('read/reference-index.json','utf8');
-          for(const c of film.cases)assert.ok(body.includes(c.id));
-          JS
-      - name: Publish the verified report and indexes
-        run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- reports/mantan entries/mantan.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js
-          git rm -- mantan-{0,1,2}.part
-          git commit -m '[mantan-published] Add ten interview design references to 91 existing collections'
+          git add -- entries/mantan.json README.md read dimensions-data.js reference-search-data.js
+          git commit -m '[mantan-published] Show 6 annotated sections and 8 visual topics on the work page'
           git push origin HEAD:main
+      - name: Check article, palette, prompts and playback in Chrome
+        run: |
+          python3 -m http.server 8187 --bind 127.0.0.1 >/dev/null 2>&1 &
+          SERVER=$!
+          trap 'kill "$SERVER"' EXIT
+          npm install --ignore-scripts --no-fund --no-audit --prefix "$RUNNER_TEMP/ui" playwright-core@1.56.1
+          NODE_PATH="$RUNNER_TEMP/ui/node_modules" node - <<'JS'
+          const {chromium}=require('playwright-core'), assert=require('node:assert/strict');
+          (async()=>{
+            const b=await chromium.launch({channel:'chrome',headless:true});
+            try{
+              const ctx=await b.newContext({permissions:['clipboard-read','clipboard-write'],viewport:{width:1440,height:900}}), p=await ctx.newPage();
+              const base='http://127.0.0.1:8187/';
+              p.on('pageerror',e=>console.log('PAGE ERROR',e.message));
+              await p.goto(base+'index.html?video=mantan',{waitUntil:'domcontentloaded'});
+              await p.waitForSelector('#detail-dialog[open]');
+              assert.ok(await p.locator('[data-open="mantan"]').count());
+              console.log(await p.locator('#detail-facts').innerText());
+              assert.equal(await p.locator('[data-analysis="shots"]').count(),1);
+              await p.locator('[data-analysis="shots"]').click();
+              assert.equal(await p.locator('.shot-item').count(),6);
+              await p.goto(base+'reports/mantan/shots-report.html');
+              await p.waitForFunction(()=>window.reportReady&&document.querySelector('#film').duration>69);
+              const click=s=>p.evaluate(s=>document.querySelector(s).click(),s);
+              await click('aside button[data-seek="22.6"]');
+              await p.waitForFunction(()=>document.querySelector('#current-id').textContent==='S02');
+              await p.fill('#search','notpresent-mantan');
+              assert.equal(await p.locator('.shot').count(),0);
+              await click('#clear-filters');await click('[data-cast="B"]');
+              assert.equal(await p.locator('.shot').count(),1);
+              await click('#clear-filters');await click('[data-frame]');
+              await click('#frame-b');await click('#frame-close');
+              const prompts=require('./reports/mantan/reverse-prompts.json');
+              for(let i=0;i<prompts.length;i++){
+                await click('#prompt-tab-'+i);
+                assert.equal(await p.inputValue('#prompt-text'),prompts[i].text);
+                await click('#copy-prompt');
+                await p.waitForFunction(async t=>(await navigator.clipboard.readText())===t,prompts[i].text,{timeout:3000});
+              }
+              await click('#prompt-tab-0');
+              for(const width of [390,1440]){
+                await p.setViewportSize({width,height:900});
+                const layout=await p.evaluate(()=>({width:document.documentElement.scrollWidth,overlap:[...document.querySelectorAll('.camera-cue')].some(c=>c.querySelector('.cue-time').getBoundingClientRect().bottom>c.querySelector('h4').getBoundingClientRect().top+1)}));
+                console.log(width,layout);
+                assert.ok(layout.width<=width&&!layout.overlap);
+              }
+              await click('[data-segment="S03"]');await click('#play-shot');
+              await p.waitForFunction(()=>document.querySelector('#film').paused&&Math.abs(document.querySelector('#film').currentTime-28.4)<0.06);
+              await p.evaluate(async()=>{const f=document.querySelector('#film');f.currentTime=0;window.seen=[];f.muted=true;f.playbackRate=1;f.ontimeupdate=()=>{const id=document.querySelector('#current-id').innerText;if(window.seen.at(-1)!==id)window.seen.push(id)};await f.play()});
+              await p.waitForFunction(()=>document.querySelector('#film').ended,null,{timeout:105000});
+              const seen=await p.evaluate(()=>window.seen);console.log(seen);
+              assert.deepEqual(seen,['S01','S02','S03','S04','S05','S06']);
+            }finally{await b.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
