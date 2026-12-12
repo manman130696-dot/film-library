@@ -1,0 +1,583 @@
+{
+  "source": "preview-web.mp4",
+  "title": "陈鲁豫·慢谈｜开场白的包装与配色",
+  "lang": "zh-CN",
+  "meta": {
+    "durationSeconds": 69.1,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "aspect": 0.5625,
+    "codec": "h264",
+    "hasAudio": true,
+    "sourceSha256": "efd9ffca2b6e5c802c6b4d563ae3c1c37811c546d2a6ed6a93e907e6a944937a"
+  },
+  "params": {
+    "threshold": 0.3,
+    "hz": 8.0,
+    "cutMethod": "ffmpeg-scene",
+    "motionMethod": "fredtalk-luma-delta-v2"
+  },
+  "seedCuts": [
+    9.6,
+    40.0
+  ],
+  "manualCuts": [
+    23.733333,
+    28.433333,
+    56.1
+  ],
+  "removedCuts": [],
+  "cast": [
+    {
+      "id": "A",
+      "name": "主持人 · 鲁豫",
+      "note": "齐刘海短发、深色大蝴蝶结上衣。机位图以俯视符号代指，关系图引用圆形头像。",
+      "entityType": "character",
+      "portrait": "portraits/A.jpg",
+      "portraitTime": 3,
+      "portraitSource": {
+        "width": 1080,
+        "height": 1920,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 450,
+          "y": 480,
+          "width": 234,
+          "height": 265
+        }
+      }
+    },
+    {
+      "id": "B",
+      "name": "作者署名插画",
+      "note": "短发、灰外套、手持笔，画面署名“石越，也是十月”。仅记录插画。",
+      "entityType": "character",
+      "portrait": "portraits/B.jpg",
+      "portraitTime": 59,
+      "portraitSource": {
+        "width": 1080,
+        "height": 1920,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 660,
+          "y": 533,
+          "width": 305,
+          "height": 360
+        }
+      }
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "title": "黑底人物嵌入暖白页",
+      "start": 0.0,
+      "end": 9.6,
+      "seconds": 9.6,
+      "motion": 0.106,
+      "size": "medium-close",
+      "category": "archive",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "本人正面实拍位于中间，微笑后转头。"
+      },
+      "frame": "米色画布上托起一张偏白的圆角内页。左上是深绿栏签，右上是浅灰版别，粗标题贴近画窗。",
+      "fight": "黑底正面人物从笑到略侧头再回正，窗下的短字幕更换。页脚点阵和圆形图标原位保留。",
+      "beats": [
+        [
+          "0.00–9.60 秒",
+          "黑底正面人物从笑到略侧头再回正，窗下的短字幕更换。页脚点阵和圆形图标原位保留。"
+        ]
+      ],
+      "cameraRead": "同一正面胸像，肩部与话筒位置稳定，头部轻侧转。",
+      "spatial": "外圈线细，横窗框厚。人物在窗内居中，字幕下方到署名之间留出一整片空白。",
+      "audio": "仅据画面字幕与设计字记录，未听辨。",
+      "onscreenText": "左上栏签与右上版别分列，粗题写“一刀别切”。",
+      "remake": "把自有访谈横片完整放入粗边圆角窗。页边用细线，窗内不压题字。页脚只放轻灰署名，保留字幕与署名之间的空地。",
+      "note": "外底 #F0EDE4，内页 #F7F5F2。两块浅色靠明度分开，墨绿 #1F3528 用于栏签与窗框。",
+      "rhythm": "hook",
+      "rhythmNote": "大块黑色集中在脸的周围。标题、脸、字幕各占一层，视线向下读就够了。",
+      "frames": {
+        "a": {
+          "src": "frames/S01a.jpg",
+          "time": 1.44,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 22528,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 1.4666666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x158006380] n:   0 pts:  22528 pts_time:1.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:B4D44A1B plane_checksum:[25CFCD4D 2CA63F31 F9D23D8E] mean:[175 126 129] stdev:[84.5 2.2 2.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.466666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.44,
+            "sourceSha256": "efd9ffca2b6e5c802c6b4d563ae3c1c37811c546d2a6ed6a93e907e6a944937a"
+          }
+        },
+        "b": {
+          "src": "frames/S01b.jpg",
+          "time": 8.16,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 125440,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 8.166666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x13761e990] n:   0 pts: 125440 pts_time:8.166667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:606701E2 plane_checksum:[580B7DF7 952C6CDB 40561701] mean:[176 126 129] stdev:[84.3 2.2 2.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 8.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 8.16,
+            "sourceSha256": "efd9ffca2b6e5c802c6b4d563ae3c1c37811c546d2a6ed6a93e907e6a944937a"
+          }
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "title": "从两机位到一个选择",
+      "start": 9.6,
+      "end": 23.733333,
+      "seconds": 14.133333,
+      "motion": 0.025,
+      "size": "none",
+      "category": "text-card",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "左侧俯视符号标“鲁豫”，表示人物位置。"
+      },
+      "frame": "同一横窗左侧是俯视的主持人与两台相机，右侧上轨标粗剪、下轨标定稿。",
+      "fight": "相机及视野扇形先可见。约 11.7 秒起上轨从左向右陆续显出“正、侧、正、侧”，下轨先空着。约 12.97 秒游标出现。它在绿色格时正机位深，在沙色格时侧机位变棕，另一台退浅。约 21.9 秒下轨左侧出现色块，22.13 秒已过半，约 22.33 秒铺满。左图正面机位随之变深。",
+      "beats": [
+        [
+          "9.60–12.97 秒",
+          "相机及视野扇形先可见。约 11.7 秒起上轨从左向右陆续显出“正、侧、正、侧”，下轨先空着。"
+        ],
+        [
+          "12.97–21.90 秒",
+          "约 12.97 秒游标出现。它在绿色格时正机位深，在沙色格时侧机位变棕，另一台退浅。"
+        ],
+        [
+          "21.90–23.73 秒",
+          "约 21.9 秒下轨左侧出现色块，22.13 秒已过半，约 22.33 秒铺满。左图正面机位随之变深。"
+        ]
+      ],
+      "cameraRead": "平面俯视示意图，没有实拍俯移，游标运动仅在图层内。",
+      "spatial": "左图中主机位朝上，侧机位斜向左上。右图用同长上下两行预留比较位置。游标横向走，左侧图标原位换明暗，两侧没有同时移动。两条轨起点、终点相齐。上行分节，下行连续，分隔线数量就是差别。",
+      "audio": "仅据画面字幕与设计字记录，未听辨。",
+      "onscreenText": "上排粗剪，下排定稿。小字只解释时间与机位。",
+      "remake": "把两个方案画成简化俯视图，用扇形标朝向。右边留两条等宽轨，先依次填入上行四色块，按绿、沙、绿、沙排列，每格写一个字。让游标从上行左端匀速扫过。它跨格时只加深对应设备与标签，另一台压浅。保留“正”“侧”两字，让画面转成灰度也能读。保留上轨，约 0.45 秒从左向右铺开一整条墨绿。接近满宽再显反白结果词，停约 1.3 秒。不要让上行消失，也不要加庆祝动画。",
+      "note": "图解底 #F4F0E7，正机位用灰绿 #CCD9CB，侧机位用沙色 #E5D9C1，二者接近等亮。",
+      "rhythm": "build",
+      "rhythmNote": "同样长的一段话，粗剪有三个内部接缝，定稿一个也没有。即使遮住说明也能读出取舍。",
+      "frames": {
+        "a": {
+          "src": "frames/S02a.jpg",
+          "time": 11.72,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 180224,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 11.733333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x12d606860] n:   0 pts: 180224 pts_time:11.733333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:4BC3E100 plane_checksum:[B88F2B57 987950B1 EC1964F8] mean:[217 125 129] stdev:[34.3 1.1 2.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.733333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.72,
+            "sourceSha256": "efd9ffca2b6e5c802c6b4d563ae3c1c37811c546d2a6ed6a93e907e6a944937a"
+          }
+        },
+        "b": {
+          "src": "frames/S02b.jpg",
+          "time": 21.61,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 332288,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 21.633333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x11be060c0] n:   0 pts: 332288 pts_time:21.633333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:1777AC38 plane_checksum:[AC6612A8 854E53AB 5CC645E5] mean:[217 125 129] stdev:[34.5 1.4 2.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 21.633333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 21.61,
+            "sourceSha256": "efd9ffca2b6e5c802c6b4d563ae3c1c37811c546d2a6ed6a93e907e6a944937a"
+          }
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "title": "没有剪断的胶片",
+      "start": 23.733333,
+      "end": 28.433333,
+      "seconds": 4.7,
+      "motion": 0.283,
+      "size": "medium",
+      "category": "transition",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "正在讲话的人物以较小比例嵌在弧带中。"
+      },
+      "frame": "黑色胶片带横贯浅色画窗，孔列沿上下两边弯曲，真人影像缩在中段，右下放绿色剪刀和一条斜线。",
+      "fight": "上一个图表直接换成弧形胶片，人物仍有表情变化。连续样本中剪刀保持张开，胶片未被剪断。",
+      "beats": [
+        [
+          "23.73–28.43 秒",
+          "上一个图表直接换成弧形胶片，人物仍有表情变化。连续样本中剪刀保持张开，胶片未被剪断。"
+        ]
+      ],
+      "cameraRead": "人物变小发生在换版切点，胶片弯曲不表示相机运动。",
+      "spatial": "胶片右端抬高，下缘让出一角放剪刀，弧线避开中间人脸。",
+      "audio": "仅据画面字幕与设计字记录，未听辨。",
+      "onscreenText": "用齿孔、剪刀和细斜线指代剪辑。",
+      "remake": "将已有横片裁进平缓弯曲的深色胶片，沿上下边排一列浅色齿孔。右下放一把张开的小剪刀，留出空隙。片带始终完整，不安排咔嚓断裂。",
+      "note": "带内接近黑，带外浅桃米色，墨绿剪刀延续栏签。细暖棕线只在刀口附近出现。",
+      "rhythm": "turn",
+      "rhythmNote": "剪刀让人联想到剪辑，完整胶片保留了“不剪”的意思。它也把图解的浅底接回了访谈的黑底。",
+      "frames": {
+        "a": {
+          "src": "frames/S03a.jpg",
+          "time": 24.44,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 375808,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 24.466666666666665,
+            "log": "[Parsed_showinfo_0 @ 0x124004500] n:   0 pts: 375808 pts_time:24.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:P checksum:27C74735 plane_checksum:[99844DBA 54A92CC5 8633CCA7] mean:[194 125 129] stdev:[69.8 1.9 2.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 24.466666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 24.44,
+            "sourceSha256": "efd9ffca2b6e5c802c6b4d563ae3c1c37811c546d2a6ed6a93e907e6a944937a"
+          }
+        },
+        "b": {
+          "src": "frames/S03b.jpg",
+          "time": 27.73,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 425984,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 27.733333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x12e6042b0] n:   0 pts: 425984 pts_time:27.733333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:85A7D212 plane_checksum:[029E812C 8554CBD7 F2EE8500] mean:[191 125 129] stdev:[72.2 1.9 2.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 27.733333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 27.73,
+            "sourceSha256": "efd9ffca2b6e5c802c6b4d563ae3c1c37811c546d2a6ed6a93e907e6a944937a"
+          }
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "title": "让时间留在脸上",
+      "start": 28.433333,
+      "end": 40.0,
+      "seconds": 11.566667,
+      "motion": 0.132,
+      "size": "medium-close",
+      "category": "archive",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "正面人物有轻微抬眼、眨眼和嘴部变化。"
+      },
+      "frame": "横窗回到黑底正面中近景，话筒从右侧进入，左上留有一块暗部。",
+      "fight": "先给干净人像，随后左上出现“正面连续镜头”、细进度线和数字。约 34 秒读到 00:05，36 秒为 00:07，临近切出时淡去。",
+      "beats": [
+        [
+          "28.43–40.00 秒",
+          "先给干净人像，随后左上出现“正面连续镜头”、细进度线和数字。约 34 秒读到 00:05，36 秒为 00:07，临近切出时淡去。"
+        ]
+      ],
+      "cameraRead": "同侧麦克风和椅背构成固定参照，没有可见侧机位切换。",
+      "spatial": "人脸、右下话筒和左上计时分成三点，计时没有侵入人物轮廓。",
+      "audio": "仅据画面字幕与设计字记录，未听辨。",
+      "onscreenText": "细线下用小数字计时，和大标题分层。",
+      "remake": "保留自有连续访谈片，不重画人物。在无人物的暗角叠加小标题、细线和等宽计数；按片段实际经过时间更新，切回图解前淡去。",
+      "note": "小号灰白字压在黑色负空间，只有细线和数字较亮，面部是最大暖色区。",
+      "rhythm": "breath",
+      "rhythmNote": "前面看懂了轨道，回到这里才体验到长度。细线缓慢增长，观众仍能看清表情变化。",
+      "frames": {
+        "a": {
+          "src": "frames/S04a.jpg",
+          "time": 30.17,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 463872,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 30.2,
+            "log": "[Parsed_showinfo_0 @ 0x127e1b5d0] n:   0 pts: 463872 pts_time:30.2    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:FE68EC1F plane_checksum:[C38C5562 A1E66D3B B4192982] mean:[176 126 129] stdev:[84.4 2.2 3.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 30.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 30.17,
+            "sourceSha256": "efd9ffca2b6e5c802c6b4d563ae3c1c37811c546d2a6ed6a93e907e6a944937a"
+          }
+        },
+        "b": {
+          "src": "frames/S04b.jpg",
+          "time": 38.26,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 587776,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 38.266666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x12161e240] n:   0 pts: 587776 pts_time:38.266667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:484C5B83 plane_checksum:[28059523 630D55DD CD027074] mean:[176 126 129] stdev:[84.3 2.3 2.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 38.266666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 38.26,
+            "sourceSha256": "efd9ffca2b6e5c802c6b4d563ae3c1c37811c546d2a6ed6a93e907e6a944937a"
+          }
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "title": "关系卡从一个变成两个",
+      "start": 40.0,
+      "end": 56.1,
+      "seconds": 16.1,
+      "motion": 0.004,
+      "size": "none",
+      "category": "text-card",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "圆形照片留在首卡，随整卡移动。"
+      },
+      "frame": "提问下方只放一张浅绿卡。圆形照片对着观众图标，下方另排一条波形状短线。",
+      "fight": "头像与观众先出现，“已认识”的连接变清楚，波形状图案逐段加深，下方补上“愿意听她开口”。约 46.53–46.97 秒左卡平移，右卡随后显出。右列先写“视频播客”，再换“素人照搬”“初次见面”和“有风险”。",
+      "beats": [
+        [
+          "40.00–46.53 秒",
+          "头像与观众先出现，“已认识”的连接变清楚，波形状图案逐段加深，下方补上“愿意听她开口”。"
+        ],
+        [
+          "46.53–56.10 秒",
+          "约 46.53–46.97 秒左卡平移，右卡随后显出。右列先写“视频播客”，再换“素人照搬”“初次见面”和“有风险”。"
+        ]
+      ],
+      "cameraRead": "图层整体横移后停稳，窗框与顶端问题没有移动。",
+      "spatial": "上半讲双方关系，下半列出说话形式和判断。卡片一开始居中，左右有足够空间。左列真头像配实线箭头，右列轮廓头像配虚线。左右栏保留相同的行高。",
+      "audio": "仅据画面字幕与设计字记录，未听辨。",
+      "onscreenText": "问题在顶，关系在中，结论在底。",
+      "remake": "先只排一张半窗宽的卡。第一行用头像、实线箭头与群体图标交代关系，第二行画代表时长的短竖线，最后在左下落一句判断。用约 0.45 秒将首卡移到左侧，先快后收稳，再显右卡。两边共享行距和时长条。让左边保留实线，右边改为虚线与通用头像，最后只更新右列结论。",
+      "note": "浅绿卡约 #E4EBDF，深绿竖线压在左缘，色差很小也能分清卡片和纸底。",
+      "rhythm": "build",
+      "rhythmNote": "把不变的独白长度对齐，只替换熟悉度，原片要比较的条件就显了出来。",
+      "frames": {
+        "a": {
+          "src": "frames/S05a.jpg",
+          "time": 42.41,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 651776,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 42.43333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x151706270] n:   0 pts: 651776 pts_time:42.433333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:D887B7F3 plane_checksum:[E6B0EA9C AAFA0D24 EC98C024] mean:[217 125 129] stdev:[35.7 1.2 2.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 42.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 42.41,
+            "sourceSha256": "efd9ffca2b6e5c802c6b4d563ae3c1c37811c546d2a6ed6a93e907e6a944937a"
+          }
+        },
+        "b": {
+          "src": "frames/S05b.jpg",
+          "time": 53.69,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 824832,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 53.7,
+            "log": "[Parsed_showinfo_0 @ 0x15c806050] n:   0 pts: 824832 pts_time:53.7    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:11C90B7E plane_checksum:[6D2CFC83 C67B358D 1FBFD950] mean:[216 125 129] stdev:[36.8 1.4 2.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 53.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 53.69,
+            "sourceSha256": "efd9ffca2b6e5c802c6b4d563ae3c1c37811c546d2a6ed6a93e907e6a944937a"
+          }
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "title": "从署名页到互动页",
+      "start": 56.1,
+      "end": 69.1,
+      "seconds": 13.0,
+      "motion": 0.006,
+      "size": "none",
+      "category": "text-card",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "持笔半身插画在画面右下保持笑容。"
+      },
+      "frame": "右下固定一幅灰外套持笔者插画，左边为大字号署名，顶端细分隔线两侧放栏目小字。",
+      "fight": "署名由淡转深，细横线在字下展开，副标题分行补上，插画占位保持不变。约 62.4 秒起署名缩小上移，带出“结尾做个小互动”。上下文分行替换，约 67.3 秒起末行“你喜欢吗？”加深。",
+      "beats": [
+        [
+          "56.10–62.40 秒",
+          "署名由淡转深，细横线在字下展开，副标题分行补上，插画占位保持不变。"
+        ],
+        [
+          "62.40–69.10 秒",
+          "约 62.4 秒起署名缩小上移，带出“结尾做个小互动”。上下文分行替换，约 67.3 秒起末行“你喜欢吗？”加深。"
+        ]
+      ],
+      "cameraRead": "同一图文平面，改变的是文字字号与基线。",
+      "spatial": "右下肩线落在页内细线上，左侧墨绿署名有明显粗细变化，与外层粗黑标题分工。始终共享左对齐轴，短问句占据原大字下方，右侧插画留作稳定参照。",
+      "audio": "仅据画面字幕与设计字记录，未听辨。",
+      "onscreenText": "姓名大字先占主位，最后让给“你喜欢吗？”。",
+      "remake": "右下放自有作者半身插画，降低衣服饱和度。左侧排有笔画粗细对比的署名，名字转深后延展细线，再分行补栏目。右侧不跟着动。把署名缩成眉题并沿左边界上移。用两行小字交代选择，末行另起大号短问句，停留约 1.5 秒。保留右侧人物，取消额外弹窗。",
+      "note": "内窗转为暖米 #F2EDE0，脸部和手部带入暖橙，灰衣降低了插画的视觉重量。",
+      "rhythm": "close",
+      "rhythmNote": "字号变化交接了阅读顺序。观众从看作者是谁，自然转到回答一个具体问题。",
+      "frames": {
+        "a": {
+          "src": "frames/S06a.jpg",
+          "time": 58.05,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 891904,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 58.06666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x149e7fa50] n:   0 pts: 891904 pts_time:58.066667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:D1DD1ABD plane_checksum:[86C92232 D06143FC E1B3B480] mean:[215 124 130] stdev:[36.1 2.8 3.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 58.066666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 58.05,
+            "sourceSha256": "efd9ffca2b6e5c802c6b4d563ae3c1c37811c546d2a6ed6a93e907e6a944937a"
+          }
+        },
+        "b": {
+          "src": "frames/S06b.jpg",
+          "time": 67.15,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1031680,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 67.16666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x136805ee0] n:   0 pts:1031680 pts_time:67.166667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1080x1920 i:P iskey:0 type:B checksum:6639A483 plane_checksum:[5388C19A D4975983 AEBC8957] mean:[216 124 130] stdev:[35.5 2.8 3.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 67.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 67.15,
+            "sourceSha256": "efd9ffca2b6e5c802c6b4d563ae3c1c37811c546d2a6ed6a93e907e6a944937a"
+          }
+        }
+      }
+    }
+  ],
+  "report": {
+    "title": "陈鲁豫·慢谈｜开场白的包装与配色",
+    "actionLabel": "画面变化",
+    "headline": "陈鲁豫 · 慢谈\n一张纸上的剪辑课",
+    "kicker": "FREDTALK SHOTS  /  访谈包装与配色",
+    "intro": "一张暖白内页，装下黑底访谈、机位图、胶片比喻和作者插画。墨绿先勾边，再指代正机位，最后铺满定稿轨。颜色的面积变化讲清了剪辑决定。",
+    "shotHeading": "六次构图，五处切换",
+    "promptGuides": [
+      "先固定纸页和横窗，替换自己的实拍。",
+      "校对文字与图表，再加游标和色块。",
+      "最后核对两列的起止位置与停读时间。"
+    ],
+    "audioFallback": "未标注可确认的对白或声音内容；请参照原片音轨与观察边界。",
+    "peopleHeading": "先分清人物，再看空间关系",
+    "peopleIntro": "人物与背景群体分开记录。头像来自对应主体，出场关系包含镜内的短暂变化。",
+    "analysisHeading": "把观察拆成可用的关系",
+    "statsHeading": "镜头长度与景别分布",
+    "cameraIntro": "标明切镜点与镜内变化。机位、焦段和未能实测的接触安排属于复刻设计，不能作为原片事实。",
+    "promptIntro": "时间轴版逐段写明景别、机位、运镜、动作和结束状态。共同设定与分段方案可单独复制。"
+  },
+  "media": [
+    {
+      "src": "preview-web.mp4",
+      "label": "完整静音预览 · 360×640"
+    }
+  ]
+}

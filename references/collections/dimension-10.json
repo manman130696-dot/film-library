@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dimension": 10,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-12",
   "groups": [
     {
       "name": "跟拍、平移与俯仰缓移",
@@ -37,7 +37,9 @@
         "cityride-b14",
         "common-prosperity-c13",
         "common-prosperity-c15",
-        "company-illness-c05"
+        "company-illness-c05",
+        "mantan-c01",
+        "mantan-c06"
       ],
       "note": "固定机位对照参考：相机本身不运动，运动来自被摄主体或局部操作。 按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
       "kind": "fixed"
