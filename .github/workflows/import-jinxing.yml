@@ -1,122 +1,115 @@
-name: Import Jinxing music and editing references
+name: Verify Jinxing music and rhythm public playback
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/import-jinxing.yml', 'jinxing-*.part']
+    paths: ['.github/workflows/import-jinxing.yml']
+  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
-  import:
-    if: "!contains(github.event.head_commit.message, '[jinxing-published]')"
-    runs-on: ubuntu-latest
+  playback:
     timeout-minutes: 15
+    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify the 640x360 preview with audio, visual references and catalogue
+      - name: Check published site in Chrome
         run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import hashlib,io,json,re,tarfile
-          def read(p):return json.loads(Path(p).read_text())
-          def save(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
-          def joined(start,end,sha):
-              data=b''.join(Path(f'jinxing-{i}.part').read_bytes() for i in range(start,end))
-              assert hashlib.sha256(data).hexdigest()==sha
-              return data
-          def unpack(data):
-              with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz') as t:
-                  for m in t.getmembers():
-                      assert m.isfile() and '..' not in Path(m.name).parts
-                      assert m.name in ['entries/jinxing.json','references/jinxing-integration.json'] or m.name.startswith('reports/jinxing/')
-                      assert not Path(m.name).exists() and 'source-original' not in m.name and not m.name.endswith('.mp4')
-                  t.extractall('.',filter='data')
-          unpack(joined(11,17,'194dbe76785f9ecd2846a54b6137ff3b4879dd4b07377682fb02caa217646354'))
-          unpack(joined(17,18,'d8db193ce420155e20729681949a8bead1360c00b99e537f045464be0a876126'))
-          media=Path('reports/jinxing/preview-web.mp4')
-          assert not media.exists()
-          media.write_bytes(joined(0,11,'6651880c2c102433ec047b6341f7cfe7dc5496c489e9eb361b38be080f015b60'))
-          e=read('entries/jinxing.json')
-          assert e['id']=='jinxing' and e['duration']==174.88 and e['fullPreview'] and len(e['cases'])==27
-          assert len(e["prompts"])==len(e["shots"])==27 and Path("reports/jinxing/shots-report.html").is_file()
-          assert Path(e['report']).is_file() and Path(e['poster']).is_file() and Path(e['preview'])==media
-          for c in e['cases']:
-              assert 0<=c['start']<c['end']<=174.88 and Path(c['image']).is_file()
-              frames=c['visualAnnotations']['evidenceFrames']
-              assert len(frames)==5 and all(c['start']<=f['time']<c['end'] and Path(f['image']).is_file() for f in frames)
-          assert len(list(Path('reports/jinxing/evidence').glob('*.jpg')))==135
-          assert len(list(Path('reports/jinxing/frames').glob('*.jpg')))==358
-          p=Path('README.md')
-          p.write_text(p.read_text().rstrip()+'\n\n## 请尽兴而活\n\n[片库作品](index.html?video=jinxing) · [节奏与配乐](reports/jinxing/rhythm.html) · [逐镜拉片](reports/jinxing/shots-report.html)\n\n2 分 54.88 秒有声轻量预览，179 个镜头单元，27 组剪辑参考。保留原混音，声音分析依据电平和频谱测量。\n')
-          patch=read('references/jinxing-integration.json')
-          Path('references/jinxing-integration.json').unlink()
-          p=Path('archive-loader.js')
-          s=p.read_text()
-          assert s.count("'entries/ai-share.json'")==1 and 'entries/jinxing.json' not in s
-          s=s.replace("'entries/ai-share.json'","'entries/ai-share.json', 'entries/jinxing.json'")
-          s,n=re.subn(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-13';",s)
-          assert n==1
-          p.write_text(s)
-          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data'])]:
-              p=Path(name)
-              s=p.read_text()
-              for f in files:
-                  s,n=re.subn(f+r'\.js\?v=[\w-]+',f+'.js?v=20261213-jinxing',s)
-                  assert n>=1
-              p.write_text(s)
-          p=Path('references/search-purpose-editorial.json')
-          d=read(p)
-          d['records'].update(patch['purposeRecords'])
-          save(p,d)
-          p=Path('references/dimension-editorial.tsv')
-          p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
-          count=0
-          for i in range(12):
-              p=Path(f'references/collections/dimension-{i}.json')
-              d=read(p)
-              count+=len(d['groups'])
-              for di,name,cid in patch['links']:
-                  if di!=i:continue
-                  g=next(g for g in d['groups'] if g['name']==name)
-                  if cid not in g['ids']:g['ids'].append(cid)
-              d['updatedAt']='2026-12-13'
-              save(p,d)
-          assert count==91
-          p=Path('scripts/build-dimension-summary.mjs')
-          s=p.read_text()
-          old=' records.push(r);'
-          assert s.count(old)==1
-          p.write_text(s.replace(old," if(f.id==='jinxing'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与原混音测量定位';r.pending='混音测量未区分配乐、人声与音效，未直接听辨。';r.editorialStatus='source_frames_reviewed';}\n"+old))
-          PY
-      - name: Build and check all 91 existing collections and search
-        run: |
-          for action in '' '--check'; do
-            node scripts/build-reading-index.mjs $action
-            node scripts/build-dimension-summary.mjs $action
-            node scripts/build-reference-search.mjs $action
-          done
-          node .github/scripts/check_dimension_summary.mjs
-          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
-          node - <<'JS'
-          const assert = require('node:assert/strict');
-          const film=require('./read/films/jinxing.json');
-          assert.equal(film.visual_annotation_count,27);
-          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=3));
-          const body=require('node:fs').readFileSync('read/reference-index.json','utf8');
-          for(const c of film.cases)assert.ok(body.includes(c.id));
-          const search=require('./reference-search.js'),entries=require('./read/references.json').entries;
-          const mine=entries.filter(e=>e.film_id==='jinxing');
-          assert.equal(mine.length,27);
-          for (const e of mine) assert.ok(e.methods.length);
-          for(const [query,n] of [['相册闪切',7],['陷车降速',15],['黑场回响',22]])assert.ok(search.search(entries,{query}).some(x=>x.entry.id===film.cases[n-1].id));
+          npm install --ignore-scripts --no-fund --no-audit --prefix "$RUNNER_TEMP/ui" playwright-core@1.56.1
+          NODE_PATH="$RUNNER_TEMP/ui/node_modules" node - <<'JS'
+          const {chromium}=require('playwright-core'),assert=require('node:assert/strict');
+          (async()=>{
+            const root='https://manman130696-dot.github.io/film-library/';
+            const report=root+'reports/jinxing/';
+            let ready=false;
+            for(let i=0;i<48;i++){
+              try{
+                const res=await fetch(root+'archive-loader.js?check=jinxing-'+Date.now(),{signal:AbortSignal.timeout(12000)});
+                if(res.ok&&(await res.text()).includes('entries/jinxing.json')){ready=true;break}
+              }catch(e){console.log(e.message)}
+              console.log('Waiting for Pages',i);
+              await new Promise(r=>setTimeout(r,12000));
+            }
+            assert.ok(ready);
+            const media=await (await fetch(report+'preview-web.mp4')).arrayBuffer();
+            assert.equal(require('crypto').createHash('sha256').update(new Uint8Array(media)).digest('hex'),'6651880c2c102433ec047b6341f7cfe7dc5496c489e9eb361b38be080f015b60');
+            console.log('Public 640x360 H264/AAC file matches verified local preview');
+            const browser=await chromium.launch({channel:'chrome',headless:true});
+            try{
+              for(const [path,n] of [['entries/jinxing.json',27],['read/films/jinxing.json',27]]){
+                const json=await (await fetch(root+path)).json();assert.equal(json.cases.length,n);
+              }
+              for(const path of ['dimensions-data.js','reference-search-data.js']){
+                const s=await (await fetch(root+path)).text();assert.ok(s.includes('jinxing-c22'));console.log(path,'includes rhythm references');
+              }
+              const p=await browser.newPage({permissions:['clipboard-read','clipboard-write'],viewport:{width:1440,height:900}});
+              p.on('pageerror',e=>console.error(e.message));
+              p.on('response',r=>{if(r.status()>=400)console.log(r.status(),r.url())});
+              await p.goto(report+'rhythm.html#jinxing-c22',{waitUntil:'domcontentloaded'});
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').duration-174.88)<.04);
+              assert.equal(await p.locator('article').count(),27);
+              assert.equal(await p.locator('article img').count(),135);
+              const card=p.locator('#jinxing-c22');
+              await card.locator('[data-time]').nth(2).click();
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').currentTime-125.08)<.04);
+              assert.ok(await p.evaluate(()=>!document.querySelector('#film').muted&&!!document.querySelector('#wave')));
+              await p.locator('#rate').selectOption({label:'0.25×'});
+              await p.locator('#watch [data-go="21"]').click();
+              await p.waitForFunction(()=>{const v=document.querySelector('#film');return !v.paused&&v.currentTime>124.05&&v.currentTime<126});
+              await p.evaluate(()=>{document.querySelector('#film').currentTime=128.3});
+              await p.waitForFunction(()=>{const v=document.querySelector('#film');return v.playbackRate===.25&&v.paused&&Math.abs(v.currentTime-128.92)<.05},null,{timeout:70000});
+              await card.locator('details').nth(1).locator('summary').click();
+              await card.locator('.copy').click();
+              await p.waitForFunction(async()=> (await navigator.clipboard.readText()).includes('黑场'));
+              console.log('27 references, 135 frames, black pause to sunset, 0.25x playback, stop and prompt copy OK');
+              console.log('Audio bytes decoded',await p.evaluate(()=>document.querySelector('#film').webkitAudioDecodedByteCount));
+              await p.goto(report+'shots-report.html',{waitUntil:'domcontentloaded'});
+              await p.waitForFunction(()=>document.querySelectorAll('#shot-list .shot').length===179);
+              await p.waitForFunction(()=>document.querySelector('#film').readyState>0);
+              await p.locator('#play-shot').click();
+              await p.waitForFunction(()=>{const v=document.querySelector('#film');return v.paused&&Math.abs(v.currentTime-.36)<.06});
+              await p.locator('#next-shot').click();
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').currentTime-0.4)<.1);
+              console.log('179 shots and next shot OK');
+              await p.locator('#search').fill('雪花');
+              assert.ok(await p.locator('#shot-list .shot').count()>0);
+              await p.locator('#search').fill('no-match-3377');
+              assert.equal(await p.locator('#shot-list .shot').count(),0);
+              await p.locator('#clear-filters').click();
+              await p.locator('#sort').selectOption('longest');
+              await p.locator('.filters [data-category="subject"]').first().click();
+              await p.locator('#clear-filters').click();
+              await p.locator('[data-cast="A"]').first().click();
+              assert.ok(await p.locator('#shot-list .shot').count()<179);
+              await p.locator('#clear-filters').click();
+              await p.locator('[data-frame]').first().click();
+              await p.locator('#frame-b').click();
+              await p.locator('#frame-close').click();
+              const prompts=await (await p.request.get(report+'reverse-prompts.json')).json();
+              assert.equal(prompts.length,30);
+              await p.evaluate(list=>{for(const [i,q] of list.entries()){
+                document.querySelector('[data-prompt="'+i+'"]').click();
+                if(document.querySelector('#prompt-text').value!==q.text)throw Error('prompt mismatch '+i);
+              }document.querySelector('[data-prompt="0"]').click()},prompts);
+              for(const width of [1440,390]){
+                await p.setViewportSize({width,height:900});
+                const [pageWidth,overlaps]=await p.evaluate(()=>[document.documentElement.scrollWidth,[...document.querySelectorAll('.camera-cue')].filter(el=>el.querySelector('.cue-time').getBoundingClientRect().bottom>el.querySelector('h4').getBoundingClientRect().top+1).length]);console.log('width, scroll, cue overlap',width,pageWidth,overlaps);assert.equal(pageWidth,width);assert.equal(overlaps,0);
+              }
+              await p.setViewportSize({width:1440,height:900});
+              for(const sel of ['#analysis [data-seek]','.camera-cue [data-seek]']){
+                const el=p.locator(sel).first();const t=Number(await el.getAttribute('data-seek'));await el.click();
+                await p.waitForFunction(t=>Math.abs(document.querySelector('#film').currentTime-t)<.1,t);
+              }
+              console.log('Filters, portraits, prompts, seeking OK');
+              await p.evaluate(async()=>{const v=document.querySelector('#film');v.muted=true;v.currentTime=0;v.playbackRate=4;await v.play()});
+              await p.waitForFunction(()=>document.querySelector('#film').ended,null,{timeout:160000});
+              console.log('Playback to end',await p.evaluate(()=>{const v=document.querySelector('#film');return [v.played.start(0),v.played.end(0),document.querySelector('#current-id').textContent]}));
+              await p.goto(root+'index.html?video=jinxing',{waitUntil:'domcontentloaded',timeout:90000});
+              await p.waitForSelector('#detail-dialog[open]',{timeout:90000});
+              await p.locator('[data-analysis="shots"]').click();
+              assert.equal(await p.locator('.shot-item').count(),27);
+              assert.ok(await p.locator('#open-original-report').isEnabled());console.log('Public work page OK');
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1});
           JS
-      - name: Publish the verified report and indexes
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- README.md reports/jinxing entries/jinxing.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js
-          git rm -- jinxing-{0..17}.part
-          git commit -m '[jinxing-published] Add 27 music and editing references to 91 existing collections'
-          git push origin HEAD:main
