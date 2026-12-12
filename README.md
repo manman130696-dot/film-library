@@ -183,3 +183,9 @@ GPT 先读轻量的 `read/reference-index.json` 定位候选，再读条目指�
 [片库作品](index.html?video=feishu25) · [40 组转场与提示词](reports/feishu25/transitions.html) · [逐镜拉片](reports/feishu25/shots-report.html)
 
 3 分 42.8 秒静音预览，202 个镜头，40 组动效与转场参考。可搜索红毛衣入表、穿窗转场和人群露出数字。
+
+## 听完投资人判断，我对AI彻底不慌了｜AI实操分享
+
+[片库作品](index.html?video=ai-share) · [39 组包装与 B 镜提示词](reports/ai-share/transitions.html) · [逐镜拉片](reports/ai-share/shots-report.html)
+
+8 分 46.67 秒静音预览，89 个逐镜单元，39 组包装与 B 镜参考。可搜索柱状图变楼房、录屏转实拍和答案卡片。

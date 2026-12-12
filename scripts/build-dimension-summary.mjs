@@ -242,6 +242,7 @@ for(const [id,{film:f,case:c}] of byCase){
  if(f.id==='mantan'){r.evidence=c.evidenceBasis;r.range='按横窗内容与包装任务定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
  if(f.id==='wanwu'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
  if(f.id==='feishu25'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
+ if(f.id==='ai-share'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
  records.push(r);
 }
 const rhythm=films.find(f=>f.id==='five-digit-rhythm');

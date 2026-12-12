@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "e8e048a9acdf456f18b062027be31552f4e10590131af281e703b4740c871e8a",
+  "source_digest": "544b3b38e94f8132a6b984a12f3246df5fb3fcc17da0832b5055930c1ea25051",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 960,
+  "entry_count": 999,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,2603 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c01",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c01",
+      "title": "从四人论坛里认出讲述者",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "00:00.000–00:05.533",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 0,
+        "end": 5.533333
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "近景负责记脸，远景负责辨认她坐在哪里。等观众找到人，才有余力注意旁边还有谁。"
+      },
+      "observation": "白色手写字分居持麦者两侧。切到舞台全景，右侧人物保留肤色，白边把深色衣服和椅背隔开。",
+      "understanding": "近景负责记脸，远景负责辨认她坐在哪里。等观众找到人，才有余力注意旁边还有谁。",
+      "scene": "多人场合介绍主角",
+      "fun": "近景不到一秒就切远。顶部纸条先补活动背景，斜排紫字贴近右侧头顶，几根短白线最后指向邻座。",
+      "visual_observations": {
+        "视觉风格": "白色手写字分居持麦者两侧。切到舞台全景，右侧人物保留肤色，白边把深色衣服和椅背隔开。",
+        "人物与物件造型": "白色手写字分居持麦者两侧。切到舞台全景，右侧人物保留肤色，白边把深色衣服和椅背隔开。",
+        "配色": "白色手写字分居持麦者两侧。切到舞台全景，右侧人物保留肤色，白边把深色衣服和椅背隔开。",
+        "动效方式": "近景不到一秒就切远。顶部纸条先补活动背景，斜排紫字贴近右侧头顶，几根短白线最后指向邻座。",
+        "文字与图形设计": "白色手写字分居持麦者两侧。切到舞台全景，右侧人物保留肤色，白边把深色衣服和椅背隔开。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "灰阶人物与单色高亮物件",
+        "黑白灰阶底 + 单色高亮",
+        "描线、高亮迁移与原位淡化",
+        "身份、物件与价格标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白色手写字分居持麦者两侧。切到舞台全景，右侧人物保留肤色，白边把深色衣服和椅背隔开。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/0112.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 0,
+        "end": 5.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c02",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c02",
+      "title": "台上嘉宾依次占满三栏",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "00:05.533–00:08.333",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 5.533333,
+        "end": 8.333333
+      },
+      "purpose_ids": [
+        "introduce",
+        "compare"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一版式抹平了照片和视频的尺寸差异。紧接着切单人，让专业阵容与个人处境产生反差。"
+      },
+      "observation": "大合影留底，各栏各取一个人，白色身份字压在胸前，人物的现场背景也留在矩形里。",
+      "understanding": "同一版式抹平了照片和视频的尺寸差异。紧接着切单人，让专业阵容与个人处境产生反差。",
+      "scene": "多人简历快介",
+      "fun": "左侧先占一栏，中间补舞台照，最后一栏从下方补齐。三栏同屏后才换到看资料的人。",
+      "visual_observations": {
+        "构图与空间": "大合影留底，各栏各取一个人，白色身份字压在胸前，人物的现场背景也留在矩形里。",
+        "动效方式": "左侧先占一栏，中间补舞台照，最后一栏从下方补齐。三栏同屏后才换到看资料的人。",
+        "运动节奏": "左侧先占一栏，中间补舞台照，最后一栏从下方补齐。三栏同屏后才换到看资料的人。",
+        "文字与图形设计": "大合影留底，各栏各取一个人，白色身份字压在胸前，人物的现场背景也留在矩形里。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "多格网格、三联与照片墙",
+        "图卡与元素错峰逐项入场",
+        "错峰进入 + 整组停读",
+        "身份、物件与价格标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "大合影留底，各栏各取一个人，白色身份字压在胸前，人物的现场背景也留在矩形里。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/0243.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 5.533333,
+        "end": 8.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c03",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c03",
+      "title": "举起资料，把自嘲写在纸上",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "00:08.333–00:12.600",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 8.333333,
+        "end": 12.6
+      },
+      "purpose_ids": [
+        "fun",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先有读不懂的反应才有自嘲。左侧那行迟到的补充，让同一张脸多承担了一次笑点。"
+      },
+      "observation": "蓝白资料倾向右上，右侧紫字与纸面同向，左侧留给脸和补充的小字。",
+      "understanding": "先有读不懂的反应才有自嘲。左侧那行迟到的补充，让同一张脸多承担了一次笑点。",
+      "scene": "人物反差与吐槽",
+      "fun": "新画面从下方盖住三栏。人物把纸转向观众，接着画面缩小、四周变黑，肤色变灰，纸和紫字仍然突出。",
+      "visual_observations": {
+        "视觉风格": "蓝白资料倾向右上，右侧紫字与纸面同向，左侧留给脸和补充的小字。",
+        "人物与物件造型": "蓝白资料倾向右上，右侧紫字与纸面同向，左侧留给脸和补充的小字。",
+        "配色": "蓝白资料倾向右上，右侧紫字与纸面同向，左侧留给脸和补充的小字。",
+        "动效方式": "新画面从下方盖住三栏。人物把纸转向观众，接着画面缩小、四周变黑，肤色变灰，纸和紫字仍然突出。",
+        "文字与图形设计": "蓝白资料倾向右上，右侧紫字与纸面同向，左侧留给脸和补充的小字。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "真实物件特写与线索道具",
+        "低饱和大底 + 小面积焦点色",
+        "实拍联动与局部夸张变形",
+        "手写旁注与综艺趣味花字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝白资料倾向右上，右侧紫字与纸面同向，左侧留给脸和补充的小字。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/0311.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 8.333333,
+        "end": 12.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c04",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c04",
+      "title": "同一口播里连问两个问题",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "00:15.400–00:25.733",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 15.4,
+        "end": 25.733333
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把两种焦虑排成同一级，再用一小段无大字的口播隔开回答角度，观众容易区分问题和解释。"
+      },
+      "observation": "暖色房间保持连续。满幅问句用白色搭骨架，洋红标出 AI、落下、有没有用等词。",
+      "understanding": "把两种焦虑排成同一级，再用一小段无大字的口播隔开回答角度，观众容易区分问题和解释。",
+      "scene": "双问题开场",
+      "fun": "先短暂放大讲述者，退回中景再压暗，约 17.73 秒和 19.70 秒在同一位置换题。恢复亮度后才提出投资人视角。",
+      "visual_observations": {
+        "配色": "暖色房间保持连续。满幅问句用白色搭骨架，洋红标出 AI、落下、有没有用等词。",
+        "运动节奏": "先短暂放大讲述者，退回中景再压暗，约 17.73 秒和 19.70 秒在同一位置换题。恢复亮度后才提出投资人视角。",
+        "文字与图形设计": "暖色房间保持连续。满幅问句用白色搭骨架，洋红标出 AI、落下、有没有用等词。"
+      },
+      "dimensions": [
+        "配色",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "暗底/虚化实拍 + 高亮前景字图",
+        "角色分色与信息图层级配色",
+        "镜内重复与逐次递进",
+        "对举短词、判断符号与文字改写"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "暖色房间保持连续。满幅问句用白色搭骨架，洋红标出 AI、落下、有没有用等词。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/0612.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 15.4,
+        "end": 25.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c05",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c05",
+      "title": "系列片头把正文让回实拍",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "00:27.067–00:31.933",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 27.066667,
+        "end": 31.933333
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "稳定的栏目位置容纳每次变化的题目。片头把前面的提问和后面的回答分开。"
+      },
+      "observation": "黑色颗粒底上右对齐粗体栏目名，竖线左侧用较细的字写本期主题，紫色在两边呼应。",
+      "understanding": "稳定的栏目位置容纳每次变化的题目。片头把前面的提问和后面的回答分开。",
+      "scene": "系列节目换章",
+      "fun": "右侧两行先出现，竖线与左侧主标题补齐。整版停读后暗下去，下一段室内画面从右边铺回。",
+      "visual_observations": {
+        "视觉风格": "黑色颗粒底上右对齐粗体栏目名，竖线左侧用较细的字写本期主题，紫色在两边呼应。",
+        "构图与空间": "黑色颗粒底上右对齐粗体栏目名，竖线左侧用较细的字写本期主题，紫色在两边呼应。",
+        "文字与图形设计": "黑色颗粒底上右对齐粗体栏目名，竖线左侧用较细的字写本期主题，紫色在两边呼应。",
+        "转场与画面衔接": "右侧两行先出现，竖线与左侧主标题补齐。整版停读后暗下去，下一段室内画面从右边铺回。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗黑高对比与情绪影调",
+        "主副分层、色块分区与竖向边栏",
+        "章节体系、列表导航与片名大字",
+        "物件遮挡与遮罩擦除"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑色颗粒底上右对齐粗体栏目名，竖线左侧用较细的字写本期主题，紫色在两边呼应。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/0888.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 27.066667,
+        "end": 31.933333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c06",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c06",
+      "title": "说太快，花字也只留半秒",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "00:34.167–00:34.767",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 34.166667,
+        "end": 34.766667
+      },
+      "purpose_ids": [
+        "emphasize",
+        "fun"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "短词可以短停，观众连字和表情一起读。长句照搬这个速度会来不及。"
+      },
+      "observation": "洋红的太和快分居脸两侧，头发轮廓压在字前，文字没有跨过眼睛。",
+      "understanding": "短词可以短停，观众连字和表情一起读。长句照搬这个速度会来不及。",
+      "scene": "速度重音",
+      "fun": "两字在几帧内从下沿抬起，约半秒后随景别回落一起消失。",
+      "visual_observations": {
+        "视觉风格": "洋红的太和快分居脸两侧，头发轮廓压在字前，文字没有跨过眼睛。",
+        "构图与空间": "洋红的太和快分居脸两侧，头发轮廓压在字前，文字没有跨过眼睛。",
+        "动效方式": "两字在几帧内从下沿抬起，约半秒后随景别回落一起消失。",
+        "运动节奏": "两字在几帧内从下沿抬起，约半秒后随景别回落一起消失。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "前中后景遮挡与框式构图",
+        "实拍联动与局部夸张变形",
+        "实拍反应与花字/空镜对切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "洋红的太和快分居脸两侧，头发轮廓压在字前，文字没有跨过眼睛。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/1028.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 34.166667,
+        "end": 34.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c07",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c07",
+      "title": "换一条口播，再把关键词带回来",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "00:43.333–00:50.667",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 43.333333,
+        "end": 50.666667
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "旧素材交代观点来源，新的题眼留在主画面。两处借同一排版建立关联，不需要一直挂着角标。"
+      },
+      "observation": "红衣近景后是灰外套中景，两个地点都让人物居中，头部左右用大字分栏。",
+      "understanding": "旧素材交代观点来源，新的题眼留在主画面。两处借同一排版建立关联，不需要一直挂着角标。",
+      "scene": "插入以往观点",
+      "fun": "先插入约 1.47 秒的另一场景，回主机位后留出一段净画面。白色巨大和粉色泡沫再从两边靠拢并淡出。",
+      "visual_observations": {
+        "视觉风格": "红衣近景后是灰外套中景，两个地点都让人物居中，头部左右用大字分栏。",
+        "配色": "红衣近景后是灰外套中景，两个地点都让人物居中，头部左右用大字分栏。",
+        "构图与空间": "红衣近景后是灰外套中景，两个地点都让人物居中，头部左右用大字分栏。",
+        "转场与画面衔接": "先插入约 1.47 秒的另一场景，回主机位后留出一段净画面。白色巨大和粉色泡沫再从两边靠拢并淡出。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "角色分色与信息图层级配色",
+        "前中后景遮挡与框式构图",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "红衣近景后是灰外套中景，两个地点都让人物居中，头部左右用大字分栏。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/1355.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 43.333333,
+        "end": 50.666667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c08",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c08",
+      "title": "上升柱子撞上下降箭头",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "00:52.267–01:01.667",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 52.266667,
+        "end": 61.666667
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "投入与回报共用横轴，方向冲突比同时堆两组数字更好读。这里只记录片中示意，不核验数值。"
+      },
+      "observation": "黑底白坐标，三根粉柱逐级升高。大数字和粗白折箭头先后占用同一片前景。",
+      "understanding": "投入与回报共用横轴，方向冲突比同时堆两组数字更好读。这里只记录片中示意，不核验数值。",
+      "scene": "解释投入与产出错位",
+      "fun": "房间还没退净，坐标已出现。三柱错峰长高，总额短暂停在前面，数字让出位置，箭头横跨柱顶折向右下，柱子退成灰色。",
+      "visual_observations": {
+        "视觉风格": "黑底白坐标，三根粉柱逐级升高。大数字和粗白折箭头先后占用同一片前景。",
+        "配色": "黑底白坐标，三根粉柱逐级升高。大数字和粗白折箭头先后占用同一片前景。",
+        "动效方式": "房间还没退净，坐标已出现。三柱错峰长高，总额短暂停在前面，数字让出位置，箭头横跨柱顶折向右下，柱子退成灰色。",
+        "文字与图形设计": "黑底白坐标，三根粉柱逐级升高。大数字和粗白折箭头先后占用同一片前景。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "双色/三色平权对照",
+        "描线、高亮迁移与原位淡化",
+        "数据图表、时间轴与条件图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑底白坐标，三根粉柱逐级升高。大数字和粗白折箭头先后占用同一片前景。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/1711.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 52.266667,
+        "end": 61.666667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c09",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c09",
+      "title": "柱状图原位长成空楼",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "01:01.667–01:13.400",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 61.666667,
+        "end": 73.4
+      },
+      "purpose_ids": [
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "柱子和楼只换表面，不换位置。观众先跟着数字看规模，再从空楼想到使用率，最后才读到抽象结论。"
+      },
+      "observation": "三根柱子的宽度和相对高度被楼体继承，粉色窗格密布，旁边的矮楼填进空隙。",
+      "understanding": "柱子和楼只换表面，不换位置。观众先跟着数字看规模，再从空楼想到使用率，最后才读到抽象结论。",
+      "scene": "抽象指标变成生活比喻",
+      "fun": "约 62.1 秒还看得见坐标，62.7 秒柱身已有窗格。轴线消退，两侧补楼。约 70.6 秒街区褪色，先出白字没人住，再换粉字投资无回报。",
+      "visual_observations": {
+        "人物与物件造型": "三根柱子的宽度和相对高度被楼体继承，粉色窗格密布，旁边的矮楼填进空隙。",
+        "动效方式": "约 62.1 秒还看得见坐标，62.7 秒柱身已有窗格。轴线消退，两侧补楼。约 70.6 秒街区褪色，先出白字没人住，再换粉字投资无回报。",
+        "运动节奏": "约 62.1 秒还看得见坐标，62.7 秒柱身已有窗格。轴线消退，两侧补楼。约 70.6 秒街区褪色，先出白字没人住，再换粉字投资无回报。",
+        "转场与画面衔接": "约 62.1 秒还看得见坐标，62.7 秒柱身已有窗格。轴线消退，两侧补楼。约 70.6 秒街区褪色，先出白字没人住，再换粉字投资无回报。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "超现实物件隐喻与道具化",
+        "虚拟画布推拉与层级缩放",
+        "前景锁定 + 背景动态切换",
+        "因果工序、提问比对与反转揭晓",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "三根柱子的宽度和相对高度被楼体继承，粉色窗格密布，旁边的矮楼填进空隙。"
+      },
+      "search_aliases": [
+        "柱状图变楼房",
+        "柱形图变楼",
+        "数据具象化"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/1958.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 61.666667,
+        "end": 73.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c10",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c10",
+      "title": "第二行晚到，改变焦虑的对象",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "01:25.667–01:31.600",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 85.666667,
+        "end": 91.6
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "上行先让观众猜谁更急，下行才填入原因。同一口播能形成一个微小反转。"
+      },
+      "observation": "第一层白字为主，句尾焦虑上粉色。第二行直接沿用粉色，字号近似。",
+      "understanding": "上行先让观众猜谁更急，下行才填入原因。同一口播能形成一个微小反转。",
+      "scene": "给结论补半句",
+      "fun": "短句出现后先撤回人脸，下一句从很薄的横向字形展开，约 90.6 秒再补下行“你学不会”。",
+      "visual_observations": {
+        "视觉风格": "第一层白字为主，句尾焦虑上粉色。第二行直接沿用粉色，字号近似。",
+        "动效方式": "短句出现后先撤回人脸，下一句从很薄的横向字形展开，约 90.6 秒再补下行“你学不会”。",
+        "运动节奏": "短句出现后先撤回人脸，下一句从很薄的横向字形展开，约 90.6 秒再补下行“你学不会”。",
+        "文字与图形设计": "第一层白字为主，句尾焦虑上粉色。第二行直接沿用粉色，字号近似。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "图卡与元素错峰逐项入场",
+        "错峰进入 + 整组停读",
+        "对举短词、判断符号与文字改写"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "第一层白字为主，句尾焦虑上粉色。第二行直接沿用粉色，字号近似。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/2696.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 85.666667,
+        "end": 91.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c11",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c11",
+      "title": "养虾和养马共用一套动作",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "01:37.533–01:39.733",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 97.533333,
+        "end": 99.733333
+      },
+      "purpose_ids": [
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让观众记住句型，第二次只读变化的那个字。中间空拍把手势变成笑点的一部分。"
+      },
+      "observation": "养字占左侧，右侧只换一个字，人物握麦的位置稳定。",
+      "understanding": "先让观众记住句型，第二次只读变化的那个字。中间空拍把手势变成笑点的一部分。",
+      "scene": "同句式换词",
+      "fun": "粉字消失后有约 0.8 秒无字间隔，人物手腕转动，白字沿同一位置回来。",
+      "visual_observations": {
+        "视觉风格": "养字占左侧，右侧只换一个字，人物握麦的位置稳定。",
+        "动效方式": "粉字消失后有约 0.8 秒无字间隔，人物手腕转动，白字沿同一位置回来。",
+        "运动节奏": "粉字消失后有约 0.8 秒无字间隔，人物手腕转动，白字沿同一位置回来。",
+        "文字与图形设计": "养字占左侧，右侧只换一个字，人物握麦的位置稳定。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "固定模板换项、分支与流程运转",
+        "实拍反应与花字/空镜对切",
+        "对举短词、判断符号与文字改写"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "养字占左侧，右侧只换一个字，人物握麦的位置稳定。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/2976.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 97.533333,
+        "end": 99.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c12",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c12",
+      "title": "让 AI 坐到桌子对面",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "01:42.467–01:48.133",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 102.466667,
+        "end": 108.133333
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "不用展示任何具体问答，两个符号就让观众看清谁发问、谁没有动作。"
+      },
+      "observation": "一桌两椅和两个人形共用白色剪贴边，右边的头部换成 AI 圆签，紫色大字躲在人物背后。",
+      "understanding": "不用展示任何具体问答，两个符号就让观众看清谁发问、谁没有动作。",
+      "scene": "把抽象关系演成小场景",
+      "fun": "人物先到位，背后的对话二字亮起又压暗。左侧问号和右侧省略号接着出现，桌子不动。",
+      "visual_observations": {
+        "视觉风格": "一桌两椅和两个人形共用白色剪贴边，右边的头部换成 AI 圆签，紫色大字躲在人物背后。",
+        "人物与物件造型": "一桌两椅和两个人形共用白色剪贴边，右边的头部换成 AI 圆签，紫色大字躲在人物背后。",
+        "构图与空间": "一桌两椅和两个人形共用白色剪贴边，右边的头部换成 AI 圆签，紫色大字躲在人物背后。",
+        "文字与图形设计": "一桌两椅和两个人形共用白色剪贴边，右边的头部换成 AI 圆签，紫色大字躲在人物背后。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "实拍抠像与拼贴组合",
+        "中心主体 + 四周环绕与引线标注",
+        "手写旁注与综艺趣味花字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "一桌两椅和两个人形共用白色剪贴边，右边的头部换成 AI 圆签，紫色大字躲在人物背后。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/3168.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 102.466667,
+        "end": 108.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c13",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c13",
+      "title": "一个圆标从名词变成会干活的角色",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "01:48.133–01:54.933",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 108.133333,
+        "end": 114.933333
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从名词到动作只经历一次视线转移。最后的正脸与两侧动词一起说明能力变化。"
+      },
+      "observation": "中心白色圆形把衬线英文、粉色中文和红白机器人串起来，左右空位用来写功能。",
+      "understanding": "从名词到动作只经历一次视线转移。最后的正脸与两侧动词一起说明能力变化。",
+      "scene": "解释角色升级",
+      "fun": "先把能力和局限拆在两边，收回到中心改名。机器人从下方进入圆区，侧面、背面轮换到正脸，干活二字落在两侧。",
+      "visual_observations": {
+        "人物与物件造型": "中心白色圆形把衬线英文、粉色中文和红白机器人串起来，左右空位用来写功能。",
+        "动效方式": "先把能力和局限拆在两边，收回到中心改名。机器人从下方进入圆区，侧面、背面轮换到正脸，干活二字落在两侧。",
+        "运动节奏": "先把能力和局限拆在两边，收回到中心改名。机器人从下方进入圆区，侧面、背面轮换到正脸，干活二字落在两侧。",
+        "转场与画面衔接": "先把能力和局限拆在两边，收回到中心改名。机器人从下方进入圆区，侧面、背面轮换到正脸，干活二字落在两侧。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "超现实物件隐喻与道具化",
+        "文字拆解、展开与局部变形",
+        "镜内重复与逐次递进",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "中心白色圆形把衬线英文、粉色中文和红白机器人串起来，左右空位用来写功能。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/3436.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 108.133333,
+        "end": 114.933333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c14",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c14",
+      "title": "电脑和手机同屏开始计时",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "02:11.800–02:21.000",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 131.8,
+        "end": 141
+      },
+      "purpose_ids": [
+        "process",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "电脑给过程，手机给时间尺度。两个素材回答不同问题，角窗才有留下的价值。"
+      },
+      "observation": "口播两侧先放功能和标识。转黑底后，以电脑圆角大窗为主，右下另放一块斜拍手机。",
+      "understanding": "电脑给过程，手机给时间尺度。两个素材回答不同问题，角窗才有留下的价值。",
+      "scene": "同时交代过程和耗时",
+      "fun": "标识从右侧入场，左侧补名称，切到电脑操作时手机窗留在右下。背后网页由白转黑，手机保持可见。",
+      "visual_observations": {
+        "材质与纹理": "口播两侧先放功能和标识。转黑底后，以电脑圆角大窗为主，右下另放一块斜拍手机。",
+        "构图与空间": "口播两侧先放功能和标识。转黑底后，以电脑圆角大窗为主，右下另放一块斜拍手机。",
+        "动效方式": "标识从右侧入场，左侧补名称，切到电脑操作时手机窗留在右下。背后网页由白转黑，手机保持可见。",
+        "转场与画面衔接": "标识从右侧入场，左侧补名称，切到电脑操作时手机窗留在右下。背后网页由白转黑，手机保持可见。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "数字界面与微纹理底板",
+        "前中后景遮挡与框式构图",
+        "UI 界面交互与弹窗反馈",
+        "固定框/设备内替换画面"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "口播两侧先放功能和标识。转黑底后，以电脑圆角大窗为主，右下另放一块斜拍手机。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/4090.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 131.8,
+        "end": 141,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c15",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c15",
+      "title": "计时小窗走进同一张桌子",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "02:21.000–02:29.267",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 141,
+        "end": 149.266667
+      },
+      "purpose_ids": [
+        "process",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "结尾的实拍补足合成画面没有交代的空间关系，是这段演示最有用的一刀。"
+      },
+      "observation": "大窗容纳电脑桌面，小窗只框手机。收尾时看得到电脑边框、手和手机处于同一实拍空间。",
+      "understanding": "结尾的实拍补足合成画面没有交代的空间关系，是这段演示最有用的一刀。",
+      "scene": "用实拍收住录屏",
+      "fun": "应用列表短暂打开再退，白色首页出现。电脑画面向左让，手机靠右，两窗随后换成一张现场双设备画面。",
+      "visual_observations": {
+        "构图与空间": "大窗容纳电脑桌面，小窗只框手机。收尾时看得到电脑边框、手和手机处于同一实拍空间。",
+        "动效方式": "应用列表短暂打开再退，白色首页出现。电脑画面向左让，手机靠右，两窗随后换成一张现场双设备画面。",
+        "转场与画面衔接": "应用列表短暂打开再退，白色首页出现。电脑画面向左让，手机靠右，两窗随后换成一张现场双设备画面。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "UI 界面交互与弹窗反馈",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "大窗容纳电脑桌面，小窗只框手机。收尾时看得到电脑边框、手和手机处于同一实拍空间。"
+      },
+      "search_aliases": [
+        "录屏转实拍",
+        "双屏计时"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/4396.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 141,
+        "end": 149.266667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c16",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c16",
+      "title": "把英文术语从中间拆开",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "02:29.267–02:41.833",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 149.266667,
+        "end": 161.833333
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "拆字留下的缝正好装下解释，观众可以同时看到术语、通俗说法和使用者。"
+      },
+      "observation": "白色 SKILL 用粗衬线体，字形上下分离，中缝换成粉色工作手册，下方是猫耳机器人。",
+      "understanding": "拆字留下的缝正好装下解释，观众可以同时看到术语、通俗说法和使用者。",
+      "scene": "术语翻译",
+      "fun": "先单独停英文，再沿水平线拉开上下半字，机器人从下边探头，工作流程和注意事项分到两侧，最后旁注先退。",
+      "visual_observations": {
+        "构图与空间": "白色 SKILL 用粗衬线体，字形上下分离，中缝换成粉色工作手册，下方是猫耳机器人。",
+        "动效方式": "先单独停英文，再沿水平线拉开上下半字，机器人从下边探头，工作流程和注意事项分到两侧，最后旁注先退。",
+        "运动节奏": "先单独停英文，再沿水平线拉开上下半字，机器人从下边探头，工作流程和注意事项分到两侧，最后旁注先退。",
+        "文字与图形设计": "白色 SKILL 用粗衬线体，字形上下分离，中缝换成粉色工作手册，下方是猫耳机器人。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "中心主体 + 四周环绕与引线标注",
+        "文字拆解、展开与局部变形",
+        "镜内重复与逐次递进",
+        "连线标注、局部放大与关系图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白色 SKILL 用粗衬线体，字形上下分离，中缝换成粉色工作手册，下方是猫耳机器人。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/4661.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 149.266667,
+        "end": 161.833333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c17",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c17",
+      "title": "圆形标题让出三步清单",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "02:41.833–02:48.633",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 161.833333,
+        "end": 168.633333
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "动作过程很短，把时间留给读步骤。大圆仍留在左边，清单不会脱离它解释的对象。"
+      },
+      "observation": "发亮的圆框包着两行英文，右侧三行粉色 Step 搭配白色动作说明。",
+      "understanding": "动作过程很短，把时间留给读步骤。大圆仍留在左边，清单不会脱离它解释的对象。",
+      "scene": "从定义过渡到步骤",
+      "fun": "大圆先单独停住，向左收让，右栏在很短时间内补齐三段，随后保持约三秒。",
+      "visual_observations": {
+        "构图与空间": "发亮的圆框包着两行英文，右侧三行粉色 Step 搭配白色动作说明。",
+        "动效方式": "大圆先单独停住，向左收让，右栏在很短时间内补齐三段，随后保持约三秒。",
+        "运动节奏": "大圆先单独停住，向左收让，右栏在很短时间内补齐三段，随后保持约三秒。",
+        "文字与图形设计": "发亮的圆框包着两行英文，右侧三行粉色 Step 搭配白色动作说明。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "主副分层、色块分区与竖向边栏",
+        "图卡与元素错峰逐项入场",
+        "错峰进入 + 整组停读",
+        "章节体系、列表导航与片名大字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "发亮的圆框包着两行英文，右侧三行粉色 Step 搭配白色动作说明。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/4944.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 161.833333,
+        "end": 168.633333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c18",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c18",
+      "title": "弹琴的手、机械臂和骑手",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "02:59.000–03:05.433",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 179,
+        "end": 185.433333
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前两镜让观众自己找“谁在操作”的共同点，第三镜才明确两类角色。提前压满字会遮住这个发现过程。"
+      },
+      "observation": "三条素材都把亮的动作部位留在黑场里，依次是俯拍琴键、斜向伸入的机械结构、侧面的马与人。",
+      "understanding": "前两镜让观众自己找“谁在操作”的共同点，第三镜才明确两类角色。提前压满字会遮住这个发现过程。",
+      "scene": "把观点拆成三条动作素材",
+      "fun": "第一条约 2.33 秒，第二条约 1.47 秒，第三条约 2.63 秒。到骑手画面才补两行判断，紫色点亮各自的主语。",
+      "visual_observations": {
+        "视觉风格": "三条素材都把亮的动作部位留在黑场里，依次是俯拍琴键、斜向伸入的机械结构、侧面的马与人。",
+        "配色": "三条素材都把亮的动作部位留在黑场里，依次是俯拍琴键、斜向伸入的机械结构、侧面的马与人。",
+        "运动节奏": "第一条约 2.33 秒，第二条约 1.47 秒，第三条约 2.63 秒。到骑手画面才补两行判断，紫色点亮各自的主语。",
+        "转场与画面衔接": "第一条约 2.33 秒，第二条约 1.47 秒，第三条约 2.63 秒。到骑手画面才补两行判断，紫色点亮各自的主语。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗黑高对比与情绪影调",
+        "暗底/虚化实拍 + 高亮前景字图",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "三条素材都把亮的动作部位留在黑场里，依次是俯拍琴键、斜向伸入的机械结构、侧面的马与人。"
+      },
+      "search_aliases": [
+        "黑白蒙太奇"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/5465.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 179,
+        "end": 185.433333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c19",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c19",
+      "title": "斜着看的菜单，正过来读结果",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "03:05.433–03:11.600",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 185.433333,
+        "end": 191.6
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "操作时只需要看一个入口，浏览时才需要整页。角度跟着任务改变。"
+      },
+      "observation": "白色软件窗在黑底上呈透视，左侧菜单靠近观众，手形指针压在带色小条上。",
+      "understanding": "操作时只需要看一个入口，浏览时才需要整页。角度跟着任务改变。",
+      "scene": "界面教程",
+      "fun": "界面由暗到亮，菜单项向外突出并换色。列表打开时窗口逐渐摆正，图标和多列名称占满画面。",
+      "visual_observations": {
+        "材质与纹理": "白色软件窗在黑底上呈透视，左侧菜单靠近观众，手形指针压在带色小条上。",
+        "动效方式": "界面由暗到亮，菜单项向外突出并换色。列表打开时窗口逐渐摆正，图标和多列名称占满画面。",
+        "文字与图形设计": "白色软件窗在黑底上呈透视，左侧菜单靠近观众，手形指针压在带色小条上。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "数字界面与微纹理底板",
+        "UI 界面交互与弹窗反馈",
+        "虚拟画布推拉与层级缩放",
+        "连线标注、局部放大与关系图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白色软件窗在黑底上呈透视，左侧菜单靠近观众，手形指针压在带色小条上。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/5724.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 185.433333,
+        "end": 191.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c20",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c20",
+      "title": "从技能词云里长出川菜大厨",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "03:15.167–03:30.700",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 195.166667,
+        "end": 210.7
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众从两道菜推断出菜系，先看例子再得到分类。右边的词说明这个角色还有别的能力。"
+      },
+      "observation": "小号 skill 形成灰白字团，中心始终是最大词。左侧菜名和右侧能力词占据不同位置。",
+      "understanding": "观众从两道菜推断出菜系，先看例子再得到分类。右边的词说明这个角色还有别的能力。",
+      "scene": "由多个技能归纳一个职业",
+      "fun": "散字向中心变密，粉色专家先换成白色厨师，麻婆豆腐、鱼香肉丝依次补在左侧。中心改成川菜大厨并变粉，右侧再补沟通与食材。",
+      "visual_observations": {
+        "视觉风格": "小号 skill 形成灰白字团，中心始终是最大词。左侧菜名和右侧能力词占据不同位置。",
+        "构图与空间": "小号 skill 形成灰白字团，中心始终是最大词。左侧菜名和右侧能力词占据不同位置。",
+        "动效方式": "散字向中心变密，粉色专家先换成白色厨师，麻婆豆腐、鱼香肉丝依次补在左侧。中心改成川菜大厨并变粉，右侧再补沟通与食材。",
+        "运动节奏": "散字向中心变密，粉色专家先换成白色厨师，麻婆豆腐、鱼香肉丝依次补在左侧。中心改成川菜大厨并变粉，右侧再补沟通与食材。",
+        "文字与图形设计": "小号 skill 形成灰白字团，中心始终是最大词。左侧菜名和右侧能力词占据不同位置。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "中心主体 + 四周环绕与引线标注",
+        "固定模板换项、分支与流程运转",
+        "镜内重复与逐次递进",
+        "连线标注、局部放大与关系图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "小号 skill 形成灰白字团，中心始终是最大词。左侧菜名和右侧能力词占据不同位置。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/6000.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 195.166667,
+        "end": 210.7,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c21",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c21",
+      "title": "一个入口打开整排专家卡",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "03:34.767–03:40.600",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 214.766667,
+        "end": 220.6
+      },
+      "purpose_ids": [
+        "introduce",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先看到入口才知道数量对应什么。小卡不必逐张读，数量感由重叠和遮挡提供。"
+      },
+      "observation": "白色页面向纵深倾斜，头像小卡分前后排，数字以洋红大字放在左上和左下。",
+      "understanding": "先看到入口才知道数量对应什么。小卡不必逐张读，数量感由重叠和遮挡提供。",
+      "scene": "展示分类规模",
+      "fun": "指针选中侧栏，页面退成灰底，卡片从中间向两端和前景散开。两个数字把领域和人数分开标。",
+      "visual_observations": {
+        "构图与空间": "白色页面向纵深倾斜，头像小卡分前后排，数字以洋红大字放在左上和左下。",
+        "动效方式": "指针选中侧栏，页面退成灰底，卡片从中间向两端和前景散开。两个数字把领域和人数分开标。",
+        "运动节奏": "指针选中侧栏，页面退成灰底，卡片从中间向两端和前景散开。两个数字把领域和人数分开标。",
+        "文字与图形设计": "白色页面向纵深倾斜，头像小卡分前后排，数字以洋红大字放在左上和左下。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "多格网格、三联与照片墙",
+        "虚拟画布推拉与层级缩放",
+        "错峰进入 + 整组停读",
+        "数据图表、时间轴与条件图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白色页面向纵深倾斜，头像小卡分前后排，数字以洋红大字放在左上和左下。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/6610.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 214.766667,
+        "end": 220.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c22",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c22",
+      "title": "把输入栏推到讲述者身旁",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "03:49.300–04:03.800",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 229.3,
+        "end": 243.8
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把观众需要读的那一行从复杂界面里拿出来，同时用小窗保留谁在操作。"
+      },
+      "observation": "整页软件缩在圆角框中，下方的白色输入条浮到前景，左下角另留讲述者小窗。",
+      "understanding": "把观众需要读的那一行从复杂界面里拿出来，同时用小窗保留谁在操作。",
+      "scene": "长指令演示",
+      "fun": "先筛选卡片再换到输入页，输入条放大到下方。人像出现在它左边，输入内容变化时人像和背景保持原位，提交后输入条退回。",
+      "visual_observations": {
+        "构图与空间": "整页软件缩在圆角框中，下方的白色输入条浮到前景，左下角另留讲述者小窗。",
+        "动效方式": "先筛选卡片再换到输入页，输入条放大到下方。人像出现在它左边，输入内容变化时人像和背景保持原位，提交后输入条退回。",
+        "文字与图形设计": "整页软件缩在圆角框中，下方的白色输入条浮到前景，左下角另留讲述者小窗。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "UI 界面交互与弹窗反馈",
+        "连线标注、局部放大与关系图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "整页软件缩在圆角框中，下方的白色输入条浮到前景，左下角另留讲述者小窗。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/6964.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 229.3,
+        "end": 243.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c23",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c23",
+      "title": "先圈出答案，再打开交付文件",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "04:03.800–04:28.167",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 243.8,
+        "end": 268.166667
+      },
+      "purpose_ids": [
+        "process",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众可以区分系统回复和最终文件。整段最重要的是最后那个可见的结果。"
+      },
+      "observation": "白底回答区和左下人物框分离，半透明色块覆盖选段，结尾切到带页边距的文档。",
+      "understanding": "观众可以区分系统回复和最终文件。整段最重要的是最后那个可见的结果。",
+      "scene": "从操作演示到成品",
+      "fun": "回答逐步变长，先用淡紫到浅橙的整块提示，再缩成一行。中间人物小窗暂退，桌面回来后打开成品、翻到正文。",
+      "visual_observations": {
+        "动效方式": "回答逐步变长，先用淡紫到浅橙的整块提示，再缩成一行。中间人物小窗暂退，桌面回来后打开成品、翻到正文。",
+        "转场与画面衔接": "回答逐步变长，先用淡紫到浅橙的整块提示，再缩成一行。中间人物小窗暂退，桌面回来后打开成品、翻到正文。"
+      },
+      "dimensions": [
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "描线、高亮迁移与原位淡化",
+        "UI 界面交互与弹窗反馈",
+        "固定框/设备内替换画面"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白底回答区和左下人物框分离，半透明色块覆盖选段，结尾切到带页边距的文档。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/7605.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 243.8,
+        "end": 268.166667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c24",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c24",
+      "title": "两轮问答后直接演示连接",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "04:30.700–04:40.533",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 270.7,
+        "end": 280.533333
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "建立两次问答的预期，第三次用实拍给出答案，观众自然开始看操作。"
+      },
+      "observation": "机器人贴在左侧边缘，白色问题居左，粉色答复居右。第三轮右栏换成真实手机和电脑。",
+      "understanding": "建立两次问答的预期，第三次用实拍给出答案，观众自然开始看操作。",
+      "scene": "问答转操作",
+      "fun": "先问费用再问安全，问题和答复分时出现。到连微信时，两个绿色图标和弯线替代问号，手持手机进入右窗。",
+      "visual_observations": {
+        "构图与空间": "机器人贴在左侧边缘，白色问题居左，粉色答复居右。第三轮右栏换成真实手机和电脑。",
+        "动效方式": "先问费用再问安全，问题和答复分时出现。到连微信时，两个绿色图标和弯线替代问号，手持手机进入右窗。",
+        "文字与图形设计": "机器人贴在左侧边缘，白色问题居左，粉色答复居右。第三轮右栏换成真实手机和电脑。",
+        "转场与画面衔接": "先问费用再问安全，问题和答复分时出现。到连微信时，两个绿色图标和弯线替代问号，手持手机进入右窗。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "主副分层、色块分区与竖向边栏",
+        "固定模板换项、分支与流程运转",
+        "对举短词、判断符号与文字改写",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "机器人贴在左侧边缘，白色问题居左，粉色答复居右。第三轮右栏换成真实手机和电脑。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/8368.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 270.7,
+        "end": 280.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c25",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c25",
+      "title": "左边留消息，右边从发问切到结果",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "04:40.533–04:48.900",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 280.533333,
+        "end": 288.9
+      },
+      "purpose_ids": [
+        "process",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "左边把两地的时间连起来，右边交代从提出需求到看到结果。一个拇指就够收尾。"
+      },
+      "observation": "细长聊天界面始终靠左，右侧从持手机人物的大近景换为电脑旁的横向小窗。",
+      "understanding": "左边把两地的时间连起来，右边交代从提出需求到看到结果。一个拇指就够收尾。",
+      "scene": "异地发出请求并验证",
+      "fun": "讲述者把手机举到嘴边，约 285.4 秒右边直接换景并缩小。左侧消息变长，右侧出现电脑和竖拇指动作。",
+      "visual_observations": {
+        "构图与空间": "细长聊天界面始终靠左，右侧从持手机人物的大近景换为电脑旁的横向小窗。",
+        "动效方式": "讲述者把手机举到嘴边，约 285.4 秒右边直接换景并缩小。左侧消息变长，右侧出现电脑和竖拇指动作。",
+        "运动节奏": "讲述者把手机举到嘴边，约 285.4 秒右边直接换景并缩小。左侧消息变长，右侧出现电脑和竖拇指动作。",
+        "转场与画面衔接": "讲述者把手机举到嘴边，约 285.4 秒右边直接换景并缩小。左侧消息变长，右侧出现电脑和竖拇指动作。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "左右/上下对照分屏",
+        "前景锁定 + 背景动态切换",
+        "因果工序、提问比对与反转揭晓",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "细长聊天界面始终靠左，右侧从持手机人物的大近景换为电脑旁的横向小窗。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/8561.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c25",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c25",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c25",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 280.533333,
+        "end": 288.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c26",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c26",
+      "title": "从替代焦虑转到工作流",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "05:05.367–05:19.500",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 305.366667,
+        "end": 319.5
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众先带着问题看人，再在答案落点回读关键词。中间不加装饰反而更容易记住结论。"
+      },
+      "observation": "正中洋红问句叠在压暗的灰外套人物上。回答时用白字衔接，只把工作流和用好 AI 标亮。",
+      "understanding": "观众先带着问题看人，再在答案落点回读关键词。中间不加装饰反而更容易记住结论。",
+      "scene": "长口播的问答结构",
+      "fun": "问题停约 1.27 秒就撤掉，留十秒左右给人说话和手势，末尾才拆两行给条件与结果。",
+      "visual_observations": {
+        "配色": "正中洋红问句叠在压暗的灰外套人物上。回答时用白字衔接，只把工作流和用好 AI 标亮。",
+        "运动节奏": "问题停约 1.27 秒就撤掉，留十秒左右给人说话和手势，末尾才拆两行给条件与结果。",
+        "文字与图形设计": "正中洋红问句叠在压暗的灰外套人物上。回答时用白字衔接，只把工作流和用好 AI 标亮。"
+      },
+      "dimensions": [
+        "配色",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "暗底/虚化实拍 + 高亮前景字图",
+        "错峰进入 + 整组停读",
+        "对举短词、判断符号与文字改写"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "正中洋红问句叠在压暗的灰外套人物上。回答时用白字衔接，只把工作流和用好 AI 标亮。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/9388.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c26",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c26",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c26",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 305.366667,
+        "end": 319.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c27",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c27",
+      "title": "从四步工作流里抽出第一步",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "05:23.200–05:34.767",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 323.2,
+        "end": 334.766667
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "下一章标题刚刚在总览里出现过。观众知道现在讲第几步，无须重新读一整张片头。"
+      },
+      "observation": "白色四行清单沿紫色箭头纵向排列，右边先是流程名称，再是问号，最后是真人口播小窗。",
+      "understanding": "下一章标题刚刚在总览里出现过。观众知道现在讲第几步，无须重新读一整张片头。",
+      "scene": "从全流程进入单步",
+      "fun": "右栏更换期间左栏不动。约 331.8 秒小窗向下离开，第一行从序列中抽出来居中，余项退掉。",
+      "visual_observations": {
+        "构图与空间": "白色四行清单沿紫色箭头纵向排列，右边先是流程名称，再是问号，最后是真人口播小窗。",
+        "动效方式": "右栏更换期间左栏不动。约 331.8 秒小窗向下离开，第一行从序列中抽出来居中，余项退掉。",
+        "文字与图形设计": "白色四行清单沿紫色箭头纵向排列，右边先是流程名称，再是问号，最后是真人口播小窗。",
+        "转场与画面衔接": "右栏更换期间左栏不动。约 331.8 秒小窗向下离开，第一行从序列中抽出来居中，余项退掉。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "同底并列与进度/时间轴",
+        "文字拆解、展开与局部变形",
+        "章节体系、列表导航与片名大字",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白色四行清单沿紫色箭头纵向排列，右边先是流程名称，再是问号，最后是真人口播小窗。"
+      },
+      "search_aliases": [
+        "流程抽词"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/9990.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c27",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c27",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c27",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 323.2,
+        "end": 334.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c28",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c28",
+      "title": "四个气泡把专家变成反例",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "05:34.767–05:44.000",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 334.766667,
+        "end": 344
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先看到四处都没有可用回答，才读到错误行为的名字。评价比举例更晚出现。"
+      },
+      "observation": "白边人像的脸换成圆形专家字签，四个空心手画气泡分在两肩外侧。",
+      "understanding": "先看到四处都没有可用回答，才读到错误行为的名字。评价比举例更晚出现。",
+      "scene": "给错误做法一个笑点",
+      "fun": "人物挡住旧标题，空泡在左右成组出现。人像变灰，气泡中出现粉色叉号，临近收尾才把盲信二字盖在胸前。",
+      "visual_observations": {
+        "视觉风格": "白边人像的脸换成圆形专家字签，四个空心手画气泡分在两肩外侧。",
+        "人物与物件造型": "白边人像的脸换成圆形专家字签，四个空心手画气泡分在两肩外侧。",
+        "动效方式": "人物挡住旧标题，空泡在左右成组出现。人像变灰，气泡中出现粉色叉号，临近收尾才把盲信二字盖在胸前。",
+        "文字与图形设计": "白边人像的脸换成圆形专家字签，四个空心手画气泡分在两肩外侧。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "实拍抠像与拼贴组合",
+        "描线、高亮迁移与原位淡化",
+        "手写旁注与综艺趣味花字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白边人像的脸换成圆形专家字签，四个空心手画气泡分在两肩外侧。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/10182.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c28",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c28",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c28",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 334.766667,
+        "end": 344,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c29",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c29",
+      "title": "三个动作绕开脸排出来",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "05:44.000–05:52.633",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 344,
+        "end": 352.633333
+      },
+      "purpose_ids": [
+        "emphasize",
+        "process"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "词组是可并列的方法，空间错开比上下滚动更容易一起回看。"
+      },
+      "observation": "讲述者位于中轴。左上、右中、左下三处白字组成折线，中央留给眼睛和麦克风。",
+      "understanding": "词组是可并列的方法，空间错开比上下滚动更容易一起回看。",
+      "scene": "列举三种方法",
+      "fun": "先放大量输入，右边补自由联想，左下再加组合碰撞，三组共同停留，随手势结束一起淡出。",
+      "visual_observations": {
+        "视觉风格": "讲述者位于中轴。左上、右中、左下三处白字组成折线，中央留给眼睛和麦克风。",
+        "构图与空间": "讲述者位于中轴。左上、右中、左下三处白字组成折线，中央留给眼睛和麦克风。",
+        "动效方式": "先放大量输入，右边补自由联想，左下再加组合碰撞，三组共同停留，随手势结束一起淡出。",
+        "运动节奏": "先放大量输入，右边补自由联想，左下再加组合碰撞，三组共同停留，随手势结束一起淡出。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "中心主体 + 四周环绕与引线标注",
+        "图卡与元素错峰逐项入场",
+        "错峰进入 + 整组停读"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "讲述者位于中轴。左上、右中、左下三处白字组成折线，中央留给眼睛和麦克风。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/10470.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c29",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c29",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c29",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 344,
+        "end": 352.633333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c30",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c30",
+      "title": "录屏放平，答案浮出纸面",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "05:52.633–06:04.367",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 352.633333,
+        "end": 364.366667
+      },
+      "purpose_ids": [
+        "process",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先给出处，再把内容分离。保留底下那张白页，观众就能看出这些卡片来自同一次回答。"
+      },
+      "observation": "正视白色界面向后倾成桌面，答案拆成带浅粉、淡蓝和浅黄底的横条，彼此留出高度差。",
+      "understanding": "先给出处，再把内容分离。保留底下那张白页，观众就能看出这些卡片来自同一次回答。",
+      "scene": "把长答案变成可选方案",
+      "fun": "人物窗与输入框先收走，长回答占整页。约 361.6 秒页面上边变窄，接下来约一秒半，独立横条从页面前方逐层铺满画面。",
+      "visual_observations": {
+        "构图与空间": "正视白色界面向后倾成桌面，答案拆成带浅粉、淡蓝和浅黄底的横条，彼此留出高度差。",
+        "动效方式": "人物窗与输入框先收走，长回答占整页。约 361.6 秒页面上边变窄，接下来约一秒半，独立横条从页面前方逐层铺满画面。",
+        "运动节奏": "人物窗与输入框先收走，长回答占整页。约 361.6 秒页面上边变窄，接下来约一秒半，独立横条从页面前方逐层铺满画面。",
+        "转场与画面衔接": "人物窗与输入框先收走，长回答占整页。约 361.6 秒页面上边变窄，接下来约一秒半，独立横条从页面前方逐层铺满画面。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "虚拟画布推拉与层级缩放",
+        "错峰进入 + 整组停读",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "正视白色界面向后倾成桌面，答案拆成带浅粉、淡蓝和浅黄底的横条，彼此留出高度差。"
+      },
+      "search_aliases": [
+        "答案卡片",
+        "文字出屏",
+        "录屏变卡片"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/10876.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c30",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c30",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c30",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 352.633333,
+        "end": 364.366667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c31",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c31",
+      "title": "自动化三字只打一次重音",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "06:19.033–06:19.900",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 379.033333,
+        "end": 379.9
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前面有一段较长的常规口播，短促放大就足以标明下一个概念。"
+      },
+      "observation": "讲述者突然占据更大画幅，正中只有一行粉色粗字，房间背景仍能辨认。",
+      "understanding": "前面有一段较长的常规口播，短促放大就足以标明下一个概念。",
+      "scene": "口播进入新术语",
+      "fun": "三字和景别变化几乎同时发生，持续不到一秒。切回中景时文字一起消失。",
+      "visual_observations": {
+        "视觉风格": "讲述者突然占据更大画幅，正中只有一行粉色粗字，房间背景仍能辨认。",
+        "运动节奏": "三字和景别变化几乎同时发生，持续不到一秒。切回中景时文字一起消失。",
+        "文字与图形设计": "讲述者突然占据更大画幅，正中只有一行粉色粗字，房间背景仍能辨认。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "实拍反应与花字/空镜对切",
+        "对举短词、判断符号与文字改写"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "讲述者突然占据更大画幅，正中只有一行粉色粗字，房间背景仍能辨认。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/11380.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c31",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c31",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c31",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 379.033333,
+        "end": 379.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c32",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c32",
+      "title": "三项要求讲完，页面回到中央",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "06:28.067–06:40.600",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 388.066667,
+        "end": 400.6
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "侧栏只在观众需要记条件时占空间。条件讲完，还给界面足够宽度看结果。"
+      },
+      "observation": "左侧白色录屏窗，右侧黑地按主次排粗标题和小号示例。",
+      "understanding": "侧栏只在观众需要记条件时占空间。条件讲完，还给界面足够宽度看结果。",
+      "scene": "条件讲解后回到演示",
+      "fun": "右侧先后列出关心的主题、目前的问题、不需要的信息。约 395.6 秒录屏向右滑回中央，清单被它遮掉，结果接替说明。",
+      "visual_observations": {
+        "构图与空间": "左侧白色录屏窗，右侧黑地按主次排粗标题和小号示例。",
+        "动效方式": "右侧先后列出关心的主题、目前的问题、不需要的信息。约 395.6 秒录屏向右滑回中央，清单被它遮掉，结果接替说明。",
+        "文字与图形设计": "左侧白色录屏窗，右侧黑地按主次排粗标题和小号示例。",
+        "转场与画面衔接": "右侧先后列出关心的主题、目前的问题、不需要的信息。约 395.6 秒录屏向右滑回中央，清单被它遮掉，结果接替说明。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "主副分层、色块分区与竖向边栏",
+        "图卡与元素错峰逐项入场",
+        "章节体系、列表导航与片名大字",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "左侧白色录屏窗，右侧黑地按主次排粗标题和小号示例。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/11752.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c32",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c32",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c32",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 388.066667,
+        "end": 400.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c33",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c33",
+      "title": "讲述者换到右下，左边留给摘要",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "06:40.600–06:52.800",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 400.6,
+        "end": 412.8
+      },
+      "purpose_ids": [
+        "emphasize",
+        "process"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "这一回小窗换边，给从左往右阅读腾出起点。色彩在变，句子的基线没有跟着跳。"
+      },
+      "observation": "真人固定在右下，白色录屏稍靠右，左侧悬出一块多行浅色摘要。",
+      "understanding": "这一回小窗换边，给从左往右阅读腾出起点。色彩在变，句子的基线没有跟着跳。",
+      "scene": "突出一段多行原文",
+      "fun": "人像先进入，随后背景退暗，摘要向左伸出，淡蓝、粉橙、浅黄交替。卡片撤走后才换到下一页。",
+      "visual_observations": {
+        "构图与空间": "真人固定在右下，白色录屏稍靠右，左侧悬出一块多行浅色摘要。",
+        "动效方式": "人像先进入，随后背景退暗，摘要向左伸出，淡蓝、粉橙、浅黄交替。卡片撤走后才换到下一页。",
+        "文字与图形设计": "真人固定在右下，白色录屏稍靠右，左侧悬出一块多行浅色摘要。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "描线、高亮迁移与原位淡化",
+        "连线标注、局部放大与关系图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "真人固定在右下，白色录屏稍靠右，左侧悬出一块多行浅色摘要。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/12180.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c33",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c33",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c33",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 400.6,
+        "end": 412.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c34",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c34",
+      "title": "从桌面确认切到手机实收",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "06:52.800–07:04.833",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 412.8,
+        "end": 424.833333
+      },
+      "purpose_ids": [
+        "process",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "软件提示只能说明这一步结束。再让观众看到手机上的实际结果，流程才完整。"
+      },
+      "observation": "前半是屏幕内的小白窗，后半是暖木桌面、手机和右上角银色电脑。两块画面共用黑色圆角外框。",
+      "understanding": "软件提示只能说明这一步结束。再让观众看到手机上的实际结果，流程才完整。",
+      "scene": "验证跨端结果",
+      "fun": "二维码换成绿色成功反馈后直接切到俯拍桌面。手指点开手机应用，拿起手机靠近镜头，深底长文进入画面。",
+      "visual_observations": {
+        "人物与物件造型": "前半是屏幕内的小白窗，后半是暖木桌面、手机和右上角银色电脑。两块画面共用黑色圆角外框。",
+        "构图与空间": "前半是屏幕内的小白窗，后半是暖木桌面、手机和右上角银色电脑。两块画面共用黑色圆角外框。",
+        "运动节奏": "二维码换成绿色成功反馈后直接切到俯拍桌面。手指点开手机应用，拿起手机靠近镜头，深底长文进入画面。",
+        "转场与画面衔接": "二维码换成绿色成功反馈后直接切到俯拍桌面。手指点开手机应用，拿起手机靠近镜头，深底长文进入画面。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "俯视/桌面台面与微缩空间",
+        "因果工序、提问比对与反转揭晓",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "前半是屏幕内的小白窗，后半是暖木桌面、手机和右上角银色电脑。两块画面共用黑色圆角外框。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/12486.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c34",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c34",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c34",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 412.8,
+        "end": 424.833333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c35",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c35",
+      "title": "中英文分色做一张速查表",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "07:31.167–07:35.467",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 451.166667,
+        "end": 455.466667
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先扫颜色就能找到条目，再读白字。长句换行比缩小字号更适合暂停保存。"
+      },
+      "observation": "粉色英文项目名占行首，括号与白色中文释义跟在后面，最后的长项目另占一行。",
+      "understanding": "先扫颜色就能找到条目，再读白字。长句换行比缩小字号更适合暂停保存。",
+      "scene": "一屏讲清模板",
+      "fun": "口播切到黑色颗粒底，彩色词头在左端补齐，卡片保持约四秒，整版切回人。",
+      "visual_observations": {
+        "视觉风格": "粉色英文项目名占行首，括号与白色中文释义跟在后面，最后的长项目另占一行。",
+        "配色": "粉色英文项目名占行首，括号与白色中文释义跟在后面，最后的长项目另占一行。",
+        "文字与图形设计": "粉色英文项目名占行首，括号与白色中文释义跟在后面，最后的长项目另占一行。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "角色分色与信息图层级配色",
+        "章节体系、列表导航与片名大字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "粉色英文项目名占行首，括号与白色中文释义跟在后面，最后的长项目另占一行。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/13564.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c35",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c35",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c35",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 451.166667,
+        "end": 455.466667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c36",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c36",
+      "title": "机器人退场，卡片铺成软件首页",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "07:57.567–08:03.600",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 477.566667,
+        "end": 483.6
+      },
+      "purpose_ids": [
+        "introduce",
+        "process"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先用熟悉的角色提醒观众讲的是谁，再让操作对象取代它。中间白窗是两种画面的公共形状。"
+      },
+      "observation": "红白角色居中，标题分左右。几张白色小页面在下半部摆成半环，中间的页面最正。",
+      "understanding": "先用熟悉的角色提醒观众讲的是谁，再让操作对象取代它。中间白窗是两种画面的公共形状。",
+      "scene": "角色引到操作界面",
+      "fun": "角色转动时下方已有卡片出现，角色和大字上移淡去。中间白窗快速放大盖住其他卡，界面行列几帧后显现。",
+      "visual_observations": {
+        "构图与空间": "红白角色居中，标题分左右。几张白色小页面在下半部摆成半环，中间的页面最正。",
+        "动效方式": "角色转动时下方已有卡片出现，角色和大字上移淡去。中间白窗快速放大盖住其他卡，界面行列几帧后显现。",
+        "转场与画面衔接": "角色转动时下方已有卡片出现，角色和大字上移淡去。中间白窗快速放大盖住其他卡，界面行列几帧后显现。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "虚拟画布推拉与层级缩放",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "红白角色居中，标题分左右。几张白色小页面在下半部摆成半环，中间的页面最正。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/14398.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c36",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c36",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c36",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 477.566667,
+        "end": 483.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c37",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c37",
+      "title": "高亮从正文搬到目录",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "08:03.600–08:14.233",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 483.6,
+        "end": 494.233333
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一种提示样式表示同一种阅读任务，形状追随内容，观众不用在每一页重新找重点。"
+      },
+      "observation": "白色界面内，淡色圆角块从正文上半区移到表格，再到左栏，原始版面一直可辨。",
+      "understanding": "同一种提示样式表示同一种阅读任务，形状追随内容，观众不用在每一页重新找重点。",
+      "scene": "跨区域读屏",
+      "fun": "先放大一行，再框整块表格，最后一组窄竖框包住左边名称。不同位置都沿用渐变底，结束时撤干净。",
+      "visual_observations": {
+        "材质与纹理": "白色界面内，淡色圆角块从正文上半区移到表格，再到左栏，原始版面一直可辨。",
+        "动效方式": "先放大一行，再框整块表格，最后一组窄竖框包住左边名称。不同位置都沿用渐变底，结束时撤干净。",
+        "文字与图形设计": "白色界面内，淡色圆角块从正文上半区移到表格，再到左栏，原始版面一直可辨。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "数字界面与微纹理底板",
+        "描线、高亮迁移与原位淡化",
+        "连线标注、局部放大与关系图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白色界面内，淡色圆角块从正文上半区移到表格，再到左栏，原始版面一直可辨。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/14696.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c37",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c37",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c37",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 483.6,
+        "end": 494.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c38",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c38",
+      "title": "往期作品从肩后排成四格",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "08:17.667–08:20.233",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 497.666667,
+        "end": 500.233333
+      },
+      "purpose_ids": [
+        "introduce",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "既能看出这是过去做过的内容，又不会失去眼前讲述者。错峰给每一张封面一个被看见的机会。"
+      },
+      "observation": "白色横向视频卡保留封面和标题，分布在讲述者头肩两侧，卡片内缘藏在人物身后。",
+      "understanding": "既能看出这是过去做过的内容，又不会失去眼前讲述者。错峰给每一张封面一个被看见的机会。",
+      "scene": "展示往期作品",
+      "fun": "左上先出现，右上和左下接续，右下最后补齐。人物还在说话，四张卡与景别一起切掉。",
+      "visual_observations": {
+        "构图与空间": "白色横向视频卡保留封面和标题，分布在讲述者头肩两侧，卡片内缘藏在人物身后。",
+        "动效方式": "左上先出现，右上和左下接续，右下最后补齐。人物还在说话，四张卡与景别一起切掉。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式"
+      ],
+      "methods": [
+        "多格网格、三联与照片墙",
+        "前中后景遮挡与框式构图",
+        "图卡与元素错峰逐项入场",
+        "前景锁定 + 背景动态切换"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白色横向视频卡保留封面和标题，分布在讲述者头肩两侧，卡片内缘藏在人物身后。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/14983.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c38",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c38",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c38",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 497.666667,
+        "end": 500.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ai-share-c39",
+      "film_id": "ai-share",
+      "case_id": "ai-share-c39",
+      "title": "用按时出摊回扣开头",
+      "work": "听完投资人判断，我对AI彻底不慌了｜AI实操分享",
+      "source_range": {
+        "label": "08:22.333–08:25.333",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 502.333333,
+        "end": 505.333333
+      },
+      "purpose_ids": [
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把抽象的持续产出说成一个日常动作，片尾继续用开场熟悉的排法，笑点过去后把注意力还给人。"
+      },
+      "observation": "左右各两枚白色粗字，深色投影把字从暖墙上托起。头肩留在上层，和前段双字结构呼应。",
+      "understanding": "把抽象的持续产出说成一个日常动作，片尾继续用开场熟悉的排法，笑点过去后把注意力还给人。",
+      "scene": "口语化收束",
+      "fun": "按时和出摊从人物两边显出，保持两秒左右再逐渐退淡。之后回到单人画面收尾。",
+      "visual_observations": {
+        "视觉风格": "左右各两枚白色粗字，深色投影把字从暖墙上托起。头肩留在上层，和前段双字结构呼应。",
+        "构图与空间": "左右各两枚白色粗字，深色投影把字从暖墙上托起。头肩留在上层，和前段双字结构呼应。",
+        "运动节奏": "按时和出摊从人物两边显出，保持两秒左右再逐渐退淡。之后回到单人画面收尾。",
+        "文字与图形设计": "左右各两枚白色粗字，深色投影把字从暖墙上托起。头肩留在上层，和前段双字结构呼应。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "前中后景遮挡与框式构图",
+        "实拍反应与花字/空镜对切",
+        "手写旁注与综艺趣味花字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "左右各两枚白色粗字，深色投影把字从暖墙上托起。头肩留在上层，和前段双字结构呼应。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/evidence/15112.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ai-share-c39",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ai-share.html#ai-share-c39",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ai-share&case=ai-share-c39",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ai-share/preview-web.mp4",
+        "start": 502.333333,
+        "end": 505.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 15,800 帧的显示时间与帧间变化，结合每半秒抽样、逐镜前后画面和转场邻帧。89 个逐镜单元包含景别跳变与合成段落。39 组参考只收录有独立视觉作用的片段。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
       "prompt_available": true
     },
     {
