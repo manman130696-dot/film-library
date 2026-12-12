@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "544b3b38e94f8132a6b984a12f3246df5fb3fcc17da0832b5055930c1ea25051",
+  "source_digest": "41014691935e2bd05ce11f2d0f1873013c2c36070f46c400c159289cf63069ea",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 999,
+  "entry_count": 1026,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1669 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c01",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c01",
+      "title": "底图先动，署名不动",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "00:00.000–00:05.320",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 0,
+        "end": 5.32
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让眼睛先找到一个稳的位置，后面脸和场景才有余地换快。"
+      },
+      "observation": "黑底上先闪红，再露出横排白色标识，青蓝、米白与暗红交替。",
+      "understanding": "让眼睛先找到一个稳的位置，后面脸和场景才有余地换快。",
+      "scene": "片头联署",
+      "fun": "开场只给色块约十帧。标识出现后稳定三秒，背景继续闪动。",
+      "visual_observations": {
+        "材质与纹理": "黑底上先闪红，再露出横排白色标识，青蓝、米白与暗红交替。",
+        "动效方式": "开场只给色块约十帧。标识出现后稳定三秒，背景继续闪动。",
+        "转场与画面衔接": "开场只给色块约十帧。标识出现后稳定三秒，背景继续闪动。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "胶片噪点、漏光与复古划痕",
+        "前景锁定 + 背景动态切换",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑底上先闪红，再露出横排白色标识，青蓝、米白与暗红交替。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/0095.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 0,
+        "end": 5.32,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c02",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c02",
+      "title": "让笑脸交接视线",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "00:05.320–00:10.280",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 5.32,
+        "end": 10.28
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "换的是地点，留下的是每个人主动面对镜头的姿态。"
+      },
+      "observation": "小孩把镜头对着我们，室内合影换成山顶、街头和人群。",
+      "understanding": "换的是地点，留下的是每个人主动面对镜头的姿态。",
+      "scene": "多人自我介绍",
+      "fun": "闪光后七个生活镜头用时4.72秒，脸大多靠中间。末镜人俯身跑出画面。",
+      "visual_observations": {
+        "运动节奏": "闪光后七个生活镜头用时4.72秒，脸大多靠中间。末镜人俯身跑出画面。",
+        "转场与画面衔接": "闪光后七个生活镜头用时4.72秒，脸大多靠中间。末镜人俯身跑出画面。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "动作快切、静态闪切与剪辑节奏对照",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "小孩把镜头对着我们，室内合影换成山顶、街头和人群。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/0181.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 5.32,
+        "end": 10.28,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c03",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c03",
+      "title": "一句标题跨过水面",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "00:10.280–00:16.080",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 10.28,
+        "end": 16.08
+      },
+      "purpose_ids": [
+        "introduce",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "文字把水上水下两种视点读成同一句话。最后的水花才是动作句号。"
+      },
+      "observation": "白底竖幅与红色碎点先占中间，橙黄长标题横跨冷青实拍。",
+      "understanding": "文字把水上水下两种视点读成同一句话。最后的水花才是动作句号。",
+      "scene": "片名跨场景",
+      "fun": "标题压在人物跃起和水下仰拍上。身体过水后大字撤掉，再从岸上看落水。",
+      "visual_observations": {
+        "配色": "白底竖幅与红色碎点先占中间，橙黄长标题横跨冷青实拍。",
+        "动效方式": "标题压在人物跃起和水下仰拍上。身体过水后大字撤掉，再从岸上看落水。",
+        "文字与图形设计": "白底竖幅与红色碎点先占中间，橙黄长标题横跨冷青实拍。"
+      },
+      "dimensions": [
+        "配色",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "冷暖与明暗情绪对照",
+        "前景锁定 + 背景动态切换",
+        "章节体系、列表导航与片名大字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白底竖幅与红色碎点先占中间，橙黄长标题横跨冷青实拍。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/0345.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 10.28,
+        "end": 16.08,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c04",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c04",
+      "title": "把赶路剪成一条横线",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "00:16.080–00:20.240",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 16.08,
+        "end": 20.24
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "方向连续比地点连续更重要。观众在模糊中只用追速度。"
+      },
+      "observation": "行李车迎面推近，灯带横拖，树和桥底掠过，列车出现在黑底竖框里。",
+      "understanding": "方向连续比地点连续更重要。观众在模糊中只用追速度。",
+      "scene": "跨城赶路",
+      "fun": "车站后连续三次短促模糊与横移，直到窗前剪影才给人辨认侧脸。",
+      "visual_observations": {
+        "运动节奏": "车站后连续三次短促模糊与横移，直到窗前剪影才给人辨认侧脸。",
+        "转场与画面衔接": "车站后连续三次短促模糊与横移，直到窗前剪影才给人辨认侧脸。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "动作快切、静态闪切与剪辑节奏对照",
+        "漏光、色彩与模糊过渡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "行李车迎面推近，灯带横拖，树和桥底掠过，列车出现在黑底竖框里。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/0448.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 16.08,
+        "end": 20.24,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c05",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c05",
+      "title": "先见琴，再把人缩小",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "00:20.240–00:24.160",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 20.24,
+        "end": 24.16
+      },
+      "purpose_ids": [
+        "introduce",
+        "compare"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "琴在这里出现不到一秒，给两分钟后的再次出现留了记忆线索。"
+      },
+      "observation": "白衣人站在户外钢琴边。低机位只见腿脚，钢架压住小人，玻璃入口旁出现蓝衣身影。",
+      "understanding": "琴在这里出现不到一秒，给两分钟后的再次出现留了记忆线索。",
+      "scene": "提前埋下关键物",
+      "fun": "四个不同距离的实景后突然切成只有眼白的黑色轮廓。",
+      "visual_observations": {
+        "构图与空间": "白衣人站在户外钢琴边。低机位只见腿脚，钢架压住小人，玻璃入口旁出现蓝衣身影。",
+        "转场与画面衔接": "四个不同距离的实景后突然切成只有眼白的黑色轮廓。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白衣人站在户外钢琴边。低机位只见腿脚，钢架压住小人，玻璃入口旁出现蓝衣身影。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/0553.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 20.24,
+        "end": 24.16,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c06",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c06",
+      "title": "从伸手到翻页",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "00:24.160–00:27.920",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 24.16,
+        "end": 27.92
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "短镜只负责接住手的方向，后面照片闪回因此像从书里翻出来。"
+      },
+      "observation": "面罩探头后，手贴近玻璃，笔尖在纸上移动，侧视书页再翻起。",
+      "understanding": "短镜只负责接住手的方向，后面照片闪回因此像从书里翻出来。",
+      "scene": "物件引出回忆",
+      "fun": "笔尖镜头有0.84秒，夹在两种纸面之间的暗部手指仅三帧。页上字放大变虚。",
+      "visual_observations": {
+        "人物与物件造型": "面罩探头后，手贴近玻璃，笔尖在纸上移动，侧视书页再翻起。",
+        "转场与画面衔接": "笔尖镜头有0.84秒，夹在两种纸面之间的暗部手指仅三帧。页上字放大变虚。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "面罩探头后，手贴近玻璃，笔尖在纸上移动，侧视书页再翻起。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/0645.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 24.16,
+        "end": 27.92,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c07",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c07",
+      "title": "两秒翻完相册，蓝色停住",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "00:27.920–00:30.680",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 27.92,
+        "end": 30.68
+      },
+      "purpose_ids": [
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一帧照传递的是时间流逝，蓝色单幅才让观众意识到刚才过去了多久。"
+      },
+      "observation": "先固定中央竖框，再换横向旧照。婴儿、学生、近年合影逐张接力，蓝色水族画面收住。",
+      "understanding": "一帧照传递的是时间流逝，蓝色单幅才让观众意识到刚才过去了多久。",
+      "scene": "成长或旅途回顾",
+      "fun": "27.92至29.92秒共50帧，多数照片只占一帧。随后蓝色竖幅独留19帧。",
+      "visual_observations": {
+        "运动节奏": "27.92至29.92秒共50帧，多数照片只占一帧。随后蓝色竖幅独留19帧。",
+        "转场与画面衔接": "27.92至29.92秒共50帧，多数照片只占一帧。随后蓝色竖幅独留19帧。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "密集之后留白/留黑呼吸",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "先固定中央竖框，再换横向旧照。婴儿、学生、近年合影逐张接力，蓝色水族画面收住。"
+      },
+      "search_aliases": [
+        "两秒相册",
+        "相册闪切",
+        "照片快切"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/0746.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 27.92,
+        "end": 30.68,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c08",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c08",
+      "title": "迎面跑来，转身跑远",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "00:30.680–00:35.040",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 30.68,
+        "end": 35.04
+      },
+      "purpose_ids": [
+        "fun",
+        "process"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前一镜的结束也是下一镜的起跑动作，换人换地仍有方向可追。"
+      },
+      "observation": "白衣人物从柱子后迎面靠近。下一镜背影沿绿色小路远去，再换手持相机、镜面与夕阳。",
+      "understanding": "前一镜的结束也是下一镜的起跑动作，换人换地仍有方向可追。",
+      "scene": "跨素材接动作",
+      "fun": "人物的脸将贴近画框时切背影。树下低角度的暗部遮住镜头，接入漏光。",
+      "visual_observations": {
+        "镜头运动": "人物的脸将贴近画框时切背影。树下低角度的暗部遮住镜头，接入漏光。",
+        "转场与画面衔接": "人物的脸将贴近画框时切背影。树下低角度的暗部遮住镜头，接入漏光。"
+      },
+      "dimensions": [
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "跟拍、平移与俯仰缓移",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白衣人物从柱子后迎面靠近。下一镜背影沿绿色小路远去，再换手持相机、镜面与夕阳。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/0808.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 30.68,
+        "end": 35.04,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c09",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c09",
+      "title": "雪花铺满，再慢慢看清手",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "00:35.040–00:44.200",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 35.04,
+        "end": 44.2
+      },
+      "purpose_ids": [
+        "reveal",
+        "compare"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "雪花仍在动，叙事却慢下来。用细小的内部变化托住长镜，停顿就不会空。"
+      },
+      "observation": "满幅雪花退成旧电视的屏幕，蓝光里有一张侧脸。俯视手指沿弧边移动，再切到近处指尖。",
+      "understanding": "雪花仍在动，叙事却慢下来。用细小的内部变化托住长镜，停顿就不会空。",
+      "scene": "进入人物内心",
+      "fun": "35.48至44.20秒只有三镜，分别为3.44、4.20、1.08秒。上一段的密集换图在这里停下。",
+      "visual_observations": {
+        "配色": "满幅雪花退成旧电视的屏幕，蓝光里有一张侧脸。俯视手指沿弧边移动，再切到近处指尖。",
+        "运动节奏": "35.48至44.20秒只有三镜，分别为3.44、4.20、1.08秒。上一段的密集换图在这里停下。",
+        "转场与画面衔接": "35.48至44.20秒只有三镜，分别为3.44、4.20、1.08秒。上一段的密集换图在这里停下。"
+      },
+      "dimensions": [
+        "配色",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "冷暖与明暗情绪对照",
+        "密集之后留白/留黑呼吸",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "满幅雪花退成旧电视的屏幕，蓝光里有一张侧脸。俯视手指沿弧边移动，再切到近处指尖。"
+      },
+      "search_aliases": [
+        "快切转长镜",
+        "电视雪花"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/0951.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 35.04,
+        "end": 44.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c10",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c10",
+      "title": "让一块亮色慢慢熄下去",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "00:44.200–00:54.920",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 44.2,
+        "end": 54.92
+      },
+      "purpose_ids": [
+        "compare"
+      ],
+      "purpose_labels": [
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "亮色的面积也能控制节奏。画面越暗，人越少，观众越愿意等人物动一下。"
+      },
+      "observation": "粉紫天边让给水面竖向反光，再切蓝城红塔。暗墙把画面收窄，人物只占墙角。",
+      "understanding": "亮色的面积也能控制节奏。画面越暗，人越少，观众越愿意等人物动一下。",
+      "scene": "空镜落到人物",
+      "fun": "前三镜分别2.48、1.96、2.76秒。光从满天缩到水面、塔身和几扇窗。",
+      "visual_observations": {
+        "配色": "粉紫天边让给水面竖向反光，再切蓝城红塔。暗墙把画面收窄，人物只占墙角。",
+        "光影处理": "粉紫天边让给水面竖向反光，再切蓝城红塔。暗墙把画面收窄，人物只占墙角。"
+      },
+      "dimensions": [
+        "配色",
+        "光影处理"
+      ],
+      "methods": [
+        "冷暖与明暗情绪对照",
+        "自然光影、逆光与氛围光晕",
+        "暗底高反差、剪影与发光图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "粉紫天边让给水面竖向反光，再切蓝城红塔。暗墙把画面收窄，人物只占墙角。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/1247.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 44.2,
+        "end": 54.92,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c11",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c11",
+      "title": "把不同年龄的脸放在一起",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "00:54.920–01:04.640",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 54.92,
+        "end": 64.64
+      },
+      "purpose_ids": [
+        "compare"
+      ],
+      "purpose_labels": [
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "重复的看向镜头让陌生人之间形成关系，下一刀数字突然占据视线。"
+      },
+      "observation": "照片间仰躺的人、室内举杯的人、跑向镜头的小孩、街头回望者与白发人物相继出现。",
+      "understanding": "重复的看向镜头让陌生人之间形成关系，下一刀数字突然占据视线。",
+      "scene": "人物群像",
+      "fun": "跑到近处的笑脸接夜景回眸，再接白天回头。尾部停在正面近脸。",
+      "visual_observations": {
+        "运动节奏": "跑到近处的笑脸接夜景回眸，再接白天回头。尾部停在正面近脸。",
+        "整体审美气质": "重复的看向镜头让陌生人之间形成关系，下一刀数字突然占据视线。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "整体审美气质"
+      ],
+      "methods": [
+        "动作快切、静态闪切与剪辑节奏对照",
+        "温暖治愈与日常烟火气"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "照片间仰躺的人、室内举杯的人、跑向镜头的小孩、街头回望者与白发人物相继出现。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/1496.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 54.92,
+        "end": 64.64,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c12",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c12",
+      "title": "倒计时把镜头重新切短",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "01:04.640–01:08.000",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 64.64,
+        "end": 68
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用可见的倒数先报出速度，观众随后能接受几乎看不清字的快速翻页。"
+      },
+      "observation": "红灯数字变化，手翻过文字页、笔记与图示，横向模糊打开头顶天空。",
+      "understanding": "用可见的倒数先报出速度，观众随后能接受几乎看不清字的快速翻页。",
+      "scene": "从等待转为行动",
+      "fun": "64.64秒红灯切入，约64.67秒出现强频谱变化。随后4个纸面镜头合计1.36秒。",
+      "visual_observations": {
+        "人物与物件造型": "红灯数字变化，手翻过文字页、笔记与图示，横向模糊打开头顶天空。",
+        "运动节奏": "64.64秒红灯切入，约64.67秒出现强频谱变化。随后4个纸面镜头合计1.36秒。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "动作快切、静态闪切与剪辑节奏对照"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "红灯数字变化，手翻过文字页、笔记与图示，横向模糊打开头顶天空。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/1649.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 64.64,
+        "end": 68,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c13",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c13",
+      "title": "让车流和人流共用速度",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "01:08.000–01:13.560",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 68,
+        "end": 73.56
+      },
+      "purpose_ids": [
+        "compare",
+        "process"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "不用把所有镜头剪得更短。改变镜内运动幅度也会产生快慢。"
+      },
+      "observation": "追车的尾灯拖成线，下一镜只剩排队的背影。婚纱、单车、白狗依次出现在中间。",
+      "understanding": "不用把所有镜头剪得更短。改变镜内运动幅度也会产生快慢。",
+      "scene": "路上见闻",
+      "fun": "头一镜晃动最强，后面人群、婚纱和过街各停约一秒，最后突然换近脸。",
+      "visual_observations": {
+        "运动节奏": "头一镜晃动最强，后面人群、婚纱和过街各停约一秒，最后突然换近脸。",
+        "转场与画面衔接": "头一镜晃动最强，后面人群、婚纱和过街各停约一秒，最后突然换近脸。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "动作快切、静态闪切与剪辑节奏对照",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "追车的尾灯拖成线，下一镜只剩排队的背影。婚纱、单车、白狗依次出现在中间。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/1779.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 68,
+        "end": 73.56,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c14",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c14",
+      "title": "骑行视角先把人送进树林",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "01:13.560–01:19.320",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 73.56,
+        "end": 79.32
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让人感到能往前走，陷住时才有落差。"
+      },
+      "observation": "墨镜、转头、车内回望接到林中背包客。人缩成远景后，竖幅人像短暂插入，最后看到车把。",
+      "understanding": "先让人感到能往前走，陷住时才有落差。",
+      "scene": "探险受阻前奏",
+      "fun": "从脸到树林再到车把，景别和画幅各换一次。车把向前的惯性被下一镜泥水打断。",
+      "visual_observations": {
+        "构图与空间": "墨镜、转头、车内回望接到林中背包客。人缩成远景后，竖幅人像短暂插入，最后看到车把。",
+        "镜头运动": "从脸到树林再到车把，景别和画幅各换一次。车把向前的惯性被下一镜泥水打断。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "镜头运动"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "广角、俯拍与特色视角"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "墨镜、转头、车内回望接到林中背包客。人缩成远景后，竖幅人像短暂插入，最后看到车把。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/1903.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 73.56,
+        "end": 79.32,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c15",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c15",
+      "title": "车轮陷泥，声音也退下去",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "01:19.320–01:28.120",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 79.32,
+        "end": 88.12
+      },
+      "purpose_ids": [
+        "emphasize",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "速度被泥地截住，声音同时退后。观众有时间看那只撑地的脚，理解前进遇到阻力。"
+      },
+      "observation": "画面贴近后轮与撑地的腿，切低角度脸，再到海边、池边和天桥自拍。",
+      "understanding": "速度被泥地截住，声音同时退后。观众有时间看那只撑地的脚，理解前进遇到阻力。",
+      "scene": "探险转折",
+      "fun": "79.32秒换到泥地，混音频谱变化峰约在79.316秒。之后10.32秒共六镜，平均电平明显低于相邻两段。",
+      "visual_observations": {
+        "人物与物件造型": "画面贴近后轮与撑地的腿，切低角度脸，再到海边、池边和天桥自拍。",
+        "运动节奏": "79.32秒换到泥地，混音频谱变化峰约在79.316秒。之后10.32秒共六镜，平均电平明显低于相邻两段。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "密集之后留白/留黑呼吸"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "画面贴近后轮与撑地的腿，切低角度脸，再到海边、池边和天桥自拍。"
+      },
+      "search_aliases": [
+        "陷车降速",
+        "赶路受阻",
+        "抽掉音乐"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/1997.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 79.32,
+        "end": 88.12,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c16",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c16",
+      "title": "横竖两朵烟花接力",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "01:28.120–01:34.640",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 88.12,
+        "end": 94.64
+      },
+      "purpose_ids": [
+        "reveal",
+        "fun"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "相同长度让观众期待下一次绽放。换画幅反而让人感到不同地点共享同一瞬。"
+      },
+      "observation": "从显示器里的影像切到路上招手，车厢中人探出。宽幅烟花正盛时换成竖屏夜空。",
+      "understanding": "相同长度让观众期待下一次绽放。换画幅反而让人感到不同地点共享同一瞬。",
+      "scene": "多地庆祝",
+      "fun": "89.64秒进入街景。两次烟花分别停1.08秒，第二次从小亮点重新长起来。",
+      "visual_observations": {
+        "构图与空间": "从显示器里的影像切到路上招手，车厢中人探出。宽幅烟花正盛时换成竖屏夜空。",
+        "运动节奏": "89.64秒进入街景。两次烟花分别停1.08秒，第二次从小亮点重新长起来。",
+        "转场与画面衔接": "89.64秒进入街景。两次烟花分别停1.08秒，第二次从小亮点重新长起来。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "从显示器里的影像切到路上招手，车厢中人探出。宽幅烟花正盛时换成竖屏夜空。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/2281.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 88.12,
+        "end": 94.64,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c17",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c17",
+      "title": "同样的挥手换一个人",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "01:34.640–01:39.440",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 94.64,
+        "end": 99.44
+      },
+      "purpose_ids": [
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "手朝镜头抬起像在隔空回应，空镜比前面稍长，给下次起跑腾位置。"
+      },
+      "observation": "两次俯视书桌后，荒地合影换到室内挥手，人物离开后只见暖云与黑色飞鸟。",
+      "understanding": "手朝镜头抬起像在隔空回应，空镜比前面稍长，给下次起跑腾位置。",
+      "scene": "异地回应",
+      "fun": "0.88秒和0.72秒的桌面镜头先压紧，随后两个约一秒的招呼，云天留1.20秒。",
+      "visual_observations": {
+        "运动节奏": "0.88秒和0.72秒的桌面镜头先压紧，随后两个约一秒的招呼，云天留1.20秒。",
+        "转场与画面衔接": "0.88秒和0.72秒的桌面镜头先压紧，随后两个约一秒的招呼，云天留1.20秒。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "动作快切、静态闪切与剪辑节奏对照",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "两次俯视书桌后，荒地合影换到室内挥手，人物离开后只见暖云与黑色飞鸟。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/2415.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 94.64,
+        "end": 99.44,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c18",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c18",
+      "title": "奔跑换成舞步，再交给海浪",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "01:39.440–01:43.840",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 99.44,
+        "end": 103.84
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "动作从直线变成展开，最后浪把运动带回来。短镜点在方向改变处。"
+      },
+      "observation": "两人沿路跑远，另一人从门边掠过，室内人物展开双臂，海浪沿同一水平线翻上来。",
+      "understanding": "动作从直线变成展开，最后浪把运动带回来。短镜点在方向改变处。",
+      "scene": "动作串联",
+      "fun": "并肩跑与入门各近一秒，舞步延到1.36秒，海边突然拆成两个0.60秒。",
+      "visual_observations": {
+        "运动节奏": "并肩跑与入门各近一秒，舞步延到1.36秒，海边突然拆成两个0.60秒。",
+        "转场与画面衔接": "并肩跑与入门各近一秒，舞步延到1.36秒，海边突然拆成两个0.60秒。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "动作快切、静态闪切与剪辑节奏对照",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "两人沿路跑远，另一人从门边掠过，室内人物展开双臂，海浪沿同一水平线翻上来。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/2554.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 99.44,
+        "end": 103.84,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c19",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c19",
+      "title": "从摸到握，缩短触碰的距离",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "01:43.840–01:48.280",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 103.84,
+        "end": 108.28
+      },
+      "purpose_ids": [
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "手的大小不断改变，观众会自己补出靠近和接触的过程。"
+      },
+      "observation": "犬爪挨着人的手，帐篷透出逆光，人物擦过镜头，青色衣袖领到交握的手。",
+      "understanding": "手的大小不断改变，观众会自己补出靠近和接触的过程。",
+      "scene": "关系升温",
+      "fun": "先看一个人走近，再切手挨上的局部。两只手相接后换到草地上伸向镜头的手臂。",
+      "visual_observations": {
+        "人物与物件造型": "犬爪挨着人的手，帐篷透出逆光，人物擦过镜头，青色衣袖领到交握的手。",
+        "转场与画面衔接": "先看一个人走近，再切手挨上的局部。两只手相接后换到草地上伸向镜头的手臂。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "犬爪挨着人的手，帐篷透出逆光，人物擦过镜头，青色衣袖领到交握的手。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/2648.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 103.84,
+        "end": 108.28,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c20",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c20",
+      "title": "四次短切后把画面抽掉",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "01:48.280–01:51.240",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 108.28,
+        "end": 111.24
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "最后突然短掉的一小截让闪光有了冲劲，也给下一段放慢留下理由。"
+      },
+      "observation": "市集、站外、路口和抱吉他的人相继出现，转成相同的乳白、黄黑和褐色闪光。",
+      "understanding": "最后突然短掉的一小截让闪光有了冲劲，也给下一段放慢留下理由。",
+      "scene": "短促收尾",
+      "fun": "四镜长0.68、0.76、0.76、0.52秒。111秒漏光出现，111.06秒附近混音频谱突变。",
+      "visual_observations": {
+        "运动节奏": "四镜长0.68、0.76、0.76、0.52秒。111秒漏光出现，111.06秒附近混音频谱突变。",
+        "转场与画面衔接": "四镜长0.68、0.76、0.76、0.52秒。111秒漏光出现，111.06秒附近混音频谱突变。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "动作快切、静态闪切与剪辑节奏对照",
+        "漏光、色彩与模糊过渡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "市集、站外、路口和抱吉他的人相继出现，转成相同的乳白、黄黑和褐色闪光。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/2732.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 108.28,
+        "end": 111.24,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c21",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c21",
+      "title": "四镜从小窗走到琴键",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "01:51.240–02:04.000",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 111.24,
+        "end": 124
+      },
+      "purpose_ids": [
+        "reveal"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "镜头变长的同时，画面可见空间变大。观众已经在等手接下来要做什么。"
+      },
+      "observation": "蓝天里的人先在小框里，云朵也带黑边。手从海里伸出后横幅铺开，低角度沿琴键望向天边。",
+      "understanding": "镜头变长的同时，画面可见空间变大。观众已经在等手接下来要做什么。",
+      "scene": "高潮前蓄势",
+      "fun": "连续四镜长2.64、2.60、3.92、3.60秒。前面四个实景合计2.72秒，这里仅海面就比那一组长。",
+      "visual_observations": {
+        "构图与空间": "蓝天里的人先在小框里，云朵也带黑边。手从海里伸出后横幅铺开，低角度沿琴键望向天边。",
+        "运动节奏": "连续四镜长2.64、2.60、3.92、3.60秒。前面四个实景合计2.72秒，这里仅海面就比那一组长。",
+        "光影处理": "蓝天里的人先在小框里，云朵也带黑边。手从海里伸出后横幅铺开，低角度沿琴键望向天边。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "光影处理"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "密集之后留白/留黑呼吸",
+        "自然光影、逆光与氛围光晕"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝天里的人先在小框里，云朵也带黑边。手从海里伸出后横幅铺开，低角度沿琴键望向天边。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/2931.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 111.24,
+        "end": 124,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c22",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c22",
+      "title": "黑场不静音，琴手回来",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "02:04.000–02:08.920",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 124,
+        "end": 128.92
+      },
+      "purpose_ids": [
+        "emphasize",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "黑场留住声音的连续性。亮面和电平跃升同时回来，观众会把它们当成同一件事。"
+      },
+      "observation": "琴键后两帧雪花，接全黑。底部短暂出现“请尽兴而活”，随后逆光勾出琴旁人物。",
+      "understanding": "黑场留住声音的连续性。亮面和电平跃升同时回来，观众会把它们当成同一件事。",
+      "scene": "压低再释放",
+      "fun": "124.00秒雪花，124.08秒黑场。126.16秒切琴手，前后各0.5秒混音均方根从−22.8升至−7.2 dBFS。",
+      "visual_observations": {
+        "配色": "琴键后两帧雪花，接全黑。底部短暂出现“请尽兴而活”，随后逆光勾出琴旁人物。",
+        "运动节奏": "124.00秒雪花，124.08秒黑场。126.16秒切琴手，前后各0.5秒混音均方根从−22.8升至−7.2 dBFS。",
+        "光影处理": "琴键后两帧雪花，接全黑。底部短暂出现“请尽兴而活”，随后逆光勾出琴旁人物。"
+      },
+      "dimensions": [
+        "配色",
+        "运动节奏",
+        "光影处理"
+      ],
+      "methods": [
+        "冷暖与明暗情绪对照",
+        "密集之后留白/留黑呼吸",
+        "暗底高反差、剪影与发光图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "琴键后两帧雪花，接全黑。底部短暂出现“请尽兴而活”，随后逆光勾出琴旁人物。"
+      },
+      "search_aliases": [
+        "黑场卡点",
+        "配乐起伏",
+        "音乐卡点",
+        "黑场回响"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/3206.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 124,
+        "end": 128.92,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c23",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c23",
+      "title": "让跳伞接回书桌",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "02:08.920–02:19.600",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 128.92,
+        "end": 139.6
+      },
+      "purpose_ids": [
+        "compare",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把最极端的体验和最普通的笑容放在同一位置，片头的人因此有了回声。"
+      },
+      "observation": "夕阳脸庞、从飞机离开、开场那张伏在书旁的笑脸、雪山拥抱和竖幅拥抱相接。",
+      "understanding": "把最极端的体验和最普通的笑容放在同一位置，片头的人因此有了回声。",
+      "scene": "探险与家人交叉",
+      "fun": "跳伞2.44秒，书桌2.20秒，雪山2秒，竖幅拥抱1.72秒。回到日常时没有再闪一次漏光。",
+      "visual_observations": {
+        "整体审美气质": "把最极端的体验和最普通的笑容放在同一位置，片头的人因此有了回声。",
+        "转场与画面衔接": "跳伞2.44秒，书桌2.20秒，雪山2秒，竖幅拥抱1.72秒。回到日常时没有再闪一次漏光。"
+      },
+      "dimensions": [
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "温暖治愈与日常烟火气",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "夕阳脸庞、从飞机离开、开场那张伏在书旁的笑脸、雪山拥抱和竖幅拥抱相接。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/3303.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 128.92,
+        "end": 139.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c24",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c24",
+      "title": "隔着屏幕靠近身边人",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "02:19.600–02:29.920",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 139.6,
+        "end": 149.92
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众先看到记录动作，随后看到值得记录的表情。中间不用解释镜头归属。"
+      },
+      "observation": "窗内暖光转成室内拍摄，前景相机抬起。两人并肩时先看对方，随后笑起来，再回钢琴旁。",
+      "understanding": "观众先看到记录动作，随后看到值得记录的表情。中间不用解释镜头归属。",
+      "scene": "从拍摄者切到被拍者",
+      "fun": "镜头时长约1.4至2秒。相机举起来以后切清楚的人脸，琴手侧影接住暖色。",
+      "visual_observations": {
+        "构图与空间": "窗内暖光转成室内拍摄，前景相机抬起。两人并肩时先看对方，随后笑起来，再回钢琴旁。",
+        "整体审美气质": "观众先看到记录动作，随后看到值得记录的表情。中间不用解释镜头归属。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "整体审美气质"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "温暖治愈与日常烟火气"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "窗内暖光转成室内拍摄，前景相机抬起。两人并肩时先看对方，随后笑起来，再回钢琴旁。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/3600.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 139.6,
+        "end": 149.92,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c25",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c25",
+      "title": "落日作两次停顿",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "02:29.920–02:39.520",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 149.92,
+        "end": 159.52
+      },
+      "purpose_ids": [
+        "compare"
+      ],
+      "purpose_labels": [
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "颜色先把两个地点缝在一起，最长的一镜留给人看向镜头。"
+      },
+      "observation": "栏杆旁的人立在橙色天边，下一镜太阳落在屋檐间。白花下两人并肩，之后又见林间身影和小幅竖屏。",
+      "understanding": "颜色先把两个地点缝在一起，最长的一镜留给人看向镜头。",
+      "scene": "群像收束",
+      "fun": "前两镜1.80和2.08秒，花下双人镜延长至2.72秒。随后两镜回到约1.5秒。",
+      "visual_observations": {
+        "光影处理": "栏杆旁的人立在橙色天边，下一镜太阳落在屋檐间。白花下两人并肩，之后又见林间身影和小幅竖屏。",
+        "转场与画面衔接": "前两镜1.80和2.08秒，花下双人镜延长至2.72秒。随后两镜回到约1.5秒。"
+      },
+      "dimensions": [
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "自然光影、逆光与氛围光晕",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "栏杆旁的人立在橙色天边，下一镜太阳落在屋檐间。白花下两人并肩，之后又见林间身影和小幅竖屏。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/3880.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c25",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c25",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c25",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 149.92,
+        "end": 159.52,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c26",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c26",
+      "title": "风筝变成飞鸟",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "02:39.520–02:46.520",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 159.52,
+        "end": 166.52
+      },
+      "purpose_ids": [
+        "reveal"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前半段靠家里的小动作，后半段把动作变成飞行，让情绪从室内走到外面。"
+      },
+      "observation": "从床边近脸退到门口，再去海滩。拖着长尾的风筝之后，浅色天空里飞鸟振翅，画面落到延伸的路。",
+      "understanding": "前半段靠家里的小动作，后半段把动作变成飞行，让情绪从室内走到外面。",
+      "scene": "现实转意象",
+      "fun": "海滩与鸟分别1.36和1.40秒，轮廓相似，方向从沿海岸延伸到天际。",
+      "visual_observations": {
+        "构图与空间": "从床边近脸退到门口，再去海滩。拖着长尾的风筝之后，浅色天空里飞鸟振翅，画面落到延伸的路。",
+        "转场与画面衔接": "海滩与鸟分别1.36和1.40秒，轮廓相似，方向从沿海岸延伸到天际。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "从床边近脸退到门口，再去海滩。拖着长尾的风筝之后，浅色天空里飞鸟振翅，画面落到延伸的路。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/4080.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c26",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c26",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c26",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 159.52,
+        "end": 166.52,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "jinxing-c27",
+      "film_id": "jinxing",
+      "case_id": "jinxing-c27",
+      "title": "手指向外，标题慢慢浮上来",
+      "work": "请尽兴而活",
+      "source_range": {
+        "label": "02:46.520–02:54.880",
+        "note": "按源片时间戳与原混音测量定位",
+        "start": 166.52,
+        "end": 174.88
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "动作和声音先后退出，观众不用追新信息，可以把片尾这句话再读一遍。"
+      },
+      "observation": "手臂指向画外，几个人牵手走向海水。天际线压在橙黄色大字后，海面继续动。",
+      "understanding": "动作和声音先后退出，观众不用追新信息，可以把片尾这句话再读一遍。",
+      "scene": "尾字幕与余韵",
+      "fun": "169.52秒换海面，金字在其后逐渐清楚，画面保留5.36秒。混音从170秒起每秒约为−17、−24、−36、−45 dBFS。",
+      "visual_observations": {
+        "配色": "手臂指向画外，几个人牵手走向海水。天际线压在橙黄色大字后，海面继续动。",
+        "运动节奏": "169.52秒换海面，金字在其后逐渐清楚，画面保留5.36秒。混音从170秒起每秒约为−17、−24、−36、−45 dBFS。",
+        "文字与图形设计": "手臂指向画外，几个人牵手走向海水。天际线压在橙黄色大字后，海面继续动。"
+      },
+      "dimensions": [
+        "配色",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "暗底/虚化实拍 + 高亮前景字图",
+        "密集之后留白/留黑呼吸",
+        "章节体系、列表导航与片名大字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "手臂指向画外，几个人牵手走向海水。天际线压在橙黄色大字后，海面继续动。"
+      },
+      "search_aliases": [
+        "配乐淡出",
+        "片尾渐弱"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/evidence/4312.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/jinxing-c27",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/jinxing.html#jinxing-c27",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=jinxing&case=jinxing-c27",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/jinxing/preview-web.mp4",
+        "start": 166.52,
+        "end": 174.88,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "源片25帧/秒，共4372帧。核对时间戳、镜头前后帧、约0.48秒间隔采样及快速段连续帧。179个镜头单元含单帧照片及独立过场。混音转为22.05 kHz单声道，测全段均方根电平、频谱变化和局部自相关。",
+      "pending": "混音测量未区分配乐、人声与音效，未直接听辨。",
       "prompt_available": true
     },
     {

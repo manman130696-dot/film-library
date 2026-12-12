@@ -1,0 +1,26 @@
+{
+  "brand": "Fredtalk Shots",
+  "ok": true,
+  "shotCount": 179,
+  "windowCount": 186,
+  "sourceSeconds": 174.88,
+  "errors": [],
+  "warnings": [
+    "engine: S02: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S12: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S14: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S35: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S81: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S82: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S99: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S103: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S105: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S108: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S146: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S148: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S177: 固定机位标注的画面差分较高；复核稳定背景与主体运动。"
+  ],
+  "skippedMachineGates": [],
+  "visualReviewRequired": true,
+  "validationBoundary": "Machine checks cover measured source data, local assets, report structure and prompt timing. They do not verify visual identity, action interpretation, sound understanding or continuous playback; visual review is still required."
+}
