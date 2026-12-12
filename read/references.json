@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "43ec5c18141d96871e56ac4cb6ed36dc1542f7b69ef23534fb136c368805055b",
+  "source_digest": "098d4cd10585a1b318021cca1aa1f4bd6a4a73102f964205788576592543ee15",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 904,
+  "entry_count": 920,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1120 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c01",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c01",
+      "title": "照片沿着人形图逐张钉上",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:00.000–00:06.767",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 0,
+        "end": 6.766667
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "照片有固定的落脚点，观众会顺着位置把不同例子连在一起。左右换轴让重复动作带一点手工摆放的随意感。"
+      },
+      "observation": "浅色颗粒底上只见黄卡下端，两条斜线纹的腿和棕色圆点。白边照片略有投影，部分越过卡边。",
+      "understanding": "照片有固定的落脚点，观众会顺着位置把不同例子连在一起。左右换轴让重复动作带一点手工摆放的随意感。",
+      "scene": "给多个例子找共同位置",
+      "fun": "首帧先见圆点。第一张以右上角附近为轴倾斜放大，回到近竖直。底图上下移到下一个点，右侧照片改由左上角挂住，最后红色小图盖到右列前面。",
+      "visual_observations": {
+        "视觉风格": "浅色颗粒底上只见黄卡下端，两条斜线纹的腿和棕色圆点。白边照片略有投影，部分越过卡边。",
+        "人物与物件造型": "浅色颗粒底上只见黄卡下端，两条斜线纹的腿和棕色圆点。白边照片略有投影，部分越过卡边。",
+        "材质与纹理": "浅色颗粒底上只见黄卡下端，两条斜线纹的腿和棕色圆点。白边照片略有投影，部分越过卡边。",
+        "动效方式": "首帧先见圆点。第一张以右上角附近为轴倾斜放大，回到近竖直。底图上下移到下一个点，右侧照片改由左上角挂住，最后红色小图盖到右列前面。",
+        "运动节奏": "首帧先见圆点。第一张以右上角附近为轴倾斜放大，回到近竖直。底图上下移到下一个点，右侧照片改由左上角挂住，最后红色小图盖到右列前面。",
+        "光影处理": "浅色细边和边缘小投影把照片从黄卡上分离，卡面斜线纹理仍然可见。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "动效方式",
+        "运动节奏",
+        "光影处理"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "实拍抠像与拼贴组合",
+        "软木板、相册白边与资料墙",
+        "图卡与元素错峰逐项入场",
+        "镜内重复与逐次递进",
+        "平面贴纸与物件投影质感"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "浅色颗粒底上只见黄卡下端，两条斜线纹的腿和棕色圆点。白边照片略有投影，部分越过卡边。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0170.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 0,
+        "end": 6.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c02",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c02",
+      "title": "拉远才看见整张人形图",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:06.767–00:08.300",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 6.766667,
+        "end": 8.3
+      },
+      "purpose_ids": [
+        "reveal",
+        "fun"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让观众认出照片，再让人看到它们在整张图里扎堆的位置。笑点来自分布，空心字留出了看分布的时间。"
+      },
+      "observation": "四张照片偏在人形下半部。拉远后人形变成窄竖卡，纸面留出左右两片空地。",
+      "understanding": "先让观众认出照片，再让人看到它们在整张图里扎堆的位置。笑点来自分布，空心字留出了看分布的时间。",
+      "scene": "先看细节再揭晓全貌",
+      "fun": "约 6.8 秒，照片、钉子和黄卡一起快速缩小，先看见头和肩。约 7.4 秒两侧开始显出字形，补完后保持，卡片位置不再追着字走。",
+      "visual_observations": {
+        "视觉风格": "四张照片偏在人形下半部。拉远后人形变成窄竖卡，纸面留出左右两片空地。",
+        "构图与空间": "四张照片偏在人形下半部。拉远后人形变成窄竖卡，纸面留出左右两片空地。",
+        "动效方式": "约 6.8 秒，照片、钉子和黄卡一起快速缩小，先看见头和肩。约 7.4 秒两侧开始显出字形，补完后保持，卡片位置不再追着字走。",
+        "运动节奏": "约 6.8 秒，照片、钉子和黄卡一起快速缩小，先看见头和肩。约 7.4 秒两侧开始显出字形，补完后保持，卡片位置不再追着字走。",
+        "转场与画面衔接": "约 6.8 秒，照片、钉子和黄卡一起快速缩小，先看见头和肩。约 7.4 秒两侧开始显出字形，补完后保持，卡片位置不再追着字走。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "扁平插画与极简线稿",
+        "中心主体 + 四周环绕与引线标注",
+        "虚拟画布推拉与层级缩放",
+        "因果工序、提问比对与反转揭晓",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "四张照片偏在人形下半部。拉远后人形变成窄竖卡，纸面留出左右两片空地。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0243.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 6.766667,
+        "end": 8.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c03",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c03",
+      "title": "人形头部嵌字，虚线向下分流",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:08.300–00:11.133",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 8.3,
+        "end": 11.133333
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一个词有了出发点，三条线给它一个去向。前面看过的照片就变成这句判断的图解。"
+      },
+      "observation": "竖卡重新放大，头顶置中，斜线圆形内出现一块浅黄区域。前段照片在下边缘只剩一部分。",
+      "understanding": "一个词有了出发点，三条线给它一个去向。前面看过的照片就变成这句判断的图解。",
+      "scene": "用虚线表示一个概念的去向",
+      "fun": "约 8.3 秒画面朝头部放大，先给出词语。约 10 秒起，三条细虚线从头部向下延伸，末端分开。人形保持直立。",
+      "visual_observations": {
+        "人物与物件造型": "竖卡重新放大，头顶置中，斜线圆形内出现一块浅黄区域。前段照片在下边缘只剩一部分。",
+        "构图与空间": "竖卡重新放大，头顶置中，斜线圆形内出现一块浅黄区域。前段照片在下边缘只剩一部分。",
+        "动效方式": "约 8.3 秒画面朝头部放大，先给出词语。约 10 秒起，三条细虚线从头部向下延伸，末端分开。人形保持直立。",
+        "文字与图形设计": "「商业智商」四字写进头部浅色块，字号小于背景大字，靠实底和居中获得优先级。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "前中后景遮挡与框式构图",
+        "描线、高亮迁移与原位淡化",
+        "数据图表、时间轴与条件图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "竖卡重新放大，头顶置中，斜线圆形内出现一块浅黄区域。前段照片在下边缘只剩一部分。"
+      },
+      "search_aliases": [
+        "头部嵌字",
+        "虚线分流",
+        "人形图解"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0329.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 8.3,
+        "end": 11.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c04",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c04",
+      "title": "同一批照片收进手机",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:11.133–00:12.833",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 11.133333,
+        "end": 12.833333
+      },
+      "purpose_ids": [
+        "process",
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "空白屏幕提前给出目的地。观众亲眼看到原有图片变成信息流，省掉一遍解释它们去了哪里。"
+      },
+      "observation": "黑边白屏居中，后面仍是黄卡。左右各两张照片，左上和右上的图像在进入手机前后仍可辨认。",
+      "understanding": "空白屏幕提前给出目的地。观众亲眼看到原有图片变成信息流，省掉一遍解释它们去了哪里。",
+      "scene": "把散落的素材变成手机里的栏目",
+      "fun": "约 11.3 秒照片先往两侧让开，手机从底边上升。11.83 秒白屏已露全宽，12.13 秒照片横跨屏幕边线，12.77 秒在里面排成两列。",
+      "visual_observations": {
+        "人物与物件造型": "黑边白屏居中，后面仍是黄卡。左右各两张照片，左上和右上的图像在进入手机前后仍可辨认。",
+        "构图与空间": "黑边白屏居中，后面仍是黄卡。左右各两张照片，左上和右上的图像在进入手机前后仍可辨认。",
+        "动效方式": "约 11.3 秒照片先往两侧让开，手机从底边上升。11.83 秒白屏已露全宽，12.13 秒照片横跨屏幕边线，12.77 秒在里面排成两列。",
+        "运动节奏": "约 11.3 秒照片先往两侧让开，手机从底边上升。11.83 秒白屏已露全宽，12.13 秒照片横跨屏幕边线，12.77 秒在里面排成两列。",
+        "转场与画面衔接": "约 11.3 秒照片先往两侧让开，手机从底边上升。11.83 秒白屏已露全宽，12.13 秒照片横跨屏幕边线，12.77 秒在里面排成两列。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息元件物件化与局部放大",
+        "前中后景遮挡与框式构图",
+        "虚拟画布推拉与层级缩放",
+        "错峰进入 + 整组停读",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑边白屏居中，后面仍是黄卡。左右各两张照片，左上和右上的图像在进入手机前后仍可辨认。"
+      },
+      "search_aliases": [
+        "照片进手机",
+        "手机转场",
+        "双列信息流"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0383.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 11.133333,
+        "end": 12.833333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c05",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c05",
+      "title": "手机退出，折线带出概念",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:12.833–00:15.733",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 12.833333,
+        "end": 15.733333
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "图先占住右侧，线把视线领回空白处，词语出现时不用再找主语。"
+      },
+      "observation": "手机离开后又能看见黄卡内部的三支箭头。人形去到右边，左侧只剩细线和纸面。",
+      "understanding": "图先占住右侧，线把视线领回空白处，词语出现时不用再找主语。",
+      "scene": "从实物演示转入概念命名",
+      "fun": "手机连同图片向左滑出，底层人形缩小右移，原来的空心字退开。折线从人形左臂附近斜向左上再转平，约 14.8 秒小标题才长大。",
+      "visual_observations": {
+        "构图与空间": "手机离开后又能看见黄卡内部的三支箭头。人形去到右边，左侧只剩细线和纸面。",
+        "动效方式": "手机连同图片向左滑出，底层人形缩小右移，原来的空心字退开。折线从人形左臂附近斜向左上再转平，约 14.8 秒小标题才长大。",
+        "文字与图形设计": "「流量生意」放在水平线正上方，细小的英文靠下形成第二行。",
+        "转场与画面衔接": "手机连同图片向左滑出，底层人形缩小右移，原来的空心字退开。折线从人形左臂附近斜向左上再转平，约 14.8 秒小标题才长大。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "大面积留白与杂志版式",
+        "描线、高亮迁移与原位淡化",
+        "数据图表、时间轴与条件图形",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "手机离开后又能看见黄卡内部的三支箭头。人形去到右边，左侧只剩细线和纸面。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0461.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 12.833333,
+        "end": 15.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c06",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c06",
+      "title": "一句问话分四次读完",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:15.733–00:17.500",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 15.733333,
+        "end": 17.5
+      },
+      "purpose_ids": [
+        "process",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "眼睛沿着参差的行尾找到最后两个字。每一组已经说过的话还留在纸面，可以回看整句。"
+      },
+      "observation": "同一张黄卡从右栏移动到左栏。右边最上行短，中间一行宽，第三行靠左，最后一句靠右下。",
+      "understanding": "眼睛沿着参差的行尾找到最后两个字。每一组已经说过的话还留在纸面，可以回看整句。",
+      "scene": "用长问句引出选题",
+      "fun": "约 15.8 秒旧标题滑出，黄卡横穿画面。右栏按语义依次放大成行，前两行已经可读时，第三、四行仍很小。",
+      "visual_observations": {
+        "构图与空间": "同一张黄卡从右栏移动到左栏。右边最上行短，中间一行宽，第三行靠左，最后一句靠右下。",
+        "动效方式": "约 15.8 秒旧标题滑出，黄卡横穿画面。右栏按语义依次放大成行，前两行已经可读时，第三、四行仍很小。",
+        "运动节奏": "约 15.8 秒旧标题滑出，黄卡横穿画面。右栏按语义依次放大成行，前两行已经可读时，第三、四行仍很小。",
+        "文字与图形设计": "「为什么」「全世界的商家」「都开始」「迷恋擦边」分组。中文粗重，英文细小。末两字改成黄底棕描边。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "大面积留白与杂志版式",
+        "图卡与元素错峰逐项入场",
+        "错峰进入 + 整组停读",
+        "章节体系、列表导航与片名大字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "同一张黄卡从右栏移动到左栏。右边最上行短，中间一行宽，第三行靠左，最后一句靠右下。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0520.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 15.733333,
+        "end": 17.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c07",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c07",
+      "title": "方块在关键词上来回擦",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:17.500–00:19.333",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 17.5,
+        "end": 19.333333
+      },
+      "purpose_ids": [
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "句子在说「擦」，画面就真的来回擦一次。短暂遮住一点还让人产生补全词语的冲动。"
+      },
+      "observation": "棕色实心方块略小于黄字高度，活动范围压在句尾，其他大字和左侧人形保持稳定。",
+      "understanding": "句子在说「擦」，画面就真的来回擦一次。短暂遮住一点还让人产生补全词语的冲动。",
+      "scene": "把一个动词演出来",
+      "fun": "17.5 秒附近方块从右边缘进来，横向扫过两个字，在两字间反向再走。方块经过后文字依然在，后面的推近也保留这个动作。",
+      "visual_observations": {
+        "人物与物件造型": "棕色实心方块略小于黄字高度，活动范围压在句尾，其他大字和左侧人形保持稳定。",
+        "配色": "「擦边」用浅黄填色和深棕外轮廓，方块盖住局部笔画，周围轮廓仍可提示字形。",
+        "运动节奏": "17.5 秒附近方块从右边缘进来，横向扫过两个字，在两字间反向再走。方块经过后文字依然在，后面的推近也保留这个动作。",
+        "文字与图形设计": "「擦边」用浅黄填色和深棕外轮廓，方块盖住局部笔画，周围轮廓仍可提示字形。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "超现实物件隐喻与道具化",
+        "角色分色与信息图层级配色",
+        "镜内重复与逐次递进",
+        "对举短词、判断符号与文字改写"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "棕色实心方块略小于黄字高度，活动范围压在句尾，其他大字和左侧人形保持稳定。"
+      },
+      "search_aliases": [
+        "方块擦字",
+        "文字遮挡",
+        "动词可视化"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0541.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 17.5,
+        "end": 19.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c08",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c08",
+      "title": "推近问句，夹进两个理由",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:19.333–00:23.867",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 19.333333,
+        "end": 23.866667
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "问题和理由同屏，观众能把两者对上。大字没有继续加粗，避免小答案跟大问题抢层级。"
+      },
+      "observation": "左边的人形只剩一条窄边，标题顶行出框。第三行右侧的空白变大，下面仍看得到黄字。",
+      "understanding": "问题和理由同屏，观众能把两者对上。大字没有继续加粗，避免小答案跟大问题抢层级。",
+      "scene": "给已有标题补充理由",
+      "fun": "约 19.3 秒朝句尾放大，方块继续横移。约 20.4 秒第一枚白签从小变大，第二枚在右上方稍晚出现，两枚一起停读。",
+      "visual_observations": {
+        "构图与空间": "左边的人形只剩一条窄边，标题顶行出框。第三行右侧的空白变大，下面仍看得到黄字。",
+        "动效方式": "约 19.3 秒朝句尾放大，方块继续横移。约 20.4 秒第一枚白签从小变大，第二枚在右上方稍晚出现，两枚一起停读。",
+        "运动节奏": "约 19.3 秒朝句尾放大，方块继续横移。约 20.4 秒第一枚白签从小变大，第二枚在右上方稍晚出现，两枚一起停读。",
+        "文字与图形设计": "白底细棕框的「成本极低」「转化效率极高」错位排列。它们是片中观点，字号远小于问题。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "虚拟画布推拉与层级缩放",
+        "错峰进入 + 整组停读",
+        "身份、物件与价格标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "左边的人形只剩一条窄边，标题顶行出框。第三行右侧的空白变大，下面仍看得到黄字。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0653.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 19.333333,
+        "end": 23.866667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c09",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c09",
+      "title": "旧标题退成纸纹，商品卡升起",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:23.867–00:25.200",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 23.866667,
+        "end": 25.2
+      },
+      "purpose_ids": [
+        "introduce",
+        "process"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众能认出刚才的问题，眼睛却先落到深蓝裤子上。换了讨论对象，仍像在同一张纸上继续举例。"
+      },
+      "observation": "深蓝牛仔裤连同窄圆角外框落在正中。后面仍能读出问句的大致位置，卡内外都能看见淡字。",
+      "understanding": "观众能认出刚才的问题，眼睛却先落到深蓝裤子上。换了讨论对象，仍像在同一张纸上继续举例。",
+      "scene": "从观点切到一个具体样品",
+      "fun": "23.87 秒附近问句开始变淡，裤子和框从下缘上移。到约 24.67 秒商品已居中，旧版面没有完全消失。",
+      "visual_observations": {
+        "材质与纹理": "深蓝牛仔裤连同窄圆角外框落在正中。后面仍能读出问句的大致位置，卡内外都能看见淡字。",
+        "构图与空间": "深蓝牛仔裤连同窄圆角外框落在正中。后面仍能读出问句的大致位置，卡内外都能看见淡字。",
+        "动效方式": "23.87 秒附近问句开始变淡，裤子和框从下缘上移。到约 24.67 秒商品已居中，旧版面没有完全消失。",
+        "转场与画面衔接": "23.87 秒附近问句开始变淡，裤子和框从下缘上移。到约 24.67 秒商品已居中，旧版面没有完全消失。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸张颗粒、笔刷与撕边网点",
+        "前中后景遮挡与框式构图",
+        "图卡与元素错峰逐项入场",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "深蓝牛仔裤连同窄圆角外框落在正中。后面仍能读出问句的大致位置，卡内外都能看见淡字。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0740.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 23.866667,
+        "end": 25.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c10",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c10",
+      "title": "五枚白签把准备工作摊开",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:25.200–00:29.567",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 25.2,
+        "end": 29.566667
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "看一个物件就能数出它背后的五件事。标签越积越多，准备工作的分量也随之增加。"
+      },
+      "observation": "深蓝牛仔裤保持直立，左右白签跨过边框，高低错落。最后一枚盖到裤子中部。",
+      "understanding": "看一个物件就能数出它背后的五件事。标签越积越多，准备工作的分量也随之增加。",
+      "scene": "让一个成品带出五道工序",
+      "fun": "约 25.3 秒起，每一枚从自己的位置由小变大，旧签保留。左、右、左上、右下，最后在中间补一枚，五枚到齐后停一下。",
+      "visual_observations": {
+        "视觉风格": "深蓝牛仔裤保持直立，左右白签跨过边框，高低错落。最后一枚盖到裤子中部。",
+        "构图与空间": "深蓝牛仔裤保持直立，左右白签跨过边框，高低错落。最后一枚盖到裤子中部。",
+        "动效方式": "约 25.3 秒起，每一枚从自己的位置由小变大，旧签保留。左、右、左上、右下，最后在中间补一枚，五枚到齐后停一下。",
+        "运动节奏": "约 25.3 秒起，每一枚从自己的位置由小变大，旧签保留。左、右、左上、右下，最后在中间补一枚，五枚到齐后停一下。",
+        "文字与图形设计": "依次为「产品设计」「面料研发」「质量检测」「模特展示」「品牌宣传」。中文粗，英文小，白底棕边让文字不受裤料深浅影响。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "中心主体 + 四周环绕与引线标注",
+        "图卡与元素错峰逐项入场",
+        "错峰进入 + 整组停读",
+        "身份、物件与价格标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "深蓝牛仔裤保持直立，左右白签跨过边框，高低错落。最后一枚盖到裤子中部。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0873.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 25.2,
+        "end": 29.566667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c11",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c11",
+      "title": "商品不动，五枚白签向右甩走",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:29.567–00:30.467",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 29.566667,
+        "end": 30.466667
+      },
+      "purpose_ids": [
+        "compare",
+        "fun",
+        "process"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "制造趣味与反差",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "对照只换一个条件。眼睛能看出还是那条裤子，变的是卖法。五件准备工作一下被扫开，反差比并排列清单更直接。"
+      },
+      "observation": "裤腰、裤脚和竖框四角一直对齐。画面变化最剧烈时，白签文字横向拉开，裤子的边缘仍很清楚。",
+      "understanding": "对照只换一个条件。眼睛能看出还是那条裤子，变的是卖法。五件准备工作一下被扫开，反差比并排列清单更直接。",
+      "scene": "同一商品、两种卖法",
+      "fun": "29.57 秒五白签仍在，29.67 秒第一枚黄签已很小地出现。29.77 秒白签成排向右拖出，29.97 秒黄签已可读，约 30.37 秒白签离开。两组有短暂重叠。",
+      "visual_observations": {
+        "配色": "「特殊角度」沿用白签的深棕字与细边，底色换成黄，位置在左侧略偏上。",
+        "构图与空间": "裤腰、裤脚和竖框四角一直对齐。画面变化最剧烈时，白签文字横向拉开，裤子的边缘仍很清楚。",
+        "动效方式": "29.57 秒五白签仍在，29.67 秒第一枚黄签已很小地出现。29.77 秒白签成排向右拖出，29.97 秒黄签已可读，约 30.37 秒白签离开。两组有短暂重叠。",
+        "运动节奏": "29.57 秒五白签仍在，29.67 秒第一枚黄签已很小地出现。29.77 秒白签成排向右拖出，29.97 秒黄签已可读，约 30.37 秒白签离开。两组有短暂重叠。",
+        "转场与画面衔接": "29.57 秒五白签仍在，29.67 秒第一枚黄签已很小地出现。29.77 秒白签成排向右拖出，29.97 秒黄签已可读，约 30.37 秒白签离开。两组有短暂重叠。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "角色分色与信息图层级配色",
+        "中心主体 + 四周环绕与引线标注",
+        "固定模板换项、分支与流程运转",
+        "因果工序、提问比对与反转揭晓",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "裤腰、裤脚和竖框四角一直对齐。画面变化最剧烈时，白签文字横向拉开，裤子的边缘仍很清楚。"
+      },
+      "search_aliases": [
+        "白签换黄签",
+        "商品换标签",
+        "同一商品两种卖法",
+        "标签甩出"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0893.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 29.566667,
+        "end": 30.466667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c12",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c12",
+      "title": "三种手段之后才给结果",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:30.467–00:34.733",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 30.466667,
+        "end": 34.733333
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前三个标签让观众积累条件，最后一个标签回答它们换来了什么。延迟比给每个词都加特效更容易读懂。"
+      },
+      "observation": "黄签沿用同一个外框和同一件商品，在左右两边交替出现，第四枚靠近裤腰右侧。",
+      "understanding": "前三个标签让观众积累条件，最后一个标签回答它们换来了什么。延迟比给每个词都加特效更容易读懂。",
+      "scene": "解释几个动作怎样导向一个结果",
+      "fun": "第一枚已在左侧，约 30.6 秒右边新增第二枚，31.5 秒左下出现较长的一枚。停留后约 33.1 秒上方才补出结果。",
+      "visual_observations": {
+        "配色": "「特殊角度」「暗示性文案」「想入非非的画面」先出现，最后是「大量点击」。结果用相同色系，靠位置和时序区别。",
+        "构图与空间": "黄签沿用同一个外框和同一件商品，在左右两边交替出现，第四枚靠近裤腰右侧。",
+        "动效方式": "第一枚已在左侧，约 30.6 秒右边新增第二枚，31.5 秒左下出现较长的一枚。停留后约 33.1 秒上方才补出结果。",
+        "运动节奏": "第一枚已在左侧，约 30.6 秒右边新增第二枚，31.5 秒左下出现较长的一枚。停留后约 33.1 秒上方才补出结果。",
+        "文字与图形设计": "「特殊角度」「暗示性文案」「想入非非的画面」先出现，最后是「大量点击」。结果用相同色系，靠位置和时序区别。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "角色分色与信息图层级配色",
+        "中心主体 + 四周环绕与引线标注",
+        "图卡与元素错峰逐项入场",
+        "镜内重复与逐次递进",
+        "身份、物件与价格标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黄签沿用同一个外框和同一件商品，在左右两边交替出现，第四枚靠近裤腰右侧。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1007.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 30.466667,
+        "end": 34.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c13",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c13",
+      "title": "商品让出半幅，概念分虚实",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:34.733–00:36.867",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 34.733333,
+        "end": 36.866667
+      },
+      "purpose_ids": [
+        "emphasize",
+        "explain"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "左边保留例子，右边说出概念。实心和空心分出阅读顺序，大标题不会把左边的例子挤没。"
+      },
+      "observation": "商品框、牛仔裤、四枚黄签整体靠左，右侧用于三个层次的标题，图卡内部没有重新排队。",
+      "understanding": "左边保留例子，右边说出概念。实心和空心分出阅读顺序，大标题不会把左边的例子挤没。",
+      "scene": "从个案总结成概念",
+      "fun": "约 34.7 秒商品组左移，留出右半幅。约 35.9 秒先显出「注意力」，小英文和空心的「经济」随后跟上，约 36.6 秒整组停读。",
+      "visual_observations": {
+        "构图与空间": "商品框、牛仔裤、四枚黄签整体靠左，右侧用于三个层次的标题，图卡内部没有重新排队。",
+        "动效方式": "约 34.7 秒商品组左移，留出右半幅。约 35.9 秒先显出「注意力」，小英文和空心的「经济」随后跟上，约 36.6 秒整组停读。",
+        "文字与图形设计": "「注意力」深棕实心，「经济」更大但空心，英文小行夹在两者中间。字形越大，填色反而越少。",
+        "转场与画面衔接": "约 34.7 秒商品组左移，留出右半幅。约 35.9 秒先显出「注意力」，小英文和空心的「经济」随后跟上，约 36.6 秒整组停读。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "主副分层、色块分区与竖向边栏",
+        "图卡与元素错峰逐项入场",
+        "章节体系、列表导航与片名大字",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "商品框、牛仔裤、四枚黄签整体靠左，右侧用于三个层次的标题，图卡内部没有重新排队。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1096.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 34.733333,
+        "end": 36.866667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c14",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c14",
+      "title": "整页资料从上沿盖下来",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:36.867–00:39.333",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 36.866667,
+        "end": 39.333333
+      },
+      "purpose_ids": [
+        "introduce",
+        "process"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用接下来真正要看的东西完成转场。观众先看到资料的规模，下一步才知道该看哪一行。"
+      },
+      "observation": "一张黄纸后面露出蓝灰色底页，下边缘先经过商品和标题，最后满屏只剩正文与窄边。",
+      "understanding": "用接下来真正要看的东西完成转场。观众先看到资料的规模，下一步才知道该看哪一行。",
+      "scene": "从结论页切入依据",
+      "fun": "约 36.9 秒蓝灰和黄色边缘从上沿落下，37.07 秒上半幅被挡住。页面继续下行，先快后慢，约 38 秒段落位置稳定。",
+      "visual_observations": {
+        "视觉风格": "一张黄纸后面露出蓝灰色底页，下边缘先经过商品和标题，最后满屏只剩正文与窄边。",
+        "构图与空间": "一张黄纸后面露出蓝灰色底页，下边缘先经过商品和标题，最后满屏只剩正文与窄边。",
+        "整体审美气质": "用接下来真正要看的东西完成转场。观众先看到资料的规模，下一步才知道该看哪一行。",
+        "转场与画面衔接": "约 36.9 秒蓝灰和黄色边缘从上沿落下，37.07 秒上半幅被挡住。页面继续下行，先快后慢，约 38 秒段落位置稳定。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "前中后景遮挡与框式构图",
+        "有秩序的资料解释与科普感",
+        "物件遮挡与遮罩擦除"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "一张黄纸后面露出蓝灰色底页，下边缘先经过商品和标题，最后满屏只剩正文与窄边。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1142.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 36.866667,
+        "end": 39.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c15",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c15",
+      "title": "先划原文，再把两个数提出来",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:39.333–00:44.300",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 39.333333,
+        "end": 44.3
+      },
+      "purpose_ids": [
+        "emphasize",
+        "explain"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先给出处位置，再给可读的大字。即使观众读不完一页小字，也能把摘录和原句对应起来。"
+      },
+      "observation": "纸面不再移动。高亮从下半页偏右的一行开始，延长到右边，再在下一行左端接上。数字紧贴原句上方。",
+      "understanding": "先给出处位置，再给可读的大字。即使观众读不完一页小字，也能把摘录和原句对应起来。",
+      "scene": "资料中连续摘出两个数字",
+      "fun": "先标出行内短句，约 41.5 秒第一组数字在上方显出。黄色继续延长，约 43.6 秒第二组数字逐渐补齐，保留第一个数字供并读。",
+      "visual_observations": {
+        "视觉风格": "纸面不再移动。高亮从下半页偏右的一行开始，延长到右边，再在下一行左端接上。数字紧贴原句上方。",
+        "动效方式": "先标出行内短句，约 41.5 秒第一组数字在上方显出。黄色继续延长，约 43.6 秒第二组数字逐渐补齐，保留第一个数字供并读。",
+        "运动节奏": "先标出行内短句，约 41.5 秒第一组数字在上方显出。黄色继续延长，约 43.6 秒第二组数字逐渐补齐，保留第一个数字供并读。",
+        "文字与图形设计": "片内放大字为「10.4亿人」「156min」，数值比单位更高，均为深棕斜体。这里只记录画面排版，未核验统计口径。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "描线、高亮迁移与原位淡化",
+        "错峰进入 + 整组停读",
+        "引文排版与原文高亮摘要"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "纸面不再移动。高亮从下半页偏右的一行开始，延长到右边，再在下一行左端接上。数字紧贴原句上方。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1327.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 39.333333,
+        "end": 44.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "wanwu-c16",
+      "film_id": "wanwu",
+      "case_id": "wanwu-c16",
+      "title": "数字淡去，手指接上话题",
+      "work": "万物擦边，这世界没有擦边是活不下去了吗？",
+      "source_range": {
+        "label": "00:44.300–00:45.204",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 44.3,
+        "end": 45.203971
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "刚看完使用时长，立刻看到一个具体的人在用手机。让数据落到熟悉的手势上，上文的手机图形也有了实物呼应。"
+      },
+      "observation": "暖黄纸面让位给偏冷的实拍近景。手在左，深色手机斜指右上，背景虚化，手机边框清晰。",
+      "understanding": "刚看完使用时长，立刻看到一个具体的人在用手机。让数据落到熟悉的手势上，上文的手机图形也有了实物呼应。",
+      "scene": "从统计数字回到日常行为",
+      "fun": "约 44.3 秒实拍透出，44.63 秒仍看得到纸面文字，44.8 秒左右手与手机占满画面，手指向屏幕靠近。素材在动作中结束。",
+      "visual_observations": {
+        "人物与物件造型": "暖黄纸面让位给偏冷的实拍近景。手在左，深色手机斜指右上，背景虚化，手机边框清晰。",
+        "配色": "暖黄纸面让位给偏冷的实拍近景。手在左，深色手机斜指右上，背景虚化，手机边框清晰。",
+        "镜头运动": "近景取手与手机，背景保持虚化，变化主要在指尖，取景范围基本稳定。",
+        "转场与画面衔接": "约 44.3 秒实拍透出，44.63 秒仍看得到纸面文字，44.8 秒左右手与手机占满画面，手指向屏幕靠近。素材在动作中结束。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "冷暖与明暗情绪对照",
+        "固定机位（静候主体与局部动作）",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "暖黄纸面让位给偏冷的实拍近景。手在左，深色手机斜指右上，背景虚化，手机边框清晰。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1356.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/wanwu-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+        "start": 44.3,
+        "end": 45.203971,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
       "prompt_available": true
     },
     {

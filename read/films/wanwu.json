@@ -1,0 +1,2226 @@
+{
+  "id": "wanwu",
+  "title": "万物擦边，这世界没有擦边是活不下去了吗？",
+  "summary": "四张照片先挂在人形图上，再被收进手机。下一段让棕色方块在「擦边」两字上来回擦，最后锁住牛仔裤，整批甩走白签，换成黄签。同一个物件反复换用途，观众能跟着它从例子走到结论。",
+  "subtitle": "照片进手机 · 动词变动作 · 白签换黄签",
+  "categories": [
+    "知识解说",
+    "视觉动效"
+  ],
+  "tags": [
+    "创意动效",
+    "动效包装",
+    "包装配色",
+    "B镜",
+    "纸张拼贴",
+    "标签替换",
+    "擦边",
+    "注意力经济",
+    "手机转场",
+    "剪辑节奏"
+  ],
+  "preference": "重点借鉴同一组素材如何在两个场景间交接，以及用固定主体和替换标签制造反差。",
+  "related_works": [
+    {
+      "id": "mantan",
+      "relationship": "对照《慢谈》的机位时间块和这条片的商品标签。前者让颜色区分两台机位，后者让颜色区分两套卖法。",
+      "url": "https://manman130696-dot.github.io/film-library/index.html?video=mantan"
+    }
+  ],
+  "visual_annotation_count": 16,
+  "reference_clips": [],
+  "duration": 45.203971,
+  "preview_duration": 45.203971,
+  "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu",
+  "report_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html",
+  "preview_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+  "preview_access": "direct_file",
+  "poster_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1096.jpg",
+  "details_json": "https://manman130696-dot.github.io/film-library/read/films/wanwu.json",
+  "details_html": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html",
+  "cases": [
+    {
+      "id": "wanwu-c01",
+      "videoId": "wanwu",
+      "start": 0,
+      "end": 6.766667,
+      "title": "照片沿着人形图逐张钉上",
+      "kind": "visual",
+      "tags": [
+        "局部拼贴",
+        "定点旋转",
+        "逐个举例",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解",
+        "提升趣味性"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c01",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c01",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0170.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 0,
+      "playback_end": 6.766667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "浅色颗粒底上只见黄卡下端，两条斜线纹的腿和棕色圆点。白边照片略有投影，部分越过卡边。",
+        "typography": "照片本身保留不同颜色，底部白字黑边，标签没有再跟着照片跑。",
+        "motion": "首帧先见圆点。第一张以右上角附近为轴倾斜放大，回到近竖直。底图上下移到下一个点，右侧照片改由左上角挂住，最后红色小图盖到右列前面。",
+        "why": "照片有固定的落脚点，观众会顺着位置把不同例子连在一起。左右换轴让重复动作带一点手工摆放的随意感。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。画一张带四个圆钉的路线图，先只露出一角。让四张实景小照片以靠近钉子的上角为轴，依次从小到大略带倾角地展开，再扶正。移动底图寻找下一点，旧照片跟图走，白边可以越框。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "照片有固定的落脚点，观众会顺着位置把不同例子连在一起。左右换轴让重复动作带一点手工摆放的随意感。",
+        "searchTags": [
+          "局部拼贴",
+          "定点旋转",
+          "逐个举例",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "视觉风格",
+          "人物与物件造型",
+          "材质与纹理",
+          "动效方式",
+          "运动节奏",
+          "光影处理"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "浅色颗粒底上只见黄卡下端，两条斜线纹的腿和棕色圆点。白边照片略有投影，部分越过卡边。",
+            "tags": [
+              "局部拼贴",
+              "定点旋转"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "subjects",
+            "description": "浅色颗粒底上只见黄卡下端，两条斜线纹的腿和棕色圆点。白边照片略有投影，部分越过卡边。",
+            "tags": [
+              "局部拼贴",
+              "定点旋转"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "浅色颗粒底上只见黄卡下端，两条斜线纹的腿和棕色圆点。白边照片略有投影，部分越过卡边。",
+            "tags": [
+              "局部拼贴",
+              "定点旋转"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "首帧先见圆点。第一张以右上角附近为轴倾斜放大，回到近竖直。底图上下移到下一个点，右侧照片改由左上角挂住，最后红色小图盖到右列前面。",
+            "tags": [
+              "局部拼贴",
+              "定点旋转"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "首帧先见圆点。第一张以右上角附近为轴倾斜放大，回到近竖直。底图上下移到下一个点，右侧照片改由左上角挂住，最后红色小图盖到右列前面。",
+            "tags": [
+              "局部拼贴",
+              "定点旋转"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "浅色细边和边缘小投影把照片从黄卡上分离，卡面斜线纹理仍然可见。",
+            "tags": [
+              "局部拼贴",
+              "定点旋转"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 0,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0000.jpg",
+            "caption": "只有圆钉",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 0
+          },
+          {
+            "time": 0.166667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0005.jpg",
+            "caption": "斜着长大",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 5
+          },
+          {
+            "time": 0.733333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0022.jpg",
+            "caption": "第一张扶正",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 22
+          },
+          {
+            "time": 3.3,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0099.jpg",
+            "caption": "右侧反向展开",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 99
+          },
+          {
+            "time": 5.666667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0170.jpg",
+            "caption": "第四张压住前景",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 170
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c01",
+          "start": 0,
+          "end": 6.766667,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c02",
+      "videoId": "wanwu",
+      "start": 6.766667,
+      "end": 8.3,
+      "title": "拉远才看见整张人形图",
+      "kind": "visual",
+      "tags": [
+        "拉远揭晓",
+        "视觉反转",
+        "空心大字",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解",
+        "提升趣味性"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c02",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c02",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0243.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 6.766667,
+      "playback_end": 8.3,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "四张照片偏在人形下半部。拉远后人形变成窄竖卡，纸面留出左右两片空地。",
+        "typography": "左侧「商业」、右侧「创新」只画细棕轮廓，中央实色图形压在文字前。",
+        "motion": "约 6.8 秒，照片、钉子和黄卡一起快速缩小，先看见头和肩。约 7.4 秒两侧开始显出字形，补完后保持，卡片位置不再追着字走。",
+        "why": "先让观众认出照片，再让人看到它们在整张图里扎堆的位置。笑点来自分布，空心字留出了看分布的时间。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。开场只见地图上密集的四张路况照片。把照片和地图编成一组，快速拉远露出整张地图，所有照片都挤在同一条街。停一拍再在地图两侧显出空心标题，保留中央地图最重的颜色。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "先让观众认出照片，再让人看到它们在整张图里扎堆的位置。笑点来自分布，空心字留出了看分布的时间。",
+        "searchTags": [
+          "拉远揭晓",
+          "视觉反转",
+          "空心大字",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "视觉风格",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "四张照片偏在人形下半部。拉远后人形变成窄竖卡，纸面留出左右两片空地。",
+            "tags": [
+              "拉远揭晓",
+              "视觉反转"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "四张照片偏在人形下半部。拉远后人形变成窄竖卡，纸面留出左右两片空地。",
+            "tags": [
+              "拉远揭晓",
+              "视觉反转"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "约 6.8 秒，照片、钉子和黄卡一起快速缩小，先看见头和肩。约 7.4 秒两侧开始显出字形，补完后保持，卡片位置不再追着字走。",
+            "tags": [
+              "拉远揭晓",
+              "视觉反转"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "约 6.8 秒，照片、钉子和黄卡一起快速缩小，先看见头和肩。约 7.4 秒两侧开始显出字形，补完后保持，卡片位置不再追着字走。",
+            "tags": [
+              "拉远揭晓",
+              "视觉反转"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "约 6.8 秒，照片、钉子和黄卡一起快速缩小，先看见头和肩。约 7.4 秒两侧开始显出字形，补完后保持，卡片位置不再追着字走。",
+            "tags": [
+              "拉远揭晓",
+              "视觉反转"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 6.8,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0204.jpg",
+            "caption": "局部仍占满画面",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 204
+          },
+          {
+            "time": 7.266667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0218.jpg",
+            "caption": "人形露全",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 218
+          },
+          {
+            "time": 8.1,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0243.jpg",
+            "caption": "外侧大字补齐",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 243
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c02",
+          "start": 6.766667,
+          "end": 8.3,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c03",
+      "videoId": "wanwu",
+      "start": 8.3,
+      "end": 11.133333,
+      "title": "人形头部嵌字，虚线向下分流",
+      "kind": "visual",
+      "tags": [
+        "人形隐喻",
+        "虚线箭头",
+        "图形解释",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解",
+        "提升趣味性"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c03",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c03",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0329.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 8.3,
+      "playback_end": 11.133333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "竖卡重新放大，头顶置中，斜线圆形内出现一块浅黄区域。前段照片在下边缘只剩一部分。",
+        "typography": "「商业智商」四字写进头部浅色块，字号小于背景大字，靠实底和居中获得优先级。",
+        "motion": "约 8.3 秒画面朝头部放大，先给出词语。约 10 秒起，三条细虚线从头部向下延伸，末端分开。人形保持直立。",
+        "why": "一个词有了出发点，三条线给它一个去向。前面看过的照片就变成这句判断的图解。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。用斜线纹人形卡表现分心。先推到头部，在浅底内写「注意力」，等字读清后，从头部画三根虚线分别指向手表、手机和窗外。人形不跟着线摆动，箭头最后才分开。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "一个词有了出发点，三条线给它一个去向。前面看过的照片就变成这句判断的图解。",
+        "searchTags": [
+          "人形隐喻",
+          "虚线箭头",
+          "图形解释",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "人物与物件造型",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "竖卡重新放大，头顶置中，斜线圆形内出现一块浅黄区域。前段照片在下边缘只剩一部分。",
+            "tags": [
+              "人形隐喻",
+              "虚线箭头"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "竖卡重新放大，头顶置中，斜线圆形内出现一块浅黄区域。前段照片在下边缘只剩一部分。",
+            "tags": [
+              "人形隐喻",
+              "虚线箭头"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "约 8.3 秒画面朝头部放大，先给出词语。约 10 秒起，三条细虚线从头部向下延伸，末端分开。人形保持直立。",
+            "tags": [
+              "人形隐喻",
+              "虚线箭头"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "「商业智商」四字写进头部浅色块，字号小于背景大字，靠实底和居中获得优先级。",
+            "tags": [
+              "人形隐喻",
+              "虚线箭头"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 8.433333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0253.jpg",
+            "caption": "先看整人",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 253
+          },
+          {
+            "time": 9.366667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0281.jpg",
+            "caption": "头部嵌入词语",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 281
+          },
+          {
+            "time": 10.966667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0329.jpg",
+            "caption": "三路虚线下探",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 329
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c03",
+          "start": 8.3,
+          "end": 11.133333,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c04",
+      "videoId": "wanwu",
+      "start": 11.133333,
+      "end": 12.833333,
+      "title": "同一批照片收进手机",
+      "kind": "visual",
+      "tags": [
+        "手机框",
+        "信息流",
+        "照片归位",
+        "空屏",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解",
+        "提升趣味性"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c04",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c04",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0383.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 11.133333,
+      "playback_end": 12.833333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "黑边白屏居中，后面仍是黄卡。左右各两张照片，左上和右上的图像在进入手机前后仍可辨认。",
+        "typography": "手机顶端的黑色横孔和轮廓就足够交代设备，屏内用白缝分栏。",
+        "motion": "约 11.3 秒照片先往两侧让开，手机从底边上升。11.83 秒白屏已露全宽，12.13 秒照片横跨屏幕边线，12.77 秒在里面排成两列。",
+        "why": "空白屏幕提前给出目的地。观众亲眼看到原有图片变成信息流，省掉一遍解释它们去了哪里。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。四张白边旅拍先往两边散开，中央空出一部手机的宽度。黑边白屏从底边升起，短暂停一下。四张原图保持左右顺序向内收，经过边框时逐步限制在屏幕内，排为双列，留出均匀白缝。不要换图。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "空白屏幕提前给出目的地。观众亲眼看到原有图片变成信息流，省掉一遍解释它们去了哪里。",
+        "searchTags": [
+          "手机框",
+          "信息流",
+          "照片归位",
+          "空屏",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "人物与物件造型",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "黑边白屏居中，后面仍是黄卡。左右各两张照片，左上和右上的图像在进入手机前后仍可辨认。",
+            "tags": [
+              "手机框",
+              "信息流"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "黑边白屏居中，后面仍是黄卡。左右各两张照片，左上和右上的图像在进入手机前后仍可辨认。",
+            "tags": [
+              "手机框",
+              "信息流"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "约 11.3 秒照片先往两侧让开，手机从底边上升。11.83 秒白屏已露全宽，12.13 秒照片横跨屏幕边线，12.77 秒在里面排成两列。",
+            "tags": [
+              "手机框",
+              "信息流"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "约 11.3 秒照片先往两侧让开，手机从底边上升。11.83 秒白屏已露全宽，12.13 秒照片横跨屏幕边线，12.77 秒在里面排成两列。",
+            "tags": [
+              "手机框",
+              "信息流"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "约 11.3 秒照片先往两侧让开，手机从底边上升。11.83 秒白屏已露全宽，12.13 秒照片横跨屏幕边线，12.77 秒在里面排成两列。",
+            "tags": [
+              "手机框",
+              "信息流"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 11.3,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0339.jpg",
+            "caption": "照片先散开",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 339
+          },
+          {
+            "time": 11.833333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0355.jpg",
+            "caption": "空屏升到中央",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 355
+          },
+          {
+            "time": 12.133333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0364.jpg",
+            "caption": "画框内外同时有图",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 364
+          },
+          {
+            "time": 12.766667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0383.jpg",
+            "caption": "两列归位",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 383
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c04",
+          "start": 11.133333,
+          "end": 12.833333,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c05",
+      "videoId": "wanwu",
+      "start": 12.833333,
+      "end": 15.733333,
+      "title": "手机退出，折线带出概念",
+      "kind": "visual",
+      "tags": [
+        "移出画面",
+        "引线标注",
+        "留白",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c05",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c05",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0461.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 12.833333,
+      "playback_end": 15.733333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "手机离开后又能看见黄卡内部的三支箭头。人形去到右边，左侧只剩细线和纸面。",
+        "typography": "「流量生意」放在水平线正上方，细小的英文靠下形成第二行。",
+        "motion": "手机连同图片向左滑出，底层人形缩小右移，原来的空心字退开。折线从人形左臂附近斜向左上再转平，约 14.8 秒小标题才长大。",
+        "why": "图先占住右侧，线把视线领回空白处，词语出现时不用再找主语。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。让前景手机带着内容一同滑出左边。后面的人形卡缩到右三分之一，从手边伸出一条细折线，先向左上再转水平。线端出现粗体「流量生意」，只放大文字，线和人物停稳。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "图先占住右侧，线把视线领回空白处，词语出现时不用再找主语。",
+        "searchTags": [
+          "移出画面",
+          "引线标注",
+          "留白",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "手机离开后又能看见黄卡内部的三支箭头。人形去到右边，左侧只剩细线和纸面。",
+            "tags": [
+              "移出画面",
+              "引线标注"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "手机连同图片向左滑出，底层人形缩小右移，原来的空心字退开。折线从人形左臂附近斜向左上再转平，约 14.8 秒小标题才长大。",
+            "tags": [
+              "移出画面",
+              "引线标注"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "「流量生意」放在水平线正上方，细小的英文靠下形成第二行。",
+            "tags": [
+              "移出画面",
+              "引线标注"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "手机连同图片向左滑出，底层人形缩小右移，原来的空心字退开。折线从人形左臂附近斜向左上再转平，约 14.8 秒小标题才长大。",
+            "tags": [
+              "移出画面",
+              "引线标注"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 13.1,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0393.jpg",
+            "caption": "手机向左离开",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 393
+          },
+          {
+            "time": 14.233333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0427.jpg",
+            "caption": "左侧只留引线",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 427
+          },
+          {
+            "time": 15.366667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0461.jpg",
+            "caption": "概念写在引线末端",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 461
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c05",
+          "start": 12.833333,
+          "end": 15.733333,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c06",
+      "videoId": "wanwu",
+      "start": 15.733333,
+      "end": 17.5,
+      "title": "一句问话分四次读完",
+      "kind": "visual",
+      "tags": [
+        "动态排版",
+        "错峰放大",
+        "中英文字阶",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解",
+        "提升趣味性"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c06",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c06",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0520.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 15.733333,
+      "playback_end": 17.5,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "同一张黄卡从右栏移动到左栏。右边最上行短，中间一行宽，第三行靠左，最后一句靠右下。",
+        "typography": "「为什么」「全世界的商家」「都开始」「迷恋擦边」分组。中文粗重，英文细小。末两字改成黄底棕描边。",
+        "motion": "约 15.8 秒旧标题滑出，黄卡横穿画面。右栏按语义依次放大成行，前两行已经可读时，第三、四行仍很小。",
+        "why": "眼睛沿着参差的行尾找到最后两个字。每一组已经说过的话还留在纸面，可以回看整句。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。将路线卡从右滑到左侧四分之一。右侧依次排「为什么」「同一条山路」「每次走」「都不同」，每组从自己的落点放大，前组保留。末尾两字用黄填色棕描边，细注贴近对应主行，底部避开字幕。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "眼睛沿着参差的行尾找到最后两个字。每一组已经说过的话还留在纸面，可以回看整句。",
+        "searchTags": [
+          "动态排版",
+          "错峰放大",
+          "中英文字阶",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "同一张黄卡从右栏移动到左栏。右边最上行短，中间一行宽，第三行靠左，最后一句靠右下。",
+            "tags": [
+              "动态排版",
+              "错峰放大"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "约 15.8 秒旧标题滑出，黄卡横穿画面。右栏按语义依次放大成行，前两行已经可读时，第三、四行仍很小。",
+            "tags": [
+              "动态排版",
+              "错峰放大"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "约 15.8 秒旧标题滑出，黄卡横穿画面。右栏按语义依次放大成行，前两行已经可读时，第三、四行仍很小。",
+            "tags": [
+              "动态排版",
+              "错峰放大"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "「为什么」「全世界的商家」「都开始」「迷恋擦边」分组。中文粗重，英文细小。末两字改成黄底棕描边。",
+            "tags": [
+              "动态排版",
+              "错峰放大"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 15.866667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0476.jpg",
+            "caption": "黄卡横移",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 476
+          },
+          {
+            "time": 16.4,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0492.jpg",
+            "caption": "前两行就位",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 492
+          },
+          {
+            "time": 17.333333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0520.jpg",
+            "caption": "末句开始长大",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 520
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c06",
+          "start": 15.733333,
+          "end": 17.5,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c07",
+      "videoId": "wanwu",
+      "start": 17.5,
+      "end": 19.333333,
+      "title": "方块在关键词上来回擦",
+      "kind": "visual",
+      "tags": [
+        "局部遮挡",
+        "文字动作",
+        "双关",
+        "梗",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解",
+        "提升趣味性"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c07",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c07",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0541.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 17.5,
+      "playback_end": 19.333333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "棕色实心方块略小于黄字高度，活动范围压在句尾，其他大字和左侧人形保持稳定。",
+        "typography": "「擦边」用浅黄填色和深棕外轮廓，方块盖住局部笔画，周围轮廓仍可提示字形。",
+        "motion": "17.5 秒附近方块从右边缘进来，横向扫过两个字，在两字间反向再走。方块经过后文字依然在，后面的推近也保留这个动作。",
+        "why": "句子在说「擦」，画面就真的来回擦一次。短暂遮住一点还让人产生补全词语的冲动。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。标题「反复修改」先完整可读，末两字加粗描边。让一个深棕小方块像橡皮一样只在末两字上往返，经过后原字仍在。限定横向路径，保留字顶和外侧轮廓，前半句保持绝对静止。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "句子在说「擦」，画面就真的来回擦一次。短暂遮住一点还让人产生补全词语的冲动。",
+        "searchTags": [
+          "局部遮挡",
+          "文字动作",
+          "双关",
+          "梗",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "人物与物件造型",
+          "配色",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "棕色实心方块略小于黄字高度，活动范围压在句尾，其他大字和左侧人形保持稳定。",
+            "tags": [
+              "局部遮挡",
+              "文字动作"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "「擦边」用浅黄填色和深棕外轮廓，方块盖住局部笔画，周围轮廓仍可提示字形。",
+            "tags": [
+              "局部遮挡",
+              "文字动作"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "17.5 秒附近方块从右边缘进来，横向扫过两个字，在两字间反向再走。方块经过后文字依然在，后面的推近也保留这个动作。",
+            "tags": [
+              "局部遮挡",
+              "文字动作"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "「擦边」用浅黄填色和深棕外轮廓，方块盖住局部笔画，周围轮廓仍可提示字形。",
+            "tags": [
+              "局部遮挡",
+              "文字动作"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 17.533333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0526.jpg",
+            "caption": "方块从右缘进入",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 526
+          },
+          {
+            "time": 18.033333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0541.jpg",
+            "caption": "移到前一个字",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 541
+          },
+          {
+            "time": 18.766667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0563.jpg",
+            "caption": "返回后一个字",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 563
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c07",
+          "start": 17.5,
+          "end": 19.333333,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c08",
+      "videoId": "wanwu",
+      "start": 19.333333,
+      "end": 23.866667,
+      "title": "推近问句，夹进两个理由",
+      "kind": "visual",
+      "tags": [
+        "推近",
+        "句间注释",
+        "胶囊标签",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c08",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c08",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0653.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 19.333333,
+      "playback_end": 23.866667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "左边的人形只剩一条窄边，标题顶行出框。第三行右侧的空白变大，下面仍看得到黄字。",
+        "typography": "白底细棕框的「成本极低」「转化效率极高」错位排列。它们是片中观点，字号远小于问题。",
+        "motion": "约 19.3 秒朝句尾放大，方块继续横移。约 20.4 秒第一枚白签从小变大，第二枚在右上方稍晚出现，两枚一起停读。",
+        "why": "问题和理由同屏，观众能把两者对上。大字没有继续加粗，避免小答案跟大问题抢层级。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。把既有问题排版整体推近，保留末行关键词和上一行右侧空白。先在行间放大一枚白色圆角短签「距离短」，再靠右上补「交通方便」。保持两枚签的描边字重一致，停住供对照。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "问题和理由同屏，观众能把两者对上。大字没有继续加粗，避免小答案跟大问题抢层级。",
+        "searchTags": [
+          "推近",
+          "句间注释",
+          "胶囊标签",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "左边的人形只剩一条窄边，标题顶行出框。第三行右侧的空白变大，下面仍看得到黄字。",
+            "tags": [
+              "推近",
+              "句间注释"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "约 19.3 秒朝句尾放大，方块继续横移。约 20.4 秒第一枚白签从小变大，第二枚在右上方稍晚出现，两枚一起停读。",
+            "tags": [
+              "推近",
+              "句间注释"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "约 19.3 秒朝句尾放大，方块继续横移。约 20.4 秒第一枚白签从小变大，第二枚在右上方稍晚出现，两枚一起停读。",
+            "tags": [
+              "推近",
+              "句间注释"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "白底细棕框的「成本极低」「转化效率极高」错位排列。它们是片中观点，字号远小于问题。",
+            "tags": [
+              "推近",
+              "句间注释"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 19.866667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0596.jpg",
+            "caption": "画幅推向句尾",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 596
+          },
+          {
+            "time": 20.633333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0619.jpg",
+            "caption": "第一枚理由",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 619
+          },
+          {
+            "time": 21.766667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0653.jpg",
+            "caption": "第二枚补齐",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 653
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c08",
+          "start": 19.333333,
+          "end": 23.866667,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c09",
+      "videoId": "wanwu",
+      "start": 23.866667,
+      "end": 25.2,
+      "title": "旧标题退成纸纹，商品卡升起",
+      "kind": "visual",
+      "tags": [
+        "前后景交接",
+        "叠化",
+        "商品卡",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c09",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c09",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0740.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 23.866667,
+      "playback_end": 25.2,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "深蓝牛仔裤连同窄圆角外框落在正中。后面仍能读出问句的大致位置，卡内外都能看见淡字。",
+        "typography": "旧标题只留浅灰残影，前层用深色细线框住实物，卡内不再加新标题。",
+        "motion": "23.87 秒附近问句开始变淡，裤子和框从下缘上移。到约 24.67 秒商品已居中，旧版面没有完全消失。",
+        "why": "观众能认出刚才的问题，眼睛却先落到深蓝裤子上。换了讨论对象，仍像在同一张纸上继续举例。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。把上一页整句标题降到接近纸色，保留版面位置。让一件深色实物和透明的细线竖框作为一组从下往上移动，停在正中央。保留实物轮廓与比例，两侧空出贴签宽度。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "观众能认出刚才的问题，眼睛却先落到深蓝裤子上。换了讨论对象，仍像在同一张纸上继续举例。",
+        "searchTags": [
+          "前后景交接",
+          "叠化",
+          "商品卡",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "材质与纹理",
+          "构图与空间",
+          "动效方式",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "深蓝牛仔裤连同窄圆角外框落在正中。后面仍能读出问句的大致位置，卡内外都能看见淡字。",
+            "tags": [
+              "前后景交接",
+              "叠化"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "深蓝牛仔裤连同窄圆角外框落在正中。后面仍能读出问句的大致位置，卡内外都能看见淡字。",
+            "tags": [
+              "前后景交接",
+              "叠化"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "23.87 秒附近问句开始变淡，裤子和框从下缘上移。到约 24.67 秒商品已居中，旧版面没有完全消失。",
+            "tags": [
+              "前后景交接",
+              "叠化"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "23.87 秒附近问句开始变淡，裤子和框从下缘上移。到约 24.67 秒商品已居中，旧版面没有完全消失。",
+            "tags": [
+              "前后景交接",
+              "叠化"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 23.866667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0716.jpg",
+            "caption": "问句仍清楚",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 716
+          },
+          {
+            "time": 24.033333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0721.jpg",
+            "caption": "卡片从下方进入",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 721
+          },
+          {
+            "time": 24.666667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0740.jpg",
+            "caption": "标题变成浅灰底纹",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 740
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c09",
+          "start": 23.866667,
+          "end": 25.2,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c10",
+      "videoId": "wanwu",
+      "start": 25.2,
+      "end": 29.566667,
+      "title": "五枚白签把准备工作摊开",
+      "kind": "visual",
+      "tags": [
+        "逐项累积",
+        "产品拆解",
+        "白色胶囊",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c10",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c10",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0873.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 25.2,
+      "playback_end": 29.566667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "深蓝牛仔裤保持直立，左右白签跨过边框，高低错落。最后一枚盖到裤子中部。",
+        "typography": "依次为「产品设计」「面料研发」「质量检测」「模特展示」「品牌宣传」。中文粗，英文小，白底棕边让文字不受裤料深浅影响。",
+        "motion": "约 25.3 秒起，每一枚从自己的位置由小变大，旧签保留。左、右、左上、右下，最后在中间补一枚，五枚到齐后停一下。",
+        "why": "看一个物件就能数出它背后的五件事。标签越积越多，准备工作的分量也随之增加。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。深色背包正视图放在细框内，依次在框左、右、左上、右下、中间放大五枚白签，分别写「打版」「选料」「缝制」「试背」「质检」。一签一拍，已出现的签不闪动，最后保留全貌。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "看一个物件就能数出它背后的五件事。标签越积越多，准备工作的分量也随之增加。",
+        "searchTags": [
+          "逐项累积",
+          "产品拆解",
+          "白色胶囊",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "视觉风格",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "深蓝牛仔裤保持直立，左右白签跨过边框，高低错落。最后一枚盖到裤子中部。",
+            "tags": [
+              "逐项累积",
+              "产品拆解"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "深蓝牛仔裤保持直立，左右白签跨过边框，高低错落。最后一枚盖到裤子中部。",
+            "tags": [
+              "逐项累积",
+              "产品拆解"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "约 25.3 秒起，每一枚从自己的位置由小变大，旧签保留。左、右、左上、右下，最后在中间补一枚，五枚到齐后停一下。",
+            "tags": [
+              "逐项累积",
+              "产品拆解"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "约 25.3 秒起，每一枚从自己的位置由小变大，旧签保留。左、右、左上、右下，最后在中间补一枚，五枚到齐后停一下。",
+            "tags": [
+              "逐项累积",
+              "产品拆解"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "依次为「产品设计」「面料研发」「质量检测」「模特展示」「品牌宣传」。中文粗，英文小，白底棕边让文字不受裤料深浅影响。",
+            "tags": [
+              "逐项累积",
+              "产品拆解"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 25.566667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0767.jpg",
+            "caption": "第一枚贴左侧",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 767
+          },
+          {
+            "time": 27.166667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0815.jpg",
+            "caption": "左右三个落点",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 815
+          },
+          {
+            "time": 29.1,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0873.jpg",
+            "caption": "第五枚压在中间",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 873
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c10",
+          "start": 25.2,
+          "end": 29.566667,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c11",
+      "videoId": "wanwu",
+      "start": 29.566667,
+      "end": 30.466667,
+      "title": "商品不动，五枚白签向右甩走",
+      "kind": "visual",
+      "tags": [
+        "同一商品两种卖法",
+        "白签换黄签",
+        "横向甩出",
+        "运动模糊",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解",
+        "提升趣味性"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c11",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c11",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0893.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 29.566667,
+      "playback_end": 30.466667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "裤腰、裤脚和竖框四角一直对齐。画面变化最剧烈时，白签文字横向拉开，裤子的边缘仍很清楚。",
+        "typography": "「特殊角度」沿用白签的深棕字与细边，底色换成黄，位置在左侧略偏上。",
+        "motion": "29.57 秒五白签仍在，29.67 秒第一枚黄签已很小地出现。29.77 秒白签成排向右拖出，29.97 秒黄签已可读，约 30.37 秒白签离开。两组有短暂重叠。",
+        "why": "对照只换一个条件。眼睛能看出还是那条裤子，变的是卖法。五件准备工作一下被扫开，反差比并排列清单更直接。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。锁住商品正视图与细线框。五枚白标签先共同停读，再一起加速向右甩出，只给白签横向运动模糊。启程约三帧后，在左侧原空隙从小放大第一枚黄签，让它在白签全部离开前可读。禁止移动商品、整屏模糊或把五个文字逐一变色。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "对照只换一个条件。眼睛能看出还是那条裤子，变的是卖法。五件准备工作一下被扫开，反差比并排列清单更直接。",
+        "searchTags": [
+          "同一商品两种卖法",
+          "白签换黄签",
+          "横向甩出",
+          "运动模糊",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "「特殊角度」沿用白签的深棕字与细边，底色换成黄，位置在左侧略偏上。",
+            "tags": [
+              "同一商品两种卖法",
+              "白签换黄签"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "裤腰、裤脚和竖框四角一直对齐。画面变化最剧烈时，白签文字横向拉开，裤子的边缘仍很清楚。",
+            "tags": [
+              "同一商品两种卖法",
+              "白签换黄签"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "29.57 秒五白签仍在，29.67 秒第一枚黄签已很小地出现。29.77 秒白签成排向右拖出，29.97 秒黄签已可读，约 30.37 秒白签离开。两组有短暂重叠。",
+            "tags": [
+              "同一商品两种卖法",
+              "白签换黄签"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "29.57 秒五白签仍在，29.67 秒第一枚黄签已很小地出现。29.77 秒白签成排向右拖出，29.97 秒黄签已可读，约 30.37 秒白签离开。两组有短暂重叠。",
+            "tags": [
+              "同一商品两种卖法",
+              "白签换黄签"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "29.57 秒五白签仍在，29.67 秒第一枚黄签已很小地出现。29.77 秒白签成排向右拖出，29.97 秒黄签已可读，约 30.37 秒白签离开。两组有短暂重叠。",
+            "tags": [
+              "同一商品两种卖法",
+              "白签换黄签"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 29.566667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0887.jpg",
+            "caption": "五枚白签齐全",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 887
+          },
+          {
+            "time": 29.666667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0890.jpg",
+            "caption": "白签刚动黄签露头",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 890
+          },
+          {
+            "time": 29.766667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0893.jpg",
+            "caption": "白签横向拖影",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 893
+          },
+          {
+            "time": 29.966667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0899.jpg",
+            "caption": "黄签已站稳",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 899
+          },
+          {
+            "time": 30.366667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0911.jpg",
+            "caption": "右侧白签离场",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 911
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c11",
+          "start": 29.566667,
+          "end": 30.466667,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c12",
+      "videoId": "wanwu",
+      "start": 30.466667,
+      "end": 34.733333,
+      "title": "三种手段之后才给结果",
+      "kind": "visual",
+      "tags": [
+        "黄色标签",
+        "手段与结果",
+        "逐项递进",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c12",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c12",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1007.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 30.466667,
+      "playback_end": 34.733333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "黄签沿用同一个外框和同一件商品，在左右两边交替出现，第四枚靠近裤腰右侧。",
+        "typography": "「特殊角度」「暗示性文案」「想入非非的画面」先出现，最后是「大量点击」。结果用相同色系，靠位置和时序区别。",
+        "motion": "第一枚已在左侧，约 30.6 秒右边新增第二枚，31.5 秒左下出现较长的一枚。停留后约 33.1 秒上方才补出结果。",
+        "why": "前三个标签让观众积累条件，最后一个标签回答它们换来了什么。延迟比给每个词都加特效更容易读懂。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。保留一张线路图和左侧黄色签「调整起点」。右侧补「避开陡坡」，左下补「缩短折返」，略停后在右上落「提前抵达」。标签按文字长度改变宽度，最终同时保留四项。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "前三个标签让观众积累条件，最后一个标签回答它们换来了什么。延迟比给每个词都加特效更容易读懂。",
+        "searchTags": [
+          "黄色标签",
+          "手段与结果",
+          "逐项递进",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "「特殊角度」「暗示性文案」「想入非非的画面」先出现，最后是「大量点击」。结果用相同色系，靠位置和时序区别。",
+            "tags": [
+              "黄色标签",
+              "手段与结果"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "黄签沿用同一个外框和同一件商品，在左右两边交替出现，第四枚靠近裤腰右侧。",
+            "tags": [
+              "黄色标签",
+              "手段与结果"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "第一枚已在左侧，约 30.6 秒右边新增第二枚，31.5 秒左下出现较长的一枚。停留后约 33.1 秒上方才补出结果。",
+            "tags": [
+              "黄色标签",
+              "手段与结果"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "第一枚已在左侧，约 30.6 秒右边新增第二枚，31.5 秒左下出现较长的一枚。停留后约 33.1 秒上方才补出结果。",
+            "tags": [
+              "黄色标签",
+              "手段与结果"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "「特殊角度」「暗示性文案」「想入非非的画面」先出现，最后是「大量点击」。结果用相同色系，靠位置和时序区别。",
+            "tags": [
+              "黄色标签",
+              "手段与结果"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 30.966667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0929.jpg",
+            "caption": "第二枚黄签",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 929
+          },
+          {
+            "time": 32.066667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/0962.jpg",
+            "caption": "第三枚补在左下",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 962
+          },
+          {
+            "time": 33.566667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1007.jpg",
+            "caption": "结果落上方",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1007
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c12",
+          "start": 30.466667,
+          "end": 34.733333,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c13",
+      "videoId": "wanwu",
+      "start": 34.733333,
+      "end": 36.866667,
+      "title": "商品让出半幅，概念分虚实",
+      "kind": "visual",
+      "tags": [
+        "左图右字",
+        "实心空心",
+        "概念落版",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c13",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c13",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1096.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 34.733333,
+      "playback_end": 36.866667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "商品框、牛仔裤、四枚黄签整体靠左，右侧用于三个层次的标题，图卡内部没有重新排队。",
+        "typography": "「注意力」深棕实心，「经济」更大但空心，英文小行夹在两者中间。字形越大，填色反而越少。",
+        "motion": "约 34.7 秒商品组左移，留出右半幅。约 35.9 秒先显出「注意力」，小英文和空心的「经济」随后跟上，约 36.6 秒整组停读。",
+        "why": "左边保留例子，右边说出概念。实心和空心分出阅读顺序，大标题不会把左边的例子挤没。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。把已讲完的商品卡和全部说明整体左移，卡内相对位置锁定。右边先落深棕实心「注意力」，再用小字作间隔，最后放大空心「经济」，描边细于第一行主笔。保留左右呼应的停读时间。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "左边保留例子，右边说出概念。实心和空心分出阅读顺序，大标题不会把左边的例子挤没。",
+        "searchTags": [
+          "左图右字",
+          "实心空心",
+          "概念落版",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "商品框、牛仔裤、四枚黄签整体靠左，右侧用于三个层次的标题，图卡内部没有重新排队。",
+            "tags": [
+              "左图右字",
+              "实心空心"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "约 34.7 秒商品组左移，留出右半幅。约 35.9 秒先显出「注意力」，小英文和空心的「经济」随后跟上，约 36.6 秒整组停读。",
+            "tags": [
+              "左图右字",
+              "实心空心"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "「注意力」深棕实心，「经济」更大但空心，英文小行夹在两者中间。字形越大，填色反而越少。",
+            "tags": [
+              "左图右字",
+              "实心空心"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "约 34.7 秒商品组左移，留出右半幅。约 35.9 秒先显出「注意力」，小英文和空心的「经济」随后跟上，约 36.6 秒整组停读。",
+            "tags": [
+              "左图右字",
+              "实心空心"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 34.733333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1042.jpg",
+            "caption": "图卡仍居中",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1042
+          },
+          {
+            "time": 35.533333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1066.jpg",
+            "caption": "右边留白",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1066
+          },
+          {
+            "time": 36.533333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1096.jpg",
+            "caption": "实字与空心字成组",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1096
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c13",
+          "start": 34.733333,
+          "end": 36.866667,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c14",
+      "videoId": "wanwu",
+      "start": 36.866667,
+      "end": 39.333333,
+      "title": "整页资料从上沿盖下来",
+      "kind": "visual",
+      "tags": [
+        "资料页",
+        "纵向遮挡",
+        "纸张转场",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c14",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c14",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1142.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 36.866667,
+      "playback_end": 39.333333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "一张黄纸后面露出蓝灰色底页，下边缘先经过商品和标题，最后满屏只剩正文与窄边。",
+        "typography": "深色正文按段密排，小标题带青色。这里先看出是整篇资料，缩略图不宜承担逐字阅读。",
+        "motion": "约 36.9 秒蓝灰和黄色边缘从上沿落下，37.07 秒上半幅被挡住。页面继续下行，先快后慢，约 38 秒段落位置稳定。",
+        "why": "用接下来真正要看的东西完成转场。观众先看到资料的规模，下一步才知道该看哪一行。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。把可公开使用的资料页排成整张浅黄纸，下方错开一层蓝灰衬纸。从画面顶端快速下移，靠纸边遮住旧画面，末段减速。正文停稳后再做摘录，不让高亮条跟着滑动。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "用接下来真正要看的东西完成转场。观众先看到资料的规模，下一步才知道该看哪一行。",
+        "searchTags": [
+          "资料页",
+          "纵向遮挡",
+          "纸张转场",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "视觉风格",
+          "构图与空间",
+          "整体审美气质",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "一张黄纸后面露出蓝灰色底页，下边缘先经过商品和标题，最后满屏只剩正文与窄边。",
+            "tags": [
+              "资料页",
+              "纵向遮挡"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "一张黄纸后面露出蓝灰色底页，下边缘先经过商品和标题，最后满屏只剩正文与窄边。",
+            "tags": [
+              "资料页",
+              "纵向遮挡"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "用接下来真正要看的东西完成转场。观众先看到资料的规模，下一步才知道该看哪一行。",
+            "tags": [
+              "资料页",
+              "纵向遮挡"
+            ],
+            "status": "interpretation"
+          },
+          {
+            "key": "transition",
+            "description": "约 36.9 秒蓝灰和黄色边缘从上沿落下，37.07 秒上半幅被挡住。页面继续下行，先快后慢，约 38 秒段落位置稳定。",
+            "tags": [
+              "资料页",
+              "纵向遮挡"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 36.866667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1106.jpg",
+            "caption": "概念页最后一拍",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1106
+          },
+          {
+            "time": 37.066667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1112.jpg",
+            "caption": "纸页边缘扫过",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1112
+          },
+          {
+            "time": 38.066667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1142.jpg",
+            "caption": "段落停稳",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1142
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c14",
+          "start": 36.866667,
+          "end": 39.333333,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c15",
+      "videoId": "wanwu",
+      "start": 39.333333,
+      "end": 44.3,
+      "title": "先划原文，再把两个数提出来",
+      "kind": "visual",
+      "tags": [
+        "报告高亮",
+        "数字放大",
+        "跨行标记",
+        "数据摘录",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c15",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c15",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1327.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 39.333333,
+      "playback_end": 44.3,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "纸面不再移动。高亮从下半页偏右的一行开始，延长到右边，再在下一行左端接上。数字紧贴原句上方。",
+        "typography": "片内放大字为「10.4亿人」「156min」，数值比单位更高，均为深棕斜体。这里只记录画面排版，未核验统计口径。",
+        "motion": "先标出行内短句，约 41.5 秒第一组数字在上方显出。黄色继续延长，约 43.6 秒第二组数字逐渐补齐，保留第一个数字供并读。",
+        "why": "先给出处位置，再给可读的大字。即使观众读不完一页小字，也能把摘录和原句对应起来。"
+      },
+      "adaptation_suggestion": "16:9 静音。米灰纸纹底、深棕粗黑体、麦黄强调色。使用已核实且可公开的正文。先在第一处原句下铺窄黄条，再在行上方排大号斜体数值和小号单位。向右延展到第二处，换行时从左边续标。保留首个数字，再补第二组。数值逐字沿用资料，禁止生成虚构数据。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "先给出处位置，再给可读的大字。即使观众读不完一页小字，也能把摘录和原句对应起来。",
+        "searchTags": [
+          "报告高亮",
+          "数字放大",
+          "跨行标记",
+          "数据摘录",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "视觉风格",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "纸面不再移动。高亮从下半页偏右的一行开始，延长到右边，再在下一行左端接上。数字紧贴原句上方。",
+            "tags": [
+              "报告高亮",
+              "数字放大"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "先标出行内短句，约 41.5 秒第一组数字在上方显出。黄色继续延长，约 43.6 秒第二组数字逐渐补齐，保留第一个数字供并读。",
+            "tags": [
+              "报告高亮",
+              "数字放大"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "先标出行内短句，约 41.5 秒第一组数字在上方显出。黄色继续延长，约 43.6 秒第二组数字逐渐补齐，保留第一个数字供并读。",
+            "tags": [
+              "报告高亮",
+              "数字放大"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "片内放大字为「10.4亿人」「156min」，数值比单位更高，均为深棕斜体。这里只记录画面排版，未核验统计口径。",
+            "tags": [
+              "报告高亮",
+              "数字放大"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 40.8,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1224.jpg",
+            "caption": "黄条定位正文",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1224
+          },
+          {
+            "time": 41.666667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1250.jpg",
+            "caption": "第一个数放大",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1250
+          },
+          {
+            "time": 43.666667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1310.jpg",
+            "caption": "第二个数逐步显现",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1310
+          },
+          {
+            "time": 44.233333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1327.jpg",
+            "caption": "两数并读",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1327
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c15",
+          "start": 39.333333,
+          "end": 44.3,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    },
+    {
+      "id": "wanwu-c16",
+      "videoId": "wanwu",
+      "start": 44.3,
+      "end": 45.203971,
+      "title": "数字淡去，手指接上话题",
+      "kind": "visual",
+      "tags": [
+        "资料转实拍",
+        "叠化",
+        "手机近景",
+        "B镜",
+        "动效包装",
+        "知识解说"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/wanwu.html#wanwu-c16",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=wanwu&case=wanwu-c16",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1356.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/wanwu/preview-web.mp4",
+      "playback_start": 44.3,
+      "playback_end": 45.203971,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "暖黄纸面让位给偏冷的实拍近景。手在左，深色手机斜指右上，背景虚化，手机边框清晰。",
+        "typography": "两组大数字随纸面一起退去，实拍没有继续加数据标签，底部保留原字幕。",
+        "motion": "约 44.3 秒实拍透出，44.63 秒仍看得到纸面文字，44.8 秒左右手与手机占满画面，手指向屏幕靠近。素材在动作中结束。",
+        "why": "刚看完使用时长，立刻看到一个具体的人在用手机。让数据落到熟悉的手势上，上文的手机图形也有了实物呼应。"
+      },
+      "adaptation_suggestion": "16:9 静音。把整页图文作为一组淡出，同时显出冷色浅景深的手持手机近景。让手机边沿斜指右上，焦点在指尖与机身。待文字消退后留出一次手指动作，不再叠新标题。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "刚看完使用时长，立刻看到一个具体的人在用手机。让数据落到熟悉的手势上，上文的手机图形也有了实物呼应。",
+        "searchTags": [
+          "资料转实拍",
+          "叠化",
+          "手机近景",
+          "B镜",
+          "动效包装",
+          "知识解说"
+        ],
+        "borrowScope": [
+          "人物与物件造型",
+          "配色",
+          "镜头运动",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "暖黄纸面让位给偏冷的实拍近景。手在左，深色手机斜指右上，背景虚化，手机边框清晰。",
+            "tags": [
+              "资料转实拍",
+              "叠化"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "暖黄纸面让位给偏冷的实拍近景。手在左，深色手机斜指右上，背景虚化，手机边框清晰。",
+            "tags": [
+              "资料转实拍",
+              "叠化"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "camera",
+            "description": "近景取手与手机，背景保持虚化，变化主要在指尖，取景范围基本稳定。",
+            "tags": [
+              "资料转实拍",
+              "叠化"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "约 44.3 秒实拍透出，44.63 秒仍看得到纸面文字，44.8 秒左右手与手机占满画面，手指向屏幕靠近。素材在动作中结束。",
+            "tags": [
+              "资料转实拍",
+              "叠化"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 44.3,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1329.jpg",
+            "caption": "数据仍在纸上",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1329
+          },
+          {
+            "time": 44.633333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1339.jpg",
+            "caption": "手和纸面短暂叠合",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1339
+          },
+          {
+            "time": 45.2,
+            "image": "https://manman130696-dot.github.io/film-library/reports/wanwu/evidence/1356.jpg",
+            "caption": "只剩手机近景",
+            "sourceSha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1356
+          }
+        ],
+        "pending": [
+          "字体名称、制作软件与准确缓动曲线未核实。",
+          "连续播放观感未作人工全程验收，片内观点及数字仅作画面记录。"
+        ],
+        "source": {
+          "filmId": "wanwu",
+          "caseId": "wanwu-c16",
+          "start": 44.3,
+          "end": 45.203971,
+          "sha256": "793d4f1da1fe0d7161d231414f272e007dfd8223c61b1820cfa1bb377cdbf94a",
+          "report": "https://manman130696-dot.github.io/film-library/reports/wanwu/shots-report.html"
+        },
+        "evidenceBasis": "按源片时间戳核对首尾帧、全段半秒采样及动作交接的连续取帧。区间按包装动作划分，部分动作跨段延续。预览静音，未听辨对白。"
+      }
+    }
+  ]
+}

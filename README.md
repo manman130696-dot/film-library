@@ -171,3 +171,9 @@ GPT 先读轻量的 `read/reference-index.json` 定位候选，再读条目指�
 [作品与十组参考](index.html?video=mantan) · [色板与逐镜报告](reports/mantan/shots-report.html)
 
 69.1 秒完整静音预览，360×640。六段观察、十组包装与配色参考、三十张参考截图及对应提示词，归入既有 91 个方法合集。
+
+## 万物擦边
+
+[片库作品](index.html?video=wanwu) · [逐段回放与提示词](reports/wanwu/shots-report.html)
+
+45.2 秒静音轻量预览，16 组包装动效，54 张关键帧。照片进入手机、方块擦字与同一商品换两套标签均可在已有方法合集中检索。

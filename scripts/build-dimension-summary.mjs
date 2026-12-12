@@ -240,6 +240,7 @@ for(const [id,{film:f,case:c}] of byCase){
  if(f.id==='busy-vlog'){r.evidence="查看原片解码源PTS画面：全部68组前后代表帧、121张2秒概览，以及6段重点381张顺序帧；保留逐帧映射。不包含正常速全片连续审看。声音不分析。\n全片241.2秒视频流、容器241.255329秒；68个自动测量候选回看单元，不作为68个已确认摄影硬切。\n已查看全部136张a/b代表帧、全片2秒间隔121张源PTS概览、6段重点共381张顺序帧；目标间隔0.25秒，30fps实际选帧步进约0.266667秒，以frame-map.json为准。\n本地HTTP监听被环境拒绝，浏览器file协议被安全策略阻止；未完成正常速全片连续审看和页面交互；不以顺序帧代替精确缓动、运动模糊与完整播放验证。\n声音按用户既定偏好不分析、不转写；原混音保留，预览默认静音。字幕仅据可读烧录画面，不推断实际对白与同步点。\n色彩为视觉近似；未取得工程，不确认字体、软件、插件、关键帧曲线和灯位。时间百分比是画面叙事包装，不是任务量测量。\n普通实拍只做行为、构图、节奏观察；提示词仅为包装设计、静态审美或已有素材编排，不反推普通实拍拍摄生成。";r.range='本次原片视觉任务区间；允许跨候选回看单元，非硬切计数';r.pending='正常速连续审看与精确缓动待核；声音不分析';r.editorialStatus='source_frames_reviewed_realtime_pending';}
  if(f.id==='latepost'){r.evidence="输入文件《晚点类型.mp4》，源视频流720×1280、30fps、1260.133333秒；容器音频尾部比视频约长0.06秒。源SHA-256：313e3cc709fd4eae5045e75939597a6b270ce19c5a891240ff8a9bd7bb3a48c4。已查看全片每2秒631张源PTS帧、197个检测单元共394张前后代表帧，并查看18处重点区间每0.5秒680张源PTS顺序帧。取样覆盖片尾1260.0秒；顺序帧与正常速度连续审看分开记录。55组为视觉任务参考，不等同55个镜头。";r.range='源PTS核对的视觉任务区间；197个检测回看单元不等同摄影镜头总数';r.pending='正常速全片连续审看、精确缓动与全部硬切待核；声音不分析';r.editorialStatus='source_pts_reviewed_realtime_pending';}
  if(f.id==='mantan'){r.evidence=c.evidenceBasis;r.range='按横窗内容与包装任务定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
+ if(f.id==='wanwu'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
  records.push(r);
 }
 const rhythm=films.find(f=>f.id==='five-digit-rhythm');
