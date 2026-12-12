@@ -30,6 +30,9 @@ jobs:
                   assert m.name in ['entries/wanwu.json','references/wanwu-integration.json'] or m.name.startswith('reports/wanwu/')
                   assert not Path(m.name).exists() and 'source-original' not in m.name
               t.extractall('.',filter='data')
+          for path in ['entries/wanwu.json','reports/wanwu/shots-report.html','references/wanwu-integration.json']:
+              target=Path(path)
+              target.write_text(target.read_text().replace('把抽象判断画进脑袋','人形头部嵌字，虚线向下分流').replace('给看不见的想法安排去向','用虚线表示一个概念的去向'))
           e=read('entries/wanwu.json')
           assert e['id']=='wanwu' and e['duration']==45.203971 and e['fullPreview'] and len(e['cases'])==len(e['prompts'])==16
           assert Path(e['report']).is_file() and Path(e['poster']).is_file()
@@ -43,6 +46,8 @@ jobs:
           p=Path('README.md')
           p.write_text(p.read_text().rstrip()+'\n\n## 万物擦边\n\n[片库作品](index.html?video=wanwu) · [逐段回放与提示词](reports/wanwu/shots-report.html)\n\n45.2 秒静音轻量预览，16 组包装动效，54 张关键帧。照片进入手机、方块擦字与同一商品换两套标签均可在已有方法合集中检索。\n')
           patch=read('references/wanwu-integration.json')
+          for i,names in [(3,['头部嵌字','虚线分流','人形图解']),(4,['照片进手机','手机转场','双列信息流']),(7,['方块擦字','文字遮挡','动词可视化']),(11,['白签换黄签','商品换标签','同一商品两种卖法','标签甩出'])]:
+              patch['purposeRecords'][f'wanwu-c{i:02}']['aliases']=names
           Path('references/wanwu-integration.json').unlink()
           p=Path('archive-loader.js')
           s=p.read_text()
@@ -98,6 +103,8 @@ jobs:
           assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=3));
           const body=require('node:fs').readFileSync('read/reference-index.json','utf8');
           for(const c of film.cases)assert.ok(body.includes(c.id));
+          const search=require('./reference-search.js'),entries=require('./read/references.json').entries;
+          for(const [query,id] of [['照片进手机','wanwu-c04'],['方块擦字','wanwu-c07'],['白签换黄签','wanwu-c11']])assert.ok(search.search(entries,{query}).some(x=>x.entry.id===id));
           JS
       - name: Publish the verified report and indexes
         run: |
