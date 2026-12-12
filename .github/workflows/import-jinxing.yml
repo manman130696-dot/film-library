@@ -1,0 +1,122 @@
+name: Import Jinxing music and editing references
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-jinxing.yml', 'jinxing-*.part']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: "!contains(github.event.head_commit.message, '[jinxing-published]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify the 640x360 preview with audio, visual references and catalogue
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,io,json,re,tarfile
+          def read(p):return json.loads(Path(p).read_text())
+          def save(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
+          def joined(start,end,sha):
+              data=b''.join(Path(f'jinxing-{i}.part').read_bytes() for i in range(start,end))
+              assert hashlib.sha256(data).hexdigest()==sha
+              return data
+          def unpack(data):
+              with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz') as t:
+                  for m in t.getmembers():
+                      assert m.isfile() and '..' not in Path(m.name).parts
+                      assert m.name in ['entries/jinxing.json','references/jinxing-integration.json'] or m.name.startswith('reports/jinxing/')
+                      assert not Path(m.name).exists() and 'source-original' not in m.name and not m.name.endswith('.mp4')
+                  t.extractall('.',filter='data')
+          unpack(joined(11,17,'194dbe76785f9ecd2846a54b6137ff3b4879dd4b07377682fb02caa217646354'))
+          unpack(joined(17,18,'d8db193ce420155e20729681949a8bead1360c00b99e537f045464be0a876126'))
+          media=Path('reports/jinxing/preview-web.mp4')
+          assert not media.exists()
+          media.write_bytes(joined(0,11,'6651880c2c102433ec047b6341f7cfe7dc5496c489e9eb361b38be080f015b60'))
+          e=read('entries/jinxing.json')
+          assert e['id']=='jinxing' and e['duration']==174.88 and e['fullPreview'] and len(e['cases'])==27
+          assert len(e["prompts"])==len(e["shots"])==27 and Path("reports/jinxing/shots-report.html").is_file()
+          assert Path(e['report']).is_file() and Path(e['poster']).is_file() and Path(e['preview'])==media
+          for c in e['cases']:
+              assert 0<=c['start']<c['end']<=174.88 and Path(c['image']).is_file()
+              frames=c['visualAnnotations']['evidenceFrames']
+              assert len(frames)==5 and all(c['start']<=f['time']<c['end'] and Path(f['image']).is_file() for f in frames)
+          assert len(list(Path('reports/jinxing/evidence').glob('*.jpg')))==135
+          assert len(list(Path('reports/jinxing/frames').glob('*.jpg')))==358
+          p=Path('README.md')
+          p.write_text(p.read_text().rstrip()+'\n\n## 请尽兴而活\n\n[片库作品](index.html?video=jinxing) · [节奏与配乐](reports/jinxing/rhythm.html) · [逐镜拉片](reports/jinxing/shots-report.html)\n\n2 分 54.88 秒有声轻量预览，179 个镜头单元，27 组剪辑参考。保留原混音，声音分析依据电平和频谱测量。\n')
+          patch=read('references/jinxing-integration.json')
+          Path('references/jinxing-integration.json').unlink()
+          p=Path('archive-loader.js')
+          s=p.read_text()
+          assert s.count("'entries/ai-share.json'")==1 and 'entries/jinxing.json' not in s
+          s=s.replace("'entries/ai-share.json'","'entries/ai-share.json', 'entries/jinxing.json'")
+          s,n=re.subn(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-13';",s)
+          assert n==1
+          p.write_text(s)
+          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data'])]:
+              p=Path(name)
+              s=p.read_text()
+              for f in files:
+                  s,n=re.subn(f+r'\.js\?v=[\w-]+',f+'.js?v=20261213-jinxing',s)
+                  assert n>=1
+              p.write_text(s)
+          p=Path('references/search-purpose-editorial.json')
+          d=read(p)
+          d['records'].update(patch['purposeRecords'])
+          save(p,d)
+          p=Path('references/dimension-editorial.tsv')
+          p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
+          count=0
+          for i in range(12):
+              p=Path(f'references/collections/dimension-{i}.json')
+              d=read(p)
+              count+=len(d['groups'])
+              for di,name,cid in patch['links']:
+                  if di!=i:continue
+                  g=next(g for g in d['groups'] if g['name']==name)
+                  if cid not in g['ids']:g['ids'].append(cid)
+              d['updatedAt']='2026-12-13'
+              save(p,d)
+          assert count==91
+          p=Path('scripts/build-dimension-summary.mjs')
+          s=p.read_text()
+          old=' records.push(r);'
+          assert s.count(old)==1
+          p.write_text(s.replace(old," if(f.id==='jinxing'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与原混音测量定位';r.pending='混音测量未区分配乐、人声与音效，未直接听辨。';r.editorialStatus='source_frames_reviewed';}\n"+old))
+          PY
+      - name: Build and check all 91 existing collections and search
+        run: |
+          for action in '' '--check'; do
+            node scripts/build-reading-index.mjs $action
+            node scripts/build-dimension-summary.mjs $action
+            node scripts/build-reference-search.mjs $action
+          done
+          node .github/scripts/check_dimension_summary.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
+          node - <<'JS'
+          const assert = require('node:assert/strict');
+          const film=require('./read/films/jinxing.json');
+          assert.equal(film.visual_annotation_count,27);
+          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=3));
+          const body=require('node:fs').readFileSync('read/reference-index.json','utf8');
+          for(const c of film.cases)assert.ok(body.includes(c.id));
+          const search=require('./reference-search.js'),entries=require('./read/references.json').entries;
+          const mine=entries.filter(e=>e.film_id==='jinxing');
+          assert.equal(mine.length,27);
+          for (const e of mine) assert.ok(e.methods.length);
+          for(const [query,n] of [['相册闪切',7],['陷车降速',15],['黑场回响',22]])assert.ok(search.search(entries,{query}).some(x=>x.entry.id===film.cases[n-1].id));
+          JS
+      - name: Publish the verified report and indexes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md reports/jinxing entries/jinxing.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js
+          git rm -- jinxing-{0..17}.part
+          git commit -m '[jinxing-published] Add 27 music and editing references to 91 existing collections'
+          git push origin HEAD:main
