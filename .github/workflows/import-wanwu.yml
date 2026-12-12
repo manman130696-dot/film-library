@@ -1,0 +1,149 @@
+name: Import Wanwu motion design references
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-wanwu.yml', 'wanwu-*.part']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: "!contains(github.event.head_commit.message, '[wanwu-published]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify the silent preview, visual references and catalogue
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,io,json,re,tarfile
+          def read(p):return json.loads(Path(p).read_text())
+          def save(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
+          b=b''.join(Path(f'wanwu-{i}.part').read_bytes() for i in range(5))
+          assert hashlib.sha256(b).hexdigest()=='33175f45dc143737ad66d6fc562a034b0a726afd4e91b4c49826cee88fea18e4'
+          with tarfile.open(fileobj=io.BytesIO(b),mode='r:gz') as t:
+              for m in t.getmembers():
+                  assert m.isfile() and '..' not in Path(m.name).parts
+                  assert m.name in ['entries/wanwu.json','references/wanwu-integration.json'] or m.name.startswith('reports/wanwu/')
+                  assert not Path(m.name).exists() and 'source-original' not in m.name
+              t.extractall('.',filter='data')
+          e=read('entries/wanwu.json')
+          assert e['id']=='wanwu' and e['duration']==45.203971 and e['fullPreview'] and len(e['cases'])==len(e['prompts'])==16
+          assert Path(e['report']).is_file() and Path(e['poster']).is_file()
+          assert hashlib.sha256(Path(e['preview']).read_bytes()).hexdigest()==read('reports/wanwu/source.json')['previewSha256']
+          for c in e['cases']:
+              assert 0<=c['start']<c['end']<=45.203971 and Path(c['image']).is_file()
+              frames=c['visualAnnotations']['evidenceFrames']
+              assert 3<=len(frames)<=5 and all(c['start']<=f['time']<c['end'] and Path(f['image']).is_file() for f in frames)
+          assert len(e['shots'])==16 and len(e['topics'])==6
+          assert len(list(Path('reports/wanwu/evidence').glob('*.jpg')))==54
+          p=Path('README.md')
+          p.write_text(p.read_text().rstrip()+'\n\n## 万物擦边\n\n[片库作品](index.html?video=wanwu) · [逐段回放与提示词](reports/wanwu/shots-report.html)\n\n45.2 秒静音轻量预览，16 组包装动效，54 张关键帧。照片进入手机、方块擦字与同一商品换两套标签均可在已有方法合集中检索。\n')
+          patch=read('references/wanwu-integration.json')
+          Path('references/wanwu-integration.json').unlink()
+          p=Path('archive-loader.js')
+          s=p.read_text()
+          assert s.count("'entries/mantan.json'")==1 and 'entries/wanwu.json' not in s
+          s=s.replace("'entries/mantan.json'","'entries/mantan.json', 'entries/wanwu.json'")
+          s,n=re.subn(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-12';",s)
+          assert n==1
+          p.write_text(s)
+          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data'])]:
+              p=Path(name)
+              s=p.read_text()
+              for f in files:
+                  s,n=re.subn(f+r'\.js\?v=[\w-]+',f+'.js?v=20261212-wanwu',s)
+                  assert n>=1
+              p.write_text(s)
+          p=Path('references/search-purpose-editorial.json')
+          d=read(p)
+          d['records'].update(patch['purposeRecords'])
+          save(p,d)
+          p=Path('references/dimension-editorial.tsv')
+          p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
+          count=0
+          for i in range(12):
+              p=Path(f'references/collections/dimension-{i}.json')
+              d=read(p)
+              count+=len(d['groups'])
+              for di,name,cid in patch['links']:
+                  if di!=i:continue
+                  g=next(g for g in d['groups'] if g['name']==name)
+                  if cid not in g['ids']:g['ids'].append(cid)
+              d['updatedAt']='2026-12-12'
+              save(p,d)
+          assert count==91
+          p=Path('scripts/build-dimension-summary.mjs')
+          s=p.read_text()
+          old=' records.push(r);'
+          assert s.count(old)==1
+          p.write_text(s.replace(old," if(f.id==='wanwu'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}\n"+old))
+          PY
+      - name: Build and check all 91 existing collections and search
+        run: |
+          for action in '' '--check'; do
+            node scripts/build-reading-index.mjs $action
+            node scripts/build-dimension-summary.mjs $action
+            node scripts/build-reference-search.mjs $action
+          done
+          node .github/scripts/check_dimension_summary.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
+          node - <<'JS'
+          const assert = require('node:assert/strict');
+          const film=require('./read/films/wanwu.json');
+          assert.equal(film.visual_annotation_count,16);
+          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=3));
+          const body=require('node:fs').readFileSync('read/reference-index.json','utf8');
+          for(const c of film.cases)assert.ok(body.includes(c.id));
+          JS
+      - name: Publish the verified report and indexes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md reports/wanwu entries/wanwu.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js
+          git rm -- wanwu-{0,1,2,3,4}.part
+          git commit -m '[wanwu-published] Add 16 motion design references to 91 existing collections'
+          git push origin HEAD:main
+
+      - name: Exercise playback and item details in Chrome
+        run: |
+          python3 -m http.server 8187 --bind 127.0.0.1 >/dev/null 2>&1 &
+          SERVER=$!
+          trap 'kill "$SERVER"' EXIT
+          npm install --ignore-scripts --no-fund --no-audit --prefix "$RUNNER_TEMP/ui" playwright-core@1.56.1
+          NODE_PATH="$RUNNER_TEMP/ui/node_modules" node - <<'JS'
+          const {chromium}=require('playwright-core'),assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch({channel:'chrome',headless:true});
+            try{
+              const p=await browser.newPage({permissions:['clipboard-read','clipboard-write'],viewport:{width:1440,height:900}});
+              const root='http://127.0.0.1:8187/';
+              p.on('pageerror',e=>console.error(e.message));
+              await p.goto(root+'index.html?video=wanwu',{waitUntil:'domcontentloaded'});
+              await p.waitForSelector('#detail-dialog[open]');
+              await p.locator('[data-analysis="shots"]').click();
+              assert.equal(await p.locator('.shot-item').count(),16);
+              await p.goto(root+'reports/wanwu/shots-report.html');
+              await p.waitForFunction(()=>document.querySelector('#film').duration>45.2);
+              assert.equal(await p.locator('article').count(),16);
+              assert.equal(await p.locator('article img').count(),54);
+              await p.locator('#rate').selectOption('0.25');
+              await p.locator('#watch [data-go="10"]').click();
+              await p.waitForFunction(()=>{const v=document.querySelector('#film');return v.paused&&Math.abs(v.currentTime-30.46)<.06});
+              await p.locator('#wanwu-c11 [data-time]').nth(1).click();
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').currentTime-29.666667)<.03);
+              const art=p.locator('#wanwu-c11');
+              await art.locator('details').nth(1).locator('summary').click();
+              await art.locator('.copy').click();
+              await p.waitForFunction(async()=> (await navigator.clipboard.readText()).includes('五枚白标签'));
+              await p.locator('#rate').selectOption('1');
+              await p.locator('#whole').click();
+              await p.waitForFunction(()=>document.querySelector('#film').ended,null,{timeout:70000});
+              assert.equal(await p.locator('#pick').inputValue(),'15');
+              console.log('Checked all 16 sections, 54 images, quarter-speed playback, frame cue, clipboard and full silent playback.');
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
