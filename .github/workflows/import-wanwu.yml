@@ -23,10 +23,10 @@ jobs:
           node-version: '22'
       - name: Exercise playback and item details in Chrome
         run: |
-          python3 -m http.server 8187 --bind 127.0.0.1 >/dev/null 2>&1 &
+          npm install --ignore-scripts --no-fund --no-audit --prefix "$RUNNER_TEMP/ui" playwright-core@1.56.1 http-server@14.1.1
+          "$RUNNER_TEMP/ui/node_modules/.bin/http-server" . -p 8187 -a 127.0.0.1 -s &
           SERVER=$!
           trap 'kill "$SERVER"' EXIT
-          npm install --ignore-scripts --no-fund --no-audit --prefix "$RUNNER_TEMP/ui" playwright-core@1.56.1
           NODE_PATH="$RUNNER_TEMP/ui/node_modules" node - <<'JS'
           const {chromium}=require('playwright-core'),assert=require('node:assert/strict');
           (async()=>{
@@ -39,10 +39,14 @@ jobs:
               assert.equal(e.shots.length,16);
               assert.equal(f.visual_annotation_count,16);
               assert.ok(f.cases.every(c=>c.preview_covers_range));
+              p.on('console',m=>console.log(m.text()));
+              p.on('response',r=>{if(r.url().includes('mp4'))console.log(r.status(),r.headers()['content-range'])});
               await p.goto(root+'reports/wanwu/shots-report.html');
               await p.waitForFunction(()=>document.querySelector('#film').duration>45.2);
               assert.equal(await p.locator('article').count(),16);
               assert.equal(await p.locator('article img').count(),54);
+              await p.evaluate(()=>{const v=document.querySelector('#film');for(const event of ['play','pause','seeked','error','ended'])v.addEventListener(event,()=>console.log(event,v.currentTime,v.playbackRate,v.readyState))});
+              await p.waitForFunction(()=>document.querySelector('#film').seekable.length>0);
               await p.locator('#rate').selectOption({label:'0.25×'});
               assert.equal(await p.locator('#film').evaluate(v=>v.playbackRate),.25);
               await p.locator('#watch [data-go="10"]').click();
