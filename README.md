@@ -195,3 +195,9 @@ GPT 先读轻量的 `read/reference-index.json` 定位候选，再读条目指�
 [片库作品](index.html?video=jinxing) · [节奏与配乐](reports/jinxing/rhythm.html) · [逐镜拉片](reports/jinxing/shots-report.html)
 
 2 分 54.88 秒有声轻量预览，179 个镜头单元，27 组剪辑参考。保留原混音，声音分析依据电平和频谱测量。
+
+## 关于我在字节跳动
+
+[片库作品](index.html?video=byte-days) · [36 组包装与 B 镜提示词](reports/byte-days/transitions.html) · [逐镜拉片](reports/byte-days/shots-report.html)
+
+3 分 51.47 秒静音预览，177 个逐镜单元，36 组包装与 B 镜参考。可搜索糊锅翻车、消息轰炸和纸片牵手。

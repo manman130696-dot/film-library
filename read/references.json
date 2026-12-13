@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "41014691935e2bd05ce11f2d0f1873013c2c36070f46c400c159289cf63069ea",
+  "source_digest": "65c074a14ee302d6c94e4548d0335fe83689bcd511a52899d7cf9a36a47d9ccf",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 1026,
+  "entry_count": 1062,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,2444 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c01",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c01",
+      "title": "按下键盘，工龄从胶片里滑出来",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:00.000–00:04.067",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 0,
+        "end": 4.066667
+      },
+      "purpose_ids": [
+        "introduce",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先把总时长变成一件能捏住的东西，下一组数字才有比较对象。"
+      },
+      "observation": "暖棕桌面，胶片沿右下斜线穿过米色底，数字写在浅色小格里。",
+      "understanding": "先把总时长变成一件能捏住的东西，下一组数字才有比较对象。",
+      "scene": "介绍一段经历",
+      "fun": "手打开电脑，按键后切斜滑的底片。2954 天停在指间，月历短促变色，再横移到翻牌。",
+      "visual_observations": {
+        "视觉风格": "暖棕桌面，胶片沿右下斜线穿过米色底，数字写在浅色小格里。",
+        "人物与物件造型": "暖棕桌面，胶片沿右下斜线穿过米色底，数字写在浅色小格里。",
+        "材质与纹理": "暖棕桌面，胶片沿右下斜线穿过米色底，数字写在浅色小格里。",
+        "文字与图形设计": "暖棕桌面，胶片沿右下斜线穿过米色底，数字写在浅色小格里。",
+        "转场与画面衔接": "手打开电脑，按键后切斜滑的底片。2954 天停在指间，月历短促变色，再横移到翻牌。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "真实物件特写与线索道具",
+        "多媒介拼贴混搭与撕裂层",
+        "数据图表、时间轴与条件图形",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "暖棕桌面，胶片沿右下斜线穿过米色底，数字写在浅色小格里。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/0065.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 0,
+        "end": 4.066667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c02",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c02",
+      "title": "把公司贴进日历",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:04.067–00:06.533",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 4.066667,
+        "end": 6.533333
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众顺着纸面从“多久”读到“在哪里”，两句信息共用一页。"
+      },
+      "observation": "浅色方格纸上黑数字分成两对，活页横杆隔开数字和楼。",
+      "understanding": "观众顺着纸面从“多久”读到“在哪里”，两句信息共用一页。",
+      "scene": "数字接地点",
+      "fun": "1738 占满画面，画面越过三枚圆环。右手把楼体压到空白处，离手后保留建筑的透视边。",
+      "visual_observations": {
+        "视觉风格": "浅色方格纸上黑数字分成两对，活页横杆隔开数字和楼。",
+        "人物与物件造型": "浅色方格纸上黑数字分成两对，活页横杆隔开数字和楼。",
+        "材质与纹理": "浅色方格纸上黑数字分成两对，活页横杆隔开数字和楼。",
+        "构图与空间": "浅色方格纸上黑数字分成两对，活页横杆隔开数字和楼。",
+        "动效方式": "1738 占满画面，画面越过三枚圆环。右手把楼体压到空白处，离手后保留建筑的透视边。",
+        "转场与画面衔接": "1738 占满画面，画面越过三枚圆环。右手把楼体压到空白处，离手后保留建筑的透视边。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "真实物件特写与线索道具",
+        "纸艺折痕与立体手工质感",
+        "俯视/桌面台面与微缩空间",
+        "遮罩洗画、翻页与粒子爆发",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "浅色方格纸上黑数字分成两对，活页横杆隔开数字和楼。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/0191.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 4.066667,
+        "end": 6.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c03",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c03",
+      "title": "章节字留在原地，天空换成风扇",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:06.533–00:09.833",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 6.533333,
+        "end": 9.833333
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "日期保持在读者刚看的位置，下一镜的杯子才有空间从四边进入。"
+      },
+      "observation": "居中浅黄字跨过格纸、暮色楼群和室内扇叶。",
+      "understanding": "日期保持在读者刚看的位置，下一镜的杯子才有空间从四边进入。",
+      "scene": "回到故事起点",
+      "fun": "Chapter 1 先完整出现，换底后减去部分字母，补出 2019.8。天花扇转入，彩杯从边缘围上来。",
+      "visual_observations": {
+        "配色": "居中浅黄字跨过格纸、暮色楼群和室内扇叶。",
+        "动效方式": "Chapter 1 先完整出现，换底后减去部分字母，补出 2019.8。天花扇转入，彩杯从边缘围上来。",
+        "运动节奏": "Chapter 1 先完整出现，换底后减去部分字母，补出 2019.8。天花扇转入，彩杯从边缘围上来。",
+        "文字与图形设计": "居中浅黄字跨过格纸、暮色楼群和室内扇叶。",
+        "转场与画面衔接": "Chapter 1 先完整出现，换底后减去部分字母，补出 2019.8。天花扇转入，彩杯从边缘围上来。"
+      },
+      "dimensions": [
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗底/虚化实拍 + 高亮前景字图",
+        "文字拆解、展开与局部变形",
+        "错峰进入 + 整组停读",
+        "章节体系、列表导航与片名大字",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "居中浅黄字跨过格纸、暮色楼群和室内扇叶。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/0254.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 6.533333,
+        "end": 9.833333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c04",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c04",
+      "title": "一句手写旁注把视线让给同事",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:15.267–00:19.500",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 15.266667,
+        "end": 19.5
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "等第二个人有动作才介绍关系，观众可以先看反应，再补人物信息。"
+      },
+      "observation": "俯角双人分列两侧，右上白色手写短句带一条卷曲引线。",
+      "understanding": "等第二个人有动作才介绍关系，观众可以先看反应，再补人物信息。",
+      "scene": "对谈中途介绍朋友",
+      "fun": "取景从左侧女生展开到右座。右座已经露出后，白线指到她头边；她抬指，左侧女生望过去。",
+      "visual_observations": {
+        "视觉风格": "俯角双人分列两侧，右上白色手写短句带一条卷曲引线。",
+        "构图与空间": "俯角双人分列两侧，右上白色手写短句带一条卷曲引线。",
+        "运动节奏": "取景从左侧女生展开到右座。右座已经露出后，白线指到她头边；她抬指，左侧女生望过去。",
+        "文字与图形设计": "俯角双人分列两侧，右上白色手写短句带一条卷曲引线。",
+        "镜头运动": "取景从左侧女生展开到右座。右座已经露出后，白线指到她头边；她抬指，左侧女生望过去。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "中心主体 + 四周环绕与引线标注",
+        "实拍反应与花字/空镜对切",
+        "手写旁注与综艺趣味花字",
+        "广角、俯拍与特色视角"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "俯角双人分列两侧，右上白色手写短句带一条卷曲引线。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/0531.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 15.266667,
+        "end": 19.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c05",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c05",
+      "title": "按下暂停，才知道对话在平板里",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:19.500–00:22.667",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 19.5,
+        "end": 22.666667
+      },
+      "purpose_ids": [
+        "reveal",
+        "fun"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让观众相信自己就在现场，再用过大的手指改变画面尺度，把回忆交给现在的人。"
+      },
+      "observation": "桌面与人物起初铺满画面，后退才看见黑边、进度条和屏幕支架。",
+      "understanding": "先让观众相信自己就在现场，再用过大的手指改变画面尺度，把回忆交给现在的人。",
+      "scene": "回忆结束换时空",
+      "fun": "大手从右边点入，中央出现播放三角。人物变成屏内小画面，条纹衣服扫过镜头，转入手作桌。",
+      "visual_observations": {
+        "构图与空间": "桌面与人物起初铺满画面，后退才看见黑边、进度条和屏幕支架。",
+        "动效方式": "大手从右边点入，中央出现播放三角。人物变成屏内小画面，条纹衣服扫过镜头，转入手作桌。",
+        "运动节奏": "大手从右边点入，中央出现播放三角。人物变成屏内小画面，条纹衣服扫过镜头，转入手作桌。",
+        "转场与画面衔接": "大手从右边点入，中央出现播放三角。人物变成屏内小画面，条纹衣服扫过镜头，转入手作桌。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "UI 界面交互与弹窗反馈",
+        "因果工序、提问比对与反转揭晓",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "桌面与人物起初铺满画面，后退才看见黑边、进度条和屏幕支架。"
+      },
+      "search_aliases": [
+        "按停回忆",
+        "暂停出屏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/0641.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 19.5,
+        "end": 22.666667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c06",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c06",
+      "title": "手换招牌，楼还在原地",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:22.667–00:26.267",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 22.666667,
+        "end": 26.266667
+      },
+      "purpose_ids": [
+        "compare",
+        "fun"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "只换门头就把大公司和具体业务的关系演出来，楼的位置还为下一镜指路。"
+      },
+      "observation": "绿色刻度垫上，浅纸楼的外形没变，蓝标与红标轮流成为唯一变化点。",
+      "understanding": "只换门头就把大公司和具体业务的关系演出来，楼的位置还为下一镜指路。",
+      "scene": "交代机构与项目",
+      "fun": "先从整桌靠近纸楼，手从左边递来窄条盖住字节标识，露出今日头条。",
+      "visual_observations": {
+        "视觉风格": "绿色刻度垫上，浅纸楼的外形没变，蓝标与红标轮流成为唯一变化点。",
+        "材质与纹理": "绿色刻度垫上，浅纸楼的外形没变，蓝标与红标轮流成为唯一变化点。",
+        "构图与空间": "绿色刻度垫上，浅纸楼的外形没变，蓝标与红标轮流成为唯一变化点。",
+        "动效方式": "先从整桌靠近纸楼，手从左边递来窄条盖住字节标识，露出今日头条。",
+        "文字与图形设计": "绿色刻度垫上，浅纸楼的外形没变，蓝标与红标轮流成为唯一变化点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "纸艺折痕与立体手工质感",
+        "俯视/桌面台面与微缩空间",
+        "实拍联动与局部夸张变形",
+        "身份、物件与价格标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "绿色刻度垫上，浅纸楼的外形没变，蓝标与红标轮流成为唯一变化点。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/0775.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 22.666667,
+        "end": 26.266667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c07",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c07",
+      "title": "工牌比人还抢眼",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:26.267–00:28.667",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 26.266667,
+        "end": 28.666667
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "短暂的空位让人看得出证件真的换过，人物不动更能突出岗位变化。"
+      },
+      "observation": "人像沿轮廓裁切，白色挂绳和宽证件占去大半个上身。",
+      "understanding": "短暂的空位让人看得出证件真的换过，人物不动更能突出岗位变化。",
+      "scene": "同一人换岗位",
+      "fun": "纸楼退到左边，人物来到中央。手先取下胸牌，短暂停在空胸前，再挂上另一张。",
+      "visual_observations": {
+        "视觉风格": "人像沿轮廓裁切，白色挂绳和宽证件占去大半个上身。",
+        "人物与物件造型": "人像沿轮廓裁切，白色挂绳和宽证件占去大半个上身。",
+        "文字与图形设计": "人像沿轮廓裁切，白色挂绳和宽证件占去大半个上身。",
+        "光影处理": "人像沿轮廓裁切，白色挂绳和宽证件占去大半个上身。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "文字与图形设计",
+        "光影处理"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "实拍抠像与拼贴组合",
+        "信息元件物件化与局部放大",
+        "身份、物件与价格标签",
+        "平面贴纸与物件投影质感"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "人像沿轮廓裁切，白色挂绳和宽证件占去大半个上身。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/0807.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 26.266667,
+        "end": 28.666667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c08",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c08",
+      "title": "三个月后，一只口罩改了故事",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:28.667–00:31.533",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 28.666667,
+        "end": 31.533333
+      },
+      "purpose_ids": [
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "时间跨度交给翻页，生活发生什么变化只用一个物件回答。"
+      },
+      "observation": "日历纸盖住绿垫，半身剪影落在浅色格纸上，口罩是独立白片。",
+      "understanding": "时间跨度交给翻页，生活发生什么变化只用一个物件回答。",
+      "scene": "交代外部变化",
+      "fun": "页边从上方盖入，月表连过几张。背景清空，手指将白片对准嘴鼻，松开后停住。",
+      "visual_observations": {
+        "视觉风格": "日历纸盖住绿垫，半身剪影落在浅色格纸上，口罩是独立白片。",
+        "人物与物件造型": "日历纸盖住绿垫，半身剪影落在浅色格纸上，口罩是独立白片。",
+        "动效方式": "页边从上方盖入，月表连过几张。背景清空，手指将白片对准嘴鼻，松开后停住。",
+        "运动节奏": "页边从上方盖入，月表连过几张。背景清空，手指将白片对准嘴鼻，松开后停住。",
+        "转场与画面衔接": "页边从上方盖入，月表连过几张。背景清空，手指将白片对准嘴鼻，松开后停住。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "真实物件特写与线索道具",
+        "遮罩洗画、翻页与粒子爆发",
+        "因果工序、提问比对与反转揭晓",
+        "物件遮挡与遮罩擦除"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "日历纸盖住绿垫，半身剪影落在浅色格纸上，口罩是独立白片。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/0939.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 28.666667,
+        "end": 31.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c09",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c09",
+      "title": "房间不动，用五种光色切换居家生活",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:31.533–00:36.067",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 31.533333,
+        "end": 36.066667
+      },
+      "purpose_ids": [
+        "introduce",
+        "compare"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "房间轮廓一直在，观众读成同一个人反复过日子。先读标题，后看色彩变化，两件事不用抢时间。"
+      },
+      "observation": "正顶视书桌占中心，巨大的浅黄 WFH 横跨房间，英文小字压在下沿。",
+      "understanding": "房间轮廓一直在，观众读成同一个人反复过日子。先读标题，后看色彩变化，两件事不用抢时间。",
+      "scene": "表现日复一日",
+      "fun": "大字停约 1.1 秒后清掉。桌面朝向与人物位置跳变，橙、蓝、紫、暖红、浅亮五段各约 0.4 秒。",
+      "visual_observations": {
+        "配色": "正顶视书桌占中心，巨大的浅黄 WFH 横跨房间，英文小字压在下沿。",
+        "运动节奏": "大字停约 1.1 秒后清掉。桌面朝向与人物位置跳变，橙、蓝、紫、暖红、浅亮五段各约 0.4 秒。",
+        "文字与图形设计": "正顶视书桌占中心，巨大的浅黄 WFH 横跨房间，英文小字压在下沿。",
+        "镜头运动": "大字停约 1.1 秒后清掉。桌面朝向与人物位置跳变，橙、蓝、紫、暖红、浅亮五段各约 0.4 秒。",
+        "转场与画面衔接": "大字停约 1.1 秒后清掉。桌面朝向与人物位置跳变，橙、蓝、紫、暖红、浅亮五段各约 0.4 秒。"
+      },
+      "dimensions": [
+        "配色",
+        "运动节奏",
+        "文字与图形设计",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "冷暖与明暗情绪对照",
+        "镜内重复与逐次递进",
+        "章节体系、列表导航与片名大字",
+        "广角、俯拍与特色视角",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "正顶视书桌占中心，巨大的浅黄 WFH 横跨房间，英文小字压在下沿。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/0997.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 31.533333,
+        "end": 36.066667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c10",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c10",
+      "title": "认真做饭，三张糊锅照拆台",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:41.633–00:47.533",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 41.633333,
+        "end": 47.533333
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "认真准备占了五秒多，拆台只用约 0.6 秒。底下还看得见成功的那颗蛋，反差才成立。"
+      },
+      "observation": "前段是冰箱内侧、蓝火、透亮蛋黄，后段小照片在上方两角和下方中央围成三角。",
+      "understanding": "认真准备占了五秒多，拆台只用约 0.6 秒。底下还看得见成功的那颗蛋，反差才成立。",
+      "scene": "自信叙述被证据拆穿",
+      "fun": "蛋黄落稳后，46.93 秒左上先亮失败照，47.13 秒右上跟进，47.23 秒第三张压到下方，47.53 秒一起切走。",
+      "visual_observations": {
+        "视觉风格": "前段是冰箱内侧、蓝火、透亮蛋黄，后段小照片在上方两角和下方中央围成三角。",
+        "构图与空间": "前段是冰箱内侧、蓝火、透亮蛋黄，后段小照片在上方两角和下方中央围成三角。",
+        "动效方式": "蛋黄落稳后，46.93 秒左上先亮失败照，47.13 秒右上跟进，47.23 秒第三张压到下方，47.53 秒一起切走。",
+        "运动节奏": "蛋黄落稳后，46.93 秒左上先亮失败照，47.13 秒右上跟进，47.23 秒第三张压到下方，47.53 秒一起切走。",
+        "整体审美气质": "认真准备占了五秒多，拆台只用约 0.6 秒。底下还看得见成功的那颗蛋，反差才成立。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "多格网格、三联与照片墙",
+        "图卡与元素错峰逐项入场",
+        "因果工序、提问比对与反转揭晓",
+        "轻松自嘲、喜剧与年轻综艺感"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "前段是冰箱内侧、蓝火、透亮蛋黄，后段小照片在上方两角和下方中央围成三角。"
+      },
+      "search_aliases": [
+        "糊锅翻车",
+        "糊锅拆台",
+        "失败照拆台"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/1424.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 41.633333,
+        "end": 47.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c11",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c11",
+      "title": "消息一条条遮住脸",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:47.533–00:50.767",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 47.533333,
+        "end": 50.766667
+      },
+      "purpose_ids": [
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "压力来自可用空间越来越少。保留透出来的眼神，观众能同时看懂消息和人的负担。"
+      },
+      "observation": "冷蓝墙面和眼镜反光衬出灰色通知，右侧图标对齐，提示卡半透明。",
+      "understanding": "压力来自可用空间越来越少。保留透出来的眼神，观众能同时看懂消息和人的负担。",
+      "scene": "表现事情越堆越多",
+      "fun": "先留一张干净的人脸，通知自上而下增至六条，先压额头再过眼镜，人物仍在后面，下一刀整组消失。",
+      "visual_observations": {
+        "视觉风格": "冷蓝墙面和眼镜反光衬出灰色通知，右侧图标对齐，提示卡半透明。",
+        "动效方式": "先留一张干净的人脸，通知自上而下增至六条，先压额头再过眼镜，人物仍在后面，下一刀整组消失。",
+        "运动节奏": "先留一张干净的人脸，通知自上而下增至六条，先压额头再过眼镜，人物仍在后面，下一刀整组消失。",
+        "文字与图形设计": "冷蓝墙面和眼镜反光衬出灰色通知，右侧图标对齐，提示卡半透明。",
+        "镜头运动": "先留一张干净的人脸，通知自上而下增至六条，先压额头再过眼镜，人物仍在后面，下一刀整组消失。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "UI 界面交互与弹窗反馈",
+        "镜内重复与逐次递进",
+        "非文字图标与界面框元素",
+        "固定机位（静候主体与局部动作）"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "冷蓝墙面和眼镜反光衬出灰色通知，右侧图标对齐，提示卡半透明。"
+      },
+      "search_aliases": [
+        "通知遮脸",
+        "消息轰炸"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/1517.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 47.533333,
+        "end": 50.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c12",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c12",
+      "title": "翻开履历，右页开始播放",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:50.767–00:56.367",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 50.766667,
+        "end": 56.366667
+      },
+      "purpose_ids": [
+        "introduce",
+        "process"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一页既像履历又能播作品，省去了重新介绍每一条旧片的时间。"
+      },
+      "observation": "左页的头像、简历和便签先出现，活页环和撕纸白边把右页围成小银幕。",
+      "understanding": "同一页既像履历又能播作品，省去了重新介绍每一条旧片的时间。",
+      "scene": "介绍过往作品",
+      "fun": "横向经过装订线，纸口内出现街头画面，弹唱、捧脸和室内片段轮换，纸边持续留在外层。",
+      "visual_observations": {
+        "视觉风格": "左页的头像、简历和便签先出现，活页环和撕纸白边把右页围成小银幕。",
+        "材质与纹理": "左页的头像、简历和便签先出现，活页环和撕纸白边把右页围成小银幕。",
+        "构图与空间": "左页的头像、简历和便签先出现，活页环和撕纸白边把右页围成小银幕。",
+        "转场与画面衔接": "横向经过装订线，纸口内出现街头画面，弹唱、捧脸和室内片段轮换，纸边持续留在外层。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "构图与空间",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "杂志画册与白边相册",
+        "纸张颗粒、笔刷与撕边网点",
+        "前中后景遮挡与框式构图",
+        "固定框/设备内替换画面"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "左页的头像、简历和便签先出现，活页环和撕纸白边把右页围成小银幕。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/1604.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 50.766667,
+        "end": 56.366667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c13",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c13",
+      "title": "术语全挤在彩球上",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:56.367–00:59.333",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 56.366667,
+        "end": 59.333333
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "看不全每一个字也能感到名词太多，适合表达刚接触一个行业时的困惑。"
+      },
+      "observation": "粉橘、蓝绿、浅紫球体挤满画面，短黑字贴着球面弯曲。",
+      "understanding": "看不全每一个字也能感到名词太多，适合表达刚接触一个行业时的困惑。",
+      "scene": "术语过载",
+      "fun": "彩球先滚入堆满，前排随后多出几组术语，遮挡随滚动发生变化。",
+      "visual_observations": {
+        "人物与物件造型": "粉橘、蓝绿、浅紫球体挤满画面，短黑字贴着球面弯曲。",
+        "配色": "粉橘、蓝绿、浅紫球体挤满画面，短黑字贴着球面弯曲。",
+        "动效方式": "彩球先滚入堆满，前排随后多出几组术语，遮挡随滚动发生变化。",
+        "整体审美气质": "看不全每一个字也能感到名词太多，适合表达刚接触一个行业时的困惑。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "动效方式",
+        "整体审美气质"
+      ],
+      "methods": [
+        "超现实物件隐喻与道具化",
+        "高饱和撞色与活泼广告色",
+        "实拍联动与局部夸张变形",
+        "俏皮奇想与手工拼贴童趣"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "粉橘、蓝绿、浅紫球体挤满画面，短黑字贴着球面弯曲。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/1768.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 56.366667,
+        "end": 59.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c14",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c14",
+      "title": "摊手才给出任务",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "00:59.333–01:01.733",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 59.333333,
+        "end": 61.733333
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "上一镜很多术语，这一镜只剩一个具体任务，数量落差就是笑点。"
+      },
+      "observation": "握拳在画面中下部，背景文件失焦，展开后黑字顺着掌纹。",
+      "understanding": "上一镜很多术语，这一镜只剩一个具体任务，数量落差就是笑点。",
+      "scene": "揭晓真正要做的事",
+      "fun": "先把握紧的拳头递到镜前，指头松开后“剪视频”留在掌中，保持约一秒。",
+      "visual_observations": {
+        "人物与物件造型": "握拳在画面中下部，背景文件失焦，展开后黑字顺着掌纹。",
+        "运动节奏": "先把握紧的拳头递到镜前，指头松开后“剪视频”留在掌中，保持约一秒。",
+        "文字与图形设计": "握拳在画面中下部，背景文件失焦，展开后黑字顺着掌纹。",
+        "镜头运动": "先把握紧的拳头递到镜前，指头松开后“剪视频”留在掌中，保持约一秒。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "因果工序、提问比对与反转揭晓",
+        "手写旁注与综艺趣味花字",
+        "焦点切换与景深变化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "握拳在画面中下部，背景文件失焦，展开后黑字顺着掌纹。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/1845.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 59.333333,
+        "end": 61.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c15",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c15",
+      "title": "写不出来，就让笔和纸演一遍",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "01:01.733–01:07.867",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 61.733333,
+        "end": 67.866667
+      },
+      "purpose_ids": [
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "本该写下来的文字被纸团代替，观众在看见电脑之前已经知道第一种办法失败了。"
+      },
+      "observation": "橙色任务纸、黑笔、白纸团轮换，人物在左，电脑在右。",
+      "understanding": "本该写下来的文字被纸团代替，观众在看见电脑之前已经知道第一种办法失败了。",
+      "scene": "呈现创作卡顿",
+      "fun": "文案写作四字先落桌，笔杆占住中轴，纸被揉皱。拉回桌前人物停笔，视野向右越过空桌，露出电脑。",
+      "visual_observations": {
+        "人物与物件造型": "橙色任务纸、黑笔、白纸团轮换，人物在左，电脑在右。",
+        "构图与空间": "橙色任务纸、黑笔、白纸团轮换，人物在左，电脑在右。",
+        "运动节奏": "文案写作四字先落桌，笔杆占住中轴，纸被揉皱。拉回桌前人物停笔，视野向右越过空桌，露出电脑。",
+        "镜头运动": "文案写作四字先落桌，笔杆占住中轴，纸被揉皱。拉回桌前人物停笔，视野向右越过空桌，露出电脑。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "运动节奏",
+        "镜头运动"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "俯视/桌面台面与微缩空间",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "跟拍、平移与俯仰缓移"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "橙色任务纸、黑笔、白纸团轮换，人物在左，电脑在右。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/1930.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 61.733333,
+        "end": 67.866667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c16",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c16",
+      "title": "翻书翻到眼睛里",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "01:07.867–01:14.233",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 67.866667,
+        "end": 74.233333
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "镜头从外面的书进入人的视野，几次叠印让抽象的吸收过程有形。"
+      },
+      "observation": "紫色书封挡住下半脸，眼睛放大占画框，界面淡层覆盖瞳孔。",
+      "understanding": "镜头从外面的书进入人的视野，几次叠印让抽象的吸收过程有形。",
+      "scene": "学习与内化",
+      "fun": "书页靠近后露出读者，虚焦转到单眼。知识库一项变蓝，页面和眼睛交替重叠，最后眼睛重新清晰。",
+      "visual_observations": {
+        "构图与空间": "紫色书封挡住下半脸，眼睛放大占画框，界面淡层覆盖瞳孔。",
+        "运动节奏": "书页靠近后露出读者，虚焦转到单眼。知识库一项变蓝，页面和眼睛交替重叠，最后眼睛重新清晰。",
+        "转场与画面衔接": "书页靠近后露出读者，虚焦转到单眼。知识库一项变蓝，页面和眼睛交替重叠，最后眼睛重新清晰。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实景叠合资料/地图/历史图",
+        "因果工序、提问比对与反转揭晓",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "紫色书封挡住下半脸，眼睛放大占画框，界面淡层覆盖瞳孔。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/2212.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 67.866667,
+        "end": 74.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c17",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c17",
+      "title": "五秒拆出从看书到剪片的工序",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "01:14.233–01:19.367",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 74.233333,
+        "end": 79.366667
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众能按顺序复述动作，就能相信这一段在讲技能积累。"
+      },
+      "observation": "书堆、相机和剪辑界面都裁到只剩一个可辨动作，深底衬白指针与红曲线。",
+      "understanding": "观众能按顺序复述动作，就能相信这一段在讲技能积累。",
+      "scene": "压缩学习过程",
+      "fun": "前面约半秒换一次学习动作，后半段切到镜头刻度、监看、分割、拖片段和调曲线，每步约 0.3 至 0.5 秒。",
+      "visual_observations": {
+        "人物与物件造型": "书堆、相机和剪辑界面都裁到只剩一个可辨动作，深底衬白指针与红曲线。",
+        "动效方式": "前面约半秒换一次学习动作，后半段切到镜头刻度、监看、分割、拖片段和调曲线，每步约 0.3 至 0.5 秒。",
+        "运动节奏": "前面约半秒换一次学习动作，后半段切到镜头刻度、监看、分割、拖片段和调曲线，每步约 0.3 至 0.5 秒。",
+        "文字与图形设计": "书堆、相机和剪辑界面都裁到只剩一个可辨动作，深底衬白指针与红曲线。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "UI 界面交互与弹窗反馈",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "非文字图标与界面框元素"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "书堆、相机和剪辑界面都裁到只剩一个可辨动作，深底衬白指针与红曲线。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/2319.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 74.233333,
+        "end": 79.366667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c18",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c18",
+      "title": "屏幕里的反馈跑到房间上方",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "01:19.367–01:25.167",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 79.366667,
+        "end": 85.166667
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物的位置一直变，反馈却跟到每个房间。三刀只需各读一个新图标。"
+      },
+      "observation": "屏内操作切成三个房间角度，红心、蓝人、绿消息都贴在上沿，红角标统一。",
+      "understanding": "人物的位置一直变，反馈却跟到每个房间。三刀只需各读一个新图标。",
+      "scene": "表现发布后的反馈",
+      "fun": "先看选片和手机页面，切到仰角人物后出现一颗心。换到床边添人形，换俯角再添消息，旧图标始终保留。",
+      "visual_observations": {
+        "视觉风格": "屏内操作切成三个房间角度，红心、蓝人、绿消息都贴在上沿，红角标统一。",
+        "动效方式": "先看选片和手机页面，切到仰角人物后出现一颗心。换到床边添人形，换俯角再添消息，旧图标始终保留。",
+        "运动节奏": "先看选片和手机页面，切到仰角人物后出现一颗心。换到床边添人形，换俯角再添消息，旧图标始终保留。",
+        "文字与图形设计": "屏内操作切成三个房间角度，红心、蓝人、绿消息都贴在上沿，红角标统一。",
+        "转场与画面衔接": "先看选片和手机页面，切到仰角人物后出现一颗心。换到床边添人形，换俯角再添消息，旧图标始终保留。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "图卡与元素错峰逐项入场",
+        "镜内重复与逐次递进",
+        "非文字图标与界面框元素",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "屏内操作切成三个房间角度，红心、蓝人、绿消息都贴在上沿，红角标统一。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/2553.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 79.366667,
+        "end": 85.166667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c19",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c19",
+      "title": "散字拼成第三章，窗帘打开",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "01:25.167–01:28.633",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 85.166667,
+        "end": 88.633333
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "标题在动作开始前读完，开帘这个日常动作顺势打开下一章。"
+      },
+      "observation": "浅黄疏排字母跨过软帘与斜胶片，人物背影正对两帘接缝。",
+      "understanding": "标题在动作开始前读完，开帘这个日常动作顺势打开下一章。",
+      "scene": "进入新阶段",
+      "fun": "零散字母先露头，切到人站在窗前时 Chapter 3 已完整。双手向两侧拉开，随后切到透亮树叶。",
+      "visual_observations": {
+        "动效方式": "零散字母先露头，切到人站在窗前时 Chapter 3 已完整。双手向两侧拉开，随后切到透亮树叶。",
+        "文字与图形设计": "浅黄疏排字母跨过软帘与斜胶片，人物背影正对两帘接缝。",
+        "光影处理": "浅黄疏排字母跨过软帘与斜胶片，人物背影正对两帘接缝。",
+        "转场与画面衔接": "零散字母先露头，切到人站在窗前时 Chapter 3 已完整。双手向两侧拉开，随后切到透亮树叶。"
+      },
+      "dimensions": [
+        "动效方式",
+        "文字与图形设计",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "文字拆解、展开与局部变形",
+        "章节体系、列表导航与片名大字",
+        "自然光影、逆光与氛围光晕",
+        "物件遮挡与遮罩擦除"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "浅黄疏排字母跨过软帘与斜胶片，人物背影正对两帘接缝。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/2579.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 85.166667,
+        "end": 88.633333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c20",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c20",
+      "title": "把编辑菜单贴在犹豫的脸上",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "01:31.833–01:37.833",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 91.833333,
+        "end": 97.833333
+      },
+      "purpose_ids": [
+        "fun",
+        "explain"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把通常属于文字的编辑操作挪到人的脸上，反复修改的犹豫就能看见。"
+      },
+      "observation": "紫蓝正面人像叠着放大的标题输入页，黑色横条落在眼镜位置。",
+      "understanding": "把通常属于文字的编辑操作挪到人的脸上，反复修改的犹豫就能看见。",
+      "scene": "把内心戏变成界面动作",
+      "fun": "手停在纸上，转到捂嘴的人，作品描述框出现。切回人脸，编辑菜单横过眼睛、消失又闪回。",
+      "visual_observations": {
+        "视觉风格": "紫蓝正面人像叠着放大的标题输入页，黑色横条落在眼镜位置。",
+        "动效方式": "手停在纸上，转到捂嘴的人，作品描述框出现。切回人脸，编辑菜单横过眼睛、消失又闪回。",
+        "运动节奏": "手停在纸上，转到捂嘴的人，作品描述框出现。切回人脸，编辑菜单横过眼睛、消失又闪回。",
+        "整体审美气质": "把通常属于文字的编辑操作挪到人的脸上，反复修改的犹豫就能看见。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "UI 界面交互与弹窗反馈",
+        "实拍反应与花字/空镜对切",
+        "轻松自嘲、喜剧与年轻综艺感"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "紫蓝正面人像叠着放大的标题输入页，黑色横条落在眼镜位置。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/2890.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 91.833333,
+        "end": 97.833333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c21",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c21",
+      "title": "资料页短暂遮住舞台",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "01:37.833–01:40.533",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 97.833333,
+        "end": 100.533333
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一个舞台前后相接，插页像补充证据，观众不必重新找人物。"
+      },
+      "observation": "紫调舞台边缘仍可见，白表格略有倾角，黄色底纹圈出少数字。",
+      "understanding": "同一个舞台前后相接，插页像补充证据，观众不必重新找人物。",
+      "scene": "短暂补资料",
+      "fun": "舞台先露约 0.3 秒，斜表格从一张变几张，居中的一张接管，约 1.2 秒后整组撤下回到表演。",
+      "visual_observations": {
+        "构图与空间": "紫调舞台边缘仍可见，白表格略有倾角，黄色底纹圈出少数字。",
+        "动效方式": "舞台先露约 0.3 秒，斜表格从一张变几张，居中的一张接管，约 1.2 秒后整组撤下回到表演。",
+        "运动节奏": "舞台先露约 0.3 秒，斜表格从一张变几张，居中的一张接管，约 1.2 秒后整组撤下回到表演。",
+        "转场与画面衔接": "舞台先露约 0.3 秒，斜表格从一张变几张，居中的一张接管，约 1.2 秒后整组撤下回到表演。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实景叠合资料/地图/历史图",
+        "图卡与元素错峰逐项入场",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "紫调舞台边缘仍可见，白表格略有倾角，黄色底纹圈出少数字。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/2963.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 97.833333,
+        "end": 100.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c22",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c22",
+      "title": "每次换风格都留同一圈黑边",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "01:40.533–01:47.567",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 100.533333,
+        "end": 107.566667
+      },
+      "purpose_ids": [
+        "compare",
+        "fun"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "画风换得很快，外框告诉观众它们都属于同一组作品。"
+      },
+      "observation": "圆角暗框统一了扁平插画、夜空动画、举牌实拍、彩色抠像和线稿。",
+      "understanding": "画风换得很快，外框告诉观众它们都属于同一组作品。",
+      "scene": "展示不同风格的作品",
+      "fun": "开头动画有时间做旋转变形，后面让举牌、贴图、线条小人各完成一个短动作就换。",
+      "visual_observations": {
+        "材质与纹理": "圆角暗框统一了扁平插画、夜空动画、举牌实拍、彩色抠像和线稿。",
+        "构图与空间": "圆角暗框统一了扁平插画、夜空动画、举牌实拍、彩色抠像和线稿。",
+        "动效方式": "开头动画有时间做旋转变形，后面让举牌、贴图、线条小人各完成一个短动作就换。",
+        "运动节奏": "开头动画有时间做旋转变形，后面让举牌、贴图、线条小人各完成一个短动作就换。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "methods": [
+        "多媒介拼贴混搭与撕裂层",
+        "前中后景遮挡与框式构图",
+        "固定模板换项、分支与流程运转",
+        "动作快切、静态闪切与剪辑节奏对照"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "圆角暗框统一了扁平插画、夜空动画、举牌实拍、彩色抠像和线稿。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/3135.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 100.533333,
+        "end": 107.566667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c23",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c23",
+      "title": "第一集还没动，版本号已经到三",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "01:57.633–02:04.233",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 117.633333,
+        "end": 124.233333
+      },
+      "purpose_ids": [
+        "fun",
+        "process"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "第一集一直没变，只有版本号在走。中间插人的反应，才知道每次更换都花了力气。"
+      },
+      "observation": "灰白文档与黑色废纸篓界面轮换，人物在冷暖双色背景前正对屏幕。",
+      "understanding": "第一集一直没变，只有版本号在走。中间插人的反应，才知道每次更换都花了力气。",
+      "scene": "表现反复返工",
+      "fun": "第一集标题刚出来就切按键，文件被拖入废纸篓。人从托脸变成抓头，随后 V1、V2、V3 在近似位置更替。",
+      "visual_observations": {
+        "动效方式": "第一集标题刚出来就切按键，文件被拖入废纸篓。人从托脸变成抓头，随后 V1、V2、V3 在近似位置更替。",
+        "运动节奏": "第一集标题刚出来就切按键，文件被拖入废纸篓。人从托脸变成抓头，随后 V1、V2、V3 在近似位置更替。",
+        "文字与图形设计": "灰白文档与黑色废纸篓界面轮换，人物在冷暖双色背景前正对屏幕。",
+        "转场与画面衔接": "第一集标题刚出来就切按键，文件被拖入废纸篓。人从托脸变成抓头，随后 V1、V2、V3 在近似位置更替。"
+      },
+      "dimensions": [
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "UI 界面交互与弹窗反馈",
+        "镜内重复与逐次递进",
+        "实拍反应与花字/空镜对切",
+        "对举短词、判断符号与文字改写",
+        "固定框/设备内替换画面"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "灰白文档与黑色废纸篓界面轮换，人物在冷暖双色背景前正对屏幕。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/3666.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 117.633333,
+        "end": 124.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c24",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c24",
+      "title": "把拍摄现场当成过程证据",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "02:04.233–02:10.433",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 124.233333,
+        "end": 130.433333
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "场记式的旁观角度交代一条成片背后需要哪些人和步骤。"
+      },
+      "observation": "前景机背、办公室通道、几个人围住的相机和摄影灯形成四种深度。",
+      "understanding": "场记式的旁观角度交代一条成片背后需要哪些人和步骤。",
+      "scene": "交代幕后分工",
+      "fun": "从机背后看演员，退到过道交代人群，切近看回放，再让灯架和白棚完整露出，最后回到电脑。",
+      "visual_observations": {
+        "人物与物件造型": "前景机背、办公室通道、几个人围住的相机和摄影灯形成四种深度。",
+        "构图与空间": "前景机背、办公室通道、几个人围住的相机和摄影灯形成四种深度。",
+        "运动节奏": "从机背后看演员，退到过道交代人群，切近看回放，再让灯架和白棚完整露出，最后回到电脑。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "运动节奏"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "前中后景遮挡与框式构图",
+        "动作快切、静态闪切与剪辑节奏对照"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "前景机背、办公室通道、几个人围住的相机和摄影灯形成四种深度。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/3827.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 124.233333,
+        "end": 130.433333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c25",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c25",
+      "title": "先演给你看，再缩回手机里",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "02:10.433–02:17.533",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 130.433333,
+        "end": 137.533333
+      },
+      "purpose_ids": [
+        "reveal",
+        "process"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先看内容再看播放载体，观众能分清表演本身和整组作品的关系。"
+      },
+      "observation": "同一个短剧人物先占满横幅，随后竖屏居中，背景柔焦，外框稳定。",
+      "understanding": "先看内容再看播放载体，观众能分清表演本身和整组作品的关系。",
+      "scene": "从示例过渡到作品数量",
+      "fun": "正面交代人物，切夸张表情和双人表演。下一刀手机已直立在手里，屏幕里连续切换作品。",
+      "visual_observations": {
+        "构图与空间": "同一个短剧人物先占满横幅，随后竖屏居中，背景柔焦，外框稳定。",
+        "动效方式": "正面交代人物，切夸张表情和双人表演。下一刀手机已直立在手里，屏幕里连续切换作品。",
+        "转场与画面衔接": "正面交代人物，切夸张表情和双人表演。下一刀手机已直立在手里，屏幕里连续切换作品。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "固定模板换项、分支与流程运转",
+        "固定框/设备内替换画面"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "同一个短剧人物先占满横幅，随后竖屏居中，背景柔焦，外框稳定。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/4055.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c25",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c25",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c25",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 130.433333,
+        "end": 137.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c26",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c26",
+      "title": "从工作搭档到牵手，只移动一张纸片",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "02:17.533–02:25.467",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 137.533333,
+        "end": 145.466667
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "角色没变，关系变了。纸片只移动一小段，观众比下一句说明更早读懂了关系。"
+      },
+      "observation": "会议室投影前男生在右，绿垫上男生纸片仍在右。两只手在中间相接，落日窗框再包住两人。",
+      "understanding": "角色没变，关系变了。纸片只移动一小段，观众比下一句说明更早读懂了关系。",
+      "scene": "搭档关系发生变化",
+      "fun": "先给工作现场。男生纸片单独停住，手从左下推入女生，接上伸出的手，操作的手退出。留住牵手，再切真人剪影。",
+      "visual_observations": {
+        "视觉风格": "会议室投影前男生在右，绿垫上男生纸片仍在右。两只手在中间相接，落日窗框再包住两人。",
+        "人物与物件造型": "会议室投影前男生在右，绿垫上男生纸片仍在右。两只手在中间相接，落日窗框再包住两人。",
+        "运动节奏": "先给工作现场。男生纸片单独停住，手从左下推入女生，接上伸出的手，操作的手退出。留住牵手，再切真人剪影。",
+        "整体审美气质": "角色没变，关系变了。纸片只移动一小段，观众比下一句说明更早读懂了关系。",
+        "转场与画面衔接": "先给工作现场。男生纸片单独停住，手从左下推入女生，接上伸出的手，操作的手退出。留住牵手，再切真人剪影。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "运动节奏",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "实拍抠像与拼贴组合",
+        "因果工序、提问比对与反转揭晓",
+        "浪漫抒情与精致平面设计感",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "会议室投影前男生在右，绿垫上男生纸片仍在右。两只手在中间相接，落日窗框再包住两人。"
+      },
+      "search_aliases": [
+        "纸片牵手",
+        "纸片人牵手",
+        "关系变化"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/4264.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c26",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c26",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c26",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 137.533333,
+        "end": 145.466667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c27",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c27",
+      "title": "一个房间里同时过三种生活",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "02:25.467–02:30.933",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 145.466667,
+        "end": 150.933333
+      },
+      "purpose_ids": [
+        "explain",
+        "fun"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一空间容纳多种状态，观众不用记时间表也能看懂生活有多满。"
+      },
+      "observation": "高处俯看客厅，右下圆桌、后方沙发和左侧地板互不挡住。",
+      "understanding": "同一空间容纳多种状态，观众不用记时间表也能看懂生活有多满。",
+      "scene": "一个人的多重日常",
+      "fun": "桌前的人先独自工作，随后左边出现清扫身影，后方又有人在沙发旁活动。三个区域并行数秒。",
+      "visual_observations": {
+        "人物与物件造型": "高处俯看客厅，右下圆桌、后方沙发和左侧地板互不挡住。",
+        "构图与空间": "高处俯看客厅，右下圆桌、后方沙发和左侧地板互不挡住。",
+        "动效方式": "桌前的人先独自工作，随后左边出现清扫身影，后方又有人在沙发旁活动。三个区域并行数秒。",
+        "镜头运动": "桌前的人先独自工作，随后左边出现清扫身影，后方又有人在沙发旁活动。三个区域并行数秒。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "镜头运动"
+      ],
+      "methods": [
+        "超现实物件隐喻与道具化",
+        "前中后景遮挡与框式构图",
+        "实拍联动与局部夸张变形",
+        "广角、俯拍与特色视角"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "高处俯看客厅，右下圆桌、后方沙发和左侧地板互不挡住。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/4398.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c27",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c27",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c27",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 145.466667,
+        "end": 150.933333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c28",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c28",
+      "title": "从调色界面进入两个人的旅行",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "02:30.933–02:36.133",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 150.933333,
+        "end": 156.133333
+      },
+      "purpose_ids": [
+        "process",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前面展示怎么做，最后让观众直接进入做出来的生活片段。两个人的左右关系帮助跨过屏幕边缘。"
+      },
+      "observation": "镜头开关、青色时码、调色控件逐个被放大，监看窗里一对人脸左右并排。",
+      "understanding": "前面展示怎么做，最后让观众直接进入做出来的生活片段。两个人的左右关系帮助跨过屏幕边缘。",
+      "scene": "从工作转到生活",
+      "fun": "从拨档切到走动的数字和曲线，再露出整个软件。画面逐步放大到笑脸，叠过另一组笑脸，最后切到户外。",
+      "visual_observations": {
+        "动效方式": "从拨档切到走动的数字和曲线，再露出整个软件。画面逐步放大到笑脸，叠过另一组笑脸，最后切到户外。",
+        "运动节奏": "从拨档切到走动的数字和曲线，再露出整个软件。画面逐步放大到笑脸，叠过另一组笑脸，最后切到户外。",
+        "转场与画面衔接": "从拨档切到走动的数字和曲线，再露出整个软件。画面逐步放大到笑脸，叠过另一组笑脸，最后切到户外。"
+      },
+      "dimensions": [
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "UI 界面交互与弹窗反馈",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "镜头开关、青色时码、调色控件逐个被放大，监看窗里一对人脸左右并排。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/4618.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c28",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c28",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c28",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 150.933333,
+        "end": 156.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c29",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c29",
+      "title": "先牵手，再把视线交给烟花",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "02:36.133–02:44.533",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 156.133333,
+        "end": 164.533333
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前半靠接触把地点串起来，后半补上两人看见景色时的反应。"
+      },
+      "observation": "双人围桌、秋千和海岸沿横向展开，末段从背对观众变成迎面近景。",
+      "understanding": "前半靠接触把地点串起来，后半补上两人看见景色时的反应。",
+      "scene": "旅行回忆保留人物感",
+      "fun": "隔桌伸手接到秋千上的牵手，多处地点快速轮换。夜景先留背影和烟花，再切红光照亮的笑脸。",
+      "visual_observations": {
+        "配色": "双人围桌、秋千和海岸沿横向展开，末段从背对观众变成迎面近景。",
+        "运动节奏": "隔桌伸手接到秋千上的牵手，多处地点快速轮换。夜景先留背影和烟花，再切红光照亮的笑脸。",
+        "整体审美气质": "前半靠接触把地点串起来，后半补上两人看见景色时的反应。",
+        "转场与画面衔接": "隔桌伸手接到秋千上的牵手，多处地点快速轮换。夜景先留背影和烟花，再切红光照亮的笑脸。"
+      },
+      "dimensions": [
+        "配色",
+        "运动节奏",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "冷暖与明暗情绪对照",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "浪漫抒情与精致平面设计感",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "双人围桌、秋千和海岸沿横向展开，末段从背对观众变成迎面近景。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/4734.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c29",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c29",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c29",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 156.133333,
+        "end": 164.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c30",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c30",
+      "title": "竖照片从一秒一张加速到几帧一张",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "02:44.533–02:49.067",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 164.533333,
+        "end": 169.066667
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先慢到能认人，再快到只感到经历很多。最后多停一下，给下一段回到屋内留出口。"
+      },
+      "observation": "黑底中间统一竖幅，两人始终落在中间一列，两侧不做模糊填充。",
+      "understanding": "先慢到能认人，再快到只感到经历很多。最后多停一下，给下一段回到屋内留出口。",
+      "scene": "照片多但时间短",
+      "fun": "前三张分别占 30、24、24 帧。随后九张每张只留 4 至 6 帧，最后草地比心留 12 帧。",
+      "visual_observations": {
+        "视觉风格": "黑底中间统一竖幅，两人始终落在中间一列，两侧不做模糊填充。",
+        "动效方式": "前三张分别占 30、24、24 帧。随后九张每张只留 4 至 6 帧，最后草地比心留 12 帧。",
+        "运动节奏": "前三张分别占 30、24、24 帧。随后九张每张只留 4 至 6 帧，最后草地比心留 12 帧。",
+        "转场与画面衔接": "前三张分别占 30、24、24 帧。随后九张每张只留 4 至 6 帧，最后草地比心留 12 帧。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "杂志画册与白边相册",
+        "固定模板换项、分支与流程运转",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "固定框/设备内替换画面"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑底中间统一竖幅，两人始终落在中间一列，两侧不做模糊填充。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/5007.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c30",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c30",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c30",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 164.533333,
+        "end": 169.066667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c31",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c31",
+      "title": "笔尖换景，旧工牌有了新身份",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "02:53.267–02:58.133",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 173.266667,
+        "end": 178.133333
+      },
+      "purpose_ids": [
+        "reveal",
+        "fun"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前面换的是胸前证件，最后改的是整个人物的说明。观众用记住的道具理解新身份。"
+      },
+      "observation": "蓝笔尖始终靠近中轴，背景在虚焦桌面和格纸间更换。活页纸上出现前文的挂证人像。",
+      "understanding": "前面换的是胸前证件，最后改的是整个人物的说明。观众用记住的道具理解新身份。",
+      "scene": "旧人物获得新身份",
+      "fun": "笔尖从悬空到落纸，页沿快速扫过，旧工牌人像重新出现，下面多了“在职博主”。",
+      "visual_observations": {
+        "视觉风格": "蓝笔尖始终靠近中轴，背景在虚焦桌面和格纸间更换。活页纸上出现前文的挂证人像。",
+        "人物与物件造型": "蓝笔尖始终靠近中轴，背景在虚焦桌面和格纸间更换。活页纸上出现前文的挂证人像。",
+        "文字与图形设计": "蓝笔尖始终靠近中轴，背景在虚焦桌面和格纸间更换。活页纸上出现前文的挂证人像。",
+        "转场与画面衔接": "笔尖从悬空到落纸，页沿快速扫过，旧工牌人像重新出现，下面多了“在职博主”。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "真实物件特写与线索道具",
+        "身份、物件与价格标签",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝笔尖始终靠近中轴，背景在虚焦桌面和格纸间更换。活页纸上出现前文的挂证人像。"
+      },
+      "search_aliases": [
+        "工牌回扣",
+        "在职博主"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/5339.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c31",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c31",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c31",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 173.266667,
+        "end": 178.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c32",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c32",
+      "title": "建筑线条撑起最后一章",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "03:01.133–03:10.033",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 181.133333,
+        "end": 190.033333
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "地点已经清楚，留住标题、抽掉人物，观众得到一次重新观察工作环境的机会。"
+      },
+      "observation": "浅黄 Chapter 4 沿画面上方排开，门框、扶梯交叉线、平行斜线和螺旋楼梯依次占据中央。",
+      "understanding": "地点已经清楚，留住标题、抽掉人物，观众得到一次重新观察工作环境的机会。",
+      "scene": "离开熟悉地点前的停顿",
+      "fun": "人物横穿公司标牌后退出。入口到扶梯再到顶视楼梯，角度不断变，章名始终留在上边。",
+      "visual_observations": {
+        "构图与空间": "浅黄 Chapter 4 沿画面上方排开，门框、扶梯交叉线、平行斜线和螺旋楼梯依次占据中央。",
+        "文字与图形设计": "浅黄 Chapter 4 沿画面上方排开，门框、扶梯交叉线、平行斜线和螺旋楼梯依次占据中央。",
+        "镜头运动": "人物横穿公司标牌后退出。入口到扶梯再到顶视楼梯，角度不断变，章名始终留在上边。",
+        "转场与画面衔接": "人物横穿公司标牌后退出。入口到扶梯再到顶视楼梯，角度不断变，章名始终留在上边。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "文字与图形设计",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "章节体系、列表导航与片名大字",
+        "广角、俯拍与特色视角",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "浅黄 Chapter 4 沿画面上方排开，门框、扶梯交叉线、平行斜线和螺旋楼梯依次占据中央。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/5562.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c32",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c32",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c32",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 181.133333,
+        "end": 190.033333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c33",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c33",
+      "title": "刷卡以后，用开关串起一天",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "03:11.167–03:16.533",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 191.166667,
+        "end": 196.533333
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一个接一个开启的小动作把工作和生活放在同一条时间线上，月历又把它们接回开头。"
+      },
+      "observation": "闸机和手表的小亮屏之后是花洒、灶火和电脑，最后回到手写日历。",
+      "understanding": "一个接一个开启的小动作把工作和生活放在同一条时间线上，月历又把它们接回开头。",
+      "scene": "下班后的时间去了哪里",
+      "fun": "刷卡后表面亮起，水流、蓝火和暖灯接连启动。最后手在月历再添叉号。",
+      "visual_observations": {
+        "人物与物件造型": "闸机和手表的小亮屏之后是花洒、灶火和电脑，最后回到手写日历。",
+        "运动节奏": "刷卡后表面亮起，水流、蓝火和暖灯接连启动。最后手在月历再添叉号。",
+        "转场与画面衔接": "刷卡后表面亮起，水流、蓝火和暖灯接连启动。最后手在月历再添叉号。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "镜内重复与逐次递进",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "闸机和手表的小亮屏之后是花洒、灶火和电脑，最后回到手写日历。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/5830.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c33",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c33",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c33",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 191.166667,
+        "end": 196.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c34",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c34",
+      "title": "同一扇车窗，里外换了三次视点",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "03:27.633–03:33.167",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 207.633333,
+        "end": 213.166667
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "长镜先让观众感到正在离开，短镜再补空间，车厢空处给情绪留时间。"
+      },
+      "observation": "红头巾和红车体相互照应。近景侧脸、一整扇窗、车外狭缝和空车厢改变人物在框里的大小。",
+      "understanding": "长镜先让观众感到正在离开，短镜再补空间，车厢空处给情绪留时间。",
+      "scene": "启程或告别",
+      "fun": "靠窗镜头先留约 3.3 秒，接两个合计不到一秒的窗边角度，最后退到车厢内部，人缩在右下。",
+      "visual_observations": {
+        "构图与空间": "红头巾和红车体相互照应。近景侧脸、一整扇窗、车外狭缝和空车厢改变人物在框里的大小。",
+        "运动节奏": "靠窗镜头先留约 3.3 秒，接两个合计不到一秒的窗边角度，最后退到车厢内部，人缩在右下。",
+        "整体审美气质": "长镜先让观众感到正在离开，短镜再补空间，车厢空处给情绪留时间。",
+        "转场与画面衔接": "靠窗镜头先留约 3.3 秒，接两个合计不到一秒的窗边角度，最后退到车厢内部，人缩在右下。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "密集之后留白/留黑呼吸",
+        "浪漫抒情与精致平面设计感",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "红头巾和红车体相互照应。近景侧脸、一整扇窗、车外狭缝和空车厢改变人物在框里的大小。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/6337.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c34",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c34",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c34",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 207.633333,
+        "end": 213.166667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c35",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c35",
+      "title": "从台上火花接到观众手边的纸屑",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "03:34.833–03:39.833",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 214.833333,
+        "end": 219.833333
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "每一刀都保留空中颗粒，取景却从远处表演转到了身边的人。"
+      },
+      "observation": "舞台两侧竖直亮点框住人群，近处手掌变成暗剪影，最后浅色纸屑遍布上方。",
+      "understanding": "每一刀都保留空中颗粒，取景却从远处表演转到了身边的人。",
+      "scene": "现场情绪落到个体",
+      "fun": "先看舞台喷花，再抬到手掌和细碎亮点，下一镜人物仰头，纸片从高处落到镜头前。",
+      "visual_observations": {
+        "构图与空间": "舞台两侧竖直亮点框住人群，近处手掌变成暗剪影，最后浅色纸屑遍布上方。",
+        "光影处理": "舞台两侧竖直亮点框住人群，近处手掌变成暗剪影，最后浅色纸屑遍布上方。",
+        "转场与画面衔接": "先看舞台喷花，再抬到手掌和细碎亮点，下一镜人物仰头，纸片从高处落到镜头前。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "暗底高反差、剪影与发光图形",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "舞台两侧竖直亮点框住人群，近处手掌变成暗剪影，最后浅色纸屑遍布上方。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/6524.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c35",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c35",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c35",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 214.833333,
+        "end": 219.833333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "byte-days-c36",
+      "film_id": "byte-days",
+      "case_id": "byte-days-c36",
+      "title": "背影一直往前跑，左上角把话写完",
+      "work": "关于我在字节跳动",
+      "source_range": {
+        "label": "03:39.833–03:51.467",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 219.833333,
+        "end": 231.466667
+      },
+      "purpose_ids": [
+        "emphasize",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "动作一直向前，文字可以慢慢读。末镜明显拉长，给转身和最后一句都留足时间。"
+      },
+      "observation": "人物背影走中轴，山顶、草坡、稻田、花树和海边轮换。白色手写短句靠左上，避开头部。",
+      "understanding": "动作一直向前，文字可以慢慢读。末镜明显拉长，给转身和最后一句都留足时间。",
+      "scene": "总结一段人生变化",
+      "fun": "张臂姿态跨景延续。黄花地上出现字，花树镜头短暂撤字，海边和终场草地续写，最后一个镜头留约 4.7 秒并淡暗。",
+      "visual_observations": {
+        "动效方式": "张臂姿态跨景延续。黄花地上出现字，花树镜头短暂撤字，海边和终场草地续写，最后一个镜头留约 4.7 秒并淡暗。",
+        "整体审美气质": "动作一直向前，文字可以慢慢读。末镜明显拉长，给转身和最后一句都留足时间。",
+        "文字与图形设计": "人物背影走中轴，山顶、草坡、稻田、花树和海边轮换。白色手写短句靠左上，避开头部。",
+        "转场与画面衔接": "张臂姿态跨景延续。黄花地上出现字，花树镜头短暂撤字，海边和终场草地续写，最后一个镜头留约 4.7 秒并淡暗。"
+      },
+      "dimensions": [
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前景锁定 + 背景动态切换",
+        "浪漫抒情与精致平面设计感",
+        "手写旁注与综艺趣味花字",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "人物背影走中轴，山顶、草坡、稻田、花树和海边轮换。白色手写短句靠左上，避开头部。"
+      },
+      "search_aliases": [],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/evidence/6891.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/byte-days-c36",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/byte-days.html#byte-days-c36",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=byte-days&case=byte-days-c36",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/byte-days/preview-web.mp4",
+        "start": 219.833333,
+        "end": 231.466667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "核对 6,944 帧的显示时间与帧间差异、每半秒概览、逐镜前后帧及重点转场邻帧。初检 157 个单元，补 26 处边界，合并 6 处闪光或连续变化。177 个单元包含成组跳切与合成段，36 组参考各附五张源帧。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
       "prompt_available": true
     },
     {

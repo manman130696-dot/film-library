@@ -1,0 +1,32 @@
+{
+  "brand": "Fredtalk Shots",
+  "ok": true,
+  "shotCount": 177,
+  "windowCount": 182,
+  "sourceSeconds": 231.466667,
+  "errors": [],
+  "warnings": [
+    "engine: S02: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S03: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S04: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S30: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S31: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S32: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S43: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S45: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S57: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S58: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S69: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S77: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S88: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S129: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S132: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S135: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S141: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S155: 固定机位标注的画面差分较高；复核稳定背景与主体运动。",
+    "engine: S165: 固定机位标注的画面差分较高；复核稳定背景与主体运动。"
+  ],
+  "skippedMachineGates": [],
+  "visualReviewRequired": true,
+  "validationBoundary": "Machine checks cover measured source data, local assets, report structure and prompt timing. They do not verify visual identity, action interpretation, sound understanding or continuous playback; visual review is still required."
+}
