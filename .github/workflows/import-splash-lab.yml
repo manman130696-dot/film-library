@@ -34,7 +34,7 @@ jobs:
                       assert not Path(m.name).exists() and 'source-original' not in m.name and not m.name.endswith('.mp4')
                   t.extractall('.',filter='data')
           unpack(joined('images',12,'18dd08b6cc695ee0864f71f971df2447a206db5609eec4144a06740ac766da76'))
-          unpack(joined('data',1,'d7125cbf3c4b7a331dbb0ff8ec9538a08f4d9e52dc0ba360b17b5ba3f6bd1408'))
+          unpack(joined('data',1,'44ee42089ebba9bc161853973e276af876899b596cbe7a67fc23f4c3dd77127b'))
           media=Path('reports/splash-lab/preview-web.mp4')
           assert not media.exists()
           media.write_bytes(joined('preview-web',21,'2315e59eb3eef6b45f75fd2bbf1ee134a7d3672949727c829a76e4b0d1ba1267'))
