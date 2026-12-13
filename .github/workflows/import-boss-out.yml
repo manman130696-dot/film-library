@@ -1,0 +1,126 @@
+name: Import Boss Out motion and B-roll references
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-boss-out.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: "github.event.head_commit.message == 'Import 老大出门 · 16 visual references, silent 640×360 preview'"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify the silent preview, visual references and catalogue
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,io,json,re,tarfile
+          def read(p):return json.loads(Path(p).read_text())
+          def save(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
+          def joined(kind,end,sha):
+              data=b''.join(Path(f'boss-{kind}-{i}.part').read_bytes() for i in range(end))
+              assert hashlib.sha256(data).hexdigest()==sha
+              return data
+          def unpack(data):
+              with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz') as t:
+                  for m in t.getmembers():
+                      assert m.isfile() and '..' not in Path(m.name).parts
+                      assert m.name in ['entries/boss-out.json','references/boss-out-integration.json'] or m.name.startswith('reports/boss-out/')
+                      assert not Path(m.name).exists() and 'source-original' not in m.name and not m.name.endswith('.mp4')
+                  t.extractall('.',filter='data')
+          unpack(joined('images',6,'fc5b100afa13cb2351bbb27f65393936d426dd1c3ddf84f6dc889a4f5cf64ee0'))
+          unpack(joined('data',1,'d03aa57084a9b636e0d5954471d8556c7833ddd76721ea9276ccdd17030de0a1'))
+          media=Path('reports/boss-out/preview-web.mp4')
+          assert not media.exists()
+          media.write_bytes(joined('preview-web',4,'ce56264d1c5245ddb58a84bcefe157dd54f4165aaed31ae68de1dfeff3b1a590'))
+          e=read('entries/boss-out.json')
+          assert e['id']=='boss-out' and e['duration']==57.233333 and e['fullPreview'] and len(e['cases'])==16
+          assert len(e["prompts"])==len(e["shots"])==16 and Path("reports/boss-out/shots-report.html").is_file()
+          assert Path(e['report']).is_file() and Path(e['poster']).is_file() and Path(e['preview'])==media
+          for c in e['cases']:
+              assert 0<=c['start']<c['end']<=57.233333 and Path(c['image']).is_file()
+              frames=c['visualAnnotations']['evidenceFrames']
+              assert len(frames)==5 and all(c['start']<=f['time']<c['end'] and Path(f['image']).is_file() for f in frames)
+          assert len(list(Path('reports/boss-out/evidence').glob('*.jpg')))==80
+          assert len(list(Path('reports/boss-out/frames').glob('*.jpg')))==92
+          assert len(list(Path('reports/boss-out/portraits').glob('*.jpg')))==8
+          assert len(read('reports/boss-out/shots.json')['shots'])==46
+          assert len(read('reports/boss-out/reverse-prompts.json'))==19
+          assert len(read('reports/boss-out/timed-camera-prompts.json')['windows'])==50
+          p=Path('README.md')
+          p.write_text(p.read_text().rstrip()+'\n\n## 老大出门\n\n[片库作品](index.html?video=boss-out) · [16 组创意短片包装提示词](reports/boss-out/transitions.html) · [逐镜拉片](reports/boss-out/shots-report.html)\n\n57.23 秒静音预览，45 镜与片尾黑场，16 组创意短片包装参考。可搜索广场停步、车门匹配和霓虹雨巷。\n')
+          patch=read('references/boss-out-integration.json')
+          Path('references/boss-out-integration.json').unlink()
+          p=Path('archive-loader.js')
+          s=p.read_text()
+          assert s.count("'entries/splash-lab.json'")==1 and 'entries/boss-out.json' not in s
+          s=s.replace("'entries/splash-lab.json'","'entries/splash-lab.json', 'entries/boss-out.json'")
+          s,n=re.subn(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-13';",s)
+          assert n==1
+          p.write_text(s)
+          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data'])]:
+              p=Path(name)
+              s=p.read_text()
+              for f in files:
+                  s,n=re.subn(f+r'\.js\?v=[\w-]+',f+'.js?v=20261213-boss-out',s)
+                  assert n>=1
+              p.write_text(s)
+          p=Path('references/search-purpose-editorial.json')
+          d=read(p)
+          d['records'].update(patch['purposeRecords'])
+          save(p,d)
+          p=Path('references/dimension-editorial.tsv')
+          p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
+          count=0
+          for i in range(12):
+              p=Path(f'references/collections/dimension-{i}.json')
+              d=read(p)
+              count+=len(d['groups'])
+              for di,name,cid in patch['links']:
+                  if di!=i:continue
+                  g=next(g for g in d['groups'] if g['name']==name)
+                  if cid not in g['ids']:g['ids'].append(cid)
+              d['updatedAt']='2026-12-13'
+              save(p,d)
+          assert count==91
+          p=Path('scripts/build-dimension-summary.mjs')
+          s=p.read_text()
+          old=' records.push(r);'
+          assert s.count(old)==1
+          p.write_text(s.replace(old," if(f.id==='boss-out'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}\n"+old))
+          PY
+      - name: Build and check all 91 existing collections and search
+        run: |
+          for action in '' '--check'; do
+            node scripts/build-reading-index.mjs $action
+            node scripts/build-dimension-summary.mjs $action
+            node scripts/build-reference-search.mjs $action
+          done
+          node .github/scripts/check_dimension_summary.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
+          node - <<'JS'
+          const assert = require('node:assert/strict');
+          const film=require('./read/films/boss-out.json');
+          assert.equal(film.visual_annotation_count,16);
+          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=3));
+          const body=require('node:fs').readFileSync('read/reference-index.json','utf8');
+          for(const c of film.cases)assert.ok(body.includes(c.id));
+          const search=require('./reference-search.js'),entries=require('./read/references.json').entries;
+          const mine=entries.filter(e=>e.film_id==='boss-out');
+          assert.equal(mine.length,16);
+          for (const e of mine) assert.ok(e.methods.length);
+          for(const [query,n] of [['广场停步',8],['车门匹配',9],['霓虹雨巷',11]])assert.ok(search.search(entries,{query}).some(x=>x.entry.id===film.cases[n-1].id));
+          JS
+      - name: Publish the verified report and indexes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md reports/boss-out entries/boss-out.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js
+          git rm -- boss-preview-web-{0..3}.part boss-images-{0..5}.part boss-data-0.part
+          git commit -m '[boss-out-published] Add 16 creative short film references to 91 existing collections'
+          git push origin HEAD:main
