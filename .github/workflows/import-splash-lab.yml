@@ -1,0 +1,123 @@
+name: Import Splash lab motion and B-roll references
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-splash-lab.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: "github.event.head_commit.message == 'Import 毕导 · 40 motion and B-roll sequences, 157 visual units, silent 640×360 preview'"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify the silent preview, visual references and catalogue
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,io,json,re,tarfile
+          def read(p):return json.loads(Path(p).read_text())
+          def save(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
+          def joined(kind,end,sha):
+              data=b''.join(Path(f'splash-{kind}-{i}.part').read_bytes() for i in range(end))
+              assert hashlib.sha256(data).hexdigest()==sha
+              return data
+          def unpack(data):
+              with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz') as t:
+                  for m in t.getmembers():
+                      assert m.isfile() and '..' not in Path(m.name).parts
+                      assert m.name in ['entries/splash-lab.json','references/splash-lab-integration.json'] or m.name.startswith('reports/splash-lab/')
+                      assert not Path(m.name).exists() and 'source-original' not in m.name and not m.name.endswith('.mp4')
+                  t.extractall('.',filter='data')
+          unpack(joined('images',12,'18dd08b6cc695ee0864f71f971df2447a206db5609eec4144a06740ac766da76'))
+          unpack(joined('data',1,'d7125cbf3c4b7a331dbb0ff8ec9538a08f4d9e52dc0ba360b17b5ba3f6bd1408'))
+          media=Path('reports/splash-lab/preview-web.mp4')
+          assert not media.exists()
+          media.write_bytes(joined('preview-web',21,'2315e59eb3eef6b45f75fd2bbf1ee134a7d3672949727c829a76e4b0d1ba1267'))
+          e=read('entries/splash-lab.json')
+          assert e['id']=='splash-lab' and e['duration']==587.766667 and e['fullPreview'] and len(e['cases'])==40
+          assert len(e["prompts"])==len(e["shots"])==40 and Path("reports/splash-lab/shots-report.html").is_file()
+          assert Path(e['report']).is_file() and Path(e['poster']).is_file() and Path(e['preview'])==media
+          for c in e['cases']:
+              assert 0<=c['start']<c['end']<=587.766667 and Path(c['image']).is_file()
+              frames=c['visualAnnotations']['evidenceFrames']
+              assert len(frames)==5 and all(c['start']<=f['time']<c['end'] and Path(f['image']).is_file() for f in frames)
+          assert len(list(Path('reports/splash-lab/evidence').glob('*.jpg')))==200
+          assert len(list(Path('reports/splash-lab/frames').glob('*.jpg')))==314
+          p=Path('README.md')
+          p.write_text(p.read_text().rstrip()+'\n\n## 毕导 · 我造出了永不飞溅的小便池\n\n[片库作品](index.html?video=splash-lab) · [40 组包装、B 镜与节奏](reports/splash-lab/transitions.html) · [逐镜报告](reports/splash-lab/shots-report.html)\n\n9 分 47.77 秒完整静音预览。检索三联屏、逐点纠错和递减镜长。\n')
+          patch=read('references/splash-lab-integration.json')
+          Path('references/splash-lab-integration.json').unlink()
+          p=Path('archive-loader.js')
+          s=p.read_text()
+          assert s.count("'entries/byte-days.json'")==1 and 'entries/splash-lab.json' not in s
+          s=s.replace("'entries/byte-days.json'","'entries/byte-days.json', 'entries/splash-lab.json'")
+          s,n=re.subn(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-13';",s)
+          assert n==1
+          p.write_text(s)
+          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data'])]:
+              p=Path(name)
+              s=p.read_text()
+              for f in files:
+                  s,n=re.subn(f+r'\.js\?v=[\w-]+',f+'.js?v=20261213-splash-lab',s)
+                  assert n>=1
+              p.write_text(s)
+          p=Path('references/search-purpose-editorial.json')
+          d=read(p)
+          d['records'].update(patch['purposeRecords'])
+          save(p,d)
+          p=Path('references/dimension-editorial.tsv')
+          p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
+          count=0
+          for i in range(12):
+              p=Path(f'references/collections/dimension-{i}.json')
+              d=read(p)
+              count+=len(d['groups'])
+              for di,name,cid in patch['links']:
+                  if di!=i:continue
+                  g=next(g for g in d['groups'] if g['name']==name)
+                  if cid not in g['ids']:g['ids'].append(cid)
+              d['updatedAt']='2026-12-13'
+              save(p,d)
+          assert count==91
+          p=Path('scripts/build-dimension-summary.mjs')
+          s=p.read_text()
+          old=' records.push(r);'
+          assert s.count(old)==1
+          p.write_text(s.replace(old," if(f.id==='splash-lab'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}\n"+old))
+          PY
+      - name: Build and check all 91 existing collections and search
+        run: |
+          for action in '' '--check'; do
+            node scripts/build-reading-index.mjs $action
+            node scripts/build-dimension-summary.mjs $action
+            node scripts/build-reference-search.mjs $action
+          done
+          node .github/scripts/check_dimension_summary.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
+          node - <<'JS'
+          const assert = require('node:assert/strict');
+          const film=require('./read/films/splash-lab.json');
+          assert.equal(film.visual_annotation_count,40);
+          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=3));
+          const body=require('node:fs').readFileSync('read/reference-index.json','utf8');
+          for(const c of film.cases)assert.ok(body.includes(c.id));
+          const search=require('./reference-search.js'),entries=require('./read/references.json').entries;
+          const mine=entries.filter(e=>e.film_id==='splash-lab');
+          assert.equal(mine.length,40);
+          for (const e of mine) assert.ok(e.methods.length);
+          for(const [query,n] of [['三联屏',11],['逐点纠错',14],['递减镜长',39]])assert.ok(search.search(entries,{query}).some(x=>x.entry.id===film.cases[n-1].id));
+          JS
+      - name: Publish the verified report and indexes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md reports/splash-lab entries/splash-lab.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js
+          git rm -- splash-preview-web-{0..20}.part splash-images-{0..11}.part splash-data-0.part
+          git commit -m '[splash-lab-published] Add 40 motion and B-roll references to 91 existing collections'
+          git push origin HEAD:main
+
