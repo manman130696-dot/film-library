@@ -1,0 +1,2427 @@
+{
+  "id": "boss-out",
+  "title": "老大出门",
+  "summary": "帽檐藏住眼睛，橙裤把人从街景里挑出来。主角在市场、修表台和舞台之间换了工作，观众靠这两块颜色一直认得他。看广场停步时背景怎么动，再看车门合上时背景怎么换。",
+  "subtitle": "创意短片 · 复古插画、角色配色与道具衔接",
+  "categories": [
+    "视觉动效",
+    "审美短片",
+    "剧情短片"
+  ],
+  "tags": [
+    "创意短片",
+    "复古插画",
+    "包装配色",
+    "角色造型",
+    "动效包装",
+    "剪辑节奏",
+    "光影",
+    "B镜",
+    "帽檐遮眼",
+    "广场停步",
+    "霓虹雨巷",
+    "车门匹配"
+  ],
+  "preference": "选片偏好｜“这是个创意短片，包装风格很好。”参考造型、用光、场景衔接与节奏。未确认对具体故事或角色行为的偏好。",
+  "related_works": [],
+  "visual_annotation_count": 16,
+  "reference_clips": [],
+  "duration": 57.233333,
+  "preview_duration": 57.233333,
+  "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out",
+  "report_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html",
+  "preview_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+  "preview_access": "direct_file",
+  "poster_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00744.jpg",
+  "details_json": "https://manman130696-dot.github.io/film-library/read/films/boss-out.json",
+  "details_html": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html",
+  "cases": [
+    {
+      "id": "boss-out-c01",
+      "videoId": "boss-out",
+      "start": 0,
+      "end": 2.466667,
+      "title": "帽檐遮眼，火光先画出人物",
+      "kind": "visual",
+      "tags": [
+        "帽檐遮眼",
+        "局部亮光",
+        "复古插画",
+        "角色出场",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c01",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c01",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00016.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 0,
+      "playback_end": 2.466667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜视觉风格、材质与纹理、配色、构图与空间、光影处理、镜头运动",
+        "typography": "暗帽压低 → 暖光照脸 → 烟头亮起 → 橙裤跨门 → 衣摆拖后",
+        "motion": "宽帽檐斜压上沿，耳环和白领夹出一小块脸。火光从掌心照到鼻下，手落后只剩一个亮点。1.30 秒切低角度斜街，蓝黑外套和橙裤第一次完整露出。",
+        "why": "先让眼睛追亮处，再让观众认出轮廓。近处那一点暖色，到了远景变成两条醒目的裤腿。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。做一段原创旅行者亮相。厚涂颗粒，深色宽帽遮眼，双手护住一盏小灯，暖光只扫过下半张脸。1.3 秒切到斜坡低机位，让同色围巾先越过绿门，外套后摆慢半拍跟出。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "先让眼睛追亮处，再让观众认出轮廓。近处那一点暖色，到了远景变成两条醒目的裤腿。",
+        "searchTags": [
+          "帽檐遮眼",
+          "局部亮光",
+          "复古插画",
+          "角色出场"
+        ],
+        "borrowScope": [
+          "视觉风格",
+          "材质与纹理",
+          "配色",
+          "构图与空间",
+          "光影处理",
+          "镜头运动"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "深蓝黑帽檐和外套构成大暗面，暖色细节保留笔触与颗粒。",
+            "tags": [
+              "暗黑高对比与情绪影调",
+              "帽檐遮眼"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "宽帽檐斜压上沿，耳环和白领夹出一小块脸。火光从掌心照到鼻下，手落后只剩一个亮点。1.30 秒切低角度斜街，蓝黑外套和橙裤第一次完整露出。",
+            "tags": [
+              "纸张颗粒、笔刷与撕边网点",
+              "帽檐遮眼"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "宽帽檐斜压上沿，耳环和白领夹出一小块脸。火光从掌心照到鼻下，手落后只剩一个亮点。1.30 秒切低角度斜街，蓝黑外套和橙裤第一次完整露出。",
+            "tags": [
+              "冷暖与明暗情绪对照",
+              "帽檐遮眼"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "宽帽檐斜压上沿，耳环和白领夹出一小块脸。火光从掌心照到鼻下，手落后只剩一个亮点。1.30 秒切低角度斜街，蓝黑外套和橙裤第一次完整露出。",
+            "tags": [
+              "前中后景遮挡与框式构图",
+              "帽檐遮眼"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "宽帽檐斜压上沿，耳环和白领夹出一小块脸。火光从掌心照到鼻下，手落后只剩一个亮点。1.30 秒切低角度斜街，蓝黑外套和橙裤第一次完整露出。",
+            "tags": [
+              "暗底高反差、剪影与发光图形",
+              "帽檐遮眼"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "camera",
+            "description": "宽帽檐斜压上沿，耳环和白领夹出一小块脸。火光从掌心照到鼻下，手落后只剩一个亮点。1.30 秒切低角度斜街，蓝黑外套和橙裤第一次完整露出。",
+            "tags": [
+              "广角、俯拍与特色视角",
+              "帽檐遮眼"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 0,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00000.jpg",
+            "caption": "暗帽压低",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 0
+          },
+          {
+            "time": 0.533333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00016.jpg",
+            "caption": "暖光照脸",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 16
+          },
+          {
+            "time": 1.233333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00037.jpg",
+            "caption": "烟头亮起",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 37
+          },
+          {
+            "time": 1.6,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00048.jpg",
+            "caption": "橙裤跨门",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 48
+          },
+          {
+            "time": 2.333333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00070.jpg",
+            "caption": "衣摆拖后",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 70
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c01",
+          "start": 0,
+          "end": 2.466667,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c02",
+      "videoId": "boss-out",
+      "start": 2.466667,
+      "end": 6.166667,
+      "title": "从箱底到橙子，换个角度才看懂",
+      "kind": "visual",
+      "tags": [
+        "箱底遮挡",
+        "反打揭晓",
+        "橙色重复",
+        "视觉反差",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c02",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c02",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00136.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 2.466667,
+      "playback_end": 6.166667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜配色、构图与空间、运动节奏、转场与画面衔接",
+        "typography": "逆光搬箱 → 木箱挡脸 → 橙子成堆 → 双手数钱 → 收起纸币",
+        "motion": "先从暗处透过车厢开口看人抱箱转身。3.67 秒跳到亮处，箱底正对观众，放低后两只手从两边拢住橙子。4.93 秒再把手放大，换成浅绿钞票。",
+        "why": "纸箱挡住了内容，橙子交代工作，钞票交代回报。三镜里手一直在中间，视线不用跟着背景来回找。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。暗格内向外看人抱出一筐东西，逆光只露矩形边缘。正面切到浅色市集，箱后显出一簇亮橙果实。让两手向中间聚拢，再切到同一高度数绿色纸票。背景行人降饱和。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "纸箱挡住了内容，橙子交代工作，钞票交代回报。三镜里手一直在中间，视线不用跟着背景来回找。",
+        "searchTags": [
+          "箱底遮挡",
+          "反打揭晓",
+          "橙色重复",
+          "视觉反差"
+        ],
+        "borrowScope": [
+          "配色",
+          "构图与空间",
+          "运动节奏",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "先从暗处透过车厢开口看人抱箱转身。3.67 秒跳到亮处，箱底正对观众，放低后两只手从两边拢住橙子。4.93 秒再把手放大，换成浅绿钞票。",
+            "tags": [
+              "角色分色与信息图层级配色",
+              "箱底遮挡"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "先从暗处透过车厢开口看人抱箱转身。3.67 秒跳到亮处，箱底正对观众，放低后两只手从两边拢住橙子。4.93 秒再把手放大，换成浅绿钞票。",
+            "tags": [
+              "前中后景遮挡与框式构图",
+              "箱底遮挡",
+              "纵深透视与尺度缩放空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "纸箱挡住了内容，橙子交代工作，钞票交代回报。三镜里手一直在中间，视线不用跟着背景来回找。",
+            "tags": [
+              "因果工序、提问比对与反转揭晓",
+              "箱底遮挡"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "逆光搬箱 → 木箱挡脸 → 橙子成堆 → 双手数钱 → 收起纸币。纸箱挡住了内容，橙子交代工作，钞票交代回报。三镜里手一直在中间，视线不用跟着背景来回找。",
+            "tags": [
+              "状态跳切、并置对照与反差硬切",
+              "箱底遮挡"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 2.9,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00087.jpg",
+            "caption": "逆光搬箱",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 87
+          },
+          {
+            "time": 3.666667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00110.jpg",
+            "caption": "木箱挡脸",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 110
+          },
+          {
+            "time": 4.533333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00136.jpg",
+            "caption": "橙子成堆",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 136
+          },
+          {
+            "time": 5.233333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00157.jpg",
+            "caption": "双手数钱",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 157
+          },
+          {
+            "time": 6.066667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00182.jpg",
+            "caption": "收起纸币",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 182
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c02",
+          "start": 2.466667,
+          "end": 6.166667,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c03",
+      "videoId": "boss-out",
+      "start": 6.166667,
+      "end": 9.833333,
+      "title": "红绒袋把暗巷接到修表台",
+      "kind": "visual",
+      "tags": [
+        "同机位跳切",
+        "道具接力",
+        "修表",
+        "台灯聚光",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c03",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c03",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00258.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 6.166667,
+      "playback_end": 9.833333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜人物与物件造型、构图与空间、运动节奏、光影处理、镜头运动",
+        "typography": "门缝递袋 → 桌上金表 → 戴镜检修 → 老人接物 → 帽边手势",
+        "motion": "暗巷先见门边伸出的小红袋。7.33 秒袋子进了绿毡桌面，左边台灯把袋和金色圆件照亮。8.23 秒帽子压低、双目镜和细工具同时就位，8.93 秒扩大到两个人。",
+        "why": "墙上工具密，台面上却只动几件小东西。省掉戴镜和取工具的过程，观众从两个姿态之间补出时间。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。让一只手从窄门递出酒红布袋。切灯下绿桌，袋口倒出一枚黄铜表。锁定台灯和桌沿，跳到工匠俯身戴镜的姿势，工具夹住表心。最后扩成双人中景，让物件回到委托人手里。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "墙上工具密，台面上却只动几件小东西。省掉戴镜和取工具的过程，观众从两个姿态之间补出时间。",
+        "searchTags": [
+          "同机位跳切",
+          "道具接力",
+          "修表",
+          "台灯聚光"
+        ],
+        "borrowScope": [
+          "人物与物件造型",
+          "构图与空间",
+          "运动节奏",
+          "光影处理",
+          "镜头运动"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "暗巷先见门边伸出的小红袋。7.33 秒袋子进了绿毡桌面，左边台灯把袋和金色圆件照亮。8.23 秒帽子压低、双目镜和细工具同时就位，8.93 秒扩大到两个人。",
+            "tags": [
+              "真实物件特写与线索道具",
+              "同机位跳切"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "暗巷先见门边伸出的小红袋。7.33 秒袋子进了绿毡桌面，左边台灯把袋和金色圆件照亮。8.23 秒帽子压低、双目镜和细工具同时就位，8.93 秒扩大到两个人。",
+            "tags": [
+              "俯视/桌面台面与微缩空间",
+              "同机位跳切"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "墙上工具密，台面上却只动几件小东西。省掉戴镜和取工具的过程，观众从两个姿态之间补出时间。",
+            "tags": [
+              "镜内重复与逐次递进",
+              "同机位跳切",
+              "因果工序、提问比对与反转揭晓"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "暗巷先见门边伸出的小红袋。7.33 秒袋子进了绿毡桌面，左边台灯把袋和金色圆件照亮。8.23 秒帽子压低、双目镜和细工具同时就位，8.93 秒扩大到两个人。",
+            "tags": [
+              "后期压暗、渐暗底缘与局部聚光",
+              "同机位跳切"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "camera",
+            "description": "暗巷先见门边伸出的小红袋。7.33 秒袋子进了绿毡桌面，左边台灯把袋和金色圆件照亮。8.23 秒帽子压低、双目镜和细工具同时就位，8.93 秒扩大到两个人。",
+            "tags": [
+              "固定机位（静候主体与局部动作）",
+              "同机位跳切"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 7.2,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00216.jpg",
+            "caption": "门缝递袋",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 216
+          },
+          {
+            "time": 8.033333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00241.jpg",
+            "caption": "桌上金表",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 241
+          },
+          {
+            "time": 8.6,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00258.jpg",
+            "caption": "戴镜检修",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 258
+          },
+          {
+            "time": 9.133333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00274.jpg",
+            "caption": "老人接物",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 274
+          },
+          {
+            "time": 9.666667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00290.jpg",
+            "caption": "帽边手势",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 290
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c03",
+          "start": 6.166667,
+          "end": 9.833333,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c04",
+      "videoId": "boss-out",
+      "start": 9.833333,
+      "end": 11.633333,
+      "title": "刷子反复经过，鞋面反光留在原地",
+      "kind": "visual",
+      "tags": [
+        "动作重音",
+        "材质高光",
+        "鞋刷",
+        "循环动作",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c04",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c04",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00333.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 9.833333,
+      "playback_end": 11.633333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜材质与纹理、配色、运动节奏、镜头运动",
+        "typography": "街边擦鞋 → 俯身压刷 → 鞋尖反光 → 刷毛掠过 → 黑鞋露出",
+        "motion": "桃色墙面把黑外套和鞋分开。10.97 秒突然切近，奶白刷毛斜着反复掠过，鞋尖的亮边时隐时现。短短约 0.67 秒，擦拭速度明显快于前镜。",
+        "why": "亮边是判断皮革表面弧度的参照。保留鞋的形状，只让刷子高速通过，手艺就有了可看的细节。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。用赭墙和暖色裤腿托出深色皮鞋。全景交代弯腰和鞋架，切到撑住鞋的木台，维持鞋尖朝左。浅色刷毛短促往返，离开时让弧形高光完整出现，别给整双鞋加闪光。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "亮边是判断皮革表面弧度的参照。保留鞋的形状，只让刷子高速通过，手艺就有了可看的细节。",
+        "searchTags": [
+          "动作重音",
+          "材质高光",
+          "鞋刷",
+          "循环动作"
+        ],
+        "borrowScope": [
+          "材质与纹理",
+          "配色",
+          "运动节奏",
+          "镜头运动"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "桃色墙面把黑外套和鞋分开。10.97 秒突然切近，奶白刷毛斜着反复掠过，鞋尖的亮边时隐时现。短短约 0.67 秒，擦拭速度明显快于前镜。",
+            "tags": [
+              "纸张颗粒、笔刷与撕边网点",
+              "动作重音"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "桃色墙面把黑外套和鞋分开。10.97 秒突然切近，奶白刷毛斜着反复掠过，鞋尖的亮边时隐时现。短短约 0.67 秒，擦拭速度明显快于前镜。",
+            "tags": [
+              "低饱和大底 + 小面积焦点色",
+              "动作重音"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "亮边是判断皮革表面弧度的参照。保留鞋的形状，只让刷子高速通过，手艺就有了可看的细节。",
+            "tags": [
+              "镜内重复与逐次递进",
+              "动作重音",
+              "动作快切、静态闪切与剪辑节奏对照"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "camera",
+            "description": "桃色墙面把黑外套和鞋分开。10.97 秒突然切近，奶白刷毛斜着反复掠过，鞋尖的亮边时隐时现。短短约 0.67 秒，擦拭速度明显快于前镜。",
+            "tags": [
+              "固定机位（静候主体与局部动作）",
+              "动作重音"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 9.866667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00296.jpg",
+            "caption": "街边擦鞋",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 296
+          },
+          {
+            "time": 10.5,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00315.jpg",
+            "caption": "俯身压刷",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 315
+          },
+          {
+            "time": 11.1,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00333.jpg",
+            "caption": "鞋尖反光",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 333
+          },
+          {
+            "time": 11.3,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00339.jpg",
+            "caption": "刷毛掠过",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 339
+          },
+          {
+            "time": 11.533333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00346.jpg",
+            "caption": "黑鞋露出",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 346
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c04",
+          "start": 9.833333,
+          "end": 11.633333,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c05",
+      "videoId": "boss-out",
+      "start": 11.633333,
+      "end": 15.1,
+      "title": "掀开黑布，再越肩看街角",
+      "kind": "visual",
+      "tags": [
+        "框中框",
+        "越肩视角",
+        "视点递进",
+        "观察者",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c05",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c05",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00364.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 11.633333,
+      "playback_end": 15.1,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜构图与空间、镜头运动、运动节奏、转场与画面衔接",
+        "typography": "黑布罩顶 → 掀布露相机 → 镜箱取景 → 俯看街角 → 落笔记数",
+        "motion": "黑布随手臂翻向右上，露出屋顶木相机。12.50 秒转到肩后，帽檐和相机夹住远处行人。14.07 秒切本子，远处屋瓦和海平线仍在上方。",
+        "why": "先看谁在看，再看他从哪里看，最后看他留下什么。近景里的屋顶颜色把三个视点连成同一个地方。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。从屋檐下仰看盖着深布的木箱，掀起布角露出相机。越过左肩把街口压在右下，等行人经过再切到本子上的笔划。海平线保持在画幅上部，文字只作道具细节。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "先看谁在看，再看他从哪里看，最后看他留下什么。近景里的屋顶颜色把三个视点连成同一个地方。",
+        "searchTags": [
+          "框中框",
+          "越肩视角",
+          "视点递进",
+          "观察者"
+        ],
+        "borrowScope": [
+          "构图与空间",
+          "镜头运动",
+          "运动节奏",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "黑布随手臂翻向右上，露出屋顶木相机。12.50 秒转到肩后，帽檐和相机夹住远处行人。14.07 秒切本子，远处屋瓦和海平线仍在上方。",
+            "tags": [
+              "前中后景遮挡与框式构图",
+              "框中框",
+              "纵深透视与尺度缩放空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "camera",
+            "description": "黑布随手臂翻向右上，露出屋顶木相机。12.50 秒转到肩后，帽檐和相机夹住远处行人。14.07 秒切本子，远处屋瓦和海平线仍在上方。",
+            "tags": [
+              "广角、俯拍与特色视角",
+              "框中框"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "先看谁在看，再看他从哪里看，最后看他留下什么。近景里的屋顶颜色把三个视点连成同一个地方。",
+            "tags": [
+              "因果工序、提问比对与反转揭晓",
+              "框中框"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "黑布罩顶 → 掀布露相机 → 镜箱取景 → 俯看街角 → 落笔记数。先看谁在看，再看他从哪里看，最后看他留下什么。近景里的屋顶颜色把三个视点连成同一个地方。",
+            "tags": [
+              "状态跳切、并置对照与反差硬切",
+              "框中框"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 11.733333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00352.jpg",
+            "caption": "黑布罩顶",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 352
+          },
+          {
+            "time": 12.133333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00364.jpg",
+            "caption": "掀布露相机",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 364
+          },
+          {
+            "time": 12.666667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00380.jpg",
+            "caption": "镜箱取景",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 380
+          },
+          {
+            "time": 13.8,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00414.jpg",
+            "caption": "俯看街角",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 414
+          },
+          {
+            "time": 14.8,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00444.jpg",
+            "caption": "落笔记数",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 444
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c05",
+          "start": 11.633333,
+          "end": 15.1,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c06",
+      "videoId": "boss-out",
+      "start": 15.1,
+      "end": 18.733333,
+      "title": "包裹穿过人群，开箱才给颜色",
+      "kind": "visual",
+      "tags": [
+        "动作接力",
+        "前景遮挡",
+        "包裹开箱",
+        "延迟揭晓",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c06",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c06",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00496.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 15.1,
+      "playback_end": 18.733333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜人物与物件造型、构图与空间、镜头运动、转场与画面衔接、运动节奏",
+        "typography": "码头接箱 → 夹在身侧 → 行人遮住 → 桌面放箱 → 彩层露出",
+        "motion": "海边两双手交接牛皮纸包。16.30 秒切到侧面随行，近处帽子和肩膀扫过，纸包仍贴在腰边。17.50 秒回到暗工作台，外皮打开，里面显出一叠彩色层面。",
+        "why": "前景人物暂时遮住纸包，能看到它的时刻就格外重要。观众靠棕纸和手臂的相对位置认出同一条线索。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。用浅蓝港口、暖街、暗室做三站。人物双手接住棕纸包后夹紧，侧向跟移，让近景路人短暂挡住它。桌面镜头延续纸包朝向，只在拆开最后一面时放出彩色内层。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "前景人物暂时遮住纸包，能看到它的时刻就格外重要。观众靠棕纸和手臂的相对位置认出同一条线索。",
+        "searchTags": [
+          "动作接力",
+          "前景遮挡",
+          "包裹开箱",
+          "延迟揭晓"
+        ],
+        "borrowScope": [
+          "人物与物件造型",
+          "构图与空间",
+          "镜头运动",
+          "转场与画面衔接",
+          "运动节奏"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "海边两双手交接牛皮纸包。16.30 秒切到侧面随行，近处帽子和肩膀扫过，纸包仍贴在腰边。17.50 秒回到暗工作台，外皮打开，里面显出一叠彩色层面。",
+            "tags": [
+              "真实物件特写与线索道具",
+              "动作接力"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "海边两双手交接牛皮纸包。16.30 秒切到侧面随行，近处帽子和肩膀扫过，纸包仍贴在腰边。17.50 秒回到暗工作台，外皮打开，里面显出一叠彩色层面。",
+            "tags": [
+              "前中后景遮挡与框式构图",
+              "动作接力"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "camera",
+            "description": "海边两双手交接牛皮纸包。16.30 秒切到侧面随行，近处帽子和肩膀扫过，纸包仍贴在腰边。17.50 秒回到暗工作台，外皮打开，里面显出一叠彩色层面。",
+            "tags": [
+              "跟拍、平移与俯仰缓移",
+              "动作接力"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "码头接箱 → 夹在身侧 → 行人遮住 → 桌面放箱 → 彩层露出。前景人物暂时遮住纸包，能看到它的时刻就格外重要。观众靠棕纸和手臂的相对位置认出同一条线索。",
+            "tags": [
+              "锚点保持、跨镜漂浮与匹配剪辑",
+              "动作接力"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "前景人物暂时遮住纸包，能看到它的时刻就格外重要。观众靠棕纸和手臂的相对位置认出同一条线索。",
+            "tags": [
+              "因果工序、提问比对与反转揭晓",
+              "动作接力"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 15.333333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00460.jpg",
+            "caption": "码头接箱",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 460
+          },
+          {
+            "time": 16.066667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00482.jpg",
+            "caption": "夹在身侧",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 482
+          },
+          {
+            "time": 16.533333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00496.jpg",
+            "caption": "行人遮住",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 496
+          },
+          {
+            "time": 17.666667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00530.jpg",
+            "caption": "桌面放箱",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 530
+          },
+          {
+            "time": 18.533333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00556.jpg",
+            "caption": "彩层露出",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 556
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c06",
+          "start": 15.1,
+          "end": 18.733333,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c07",
+      "videoId": "boss-out",
+      "start": 18.733333,
+      "end": 22.3,
+      "title": "两种工作，共用一次硬币落点",
+      "kind": "visual",
+      "tags": [
+        "工序蒙太奇",
+        "色块呼应",
+        "硬币落点",
+        "结果特写",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c07",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c07",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00630.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 18.733333,
+      "playback_end": 22.3,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜配色、构图与空间、运动节奏",
+        "typography": "双肩扛瓶 → 长杆擦窗 → 店员回应 → 硬币下落 → 收回手指",
+        "motion": "两箱绿瓶架在肩上，切到同为绿色的店铺窗框。杆头扫过反光，窗内人物抬手。21.30 秒转到深蓝衣料里露出的金属容器，铜银硬币先密后疏地落进去。",
+        "why": "前两镜各给一次劳动，最后一镜只交代共同结果。瓶箱、窗框与硬币不必同时出现，观众也能读出积累。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。用约 1.3 秒交代肩扛成排绿瓶，再用约 1.3 秒拍绿窗框里长杆划过。末镜俯看深色布边内的银罐，多枚硬币从右上倾落，手指收空后保留罐沿。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "前两镜各给一次劳动，最后一镜只交代共同结果。瓶箱、窗框与硬币不必同时出现，观众也能读出积累。",
+        "searchTags": [
+          "工序蒙太奇",
+          "色块呼应",
+          "硬币落点",
+          "结果特写"
+        ],
+        "borrowScope": [
+          "配色",
+          "构图与空间",
+          "运动节奏"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "两箱绿瓶架在肩上，切到同为绿色的店铺窗框。杆头扫过反光，窗内人物抬手。21.30 秒转到深蓝衣料里露出的金属容器，铜银硬币先密后疏地落进去。",
+            "tags": [
+              "角色分色与信息图层级配色",
+              "工序蒙太奇"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "两箱绿瓶架在肩上，切到同为绿色的店铺窗框。杆头扫过反光，窗内人物抬手。21.30 秒转到深蓝衣料里露出的金属容器，铜银硬币先密后疏地落进去。",
+            "tags": [
+              "纵深透视与尺度缩放空间",
+              "工序蒙太奇"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "前两镜各给一次劳动，最后一镜只交代共同结果。瓶箱、窗框与硬币不必同时出现，观众也能读出积累。",
+            "tags": [
+              "镜内重复与逐次递进",
+              "工序蒙太奇",
+              "动作快切、静态闪切与剪辑节奏对照",
+              "因果工序、提问比对与反转揭晓"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 19.333333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00580.jpg",
+            "caption": "双肩扛瓶",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 580
+          },
+          {
+            "time": 20.166667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00605.jpg",
+            "caption": "长杆擦窗",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 605
+          },
+          {
+            "time": 21,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00630.jpg",
+            "caption": "店员回应",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 630
+          },
+          {
+            "time": 21.4,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00642.jpg",
+            "caption": "硬币下落",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 642
+          },
+          {
+            "time": 22.1,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00663.jpg",
+            "caption": "收回手指",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 663
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c07",
+          "start": 18.733333,
+          "end": 22.3,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c08",
+      "videoId": "boss-out",
+      "start": 22.3,
+      "end": 27.2,
+      "title": "广场停步，烟团在太阳旁散开",
+      "kind": "visual",
+      "tags": [
+        "广场停步",
+        "节奏留白",
+        "烟雾消散",
+        "中轴构图",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c08",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c08",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00744.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 22.3,
+      "playback_end": 27.2,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜构图与空间、运动节奏、光影处理",
+        "typography": "从左走入 → 站到中间 → 白烟成团 → 抬手弹开 → 天空复空",
+        "motion": "22.30 秒进广场，人物从左侧走到喷泉前，约 23.73 秒身体转正。24.27 秒附近烟团占住太阳右下的蓝天，手随后向外一抬。约 25.87 秒烟团散碎，身体还停在中线。",
+        "why": "这 4.90 秒把三个运动分开。主角先停，白烟还在变，路人继续横穿。天空越空，越容易看出烟团从整块变成碎点的过程。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。留出上半幅浅蓝天和一个白日轮。前 1.4 秒让深衣人物从左走到中轴，关掉步伐后才放出小片白汽。白汽向右上分裂，手势晚一点结束。两边路人继续走，留半秒看空下来的天空。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "这 4.90 秒把三个运动分开。主角先停，白烟还在变，路人继续横穿。天空越空，越容易看出烟团从整块变成碎点的过程。",
+        "searchTags": [
+          "广场停步",
+          "节奏留白",
+          "烟雾消散",
+          "中轴构图"
+        ],
+        "borrowScope": [
+          "构图与空间",
+          "运动节奏",
+          "光影处理"
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "22.30 秒进广场，人物从左侧走到喷泉前，约 23.73 秒身体转正。24.27 秒附近烟团占住太阳右下的蓝天，手随后向外一抬。约 25.87 秒烟团散碎，身体还停在中线。",
+            "tags": [
+              "大面积留白与杂志版式",
+              "广场停步",
+              "纵深透视与尺度缩放空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "这 4.90 秒把三个运动分开。主角先停，白烟还在变，路人继续横穿。天空越空，越容易看出烟团从整块变成碎点的过程。",
+            "tags": [
+              "密集之后留白/留黑呼吸",
+              "广场停步",
+              "镜内重复与逐次递进"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "22.30 秒进广场，人物从左侧走到喷泉前，约 23.73 秒身体转正。24.27 秒附近烟团占住太阳右下的蓝天，手随后向外一抬。约 25.87 秒烟团散碎，身体还停在中线。",
+            "tags": [
+              "自然光影、逆光与氛围光晕",
+              "广场停步"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 22.4,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00672.jpg",
+            "caption": "从左走入",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 672
+          },
+          {
+            "time": 23.466667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00704.jpg",
+            "caption": "站到中间",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 704
+          },
+          {
+            "time": 24.266667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00728.jpg",
+            "caption": "白烟成团",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 728
+          },
+          {
+            "time": 24.8,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00744.jpg",
+            "caption": "抬手弹开",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 744
+          },
+          {
+            "time": 26.733333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00802.jpg",
+            "caption": "天空复空",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 802
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c08",
+          "start": 22.3,
+          "end": 27.2,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c09",
+      "videoId": "boss-out",
+      "start": 27.2,
+      "end": 31.933333,
+      "title": "同一扇车门，把黄昏切到冷库房",
+      "kind": "visual",
+      "tags": [
+        "车门匹配",
+        "冷暖转场",
+        "时空压缩",
+        "轴线",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c09",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c09",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00816.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 27.2,
+      "playback_end": 31.933333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜配色、构图与空间、转场与画面衔接",
+        "typography": "路口站定 → 向右迈步 → 俯进车厢 → 合上车门 → 冷光车尾",
+        "motion": "27.20 秒人仍在中心，尺度突然放大，迈步右行。下一镜对准暖街中央的车尾，两扇门向内合上。30.73 秒切到冷绿车库，车尾还在中间，人已移到车旁。",
+        "why": "观众刚记住门的中缝，场景颜色和人物位置就全变了。只保留一个稳定形状，便能省掉整段路程。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。先让人物从画心迈向右侧。切到对称暖街，双臂带动左右车门闭合。下一格沿门缝中心换成冷绿地下室，保持车尾大小接近，人物分列两侧。用硬切，省略行车过程。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "观众刚记住门的中缝，场景颜色和人物位置就全变了。只保留一个稳定形状，便能省掉整段路程。",
+        "searchTags": [
+          "车门匹配",
+          "冷暖转场",
+          "时空压缩",
+          "轴线"
+        ],
+        "borrowScope": [
+          "配色",
+          "构图与空间",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "27.20 秒人仍在中心，尺度突然放大，迈步右行。下一镜对准暖街中央的车尾，两扇门向内合上。30.73 秒切到冷绿车库，车尾还在中间，人已移到车旁。",
+            "tags": [
+              "冷暖与明暗情绪对照",
+              "车门匹配"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "27.20 秒人仍在中心，尺度突然放大，迈步右行。下一镜对准暖街中央的车尾，两扇门向内合上。30.73 秒切到冷绿车库，车尾还在中间，人已移到车旁。",
+            "tags": [
+              "前中后景遮挡与框式构图",
+              "车门匹配",
+              "纵深透视与尺度缩放空间"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "路口站定 → 向右迈步 → 俯进车厢 → 合上车门 → 冷光车尾。观众刚记住门的中缝，场景颜色和人物位置就全变了。只保留一个稳定形状，便能省掉整段路程。",
+            "tags": [
+              "锚点保持、跨镜漂浮与匹配剪辑",
+              "车门匹配",
+              "状态跳切、并置对照与反差硬切"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 27.2,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00816.jpg",
+            "caption": "路口站定",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 816
+          },
+          {
+            "time": 27.833333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00835.jpg",
+            "caption": "向右迈步",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 835
+          },
+          {
+            "time": 29.4,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00882.jpg",
+            "caption": "俯进车厢",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 882
+          },
+          {
+            "time": 30.5,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00915.jpg",
+            "caption": "合上车门",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 915
+          },
+          {
+            "time": 31.266667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00938.jpg",
+            "caption": "冷光车尾",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 938
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c09",
+          "start": 27.2,
+          "end": 31.933333,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c10",
+      "videoId": "boss-out",
+      "start": 31.933333,
+      "end": 33.666667,
+      "title": "先看眼神亮起来，再用握手落句",
+      "kind": "visual",
+      "tags": [
+        "反应镜头",
+        "唱片翻找",
+        "握手收尾",
+        "反差揭晓",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "提升趣味性"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c10",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c10",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00986.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 31.933333,
+      "playback_end": 33.666667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜人物与物件造型、构图与空间、运动节奏、镜头运动",
+        "typography": "眼镜探头 → 唱片抽起 → 露出笑脸 → 两手靠近 → 握住停下",
+        "motion": "镜头贴着成排唱片，眼镜后面一双眼睛盯住翻动的手。浅色封套抽起时眉眼和嘴角一起变化。32.90 秒切到车门前，两色袖口在中央碰到一起。",
+        "why": "握手只说明达成一致，笑容才说明为什么。把反应放在结果前，给这笔交易留了一点喜感。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。让一排深色封套压在下半画幅，后方露出圆眼镜。手指翻找，抽出浅色封套的一拍才把眼睛睁大。切到左右伸入的黄袖和深蓝袖，握紧后短停。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "握手只说明达成一致，笑容才说明为什么。把反应放在结果前，给这笔交易留了一点喜感。",
+        "searchTags": [
+          "反应镜头",
+          "唱片翻找",
+          "握手收尾",
+          "反差揭晓"
+        ],
+        "borrowScope": [
+          "人物与物件造型",
+          "构图与空间",
+          "运动节奏",
+          "镜头运动"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "镜头贴着成排唱片，眼镜后面一双眼睛盯住翻动的手。浅色封套抽起时眉眼和嘴角一起变化。32.90 秒切到车门前，两色袖口在中央碰到一起。",
+            "tags": [
+              "真实物件特写与线索道具",
+              "反应镜头"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "镜头贴着成排唱片，眼镜后面一双眼睛盯住翻动的手。浅色封套抽起时眉眼和嘴角一起变化。32.90 秒切到车门前，两色袖口在中央碰到一起。",
+            "tags": [
+              "前中后景遮挡与框式构图",
+              "反应镜头"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "握手只说明达成一致，笑容才说明为什么。把反应放在结果前，给这笔交易留了一点喜感。",
+            "tags": [
+              "因果工序、提问比对与反转揭晓",
+              "反应镜头",
+              "动作快切、静态闪切与剪辑节奏对照"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "camera",
+            "description": "镜头贴着成排唱片，眼镜后面一双眼睛盯住翻动的手。浅色封套抽起时眉眼和嘴角一起变化。32.90 秒切到车门前，两色袖口在中央碰到一起。",
+            "tags": [
+              "固定机位（静候主体与局部动作）",
+              "反应镜头"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 32,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00960.jpg",
+            "caption": "眼镜探头",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 960
+          },
+          {
+            "time": 32.566667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00977.jpg",
+            "caption": "唱片抽起",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 977
+          },
+          {
+            "time": 32.866667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00986.jpg",
+            "caption": "露出笑脸",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 986
+          },
+          {
+            "time": 32.933333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/00988.jpg",
+            "caption": "两手靠近",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 988
+          },
+          {
+            "time": 33.466667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01004.jpg",
+            "caption": "握住停下",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1004
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c10",
+          "start": 31.933333,
+          "end": 33.666667,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c11",
+      "videoId": "boss-out",
+      "start": 33.666667,
+      "end": 38.733333,
+      "title": "红绿雨巷里的黑箱，打开是金色萨克斯",
+      "kind": "visual",
+      "tags": [
+        "霓虹雨巷",
+        "开箱反转",
+        "局部聚光",
+        "道具揭晓",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c11",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c11",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01033.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 33.666667,
+      "playback_end": 38.733333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜视觉风格、配色、构图与空间、整体审美气质、光影处理、运动节奏",
+        "typography": "拎箱入巷 → 走过倒影 → 红绒金管 → 台上演奏 → 纸钞入罐",
+        "motion": "红绿招牌把巷道分成两侧，黑色大箱从左走到右。35.17 秒切箱内，红绒衬出金属弯管。36.30 秒舞台只亮一小圈，前排观众成剪影。37.83 秒切到玻璃罐，钞票落下。",
+        "why": "宽帽和不透明箱子先制造悬念，开箱给答案，舞台验证用途，玻璃罐把事情接回赚钱这条线。夜景换了四种空间，亮处始终落在本镜需要看的东西上。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。用深蓝雨巷铺底，红绿灯牌只在两边和地面倒影发亮。让黑衣人提一只长箱横穿。硬切到红绒箱盖掀起，黄铜乐器先露出弧线，再切顶光下演奏的半身，最后让一张浅绿纸票落入透明罐。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "宽帽和不透明箱子先制造悬念，开箱给答案，舞台验证用途，玻璃罐把事情接回赚钱这条线。夜景换了四种空间，亮处始终落在本镜需要看的东西上。",
+        "searchTags": [
+          "霓虹雨巷",
+          "开箱反转",
+          "局部聚光",
+          "道具揭晓"
+        ],
+        "borrowScope": [
+          "视觉风格",
+          "配色",
+          "构图与空间",
+          "整体审美气质",
+          "光影处理",
+          "运动节奏"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "深蓝黑帽檐和外套构成大暗面，暖色细节保留笔触与颗粒。",
+            "tags": [
+              "暗黑高对比与情绪影调",
+              "霓虹雨巷"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "红绿招牌把巷道分成两侧，黑色大箱从左走到右。35.17 秒切箱内，红绒衬出金属弯管。36.30 秒舞台只亮一小圈，前排观众成剪影。37.83 秒切到玻璃罐，钞票落下。",
+            "tags": [
+              "冷暖与明暗情绪对照",
+              "霓虹雨巷"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "红绿招牌把巷道分成两侧，黑色大箱从左走到右。35.17 秒切箱内，红绒衬出金属弯管。36.30 秒舞台只亮一小圈，前排观众成剪影。37.83 秒切到玻璃罐，钞票落下。",
+            "tags": [
+              "前中后景遮挡与框式构图",
+              "霓虹雨巷"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "宽帽和不透明箱子先制造悬念，开箱给答案，舞台验证用途，玻璃罐把事情接回赚钱这条线。夜景换了四种空间，亮处始终落在本镜需要看的东西上。",
+            "tags": [
+              "暗黑张力、冷峻纪实与高级商业质感",
+              "霓虹雨巷"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "红绿招牌把巷道分成两侧，黑色大箱从左走到右。35.17 秒切箱内，红绒衬出金属弯管。36.30 秒舞台只亮一小圈，前排观众成剪影。37.83 秒切到玻璃罐，钞票落下。",
+            "tags": [
+              "后期压暗、渐暗底缘与局部聚光",
+              "霓虹雨巷"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "宽帽和不透明箱子先制造悬念，开箱给答案，舞台验证用途，玻璃罐把事情接回赚钱这条线。夜景换了四种空间，亮处始终落在本镜需要看的东西上。",
+            "tags": [
+              "因果工序、提问比对与反转揭晓",
+              "霓虹雨巷"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 33.8,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01014.jpg",
+            "caption": "拎箱入巷",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1014
+          },
+          {
+            "time": 34.433333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01033.jpg",
+            "caption": "走过倒影",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1033
+          },
+          {
+            "time": 35.933333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01078.jpg",
+            "caption": "红绒金管",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1078
+          },
+          {
+            "time": 37.2,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01116.jpg",
+            "caption": "台上演奏",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1116
+          },
+          {
+            "time": 38.533333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01156.jpg",
+            "caption": "纸钞入罐",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1156
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c11",
+          "start": 33.666667,
+          "end": 38.733333,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c12",
+      "videoId": "boss-out",
+      "start": 38.733333,
+      "end": 42.166667,
+      "title": "照片、捂嘴、钥匙，三次补足信息",
+      "kind": "visual",
+      "tags": [
+        "无对白叙事",
+        "照片揭示",
+        "反应镜头",
+        "钥匙特写",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c12",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c12",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01225.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 38.733333,
+      "playback_end": 42.166667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜人物与物件造型、配色、构图与空间、运动节奏、整体审美气质",
+        "typography": "推信封 → 露出店照 → 捂嘴笑 → 钥匙压钞 → 桌面清空",
+        "motion": "暖灯下信封从左推向右。39.90 秒切近，照片里的条纹雨棚先露出，女子笑着捂嘴。41 秒桌面上出现一摞钞票，金钥匙压上去，手将两样收走。",
+        "why": "照片给地点，表情给分量，钥匙把抽象的关系落在可以拿走的东西上。画面没有交代具体合约，借用时也要留住这个边界。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。先用双人侧面拍信封滑向对面。切正脸，让相片上沿先于笑容出现，照片下移后再捂嘴。下一镜只拍台面，一枚金钥匙压住纸票，手掌将两者一起带出画面，留一瞬空桌。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "照片给地点，表情给分量，钥匙把抽象的关系落在可以拿走的东西上。画面没有交代具体合约，借用时也要留住这个边界。",
+        "searchTags": [
+          "无对白叙事",
+          "照片揭示",
+          "反应镜头",
+          "钥匙特写"
+        ],
+        "borrowScope": [
+          "人物与物件造型",
+          "配色",
+          "构图与空间",
+          "运动节奏",
+          "整体审美气质"
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "暖灯下信封从左推向右。39.90 秒切近，照片里的条纹雨棚先露出，女子笑着捂嘴。41 秒桌面上出现一摞钞票，金钥匙压上去，手将两样收走。",
+            "tags": [
+              "真实物件特写与线索道具",
+              "无对白叙事"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "暖灯下信封从左推向右。39.90 秒切近，照片里的条纹雨棚先露出，女子笑着捂嘴。41 秒桌面上出现一摞钞票，金钥匙压上去，手将两样收走。",
+            "tags": [
+              "暖米/奶油/原木自然色系",
+              "无对白叙事"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "暖灯下信封从左推向右。39.90 秒切近，照片里的条纹雨棚先露出，女子笑着捂嘴。41 秒桌面上出现一摞钞票，金钥匙压上去，手将两样收走。",
+            "tags": [
+              "俯视/桌面台面与微缩空间",
+              "无对白叙事"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "照片给地点，表情给分量，钥匙把抽象的关系落在可以拿走的东西上。画面没有交代具体合约，借用时也要留住这个边界。",
+            "tags": [
+              "因果工序、提问比对与反转揭晓",
+              "无对白叙事"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "照片给地点，表情给分量，钥匙把抽象的关系落在可以拿走的东西上。画面没有交代具体合约，借用时也要留住这个边界。",
+            "tags": [
+              "温暖治愈与日常烟火气",
+              "无对白叙事"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 39.166667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01175.jpg",
+            "caption": "推信封",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1175
+          },
+          {
+            "time": 40.3,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01209.jpg",
+            "caption": "露出店照",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1209
+          },
+          {
+            "time": 40.833333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01225.jpg",
+            "caption": "捂嘴笑",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1225
+          },
+          {
+            "time": 41.333333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01240.jpg",
+            "caption": "钥匙压钞",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1240
+          },
+          {
+            "time": 42.133333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01264.jpg",
+            "caption": "桌面清空",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1264
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c12",
+          "start": 38.733333,
+          "end": 42.166667,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c13",
+      "videoId": "boss-out",
+      "start": 42.166667,
+      "end": 45.4,
+      "title": "沿坡穿过灯带，到门口突然停稳",
+      "kind": "visual",
+      "tags": [
+        "剪影跟移",
+        "明暗交替",
+        "送货上门",
+        "动静反差",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c13",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c13",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01290.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 42.166667,
+      "playback_end": 45.4,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜配色、光影处理、镜头运动、整体审美气质、转场与画面衔接",
+        "typography": "暗处入坡 → 穿过橙光 → 车尾过灯 → 门边递袋 → 双手相接",
+        "motion": "车身斜向右下，路灯和墙缝向左掠过，蓝黑衣摆向后扬。人物冲过暖橙光区后再入暗处。43.90 秒切门口，老人和来客一低一高，两只手在纸袋处碰面。",
+        "why": "运动镜头负责路程，稳定镜头负责关系。上一镜的橙黄墙面收成纸袋大小的一点亮色，视线跟着落到交接处。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。侧向跟住下坡的送货人，车保持在画心附近，让墙缝和橙色光带向左滑。外套向后展开。出灯区就切固定门框，矮个接物人从左伸手，高个来客从右递袋。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "运动镜头负责路程，稳定镜头负责关系。上一镜的橙黄墙面收成纸袋大小的一点亮色，视线跟着落到交接处。",
+        "searchTags": [
+          "剪影跟移",
+          "明暗交替",
+          "送货上门",
+          "动静反差"
+        ],
+        "borrowScope": [
+          "配色",
+          "光影处理",
+          "镜头运动",
+          "整体审美气质",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "车身斜向右下，路灯和墙缝向左掠过，蓝黑衣摆向后扬。人物冲过暖橙光区后再入暗处。43.90 秒切门口，老人和来客一低一高，两只手在纸袋处碰面。",
+            "tags": [
+              "冷暖与明暗情绪对照",
+              "剪影跟移"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "车身斜向右下，路灯和墙缝向左掠过，蓝黑衣摆向后扬。人物冲过暖橙光区后再入暗处。43.90 秒切门口，老人和来客一低一高，两只手在纸袋处碰面。",
+            "tags": [
+              "暗底高反差、剪影与发光图形",
+              "剪影跟移"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "camera",
+            "description": "车身斜向右下，路灯和墙缝向左掠过，蓝黑衣摆向后扬。人物冲过暖橙光区后再入暗处。43.90 秒切门口，老人和来客一低一高，两只手在纸袋处碰面。",
+            "tags": [
+              "跟拍、平移与俯仰缓移",
+              "剪影跟移"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "运动镜头负责路程，稳定镜头负责关系。上一镜的橙黄墙面收成纸袋大小的一点亮色，视线跟着落到交接处。",
+            "tags": [
+              "温暖治愈与日常烟火气",
+              "剪影跟移"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "暗处入坡 → 穿过橙光 → 车尾过灯 → 门边递袋 → 双手相接。运动镜头负责路程，稳定镜头负责关系。上一镜的橙黄墙面收成纸袋大小的一点亮色，视线跟着落到交接处。",
+            "tags": [
+              "状态跳切、并置对照与反差硬切",
+              "剪影跟移"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 42.433333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01273.jpg",
+            "caption": "暗处入坡",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1273
+          },
+          {
+            "time": 43,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01290.jpg",
+            "caption": "穿过橙光",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1290
+          },
+          {
+            "time": 43.666667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01310.jpg",
+            "caption": "车尾过灯",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1310
+          },
+          {
+            "time": 44.566667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01337.jpg",
+            "caption": "门边递袋",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1337
+          },
+          {
+            "time": 45.2,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01356.jpg",
+            "caption": "双手相接",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1356
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c13",
+          "start": 42.166667,
+          "end": 45.4,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c14",
+      "videoId": "boss-out",
+      "start": 45.4,
+      "end": 47.966667,
+      "title": "泡沫、轮毂、卷帘，三次短动作",
+      "kind": "visual",
+      "tags": [
+        "三拍快切",
+        "洗车泡沫",
+        "卷帘揭示",
+        "形状变化",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c14",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c14",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01399.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 45.4,
+      "playback_end": 47.966667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜配色、构图与空间、运动节奏、转场与画面衔接",
+        "typography": "海绵压下 → 泡沫推开 → 水扫车轮 → 门下橙裤 → 门缝变高",
+        "motion": "45.40 秒起，白泡沫横铺在车身上，0.93 秒后切圆轮毂，斜水流切过圆心。再过 0.73 秒换到横向门缝，卷帘上升，先露出橙裤和蹲姿。",
+        "why": "三镜约 2.57 秒。白、圆、横三种轮廓很容易辨认，短镜里也不需要观众同时寻找地点、人物和动作。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。同一冷绿车库切三格。第一格海绵推开白色泡沫，第二格斜水线穿过轮毂，第三格切到卷帘门下沿。让门上升，先露辨识色裤腿，人物暂不站起。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "三镜约 2.57 秒。白、圆、横三种轮廓很容易辨认，短镜里也不需要观众同时寻找地点、人物和动作。",
+        "searchTags": [
+          "三拍快切",
+          "洗车泡沫",
+          "卷帘揭示",
+          "形状变化"
+        ],
+        "borrowScope": [
+          "配色",
+          "构图与空间",
+          "运动节奏",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "color",
+            "description": "45.40 秒起，白泡沫横铺在车身上，0.93 秒后切圆轮毂，斜水流切过圆心。再过 0.73 秒换到横向门缝，卷帘上升，先露出橙裤和蹲姿。",
+            "tags": [
+              "冷暖与明暗情绪对照",
+              "三拍快切"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "45.40 秒起，白泡沫横铺在车身上，0.93 秒后切圆轮毂，斜水流切过圆心。再过 0.73 秒换到横向门缝，卷帘上升，先露出橙裤和蹲姿。",
+            "tags": [
+              "前中后景遮挡与框式构图",
+              "三拍快切"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "三镜约 2.57 秒。白、圆、横三种轮廓很容易辨认，短镜里也不需要观众同时寻找地点、人物和动作。",
+            "tags": [
+              "动作快切、静态闪切与剪辑节奏对照",
+              "三拍快切",
+              "因果工序、提问比对与反转揭晓"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "海绵压下 → 泡沫推开 → 水扫车轮 → 门下橙裤 → 门缝变高。三镜约 2.57 秒。白、圆、横三种轮廓很容易辨认，短镜里也不需要观众同时寻找地点、人物和动作。",
+            "tags": [
+              "状态跳切、并置对照与反差硬切",
+              "三拍快切"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 45.533333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01366.jpg",
+            "caption": "海绵压下",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1366
+          },
+          {
+            "time": 46.3,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01389.jpg",
+            "caption": "泡沫推开",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1389
+          },
+          {
+            "time": 46.633333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01399.jpg",
+            "caption": "水扫车轮",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1399
+          },
+          {
+            "time": 47.233333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01417.jpg",
+            "caption": "门下橙裤",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1417
+          },
+          {
+            "time": 47.9,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01437.jpg",
+            "caption": "门缝变高",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1437
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c14",
+          "start": 45.4,
+          "end": 47.966667,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c15",
+      "videoId": "boss-out",
+      "start": 47.966667,
+      "end": 50.966667,
+      "title": "炉口、酥皮、掰开，靠距离表现温度",
+      "kind": "visual",
+      "tags": [
+        "暖色烘焙",
+        "材质递进",
+        "热气",
+        "手部特写",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c15",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c15",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01496.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 47.966667,
+      "playback_end": 50.966667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜材质与纹理、配色、整体审美气质、光影处理、运动节奏",
+        "typography": "炉内橙光 → 长柄进退 → 酥皮冒汽 → 双手捧起 → 从中掰开",
+        "motion": "橙亮的圆炉口在左，长柄向右把身体连进来。49.47 秒切同色的一排层纹面包，白汽上升。50.17 秒帽檐重新压住上沿，手从中间掰开一只，浅色内层显出来。",
+        "why": "暖色先让人知道热源在哪里，蒸汽和断面再给出触感。三次靠近都换了信息，画面没有连续推近。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。用侧面中景交代炉口和长柄，再硬切低位近景，让几只面包形成重复弧线，热气细而浅。最后切正面双手，向左右掰开外壳，留住断面比表皮亮的那一刻。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "暖色先让人知道热源在哪里，蒸汽和断面再给出触感。三次靠近都换了信息，画面没有连续推近。",
+        "searchTags": [
+          "暖色烘焙",
+          "材质递进",
+          "热气",
+          "手部特写"
+        ],
+        "borrowScope": [
+          "材质与纹理",
+          "配色",
+          "整体审美气质",
+          "光影处理",
+          "运动节奏"
+        ],
+        "dimensions": [
+          {
+            "key": "texture",
+            "description": "橙亮的圆炉口在左，长柄向右把身体连进来。49.47 秒切同色的一排层纹面包，白汽上升。50.17 秒帽檐重新压住上沿，手从中间掰开一只，浅色内层显出来。",
+            "tags": [
+              "纸张颗粒、笔刷与撕边网点",
+              "暖色烘焙"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "橙亮的圆炉口在左，长柄向右把身体连进来。49.47 秒切同色的一排层纹面包，白汽上升。50.17 秒帽檐重新压住上沿，手从中间掰开一只，浅色内层显出来。",
+            "tags": [
+              "暖米/奶油/原木自然色系",
+              "暖色烘焙"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "暖色先让人知道热源在哪里，蒸汽和断面再给出触感。三次靠近都换了信息，画面没有连续推近。",
+            "tags": [
+              "温暖治愈与日常烟火气",
+              "暖色烘焙"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "橙亮的圆炉口在左，长柄向右把身体连进来。49.47 秒切同色的一排层纹面包，白汽上升。50.17 秒帽檐重新压住上沿，手从中间掰开一只，浅色内层显出来。",
+            "tags": [
+              "后期压暗、渐暗底缘与局部聚光",
+              "暖色烘焙"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "暖色先让人知道热源在哪里，蒸汽和断面再给出触感。三次靠近都换了信息，画面没有连续推近。",
+            "tags": [
+              "动作快切、静态闪切与剪辑节奏对照",
+              "暖色烘焙"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 48.2,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01446.jpg",
+            "caption": "炉内橙光",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1446
+          },
+          {
+            "time": 49,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01470.jpg",
+            "caption": "长柄进退",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1470
+          },
+          {
+            "time": 49.866667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01496.jpg",
+            "caption": "酥皮冒汽",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1496
+          },
+          {
+            "time": 50.4,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01512.jpg",
+            "caption": "双手捧起",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1512
+          },
+          {
+            "time": 50.833333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01525.jpg",
+            "caption": "从中掰开",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1525
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c15",
+          "start": 47.966667,
+          "end": 50.966667,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    },
+    {
+      "id": "boss-out-c16",
+      "videoId": "boss-out",
+      "start": 50.966667,
+      "end": 57.233333,
+      "title": "台灯熄灭，只留金饰和帽标",
+      "kind": "visual",
+      "tags": [
+        "熄灯收尾",
+        "同机位跳切",
+        "首尾呼应",
+        "负空间",
+        "B镜",
+        "剪辑节奏"
+      ],
+      "uses": [
+        "辅助理解"
+      ],
+      "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/boss-out.html#boss-out-c16",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=boss-out&case=boss-out-c16",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01586.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/boss-out/preview-web.mp4",
+      "playback_start": 50.966667,
+      "playback_end": 57.233333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "可借鉴｜视觉风格、配色、运动节奏、光影处理、转场与画面衔接",
+        "typography": "倒出钱币 → 摊开记账 → 捧起金饰 → 灯暗留金 → 烟团上升",
+        "motion": "50.97 秒钱落在桌心，51.73 秒同一台灯下钱已码到左边，正中换成纸笔。52.43 秒切近手中吊坠，约 53.13 秒灯光迅速压低，红色帽标和金饰还看得见。53.83 秒切门外，烟团升起，57.03 秒切黑。",
+        "why": "开头用火光让观众靠近，末尾用熄灯让观众退出。最后一个仰视停了 3.20 秒，门框接管台灯的中轴，人物无需再做一次大动作。"
+      },
+      "adaptation_suggestion": "横版 16:9，静音。原创复古插画，哑光笔触，远景色块简化，近处留材质高光。固定一盏顶灯和桌沿。先倒散一袋物件，跳切到已分类并登记的状态。正面切近手中的金属纪念物，压低环境亮度，只让小块红标与金属边缘留亮。切室外仰角，人物居中，薄雾升到屋檐后切黑。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "开头用火光让观众靠近，末尾用熄灯让观众退出。最后一个仰视停了 3.20 秒，门框接管台灯的中轴，人物无需再做一次大动作。",
+        "searchTags": [
+          "熄灯收尾",
+          "同机位跳切",
+          "首尾呼应",
+          "负空间"
+        ],
+        "borrowScope": [
+          "视觉风格",
+          "配色",
+          "运动节奏",
+          "光影处理",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "深蓝黑帽檐和外套构成大暗面，暖色细节保留笔触与颗粒。",
+            "tags": [
+              "暗黑高对比与情绪影调",
+              "熄灯收尾"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "50.97 秒钱落在桌心，51.73 秒同一台灯下钱已码到左边，正中换成纸笔。52.43 秒切近手中吊坠，约 53.13 秒灯光迅速压低，红色帽标和金饰还看得见。53.83 秒切门外，烟团升起，57.03 秒切黑。",
+            "tags": [
+              "低饱和大底 + 小面积焦点色",
+              "熄灯收尾"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "开头用火光让观众靠近，末尾用熄灯让观众退出。最后一个仰视停了 3.20 秒，门框接管台灯的中轴，人物无需再做一次大动作。",
+            "tags": [
+              "密集之后留白/留黑呼吸",
+              "熄灯收尾"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "50.97 秒钱落在桌心，51.73 秒同一台灯下钱已码到左边，正中换成纸笔。52.43 秒切近手中吊坠，约 53.13 秒灯光迅速压低，红色帽标和金饰还看得见。53.83 秒切门外，烟团升起，57.03 秒切黑。",
+            "tags": [
+              "后期压暗、渐暗底缘与局部聚光",
+              "熄灯收尾"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "倒出钱币 → 摊开记账 → 捧起金饰 → 灯暗留金 → 烟团上升。开头用火光让观众靠近，末尾用熄灯让观众退出。最后一个仰视停了 3.20 秒，门框接管台灯的中轴，人物无需再做一次大动作。",
+            "tags": [
+              "锚点保持、跨镜漂浮与匹配剪辑",
+              "熄灯收尾",
+              "状态跳切、并置对照与反差硬切"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 51.6,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01548.jpg",
+            "caption": "倒出钱币",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1548
+          },
+          {
+            "time": 51.766667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01553.jpg",
+            "caption": "摊开记账",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1553
+          },
+          {
+            "time": 52.866667,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01586.jpg",
+            "caption": "捧起金饰",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1586
+          },
+          {
+            "time": 53.5,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01605.jpg",
+            "caption": "灯暗留金",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1605
+          },
+          {
+            "time": 56.633333,
+            "image": "https://manman130696-dot.github.io/film-library/reports/boss-out/evidence/01699.jpg",
+            "caption": "烟团上升",
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+            "timeBasis": "source frame PTS (seconds)",
+            "frameIndex": 1699
+          }
+        ],
+        "pending": [
+          "造型和光影按画面描述，未核实制作软件、动画工艺或真实机位。人物按造型归组，背景人物和零散入画的手不作身份推断。",
+          "仅分析视觉。原片含 AAC，公开预览静音，未做声音听辨或转写。"
+        ],
+        "source": {
+          "filmId": "boss-out",
+          "caseId": "boss-out-c16",
+          "start": 50.966667,
+          "end": 57.233333,
+          "sha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633",
+          "report": "https://manman130696-dot.github.io/film-library/reports/boss-out/transitions.html"
+        },
+        "evidenceBasis": "按 1,717 个源帧时间戳、全片约 0.25 秒取样及切点邻帧核对。将 5.90 秒的收钞动作合回，补入 6.17、8.23、50.17 和 51.73 秒。45 个画面镜头，另计片尾六帧黑场。"
+      }
+    }
+  ]
+}

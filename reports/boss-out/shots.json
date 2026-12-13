@@ -1,0 +1,4193 @@
+{
+  "source": "preview-web.mp4",
+  "title": "老大出门",
+  "lang": "zh-CN",
+  "meta": {
+    "durationSeconds": 57.233333,
+    "fps": 30.0,
+    "width": 1920,
+    "height": 1080,
+    "aspect": 1.777778,
+    "codec": "hevc",
+    "hasAudio": true,
+    "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+  },
+  "params": {
+    "threshold": 0.3,
+    "hz": 8.0,
+    "cutMethod": "ffmpeg-scene",
+    "motionMethod": "fredtalk-luma-delta-v2"
+  },
+  "seedCuts": [
+    1.3,
+    2.466667,
+    3.666667,
+    4.933333,
+    5.9,
+    7.333333,
+    8.933333,
+    9.833333,
+    10.966667,
+    11.633333,
+    12.5,
+    14.066667,
+    15.1,
+    16.3,
+    17.5,
+    18.733333,
+    20.0,
+    21.3,
+    22.3,
+    27.2,
+    28.8,
+    30.733333,
+    31.933333,
+    32.9,
+    33.666667,
+    35.166667,
+    36.3,
+    37.833333,
+    38.733333,
+    39.9,
+    41.0,
+    42.166667,
+    43.9,
+    45.4,
+    46.333333,
+    47.066667,
+    47.966667,
+    49.466667,
+    50.966667,
+    52.433333,
+    53.833333,
+    57.033333
+  ],
+  "manualCuts": [
+    6.166667,
+    8.233333,
+    50.166667,
+    51.733333
+  ],
+  "removedCuts": [
+    5.9
+  ],
+  "cast": [
+    {
+      "portrait": "portraits/A.jpg",
+      "portraitTime": 8.6,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 630,
+          "y": 10,
+          "width": 670,
+          "height": 650
+        }
+      },
+      "id": "A",
+      "name": "宽帽主角",
+      "note": "按外观与道具识别。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/B.jpg",
+      "portraitTime": 4.2,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 80,
+          "y": 90,
+          "width": 420,
+          "height": 560
+        }
+      },
+      "id": "B",
+      "name": "水果摊主",
+      "note": "按外观与道具识别。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/C.jpg",
+      "portraitTime": 9.4,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 1090,
+          "y": 5,
+          "width": 540,
+          "height": 640
+        }
+      },
+      "id": "C",
+      "name": "工作台旁的白须老人",
+      "note": "按外观与道具识别。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/D.jpg",
+      "portraitTime": 15.7,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 1050,
+          "y": 0,
+          "width": 500,
+          "height": 560
+        }
+      },
+      "id": "D",
+      "name": "码头递包人",
+      "note": "按外观与道具识别。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/E.jpg",
+      "portraitTime": 32.4,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 408,
+          "y": 0,
+          "width": 604,
+          "height": 515
+        }
+      },
+      "id": "E",
+      "name": "圆眼镜青年",
+      "note": "按外观与道具识别。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/F.jpg",
+      "portraitTime": 40.65,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 492,
+          "y": 0,
+          "width": 925,
+          "height": 875
+        }
+      },
+      "id": "F",
+      "name": "餐桌对面的女子",
+      "note": "按外观与道具识别。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/G.jpg",
+      "portraitTime": 44.7,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 390,
+          "y": 410,
+          "width": 460,
+          "height": 570
+        }
+      },
+      "id": "G",
+      "name": "门内老人",
+      "note": "按外观与道具识别。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/H.jpg",
+      "portraitTime": 23.0,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 1160,
+          "y": 440,
+          "width": 550,
+          "height": 510
+        }
+      },
+      "id": "H",
+      "name": "街坊、路人和观众",
+      "note": "不同场景的背景角色合并定位，图取自广场。",
+      "entityType": "group"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "title": "帽檐遮住双眼",
+      "start": 0.0,
+      "end": 1.3,
+      "seconds": 1.3,
+      "motion": 3.376,
+      "size": "close",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "特写｜帽檐遮住双眼，拢起的手被火照亮，手落下露出烟头。",
+      "fight": "帽檐遮住双眼，拢起的手被火照亮，手落下露出烟头。",
+      "beats": [
+        [
+          "00:00.00–00:01.30",
+          "帽檐遮住双眼，拢起的手被火照亮，手落下露出烟头。"
+        ],
+        [
+          "00:00.00",
+          "暗帽压低"
+        ],
+        [
+          "00:00.53",
+          "暖光照脸"
+        ],
+        [
+          "00:01.23",
+          "烟头亮起"
+        ]
+      ],
+      "cameraRead": "正面贴近下半张脸，斜帽檐切掉上方天空。以稳定画框为主。",
+      "spatial": "正面贴近下半张脸，斜帽檐切掉上方天空。帽檐遮住双眼，拢起的手被火照亮，手落下露出烟头。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "N（帽标）",
+      "remake": "从掌心暖色切到裤腿。",
+      "note": "先让眼睛追亮处，再让观众认出轮廓。近处那一点暖色，到了远景变成两条醒目的裤腿。",
+      "rhythm": "hook",
+      "rhythmNote": "1.30 秒。从掌心暖色切到裤腿。",
+      "frames": {
+        "a": {
+          "src": "frames/S01a.jpg",
+          "time": 0.2,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 3072,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 0.2,
+            "log": "[Parsed_showinfo_0 @ 0x124e043d0] n:   0 pts:   3072 pts_time:0.2     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:B77B4FDC plane_checksum:[88480AE4 51B4A607 656F9EE2] mean:[61 130 132] stdev:[44.9 16.0 13.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.2,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S01b.jpg",
+          "time": 1.1,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 16896,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 1.1,
+            "log": "[Parsed_showinfo_0 @ 0x124f06580] n:   0 pts:  16896 pts_time:1.1     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:95EA6CFE plane_checksum:[49DE5D68 F8395440 1A37BB47] mean:[65 130 131] stdev:[46.1 15.7 13.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.1,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "title": "主角跨出绿门",
+      "start": 1.3,
+      "end": 2.466667,
+      "seconds": 1.166667,
+      "motion": 5.74,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "全景｜主角跨出绿门，沿石阶向右上走，衣尾留在身后。",
+      "fight": "主角跨出绿门，沿石阶向右上走，衣尾留在身后。",
+      "beats": [
+        [
+          "00:01.30–00:02.47",
+          "主角跨出绿门，沿石阶向右上走，衣尾留在身后。"
+        ],
+        [
+          "00:01.60",
+          "橙裤跨门"
+        ],
+        [
+          "00:02.33",
+          "衣摆拖后"
+        ]
+      ],
+      "cameraRead": "从石路低处仰看，坡顶收窄，绿门在左。以稳定画框为主。",
+      "spatial": "从石路低处仰看，坡顶收窄，绿门在左。主角跨出绿门，沿石阶向右上走，衣尾留在身后。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "让衣摆落后跨步。",
+      "note": "先让眼睛追亮处，再让观众认出轮廓。近处那一点暖色，到了远景变成两条醒目的裤腿。",
+      "rhythm": "hook",
+      "rhythmNote": "1.17 秒。让衣摆落后跨步。",
+      "frames": {
+        "a": {
+          "src": "frames/S02a.jpg",
+          "time": 1.48,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 23040,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 1.5,
+            "log": "[Parsed_showinfo_0 @ 0x1227064f0] n:   0 pts:  23040 pts_time:1.5     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:90E722A5 plane_checksum:[4BB7D195 5F1BC9D4 D4FB871E] mean:[119 125 131] stdev:[49.8 9.2 10.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.5,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.48,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S02b.jpg",
+          "time": 2.29,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 35328,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 2.3,
+            "log": "[Parsed_showinfo_0 @ 0x126f07e70] n:   0 pts:  35328 pts_time:2.3     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:72969FA2 plane_checksum:[44174B7B 246A384A B5B71BDD] mean:[120 125 130] stdev:[47.1 8.7 11.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 2.3,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 2.29,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "title": "主角抱起木箱",
+      "start": 2.466667,
+      "end": 3.666667,
+      "seconds": 1.2,
+      "motion": 4.705,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "B"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "B"
+      ],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "B": "背景 · 水果摊主"
+      },
+      "frame": "中景｜主角抱起木箱，转向一边，摊主留在开口旁。",
+      "fight": "主角抱起木箱，转向一边，摊主留在开口旁。",
+      "beats": [
+        [
+          "00:02.47–00:03.67",
+          "主角抱起木箱，转向一边，摊主留在开口旁。"
+        ],
+        [
+          "00:02.90",
+          "逆光搬箱"
+        ]
+      ],
+      "cameraRead": "从车厢暗部朝外，木框嵌入亮天。以稳定画框为主。",
+      "spatial": "从车厢暗部朝外，木框嵌入亮天。主角抱起木箱，转向一边，摊主留在开口旁。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "不要提前露出箱内。",
+      "note": "纸箱挡住了内容，橙子交代工作，钞票交代回报。三镜里手一直在中间，视线不用跟着背景来回找。",
+      "rhythm": "build",
+      "rhythmNote": "1.20 秒。不要提前露出箱内。",
+      "frames": {
+        "a": {
+          "src": "frames/S03a.jpg",
+          "time": 2.65,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 40960,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 2.6666666666666665,
+            "log": "[Parsed_showinfo_0 @ 0x11fe04a80] n:   0 pts:  40960 pts_time:2.666667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:C322AC91 plane_checksum:[0E55FA06 A12DA383 4DCE0EF9] mean:[49 130 129] stdev:[51.7 5.7 5.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 2.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 2.65,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S03b.jpg",
+          "time": 3.49,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 53760,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 3.5,
+            "log": "[Parsed_showinfo_0 @ 0x1556043d0] n:   0 pts:  53760 pts_time:3.5     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:FBB3A293 plane_checksum:[C9E1B7E8 6AD748FD D7E6A19F] mean:[57 131 129] stdev:[54.5 6.4 6.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 3.5,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 3.49,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "title": "箱底下降露出橙子",
+      "start": 3.666667,
+      "end": 4.933333,
+      "seconds": 1.266666,
+      "motion": 10.429,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "B",
+        "H"
+      ],
+      "principalSubjects": [
+        "A",
+        "B"
+      ],
+      "backgroundSubjects": [
+        "H"
+      ],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "B": "主要 · 水果摊主",
+        "H": "背景 · 街坊、路人和观众"
+      },
+      "frame": "中景｜箱底下降露出橙子，主角双手收拢果堆，摊主抬手。",
+      "fight": "箱底下降露出橙子，主角双手收拢果堆，摊主抬手。",
+      "beats": [
+        [
+          "00:03.67–00:04.93",
+          "箱底下降露出橙子，主角双手收拢果堆，摊主抬手。"
+        ],
+        [
+          "00:03.67",
+          "木箱挡脸"
+        ],
+        [
+          "00:04.53",
+          "橙子成堆"
+        ]
+      ],
+      "cameraRead": "正对摊位，红绿果子在左，黄果在右。以稳定画框为主。",
+      "spatial": "正对摊位，红绿果子在左，黄果在右。箱底下降露出橙子，主角双手收拢果堆，摊主抬手。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "N（帽标）",
+      "remake": "让橙色占住视线中点。",
+      "note": "纸箱挡住了内容，橙子交代工作，钞票交代回报。三镜里手一直在中间，视线不用跟着背景来回找。",
+      "rhythm": "build",
+      "rhythmNote": "1.27 秒。让橙色占住视线中点。",
+      "frames": {
+        "a": {
+          "src": "frames/S04a.jpg",
+          "time": 3.86,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 59392,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 3.8666666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x154004e20] n:   0 pts:  59392 pts_time:3.866667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:BD546F1F plane_checksum:[14D1CD01 ECBE3E1A 620663F5] mean:[131 118 137] stdev:[68.1 14.0 13.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 3.866666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 3.86,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S04b.jpg",
+          "time": 4.74,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 73216,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 4.766666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x143008ff0] n:   0 pts:  73216 pts_time:4.766667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:66012DF3 plane_checksum:[6AAFC0DA E8BF543F 0A2D18CB] mean:[133 115 142] stdev:[65.2 16.9 19.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 4.766666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 4.74,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "title": "两手把绿钞合拢",
+      "start": 4.933333,
+      "end": 6.166667,
+      "seconds": 1.233334,
+      "motion": 13.37,
+      "size": "extreme-close",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "大特写｜两手把绿钞合拢，一手收起整叠，袖口横过画面。",
+      "fight": "两手把绿钞合拢，一手收起整叠，袖口横过画面。",
+      "beats": [
+        [
+          "00:04.93–00:06.17",
+          "两手把绿钞合拢，一手收起整叠，袖口横过画面。"
+        ],
+        [
+          "00:05.23",
+          "双手数钱"
+        ],
+        [
+          "00:06.07",
+          "收起纸币"
+        ]
+      ],
+      "cameraRead": "贴近胸腹，白袖口分列左右。以稳定画框为主。",
+      "spatial": "贴近胸腹，白袖口分列左右。两手把绿钞合拢，一手收起整叠，袖口横过画面。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "收钱后才换巷口。",
+      "note": "纸箱挡住了内容，橙子交代工作，钞票交代回报。三镜里手一直在中间，视线不用跟着背景来回找。",
+      "rhythm": "payoff",
+      "rhythmNote": "1.23 秒。收钱后才换巷口。",
+      "frames": {
+        "a": {
+          "src": "frames/S05a.jpg",
+          "time": 5.12,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 78848,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 5.133333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x13e804710] n:   0 pts:  78848 pts_time:5.133333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:29BD8DB0 plane_checksum:[EC0099F1 D33BE62A 0F460D86] mean:[81 123 135] stdev:[55.4 11.5 13.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 5.133333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 5.12,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S05b.jpg",
+          "time": 5.98,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 92160,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 6.0,
+            "log": "[Parsed_showinfo_0 @ 0x12f806040] n:   0 pts:  92160 pts_time:6       duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:ACE6C987 plane_checksum:[CC7E8B33 49B988DE 2F21B567] mean:[69 124 136] stdev:[47.7 12.0 14.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 6.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 5.98,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "title": "主角停在巷内抬手叩门",
+      "start": 6.166667,
+      "end": 7.333333,
+      "seconds": 1.166666,
+      "motion": 1.807,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "全景｜主角停在巷内抬手叩门，左边门口伸出一只手递来红袋。",
+      "fight": "主角停在巷内抬手叩门，左边门口伸出一只手递来红袋。",
+      "beats": [
+        [
+          "00:06.17–00:07.33",
+          "主角停在巷内抬手叩门，左边门口伸出一只手递来红袋。"
+        ],
+        [
+          "00:07.20",
+          "门缝递袋"
+        ]
+      ],
+      "cameraRead": "侧看暗门，窄巷向右后方变亮。以稳定画框为主。",
+      "spatial": "侧看暗门，窄巷向右后方变亮。主角停在巷内抬手叩门，左边门口伸出一只手递来红袋。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "让袋子从画框外进入。",
+      "note": "墙上工具密，台面上却只动几件小东西。省掉戴镜和取工具的过程，观众从两个姿态之间补出时间。",
+      "rhythm": "build",
+      "rhythmNote": "1.17 秒。让袋子从画框外进入。",
+      "frames": {
+        "a": {
+          "src": "frames/S06a.jpg",
+          "time": 6.34,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 97792,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 6.366666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x12e1046d0] n:   0 pts:  97792 pts_time:6.366667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:FAFEF842 plane_checksum:[30B1440C 83B03439 40517FFD] mean:[61 127 132] stdev:[42.3 4.7 5.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 6.366666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 6.34,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S06b.jpg",
+          "time": 7.16,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 110080,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 7.166666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x139704a80] n:   0 pts: 110080 pts_time:7.166667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:1BDE05AD plane_checksum:[E9A994DB A3E91598 89425B2B] mean:[65 126 134] stdev:[40.7 6.6 7.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 7.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 7.16,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "title": "手掏出红袋里的金色圆件",
+      "start": 7.333333,
+      "end": 8.233333,
+      "seconds": 0.9,
+      "motion": 5.479,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "中景｜手掏出红袋里的金色圆件，左手移开布袋，桌心露出表壳。",
+      "fight": "手掏出红袋里的金色圆件，左手移开布袋，桌心露出表壳。",
+      "beats": [
+        [
+          "00:07.33–00:08.23",
+          "手掏出红袋里的金色圆件，左手移开布袋，桌心露出表壳。"
+        ],
+        [
+          "00:08.03",
+          "桌上金表"
+        ]
+      ],
+      "cameraRead": "从桌对面略俯视绿毡，灯在左侧。以稳定画框为主。",
+      "spatial": "从桌对面略俯视绿毡，灯在左侧。手掏出红袋里的金色圆件，左手移开布袋，桌心露出表壳。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "N（帽标）",
+      "remake": "让表和袋各占一块纯色。",
+      "note": "墙上工具密，台面上却只动几件小东西。省掉戴镜和取工具的过程，观众从两个姿态之间补出时间。",
+      "rhythm": "beat",
+      "rhythmNote": "0.90 秒。让表和袋各占一块纯色。",
+      "frames": {
+        "a": {
+          "src": "frames/S07a.jpg",
+          "time": 7.47,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 115200,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 7.5,
+            "log": "[Parsed_showinfo_0 @ 0x12e6048d0] n:   0 pts: 115200 pts_time:7.5     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:7F97EBFC plane_checksum:[0DD61193 1764EC63 C7AEEDF7] mean:[63 118 134] stdev:[44.8 11.4 13.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 7.5,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 7.47,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S07b.jpg",
+          "time": 8.1,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 124416,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 8.1,
+            "log": "[Parsed_showinfo_0 @ 0x13e774640] n:   0 pts: 124416 pts_time:8.1     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:DC96D0C0 plane_checksum:[0D4B7420 85AC2B67 80533139] mean:[65 118 134] stdev:[47.1 11.5 13.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 8.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 8.1,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S08",
+      "title": "双目镜突然就位",
+      "start": 8.233333,
+      "end": 8.933333,
+      "seconds": 0.7,
+      "motion": 0.142,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "中景｜双目镜突然就位，身体伏低，两只工具指向打开的表。",
+      "fight": "双目镜突然就位，身体伏低，两只工具指向打开的表。",
+      "beats": [
+        [
+          "00:08.23–00:08.93",
+          "双目镜突然就位，身体伏低，两只工具指向打开的表。"
+        ],
+        [
+          "00:08.60",
+          "戴镜检修"
+        ]
+      ],
+      "cameraRead": "台灯原地不动，帽檐离台面更近。以稳定画框为主。",
+      "spatial": "台灯原地不动，帽檐离台面更近。双目镜突然就位，身体伏低，两只工具指向打开的表。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "N（帽标）",
+      "remake": "保持桌沿不动，交换手部姿态。",
+      "note": "墙上工具密，台面上却只动几件小东西。省掉戴镜和取工具的过程，观众从两个姿态之间补出时间。",
+      "rhythm": "turn",
+      "rhythmNote": "0.70 秒。保持桌沿不动，交换手部姿态。",
+      "frames": {
+        "a": {
+          "src": "frames/S08a.jpg",
+          "time": 8.34,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 128512,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 8.366666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x1276050d0] n:   0 pts: 128512 pts_time:8.366667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:8C700A54 plane_checksum:[6CF40DCA 6904ACD0 CC254FAB] mean:[64 119 134] stdev:[45.9 11.3 13.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 8.366666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 8.34,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S08b.jpg",
+          "time": 8.83,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 135680,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 8.833333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x130006110] n:   0 pts: 135680 pts_time:8.833333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:1F3BFD70 plane_checksum:[85B737B5 3DD39238 79E43383] mean:[64 119 134] stdev:[45.9 11.3 13.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 8.833333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 8.83,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S09",
+      "title": "白须老人捧起圆件",
+      "start": 8.933333,
+      "end": 9.833333,
+      "seconds": 0.9,
+      "motion": 3.865,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "C"
+      ],
+      "principalSubjects": [
+        "A",
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "C": "主要 · 工作台旁的白须老人"
+      },
+      "frame": "中景｜白须老人捧起圆件，主角的手从胸前移到帽边。",
+      "fight": "白须老人捧起圆件，主角的手从胸前移到帽边。",
+      "beats": [
+        [
+          "00:08.93–00:09.83",
+          "白须老人捧起圆件，主角的手从胸前移到帽边。"
+        ],
+        [
+          "00:09.13",
+          "老人接物"
+        ],
+        [
+          "00:09.67",
+          "帽边手势"
+        ]
+      ],
+      "cameraRead": "正面放宽到两人，桌上小物压在下沿。以稳定画框为主。",
+      "spatial": "正面放宽到两人，桌上小物压在下沿。白须老人捧起圆件，主角的手从胸前移到帽边。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "N（帽标）",
+      "remake": "以手势结束这次交接。",
+      "note": "墙上工具密，台面上却只动几件小东西。省掉戴镜和取工具的过程，观众从两个姿态之间补出时间。",
+      "rhythm": "payoff",
+      "rhythmNote": "0.90 秒。以手势结束这次交接。",
+      "frames": {
+        "a": {
+          "src": "frames/S09a.jpg",
+          "time": 9.07,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 139776,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 9.1,
+            "log": "[Parsed_showinfo_0 @ 0x135604450] n:   0 pts: 139776 pts_time:9.1     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:EA0F1E46 plane_checksum:[1258F936 448FDFE1 A3DA4511] mean:[59 119 135] stdev:[43.3 10.1 11.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 9.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 9.07,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S09b.jpg",
+          "time": 9.7,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 148992,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 9.7,
+            "log": "[Parsed_showinfo_0 @ 0x11d6068f0] n:   0 pts: 148992 pts_time:9.7     duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:1B6EB1E4 plane_checksum:[A818D116 2C70E161 9988FF4F] mean:[58 119 135] stdev:[42.1 10.3 11.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 9.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 9.7,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S10",
+      "title": "主角坐在街边左右刷鞋",
+      "start": 9.833333,
+      "end": 10.966667,
+      "seconds": 1.133334,
+      "motion": 3.305,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "H"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "H"
+      ],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "H": "背景 · 街坊、路人和观众"
+      },
+      "frame": "全景｜主角坐在街边左右刷鞋，后排戴帽人低头看报。",
+      "fight": "主角坐在街边左右刷鞋，后排戴帽人低头看报。",
+      "beats": [
+        [
+          "00:09.83–00:10.97",
+          "主角坐在街边左右刷鞋，后排戴帽人低头看报。"
+        ],
+        [
+          "00:09.87",
+          "街边擦鞋"
+        ],
+        [
+          "00:10.50",
+          "俯身压刷"
+        ]
+      ],
+      "cameraRead": "平视座椅，前有木架，后有窗和报纸。以稳定画框为主。",
+      "spatial": "平视座椅，前有木架，后有窗和报纸。主角坐在街边左右刷鞋，后排戴帽人低头看报。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "把最黑的鞋放在浅墙前。",
+      "note": "亮边是判断皮革表面弧度的参照。保留鞋的形状，只让刷子高速通过，手艺就有了可看的细节。",
+      "rhythm": "build",
+      "rhythmNote": "1.13 秒。把最黑的鞋放在浅墙前。",
+      "frames": {
+        "a": {
+          "src": "frames/S10a.jpg",
+          "time": 10.0,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 153600,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 10.0,
+            "log": "[Parsed_showinfo_0 @ 0x155e74510] n:   0 pts: 153600 pts_time:10      duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:0DA59ACD plane_checksum:[51324D92 09A64AAC D8B3028F] mean:[113 116 142] stdev:[55.7 11.5 13.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 10.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 10.0,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S10b.jpg",
+          "time": 10.8,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 165888,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 10.8,
+            "log": "[Parsed_showinfo_0 @ 0x123704cd0] n:   0 pts: 165888 pts_time:10.8    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:D27C6158 plane_checksum:[06070F18 B373D4ED FF647D44] mean:[114 116 142] stdev:[56.0 11.6 13.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 10.8,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 10.8,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S11",
+      "title": "刷毛多次来回掠过鞋面",
+      "start": 10.966667,
+      "end": 11.633333,
+      "seconds": 0.666666,
+      "motion": 36.352,
+      "size": "extreme-close",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "大特写｜刷毛多次来回掠过鞋面，刷子离开后露出亮边。",
+      "fight": "刷毛多次来回掠过鞋面，刷子离开后露出亮边。",
+      "beats": [
+        [
+          "00:10.97–00:11.63",
+          "刷毛多次来回掠过鞋面，刷子离开后露出亮边。"
+        ],
+        [
+          "00:11.10",
+          "鞋尖反光"
+        ],
+        [
+          "00:11.30",
+          "刷毛掠过"
+        ],
+        [
+          "00:11.53",
+          "黑鞋露出"
+        ]
+      ],
+      "cameraRead": "贴住鞋架侧面，鞋尖朝左。以稳定画框为主。",
+      "spatial": "贴住鞋架侧面，鞋尖朝左。刷毛多次来回掠过鞋面，刷子离开后露出亮边。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "让刷毛方向与鞋面弧线相交。",
+      "note": "亮边是判断皮革表面弧度的参照。保留鞋的形状，只让刷子高速通过，手艺就有了可看的细节。",
+      "rhythm": "beat",
+      "rhythmNote": "0.67 秒。让刷毛方向与鞋面弧线相交。",
+      "frames": {
+        "a": {
+          "src": "frames/S11a.jpg",
+          "time": 11.07,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 170496,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 11.1,
+            "log": "[Parsed_showinfo_0 @ 0x153704a60] n:   0 pts: 170496 pts_time:11.1    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:E20DAEEA plane_checksum:[D7F1FBF7 7CA8C51C 746EEDB9] mean:[84 116 145] stdev:[47.2 11.1 14.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.07,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S11b.jpg",
+          "time": 11.53,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 177152,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 11.533333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x158e72850] n:   0 pts: 177152 pts_time:11.533333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:C6D2A42E plane_checksum:[B1372766 30921FF4 CD3A5CD4] mean:[83 116 144] stdev:[48.7 11.5 14.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.533333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.53,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S12",
+      "title": "黑布被掀向右上",
+      "start": 11.633333,
+      "end": 12.5,
+      "seconds": 0.866667,
+      "motion": 15.771,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "全景｜黑布被掀向右上，露出木相机和宽檐帽。",
+      "fight": "黑布被掀向右上，露出木相机和宽檐帽。",
+      "beats": [
+        [
+          "00:11.63–00:12.50",
+          "黑布被掀向右上，露出木相机和宽檐帽。"
+        ],
+        [
+          "00:11.73",
+          "黑布罩顶"
+        ],
+        [
+          "00:12.13",
+          "掀布露相机"
+        ]
+      ],
+      "cameraRead": "从檐下向上看，瓦顶挡住下半身。以稳定画框为主。",
+      "spatial": "从檐下向上看，瓦顶挡住下半身。黑布被掀向右上，露出木相机和宽檐帽。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "先给黑布完整的外轮廓。",
+      "note": "先看谁在看，再看他从哪里看，最后看他留下什么。近景里的屋顶颜色把三个视点连成同一个地方。",
+      "rhythm": "beat",
+      "rhythmNote": "0.87 秒。先给黑布完整的外轮廓。",
+      "frames": {
+        "a": {
+          "src": "frames/S12a.jpg",
+          "time": 11.76,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 180736,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 11.766666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x1327073d0] n:   0 pts: 180736 pts_time:11.766667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:D9E0E1A5 plane_checksum:[D23435FF 1C06A000 806F0BA6] mean:[154 132 125] stdev:[54.0 17.5 20.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.766666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.76,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S12b.jpg",
+          "time": 12.37,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 190464,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 12.4,
+            "log": "[Parsed_showinfo_0 @ 0x152e774d0] n:   0 pts: 190464 pts_time:12.4    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:E8B97424 plane_checksum:[4AE84D8D 889E0AC1 DE821BD6] mean:[160 132 125] stdev:[48.1 18.0 20.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 12.4,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 12.37,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S13",
+      "title": "主角探身靠近取景箱",
+      "start": 12.5,
+      "end": 14.066667,
+      "seconds": 1.566667,
+      "motion": 4.541,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "H"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "H"
+      ],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "H": "背景 · 街坊、路人和观众"
+      },
+      "frame": "中景｜主角探身靠近取景箱，右下方行人移动。",
+      "fight": "主角探身靠近取景箱，右下方行人移动。",
+      "beats": [
+        [
+          "00:12.50–00:14.07",
+          "主角探身靠近取景箱，右下方行人移动。"
+        ],
+        [
+          "00:12.67",
+          "镜箱取景"
+        ],
+        [
+          "00:13.80",
+          "俯看街角"
+        ]
+      ],
+      "cameraRead": "左后肩越过相机向下看，近处深色形状压住左边。以稳定画框为主。",
+      "spatial": "左后肩越过相机向下看，近处深色形状压住左边。主角探身靠近取景箱，右下方行人移动。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "把远处行人放进剩下的亮区。",
+      "note": "先看谁在看，再看他从哪里看，最后看他留下什么。近景里的屋顶颜色把三个视点连成同一个地方。",
+      "rhythm": "build",
+      "rhythmNote": "1.57 秒。把远处行人放进剩下的亮区。",
+      "frames": {
+        "a": {
+          "src": "frames/S13a.jpg",
+          "time": 12.74,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 196096,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 12.766666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x12e6041b0] n:   0 pts: 196096 pts_time:12.766667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:D656CA97 plane_checksum:[27B82DA6 FA9A1C7E 51798073] mean:[107 122 135] stdev:[75.6 10.4 11.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 12.766666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 12.74,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S13b.jpg",
+          "time": 13.83,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 212480,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 13.833333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x11e6729e0] n:   0 pts: 212480 pts_time:13.833333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:97963DEA plane_checksum:[550B1C5D F2A5E48B 43323CF3] mean:[102 123 133] stdev:[75.4 11.0 11.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 13.833333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 13.83,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S14",
+      "title": "本子在屋脊上摊开",
+      "start": 14.066667,
+      "end": 15.1,
+      "seconds": 1.033333,
+      "motion": 1.448,
+      "size": "close",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "特写｜本子在屋脊上摊开，铅笔向右页补进数字。",
+      "fight": "本子在屋脊上摊开，铅笔向右页补进数字。",
+      "beats": [
+        [
+          "00:14.07–00:15.10",
+          "本子在屋脊上摊开，铅笔向右页补进数字。"
+        ],
+        [
+          "00:14.80",
+          "落笔记数"
+        ]
+      ],
+      "cameraRead": "俯视本页，远方海岸线保持水平。以稳定画框为主。",
+      "spatial": "俯视本页，远方海岸线保持水平。本子在屋脊上摊开，铅笔向右页补进数字。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "用纸面接住上一镜的观察。",
+      "note": "先看谁在看，再看他从哪里看，最后看他留下什么。近景里的屋顶颜色把三个视点连成同一个地方。",
+      "rhythm": "build",
+      "rhythmNote": "1.03 秒。用纸面接住上一镜的观察。",
+      "frames": {
+        "a": {
+          "src": "frames/S14a.jpg",
+          "time": 14.22,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 218624,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 14.233333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x145e734a0] n:   0 pts: 218624 pts_time:14.233333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:6467CD46 plane_checksum:[4FF3287A 3F888DCD E78916FF] mean:[113 127 131] stdev:[65.5 14.8 17.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 14.233333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 14.22,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S14b.jpg",
+          "time": 14.95,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 229888,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 14.966666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x137607b90] n:   0 pts: 229888 pts_time:14.966667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:C6DEFE2E plane_checksum:[D19E5FCC E26A3444 C9A06A1E] mean:[112 127 130] stdev:[66.2 14.4 17.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 14.966666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 14.95,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S15",
+      "title": "码头老人从右递包",
+      "start": 15.1,
+      "end": 16.3,
+      "seconds": 1.2,
+      "motion": 14.907,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "D"
+      ],
+      "principalSubjects": [
+        "A",
+        "D"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "D": "主要 · 码头递包人"
+      },
+      "frame": "中景｜码头老人从右递包，主角接住后把它夹到身侧。",
+      "fight": "码头老人从右递包，主角接住后把它夹到身侧。",
+      "beats": [
+        [
+          "00:15.10–00:16.30",
+          "码头老人从右递包，主角接住后把它夹到身侧。"
+        ],
+        [
+          "00:15.33",
+          "码头接箱"
+        ],
+        [
+          "00:16.07",
+          "夹在身侧"
+        ]
+      ],
+      "cameraRead": "两人侧向相对，蓝海隔开两张脸。以稳定画框为主。",
+      "spatial": "两人侧向相对，蓝海隔开两张脸。码头老人从右递包，主角接住后把它夹到身侧。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "留出换手和夹紧的时间。",
+      "note": "前景人物暂时遮住纸包，能看到它的时刻就格外重要。观众靠棕纸和手臂的相对位置认出同一条线索。",
+      "rhythm": "build",
+      "rhythmNote": "1.20 秒。留出换手和夹紧的时间。",
+      "frames": {
+        "a": {
+          "src": "frames/S15a.jpg",
+          "time": 15.28,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 235008,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 15.3,
+            "log": "[Parsed_showinfo_0 @ 0x125008b20] n:   0 pts: 235008 pts_time:15.3    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:F15BFE8B plane_checksum:[39AB8D01 EA296506 F3800C84] mean:[126 133 121] stdev:[65.7 14.1 17.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 15.3,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 15.28,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S15b.jpg",
+          "time": 16.12,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 247808,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 16.133333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x151672fd0] n:   0 pts: 247808 pts_time:16.133333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:7F6FD766 plane_checksum:[F28D16CD CFAE886E 11BF382B] mean:[129 135 119] stdev:[62.9 14.1 18.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 16.133333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 16.12,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S16",
+      "title": "主角向右穿行",
+      "start": 16.3,
+      "end": 17.5,
+      "seconds": 1.2,
+      "motion": 39.064,
+      "size": "medium",
+      "category": "subject",
+      "camera": "tracking",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "H"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "H"
+      ],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "H": "背景 · 街坊、路人和观众"
+      },
+      "frame": "中景｜主角向右穿行，几顶帽子先后越过纸包和肩头。",
+      "fight": "主角向右穿行，几顶帽子先后越过纸包和肩头。",
+      "beats": [
+        [
+          "00:16.30–00:17.50",
+          "主角向右穿行，几顶帽子先后越过纸包和肩头。"
+        ],
+        [
+          "00:16.53",
+          "行人遮住"
+        ]
+      ],
+      "cameraRead": "侧向随行，近处行人比墙面移动快。按画面相对位移判断跟移。",
+      "spatial": "侧向随行，近处行人比墙面移动快。主角向右穿行，几顶帽子先后越过纸包和肩头。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "N（帽标）",
+      "remake": "纸包被挡后原位再现。",
+      "note": "前景人物暂时遮住纸包，能看到它的时刻就格外重要。观众靠棕纸和手臂的相对位置认出同一条线索。",
+      "rhythm": "build",
+      "rhythmNote": "1.20 秒。纸包被挡后原位再现。",
+      "frames": {
+        "a": {
+          "src": "frames/S16a.jpg",
+          "time": 16.48,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 253440,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 16.5,
+            "log": "[Parsed_showinfo_0 @ 0x121705d80] n:   0 pts: 253440 pts_time:16.5    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:C765DDD4 plane_checksum:[98469240 8864CD0E BF1F7E77] mean:[134 118 138] stdev:[61.2 10.5 9.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 16.5,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 16.48,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S16b.jpg",
+          "time": 17.32,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 266240,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 17.333333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x11e805b60] n:   0 pts: 266240 pts_time:17.333333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:46D902F7 plane_checksum:[18A7D62C BF09DF5D 91D34D50] mean:[129 118 138] stdev:[62.7 11.6 10.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.32,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S17",
+      "title": "纸包放到台上",
+      "start": 17.5,
+      "end": 18.733333,
+      "seconds": 1.233333,
+      "motion": 7.86,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "C"
+      ],
+      "principalSubjects": [
+        "A",
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "C": "主要 · 工作台旁的白须老人"
+      },
+      "frame": "中景｜纸包放到台上，老人伸手拆开外皮，彩色层面露出。",
+      "fight": "纸包放到台上，老人伸手拆开外皮，彩色层面露出。",
+      "beats": [
+        [
+          "00:17.50–00:18.73",
+          "纸包放到台上，老人伸手拆开外皮，彩色层面露出。"
+        ],
+        [
+          "00:17.67",
+          "桌面放箱"
+        ],
+        [
+          "00:18.53",
+          "彩层露出"
+        ]
+      ],
+      "cameraRead": "沿用左灯右人的修表台，包裹压在中间。以稳定画框为主。",
+      "spatial": "沿用左灯右人的修表台，包裹压在中间。纸包放到台上，老人伸手拆开外皮，彩色层面露出。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "等到最后一层再给鲜色。",
+      "note": "前景人物暂时遮住纸包，能看到它的时刻就格外重要。观众靠棕纸和手臂的相对位置认出同一条线索。",
+      "rhythm": "payoff",
+      "rhythmNote": "1.23 秒。等到最后一层再给鲜色。",
+      "frames": {
+        "a": {
+          "src": "frames/S17a.jpg",
+          "time": 17.68,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 271872,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 17.7,
+            "log": "[Parsed_showinfo_0 @ 0x150677110] n:   0 pts: 271872 pts_time:17.7    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:C8D94B0E plane_checksum:[16B6108E B450F9FA BB484077] mean:[60 118 137] stdev:[43.3 9.7 10.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.68,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S17b.jpg",
+          "time": 18.55,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 285184,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 18.566666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x11fe21e10] n:   0 pts: 285184 pts_time:18.566667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:B9A6D90B plane_checksum:[30234522 5280BF97 F8E2D443] mean:[63 118 137] stdev:[45.3 10.7 11.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 18.566666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 18.55,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S18",
+      "title": "主角双臂托住两箱绿瓶",
+      "start": 18.733333,
+      "end": 20.0,
+      "seconds": 1.266667,
+      "motion": 9.993,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "全景｜主角双臂托住两箱绿瓶，沿台阶上行。",
+      "fight": "主角双臂托住两箱绿瓶，沿台阶上行。",
+      "beats": [
+        [
+          "00:18.73–00:20.00",
+          "主角双臂托住两箱绿瓶，沿台阶上行。"
+        ],
+        [
+          "00:19.33",
+          "双肩扛瓶"
+        ]
+      ],
+      "cameraRead": "低处仰看，瓶箱高于两肩，阶梯通向右侧。以稳定画框为主。",
+      "spatial": "低处仰看，瓶箱高于两肩，阶梯通向右侧。主角双臂托住两箱绿瓶，沿台阶上行。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "维持左右受力相近。",
+      "note": "前两镜各给一次劳动，最后一镜只交代共同结果。瓶箱、窗框与硬币不必同时出现，观众也能读出积累。",
+      "rhythm": "build",
+      "rhythmNote": "1.27 秒。维持左右受力相近。",
+      "frames": {
+        "a": {
+          "src": "frames/S18a.jpg",
+          "time": 18.92,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 290816,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 18.933333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x15475b2a0] n:   0 pts: 290816 pts_time:18.933333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:4E277385 plane_checksum:[1AA8CD69 4AF68477 9AAE2196] mean:[107 123 134] stdev:[54.1 8.9 10.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 18.933333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 18.92,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S18b.jpg",
+          "time": 19.81,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 304640,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 19.833333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x132e5c7c0] n:   0 pts: 304640 pts_time:19.833333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:45B99942 plane_checksum:[56A93EF6 9C35BCBF CF219D7E] mean:[105 123 134] stdev:[53.6 8.5 10.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 19.833333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 19.81,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S19",
+      "title": "主角站梯上移动长杆",
+      "start": 20.0,
+      "end": 21.3,
+      "seconds": 1.3,
+      "motion": 2.091,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "H"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "H"
+      ],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "H": "背景 · 街坊、路人和观众"
+      },
+      "frame": "全景｜主角站梯上移动长杆，窗内的人抬手回应。",
+      "fight": "主角站梯上移动长杆，窗内的人抬手回应。",
+      "beats": [
+        [
+          "00:20.00–00:21.30",
+          "主角站梯上移动长杆，窗内的人抬手回应。"
+        ],
+        [
+          "00:20.17",
+          "长杆擦窗"
+        ],
+        [
+          "00:21.00",
+          "店员回应"
+        ]
+      ],
+      "cameraRead": "斜对橱窗，左侧梯子接右侧玻璃内景。以稳定画框为主。",
+      "spatial": "斜对橱窗，左侧梯子接右侧玻璃内景。主角站梯上移动长杆，窗内的人抬手回应。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "留出触到玻璃的端点。",
+      "note": "前两镜各给一次劳动，最后一镜只交代共同结果。瓶箱、窗框与硬币不必同时出现，观众也能读出积累。",
+      "rhythm": "build",
+      "rhythmNote": "1.30 秒。留出触到玻璃的端点。",
+      "frames": {
+        "a": {
+          "src": "frames/S19a.jpg",
+          "time": 20.2,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 310272,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 20.2,
+            "log": "[Parsed_showinfo_0 @ 0x121e04530] n:   0 pts: 310272 pts_time:20.2    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:CC438A34 plane_checksum:[D7CF4E59 059D7B72 4BDEC05A] mean:[124 118 136] stdev:[56.0 12.2 14.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 20.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 20.2,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S19b.jpg",
+          "time": 21.11,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 324608,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 21.133333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x12c75c600] n:   0 pts: 324608 pts_time:21.133333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:84885AE9 plane_checksum:[419F0287 1F22C19C 506A96B7] mean:[124 118 136] stdev:[55.8 12.4 14.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 21.133333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 21.11,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S20",
+      "title": "银铜硬币顺手指落入小桶",
+      "start": 21.3,
+      "end": 22.3,
+      "seconds": 1.0,
+      "motion": 10.202,
+      "size": "extreme-close",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "大特写｜银铜硬币顺手指落入小桶，指尖抽离后桶内仍有余动。",
+      "fight": "银铜硬币顺手指落入小桶，指尖抽离后桶内仍有余动。",
+      "beats": [
+        [
+          "00:21.30–00:22.30",
+          "银铜硬币顺手指落入小桶，指尖抽离后桶内仍有余动。"
+        ],
+        [
+          "00:21.40",
+          "硬币下落"
+        ],
+        [
+          "00:22.10",
+          "收回手指"
+        ]
+      ],
+      "cameraRead": "向下近看弧形桶口，深蓝布包住桶沿。以稳定画框为主。",
+      "spatial": "向下近看弧形桶口，深蓝布包住桶沿。银铜硬币顺手指落入小桶，指尖抽离后桶内仍有余动。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "硬币由密到疏落定。",
+      "note": "前两镜各给一次劳动，最后一镜只交代共同结果。瓶箱、窗框与硬币不必同时出现，观众也能读出积累。",
+      "rhythm": "payoff",
+      "rhythmNote": "1.00 秒。硬币由密到疏落定。",
+      "frames": {
+        "a": {
+          "src": "frames/S20a.jpg",
+          "time": 21.45,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 329728,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 21.466666666666665,
+            "log": "[Parsed_showinfo_0 @ 0x155705dc0] n:   0 pts: 329728 pts_time:21.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:B85F8D62 plane_checksum:[E98B72D6 2454F633 1754244A] mean:[60 129 130] stdev:[40.6 10.2 12.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 21.466666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 21.45,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S20b.jpg",
+          "time": 22.15,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 340480,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 22.166666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x11e7756b0] n:   0 pts: 340480 pts_time:22.166667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:EB9BF85C plane_checksum:[7FA4CB24 C8AB755F E16CB7CA] mean:[64 131 128] stdev:[44.2 8.7 10.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 22.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 22.15,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S21",
+      "title": "主角从左走到太阳下",
+      "start": 22.3,
+      "end": 27.2,
+      "seconds": 4.9,
+      "motion": 2.394,
+      "size": "wide",
+      "category": "subject",
+      "camera": "truck-right",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "H"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "H"
+      ],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "H": "背景 · 街坊、路人和观众"
+      },
+      "frame": "全景｜主角从左走到太阳下，停住吐烟，抬手再收回，行人继续走。",
+      "fight": "主角从左走到太阳下，停住吐烟，抬手再收回，行人继续走。",
+      "beats": [
+        [
+          "00:22.30–00:27.20",
+          "主角从左走到太阳下，停住吐烟，抬手再收回，行人继续走。"
+        ],
+        [
+          "00:22.40",
+          "从左走入"
+        ],
+        [
+          "00:23.47",
+          "站到中间"
+        ],
+        [
+          "00:24.27",
+          "白烟成团"
+        ],
+        [
+          "00:24.80",
+          "抬手弹开"
+        ],
+        [
+          "00:26.73",
+          "天空复空"
+        ]
+      ],
+      "cameraRead": "宽画幅随行调整到正中，天空远大于地面。按画面相对位移判断跟移。",
+      "spatial": "宽画幅随行调整到正中，天空远大于地面。主角从左走到太阳下，停住吐烟，抬手再收回，行人继续走。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "N（帽标）",
+      "remake": "保持中轴不动直到烟散。",
+      "note": "这 4.90 秒把三个运动分开。主角先停，白烟还在变，路人继续横穿。天空越空，越容易看出烟团从整块变成碎点的过程。",
+      "rhythm": "breath",
+      "rhythmNote": "4.90 秒。保持中轴不动直到烟散。",
+      "frames": {
+        "a": {
+          "src": "frames/S21a.jpg",
+          "time": 23.04,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 354304,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 23.066666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x119604090] n:   0 pts: 354304 pts_time:23.066667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:C075F6B4 plane_checksum:[413FB30D 03562B01 F5D918A6] mean:[162 133 123] stdev:[44.6 12.3 14.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 23.066666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 23.04,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S21b.jpg",
+          "time": 26.46,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 406528,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 26.466666666666665,
+            "log": "[Parsed_showinfo_0 @ 0x10fe06610] n:   0 pts: 406528 pts_time:26.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:9B8ED01E plane_checksum:[BB425C4F 043986B7 74DFED09] mean:[168 132 123] stdev:[40.6 12.7 14.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 26.466666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 26.46,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S22",
+      "title": "主角在斑马线上迈向右侧",
+      "start": 27.2,
+      "end": 28.8,
+      "seconds": 1.6,
+      "motion": 16.288,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "全景｜主角在斑马线上迈向右侧，后面的汽车横向驶过。",
+      "fight": "主角在斑马线上迈向右侧，后面的汽车横向驶过。",
+      "beats": [
+        [
+          "00:27.20–00:28.80",
+          "主角在斑马线上迈向右侧，后面的汽车横向驶过。"
+        ],
+        [
+          "00:27.20",
+          "路口站定"
+        ],
+        [
+          "00:27.83",
+          "向右迈步"
+        ]
+      ],
+      "cameraRead": "略仰视全身，街口远处两排楼对称。以稳定画框为主。",
+      "spatial": "略仰视全身，街口远处两排楼对称。主角在斑马线上迈向右侧，后面的汽车横向驶过。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "沿用上一镜直立姿势再跨步。",
+      "note": "观众刚记住门的中缝，场景颜色和人物位置就全变了。只保留一个稳定形状，便能省掉整段路程。",
+      "rhythm": "turn",
+      "rhythmNote": "1.60 秒。沿用上一镜直立姿势再跨步。",
+      "frames": {
+        "a": {
+          "src": "frames/S22a.jpg",
+          "time": 27.44,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 421888,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 27.466666666666665,
+            "log": "[Parsed_showinfo_0 @ 0x1267098a0] n:   0 pts: 421888 pts_time:27.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:985CD075 plane_checksum:[292EFAE0 E32F1EF4 C2FBB692] mean:[151 128 126] stdev:[52.9 13.7 18.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 27.466666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 27.44,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S22b.jpg",
+          "time": 28.56,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 438784,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 28.566666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x149e04d10] n:   0 pts: 438784 pts_time:28.566667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:8B438C40 plane_checksum:[3F9CEBDD B97790B4 AE8D0FA0] mean:[162 130 123] stdev:[46.5 11.2 15.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 28.566666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 28.56,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S23",
+      "title": "人物背向观众探进车厢",
+      "start": 28.8,
+      "end": 30.733333,
+      "seconds": 1.933333,
+      "motion": 1.593,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "全景｜人物背向观众探进车厢，起身伸开双臂将车门合拢。",
+      "fight": "人物背向观众探进车厢，起身伸开双臂将车门合拢。",
+      "beats": [
+        [
+          "00:28.80–00:30.73",
+          "人物背向观众探进车厢，起身伸开双臂将车门合拢。"
+        ],
+        [
+          "00:29.40",
+          "俯进车厢"
+        ],
+        [
+          "00:30.50",
+          "合上车门"
+        ]
+      ],
+      "cameraRead": "从街中央看向车尾，两排廊柱向内汇聚。以稳定画框为主。",
+      "spatial": "从街中央看向车尾，两排廊柱向内汇聚。人物背向观众探进车厢，起身伸开双臂将车门合拢。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "以门缝闭合为换景点。",
+      "note": "观众刚记住门的中缝，场景颜色和人物位置就全变了。只保留一个稳定形状，便能省掉整段路程。",
+      "rhythm": "build",
+      "rhythmNote": "1.93 秒。以门缝闭合为换景点。",
+      "frames": {
+        "a": {
+          "src": "frames/S23a.jpg",
+          "time": 29.09,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 446976,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 29.1,
+            "log": "[Parsed_showinfo_0 @ 0x127e06610] n:   0 pts: 446976 pts_time:29.1    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:1D0040C4 plane_checksum:[11688E06 84A39EE0 652813CF] mean:[110 112 144] stdev:[58.1 12.8 13.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 29.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 29.09,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S23b.jpg",
+          "time": 30.44,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 467968,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 30.466666666666665,
+            "log": "[Parsed_showinfo_0 @ 0x1290059c0] n:   0 pts: 467968 pts_time:30.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:CD5013F3 plane_checksum:[C142E578 821884AA 1CF2A9B3] mean:[119 110 145] stdev:[57.3 13.3 13.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 30.466666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 30.44,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S24",
+      "title": "车尾转入冷色车库",
+      "start": 30.733333,
+      "end": 31.933333,
+      "seconds": 1.2,
+      "motion": 1.166,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [
+        "A",
+        "E"
+      ],
+      "principalSubjects": [
+        "A",
+        "E"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "E": "主要 · 圆眼镜青年"
+      },
+      "frame": "全景｜车尾转入冷色车库，左侧的眼镜青年俯身前探，主角站在右边。",
+      "fight": "车尾转入冷色车库，左侧的眼镜青年俯身前探，主角站在右边。",
+      "beats": [
+        [
+          "00:30.73–00:31.93",
+          "车尾转入冷色车库，左侧的眼镜青年俯身前探，主角站在右边。"
+        ],
+        [
+          "00:31.27",
+          "冷光车尾"
+        ]
+      ],
+      "cameraRead": "正面保持车尾轴线，顶灯给出水平边。以稳定画框为主。",
+      "spatial": "正面保持车尾轴线，顶灯给出水平边。车尾转入冷色车库，左侧的眼镜青年俯身前探，主角站在右边。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "只改变环境和人的站位。",
+      "note": "观众刚记住门的中缝，场景颜色和人物位置就全变了。只保留一个稳定形状，便能省掉整段路程。",
+      "rhythm": "turn",
+      "rhythmNote": "1.20 秒。只改变环境和人的站位。",
+      "frames": {
+        "a": {
+          "src": "frames/S24a.jpg",
+          "time": 30.91,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 475136,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 30.933333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x11e6041b0] n:   0 pts: 475136 pts_time:30.933333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:C351B1BE plane_checksum:[F46A0E81 EDE1EF93 C0BBB39B] mean:[68 126 124] stdev:[43.4 5.0 5.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 30.933333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 30.91,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S24b.jpg",
+          "time": 31.75,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 487936,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 31.766666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x13ae748a0] n:   0 pts: 487936 pts_time:31.766667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:6BB89AB3 plane_checksum:[A8283437 0371F258 C7297415] mean:[68 127 124] stdev:[43.4 5.0 5.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 31.766666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 31.75,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S25",
+      "title": "眼镜青年低头翻唱片",
+      "start": 31.933333,
+      "end": 32.9,
+      "seconds": 0.966667,
+      "motion": 4.887,
+      "size": "close",
+      "category": "reaction",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "E"
+      ],
+      "principalSubjects": [
+        "E"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "E": "主要 · 圆眼镜青年"
+      },
+      "frame": "特写｜眼镜青年低头翻唱片，浅色封套上提，眼睛睁大并笑起来。",
+      "fight": "眼镜青年低头翻唱片，浅色封套上提，眼睛睁大并笑起来。",
+      "beats": [
+        [
+          "00:31.93–00:32.90",
+          "眼镜青年低头翻唱片，浅色封套上提，眼睛睁大并笑起来。"
+        ],
+        [
+          "00:32.00",
+          "眼镜探头"
+        ],
+        [
+          "00:32.57",
+          "唱片抽起"
+        ],
+        [
+          "00:32.87",
+          "露出笑脸"
+        ]
+      ],
+      "cameraRead": "从唱片箱边缘仰看，唱片排成斜线。以稳定画框为主。",
+      "spatial": "从唱片箱边缘仰看，唱片排成斜线。眼镜青年低头翻唱片，浅色封套上提，眼睛睁大并笑起来。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "露出封套再给笑容。",
+      "note": "握手只说明达成一致，笑容才说明为什么。把反应放在结果前，给这笔交易留了一点喜感。",
+      "rhythm": "beat",
+      "rhythmNote": "0.97 秒。露出封套再给笑容。",
+      "frames": {
+        "a": {
+          "src": "frames/S25a.jpg",
+          "time": 32.08,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 493056,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 32.1,
+            "log": "[Parsed_showinfo_0 @ 0x11cf04de0] n:   0 pts: 493056 pts_time:32.1    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:01841621 plane_checksum:[B6AC26A4 219E8ED4 A2AB609A] mean:[45 123 131] stdev:[20.6 5.0 6.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 32.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 32.08,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S25b.jpg",
+          "time": 32.75,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 503296,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 32.766666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x137f04ce0] n:   0 pts: 503296 pts_time:32.766667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:D1B3B4C6 plane_checksum:[F0F0A1E4 585A8476 97C08E5D] mean:[49 122 132] stdev:[22.7 5.2 6.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 32.766666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 32.75,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S26",
+      "title": "两侧手臂迎向中间",
+      "start": 32.9,
+      "end": 33.666667,
+      "seconds": 0.766667,
+      "motion": 17.841,
+      "size": "extreme-close",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "E",
+        "A"
+      ],
+      "principalSubjects": [
+        "E",
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "E": "主要 · 圆眼镜青年",
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "大特写｜两侧手臂迎向中间，握住后上下晃动。",
+      "fight": "两侧手臂迎向中间，握住后上下晃动。",
+      "beats": [
+        [
+          "00:32.90–00:33.67",
+          "两侧手臂迎向中间，握住后上下晃动。"
+        ],
+        [
+          "00:32.93",
+          "两手靠近"
+        ],
+        [
+          "00:33.47",
+          "握住停下"
+        ]
+      ],
+      "cameraRead": "正对车门，两种袖色分开来向。以稳定画框为主。",
+      "spatial": "正对车门，两种袖色分开来向。两侧手臂迎向中间，握住后上下晃动。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "用手掌接触收住节奏。",
+      "note": "握手只说明达成一致，笑容才说明为什么。把反应放在结果前，给这笔交易留了一点喜感。",
+      "rhythm": "payoff",
+      "rhythmNote": "0.77 秒。用手掌接触收住节奏。",
+      "frames": {
+        "a": {
+          "src": "frames/S26a.jpg",
+          "time": 33.02,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 507392,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 33.03333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x12fe074b0] n:   0 pts: 507392 pts_time:33.033333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:61DE18DC plane_checksum:[73921237 72C41CB1 13F5E9E5] mean:[81 122 129] stdev:[35.1 7.2 6.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 33.033333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 33.02,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S26b.jpg",
+          "time": 33.55,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 515584,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 33.56666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x14f006020] n:   0 pts: 515584 pts_time:33.566667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:33384DA7 plane_checksum:[0B33E1BE AB120857 46316383] mean:[81 122 129] stdev:[35.4 7.3 6.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 33.566666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 33.55,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S27",
+      "title": "主角拎着长黑箱横过湿巷",
+      "start": 33.666667,
+      "end": 35.166667,
+      "seconds": 1.5,
+      "motion": 4.145,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "全景｜主角拎着长黑箱横过湿巷，两侧灯光在脚下延伸。",
+      "fight": "主角拎着长黑箱横过湿巷，两侧灯光在脚下延伸。",
+      "beats": [
+        [
+          "00:33.67–00:35.17",
+          "主角拎着长黑箱横过湿巷，两侧灯光在脚下延伸。"
+        ],
+        [
+          "00:33.80",
+          "拎箱入巷"
+        ],
+        [
+          "00:34.43",
+          "走过倒影"
+        ]
+      ],
+      "cameraRead": "顺街道纵深定住，人物横向穿过消失点。以稳定画框为主。",
+      "spatial": "顺街道纵深定住，人物横向穿过消失点。主角拎着长黑箱横过湿巷，两侧灯光在脚下延伸。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "让箱底越过最亮的反光。",
+      "note": "宽帽和不透明箱子先制造悬念，开箱给答案，舞台验证用途，玻璃罐把事情接回赚钱这条线。夜景换了四种空间，亮处始终落在本镜需要看的东西上。",
+      "rhythm": "build",
+      "rhythmNote": "1.50 秒。让箱底越过最亮的反光。",
+      "frames": {
+        "a": {
+          "src": "frames/S27a.jpg",
+          "time": 33.89,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 520704,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 33.9,
+            "log": "[Parsed_showinfo_0 @ 0x1467066a0] n:   0 pts: 520704 pts_time:33.9    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:408C84B1 plane_checksum:[7E239C66 266918BB 4362CF81] mean:[57 127 128] stdev:[32.4 7.4 21.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 33.9,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 33.89,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S27b.jpg",
+          "time": 34.94,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 537088,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 34.96666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x151005340] n:   0 pts: 537088 pts_time:34.966667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:3D3324C5 plane_checksum:[214641B6 DE845C12 F35E86EE] mean:[55 127 129] stdev:[32.1 7.4 21.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 34.966666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 34.94,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S28",
+      "title": "琴箱盖向上翻开",
+      "start": 35.166667,
+      "end": 36.3,
+      "seconds": 1.133333,
+      "motion": 2.621,
+      "size": "close",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "特写｜琴箱盖向上翻开，红绒内衬托出金色管身。",
+      "fight": "琴箱盖向上翻开，红绒内衬托出金色管身。",
+      "beats": [
+        [
+          "00:35.17–00:36.30",
+          "琴箱盖向上翻开，红绒内衬托出金色管身。"
+        ],
+        [
+          "00:35.93",
+          "红绒金管"
+        ]
+      ],
+      "cameraRead": "桌面平视偏高，灯泡限在右端。以稳定画框为主。",
+      "spatial": "桌面平视偏高，灯泡限在右端。琴箱盖向上翻开，红绒内衬托出金色管身。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "让箱盖的角度变化露出材质。",
+      "note": "宽帽和不透明箱子先制造悬念，开箱给答案，舞台验证用途，玻璃罐把事情接回赚钱这条线。夜景换了四种空间，亮处始终落在本镜需要看的东西上。",
+      "rhythm": "turn",
+      "rhythmNote": "1.13 秒。让箱盖的角度变化露出材质。",
+      "frames": {
+        "a": {
+          "src": "frames/S28a.jpg",
+          "time": 35.34,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 543232,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 35.36666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x11ff73c70] n:   0 pts: 543232 pts_time:35.366667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:74AB121C plane_checksum:[22BAC78C CC944AE3 568CFF8F] mean:[55 120 140] stdev:[38.8 7.7 16.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 35.366666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 35.34,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S28b.jpg",
+          "time": 36.13,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 555008,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 36.13333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x12be04210] n:   0 pts: 555008 pts_time:36.133333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:F79881A1 plane_checksum:[8F8E18FF D86AAF94 1B05B8FF] mean:[60 119 145] stdev:[40.7 8.2 21.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 36.133333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 36.13,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S29",
+      "title": "主角在聚光下俯身吹奏",
+      "start": 36.3,
+      "end": 37.833333,
+      "seconds": 1.533333,
+      "motion": 1.331,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "H"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "H"
+      ],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "H": "背景 · 街坊、路人和观众"
+      },
+      "frame": "中景｜主角在聚光下俯身吹奏，前排观众遮住舞台下沿。",
+      "fight": "主角在聚光下俯身吹奏，前排观众遮住舞台下沿。",
+      "beats": [
+        [
+          "00:36.30–00:37.83",
+          "主角在聚光下俯身吹奏，前排观众遮住舞台下沿。"
+        ],
+        [
+          "00:37.20",
+          "台上演奏"
+        ]
+      ],
+      "cameraRead": "从座位后方看，光柱把人从暗墙里分开。以稳定画框为主。",
+      "spatial": "从座位后方看，光柱把人从暗墙里分开。主角在聚光下俯身吹奏，前排观众遮住舞台下沿。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "让乐器接住那一道光。",
+      "note": "宽帽和不透明箱子先制造悬念，开箱给答案，舞台验证用途，玻璃罐把事情接回赚钱这条线。夜景换了四种空间，亮处始终落在本镜需要看的东西上。",
+      "rhythm": "build",
+      "rhythmNote": "1.53 秒。让乐器接住那一道光。",
+      "frames": {
+        "a": {
+          "src": "frames/S29a.jpg",
+          "time": 36.53,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 561152,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 36.53333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x122e045d0] n:   0 pts: 561152 pts_time:36.533333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:CE03C55D plane_checksum:[4260255C 86192FCD 2BF97034] mean:[40 126 131] stdev:[34.6 7.2 7.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 36.533333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 36.53,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S29b.jpg",
+          "time": 37.6,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 577536,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 37.6,
+            "log": "[Parsed_showinfo_0 @ 0x145004860] n:   0 pts: 577536 pts_time:37.6    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:648013B3 plane_checksum:[5E86040A D0FCA54A 47CC6A50] mean:[40 126 131] stdev:[35.4 7.2 7.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 37.6,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 37.6,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S30",
+      "title": "一张浅绿纸票从上方落入玻璃罐",
+      "start": 37.833333,
+      "end": 38.733333,
+      "seconds": 0.9,
+      "motion": 6.538,
+      "size": "close",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "特写｜一张浅绿纸票从上方落入玻璃罐，原有钞票随之翻动。",
+      "fight": "一张浅绿纸票从上方落入玻璃罐，原有钞票随之翻动。",
+      "beats": [
+        [
+          "00:37.83–00:38.73",
+          "一张浅绿纸票从上方落入玻璃罐，原有钞票随之翻动。"
+        ],
+        [
+          "00:38.53",
+          "纸钞入罐"
+        ]
+      ],
+      "cameraRead": "正视罐口，瓶身偏左，木墙保持安静。以稳定画框为主。",
+      "spatial": "正视罐口，瓶身偏左，木墙保持安静。一张浅绿纸票从上方落入玻璃罐，原有钞票随之翻动。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "把最后的位移留给纸票。",
+      "note": "宽帽和不透明箱子先制造悬念，开箱给答案，舞台验证用途，玻璃罐把事情接回赚钱这条线。夜景换了四种空间，亮处始终落在本镜需要看的东西上。",
+      "rhythm": "payoff",
+      "rhythmNote": "0.90 秒。把最后的位移留给纸票。",
+      "frames": {
+        "a": {
+          "src": "frames/S30a.jpg",
+          "time": 37.97,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 583680,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 38.0,
+            "log": "[Parsed_showinfo_0 @ 0x156804da0] n:   0 pts: 583680 pts_time:38      duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:333C3EEC plane_checksum:[553A7C0D D2B77F51 9DC8437F] mean:[60 121 135] stdev:[35.9 5.0 6.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 38.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 37.97,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S30b.jpg",
+          "time": 38.6,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 592896,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 38.6,
+            "log": "[Parsed_showinfo_0 @ 0x12e0043d0] n:   0 pts: 592896 pts_time:38.6    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:FDE650E0 plane_checksum:[F6EAA49A B756A348 23CC08EF] mean:[57 121 135] stdev:[33.7 5.1 6.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 38.6,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 38.6,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S31",
+      "title": "主角把信封沿桌面推向对座",
+      "start": 38.733333,
+      "end": 39.9,
+      "seconds": 1.166667,
+      "motion": 1.263,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "F"
+      ],
+      "principalSubjects": [
+        "A",
+        "F"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "F": "主要 · 餐桌对面的女子"
+      },
+      "frame": "中景｜主角把信封沿桌面推向对座，女子低头看过去。",
+      "fight": "主角把信封沿桌面推向对座，女子低头看过去。",
+      "beats": [
+        [
+          "00:38.73–00:39.90",
+          "主角把信封沿桌面推向对座，女子低头看过去。"
+        ],
+        [
+          "00:39.17",
+          "推信封"
+        ]
+      ],
+      "cameraRead": "两侧人物对坐，桌沿横在中间。以稳定画框为主。",
+      "spatial": "两侧人物对坐，桌沿横在中间。主角把信封沿桌面推向对座，女子低头看过去。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "信封停到对方能接的位置。",
+      "note": "照片给地点，表情给分量，钥匙把抽象的关系落在可以拿走的东西上。画面没有交代具体合约，借用时也要留住这个边界。",
+      "rhythm": "build",
+      "rhythmNote": "1.17 秒。信封停到对方能接的位置。",
+      "frames": {
+        "a": {
+          "src": "frames/S31a.jpg",
+          "time": 38.91,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 598016,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 38.93333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x125604960] n:   0 pts: 598016 pts_time:38.933333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:FAD9BA43 plane_checksum:[2061BFAA 3B1DBDF6 7FB33C94] mean:[82 121 135] stdev:[49.8 8.8 13.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 38.933333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 38.91,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S31b.jpg",
+          "time": 39.72,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 610304,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 39.733333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x11df041b0] n:   0 pts: 610304 pts_time:39.733333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:74FB9A3A plane_checksum:[D177F616 2D88EF28 F83CB4DE] mean:[81 121 136] stdev:[48.8 8.9 13.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 39.733333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 39.72,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S32",
+      "title": "女子抽出带雨棚的店面照片",
+      "start": 39.9,
+      "end": 41.0,
+      "seconds": 1.1,
+      "motion": 17.189,
+      "size": "close",
+      "category": "reaction",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "F"
+      ],
+      "principalSubjects": [
+        "F"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要 · 餐桌对面的女子"
+      },
+      "frame": "特写｜女子抽出带雨棚的店面照片，眉眼舒展，抬手捂嘴。",
+      "fight": "女子抽出带雨棚的店面照片，眉眼舒展，抬手捂嘴。",
+      "beats": [
+        [
+          "00:39.90–00:41.00",
+          "女子抽出带雨棚的店面照片，眉眼舒展，抬手捂嘴。"
+        ],
+        [
+          "00:40.30",
+          "露出店照"
+        ],
+        [
+          "00:40.83",
+          "捂嘴笑"
+        ]
+      ],
+      "cameraRead": "平视正面，相片先挡住嘴再下移。以稳定画框为主。",
+      "spatial": "平视正面，相片先挡住嘴再下移。女子抽出带雨棚的店面照片，眉眼舒展，抬手捂嘴。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "给笑容留出完整空间。",
+      "note": "照片给地点，表情给分量，钥匙把抽象的关系落在可以拿走的东西上。画面没有交代具体合约，借用时也要留住这个边界。",
+      "rhythm": "build",
+      "rhythmNote": "1.10 秒。给笑容留出完整空间。",
+      "frames": {
+        "a": {
+          "src": "frames/S32a.jpg",
+          "time": 40.06,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 615424,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 40.06666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x15d104ab0] n:   0 pts: 615424 pts_time:40.066667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:6A062A51 plane_checksum:[F6D84DE4 3D39BD3B 890F1F23] mean:[112 114 145] stdev:[38.2 11.3 16.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 40.066666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 40.06,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S32b.jpg",
+          "time": 40.84,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 627712,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 40.86666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x11ee73a80] n:   0 pts: 627712 pts_time:40.866667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:C39A532B plane_checksum:[73D39924 40FAD86D FF22E17C] mean:[113 118 142] stdev:[40.3 10.4 16.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 40.866666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 40.84,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S33",
+      "title": "桌上纸钞被压上金钥匙",
+      "start": 41.0,
+      "end": 42.166667,
+      "seconds": 1.166667,
+      "motion": 10.751,
+      "size": "extreme-close",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "F",
+        "A"
+      ],
+      "principalSubjects": [
+        "F",
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要 · 餐桌对面的女子",
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "大特写｜桌上纸钞被压上金钥匙，深色手掌盖住后将它们移出。",
+      "fight": "桌上纸钞被压上金钥匙，深色手掌盖住后将它们移出。",
+      "beats": [
+        [
+          "00:41.00–00:42.17",
+          "桌上纸钞被压上金钥匙，深色手掌盖住后将它们移出。"
+        ],
+        [
+          "00:41.33",
+          "钥匙压钞"
+        ],
+        [
+          "00:42.13",
+          "桌面清空"
+        ]
+      ],
+      "cameraRead": "斜俯拍桌面，钥匙横过票面。以稳定画框为主。",
+      "spatial": "斜俯拍桌面，钥匙横过票面。桌上纸钞被压上金钥匙，深色手掌盖住后将它们移出。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "保留最后几帧空桌。",
+      "note": "照片给地点，表情给分量，钥匙把抽象的关系落在可以拿走的东西上。画面没有交代具体合约，借用时也要留住这个边界。",
+      "rhythm": "payoff",
+      "rhythmNote": "1.17 秒。保留最后几帧空桌。",
+      "frames": {
+        "a": {
+          "src": "frames/S33a.jpg",
+          "time": 41.18,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 632832,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 41.2,
+            "log": "[Parsed_showinfo_0 @ 0x124674d90] n:   0 pts: 632832 pts_time:41.2    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:A59D06CB plane_checksum:[A66F175E DE9E3836 2501B728] mean:[137 116 135] stdev:[29.7 2.5 5.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 41.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 41.18,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S33b.jpg",
+          "time": 41.99,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 645120,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 42.0,
+            "log": "[Parsed_showinfo_0 @ 0x122004b70] n:   0 pts: 645120 pts_time:42      duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:CCF14FC4 plane_checksum:[E51F0494 646CA26A 177CA8B7] mean:[139 115 138] stdev:[24.3 1.0 2.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 42.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 41.99,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S34",
+      "title": "人物俯身骑车向右下滑",
+      "start": 42.166667,
+      "end": 43.9,
+      "seconds": 1.733333,
+      "motion": 16.557,
+      "size": "wide",
+      "category": "subject",
+      "camera": "tracking",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "全景｜人物俯身骑车向右下滑，车筐在前，衣尾在后，光带扫过。",
+      "fight": "人物俯身骑车向右下滑，车筐在前，衣尾在后，光带扫过。",
+      "beats": [
+        [
+          "00:42.17–00:43.90",
+          "人物俯身骑车向右下滑，车筐在前，衣尾在后，光带扫过。"
+        ],
+        [
+          "00:42.43",
+          "暗处入坡"
+        ],
+        [
+          "00:43.00",
+          "穿过橙光"
+        ],
+        [
+          "00:43.67",
+          "车尾过灯"
+        ]
+      ],
+      "cameraRead": "横向跟住车，街墙和竖直灯杆向左滑动。按画面相对位移判断跟移。",
+      "spatial": "横向跟住车，街墙和竖直灯杆向左滑动。人物俯身骑车向右下滑，车筐在前，衣尾在后，光带扫过。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "让亮墙勾清车轮和衣尾。",
+      "note": "运动镜头负责路程，稳定镜头负责关系。上一镜的橙黄墙面收成纸袋大小的一点亮色，视线跟着落到交接处。",
+      "rhythm": "build",
+      "rhythmNote": "1.73 秒。让亮墙勾清车轮和衣尾。",
+      "frames": {
+        "a": {
+          "src": "frames/S34a.jpg",
+          "time": 42.43,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 651776,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 42.43333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x12cf05680] n:   0 pts: 651776 pts_time:42.433333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:1C42692E plane_checksum:[1811554D 9458436F E4DED063] mean:[61 110 148] stdev:[25.7 14.8 14.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 42.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 42.43,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S34b.jpg",
+          "time": 43.64,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 670720,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 43.666666666666664,
+            "log": "[Parsed_showinfo_0 @ 0x151804880] n:   0 pts: 670720 pts_time:43.666667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:25098A1C plane_checksum:[536BD9EC 745BD60C 907EDA06] mean:[59 111 147] stdev:[27.4 14.8 13.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 43.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 43.64,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S35",
+      "title": "门内老人伸手",
+      "start": 43.9,
+      "end": 45.4,
+      "seconds": 1.5,
+      "motion": 2.743,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "G"
+      ],
+      "principalSubjects": [
+        "A",
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角",
+        "G": "主要 · 门内老人"
+      },
+      "frame": "中景｜门内老人伸手，主角从右递来纸袋，两人碰到袋口。",
+      "fight": "门内老人伸手，主角从右递来纸袋，两人碰到袋口。",
+      "beats": [
+        [
+          "00:43.90–00:45.40",
+          "门内老人伸手，主角从右递来纸袋，两人碰到袋口。"
+        ],
+        [
+          "00:44.57",
+          "门边递袋"
+        ],
+        [
+          "00:45.20",
+          "双手相接"
+        ]
+      ],
+      "cameraRead": "从门外侧看，门框把两人分成高低两层。以稳定画框为主。",
+      "spatial": "从门外侧看，门框把两人分成高低两层。门内老人伸手，主角从右递来纸袋，两人碰到袋口。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "袋口落在老人胸口高度。",
+      "note": "运动镜头负责路程，稳定镜头负责关系。上一镜的橙黄墙面收成纸袋大小的一点亮色，视线跟着落到交接处。",
+      "rhythm": "build",
+      "rhythmNote": "1.50 秒。袋口落在老人胸口高度。",
+      "frames": {
+        "a": {
+          "src": "frames/S35a.jpg",
+          "time": 44.12,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 677888,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 44.13333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x140f06820] n:   0 pts: 677888 pts_time:44.133333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:43E45FB1 plane_checksum:[2D7B2AAA DF63258A 33260F7D] mean:[42 124 131] stdev:[28.0 6.5 4.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 44.133333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 44.12,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S35b.jpg",
+          "time": 45.17,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 694272,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 45.2,
+            "log": "[Parsed_showinfo_0 @ 0x14c8048a0] n:   0 pts: 694272 pts_time:45.2    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:FF8E7699 plane_checksum:[13734E0F A64E1B0A F4DE0D80] mean:[44 124 131] stdev:[29.5 7.1 5.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 45.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 45.17,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S36",
+      "title": "主角俯身用黄色海绵横向推开车盖上的白泡沫",
+      "start": 45.4,
+      "end": 46.333333,
+      "seconds": 0.933333,
+      "motion": 3.192,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "中景｜主角俯身用黄色海绵横向推开车盖上的白泡沫。",
+      "fight": "主角俯身用黄色海绵横向推开车盖上的白泡沫。",
+      "beats": [
+        [
+          "00:45.40–00:46.33",
+          "主角俯身用黄色海绵横向推开车盖上的白泡沫。"
+        ],
+        [
+          "00:45.53",
+          "海绵压下"
+        ],
+        [
+          "00:46.30",
+          "泡沫推开"
+        ]
+      ],
+      "cameraRead": "正对车盖，挡风玻璃斜切右边。以稳定画框为主。",
+      "spatial": "正对车盖，挡风玻璃斜切右边。主角俯身用黄色海绵横向推开车盖上的白泡沫。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "N（帽标）",
+      "remake": "让深色漆面从白色中显出。",
+      "note": "三镜约 2.57 秒。白、圆、横三种轮廓很容易辨认，短镜里也不需要观众同时寻找地点、人物和动作。",
+      "rhythm": "beat",
+      "rhythmNote": "0.93 秒。让深色漆面从白色中显出。",
+      "frames": {
+        "a": {
+          "src": "frames/S36a.jpg",
+          "time": 45.54,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 699904,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 45.56666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x138e1e920] n:   0 pts: 699904 pts_time:45.566667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:E97FC492 plane_checksum:[2ADEF872 BC4F0758 A3FFC4B9] mean:[96 129 119] stdev:[61.9 6.3 8.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 45.566666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 45.54,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S36b.jpg",
+          "time": 46.19,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 709632,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 46.2,
+            "log": "[Parsed_showinfo_0 @ 0x124773930] n:   0 pts: 709632 pts_time:46.2    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:F0514FF9 plane_checksum:[7B5380C2 F289BDB4 36B71174] mean:[97 129 119] stdev:[62.6 6.3 7.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 46.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 46.19,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S37",
+      "title": "斜向水束掠过白边轮胎",
+      "start": 46.333333,
+      "end": 47.066667,
+      "seconds": 0.733334,
+      "motion": 4.241,
+      "size": "extreme-close",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "大特写｜斜向水束掠过白边轮胎，金属轮心逐渐显露。",
+      "fight": "斜向水束掠过白边轮胎，金属轮心逐渐显露。",
+      "beats": [
+        [
+          "00:46.33–00:47.07",
+          "斜向水束掠过白边轮胎，金属轮心逐渐显露。"
+        ],
+        [
+          "00:46.63",
+          "水扫车轮"
+        ]
+      ],
+      "cameraRead": "低位正对圆形轮毂，水流从左上压进。以稳定画框为主。",
+      "spatial": "低位正对圆形轮毂，水流从左上压进。斜向水束掠过白边轮胎，金属轮心逐渐显露。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "保持圆心位置稳定。",
+      "note": "三镜约 2.57 秒。白、圆、横三种轮廓很容易辨认，短镜里也不需要观众同时寻找地点、人物和动作。",
+      "rhythm": "beat",
+      "rhythmNote": "0.73 秒。保持圆心位置稳定。",
+      "frames": {
+        "a": {
+          "src": "frames/S37a.jpg",
+          "time": 46.44,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 713728,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 46.46666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x12af1a910] n:   0 pts: 713728 pts_time:46.466667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:01426FD1 plane_checksum:[F9FE2323 6518854D 76FAC752] mean:[87 130 120] stdev:[48.0 3.7 4.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 46.466666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 46.44,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S37b.jpg",
+          "time": 46.96,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 721408,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 46.96666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x126759e10] n:   0 pts: 721408 pts_time:46.966667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:78E20C5F plane_checksum:[8F36C531 D429FBFE 0DFD4B12] mean:[83 130 120] stdev:[47.7 3.9 4.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 46.966666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 46.96,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S38",
+      "title": "卷帘上移",
+      "start": 47.066667,
+      "end": 47.966667,
+      "seconds": 0.9,
+      "motion": 3.907,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "全景｜卷帘上移，暗处先露橙裤，再看见蹲着的人抬起手。",
+      "fight": "卷帘上移，暗处先露橙裤，再看见蹲着的人抬起手。",
+      "beats": [
+        [
+          "00:47.07–00:47.97",
+          "卷帘上移，暗处先露橙裤，再看见蹲着的人抬起手。"
+        ],
+        [
+          "00:47.23",
+          "门下橙裤"
+        ],
+        [
+          "00:47.90",
+          "门缝变高"
+        ]
+      ],
+      "cameraRead": "正对车库横缝，两边砖墙形成对称边界。以稳定画框为主。",
+      "spatial": "正对车库横缝，两边砖墙形成对称边界。卷帘上移，暗处先露橙裤，再看见蹲着的人抬起手。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "先给颜色再给人的轮廓。",
+      "note": "三镜约 2.57 秒。白、圆、横三种轮廓很容易辨认，短镜里也不需要观众同时寻找地点、人物和动作。",
+      "rhythm": "beat",
+      "rhythmNote": "0.90 秒。先给颜色再给人的轮廓。",
+      "frames": {
+        "a": {
+          "src": "frames/S38a.jpg",
+          "time": 47.2,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 724992,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 47.2,
+            "log": "[Parsed_showinfo_0 @ 0x157804500] n:   0 pts: 724992 pts_time:47.2    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:4CD29C48 plane_checksum:[5E19B932 9E886177 184A8190] mean:[40 130 127] stdev:[17.9 2.7 3.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 47.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 47.2,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S38b.jpg",
+          "time": 47.83,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 734720,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 47.833333333333336,
+            "log": "[Parsed_showinfo_0 @ 0x151e73730] n:   0 pts: 734720 pts_time:47.833333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:E30F7E27 plane_checksum:[342A0531 C7596437 60D814BF] mean:[34 129 128] stdev:[17.2 3.3 4.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 47.833333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 47.83,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S39",
+      "title": "主角俯身移动长柄",
+      "start": 47.966667,
+      "end": 49.466667,
+      "seconds": 1.5,
+      "motion": 7.026,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "中景｜主角俯身移动长柄，铲端进出左侧发亮的炉口。",
+      "fight": "主角俯身移动长柄，铲端进出左侧发亮的炉口。",
+      "beats": [
+        [
+          "00:47.97–00:49.47",
+          "主角俯身移动长柄，铲端进出左侧发亮的炉口。"
+        ],
+        [
+          "00:48.20",
+          "炉内橙光"
+        ],
+        [
+          "00:49.00",
+          "长柄进退"
+        ]
+      ],
+      "cameraRead": "沿长柄侧看，炉膛在左下，身体在右上。以稳定画框为主。",
+      "spatial": "沿长柄侧看，炉膛在左下，身体在右上。主角俯身移动长柄，铲端进出左侧发亮的炉口。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "让炉火只照亮衣服朝炉一侧。",
+      "note": "暖色先让人知道热源在哪里，蒸汽和断面再给出触感。三次靠近都换了信息，画面没有连续推近。",
+      "rhythm": "build",
+      "rhythmNote": "1.50 秒。让炉火只照亮衣服朝炉一侧。",
+      "frames": {
+        "a": {
+          "src": "frames/S39a.jpg",
+          "time": 48.19,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 740352,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 48.2,
+            "log": "[Parsed_showinfo_0 @ 0x144e20a70] n:   0 pts: 740352 pts_time:48.2    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:76285FF3 plane_checksum:[CFF3ED10 83048BC7 4A7FE6FE] mean:[62 117 141] stdev:[36.7 12.3 14.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 48.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 48.19,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S39b.jpg",
+          "time": 49.24,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 756736,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 49.266666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x12d607f30] n:   0 pts: 756736 pts_time:49.266667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:9A1CE68F plane_checksum:[0D27BA71 1EACAE4E 125D7DC1] mean:[62 117 141] stdev:[36.6 12.5 14.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 49.266666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 49.24,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S40",
+      "title": "面包排在木板上",
+      "start": 49.466667,
+      "end": 50.166667,
+      "seconds": 0.7,
+      "motion": 3.421,
+      "size": "close",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "特写｜面包排在木板上，层纹上方几缕热气向上飘。",
+      "fight": "面包排在木板上，层纹上方几缕热气向上飘。",
+      "beats": [
+        [
+          "00:49.47–00:50.17",
+          "面包排在木板上，层纹上方几缕热气向上飘。"
+        ],
+        [
+          "00:49.87",
+          "酥皮冒汽"
+        ]
+      ],
+      "cameraRead": "贴近案板平视，前亮后暗分出两排。以稳定画框为主。",
+      "spatial": "贴近案板平视，前亮后暗分出两排。面包排在木板上，层纹上方几缕热气向上飘。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "只动蒸汽，保留烘焙纹理。",
+      "note": "暖色先让人知道热源在哪里，蒸汽和断面再给出触感。三次靠近都换了信息，画面没有连续推近。",
+      "rhythm": "beat",
+      "rhythmNote": "0.70 秒。只动蒸汽，保留烘焙纹理。",
+      "frames": {
+        "a": {
+          "src": "frames/S40a.jpg",
+          "time": 49.57,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 761856,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 49.6,
+            "log": "[Parsed_showinfo_0 @ 0x133804ba0] n:   0 pts: 761856 pts_time:49.6    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:67A874EE plane_checksum:[0F9E5D41 C593A515 24EC7289] mean:[71 112 144] stdev:[36.2 10.7 10.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 49.6,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 49.57,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S40b.jpg",
+          "time": 50.06,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 769024,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 50.06666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x135f06260] n:   0 pts: 769024 pts_time:50.066667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:4CC34325 plane_checksum:[9B87813F 51E986B4 95073B23] mean:[75 112 145] stdev:[38.0 11.6 11.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 50.066666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 50.06,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S41",
+      "title": "两手从面包中间向外掰",
+      "start": 50.166667,
+      "end": 50.966667,
+      "seconds": 0.8,
+      "motion": 5.926,
+      "size": "close",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "特写｜两手从面包中间向外掰，浅色内瓤在缝里露出来。",
+      "fight": "两手从面包中间向外掰，浅色内瓤在缝里露出来。",
+      "beats": [
+        [
+          "00:50.17–00:50.97",
+          "两手从面包中间向外掰，浅色内瓤在缝里露出来。"
+        ],
+        [
+          "00:50.40",
+          "双手捧起"
+        ],
+        [
+          "00:50.83",
+          "从中掰开"
+        ]
+      ],
+      "cameraRead": "贴桌正看，帽檐压住眼睛，双手占中部。以稳定画框为主。",
+      "spatial": "贴桌正看，帽檐压住眼睛，双手占中部。两手从面包中间向外掰，浅色内瓤在缝里露出来。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "把断口留在正中。",
+      "note": "暖色先让人知道热源在哪里，蒸汽和断面再给出触感。三次靠近都换了信息，画面没有连续推近。",
+      "rhythm": "payoff",
+      "rhythmNote": "0.80 秒。把断口留在正中。",
+      "frames": {
+        "a": {
+          "src": "frames/S41a.jpg",
+          "time": 50.29,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 772608,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 50.3,
+            "log": "[Parsed_showinfo_0 @ 0x144e725b0] n:   0 pts: 772608 pts_time:50.3    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:865B97C5 plane_checksum:[655E2644 308D15F3 55CD5B8E] mean:[75 115 142] stdev:[33.8 8.8 8.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 50.3,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 50.29,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S41b.jpg",
+          "time": 50.85,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 781312,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 50.86666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x12ef05e00] n:   0 pts: 781312 pts_time:50.866667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:17D401D1 plane_checksum:[4328221F A2D07C95 C27C630E] mean:[76 114 143] stdev:[34.1 9.5 9.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 50.866666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 50.85,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S42",
+      "title": "主角在灯下倒空深色布袋",
+      "start": 50.966667,
+      "end": 51.733333,
+      "seconds": 0.766666,
+      "motion": 2.987,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "中景｜主角在灯下倒空深色布袋，钱币在桌面滚向前缘。",
+      "fight": "主角在灯下倒空深色布袋，钱币在桌面滚向前缘。",
+      "beats": [
+        [
+          "00:50.97–00:51.73",
+          "主角在灯下倒空深色布袋，钱币在桌面滚向前缘。"
+        ],
+        [
+          "00:51.60",
+          "倒出钱币"
+        ]
+      ],
+      "cameraRead": "正对桌面，吊灯与帽标垂直对齐。以稳定画框为主。",
+      "spatial": "正对桌面，吊灯与帽标垂直对齐。主角在灯下倒空深色布袋，钱币在桌面滚向前缘。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "N（帽标）",
+      "remake": "台面中心先空出一块。",
+      "note": "开头用火光让观众靠近，末尾用熄灯让观众退出。最后一个仰视停了 3.20 秒，门框接管台灯的中轴，人物无需再做一次大动作。",
+      "rhythm": "beat",
+      "rhythmNote": "0.77 秒。台面中心先空出一块。",
+      "frames": {
+        "a": {
+          "src": "frames/S42a.jpg",
+          "time": 51.08,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 784896,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 51.1,
+            "log": "[Parsed_showinfo_0 @ 0x10e604740] n:   0 pts: 784896 pts_time:51.1    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:72A183C1 plane_checksum:[DBC79163 7CB91C51 3DA3D5FE] mean:[60 119 134] stdev:[47.2 10.1 9.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 51.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 51.08,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S42b.jpg",
+          "time": 51.62,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 793088,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 51.63333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x131e73a70] n:   0 pts: 793088 pts_time:51.633333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:08B2A7CB plane_checksum:[00BB27A8 89E6C177 E9E7BE9D] mean:[61 120 133] stdev:[49.2 9.5 8.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 51.633333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 51.62,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S43",
+      "title": "散钱已移到左侧",
+      "start": 51.733333,
+      "end": 52.433333,
+      "seconds": 0.7,
+      "motion": 0.17,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "中景｜散钱已移到左侧，主角伏案在中间的纸上写字。",
+      "fight": "散钱已移到左侧，主角伏案在中间的纸上写字。",
+      "beats": [
+        [
+          "00:51.73–00:52.43",
+          "散钱已移到左侧，主角伏案在中间的纸上写字。"
+        ],
+        [
+          "00:51.77",
+          "摊开记账"
+        ]
+      ],
+      "cameraRead": "构图保持，左右分别放钱堆和小罐。以稳定画框为主。",
+      "spatial": "构图保持，左右分别放钱堆和小罐。散钱已移到左侧，主角伏案在中间的纸上写字。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "N（帽标）",
+      "remake": "同角度跳过整理过程。",
+      "note": "开头用火光让观众靠近，末尾用熄灯让观众退出。最后一个仰视停了 3.20 秒，门框接管台灯的中轴，人物无需再做一次大动作。",
+      "rhythm": "turn",
+      "rhythmNote": "0.70 秒。同角度跳过整理过程。",
+      "frames": {
+        "a": {
+          "src": "frames/S43a.jpg",
+          "time": 51.84,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 796672,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 51.86666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x144f04ec0] n:   0 pts: 796672 pts_time:51.866667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:43006E72 plane_checksum:[E3D4A6E0 730A5BD0 927D6BB3] mean:[66 120 133] stdev:[54.1 9.0 8.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 51.866666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 51.84,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S43b.jpg",
+          "time": 52.33,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 803840,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 52.333333333333336,
+            "log": "[Parsed_showinfo_0 @ 0x1390087d0] n:   0 pts: 803840 pts_time:52.333333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:ED1A2071 plane_checksum:[E91847E9 5BF8E85F A8C5F00B] mean:[67 120 133] stdev:[55.1 9.0 7.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 52.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 52.33,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S44",
+      "title": "主角捧起金色吊坠",
+      "start": 52.433333,
+      "end": 53.833333,
+      "seconds": 1.4,
+      "motion": 1.309,
+      "size": "close",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "特写｜主角捧起金色吊坠，顶灯变暗，胸前仍留一小片金光。",
+      "fight": "主角捧起金色吊坠，顶灯变暗，胸前仍留一小片金光。",
+      "beats": [
+        [
+          "00:52.43–00:53.83",
+          "主角捧起金色吊坠，顶灯变暗，胸前仍留一小片金光。"
+        ],
+        [
+          "00:52.87",
+          "捧起金饰"
+        ],
+        [
+          "00:53.50",
+          "灯暗留金"
+        ]
+      ],
+      "cameraRead": "正看帽檐和两手，灯帽吊坠共一条中轴。以稳定画框为主。",
+      "spatial": "正看帽檐和两手，灯帽吊坠共一条中轴。主角捧起金色吊坠，顶灯变暗，胸前仍留一小片金光。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "N（帽标）",
+      "remake": "先停住双手，再收掉环境光。",
+      "note": "开头用火光让观众靠近，末尾用熄灯让观众退出。最后一个仰视停了 3.20 秒，门框接管台灯的中轴，人物无需再做一次大动作。",
+      "rhythm": "close",
+      "rhythmNote": "1.40 秒。先停住双手，再收掉环境光。",
+      "frames": {
+        "a": {
+          "src": "frames/S44a.jpg",
+          "time": 52.64,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 808960,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 52.666666666666664,
+            "log": "[Parsed_showinfo_0 @ 0x1156042e0] n:   0 pts: 808960 pts_time:52.666667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:99A099B5 plane_checksum:[840C6480 B2264C44 F597E8E2] mean:[92 117 136] stdev:[62.4 8.1 8.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 52.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 52.64,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S44b.jpg",
+          "time": 53.62,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 823808,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 53.63333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x153f061a0] n:   0 pts: 823808 pts_time:53.633333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:63AE61E7 plane_checksum:[0B8E1830 0CFB2405 3E3F25B2] mean:[36 124 131] stdev:[19.7 5.1 5.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 53.633333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 53.62,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S45",
+      "title": "主角站在高门前",
+      "start": 53.833333,
+      "end": 57.033333,
+      "seconds": 3.2,
+      "motion": 0.262,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要 · 宽帽主角"
+      },
+      "frame": "全景｜主角站在高门前，白烟从脸部升过屋檐，身体基本不动。",
+      "fight": "主角站在高门前，白烟从脸部升过屋檐，身体基本不动。",
+      "beats": [
+        [
+          "00:53.83–00:57.03",
+          "主角站在高门前，白烟从脸部升过屋檐，身体基本不动。"
+        ],
+        [
+          "00:56.63",
+          "烟团上升"
+        ]
+      ],
+      "cameraRead": "低角度仰视对称门框，粉蓝天空占两侧。以稳定画框为主。",
+      "spatial": "低角度仰视对称门框，粉蓝天空占两侧。主角站在高门前，白烟从脸部升过屋檐，身体基本不动。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "等烟离开帽子才切黑。",
+      "note": "开头用火光让观众靠近，末尾用熄灯让观众退出。最后一个仰视停了 3.20 秒，门框接管台灯的中轴，人物无需再做一次大动作。",
+      "rhythm": "close",
+      "rhythmNote": "3.20 秒。等烟离开帽子才切黑。",
+      "frames": {
+        "a": {
+          "src": "frames/S45a.jpg",
+          "time": 54.31,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 834560,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 54.333333333333336,
+            "log": "[Parsed_showinfo_0 @ 0x12d704fc0] n:   0 pts: 834560 pts_time:54.333333 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:21F24D48 plane_checksum:[606BB325 2D2DA3EC 5692F619] mean:[120 130 132] stdev:[58.8 6.9 9.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 54.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 54.31,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S45b.jpg",
+          "time": 56.55,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 868864,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 56.56666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x13c8088b0] n:   0 pts: 868864 pts_time:56.566667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:C75C26E1 plane_checksum:[20E669D3 10E6C547 4D78F7A9] mean:[121 130 132] stdev:[58.2 6.8 9.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 56.566666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 56.55,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    },
+    {
+      "id": "S46",
+      "title": "外景整体切成黑色",
+      "start": 57.033333,
+      "end": 57.233333,
+      "seconds": 0.2,
+      "motion": 121.262,
+      "size": "none",
+      "category": "empty",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "图形版面｜外景整体切成黑色，最后六帧保持空白。",
+      "fight": "外景整体切成黑色，最后六帧保持空白。",
+      "beats": [
+        [
+          "00:57.03–00:57.23",
+          "外景整体切成黑色，最后六帧保持空白。"
+        ]
+      ],
+      "cameraRead": "全画幅纯黑，无空间参照。以稳定画框为主。",
+      "spatial": "全画幅纯黑，无空间参照。外景整体切成黑色，最后六帧保持空白。",
+      "audio": "按视觉分析，声音未听辨。",
+      "onscreenText": "",
+      "remake": "六帧黑场结束。",
+      "note": "开头用火光让观众靠近，末尾用熄灯让观众退出。最后一个仰视停了 3.20 秒，门框接管台灯的中轴，人物无需再做一次大动作。",
+      "rhythm": "close",
+      "rhythmNote": "0.20 秒。六帧黑场结束。",
+      "frames": {
+        "a": {
+          "src": "frames/S46a.jpg",
+          "time": 57.06,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 876544,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 57.06666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x122806180] n:   0 pts: 876544 pts_time:57.066667 duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:5A9BD4B9 plane_checksum:[A2365E12 DDC5BB4C DDC5BB4C] mean:[16 128 128] stdev:[0.0 0.0 0.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 57.066666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 57.06,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        },
+        "b": {
+          "src": "frames/S46b.jpg",
+          "time": 57.2,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 878592,
+            "timeBase": {
+              "num": 1,
+              "den": 15360
+            },
+            "sourcePtsTime": 57.2,
+            "log": "[Parsed_showinfo_0 @ 0x12bf09630] n:   0 pts: 878592 pts_time:57.2    duration:    512 duration_time:0.0333333 fmt:yuv420p cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B checksum:EB53D44D plane_checksum:[2F205DA6 DDC5BB4C DDC5BB4C] mean:[16 128 128] stdev:[0.0 0.0 0.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 57.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 57.2,
+            "sourceSha256": "fe29958b723ff4a5abd4402363760a1e3a46af16dc4e34d58df651560ef3b633"
+          }
+        }
+      }
+    }
+  ],
+  "report": {
+    "title": "老大出门",
+    "actionLabel": "画面与动作交接",
+    "kicker": "FREDTALK SHOTS / 逐帧研究",
+    "headline": "老大出门",
+    "intro": "沿着原片的 46 个镜头，拆开动作、空间、人物状态与剪辑，再把这些关系写成可用的生成提示词。",
+    "audioFallback": "未标注可确认的对白或声音内容；请参照原片音轨与观察边界。",
+    "shotHeading": "逐镜动作档案",
+    "peopleHeading": "先分清人物，再看空间关系",
+    "peopleIntro": "人物与背景群体分开记录。头像来自对应主体，出场关系包含镜内的短暂变化。",
+    "analysisHeading": "把观察拆成可用的关系",
+    "statsHeading": "镜头长度与景别分布",
+    "cameraIntro": "标明切镜点与镜内变化。机位、焦段和未能实测的接触安排属于复刻设计，不能作为原片事实。",
+    "promptIntro": "时间轴版逐段写明景别、机位、运镜、动作和结束状态。共同设定与分段方案可单独复制。",
+    "promptGuides": [
+      "先提供与本片对应的人物和场景参考，确认外观、数量与相对位置。",
+      "按时间窗安排镜头；同一动作窗内连续完成起势、应对、接触或状态变化。",
+      "生成后检查动作衔接、空间方向、人物身份与状态的跨镜连续性。"
+    ]
+  },
+  "media": [
+    {
+      "src": "preview-web.mp4",
+      "label": "完整静音预览 · 640×360"
+    }
+  ]
+}

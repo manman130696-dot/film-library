@@ -207,3 +207,9 @@ GPT 先读轻量的 `read/reference-index.json` 定位候选，再读条目指�
 [片库作品](index.html?video=splash-lab) · [40 组包装、B 镜与节奏](reports/splash-lab/transitions.html) · [逐镜报告](reports/splash-lab/shots-report.html)
 
 9 分 47.77 秒完整静音预览。检索三联屏、逐点纠错和递减镜长。
+
+## 老大出门
+
+[片库作品](index.html?video=boss-out) · [16 组创意短片包装提示词](reports/boss-out/transitions.html) · [逐镜拉片](reports/boss-out/shots-report.html)
+
+57.23 秒静音预览，45 镜与片尾黑场，16 组创意短片包装参考。可搜索广场停步、车门匹配和霓虹雨巷。
