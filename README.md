@@ -201,3 +201,9 @@ GPT 先读轻量的 `read/reference-index.json` 定位候选，再读条目指�
 [片库作品](index.html?video=byte-days) · [36 组包装与 B 镜提示词](reports/byte-days/transitions.html) · [逐镜拉片](reports/byte-days/shots-report.html)
 
 3 分 51.47 秒静音预览，177 个逐镜单元，36 组包装与 B 镜参考。可搜索糊锅翻车、消息轰炸和纸片牵手。
+
+## 毕导 · 我造出了永不飞溅的小便池
+
+[片库作品](index.html?video=splash-lab) · [40 组包装、B 镜与节奏](reports/splash-lab/transitions.html) · [逐镜报告](reports/splash-lab/shots-report.html)
+
+9 分 47.77 秒完整静音预览。检索三联屏、逐点纠错和递减镜长。

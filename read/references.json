@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "65c074a14ee302d6c94e4548d0335fe83689bcd511a52899d7cf9a36a47d9ccf",
+  "source_digest": "864746accf4e4d481bc919c00050e1ec61157a6aca9db9a37fdcd29858231397",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 1062,
+  "entry_count": 1102,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,2881 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c01",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c01",
+      "title": "先让观众追水滴，最后才给房间",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "00:00.000–00:09.600",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 0,
+        "end": 9.6
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "第一滴水在提出问题，末段同一条水线要给出答案。观众先找联系，才有兴趣看环境。"
+      },
+      "observation": "冷绿暗部只留几处亮面。",
+      "understanding": "第一滴水在提出问题，末段同一条水线要给出答案。观众先找联系，才有兴趣看环境。",
+      "scene": "悬念开场",
+      "fun": "冷绿暗部只留几处亮面。前四镜从地面抬到灯管，8.23 秒才把人和白瓷摆进同一角落。",
+      "visual_observations": {
+        "视觉风格": "冷绿暗部只留几处亮面。",
+        "人物与物件造型": "冷绿暗部只留几处亮面。",
+        "构图与空间": "冷绿暗部只留几处亮面。",
+        "运动节奏": "第一滴水在提出问题，末段同一条水线要给出答案。观众先找联系，才有兴趣看环境。",
+        "光影处理": "冷绿暗部只留几处亮面。",
+        "镜头运动": "冷绿暗部只留几处亮面。前四镜从地面抬到灯管，8.23 秒才把人和白瓷摆进同一角落。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "构图与空间",
+        "运动节奏",
+        "光影处理",
+        "镜头运动"
+      ],
+      "methods": [
+        "暗黑高对比与情绪影调",
+        "真实物件特写与线索道具",
+        "纵深透视与尺度缩放空间",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "暗底高反差、剪影与发光图形",
+        "广角、俯拍与特色视角"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "冷绿暗部只留几处亮面。前四镜从地面抬到灯管，8.23 秒才把人和白瓷摆进同一角落。"
+      },
+      "search_aliases": [
+        "悬念开场",
+        "湿地反光",
+        "局部到全景"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/00087.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 0,
+        "end": 9.6,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c02",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c02",
+      "title": "用四个特写讲清一条规则",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "00:23.600–00:32.367",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 23.6,
+        "end": 32.366667
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先指明要盯住的局部，再让结果动起来，省掉解释规则的整屏文字。"
+      },
+      "observation": "裤腿占满左侧，后景的小镜头接替它成为焦点。",
+      "understanding": "先指明要盯住的局部，再让结果动起来，省掉解释规则的整屏文字。",
+      "scene": "道具因果",
+      "fun": "裤腿占满左侧，后景的小镜头接替它成为焦点。切远后绿色容器抢到前景，白烟最后上升。",
+      "visual_observations": {
+        "视觉风格": "裤腿占满左侧，后景的小镜头接替它成为焦点。",
+        "人物与物件造型": "裤腿占满左侧，后景的小镜头接替它成为焦点。",
+        "配色": "裤腿占满左侧，后景的小镜头接替它成为焦点。",
+        "运动节奏": "先指明要盯住的局部，再让结果动起来，省掉解释规则的整屏文字。",
+        "转场与画面衔接": "低机位 → 裤腿 → 镜头 → 绿液 → 烟雾。先指明要盯住的局部，再让结果动起来，省掉解释规则的整屏文字。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗黑高对比与情绪影调",
+        "真实物件特写与线索道具",
+        "双色/三色平权对照",
+        "因果工序、提问比对与反转揭晓",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "裤腿占满左侧，后景的小镜头接替它成为焦点。切远后绿色容器抢到前景，白烟最后上升。"
+      },
+      "search_aliases": [
+        "道具因果",
+        "伏笔",
+        "细节接力"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/00828.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 23.6,
+        "end": 32.366667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c03",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c03",
+      "title": "困在密室的人，原来在电脑里",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "00:45.933–00:57.500",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 45.933333,
+        "end": 57.5
+      },
+      "purpose_ids": [
+        "reveal"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "新场景一出现，前面的剧情立即变成一个可被讲解的案例。两个版本的人短暂同框，省去重新开场。"
+      },
+      "observation": "暗绿墙面先泛白，旧画面四周露出黑色屏框，电脑落到左下，右边是穿外套的讲解人。",
+      "understanding": "新场景一出现，前面的剧情立即变成一个可被讲解的案例。两个版本的人短暂同框，省去重新开场。",
+      "scene": "屏幕退场",
+      "fun": "暗绿墙面先泛白，旧画面四周露出黑色屏框，电脑落到左下，右边是穿外套的讲解人。",
+      "visual_observations": {
+        "视觉风格": "暗绿墙面先泛白，旧画面四周露出黑色屏框，电脑落到左下，右边是穿外套的讲解人。",
+        "构图与空间": "暗绿墙面先泛白，旧画面四周露出黑色屏框，电脑落到左下，右边是穿外套的讲解人。",
+        "动效方式": "暗绿墙面先泛白，旧画面四周露出黑色屏框，电脑落到左下，右边是穿外套的讲解人。",
+        "运动节奏": "新场景一出现，前面的剧情立即变成一个可被讲解的案例。两个版本的人短暂同框，省去重新开场。",
+        "转场与画面衔接": "低角度 → 泛白 → 屏框 → 露出棚景 → 双人同框。新场景一出现，前面的剧情立即变成一个可被讲解的案例。两个版本的人短暂同框，省去重新开场。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "前中后景遮挡与框式构图",
+        "虚拟画布推拉与层级缩放",
+        "因果工序、提问比对与反转揭晓",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "暗绿墙面先泛白，旧画面四周露出黑色屏框，电脑落到左下，右边是穿外套的讲解人。"
+      },
+      "search_aliases": [
+        "屏幕退场",
+        "戏中戏",
+        "跨场景转场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/01576.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 45.933333,
+        "end": 57.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c04",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c04",
+      "title": "照片按年代挂起，水花打散整排",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "00:57.500–01:05.700",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 57.5,
+        "end": 65.7
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "照片负责讲“样式变了”，最后出现的共同问题负责讲“什么一直没变”。"
+      },
+      "observation": "黑色旋纹上，白边照片连同夹子逐张错落入场。",
+      "understanding": "照片负责讲“样式变了”，最后出现的共同问题负责讲“什么一直没变”。",
+      "scene": "时间线",
+      "fun": "黑色旋纹上，白边照片连同夹子逐张错落入场。整组退远后，底部水花冲散照片，两个白字留在中央。",
+      "visual_observations": {
+        "视觉风格": "黑色旋纹上，白边照片连同夹子逐张错落入场。",
+        "材质与纹理": "黑色旋纹上，白边照片连同夹子逐张错落入场。",
+        "动效方式": "黑色旋纹上，白边照片连同夹子逐张错落入场。整组退远后，底部水花冲散照片，两个白字留在中央。",
+        "运动节奏": "照片负责讲“样式变了”，最后出现的共同问题负责讲“什么一直没变”。",
+        "转场与画面衔接": "相纸落下 → 旧款并排 → 新款入列 → 全排收小 → 飞溅。照片负责讲“样式变了”，最后出现的共同问题负责讲“什么一直没变”。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "多媒介拼贴混搭与撕裂层",
+        "图卡与元素错峰逐项入场",
+        "遮罩洗画、翻页与粒子爆发",
+        "错峰进入 + 整组停读",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑色旋纹上，白边照片连同夹子逐张错落入场。整组退远后，底部水花冲散照片，两个白字留在中央。"
+      },
+      "search_aliases": [
+        "时间线",
+        "照片墙",
+        "水花爆字"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/01959.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 57.5,
+        "end": 65.7,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c05",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c05",
+      "title": "从一个白点到一条裤腿",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "01:05.700–01:16.567",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 65.7,
+        "end": 76.566667
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "连续换算让人感到规模，突然回到几滴小水渍，让规模跟个人处境产生关系。"
+      },
+      "observation": "白色小模型沿透视网格铺满地面，换成金色体积块，再铺开泳池。",
+      "understanding": "连续换算让人感到规模，突然回到几滴小水渍，让规模跟个人处境产生关系。",
+      "scene": "数量阵列",
+      "fun": "白色小模型沿透视网格铺满地面，换成金色体积块，再铺开泳池。73.90 秒硬切真实布面。",
+      "visual_observations": {
+        "视觉风格": "白色小模型沿透视网格铺满地面，换成金色体积块，再铺开泳池。",
+        "构图与空间": "白色小模型沿透视网格铺满地面，换成金色体积块，再铺开泳池。",
+        "动效方式": "白色小模型沿透视网格铺满地面，换成金色体积块，再铺开泳池。73.90 秒硬切真实布面。",
+        "文字与图形设计": "单件 → 阵列 → 体积 → 泳池 → 水渍",
+        "转场与画面衔接": "单件 → 阵列 → 体积 → 泳池 → 水渍。连续换算让人感到规模，突然回到几滴小水渍，让规模跟个人处境产生关系。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "纵深透视与尺度缩放空间",
+        "虚拟画布推拉与层级缩放",
+        "数据图表、时间轴与条件图形",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白色小模型沿透视网格铺满地面，换成金色体积块，再铺开泳池。73.90 秒硬切真实布面。"
+      },
+      "search_aliases": [
+        "数量阵列",
+        "矩阵复制",
+        "尺度反差"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/02127.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 65.7,
+        "end": 76.566667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c06",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c06",
+      "title": "先给烦躁一小团线，再把双关写满",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "01:16.567–01:25.933",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 76.566667,
+        "end": 85.933333
+      },
+      "purpose_ids": [
+        "fun"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "小符号说明情绪，大字负责转折。两种字号没有同时抢脸。"
+      },
+      "observation": "白线团挨着头顶，举指后下半幅才展开大笔字“百闻不如一溅”。",
+      "understanding": "小符号说明情绪，大字负责转折。两种字号没有同时抢脸。",
+      "scene": "手写花字",
+      "fun": "白线团挨着头顶，举指后下半幅才展开大笔字“百闻不如一溅”。字撤掉后，姿势和背景仍连得上。",
+      "visual_observations": {
+        "视觉风格": "白线团挨着头顶，举指后下半幅才展开大笔字“百闻不如一溅”。",
+        "动效方式": "白线团挨着头顶，举指后下半幅才展开大笔字“百闻不如一溅”。字撤掉后，姿势和背景仍连得上。",
+        "运动节奏": "小符号说明情绪，大字负责转折。两种字号没有同时抢脸。",
+        "文字与图形设计": "线团 → 举指 → 起笔 → 满幅 → 清屏"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "图卡与元素错峰逐项入场",
+        "实拍反应与花字/空镜对切",
+        "手写旁注与综艺趣味花字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白线团挨着头顶，举指后下半幅才展开大笔字“百闻不如一溅”。字撤掉后，姿势和背景仍连得上。"
+      },
+      "search_aliases": [
+        "手写花字",
+        "双关",
+        "表情触发"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/02412.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 76.566667,
+        "end": 85.933333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c07",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c07",
+      "title": "讲解人从旧视频角落回到正中",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "01:25.933–01:35.900",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 85.933333,
+        "end": 95.9
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "眼睛始终能找到讲述者，旧资料切多少次也知道谁在解释。"
+      },
+      "observation": "旧片占大框，当下人物缩在左下。",
+      "understanding": "眼睛始终能找到讲述者，旧资料切多少次也知道谁在解释。",
+      "scene": "画中画",
+      "fun": "旧片占大框，当下人物缩在左下。图解、白字清单依次换进，旧人模糊退开，新人站到同一背景前。",
+      "visual_observations": {
+        "视觉风格": "旧片占大框，当下人物缩在左下。",
+        "构图与空间": "旧片占大框，当下人物缩在左下。",
+        "动效方式": "旧片占大框，当下人物缩在左下。图解、白字清单依次换进，旧人模糊退开，新人站到同一背景前。",
+        "运动节奏": "眼睛始终能找到讲述者，旧资料切多少次也知道谁在解释。",
+        "转场与画面衔接": "旧片 → 标题 → 路径图 → 清单 → 人物接位。眼睛始终能找到讲述者，旧资料切多少次也知道谁在解释。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "前中后景遮挡与框式构图",
+        "前景锁定 + 背景动态切换",
+        "错峰进入 + 整组停读",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "旧片占大框，当下人物缩在左下。图解、白字清单依次换进，旧人模糊退开，新人站到同一背景前。"
+      },
+      "search_aliases": [
+        "画中画",
+        "旧片回顾",
+        "主次互换"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/02736.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 85.933333,
+        "end": 95.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c08",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c08",
+      "title": "手臂一挥，把问题指给观众",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "01:35.900–01:44.500",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 95.9,
+        "end": 104.5
+      },
+      "purpose_ids": [
+        "fun"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让观众认出被指的东西，再允许贴图出声抢戏。"
+      },
+      "observation": "倾斜近景回到正面，手臂横扫后切黑场聚光下的白色器物。",
+      "understanding": "先让观众认出被指的东西，再允许贴图出声抢戏。",
+      "scene": "动作接切",
+      "fun": "倾斜近景回到正面，手臂横扫后切黑场聚光下的白色器物。画右手指出目标，左侧反应小窗晚到，亮闪换场。",
+      "visual_observations": {
+        "视觉风格": "倾斜近景回到正面，手臂横扫后切黑场聚光下的白色器物。",
+        "人物与物件造型": "倾斜近景回到正面，手臂横扫后切黑场聚光下的白色器物。",
+        "动效方式": "倾斜近景回到正面，手臂横扫后切黑场聚光下的白色器物。画右手指出目标，左侧反应小窗晚到，亮闪换场。",
+        "运动节奏": "先让观众认出被指的东西，再允许贴图出声抢戏。",
+        "转场与画面衔接": "斜构图 → 挥臂 → 点物 → 小窗 → 闪切。先让观众认出被指的东西，再允许贴图出声抢戏。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "真实物件特写与线索道具",
+        "实拍联动与局部夸张变形",
+        "实拍反应与花字/空镜对切",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "倾斜近景回到正面，手臂横扫后切黑场聚光下的白色器物。画右手指出目标，左侧反应小窗晚到，亮闪换场。"
+      },
+      "search_aliases": [
+        "动作接切",
+        "聚光灯",
+        "表情贴图"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/03042.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 95.9,
+        "end": 104.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c09",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c09",
+      "title": "台上两件设计，切到双手真拿着",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "01:44.500–01:58.100",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 104.5,
+        "end": 118.1
+      },
+      "purpose_ids": [
+        "reveal"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "图片到手上这一步同时交代了物件的大小和讲解人接下来要做的事。"
+      },
+      "observation": "黄衣群像先出白底名牌，下一景展示大屏上的白色模型。",
+      "understanding": "图片到手上这一步同时交代了物件的大小和讲解人接下来要做的事。",
+      "scene": "实物接图",
+      "fun": "黄衣群像先出白底名牌，下一景展示大屏上的白色模型。回棚时左右手各提一个白样，正面保持数秒。",
+      "visual_observations": {
+        "视觉风格": "黄衣群像先出白底名牌，下一景展示大屏上的白色模型。",
+        "配色": "黄衣群像先出白底名牌，下一景展示大屏上的白色模型。",
+        "运动节奏": "图片到手上这一步同时交代了物件的大小和讲解人接下来要做的事。",
+        "文字与图形设计": "递奖 → 姓名 → 大屏 → 两手举起 → 稳住",
+        "转场与画面衔接": "递奖 → 姓名 → 大屏 → 两手举起 → 稳住。图片到手上这一步同时交代了物件的大小和讲解人接下来要做的事。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "角色分色与信息图层级配色",
+        "错峰进入 + 整组停读",
+        "身份、物件与价格标签",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黄衣群像先出白底名牌，下一景展示大屏上的白色模型。回棚时左右手各提一个白样，正面保持数秒。"
+      },
+      "search_aliases": [
+        "实物接图",
+        "颁奖资料",
+        "双持展示"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/03300.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 104.5,
+        "end": 118.1,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c10",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c10",
+      "title": "先看散开的水，再补一个黄角",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "02:00.167–02:19.433",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 120.166667,
+        "end": 139.433333
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众已经知道要盯哪个点，黄线只需要解释一个变量。"
+      },
+      "observation": "黑底把细水线衬亮，先见接触后的散点。",
+      "understanding": "观众已经知道要盯哪个点，黄线只需要解释一个变量。",
+      "scene": "落点标注",
+      "fun": "黑底把细水线衬亮，先见接触后的散点。白板转到侧视构图，黄色夹角贴着右侧落点变化，人物最后出现。",
+      "visual_observations": {
+        "人物与物件造型": "黑底把细水线衬亮，先见接触后的散点。",
+        "配色": "黑底把细水线衬亮，先见接触后的散点。",
+        "动效方式": "黑底把细水线衬亮，先见接触后的散点。白板转到侧视构图，黄色夹角贴着右侧落点变化，人物最后出现。",
+        "运动节奏": "观众已经知道要盯哪个点，黄线只需要解释一个变量。",
+        "文字与图形设计": "全路径 → 水点 → 断流 → 换侧视 → 亮角"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "暗底/虚化实拍 + 高亮前景字图",
+        "描线、高亮迁移与原位淡化",
+        "镜内重复与逐次递进",
+        "数据图表、时间轴与条件图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑底把细水线衬亮，先见接触后的散点。白板转到侧视构图，黄色夹角贴着右侧落点变化，人物最后出现。"
+      },
+      "search_aliases": [
+        "落点标注",
+        "慢动作",
+        "角度变化"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/03855.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 120.166667,
+        "end": 139.433333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c11",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c11",
+      "title": "逐个看清，再把三次实验放在一起",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "02:19.433–02:41.900",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 139.433333,
+        "end": 161.9
+      },
+      "purpose_ids": [
+        "compare"
+      ],
+      "purpose_labels": [
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前三段约 5.13、3.73、8.13 秒，三联保留约 5.47 秒。最反常的结果看得最久，比较时不用凭记忆。"
+      },
+      "observation": "浅紫底和红色水滴固定。",
+      "understanding": "前三段约 5.13、3.73、8.13 秒，三联保留约 5.47 秒。最反常的结果看得最久，比较时不用凭记忆。",
+      "scene": "三联屏",
+      "fun": "浅紫底和红色水滴固定。90°、60°、30° 依次占主画面，第三组推近，随后三格排齐，人物从下方出现。",
+      "visual_observations": {
+        "视觉风格": "浅紫底和红色水滴固定。",
+        "构图与空间": "浅紫底和红色水滴固定。",
+        "动效方式": "浅紫底和红色水滴固定。90°、60°、30° 依次占主画面，第三组推近，随后三格排齐，人物从下方出现。",
+        "运动节奏": "前三段约 5.13、3.73、8.13 秒，三联保留约 5.47 秒。最反常的结果看得最久，比较时不用凭记忆。",
+        "文字与图形设计": "90° → 60° → 30° → 三联 → 讲解人回场"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "多格网格、三联与照片墙",
+        "固定模板换项、分支与流程运转",
+        "因果工序、提问比对与反转揭晓",
+        "数据图表、时间轴与条件图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "浅紫底和红色水滴固定。90°、60°、30° 依次占主画面，第三组推近，随后三格排齐，人物从下方出现。"
+      },
+      "search_aliases": [
+        "三联屏",
+        "单变量对照",
+        "水滴实验"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/04725.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 139.433333,
+        "end": 161.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c12",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c12",
+      "title": "公式刚写满，侧面水花就拆台",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "02:41.900–02:56.033",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 161.9,
+        "end": 176.033333
+      },
+      "purpose_ids": [
+        "fun"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "公式段只有约三秒，真正回答问题的是最后一刀。"
+      },
+      "observation": "从正面讲述切头顶广角，指尖前的算式越来越密。",
+      "understanding": "公式段只有约三秒，真正回答问题的是最后一刀。",
+      "scene": "计算特效",
+      "fun": "从正面讲述切头顶广角，指尖前的算式越来越密。清空字层切白瓷正面，再侧看溅出的水点。",
+      "visual_observations": {
+        "视觉风格": "从正面讲述切头顶广角，指尖前的算式越来越密。",
+        "构图与空间": "从正面讲述切头顶广角，指尖前的算式越来越密。",
+        "动效方式": "从正面讲述切头顶广角，指尖前的算式越来越密。清空字层切白瓷正面，再侧看溅出的水点。",
+        "运动节奏": "公式段只有约三秒，真正回答问题的是最后一刀。",
+        "转场与画面衔接": "提问 → 俯拍 → 心算 → 正面 → 侧面。公式段只有约三秒，真正回答问题的是最后一刀。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "前中后景遮挡与框式构图",
+        "实拍联动与局部夸张变形",
+        "实拍反应与花字/空镜对切",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "从正面讲述切头顶广角，指尖前的算式越来越密。清空字层切白瓷正面，再侧看溅出的水点。"
+      },
+      "search_aliases": [
+        "计算特效",
+        "反证",
+        "切换视角"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/05121.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 161.9,
+        "end": 176.033333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c13",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c13",
+      "title": "三角尺量完，实物只剩两条线",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "02:56.033–03:06.433",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 176.033333,
+        "end": 186.43333299999998
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让人见过实体上的夹角，切换到抽象图形时就知道线对应哪里。"
+      },
+      "observation": "黑三角尺贴着白色内壁由上往下比划。",
+      "understanding": "先让人见过实体上的夹角，切换到抽象图形时就知道线对应哪里。",
+      "scene": "道具转图解",
+      "fun": "黑三角尺贴着白色内壁由上往下比划。白瓷退场，黑底上留下直角轮廓和一条蓝色轨迹。",
+      "visual_observations": {
+        "人物与物件造型": "黑三角尺贴着白色内壁由上往下比划。",
+        "动效方式": "黑三角尺贴着白色内壁由上往下比划。白瓷退场，黑底上留下直角轮廓和一条蓝色轨迹。",
+        "运动节奏": "先让人见过实体上的夹角，切换到抽象图形时就知道线对应哪里。",
+        "文字与图形设计": "全貌 → 举尺 → 贴壁 → 下探 → 线图",
+        "转场与画面衔接": "全貌 → 举尺 → 贴壁 → 下探 → 线图。先让人见过实体上的夹角，切换到抽象图形时就知道线对应哪里。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "描线、高亮迁移与原位淡化",
+        "因果工序、提问比对与反转揭晓",
+        "数据图表、时间轴与条件图形",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑三角尺贴着白色内壁由上往下比划。白瓷退场，黑底上留下直角轮廓和一条蓝色轨迹。"
+      },
+      "search_aliases": [
+        "道具转图解",
+        "三角尺",
+        "剖面"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/05454.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 176.033333,
+        "end": 186.43333299999998,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c14",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c14",
+      "title": "上一处刚解决，下一处又溅开",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "03:06.433–03:22.200",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 186.433333,
+        "end": 202.2
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一段约 17 秒的图解靠反复出现的局部问题分拍。每一次修改都保留上次的结果，观众看得见原因。"
+      },
+      "observation": "蓝线每下移一次，橙白轮廓只改接触附近的一段，黄色角度跟过去。",
+      "understanding": "一段约 17 秒的图解靠反复出现的局部问题分拍。每一次修改都保留上次的结果，观众看得见原因。",
+      "scene": "曲线生长",
+      "fun": "蓝线每下移一次，橙白轮廓只改接触附近的一段，黄色角度跟过去。上、中、下三次变化共用黑底。",
+      "visual_observations": {
+        "视觉风格": "蓝线每下移一次，橙白轮廓只改接触附近的一段，黄色角度跟过去。",
+        "配色": "蓝线每下移一次，橙白轮廓只改接触附近的一段，黄色角度跟过去。",
+        "动效方式": "蓝线每下移一次，橙白轮廓只改接触附近的一段，黄色角度跟过去。上、中、下三次变化共用黑底。",
+        "运动节奏": "一段约 17 秒的图解靠反复出现的局部问题分拍。每一次修改都保留上次的结果，观众看得见原因。",
+        "文字与图形设计": "直壁 → 弯上端 → 移中段 → 改曲率 → 下端收紧"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "扁平插画与极简线稿",
+        "双色/三色平权对照",
+        "描线、高亮迁移与原位淡化",
+        "镜内重复与逐次递进",
+        "数据图表、时间轴与条件图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝线每下移一次，橙白轮廓只改接触附近的一段，黄色角度跟过去。上、中、下三次变化共用黑底。"
+      },
+      "search_aliases": [
+        "曲线生长",
+        "逐点纠错",
+        "动态推演"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/05850.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 186.433333,
+        "end": 202.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c15",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c15",
+      "title": "曲线落在试卷上，笔尖领着读",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "03:22.200–03:45.400",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 202.2,
+        "end": 225.4
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一条线把实验带进课堂。长段落里，笔尖每停一次就换一次阅读任务。"
+      },
+      "observation": "黑底弧线叠到米色桌面的白纸，笔尖从题干移到图形。",
+      "understanding": "同一条线把实验带进课堂。长段落里，笔尖每停一次就换一次阅读任务。",
+      "scene": "试卷转场",
+      "fun": "黑底弧线叠到米色桌面的白纸，笔尖从题干移到图形。推演写满纸后，四周压暗，答案区单独变亮。",
+      "visual_observations": {
+        "材质与纹理": "黑底弧线叠到米色桌面的白纸，笔尖从题干移到图形。",
+        "构图与空间": "黑底弧线叠到米色桌面的白纸，笔尖从题干移到图形。",
+        "运动节奏": "同一条线把实验带进课堂。长段落里，笔尖每停一次就换一次阅读任务。",
+        "文字与图形设计": "线形重叠 → 试卷 → 指题 → 圈角 → 答案",
+        "转场与画面衔接": "线形重叠 → 试卷 → 指题 → 圈角 → 答案。同一条线把实验带进课堂。长段落里，笔尖每停一次就换一次阅读任务。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍自然材质与触感（木/布/土墙/金属）",
+        "俯视/桌面台面与微缩空间",
+        "错峰进入 + 整组停读",
+        "引文排版与原文高亮摘要",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑底弧线叠到米色桌面的白纸，笔尖从题干移到图形。推演写满纸后，四周压暗，答案区单独变亮。"
+      },
+      "search_aliases": [
+        "试卷转场",
+        "教鞭",
+        "局部聚光"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/06336.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 202.2,
+        "end": 225.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c16",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c16",
+      "title": "一条弧线长成白模，再落红色结论",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "03:45.400–03:54.067",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 225.4,
+        "end": 234.066667
+      },
+      "purpose_ids": [
+        "reveal"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先理解形状，再读取数字。模型停在正中，眼睛不必追着转动的文字跑。"
+      },
+      "observation": "竖轴旁的细弧在网格上展开成面，模型转出开口。",
+      "understanding": "先理解形状，再读取数字。模型停在正中，眼睛不必追着转动的文字跑。",
+      "scene": "线变面",
+      "fun": "竖轴旁的细弧在网格上展开成面，模型转出开口。左右白字先交代条件，红色“冲击角”和“30°”压住两边。",
+      "visual_observations": {
+        "视觉风格": "竖轴旁的细弧在网格上展开成面，模型转出开口。",
+        "人物与物件造型": "竖轴旁的细弧在网格上展开成面，模型转出开口。",
+        "动效方式": "竖轴旁的细弧在网格上展开成面，模型转出开口。左右白字先交代条件，红色“冲击角”和“30°”压住两边。",
+        "运动节奏": "先理解形状，再读取数字。模型停在正中，眼睛不必追着转动的文字跑。",
+        "文字与图形设计": "轮廓 → 展面 → 白模 → 写条件 → 红色30°"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "纸艺模型、微缩与 3D 舞台",
+        "纸艺折面与 3D 立体模型",
+        "文字拆解、展开与局部变形",
+        "错峰进入 + 整组停读",
+        "对举短词、判断符号与文字改写"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "竖轴旁的细弧在网格上展开成面，模型转出开口。左右白字先交代条件，红色“冲击角”和“30°”压住两边。"
+      },
+      "search_aliases": [
+        "线变面",
+        "旋转成型",
+        "结论大字"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/06975.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 225.4,
+        "end": 234.066667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c17",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c17",
+      "title": "把模型混进名画，等画里的人开口",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "03:54.067–04:04.933",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 234.066667,
+        "end": 244.933333
+      },
+      "purpose_ids": [
+        "fun"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众先自己发现不合群的展品，再由气泡补第二个笑点。"
+      },
+      "observation": "仿旧米纸与细衬线题签固定，油画向左让位，白模像另一件展品进入。",
+      "understanding": "观众先自己发现不合群的展品，再由气泡补第二个笑点。",
+      "scene": "画廊混入",
+      "fun": "仿旧米纸与细衬线题签固定，油画向左让位，白模像另一件展品进入。画中人和白模放大并排，气泡最后才冒出。",
+      "visual_observations": {
+        "视觉风格": "仿旧米纸与细衬线题签固定，油画向左让位，白模像另一件展品进入。",
+        "构图与空间": "仿旧米纸与细衬线题签固定，油画向左让位，白模像另一件展品进入。",
+        "运动节奏": "观众先自己发现不合群的展品，再由气泡补第二个笑点。",
+        "文字与图形设计": "题签 → 油画入列 → 白模混入 → 并排 → 气泡",
+        "转场与画面衔接": "题签 → 油画入列 → 白模混入 → 并排 → 气泡。观众先自己发现不合群的展品，再由气泡补第二个笑点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "多格网格、三联与照片墙",
+        "错峰进入 + 整组停读",
+        "手写旁注与综艺趣味花字",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "仿旧米纸与细衬线题签固定，油画向左让位，白模像另一件展品进入。画中人和白模放大并排，气泡最后才冒出。"
+      },
+      "search_aliases": [
+        "画廊混入",
+        "反应气泡",
+        "古今反差"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/07335.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 234.066667,
+        "end": 244.933333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c18",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c18",
+      "title": "转到俯视，把多条轨迹归成一条弧",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "04:04.933–04:22.400",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 244.933333,
+        "end": 262.4
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "换视角时发射点还在，观众能把立体运动和纸面关系对应起来。"
+      },
+      "observation": "透视网格转平，蓝线从同一个亮点向不同方向扫。",
+      "understanding": "换视角时发射点还在，观众能把立体运动和纸面关系对应起来。",
+      "scene": "视角转换",
+      "fun": "透视网格转平，蓝线从同一个亮点向不同方向扫。黄色短线标角，橙弧串起多个落点；公式出现时，亮段沿弧移动。",
+      "visual_observations": {
+        "视觉风格": "透视网格转平，蓝线从同一个亮点向不同方向扫。",
+        "配色": "透视网格转平，蓝线从同一个亮点向不同方向扫。",
+        "动效方式": "透视网格转平，蓝线从同一个亮点向不同方向扫。黄色短线标角，橙弧串起多个落点；公式出现时，亮段沿弧移动。",
+        "运动节奏": "换视角时发射点还在，观众能把立体运动和纸面关系对应起来。",
+        "文字与图形设计": "抛物线 → 俯视 → 夹角 → 多点共弧 → 公式"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "扁平插画与极简线稿",
+        "双色/三色平权对照",
+        "描线、高亮迁移与原位淡化",
+        "镜内重复与逐次递进",
+        "数据图表、时间轴与条件图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "透视网格转平，蓝线从同一个亮点向不同方向扫。黄色短线标角，橙弧串起多个落点；公式出现时，亮段沿弧移动。"
+      },
+      "search_aliases": [
+        "视角转换",
+        "射线",
+        "扫描描线"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/07632.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 244.933333,
+        "end": 262.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c19",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c19",
+      "title": "公式退掉，留下能做成物体的线",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "04:22.400–04:32.500",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 262.4,
+        "end": 272.5
+      },
+      "purpose_ids": [
+        "reveal"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先给形状一个名字，再让它变成物件。净场把同一段长动画分成了两次理解。"
+      },
+      "observation": "公式先退，只留橙弧。",
+      "understanding": "先给形状一个名字，再让它变成物件。净场把同一段长动画分成了两次理解。",
+      "scene": "等角螺线",
+      "fun": "公式先退，只留橙弧。白色名词压在蓝条上，文字隐去后弧线变厚转白，两片竖面合起来。",
+      "visual_observations": {
+        "视觉风格": "公式先退，只留橙弧。",
+        "人物与物件造型": "公式先退，只留橙弧。",
+        "动效方式": "公式先退，只留橙弧。白色名词压在蓝条上，文字隐去后弧线变厚转白，两片竖面合起来。",
+        "运动节奏": "先给形状一个名字，再让它变成物件。净场把同一段长动画分成了两次理解。",
+        "文字与图形设计": "弧线净场 → 蓝条题名 → 白色弧片 → 左右合拢 → 成品"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "纸艺折面与 3D 立体模型",
+        "虚拟画布推拉与层级缩放",
+        "密集之后留白/留黑呼吸",
+        "章节体系、列表导航与片名大字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "公式先退，只留橙弧。白色名词压在蓝条上，文字隐去后弧线变厚转白，两片竖面合起来。"
+      },
+      "search_aliases": [
+        "等角螺线",
+        "平面转立体",
+        "名词揭晓"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/08028.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 262.4,
+        "end": 272.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c20",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c20",
+      "title": "把数学曲线描回鹦鹉螺",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "04:32.500–04:40.567",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 272.5,
+        "end": 280.566667
+      },
+      "purpose_ids": [
+        "fun"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一个气泡第二次出现时，观众提前知道谁会抗议，理解形状也变得轻松。"
+      },
+      "observation": "冷蓝海底上左侧螺壳亮起青线，右侧补白色模型。",
+      "understanding": "同一个气泡第二次出现时，观众提前知道谁会抗议，理解形状也变得轻松。",
+      "scene": "形状类比",
+      "fun": "冷蓝海底上左侧螺壳亮起青线，右侧补白色模型。活体形象替换壳体，气泡沿用前一个展品笑话。",
+      "visual_observations": {
+        "人物与物件造型": "冷蓝海底上左侧螺壳亮起青线，右侧补白色模型。",
+        "配色": "冷蓝海底上左侧螺壳亮起青线，右侧补白色模型。",
+        "动效方式": "冷蓝海底上左侧螺壳亮起青线，右侧补白色模型。活体形象替换壳体，气泡沿用前一个展品笑话。",
+        "运动节奏": "同一个气泡第二次出现时，观众提前知道谁会抗议，理解形状也变得轻松。",
+        "文字与图形设计": "螺壳 → 螺线 → 白模 → 生物入场 → 对话框"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "超现实物件隐喻与道具化",
+        "角色分色与信息图层级配色",
+        "描线、高亮迁移与原位淡化",
+        "镜内重复与逐次递进",
+        "手写旁注与综艺趣味花字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "冷蓝海底上左侧螺壳亮起青线，右侧补白色模型。活体形象替换壳体，气泡沿用前一个展品笑话。"
+      },
+      "search_aliases": [
+        "形状类比",
+        "轮廓描线",
+        "重复包袱"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/08382.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 272.5,
+        "end": 280.566667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c21",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c21",
+      "title": "云形反应窗散开，石刻翻成瓷砖",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "04:40.567–04:54.900",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 280.566667,
+        "end": 294.9
+      },
+      "purpose_ids": [
+        "fun"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前半段用反应解释误会，后半段让新场景的材料承担时间跳跃。"
+      },
+      "observation": "烛光桌面上的图纸转交给工匠，左上云朵小窗保留委托人的表情。",
+      "understanding": "前半段用反应解释误会，后半段让新场景的材料承担时间跳跃。",
+      "scene": "小剧场",
+      "fun": "烛光桌面上的图纸转交给工匠，左上云朵小窗保留委托人的表情。石刻出现，小窗散开，浅色方块逐列盖满画面。",
+      "visual_observations": {
+        "视觉风格": "烛光桌面上的图纸转交给工匠，左上云朵小窗保留委托人的表情。",
+        "构图与空间": "烛光桌面上的图纸转交给工匠，左上云朵小窗保留委托人的表情。",
+        "动效方式": "烛光桌面上的图纸转交给工匠，左上云朵小窗保留委托人的表情。石刻出现，小窗散开，浅色方块逐列盖满画面。",
+        "运动节奏": "前半段用反应解释误会，后半段让新场景的材料承担时间跳跃。",
+        "转场与画面衔接": "写画 → 展图 → 云窗 → 窗边散开 → 换瓷砖。前半段用反应解释误会，后半段让新场景的材料承担时间跳跃。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "前中后景遮挡与框式构图",
+        "遮罩洗画、翻页与粒子爆发",
+        "因果工序、提问比对与反转揭晓",
+        "物件遮挡与遮罩擦除"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "烛光桌面上的图纸转交给工匠，左上云朵小窗保留委托人的表情。石刻出现，小窗散开，浅色方块逐列盖满画面。"
+      },
+      "search_aliases": [
+        "小剧场",
+        "云形反应窗",
+        "瓷砖翻场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/08598.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 280.566667,
+        "end": 294.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c22",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c22",
+      "title": "第三次吐槽后，只给十九帧故障画面",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "04:49.567–05:04.300",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 289.566667,
+        "end": 304.3
+      },
+      "purpose_ids": [
+        "fun"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "重复笑点用极短的中断收尾，正面口播一回来，观众知道要继续比较了。"
+      },
+      "observation": "白色模型里探出卷发人物，气泡再次出现。",
+      "understanding": "重复笑点用极短的中断收尾，正面口播一回来，观众知道要继续比较了。",
+      "scene": "故障插帧",
+      "fun": "白色模型里探出卷发人物，气泡再次出现。294.90 秒切彩条和人物抠像，295.53 秒回蓝棚，两款模型分列左右。",
+      "visual_observations": {
+        "视觉风格": "白色模型里探出卷发人物，气泡再次出现。",
+        "构图与空间": "白色模型里探出卷发人物，气泡再次出现。",
+        "动效方式": "白色模型里探出卷发人物，气泡再次出现。294.90 秒切彩条和人物抠像，295.53 秒回蓝棚，两款模型分列左右。",
+        "运动节奏": "重复笑点用极短的中断收尾，正面口播一回来，观众知道要继续比较了。",
+        "转场与画面衔接": "白模 → 探头 → 彩条 → 双模型 → 清屏。重复笑点用极短的中断收尾，正面口播一回来，观众知道要继续比较了。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "左右/上下对照分屏",
+        "遮罩洗画、翻页与粒子爆发",
+        "实拍反应与花字/空镜对切",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白色模型里探出卷发人物，气泡再次出现。294.90 秒切彩条和人物抠像，295.53 秒回蓝棚，两款模型分列左右。"
+      },
+      "search_aliases": [
+        "故障插帧",
+        "笑点收口",
+        "讲解复位"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/08808.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 289.566667,
+        "end": 304.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c23",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c23",
+      "title": "黄外套一展开，公式就在衣服上",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "05:04.300–05:10.867",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 304.3,
+        "end": 310.866667
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人物的视线指向要找的细节。外套自己形成左右边框，省去额外箭头。"
+      },
+      "observation": "黄衣群像中间露出黑色衣面，视野逐步收向白色公式。",
+      "understanding": "人物的视线指向要找的细节。外套自己形成左右边框，省去额外箭头。",
+      "scene": "局部放大",
+      "fun": "黄衣群像中间露出黑色衣面，视野逐步收向白色公式。讲解人缩在右下托腮，位置基本不动。",
+      "visual_observations": {
+        "视觉风格": "黄衣群像中间露出黑色衣面，视野逐步收向白色公式。",
+        "配色": "黄衣群像中间露出黑色衣面，视野逐步收向白色公式。",
+        "动效方式": "黄衣群像中间露出黑色衣面，视野逐步收向白色公式。讲解人缩在右下托腮，位置基本不动。",
+        "运动节奏": "人物的视线指向要找的细节。外套自己形成左右边框，省去额外箭头。",
+        "文字与图形设计": "群像 → 拉开外套 → 观察者 → 推近 → 公式"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "角色分色与信息图层级配色",
+        "虚拟画布推拉与层级缩放",
+        "错峰进入 + 整组停读",
+        "连线标注、局部放大与关系图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黄衣群像中间露出黑色衣面，视野逐步收向白色公式。讲解人缩在右下托腮，位置基本不动。"
+      },
+      "search_aliases": [
+        "局部放大",
+        "资料取证",
+        "反应抠像"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/09246.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 304.3,
+        "end": 310.866667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c24",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c24",
+      "title": "手机弹窗把问题交给设备",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "05:10.867–05:21.367",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 310.866667,
+        "end": 321.366667
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先交代现有办法卡在哪里，再给设备一个登场理由。"
+      },
+      "observation": "讲解人在左，右侧手机先暗下再弹白框，通知从顶部进来。",
+      "understanding": "先交代现有办法卡在哪里，再给设备一个登场理由。",
+      "scene": "界面反馈",
+      "fun": "讲解人在左，右侧手机先暗下再弹白框，通知从顶部进来。切暖色室内低视角，机身两侧落白字。",
+      "visual_observations": {
+        "视觉风格": "讲解人在左，右侧手机先暗下再弹白框，通知从顶部进来。",
+        "构图与空间": "讲解人在左，右侧手机先暗下再弹白框，通知从顶部进来。",
+        "动效方式": "讲解人在左，右侧手机先暗下再弹白框，通知从顶部进来。切暖色室内低视角，机身两侧落白字。",
+        "文字与图形设计": "手机 → 错误框 → 通知 → 设备远景 → 型号",
+        "转场与画面衔接": "手机 → 错误框 → 通知 → 设备远景 → 型号。先交代现有办法卡在哪里，再给设备一个登场理由。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "主副分层、色块分区与竖向边栏",
+        "UI 界面交互与弹窗反馈",
+        "身份、物件与价格标签",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "讲解人在左，右侧手机先暗下再弹白框，通知从顶部进来。切暖色室内低视角，机身两侧落白字。"
+      },
+      "search_aliases": [
+        "界面反馈",
+        "产品亮相",
+        "转场动机"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/09462.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 310.866667,
+        "end": 321.366667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c25",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c25",
+      "title": "软件灰模切打印层，最后才见成品",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "05:21.367–05:31.100",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 321.366667,
+        "end": 331.1
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "较长的生长过程夹着两刀约一秒的边缘，最后的双件全景有了参照。"
+      },
+      "observation": "灰色视窗中两件模型并排，接机内逐层增高的白色实体。",
+      "understanding": "较长的生长过程夹着两刀约一秒的边缘，最后的双件全景有了参照。",
+      "scene": "制作过程",
+      "fun": "灰色视窗中两件模型并排，接机内逐层增高的白色实体。暖光掠过两个边角后，双件回到并排。",
+      "visual_observations": {
+        "人物与物件造型": "灰色视窗中两件模型并排，接机内逐层增高的白色实体。",
+        "材质与纹理": "灰色视窗中两件模型并排，接机内逐层增高的白色实体。",
+        "运动节奏": "较长的生长过程夹着两刀约一秒的边缘，最后的双件全景有了参照。",
+        "转场与画面衔接": "灰模 → 底层 → 长高 → 边缘 → 双件。较长的生长过程夹着两刀约一秒的边缘，最后的双件全景有了参照。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "材质与纹理",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "实拍自然材质与触感（木/布/土墙/金属）",
+        "镜内重复与逐次递进",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "灰色视窗中两件模型并排，接机内逐层增高的白色实体。暖光掠过两个边角后，双件回到并排。"
+      },
+      "search_aliases": [
+        "制作过程",
+        "延时打印",
+        "轮廓匹配"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/09786.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c25",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c25",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c25",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 321.366667,
+        "end": 331.1,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c26",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c26",
+      "title": "正面看似没事，换到侧面和桌面",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "05:36.000–05:47.667",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 336,
+        "end": 347.666667
+      },
+      "purpose_ids": [
+        "reveal"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "结果分成“弹出、落地、落到人身上”三步。最后缩小画面给尴尬表情留了一拍。"
+      },
+      "observation": "先正面看水线，再沿侧面看空中的点，随后切低处的台面。",
+      "understanding": "结果分成“弹出、落地、落到人身上”三步。最后缩小画面给尴尬表情留了一拍。",
+      "scene": "实验反证",
+      "fun": "先正面看水线，再沿侧面看空中的点，随后切低处的台面。镜头放宽到操作人，画面又缩进灰色边框。",
+      "visual_observations": {
+        "人物与物件造型": "先正面看水线，再沿侧面看空中的点，随后切低处的台面。",
+        "构图与空间": "先正面看水线，再沿侧面看空中的点，随后切低处的台面。",
+        "动效方式": "先正面看水线，再沿侧面看空中的点，随后切低处的台面。镜头放宽到操作人，画面又缩进灰色边框。",
+        "运动节奏": "结果分成“弹出、落地、落到人身上”三步。最后缩小画面给尴尬表情留了一拍。",
+        "转场与画面衔接": "正面 → 侧面 → 台面 → 近身 → 缩框。结果分成“弹出、落地、落到人身上”三步。最后缩小画面给尴尬表情留了一拍。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "前中后景遮挡与框式构图",
+        "虚拟画布推拉与层级缩放",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "先正面看水线，再沿侧面看空中的点，随后切低处的台面。镜头放宽到操作人，画面又缩进灰色边框。"
+      },
+      "search_aliases": [
+        "实验反证",
+        "侧拍飞溅",
+        "缩框反应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/10245.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c26",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c26",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c26",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 336,
+        "end": 347.666667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c27",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c27",
+      "title": "从两只手一路贴到水膜",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "05:47.667–05:59.800",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 347.666667,
+        "end": 359.8
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "全景替微距交代位置。换到内部后，观众仍知道这片薄膜是从哪来的。"
+      },
+      "observation": "先看内壁，再看另一双手扶住样机。",
+      "understanding": "全景替微距交代位置。换到内部后，观众仍知道这片薄膜是从哪来的。",
+      "scene": "液体微距",
+      "fun": "先看内壁，再看另一双手扶住样机。侧面把手、细流、白模交代齐，最后两刀把接触处放到满屏。",
+      "visual_observations": {
+        "人物与物件造型": "先看内壁，再看另一双手扶住样机。",
+        "材质与纹理": "先看内壁，再看另一双手扶住样机。",
+        "构图与空间": "先看内壁，再看另一双手扶住样机。",
+        "运动节奏": "全景替微距交代位置。换到内部后，观众仍知道这片薄膜是从哪来的。",
+        "光影处理": "先看内壁，再看另一双手扶住样机。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "材质与纹理",
+        "构图与空间",
+        "运动节奏",
+        "光影处理"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "实拍自然材质与触感（木/布/土墙/金属）",
+        "前中后景遮挡与框式构图",
+        "因果工序、提问比对与反转揭晓",
+        "暗底高反差、剪影与发光图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "先看内壁，再看另一双手扶住样机。侧面把手、细流、白模交代齐，最后两刀把接触处放到满屏。"
+      },
+      "search_aliases": [
+        "液体微距",
+        "景别递进",
+        "触感特写"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/10626.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c27",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c27",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c27",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 347.666667,
+        "end": 359.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c28",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c28",
+      "title": "从容器里面反打三张脸",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "06:05.800–06:14.367",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 365.8,
+        "end": 374.366667
+      },
+      "purpose_ids": [
+        "fun"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前一镜看的是实验，下一镜变成实验在看人。视点反转同时完成笑点和换气。"
+      },
+      "observation": "侧面白模切到狭窄内壁，白色两边向外让开。",
+      "understanding": "前一镜看的是实验，下一镜变成实验在看人。视点反转同时完成笑点和换气。",
+      "scene": "物件视角",
+      "fun": "侧面白模切到狭窄内壁，白色两边向外让开。黑场里三人从上方看进来，中间的人仰头笑。",
+      "visual_observations": {
+        "视觉风格": "侧面白模切到狭窄内壁，白色两边向外让开。",
+        "构图与空间": "侧面白模切到狭窄内壁，白色两边向外让开。",
+        "动效方式": "侧面白模切到狭窄内壁，白色两边向外让开。黑场里三人从上方看进来，中间的人仰头笑。",
+        "运动节奏": "前一镜看的是实验，下一镜变成实验在看人。视点反转同时完成笑点和换气。",
+        "转场与画面衔接": "侧看 → 贴壁 → 开缝 → 看见人 → 仰头。前一镜看的是实验，下一镜变成实验在看人。视点反转同时完成笑点和换气。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗黑高对比与情绪影调",
+        "前中后景遮挡与框式构图",
+        "实拍联动与局部夸张变形",
+        "因果工序、提问比对与反转揭晓",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "侧面白模切到狭窄内壁，白色两边向外让开。黑场里三人从上方看进来，中间的人仰头笑。"
+      },
+      "search_aliases": [
+        "物件视角",
+        "反打",
+        "围观反应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/11124.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c28",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c28",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c28",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 365.8,
+        "end": 374.366667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c29",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c29",
+      "title": "指尖点中橙圈，再用真人交代高度",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "06:21.000–06:39.800",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 381,
+        "end": 399.8
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "橙圈只解决“在哪”，参照人走进来才解决“对谁合适”。"
+      },
+      "observation": "黑底上手指碰到模型最高处，橙圈短时贴住指尖。",
+      "understanding": "橙圈只解决“在哪”，参照人走进来才解决“对谁合适”。",
+      "scene": "指尖标记",
+      "fun": "黑底上手指碰到模型最高处，橙圈短时贴住指尖。管口移到同高位置，接人从右边走到小模型前。",
+      "visual_observations": {
+        "人物与物件造型": "黑底上手指碰到模型最高处，橙圈短时贴住指尖。",
+        "构图与空间": "黑底上手指碰到模型最高处，橙圈短时贴住指尖。",
+        "动效方式": "黑底上手指碰到模型最高处，橙圈短时贴住指尖。管口移到同高位置，接人从右边走到小模型前。",
+        "运动节奏": "橙圈只解决“在哪”，参照人走进来才解决“对谁合适”。",
+        "文字与图形设计": "讲解 → 圈顶 → 手比高度 → 近看 → 全身"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "中心主体 + 四周环绕与引线标注",
+        "描线、高亮迁移与原位淡化",
+        "因果工序、提问比对与反转揭晓",
+        "连线标注、局部放大与关系图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑底上手指碰到模型最高处，橙圈短时贴住指尖。管口移到同高位置，接人从右边走到小模型前。"
+      },
+      "search_aliases": [
+        "指尖标记",
+        "比例参照",
+        "机位变化"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/11733.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c29",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c29",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c29",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 381,
+        "end": 399.8,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c30",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c30",
+      "title": "先变高度，再用左右并图找尖点",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "06:39.800–07:00.300",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 399.8,
+        "end": 420.3
+      },
+      "purpose_ids": [
+        "compare"
+      ],
+      "purpose_labels": [
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先看异常，再去比对图纸，几何细节就有了值得看的理由。"
+      },
+      "observation": "低位和高位水线先后入画。",
+      "understanding": "先看异常，再去比对图纸，几何细节就有了值得看的理由。",
+      "scene": "条件对照",
+      "fun": "低位和高位水线先后入画。切到彩色剖面，左侧加简图，图上橙圈和右侧指尖同时指向尖端，最后放大实物顶部。",
+      "visual_observations": {
+        "视觉风格": "低位和高位水线先后入画。",
+        "构图与空间": "低位和高位水线先后入画。",
+        "动效方式": "低位和高位水线先后入画。切到彩色剖面，左侧加简图，图上橙圈和右侧指尖同时指向尖端，最后放大实物顶部。",
+        "运动节奏": "先看异常，再去比对图纸，几何细节就有了值得看的理由。",
+        "文字与图形设计": "低位 → 高位 → 彩色模型 → 对照 → 顶点"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "左右/上下对照分屏",
+        "描线、高亮迁移与原位淡化",
+        "因果工序、提问比对与反转揭晓",
+        "连线标注、局部放大与关系图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "低位和高位水线先后入画。切到彩色剖面，左侧加简图，图上橙圈和右侧指尖同时指向尖端，最后放大实物顶部。"
+      },
+      "search_aliases": [
+        "条件对照",
+        "图纸对实物",
+        "圈点"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/12384.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c30",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c30",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c30",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 399.8,
+        "end": 420.3,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c31",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c31",
+      "title": "把软件里的色带印到实物上",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "07:00.300–07:19.633",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 420.3,
+        "end": 439.633333
+      },
+      "purpose_ids": [
+        "explain"
+      ],
+      "purpose_labels": [
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "颜色从说明图一路留到测试，观众不用再查图例。色带是片中演示编码。"
+      },
+      "observation": "正视内壁的红黄中线，切人物检查手掌。",
+      "understanding": "颜色从说明图一路留到测试，观众不用再查图例。色带是片中演示编码。",
+      "scene": "色带编码",
+      "fun": "正视内壁的红黄中线，切人物检查手掌。软件视窗旋转彩色模型，黑底实物保留同一套红黄绿分区，最后水线打入。",
+      "visual_observations": {
+        "视觉风格": "正视内壁的红黄中线，切人物检查手掌。",
+        "配色": "正视内壁的红黄中线，切人物检查手掌。",
+        "动效方式": "正视内壁的红黄中线，切人物检查手掌。软件视窗旋转彩色模型，黑底实物保留同一套红黄绿分区，最后水线打入。",
+        "运动节奏": "颜色从说明图一路留到测试，观众不用再查图例。色带是片中演示编码。",
+        "文字与图形设计": "中线 → 观察 → 软件 → 彩色实物 → 测试"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "角色分色与信息图层级配色",
+        "前景锁定 + 背景动态切换",
+        "因果工序、提问比对与反转揭晓",
+        "数据图表、时间轴与条件图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "正视内壁的红黄中线，切人物检查手掌。软件视窗旋转彩色模型，黑底实物保留同一套红黄绿分区，最后水线打入。"
+      },
+      "search_aliases": [
+        "色带编码",
+        "热力图",
+        "虚实匹配"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/12837.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c31",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c31",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c31",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 420.3,
+        "end": 439.633333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c32",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c32",
+      "title": "短插片打断，再沿中线回到实验",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "07:19.633–07:33.700",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 439.633333,
+        "end": 453.7
+      },
+      "purpose_ids": [
+        "fun"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "复用约三分之二秒的彩条，观众能立刻辨认插话结束。"
+      },
+      "observation": "侧面操作突然换成灰边框里的队列与对话，彩条人物再次闪现，接回垂直对称的模型内部。",
+      "understanding": "复用约三分之二秒的彩条，观众能立刻辨认插话结束。",
+      "scene": "插片回扣",
+      "fun": "侧面操作突然换成灰边框里的队列与对话，彩条人物再次闪现，接回垂直对称的模型内部。",
+      "visual_observations": {
+        "视觉风格": "侧面操作突然换成灰边框里的队列与对话，彩条人物再次闪现，接回垂直对称的模型内部。",
+        "构图与空间": "侧面操作突然换成灰边框里的队列与对话，彩条人物再次闪现，接回垂直对称的模型内部。",
+        "动效方式": "侧面操作突然换成灰边框里的队列与对话，彩条人物再次闪现，接回垂直对称的模型内部。",
+        "运动节奏": "复用约三分之二秒的彩条，观众能立刻辨认插话结束。",
+        "转场与画面衔接": "偏侧 → 资料远景 → 对话近景 → 彩条 → 顶视。复用约三分之二秒的彩条，观众能立刻辨认插话结束。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "前中后景遮挡与框式构图",
+        "遮罩洗画、翻页与粒子爆发",
+        "实拍反应与花字/空镜对切",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "侧面操作突然换成灰边框里的队列与对话，彩条人物再次闪现，接回垂直对称的模型内部。"
+      },
+      "search_aliases": [
+        "插片回扣",
+        "彩条断句",
+        "方向匹配"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/13374.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c32",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c32",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c32",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 439.633333,
+        "end": 453.7,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c33",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c33",
+      "title": "旁注先问颜色，再切机器内部",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "07:33.700–07:46.967",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 453.7,
+        "end": 466.966667
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先把观众刚刚看见的颜色变成问题，产品段就有了具体对象。"
+      },
+      "observation": "斜排橙字在手边出现，转到机器全景、彩色侧壁、料盘和成对的打印样件。",
+      "understanding": "先把观众刚刚看见的颜色变成问题，产品段就有了具体对象。",
+      "scene": "提问花字",
+      "fun": "斜排橙字在手边出现，转到机器全景、彩色侧壁、料盘和成对的打印样件。设备名称最后在左侧分行排齐。",
+      "visual_observations": {
+        "视觉风格": "斜排橙字在手边出现，转到机器全景、彩色侧壁、料盘和成对的打印样件。",
+        "材质与纹理": "斜排橙字在手边出现，转到机器全景、彩色侧壁、料盘和成对的打印样件。",
+        "动效方式": "斜排橙字在手边出现，转到机器全景、彩色侧壁、料盘和成对的打印样件。设备名称最后在左侧分行排齐。",
+        "运动节奏": "先把观众刚刚看见的颜色变成问题，产品段就有了具体对象。",
+        "文字与图形设计": "橙字 → 机器 → 彩色件 → 机内双件 → 系统名"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "实拍自然材质与触感（木/布/土墙/金属）",
+        "实拍联动与局部夸张变形",
+        "实拍反应与花字/空镜对切",
+        "身份、物件与价格标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "斜排橙字在手边出现，转到机器全景、彩色侧壁、料盘和成对的打印样件。设备名称最后在左侧分行排齐。"
+      },
+      "search_aliases": [
+        "提问花字",
+        "商业植入",
+        "色彩接力"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/13773.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c33",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c33",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c33",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 453.7,
+        "end": 466.966667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c34",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c34",
+      "title": "让秒表跟机器一起停",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "07:46.967–07:54.767",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 466.966667,
+        "end": 474.766667
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "计数过程让人看动作，数字停止才让人读结果。屏示秒数和视频经过的时间要分开。"
+      },
+      "observation": "机内上方部件配白色数量说明，下一镜边缘出现递增数字，读到 6.40 秒后保持，再切台面标签。",
+      "understanding": "计数过程让人看动作，数字停止才让人读结果。屏示秒数和视频经过的时间要分开。",
+      "scene": "计时器",
+      "fun": "机内上方部件配白色数量说明，下一镜边缘出现递增数字，读到 6.40 秒后保持，再切台面标签。画面带倍速标识。",
+      "visual_observations": {
+        "视觉风格": "机内上方部件配白色数量说明，下一镜边缘出现递增数字，读到 6.40 秒后保持，再切台面标签。",
+        "构图与空间": "机内上方部件配白色数量说明，下一镜边缘出现递增数字，读到 6.40 秒后保持，再切台面标签。",
+        "运动节奏": "计数过程让人看动作，数字停止才让人读结果。屏示秒数和视频经过的时间要分开。",
+        "文字与图形设计": "部件数 → 计时启动 → 计时中 → 6.40秒 → 换材料"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "主副分层、色块分区与竖向边栏",
+        "镜内重复与逐次递进",
+        "数据图表、时间轴与条件图形",
+        "连线标注、局部放大与关系图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "机内上方部件配白色数量说明，下一镜边缘出现递增数字，读到 6.40 秒后保持，再切台面标签。画面带倍速标识。"
+      },
+      "search_aliases": [
+        "计时器",
+        "参数跟拍",
+        "数字停读"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/14154.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c34",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c34",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c34",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 466.966667,
+        "end": 474.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c35",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c35",
+      "title": "台面上的材料名，下一刀变成手表",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "07:52.467–08:04.467",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 472.466667,
+        "end": 484.466667
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让观众对成品有印象，再补读原料差异，避免连续两页参数。"
+      },
+      "observation": "打印平台上短标签逐个对应色块，硬切暖色虚焦背景里的红表。",
+      "understanding": "先让观众对成品有印象，再补读原料差异，避免连续两页参数。",
+      "scene": "引线标签",
+      "fun": "打印平台上短标签逐个对应色块，硬切暖色虚焦背景里的红表。再见多卷材料与引线，最后手指翻动手机。",
+      "visual_observations": {
+        "视觉风格": "打印平台上短标签逐个对应色块，硬切暖色虚焦背景里的红表。",
+        "配色": "打印平台上短标签逐个对应色块，硬切暖色虚焦背景里的红表。",
+        "运动节奏": "先让观众对成品有印象，再补读原料差异，避免连续两页参数。",
+        "文字与图形设计": "标签起 → 两侧补齐 → 成品 → 料卷 → 手机",
+        "转场与画面衔接": "标签起 → 两侧补齐 → 成品 → 料卷 → 手机。先让观众对成品有印象，再补读原料差异，避免连续两页参数。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "角色分色与信息图层级配色",
+        "错峰进入 + 整组停读",
+        "连线标注、局部放大与关系图",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "打印平台上短标签逐个对应色块，硬切暖色虚焦背景里的红表。再见多卷材料与引线，最后手指翻动手机。"
+      },
+      "search_aliases": [
+        "引线标签",
+        "部件到成品",
+        "材料分类"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/14289.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c35",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c35",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c35",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 472.466667,
+        "end": 484.466667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c36",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c36",
+      "title": "人名、网页、实验窗，沿年份接力",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "08:17.233–08:27.000",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 497.233333,
+        "end": 507
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "层级从“谁”换到“做过什么”，同一时间只给一层正文足够的亮度。"
+      },
+      "observation": "黑色旋纹底左上藏着大号描边年份，抠像和姓名先出现。",
+      "understanding": "层级从“谁”换到“做过什么”，同一时间只给一层正文足够的亮度。",
+      "scene": "人物档案",
+      "fun": "黑色旋纹底左上藏着大号描边年份，抠像和姓名先出现。白色网页上移，黑白实验窗盖在正文中间，随后切到双人图。",
+      "visual_observations": {
+        "视觉风格": "黑色旋纹底左上藏着大号描边年份，抠像和姓名先出现。",
+        "构图与空间": "黑色旋纹底左上藏着大号描边年份，抠像和姓名先出现。",
+        "动效方式": "黑色旋纹底左上藏着大号描边年份，抠像和姓名先出现。白色网页上移，黑白实验窗盖在正文中间，随后切到双人图。",
+        "运动节奏": "层级从“谁”换到“做过什么”，同一时间只给一层正文足够的亮度。",
+        "文字与图形设计": "年份 → 人像 → 网站 → 实验窗 → 合影"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "实景叠合资料/地图/历史图",
+        "图卡与元素错峰逐项入场",
+        "错峰进入 + 整组停读",
+        "章节体系、列表导航与片名大字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑色旋纹底左上藏着大号描边年份，抠像和姓名先出现。白色网页上移，黑白实验窗盖在正文中间，随后切到双人图。"
+      },
+      "search_aliases": [
+        "人物档案",
+        "年表",
+        "网页叠窗"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/15039.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c36",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c36",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c36",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 497.233333,
+        "end": 507,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c37",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c37",
+      "title": "资料越叠越多，最后让真人占满",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "08:27.000–08:42.033",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 507,
+        "end": 522.033333
+      },
+      "purpose_ids": [
+        "reveal"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "单页越多，越需要一个明确的阅读落点。结尾回到早先的黄衣舞台，年表有了终点。"
+      },
+      "observation": "黑底多窗换成横向实验条，白色论文叠满画面。",
+      "understanding": "单页越多，越需要一个明确的阅读落点。结尾回到早先的黄衣舞台，年表有了终点。",
+      "scene": "论文墙",
+      "fun": "黑底多窗换成横向实验条，白色论文叠满画面。黄线落在一行字上，纸页撤开，合照补人名，舞台影像从下方顶上来。",
+      "visual_observations": {
+        "视觉风格": "黑底多窗换成横向实验条，白色论文叠满画面。",
+        "构图与空间": "黑底多窗换成横向实验条，白色论文叠满画面。",
+        "动效方式": "黑底多窗换成横向实验条，白色论文叠满画面。黄线落在一行字上，纸页撤开，合照补人名，舞台影像从下方顶上来。",
+        "运动节奏": "单页越多，越需要一个明确的阅读落点。结尾回到早先的黄衣舞台，年表有了终点。",
+        "文字与图形设计": "多窗 → 实验条 → 论文高亮 → 合照 → 舞台"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "多格网格、三联与照片墙",
+        "图卡与元素错峰逐项入场",
+        "因果工序、提问比对与反转揭晓",
+        "引文排版与原文高亮摘要"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑底多窗换成横向实验条，白色论文叠满画面。黄线落在一行字上，纸页撤开，合照补人名，舞台影像从下方顶上来。"
+      },
+      "search_aliases": [
+        "论文墙",
+        "高亮划线",
+        "资料蒙太奇"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/15492.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c37",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c37",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c37",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 507,
+        "end": 522.033333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c38",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c38",
+      "title": "跟水线钻进白色内壁，回到开场",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "08:42.033–08:54.267",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 522.033333,
+        "end": 534.266667
+      },
+      "purpose_ids": [
+        "reveal"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一条水线跨过讲解和剧情两种空间。观众记得开场的任务，回去不用重新铺垫。"
+      },
+      "observation": "蓝棚人物淡进白色模型，画面沿水线放大到水珠和灰白虚焦。",
+      "understanding": "一条水线跨过讲解和剧情两种空间。观众记得开场的任务，回去不用重新铺垫。",
+      "scene": "虚焦转场",
+      "fun": "蓝棚人物淡进白色模型，画面沿水线放大到水珠和灰白虚焦。冷绿墙面重新清晰，开场人物已拿着新物件。",
+      "visual_observations": {
+        "视觉风格": "蓝棚人物淡进白色模型，画面沿水线放大到水珠和灰白虚焦。",
+        "配色": "蓝棚人物淡进白色模型，画面沿水线放大到水珠和灰白虚焦。",
+        "动效方式": "蓝棚人物淡进白色模型，画面沿水线放大到水珠和灰白虚焦。冷绿墙面重新清晰，开场人物已拿着新物件。",
+        "运动节奏": "一条水线跨过讲解和剧情两种空间。观众记得开场的任务，回去不用重新铺垫。",
+        "转场与画面衔接": "蓝棚 → 白模 → 水膜 → 满屏虚焦 → 密室。一条水线跨过讲解和剧情两种空间。观众记得开场的任务，回去不用重新铺垫。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗黑高对比与情绪影调",
+        "冷暖与明暗情绪对照",
+        "虚拟画布推拉与层级缩放",
+        "因果工序、提问比对与反转揭晓",
+        "漏光、色彩与模糊过渡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "蓝棚人物淡进白色模型，画面沿水线放大到水珠和灰白虚焦。冷绿墙面重新清晰，开场人物已拿着新物件。"
+      },
+      "search_aliases": [
+        "虚焦转场",
+        "水滴回扣",
+        "叙事闭环"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/15924.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c38",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c38",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c38",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 522.033333,
+        "end": 534.266667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c39",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c39",
+      "title": "五次来回，越等越短",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "09:10.067–09:23.100",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 550.066667,
+        "end": 563.1
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前后两轮先建立预期，末两镜才明显压短。即使画面只做小变化，也能感觉倒数逼近。"
+      },
+      "observation": "白色内壁与面具人的双手交替五次，三次水线保持相同方向。",
+      "understanding": "前后两轮先建立预期，末两镜才明显压短。即使画面只做小变化，也能感觉倒数逼近。",
+      "scene": "反应交叉剪辑",
+      "fun": "白色内壁与面具人的双手交替五次，三次水线保持相同方向。镜长约 2.93、2.77、2.83、2.33、2.17 秒。",
+      "visual_observations": {
+        "视觉风格": "白色内壁与面具人的双手交替五次，三次水线保持相同方向。",
+        "构图与空间": "白色内壁与面具人的双手交替五次，三次水线保持相同方向。",
+        "运动节奏": "前后两轮先建立预期，末两镜才明显压短。即使画面只做小变化，也能感觉倒数逼近。",
+        "转场与画面衔接": "水线 → 抱头 → 水线 → 再反应 → 结果。前后两轮先建立预期，末两镜才明显压短。即使画面只做小变化，也能感觉倒数逼近。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗黑高对比与情绪影调",
+        "前中后景遮挡与框式构图",
+        "镜内重复与逐次递进",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白色内壁与面具人的双手交替五次，三次水线保持相同方向。镜长约 2.93、2.77、2.83、2.33、2.17 秒。"
+      },
+      "search_aliases": [
+        "反应交叉剪辑",
+        "递减镜长",
+        "悬念兑现"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/16719.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c39",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c39",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c39",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 550.066667,
+        "end": 563.1,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "splash-lab-c40",
+      "film_id": "splash-lab",
+      "case_id": "splash-lab-c40",
+      "title": "让正片缩成片尾花絮的一格",
+      "work": "女生勿进！我造出了永不飞溅的小便池！",
+      "source_range": {
+        "label": "09:31.600–09:47.767",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 571.6,
+        "end": 587.766667
+      },
+      "purpose_ids": [
+        "fun"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "故事停了，视线仍留在同一个小窗里。观众可以选择继续看幕后或读名单。"
+      },
+      "observation": "正片从裤腿抬到脸，人物望向画外。",
+      "understanding": "故事停了，视线仍留在同一个小窗里。观众可以选择继续看幕后或读名单。",
+      "scene": "片尾缩窗",
+      "fun": "正片从裤腿抬到脸，人物望向画外。完整画面后撤到黑底左边，右边名单上滚，左边换成同场幕后。",
+      "visual_observations": {
+        "视觉风格": "正片从裤腿抬到脸，人物望向画外。",
+        "构图与空间": "正片从裤腿抬到脸，人物望向画外。",
+        "动效方式": "正片从裤腿抬到脸，人物望向画外。完整画面后撤到黑底左边，右边名单上滚，左边换成同场幕后。",
+        "运动节奏": "故事停了，视线仍留在同一个小窗里。观众可以选择继续看幕后或读名单。",
+        "转场与画面衔接": "查裤腿 → 看门 → 缩小 → 幕后 → 滚动名单。故事停了，视线仍留在同一个小窗里。观众可以选择继续看幕后或读名单。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "左右/上下对照分屏",
+        "虚拟画布推拉与层级缩放",
+        "密集之后留白/留黑呼吸",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "正片从裤腿抬到脸，人物望向画外。完整画面后撤到黑底左边，右边名单上滚，左边换成同场幕后。"
+      },
+      "search_aliases": [
+        "片尾缩窗",
+        "幕后",
+        "双栏滚屏"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/evidence/17424.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/splash-lab-c40",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/splash-lab.html#splash-lab-c40",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=splash-lab&case=splash-lab-c40",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/splash-lab/preview-web.mp4",
+        "start": 571.6,
+        "end": 587.766667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 3840×2160，30 fps。核对 17,633 帧时间戳、同轴预览帧差、全片半秒采样、每镜前后代表帧及重点交界邻帧。初检 123 个单元，增 38 处边界，合并 4 处闪光或连续变化。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
       "prompt_available": true
     },
     {
