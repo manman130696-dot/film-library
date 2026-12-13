@@ -1,125 +1,113 @@
-name: Import ByteDays motion and B-roll references
+name: Verify ByteDays motion and B-roll public playback
 on:
   push:
     branches: [main]
     paths: ['.github/workflows/import-byte-days.yml']
+  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
-  import:
-    if: "github.event.head_commit.message == 'Import 关于我在字节跳动 · 36 B-roll and variety packaging references, 177 shots, silent 640×480 preview'"
-    runs-on: ubuntu-latest
+  playback:
     timeout-minutes: 15
+    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify the silent preview, visual references and catalogue
+      - name: Check published site in Chrome
         run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import hashlib,io,json,re,tarfile
-          def read(p):return json.loads(Path(p).read_text())
-          def save(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
-          def joined(start,end,sha):
-              data=b''.join(Path(f'byte-days-{i}.part').read_bytes() for i in range(start,end))
-              assert hashlib.sha256(data).hexdigest()==sha
-              return data
-          def unpack(data):
-              with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz') as t:
-                  for m in t.getmembers():
-                      assert m.isfile() and '..' not in Path(m.name).parts
-                      assert m.name in ['entries/byte-days.json','references/byte-days-integration.json'] or m.name.startswith('reports/byte-days/')
-                      assert not Path(m.name).exists() and 'source-original' not in m.name and not m.name.endswith('.mp4')
-                  t.extractall('.',filter='data')
-          unpack(joined(11,20,'921664e9d1e4bdd369520fa061d87f87008609b383d45382bf1848c1654c0686'))
-          unpack(joined(20,21,'b5c9a56ec2f75226aad3b4580e194afcf6374e70c2fc33ce43d51c0942a5afe0'))
-          media=Path('reports/byte-days/preview-web.mp4')
-          assert not media.exists()
-          media.write_bytes(joined(0,11,'13aa076f41bb3a8f96ef877dc4fc1c693721a69e3e7ae14ac47f650b400ada41'))
-          e=read('entries/byte-days.json')
-          assert e['id']=='byte-days' and e['duration']==231.466667 and e['fullPreview'] and len(e['cases'])==36
-          assert len(e["prompts"])==len(e["shots"])==36 and Path("reports/byte-days/shots-report.html").is_file()
-          assert Path(e['report']).is_file() and Path(e['poster']).is_file() and Path(e['preview'])==media
-          for c in e['cases']:
-              assert 0<=c['start']<c['end']<=231.466667 and Path(c['image']).is_file()
-              frames=c['visualAnnotations']['evidenceFrames']
-              assert len(frames)==5 and all(c['start']<=f['time']<c['end'] and Path(f['image']).is_file() for f in frames)
-          assert len(list(Path('reports/byte-days/evidence').glob('*.jpg')))==180
-          assert len(list(Path('reports/byte-days/frames').glob('*.jpg')))==354
-          p=Path('README.md')
-          p.write_text(p.read_text().rstrip()+'\n\n## 关于我在字节跳动\n\n[片库作品](index.html?video=byte-days) · [36 组包装与 B 镜提示词](reports/byte-days/transitions.html) · [逐镜拉片](reports/byte-days/shots-report.html)\n\n3 分 51.47 秒静音预览，177 个逐镜单元，36 组包装与 B 镜参考。可搜索糊锅翻车、消息轰炸和纸片牵手。\n')
-          patch=read('references/byte-days-integration.json')
-          for i,names in [(5,['按停回忆','暂停出屏']),(10,['糊锅翻车','糊锅拆台','失败照拆台']),(11,['通知遮脸','消息轰炸']),(26,['纸片牵手','纸片人牵手','关系变化']),(31,['工牌回扣','在职博主'])]:
-              rec=patch['purposeRecords'][e['cases'][i-1]['id']]
-              rec['aliases']=list(dict.fromkeys(rec.get('aliases',[])+names))
-          Path('references/byte-days-integration.json').unlink()
-          p=Path('archive-loader.js')
-          s=p.read_text()
-          assert s.count("'entries/jinxing.json'")==1 and 'entries/byte-days.json' not in s
-          s=s.replace("'entries/jinxing.json'","'entries/jinxing.json', 'entries/byte-days.json'")
-          s,n=re.subn(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-13';",s)
-          assert n==1
-          p.write_text(s)
-          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data'])]:
-              p=Path(name)
-              s=p.read_text()
-              for f in files:
-                  s,n=re.subn(f+r'\.js\?v=[\w-]+',f+'.js?v=20261213-byte-days',s)
-                  assert n>=1
-              p.write_text(s)
-          p=Path('references/search-purpose-editorial.json')
-          d=read(p)
-          d['records'].update(patch['purposeRecords'])
-          save(p,d)
-          p=Path('references/dimension-editorial.tsv')
-          p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
-          count=0
-          for i in range(12):
-              p=Path(f'references/collections/dimension-{i}.json')
-              d=read(p)
-              count+=len(d['groups'])
-              for di,name,cid in patch['links']:
-                  if di!=i:continue
-                  g=next(g for g in d['groups'] if g['name']==name)
-                  if cid not in g['ids']:g['ids'].append(cid)
-              d['updatedAt']='2026-12-13'
-              save(p,d)
-          assert count==91
-          p=Path('scripts/build-dimension-summary.mjs')
-          s=p.read_text()
-          old=' records.push(r);'
-          assert s.count(old)==1
-          p.write_text(s.replace(old," if(f.id==='byte-days'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}\n"+old))
-          PY
-      - name: Build and check all 91 existing collections and search
-        run: |
-          for action in '' '--check'; do
-            node scripts/build-reading-index.mjs $action
-            node scripts/build-dimension-summary.mjs $action
-            node scripts/build-reference-search.mjs $action
-          done
-          node .github/scripts/check_dimension_summary.mjs
-          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
-          node - <<'JS'
-          const assert = require('node:assert/strict');
-          const film=require('./read/films/byte-days.json');
-          assert.equal(film.visual_annotation_count,36);
-          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=3));
-          const body=require('node:fs').readFileSync('read/reference-index.json','utf8');
-          for(const c of film.cases)assert.ok(body.includes(c.id));
-          const search=require('./reference-search.js'),entries=require('./read/references.json').entries;
-          const mine=entries.filter(e=>e.film_id==='byte-days');
-          assert.equal(mine.length,36);
-          for (const e of mine) assert.ok(e.methods.length);
-          for(const [query,n] of [['糊锅翻车',10],['消息轰炸',11],['纸片牵手',26]])assert.ok(search.search(entries,{query}).some(x=>x.entry.id===film.cases[n-1].id));
+          npm install --ignore-scripts --no-fund --no-audit --prefix "$RUNNER_TEMP/ui" playwright-core@1.56.1
+          NODE_PATH="$RUNNER_TEMP/ui/node_modules" node - <<'JS'
+          const {chromium}=require('playwright-core'),assert=require('node:assert/strict');
+          (async()=>{
+            const root='https://manman130696-dot.github.io/film-library/';
+            const report=root+'reports/byte-days/';
+            let ready=false;
+            for(let i=0;i<48;i++){
+              try{
+                const res=await fetch(root+'archive-loader.js?check=byte-days-'+Date.now(),{signal:AbortSignal.timeout(12000)});
+                if(res.ok&&(await res.text()).includes('entries/byte-days.json')){ready=true;break}
+              }catch(e){console.log(e.message)}
+              console.log('Waiting for Pages',i);
+              await new Promise(r=>setTimeout(r,12000));
+            }
+            assert.ok(ready);
+            const browser=await chromium.launch({channel:'chrome',headless:true});
+            try{
+              for(const [path,n] of [['entries/byte-days.json',36],['read/films/byte-days.json',36]]){
+                const json=await (await fetch(root+path)).json();assert.equal(json.cases.length,n);
+              }
+              for(const path of ['dimensions-data.js','reference-search-data.js']){
+                const s=await (await fetch(root+path)).text();assert.ok(s.includes('byte-days-c10'));console.log(path,'includes ByteDays');
+              }
+              const p=await browser.newPage({permissions:['clipboard-read','clipboard-write'],viewport:{width:1440,height:900}});
+              p.on('pageerror',e=>console.error(e.message));
+              p.on('response',r=>{if(r.status()>=400)console.log(r.status(),r.url())});
+              await p.goto(report+'transitions.html#byte-days-c10',{waitUntil:'domcontentloaded'});
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').duration-231.466667)<.04);
+              assert.equal(await p.locator('article').count(),36);
+              assert.equal(await p.locator('article img').count(),180);
+              const card=p.locator('#byte-days-c10');
+              await card.locator('[data-time]').nth(2).click();
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').currentTime-46.633333)<.04);
+              await p.locator('#rate').selectOption({label:'0.25×'});
+              await p.locator('#watch [data-go="9"]').click();
+              await p.waitForFunction(()=>{const v=document.querySelector('#film');return !v.paused&&v.currentTime>41.7&&v.currentTime<46.4});
+              await p.evaluate(()=>{document.querySelector('#film').currentTime=47.0});
+              await p.waitForFunction(()=>{const v=document.querySelector('#film');return v.playbackRate===.25&&v.paused&&Math.abs(v.currentTime-47.53333)<.05},null,{timeout:70000});
+              await card.locator('details').nth(1).locator('summary').click();
+              await card.locator('.copy').click();
+              await p.waitForFunction(async()=> (await navigator.clipboard.readText()).includes('失败照'));
+              console.log('36 references, 180 frames, cooking reaction, 0.25x playback, stop and prompt copy OK');
+              await p.evaluate(async()=>{const nodes=[...document.querySelectorAll('article img')];for(const el of nodes)el.loading='eager';await Promise.all(nodes.map(el=>el.decode()));if(nodes.some(el=>el.naturalWidth!==640||el.naturalHeight!==480))throw Error("frame size")});
+              console.log("All 180 evidence frames decoded");
+              await p.goto(report+'shots-report.html',{waitUntil:'domcontentloaded'});
+              await p.waitForFunction(()=>document.querySelectorAll('#shot-list .shot').length===177);
+              await p.waitForFunction(()=>document.querySelector('#film').readyState>0);
+              await p.locator('#play-shot').click();
+              await p.waitForFunction(()=>{const v=document.querySelector('#film');return v.paused&&Math.abs(v.currentTime-.70)<.06});
+              await p.locator('#next-shot').click();
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').currentTime-0.73333)<.1);
+              console.log('177 shots and next shot OK');
+              await p.locator('#search').fill('纸片');
+              assert.ok(await p.locator('#shot-list .shot').count()>0);
+              await p.locator('#search').fill('no-match-3377');
+              assert.equal(await p.locator('#shot-list .shot').count(),0);
+              await p.locator('#clear-filters').click();
+              await p.locator('#sort').selectOption('longest');
+              await p.locator('.filters [data-category="subject"]').first().click();
+              await p.locator('#clear-filters').click();
+              await p.locator('[data-cast="A"]').first().click();
+              assert.ok(await p.locator('#shot-list .shot').count()<177);
+              await p.locator('#clear-filters').click();
+              await p.locator('[data-frame]').first().click();
+              await p.locator('#frame-b').click();
+              await p.locator('#frame-close').click();
+              const prompts=await (await p.request.get(report+'reverse-prompts.json')).json();
+              assert.equal(prompts.length,39);
+              await p.evaluate(list=>{for(const [i,q] of list.entries()){
+                document.querySelector('[data-prompt="'+i+'"]').click();
+                if(document.querySelector('#prompt-text').value!==q.text)throw Error('prompt mismatch '+i);
+              }document.querySelector('[data-prompt="0"]').click()},prompts);
+              for(const width of [1440,390]){
+                await p.setViewportSize({width,height:900});
+                console.log('width, scroll, cue overlap',width,await p.evaluate(()=>[document.documentElement.scrollWidth,[...document.querySelectorAll('.camera-cue')].filter(el=>el.querySelector('.cue-time').getBoundingClientRect().bottom>el.querySelector('h4').getBoundingClientRect().top+1).length]));
+              }
+              await p.setViewportSize({width:1440,height:900});
+              for(const sel of ['#analysis [data-seek]','.camera-cue [data-seek]']){
+                const el=p.locator(sel).first();const t=Number(await el.getAttribute('data-seek'));await el.click();
+                await p.waitForFunction(t=>Math.abs(document.querySelector('#film').currentTime-t)<.1,t);
+              }
+              console.log('Filters, portraits, prompts, seeking OK');
+              await p.evaluate(async()=>{const v=document.querySelector('#film');v.muted=true;v.currentTime=0;v.playbackRate=4;await v.play()});
+              await p.waitForFunction(()=>document.querySelector('#film').ended,null,{timeout:160000});
+              assert.ok(await p.evaluate(()=>{const v=document.querySelector('#film');return v.videoWidth===640&&v.videoHeight===480&&v.played.start(0)<.1&&v.played.end(v.played.length-1)>231.4}));
+              console.log('Playback to end',await p.evaluate(()=>{const v=document.querySelector('#film');return [v.played.start(0),v.played.end(0),document.querySelector('#current-id').textContent]}));
+              await p.goto(root+'index.html?video=byte-days',{waitUntil:'domcontentloaded',timeout:90000});
+              await p.waitForSelector('#detail-dialog[open]',{timeout:90000});
+              await p.locator('[data-analysis="shots"]').click();
+              assert.equal(await p.locator('.shot-item').count(),36);
+              console.log('Public work page OK');
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1});
           JS
-      - name: Publish the verified report and indexes
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- README.md reports/byte-days entries/byte-days.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js
-          git rm -- byte-days-{0..20}.part
-          git commit -m '[byte-days-published] Add 36 motion and B-roll references to 91 existing collections'
-          git push origin HEAD:main
