@@ -213,3 +213,9 @@ GPT 先读轻量的 `read/reference-index.json` 定位候选，再读条目指�
 [片库作品](index.html?video=boss-out) · [16 组创意短片包装提示词](reports/boss-out/transitions.html) · [逐镜拉片](reports/boss-out/shots-report.html)
 
 57.23 秒静音预览，45 镜与片尾黑场，16 组创意短片包装参考。可搜索广场停步、车门匹配和霓虹雨巷。
+
+## 当你拥有一台微单形态的徕卡运动相机
+
+[片库作品](index.html?video=ace-beijing) · [12 组创意效果提示词](reports/ace-beijing/index.html) · [逐镜拉片](reports/ace-beijing/shots-report.html)
+
+23.50 秒完整静音预览，51 镜、12 组参考、5 组创意迁移。可搜索骑行换景、弯路拼贴、圆镜回收。

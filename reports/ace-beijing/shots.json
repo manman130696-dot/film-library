@@ -1,0 +1,4174 @@
+{
+  "source": "preview-web.mp4",
+  "title": "当你拥有一台微单形态的徕卡运动相机",
+  "lang": "zh-CN",
+  "meta": {
+    "durationSeconds": 23.5,
+    "fps": 24.0,
+    "width": 3840,
+    "height": 2160,
+    "aspect": 1.777778,
+    "codec": "hevc",
+    "hasAudio": true,
+    "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+  },
+  "params": {
+    "threshold": 0.3,
+    "hz": 8.0,
+    "cutMethod": "ffmpeg-scene",
+    "motionMethod": "fredtalk-luma-delta-v2"
+  },
+  "seedCuts": [
+    0.291667,
+    0.416667,
+    0.541667,
+    0.791667,
+    1.041667,
+    1.416667,
+    1.916667,
+    1.958333,
+    2.041667,
+    3.5,
+    3.916667,
+    4.333333,
+    5.708333,
+    7.291667,
+    7.708333,
+    7.75,
+    8.041667,
+    8.25,
+    8.5,
+    8.75,
+    9.541667,
+    9.875,
+    10.166667,
+    10.333333,
+    10.833333,
+    11.125,
+    11.75,
+    11.833333,
+    12.0,
+    12.25,
+    12.5,
+    12.75,
+    13.083333,
+    13.458333,
+    13.541667,
+    13.708333,
+    13.916667,
+    14.666667,
+    15.125,
+    15.708333,
+    16.291667,
+    16.833333,
+    17.125,
+    17.5,
+    17.791667,
+    18.041667,
+    18.166667,
+    18.416667,
+    18.541667,
+    18.916667,
+    19.5,
+    21.958333,
+    23.208333
+  ],
+  "manualCuts": [
+    0.083333,
+    1.583333,
+    17.916667,
+    18.291667
+  ],
+  "removedCuts": [
+    1.916667,
+    2.041667,
+    7.75,
+    8.25,
+    8.5,
+    10.166667,
+    13.458333
+  ],
+  "cast": [
+    {
+      "id": "A",
+      "name": "举机人",
+      "note": "深色短发、蓝外套、手持相机。按持机姿势关联开头和镜中人，不能确认真实身份。",
+      "entityType": "character",
+      "portrait": "portraits/A.jpg",
+      "portraitTime": 17.29,
+      "portraitSource": {
+        "width": 3840,
+        "height": 2160,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 1668,
+          "y": 20,
+          "width": 996,
+          "height": 996
+        }
+      }
+    },
+    {
+      "id": "B",
+      "name": "树下人影",
+      "note": "仰拍画面右侧较小的蓝衣人，晚于左侧人物出现。",
+      "entityType": "character",
+      "portrait": "portraits/B.jpg",
+      "portraitTime": 6.995,
+      "portraitSource": {
+        "width": 3840,
+        "height": 2160,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 2412,
+          "y": 1476,
+          "width": 684,
+          "height": 684
+        }
+      }
+    },
+    {
+      "id": "C",
+      "name": "黄车骑手",
+      "note": "以牛仔裤、黄车与连续的踏车动作归组，局部镜头按动作关联。",
+      "entityType": "character",
+      "portrait": "portraits/C.jpg",
+      "portraitTime": 9.623,
+      "portraitSource": {
+        "width": 3840,
+        "height": 2160,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 1356,
+          "y": 408,
+          "width": 624,
+          "height": 624
+        }
+      }
+    },
+    {
+      "id": "D",
+      "name": "步行背影",
+      "note": "深色外套、浅色长裤。按过街与弯路的步行造型归组，不认定与骑手是同一人。",
+      "entityType": "character",
+      "portrait": "portraits/D.jpg",
+      "portraitTime": 21.706,
+      "portraitSource": {
+        "width": 3840,
+        "height": 2160,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 1520,
+          "y": 816,
+          "width": 576,
+          "height": 576
+        }
+      }
+    },
+    {
+      "id": "G",
+      "name": "游人与路人",
+      "note": "来自广场、街巷和镜中远处的不同人群，不作个人追踪。",
+      "entityType": "group",
+      "portrait": "portraits/G.jpg",
+      "portraitTime": 7.95,
+      "portraitSource": {
+        "width": 3840,
+        "height": 2160,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 2088,
+          "y": 1392,
+          "width": 744,
+          "height": 744
+        }
+      }
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "title": "网格上的黄圆",
+      "start": 0.0,
+      "end": 0.083333,
+      "seconds": 0.083333,
+      "motion": null,
+      "size": "close",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "黄圆压在灰绿切割垫上，黑色机身正面居中。",
+      "fight": "第二帧红字露头，圆和机身仍相叠。",
+      "beats": [
+        [
+          "0.000s",
+          "第二帧红字露头，圆和机身仍相叠"
+        ]
+      ],
+      "cameraRead": "俯视方格先给出一把尺。",
+      "spatial": "黑色机身正面居中。俯视方格先给出一把尺。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Acepro3",
+      "remake": "以镜头中心作为定位点。",
+      "note": "对应第 0–1 帧。按图层关系观察。",
+      "rhythm": "hook",
+      "rhythmNote": "2 帧。圆和机身仍相叠。",
+      "frames": {
+        "a": {
+          "src": "frames/S01a.jpg",
+          "time": 0.01,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 512,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 0.041666666666666664,
+            "log": "[Parsed_showinfo_0 @ 0x15ae20750] n:   0 pts:    512 pts_time:0.0416667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:FADA8203 plane_checksum:[6FE96186 94072FEC 893CF082] mean:[138 115 133] stdev:[46.3 16.4 15.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.041666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.01,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S01b.jpg",
+          "time": 0.0,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 0,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 0.0,
+            "log": "[Parsed_showinfo_0 @ 0x1468071c0] n:   0 pts:      0 pts_time:0       duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:1 type:I checksum:2C855CC4 plane_checksum:[4E77CBD4 F316EB1F 7CE2A5B3] mean:[140 114 131] stdev:[46.0 19.4 9.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.0,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "title": "一帧反色",
+      "start": 0.083333,
+      "end": 0.291667,
+      "seconds": 0.208334,
+      "motion": null,
+      "size": "close",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "暖色印刷画替掉网格，机身先白后黑。",
+      "fight": "红字在机顶后方，黑屏重新显形。",
+      "beats": [
+        [
+          "0.083s",
+          "红字在机顶后方，黑屏重新显形"
+        ]
+      ],
+      "cameraRead": "桌面换了，正面角度近似。",
+      "spatial": "机身先白后黑。桌面换了。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Acepro3",
+      "remake": "换底第一帧只反转产品。",
+      "note": "对应第 2–6 帧。按图层关系观察。",
+      "rhythm": "hook",
+      "rhythmNote": "5 帧。黑屏重新显形。",
+      "frames": {
+        "a": {
+          "src": "frames/S02a.jpg",
+          "time": 0.11,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1536,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 0.125,
+            "log": "[Parsed_showinfo_0 @ 0x1486726f0] n:   0 pts:   1536 pts_time:0.125   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:948798BB plane_checksum:[3D7F630B 88597184 53C6C41D] mean:[145 115 136] stdev:[55.4 18.6 14.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.125,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.11,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S02b.jpg",
+          "time": 0.083333,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1024,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 0.08333333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x140604210] n:   0 pts:   1024 pts_time:0.0833333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:6687893A plane_checksum:[CB86E423 6101F3F3 3D9FB106] mean:[158 116 135] stdev:[48.5 17.9 14.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.083333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.083333,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "title": "加上握柄",
+      "start": 0.291667,
+      "end": 0.416667,
+      "seconds": 0.125,
+      "motion": null,
+      "size": "close",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "多张图卡围住黄圆，机身左侧出现深色握把。",
+      "fight": "浅色轮廓闪过，深色手柄留住。",
+      "beats": [
+        [
+          "0.292s",
+          "浅色轮廓闪过，深色手柄留住"
+        ]
+      ],
+      "cameraRead": "正面平视产品，周围卡片斜放。",
+      "spatial": "机身左侧出现深色握把。正面平视产品。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Acepro3",
+      "remake": "固定镜筒高度再加配件。",
+      "note": "对应第 7–9 帧。按图层关系观察。",
+      "rhythm": "beat",
+      "rhythmNote": "3 帧。深色手柄留住。",
+      "frames": {
+        "a": {
+          "src": "frames/S03a.jpg",
+          "time": 0.31,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 4096,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 0.3333333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x147674240] n:   0 pts:   4096 pts_time:0.333333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:0737C9C5 plane_checksum:[6D78A598 CDE4A62A DDFB7DF4] mean:[144 119 130] stdev:[63.2 22.5 27.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.31,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S03b.jpg",
+          "time": 0.291667,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 3584,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 0.2916666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x14bf051a0] n:   0 pts:   3584 pts_time:0.291667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:9A04312B plane_checksum:[42149C3C 30C8EA96 BE66AA3B] mean:[155 120 128] stdev:[59.2 23.5 26.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.291666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.291667,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "title": "黄底近色",
+      "start": 0.416667,
+      "end": 0.541667,
+      "seconds": 0.125,
+      "motion": null,
+      "size": "close",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "粗颗粒的黄褐底几乎吞掉圆形边沿。",
+      "fight": "机身自亮转暗，字高继续增加。",
+      "beats": [
+        [
+          "0.417s",
+          "机身自亮转暗，字高继续增加"
+        ]
+      ],
+      "cameraRead": "底图占满画面，产品仍正对观众。",
+      "spatial": "粗颗粒的黄褐底几乎吞掉圆形边沿。底图占满画面。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Acepro3",
+      "remake": "低对比底只用三帧。",
+      "note": "对应第 10–12 帧。按图层关系观察。",
+      "rhythm": "beat",
+      "rhythmNote": "3 帧。字高继续增加。",
+      "frames": {
+        "a": {
+          "src": "frames/S04a.jpg",
+          "time": 0.44,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 5632,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 0.4583333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x14e8052f0] n:   0 pts:   5632 pts_time:0.458333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:0D3414D8 plane_checksum:[1EE8BEDF 6867FA1B D4585BC0] mean:[151 95 154] stdev:[58.6 29.1 24.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.458333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.44,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S04b.jpg",
+          "time": 0.416667,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 5120,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 0.4166666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x1530061f0] n:   0 pts:   5120 pts_time:0.416667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:CD778AA7 plane_checksum:[5F3ACF44 A3B11D7C DC439DD8] mean:[164 94 155] stdev:[51.2 28.0 21.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.416666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.416667,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "title": "红字越过圆",
+      "start": 0.541667,
+      "end": 0.791667,
+      "seconds": 0.25,
+      "motion": 63.641,
+      "size": "close",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "青蓝纹样衬起一行比机身更宽的红字。",
+      "fight": "字向两侧扩，机身把中间的字母挡住。",
+      "beats": [
+        [
+          "0.542s",
+          "字向两侧扩，机身把中间的字母挡住"
+        ]
+      ],
+      "cameraRead": "文字单独放大，主体没有等量前冲。",
+      "spatial": "青蓝纹样衬起一行比机身更宽的红字。文字单独放大。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Acepro3",
+      "remake": "放大底字，保留镜头周围的黄边。",
+      "note": "对应第 13–18 帧。按图层关系观察。",
+      "rhythm": "build",
+      "rhythmNote": "6 帧。机身把中间的字母挡住。",
+      "frames": {
+        "a": {
+          "src": "frames/S05a.jpg",
+          "time": 0.58,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 7168,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 0.5833333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x14af06300] n:   0 pts:   7168 pts_time:0.583333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:99BFFC1F plane_checksum:[1A75B9EB CD15193E 8E0328F6] mean:[122 115 128] stdev:[53.7 32.7 42.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.583333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.58,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S05b.jpg",
+          "time": 0.75,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 9216,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 0.75,
+            "log": "[Parsed_showinfo_0 @ 0x1596054f0] n:   0 pts:   9216 pts_time:0.75    duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:51F6922D plane_checksum:[EF484E80 8CE686CB B24ABCD3] mean:[117 110 141] stdev:[57.4 34.4 47.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.75,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.75,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "title": "回到白卡",
+      "start": 0.791667,
+      "end": 1.041667,
+      "seconds": 0.25,
+      "motion": 70.414,
+      "size": "close",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "素白卡片两侧露出窄网格，机身横跨黄圆。",
+      "fight": "明暗闪换后，红色型号铺到左右边缘。",
+      "beats": [
+        [
+          "0.792s",
+          "明暗闪换后，红色型号铺到左右边缘"
+        ]
+      ],
+      "cameraRead": "俯看卡纸，四周杂物退出。",
+      "spatial": "机身横跨黄圆。俯看卡纸。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Acepro3",
+      "remake": "最后一版背景减到一张白卡。",
+      "note": "对应第 19–24 帧。按图层关系观察。",
+      "rhythm": "build",
+      "rhythmNote": "6 帧。红色型号铺到左右边缘。",
+      "frames": {
+        "a": {
+          "src": "frames/S06a.jpg",
+          "time": 0.83,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 10240,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 0.8333333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x159f1df40] n:   0 pts:  10240 pts_time:0.833333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:2A145103 plane_checksum:[79A4FD21 5042D68F D38D7D35] mean:[151 108 150] stdev:[76.1 30.9 37.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.833333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.83,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S06b.jpg",
+          "time": 1.0,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 12288,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 1.0,
+            "log": "[Parsed_showinfo_0 @ 0x13ce1ea30] n:   0 pts:  12288 pts_time:1       duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:CC2D73B9 plane_checksum:[1AA3AC3D 6DE33040 D93D972D] mean:[143 107 155] stdev:[75.9 30.8 39.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.0,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "title": "手接管产品",
+      "start": 1.041667,
+      "end": 1.416667,
+      "seconds": 0.375,
+      "motion": 37.836,
+      "size": "close",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "一只手从左上压住握柄，红字黄圆仍留在后面。",
+      "fight": "手与机身一起从浅色恢复，手指盖住左端。",
+      "beats": [
+        [
+          "1.042s",
+          "手与机身一起从浅色恢复，手指盖住左端"
+        ]
+      ],
+      "cameraRead": "手在字前，镜筒右侧完整可见。",
+      "spatial": "红字黄圆仍留在后面。手在字前。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Acepro3",
+      "remake": "让指缝遮住握柄，接实景同一只手。",
+      "note": "对应第 25–33 帧。局部手部不单独识别。",
+      "rhythm": "turn",
+      "rhythmNote": "9 帧。手指盖住左端。",
+      "frames": {
+        "a": {
+          "src": "frames/S07a.jpg",
+          "time": 1.1,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 13824,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 1.125,
+            "log": "[Parsed_showinfo_0 @ 0x1397062c0] n:   0 pts:  13824 pts_time:1.125   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:D1515F60 plane_checksum:[53114FDE F3C1C19D 49F34DD6] mean:[128 103 158] stdev:[73.6 30.3 34.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.125,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.1,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S07b.jpg",
+          "time": 1.36,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 16896,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 1.375,
+            "log": "[Parsed_showinfo_0 @ 0x138707f20] n:   0 pts:  16896 pts_time:1.375   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:5A975E74 plane_checksum:[F1D27D45 0FA0E5AF 52BCFB62] mean:[128 98 165] stdev:[71.3 32.5 36.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.375,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.36,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S08",
+      "title": "街景突然甩开",
+      "start": 1.416667,
+      "end": 1.583333,
+      "seconds": 0.166666,
+      "motion": 72.881,
+      "size": "close",
+      "category": "product",
+      "camera": "handheld",
+      "transitionIn": "match-cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "G": "背景"
+      },
+      "frame": "相机被托在中央，后方屋檐拉出横向模糊。",
+      "fight": "手握姿势短暂保留，背景快速掠过。",
+      "beats": [
+        [
+          "1.417s",
+          "手握姿势短暂保留，背景快速掠过"
+        ]
+      ],
+      "cameraRead": "近物相对清楚，远景有强方向拖影。",
+      "spatial": "后方屋檐拉出横向模糊。近物相对清楚。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "给远景横向模糊，机身字样别拖花。",
+      "note": "对应第 34–37 帧。局部手部不单独识别。",
+      "rhythm": "beat",
+      "rhythmNote": "4 帧。背景快速掠过。",
+      "frames": {
+        "a": {
+          "src": "frames/S08a.jpg",
+          "time": 1.44,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 17920,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 1.4583333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x1166042d0] n:   0 pts:  17920 pts_time:1.458333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:7B885A56 plane_checksum:[086CDB93 716A15E6 5E6968CE] mean:[113 125 124] stdev:[46.3 9.4 17.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.458333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.44,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S08b.jpg",
+          "time": 1.416667,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 17408,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 1.4166666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x14e7051a0] n:   0 pts:  17408 pts_time:1.416667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:30578211 plane_checksum:[C44CBFC8 E5F20824 D96DBA16] mean:[113 125 124] stdev:[46.3 9.4 17.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.416666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.416667,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S09",
+      "title": "从手里翻到脸前",
+      "start": 1.583333,
+      "end": 1.958333,
+      "seconds": 0.375,
+      "motion": 23.015,
+      "size": "medium-close",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "morph",
+      "subjects": [
+        "A",
+        "G"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "A": "主要",
+        "G": "背景"
+      },
+      "frame": "反色上身盖入街景，随后蓝衣人从圆形暗边内俯视。",
+      "fight": "方形天空先露，低角度人像铺开，末帧又叠出亮人形。",
+      "beats": [
+        [
+          "1.583s",
+          "方形天空先露，低角度人像铺开，末帧又叠出亮人形"
+        ]
+      ],
+      "cameraRead": "视点从看相机变成从下往上看持机人。",
+      "spatial": "随后蓝衣人从圆形暗边内俯视。视点从看相机变成从下往上看持机人。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "先铺下一镜轮廓，再让同姿态人物接管。",
+      "note": "对应第 38–46 帧。按图层关系观察。",
+      "rhythm": "turn",
+      "rhythmNote": "9 帧。末帧又叠出亮人形。",
+      "frames": {
+        "a": {
+          "src": "frames/S09a.jpg",
+          "time": 1.64,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 20480,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 1.6666666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x143f062c0] n:   0 pts:  20480 pts_time:1.666667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:E23FD5BD plane_checksum:[1342F941 A4784236 185A9A37] mean:[120 127 123] stdev:[62.9 9.2 13.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.64,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S09b.jpg",
+          "time": 1.9,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 23552,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 1.9166666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x12a604e60] n:   0 pts:  23552 pts_time:1.916667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:2C6BD13E plane_checksum:[3AB0C130 A5868A90 1EDD856F] mean:[145 122 125] stdev:[65.7 12.7 13.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.916666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.9,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S10",
+      "title": "天坛压在数字前",
+      "start": 1.958333,
+      "end": 3.5,
+      "seconds": 1.541667,
+      "motion": 3.895,
+      "size": "medium-close",
+      "category": "text-card",
+      "camera": "static",
+      "transitionIn": "morph",
+      "subjects": [
+        "A",
+        "G"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "A": "主要",
+        "G": "背景"
+      },
+      "frame": "祈年殿在左，蓝衣人居右，头后叠着数个机身轮廓。",
+      "fight": "白块转红再退，残像收掉，5、DAYS IN、BEIJING、中文依次占据天空。",
+      "beats": [
+        [
+          "1.958s",
+          "前景机身残像在头后排开"
+        ],
+        [
+          "2.250s",
+          "只留举机人和殿顶"
+        ],
+        [
+          "2.375s",
+          "大数字5落在左边"
+        ],
+        [
+          "2.625s",
+          "DAYS IN排入上方"
+        ],
+        [
+          "2.792s",
+          "BEIJING进入第二行"
+        ],
+        [
+          "2.875s",
+          "中文补齐，留到第83帧"
+        ]
+      ],
+      "cameraRead": "低机位基本不动，建筑与手臂遮住部分大字。",
+      "spatial": "头后叠着数个机身轮廓。低机位基本不动。",
+      "audio": "本次只看画面。",
+      "onscreenText": "5 DAYS IN BEIJING",
+      "remake": "先按轮廓抠出两处前景，分四拍补齐标题。",
+      "note": "对应第 47–83 帧。按图层关系观察。",
+      "rhythm": "build",
+      "rhythmNote": "37 帧。5、DAYS IN、BEIJING、中文依次占据天空。",
+      "frames": {
+        "a": {
+          "src": "frames/S10a.jpg",
+          "time": 2.19,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 27136,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 2.2083333333333335,
+            "log": "[Parsed_showinfo_0 @ 0x14d904620] n:   0 pts:  27136 pts_time:2.208333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:4989277B plane_checksum:[87C0490A C025E451 09BFFA02] mean:[90 139 105] stdev:[40.1 12.8 22.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 2.208333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 2.19,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S10b.jpg",
+          "time": 3.27,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 40448,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 3.2916666666666665,
+            "log": "[Parsed_showinfo_0 @ 0x11a6043f0] n:   0 pts:  40448 pts_time:3.291667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:71557A79 plane_checksum:[933AFCDF A6A25CDF 96E020AC] mean:[85 128 137] stdev:[42.1 19.3 53.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 3.291666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 3.27,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S11",
+      "title": "红字挡住北京",
+      "start": 3.5,
+      "end": 3.916667,
+      "seconds": 0.416667,
+      "motion": 1.054,
+      "size": "wide",
+      "category": "text-card",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "红色北京二字横跨画面，殿顶在两字之间露出。",
+      "fight": "字位保持，实景沿斜墙伸向屋顶。",
+      "beats": [
+        [
+          "3.500s",
+          "字位保持，实景沿斜墙伸向屋顶"
+        ]
+      ],
+      "cameraRead": "斜墙给纵深，字停在最前面。",
+      "spatial": "殿顶在两字之间露出。斜墙给纵深。",
+      "audio": "本次只看画面。",
+      "onscreenText": "北京",
+      "remake": "留住笔画之间的辨识缝。",
+      "note": "对应第 84–93 帧。按图层关系观察。",
+      "rhythm": "setup",
+      "rhythmNote": "10 帧。实景沿斜墙伸向屋顶。",
+      "frames": {
+        "a": {
+          "src": "frames/S11a.jpg",
+          "time": 3.56,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 44032,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 3.5833333333333335,
+            "log": "[Parsed_showinfo_0 @ 0x15961ea70] n:   0 pts:  44032 pts_time:3.583333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:672703CF plane_checksum:[8103320E F39267CA 803769E8] mean:[92 120 152] stdev:[57.4 14.3 41.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 3.583333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 3.56,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S11b.jpg",
+          "time": 3.85,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 47616,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 3.875,
+            "log": "[Parsed_showinfo_0 @ 0x129e04f80] n:   0 pts:  47616 pts_time:3.875   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:E1E2569C plane_checksum:[CDA69D3C F91BDD9E E95DDBA4] mean:[93 120 152] stdev:[57.8 14.3 41.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 3.875,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 3.85,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S12",
+      "title": "秋天藏进笔画",
+      "start": 3.916667,
+      "end": 4.333333,
+      "seconds": 0.416666,
+      "motion": 2.139,
+      "size": "none",
+      "category": "text-card",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "红色铺满字外，金色叶片和树枝只在笔画内可见。",
+      "fight": "同一字形从挡住景物变成让人看见景物的窗口。",
+      "beats": [
+        [
+          "3.917s",
+          "同一字形从挡住景物变成让人看见景物的窗口"
+        ]
+      ],
+      "cameraRead": "文字中心基本未动，图底关系交换。",
+      "spatial": "金色叶片和树枝只在笔画内可见。文字中心基本未动。",
+      "audio": "本次只看画面。",
+      "onscreenText": "北京",
+      "remake": "复制字形作透明通道，填下一场的颜色。",
+      "note": "对应第 94–103 帧。按图层关系观察。",
+      "rhythm": "payoff",
+      "rhythmNote": "10 帧。同一字形从挡住景物变成让人看见景物的窗口。",
+      "frames": {
+        "a": {
+          "src": "frames/S12a.jpg",
+          "time": 3.98,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 49152,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 4.0,
+            "log": "[Parsed_showinfo_0 @ 0x155707050] n:   0 pts:  49152 pts_time:4       duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:A2EE5C19 plane_checksum:[01580618 090826DF 4E232F22] mean:[80 97 207] stdev:[41.4 19.2 27.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 4.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 3.98,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S12b.jpg",
+          "time": 4.27,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 52736,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 4.291666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x12175cb60] n:   0 pts:  52736 pts_time:4.291667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:8001EE00 plane_checksum:[766FE806 71974BA3 B662BA48] mean:[80 97 207] stdev:[40.7 18.8 27.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 4.291666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 4.27,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S13",
+      "title": "第一道上色线",
+      "start": 4.333333,
+      "end": 5.708333,
+      "seconds": 1.375,
+      "motion": 7.588,
+      "size": "wide",
+      "category": "transition",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "G": "背景"
+      },
+      "frame": "贴地望向一排游人，左侧树干垂直切开草地与天空。",
+      "fight": "灰调画面自左向右变成金叶青天，扫完后停留。",
+      "beats": [
+        [
+          "4.333s",
+          "灰调画面自左向右变成金叶青天，扫完后停留"
+        ]
+      ],
+      "cameraRead": "地平线低，色界穿过树和草却没有挪动它们。",
+      "spatial": "左侧树干垂直切开草地与天空。地平线低。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "同一底片叠两种调色，用竖边擦开。",
+      "note": "对应第 104–136 帧。按图层关系观察。",
+      "rhythm": "setup",
+      "rhythmNote": "33 帧。扫完后停留。",
+      "frames": {
+        "a": {
+          "src": "frames/S13a.jpg",
+          "time": 4.54,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 55808,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 4.541666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x14c426590] n:   0 pts:  55808 pts_time:4.541667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:F3D05E59 plane_checksum:[B36D66ED 001458B2 5D979EAB] mean:[110 118 131] stdev:[37.2 17.5 12.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 4.541666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 4.54,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S13b.jpg",
+          "time": 5.5,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 67584,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 5.5,
+            "log": "[Parsed_showinfo_0 @ 0x108905b30] n:   0 pts:  67584 pts_time:5.5     duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:5CF5FCFD plane_checksum:[426C548A 7EFD0781 B4CFA0F2] mean:[111 108 134] stdev:[46.4 26.8 23.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 5.5,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 5.5,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S14",
+      "title": "第二道线带出人",
+      "start": 5.708333,
+      "end": 7.291667,
+      "seconds": 1.583334,
+      "motion": 6.443,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "B"
+      ],
+      "principalSubjects": [
+        "A",
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要",
+        "B": "主要"
+      },
+      "frame": "镜头贴近树根向上看，树干朝天心收拢。",
+      "fight": "金色覆盖灰绿后，下缘两处人影先后闪白，再落回蓝衣。",
+      "beats": [
+        [
+          "5.708s",
+          "仰拍灰调树冠"
+        ],
+        [
+          "6.375s",
+          "金色覆盖全幅"
+        ],
+        [
+          "6.500s",
+          "左下人形闪入"
+        ],
+        [
+          "6.917s",
+          "右下人形随后补上"
+        ]
+      ],
+      "cameraRead": "仰角不变，两个人影大小相差很大。",
+      "spatial": "树干朝天心收拢。仰角不变。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "先让颜色扫完，再分两次补人。",
+      "note": "对应第 137–174 帧。按图层关系观察。",
+      "rhythm": "payoff",
+      "rhythmNote": "38 帧。再落回蓝衣。",
+      "frames": {
+        "a": {
+          "src": "frames/S14a.jpg",
+          "time": 5.95,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 73216,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 5.958333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x13b673800] n:   0 pts:  73216 pts_time:5.958333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:68F60C28 plane_checksum:[1370135B E8FD09C3 05A8EEFB] mean:[133 100 140] stdev:[29.4 26.5 14.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 5.958333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 5.95,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S14b.jpg",
+          "time": 7.05,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 87040,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 7.083333333333333,
+            "log": "[Parsed_showinfo_0 @ 0x12d8051a0] n:   0 pts:  87040 pts_time:7.083333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:5390F75D plane_checksum:[B2984DDE E56EA774 AC7E020B] mean:[141 91 144] stdev:[44.2 31.6 20.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 7.083333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 7.05,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S15",
+      "title": "相机做明信片前景",
+      "start": 7.291667,
+      "end": 7.708333,
+      "seconds": 0.416666,
+      "motion": 4.457,
+      "size": "close",
+      "category": "product",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "红底左侧排窄白字，右侧双手持机压住建筑照片。",
+      "fight": "手指围住镜头，建筑只留上部，紧接广场。",
+      "beats": [
+        [
+          "7.292s",
+          "手指围住镜头，建筑只留上部，紧接广场"
+        ]
+      ],
+      "cameraRead": "机身在画框之前，照片退到后层。",
+      "spatial": "右侧双手持机压住建筑照片。机身在画框之前。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Independent travel",
+      "remake": "让下一地点从机顶上方先露一点。",
+      "note": "对应第 175–184 帧。局部手部不单独识别。",
+      "rhythm": "turn",
+      "rhythmNote": "10 帧。紧接广场。",
+      "frames": {
+        "a": {
+          "src": "frames/S15a.jpg",
+          "time": 7.35,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 90624,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 7.375,
+            "log": "[Parsed_showinfo_0 @ 0x123e04760] n:   0 pts:  90624 pts_time:7.375   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:CCA0803E plane_checksum:[47E3AE48 64550D56 B0A9C491] mean:[106 114 162] stdev:[64.8 13.6 41.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 7.375,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 7.35,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S15b.jpg",
+          "time": 7.65,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 94208,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 7.666666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x125760680] n:   0 pts:  94208 pts_time:7.666667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:CC0D4ACB plane_checksum:[BE27FC14 8DF2347D 92B21A2B] mean:[107 114 161] stdev:[64.8 13.5 41.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 7.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 7.65,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S16",
+      "title": "从人群抬到檐顶",
+      "start": 7.708333,
+      "end": 8.041667,
+      "seconds": 0.333334,
+      "motion": 38.123,
+      "size": "wide",
+      "category": "subject",
+      "camera": "tilt-up",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "正面广场挤满游客，圆殿沿中轴向上叠起。",
+      "fight": "底部石地变少，最上层檐顶进入取景。",
+      "beats": [
+        [
+          "7.708s",
+          "底部石地变少，最上层檐顶进入取景"
+        ]
+      ],
+      "cameraRead": "画面上仰，人物被压至下沿。",
+      "spatial": "圆殿沿中轴向上叠起。画面上仰。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "对照近处手持机与远处建筑尺度。",
+      "note": "对应第 185–192 帧。保留街景或人物实拍。",
+      "rhythm": "build",
+      "rhythmNote": "8 帧。最上层檐顶进入取景。",
+      "frames": {
+        "a": {
+          "src": "frames/S16a.jpg",
+          "time": 7.76,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 95744,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 7.791666666666667,
+            "log": "[Parsed_showinfo_0 @ 0x137f06ec0] n:   0 pts:  95744 pts_time:7.791667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:B8B3EC57 plane_checksum:[BD67718C FAA1E0FF ED5B99BD] mean:[113 130 117] stdev:[43.0 13.1 24.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 7.791666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 7.76,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S16b.jpg",
+          "time": 7.99,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 98304,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 8.0,
+            "log": "[Parsed_showinfo_0 @ 0x105e04400] n:   0 pts:  98304 pts_time:8       duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:E54A24F9 plane_checksum:[DE26AD17 19B2A856 4395CF6E] mean:[107 135 109] stdev:[39.7 14.3 27.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 8.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 7.99,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S17",
+      "title": "署名让开树冠",
+      "start": 8.041667,
+      "end": 8.75,
+      "seconds": 0.708333,
+      "motion": 40.957,
+      "size": "wide",
+      "category": "text-card",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "红纸中间开一扇横窗，白色署名分居两角。",
+      "fight": "小窗阶梯式长大，到满屏时两角的字还在。",
+      "beats": [
+        [
+          "8.042s",
+          "小窗阶梯式长大，到满屏时两角的字还在"
+        ]
+      ],
+      "cameraRead": "窗边移动，树干占比变化远小于窗宽变化。",
+      "spatial": "白色署名分居两角。窗边移动。",
+      "audio": "本次只看画面。",
+      "onscreenText": "SHOT & EDITED BY ACE.",
+      "remake": "逐级放开裁切框，勿同比拉大树干。",
+      "note": "对应第 193–209 帧。按图层关系观察。",
+      "rhythm": "build",
+      "rhythmNote": "17 帧。到满屏时两角的字还在。",
+      "frames": {
+        "a": {
+          "src": "frames/S17a.jpg",
+          "time": 8.15,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 100352,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 8.166666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x145730910] n:   0 pts: 100352 pts_time:8.166667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:1D4D01C9 plane_checksum:[5508337C 9AB9CB87 764002B7] mean:[84 104 200] stdev:[50.9 14.5 36.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 8.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 8.15,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S17b.jpg",
+          "time": 8.64,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 106496,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 8.666666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x141806250] n:   0 pts: 106496 pts_time:8.666667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:3EC3DC58 plane_checksum:[66D9429C 4FC7C49E CCFFD50F] mean:[140 91 147] stdev:[46.5 23.0 12.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 8.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 8.64,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S18",
+      "title": "走近一次，看四遍",
+      "start": 8.75,
+      "end": 9.541667,
+      "seconds": 0.791667,
+      "motion": 9.709,
+      "size": "wide",
+      "category": "subject",
+      "camera": "tracking",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [
+        "G"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "G": "主要"
+      },
+      "frame": "左边人群背向镜头走向殿宇，右边红栏留出竖框。",
+      "fight": "左侧行进延续，右窗从墙后殿顶换到花坛、正立面、人物合影。",
+      "beats": [
+        [
+          "8.750s",
+          "左路连续，右窗见墙后殿顶"
+        ],
+        [
+          "8.958s",
+          "换花坛"
+        ],
+        [
+          "9.125s",
+          "换正面殿顶"
+        ],
+        [
+          "9.333s",
+          "换人物合影"
+        ]
+      ],
+      "cameraRead": "左边沿路向前，右边固定框内换视点。",
+      "spatial": "右边红栏留出竖框。左边沿路向前。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "保留左边完整一步，右边每次只换一张照片。",
+      "note": "对应第 210–228 帧。此处为画中画内部的变化。",
+      "rhythm": "payoff",
+      "rhythmNote": "19 帧。右窗从墙后殿顶换到花坛、正立面、人物合影。",
+      "frames": {
+        "a": {
+          "src": "frames/S18a.jpg",
+          "time": 8.87,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 109056,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 8.875,
+            "log": "[Parsed_showinfo_0 @ 0x1438062c0] n:   0 pts: 109056 pts_time:8.875   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:9C72807B plane_checksum:[26582E4C DC3C0430 020A4DFF] mean:[91 123 142] stdev:[59.0 10.2 35.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 8.875,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 8.87,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S18b.jpg",
+          "time": 9.42,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 116224,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 9.458333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x12b673760] n:   0 pts: 116224 pts_time:9.458333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:904E9E86 plane_checksum:[EFB8CB7E 3A6882A7 004D5052] mean:[91 123 142] stdev:[55.0 11.8 36.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 9.458333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 9.42,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S19",
+      "title": "黄车等在树旁",
+      "start": 9.541667,
+      "end": 9.875,
+      "seconds": 0.333333,
+      "motion": 44.698,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "C",
+        "G"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "C": "主要",
+        "G": "背景"
+      },
+      "frame": "蓝衣人低头站在黄车边，树干在右边分出车位。",
+      "fight": "人向车靠，脚还落在白线之间。",
+      "beats": [
+        [
+          "9.542s",
+          "人向车靠，脚还落在白线之间"
+        ]
+      ],
+      "cameraRead": "平视中轴略偏左，黄车在身侧。",
+      "spatial": "树干在右边分出车位。平视中轴略偏左。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "用停车线预告脚的位置。",
+      "note": "对应第 229–236 帧。保留街景或人物实拍。",
+      "rhythm": "setup",
+      "rhythmNote": "8 帧。脚还落在白线之间。",
+      "frames": {
+        "a": {
+          "src": "frames/S19a.jpg",
+          "time": 9.59,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 118272,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 9.625,
+            "log": "[Parsed_showinfo_0 @ 0x11e6051c0] n:   0 pts: 118272 pts_time:9.625   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:94321629 plane_checksum:[43EF5493 799F8F15 0D323272] mean:[124 121 128] stdev:[58.7 17.9 16.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 9.625,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 9.59,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S19b.jpg",
+          "time": 9.83,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 120832,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 9.833333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x1260049a0] n:   0 pts: 120832 pts_time:9.833333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:478C5EF0 plane_checksum:[4EDA13D4 0A810F8C 40413B90] mean:[126 121 128] stdev:[58.0 17.9 16.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 9.833333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 9.83,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S20",
+      "title": "踏板下看鞋底",
+      "start": 9.875,
+      "end": 10.333333,
+      "seconds": 0.458333,
+      "motion": 28.31,
+      "size": "close",
+      "category": "insert",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "C"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要"
+      },
+      "frame": "车架贴住上缘，深色踏板悬在亮天空前。",
+      "fight": "裤腿从边缘靠近，鞋底遮过部分亮区。",
+      "beats": [
+        [
+          "9.875s",
+          "裤腿从边缘靠近，鞋底遮过部分亮区"
+        ]
+      ],
+      "cameraRead": "视线倒向车底，踏板近大，身体被切碎。",
+      "spatial": "深色踏板悬在亮天空前。视线倒向车底。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "保留脚接近踏板的一刻。",
+      "note": "对应第 237–247 帧。保留街景或人物实拍。",
+      "rhythm": "build",
+      "rhythmNote": "11 帧。鞋底遮过部分亮区。",
+      "frames": {
+        "a": {
+          "src": "frames/S20a.jpg",
+          "time": 9.94,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 122368,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 9.958333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x11ce73240] n:   0 pts: 122368 pts_time:9.958333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:C6DCFC51 plane_checksum:[8CA76914 BA57FE3D A35894F1] mean:[136 121 131] stdev:[76.9 14.7 12.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 9.958333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 9.94,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S20b.jpg",
+          "time": 10.26,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 126464,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 10.291666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x132673800] n:   0 pts: 126464 pts_time:10.291667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:05CC56EB plane_checksum:[4E6C8798 D6857F03 CC655041] mean:[127 121 131] stdev:[72.7 15.1 13.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 10.291666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 10.26,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S21",
+      "title": "把两步叠在红纸上",
+      "start": 10.333333,
+      "end": 10.833333,
+      "seconds": 0.5,
+      "motion": 3.822,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "C",
+        "G"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "C": "主要",
+        "G": "背景"
+      },
+      "frame": "左上是鞋踩黄车的近景，白色坐标在下方。",
+      "fight": "右下随后压入整车背影，左窗只被遮一角。",
+      "beats": [
+        [
+          "10.333s",
+          "右下随后压入整车背影，左窗只被遮一角"
+        ]
+      ],
+      "cameraRead": "局部在左，人物全身在右，画框彼此错位。",
+      "spatial": "白色坐标在下方。局部在左。",
+      "audio": "本次只看画面。",
+      "onscreenText": "39.9333°N 116.3333°E",
+      "remake": "先交代踩踏，再落下骑走的全景。",
+      "note": "对应第 248–259 帧。按图层关系观察。",
+      "rhythm": "turn",
+      "rhythmNote": "12 帧。左窗只被遮一角。",
+      "frames": {
+        "a": {
+          "src": "frames/S21a.jpg",
+          "time": 10.41,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 128000,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 10.416666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x126806150] n:   0 pts: 128000 pts_time:10.416667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:4C31B3E1 plane_checksum:[7934E2B7 CA7B1EBA 9AB7B261] mean:[78 114 181] stdev:[42.3 16.9 51.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 10.416666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 10.41,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S21b.jpg",
+          "time": 10.76,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 132608,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 10.791666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x134e050a0] n:   0 pts: 132608 pts_time:10.791667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:5EDC3847 plane_checksum:[8E3A38D0 DFE61CD8 E023E290] mean:[98 120 153] stdev:[57.1 15.9 47.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 10.791666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 10.76,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S22",
+      "title": "手把和影子",
+      "start": 10.833333,
+      "end": 11.125,
+      "seconds": 0.291667,
+      "motion": 8.877,
+      "size": "medium-close",
+      "category": "pov",
+      "camera": "tracking",
+      "transitionIn": "cut",
+      "subjects": [
+        "C"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要"
+      },
+      "frame": "蓝袖从左下伸向车把，黄色车筐指向路上人影。",
+      "fight": "膝盖上下交替，路面向下流，车把横在中段。",
+      "beats": [
+        [
+          "10.833s",
+          "膝盖上下交替，路面向下流，车把横在中段"
+        ]
+      ],
+      "cameraRead": "俯看行进，影子延长了前方的空间。",
+      "spatial": "黄色车筐指向路上人影。俯看行进。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "让影子替人物说明骑行方向。",
+      "note": "对应第 260–266 帧。车把、袖口和前方影子支持主观视角。",
+      "rhythm": "build",
+      "rhythmNote": "7 帧。车把横在中段。",
+      "frames": {
+        "a": {
+          "src": "frames/S22a.jpg",
+          "time": 10.88,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 134144,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 10.916666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x12ef06370] n:   0 pts: 134144 pts_time:10.916667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:5E18DF8A plane_checksum:[FA5D2B76 36A627F9 29E78C1B] mean:[119 131 119] stdev:[66.2 16.0 15.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 10.916666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 10.88,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S22b.jpg",
+          "time": 11.08,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 136192,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 11.083333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x157e728a0] n:   0 pts: 136192 pts_time:11.083333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:B29D0D70 plane_checksum:[72E78E93 B7F15BAE F0952320] mean:[119 131 119] stdev:[67.6 16.1 15.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.083333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.08,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S23",
+      "title": "把骑手送远",
+      "start": 11.125,
+      "end": 11.75,
+      "seconds": 0.625,
+      "motion": 2.827,
+      "size": "wide",
+      "category": "subject",
+      "camera": "tracking",
+      "transitionIn": "cut",
+      "subjects": [
+        "C",
+        "G"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "C": "主要",
+        "G": "背景"
+      },
+      "frame": "红色窄边围住林荫路，黄车背影在中线附近。",
+      "fight": "骑手向纵深走，两侧栏杆向远处汇聚。",
+      "beats": [
+        [
+          "11.125s",
+          "骑手向纵深走，两侧栏杆向远处汇聚"
+        ]
+      ],
+      "cameraRead": "视线平着追向前方，树和路边形成透视。",
+      "spatial": "黄车背影在中线附近。视线平着追向前方。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "先让观众认清背影与车色再切侧面。",
+      "note": "对应第 267–281 帧。按图层关系观察。",
+      "rhythm": "build",
+      "rhythmNote": "15 帧。两侧栏杆向远处汇聚。",
+      "frames": {
+        "a": {
+          "src": "frames/S23a.jpg",
+          "time": 11.22,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 138240,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 11.25,
+            "log": "[Parsed_showinfo_0 @ 0x120f74390] n:   0 pts: 138240 pts_time:11.25   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:83F1C788 plane_checksum:[2C3BC832 10EC08F5 2E15F652] mean:[141 116 137] stdev:[56.2 14.4 24.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.25,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.22,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S23b.jpg",
+          "time": 11.66,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 143360,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 11.666666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x1216734a0] n:   0 pts: 143360 pts_time:11.666667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:FF43DA5F plane_checksum:[DC03364A 924DBABE 6706E948] mean:[141 116 137] stdev:[56.3 14.3 24.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.66,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S24",
+      "title": "矮墙上方是楼群",
+      "start": 11.75,
+      "end": 11.833333,
+      "seconds": 0.083333,
+      "motion": null,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "C"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要"
+      },
+      "frame": "黄车出现在左下，横向石墙上方是一排建筑。",
+      "fight": "骑手面朝右，墙沿把路与背景分开。",
+      "beats": [
+        [
+          "11.750s",
+          "骑手面朝右，墙沿把路与背景分开"
+        ]
+      ],
+      "cameraRead": "侧视，水平墙缘与下画边平行。",
+      "spatial": "横向石墙上方是一排建筑。侧视。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "锁住一条连续骑行素材的下沿。",
+      "note": "对应第 282–283 帧。按图层关系观察。",
+      "rhythm": "setup",
+      "rhythmNote": "2 帧。墙沿把路与背景分开。",
+      "frames": {
+        "a": {
+          "src": "frames/S24a.jpg",
+          "time": 11.76,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 144896,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 11.791666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x155672190] n:   0 pts: 144896 pts_time:11.791667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:62837B4E plane_checksum:[AF8F2033 59C655C0 92F0055B] mean:[158 120 135] stdev:[63.6 9.5 20.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.791666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.76,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S24b.jpg",
+          "time": 11.75,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 144384,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 11.75,
+            "log": "[Parsed_showinfo_0 @ 0x126105510] n:   0 pts: 144384 pts_time:11.75   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:1A46220A plane_checksum:[D56C51C4 3CC2770F 45875928] mean:[158 120 135] stdev:[63.6 9.5 20.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.75,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.75,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S25",
+      "title": "楼群改为高楼",
+      "start": 11.833333,
+      "end": 12.0,
+      "seconds": 0.166667,
+      "motion": null,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [
+        "C"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要"
+      },
+      "frame": "仰视高楼替换上层，墙和车仍在相同高度。",
+      "fight": "骑手略向右移，车轮没有跟着仰角倾倒。",
+      "beats": [
+        [
+          "11.833s",
+          "骑手略向右移，车轮没有跟着仰角倾倒"
+        ]
+      ],
+      "cameraRead": "上层视点抬高，下层保持侧面。",
+      "spatial": "墙和车仍在相同高度。上层视点抬高。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "高楼图只替换墙顶以上区域。",
+      "note": "对应第 284–287 帧。按图层关系观察。",
+      "rhythm": "beat",
+      "rhythmNote": "4 帧。车轮没有跟着仰角倾倒。",
+      "frames": {
+        "a": {
+          "src": "frames/S25a.jpg",
+          "time": 11.86,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 145920,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 11.875,
+            "log": "[Parsed_showinfo_0 @ 0x147673240] n:   0 pts: 145920 pts_time:11.875  duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:D75E2915 plane_checksum:[B6AE0DCC F5F32E81 BF27ECB9] mean:[121 123 124] stdev:[50.0 18.4 32.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.875,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.86,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S25b.jpg",
+          "time": 11.833333,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 145408,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 11.833333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x157005950] n:   0 pts: 145408 pts_time:11.833333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:88ADE2FB plane_checksum:[073E68BE 9E3D724F 68CE07EE] mean:[122 123 124] stdev:[50.0 18.4 32.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.833333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.833333,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S26",
+      "title": "过街不换车",
+      "start": 12.0,
+      "end": 12.25,
+      "seconds": 0.25,
+      "motion": 6.728,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [
+        "C",
+        "G"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "C": "主要",
+        "G": "背景"
+      },
+      "frame": "画面上半出现车流和红墙，骑手已向中间靠拢。",
+      "fight": "上方车流朝纵深去，下方黄车水平通过。",
+      "beats": [
+        [
+          "12.000s",
+          "上方车流朝纵深去，下方黄车水平通过"
+        ]
+      ],
+      "cameraRead": "两套运动方向由墙隔开。",
+      "spatial": "骑手已向中间靠拢。两套运动方向由墙隔开。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "让横向骑行和纵深车流同时存在。",
+      "note": "对应第 288–293 帧。按图层关系观察。",
+      "rhythm": "build",
+      "rhythmNote": "6 帧。下方黄车水平通过。",
+      "frames": {
+        "a": {
+          "src": "frames/S26a.jpg",
+          "time": 12.04,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 147968,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 12.041666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x120671f20] n:   0 pts: 147968 pts_time:12.041667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:59C2D80B plane_checksum:[3FEA9730 FAB3DF59 B9076173] mean:[137 120 134] stdev:[62.4 14.4 22.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 12.041666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 12.04,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S26b.jpg",
+          "time": 12.0,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 147456,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 12.0,
+            "log": "[Parsed_showinfo_0 @ 0x13ee04e60] n:   0 pts: 147456 pts_time:12      duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:043808E3 plane_checksum:[28324C13 A3FFF781 21CDC531] mean:[137 120 134] stdev:[62.5 14.4 22.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 12.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 12.0,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S27",
+      "title": "从车流骑到广场",
+      "start": 12.25,
+      "end": 12.5,
+      "seconds": 0.25,
+      "motion": 3.571,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [
+        "C",
+        "G"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "C": "主要",
+        "G": "背景"
+      },
+      "frame": "人潮替代车辆，远处殿顶在强光中形成暗边。",
+      "fight": "贴近下缘的骑手继续向右，大小近似。",
+      "beats": [
+        [
+          "12.250s",
+          "贴近下缘的骑手继续向右，大小近似"
+        ]
+      ],
+      "cameraRead": "人群在远层，车把越过石墙线。",
+      "spatial": "远处殿顶在强光中形成暗边。人群在远层。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "保持前轮转动，勿在换景时重启动作。",
+      "note": "对应第 294–299 帧。按图层关系观察。",
+      "rhythm": "build",
+      "rhythmNote": "6 帧。大小近似。",
+      "frames": {
+        "a": {
+          "src": "frames/S27a.jpg",
+          "time": 12.29,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 151040,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 12.291666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x130704830] n:   0 pts: 151040 pts_time:12.291667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:A2F47180 plane_checksum:[2320E055 E9DB0D50 C14D83CC] mean:[155 124 132] stdev:[60.8 10.8 21.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 12.291666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 12.29,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S27b.jpg",
+          "time": 12.25,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 150528,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 12.25,
+            "log": "[Parsed_showinfo_0 @ 0x140e74260] n:   0 pts: 150528 pts_time:12.25   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:9BE9C963 plane_checksum:[A143E12F A1823775 3137B0B0] mean:[155 124 132] stdev:[60.9 10.8 21.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 12.25,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 12.25,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S28",
+      "title": "在水边接着骑",
+      "start": 12.5,
+      "end": 12.75,
+      "seconds": 0.25,
+      "motion": 4.442,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [
+        "C",
+        "G"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "C": "主要",
+        "G": "背景"
+      },
+      "frame": "道路换成树荫和水面，黄车越过画面中线。",
+      "fight": "上方亮度降低，浅色墙面仍然连续。",
+      "beats": [
+        [
+          "12.500s",
+          "上方亮度降低，浅色墙面仍然连续"
+        ]
+      ],
+      "cameraRead": "树枝向中心合拢，车身方向不变。",
+      "spatial": "黄车越过画面中线。树枝向中心合拢。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "换低亮度底图，前景保留原曝光。",
+      "note": "对应第 300–305 帧。按图层关系观察。",
+      "rhythm": "build",
+      "rhythmNote": "6 帧。浅色墙面仍然连续。",
+      "frames": {
+        "a": {
+          "src": "frames/S28a.jpg",
+          "time": 12.54,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 154112,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 12.541666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x14de734a0] n:   0 pts: 154112 pts_time:12.541667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:B0B4946B plane_checksum:[DDE01148 C4BFFBE0 24F98734] mean:[117 112 143] stdev:[57.2 12.0 18.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 12.541666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 12.54,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S28b.jpg",
+          "time": 12.5,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 153600,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 12.5,
+            "log": "[Parsed_showinfo_0 @ 0x159f053c0] n:   0 pts: 153600 pts_time:12.5    duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:59FDF65D plane_checksum:[F3FEB3CD 5A703D0E 5E600582] mean:[117 112 143] stdev:[57.5 12.1 18.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 12.5,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 12.5,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S29",
+      "title": "到黄树前才切走",
+      "start": 12.75,
+      "end": 13.083333,
+      "seconds": 0.333333,
+      "motion": 3.919,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "match-cut",
+      "subjects": [
+        "C"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要"
+      },
+      "frame": "一排黄树落在建筑前，骑手移向画面右侧。",
+      "fight": "最后一景比起点多留数帧，未等出画就切。",
+      "beats": [
+        [
+          "12.750s",
+          "最后一景比起点多留数帧，未等出画就切"
+        ]
+      ],
+      "cameraRead": "石墙仍在下缘，黄叶接走黄车的颜色。",
+      "spatial": "骑手移向画面右侧。石墙仍在下缘。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "车到右侧就收，让黄叶接下一镜。",
+      "note": "对应第 306–313 帧。按图层关系观察。",
+      "rhythm": "payoff",
+      "rhythmNote": "8 帧。未等出画就切。",
+      "frames": {
+        "a": {
+          "src": "frames/S29a.jpg",
+          "time": 12.8,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 157696,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 12.833333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x12cf5ff30] n:   0 pts: 157696 pts_time:12.833333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:6E17FE52 plane_checksum:[88663691 BFA0EC1F 47BFDB93] mean:[139 115 138] stdev:[62.5 15.4 20.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 12.833333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 12.8,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S29b.jpg",
+          "time": 13.03,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 160256,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 13.041666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x126006230] n:   0 pts: 160256 pts_time:13.041667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:C44D02F0 plane_checksum:[D003D9C3 9D275A97 27A1CE78] mean:[138 115 138] stdev:[62.5 15.5 20.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 13.041666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 13.03,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S30",
+      "title": "从红缝里看枝杈",
+      "start": 13.083333,
+      "end": 13.541667,
+      "seconds": 0.458334,
+      "motion": 10.161,
+      "size": "wide",
+      "category": "transition",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "画面上下被红色遮住，只留一条穿过树干的横带。",
+      "fight": "横带分次增高，最后露出整棵树的仰视画面。",
+      "beats": [
+        [
+          "13.083s",
+          "横带分次增高，最后露出整棵树的仰视画面"
+        ]
+      ],
+      "cameraRead": "上下边退开，树枝位置保持连贯。",
+      "spatial": "只留一条穿过树干的横带。上下边退开。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "先保留横向惯性，再打开垂直空间。",
+      "note": "对应第 314–324 帧。按图层关系观察。",
+      "rhythm": "turn",
+      "rhythmNote": "11 帧。最后露出整棵树的仰视画面。",
+      "frames": {
+        "a": {
+          "src": "frames/S30a.jpg",
+          "time": 13.15,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 161792,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 13.166666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x111604f80] n:   0 pts: 161792 pts_time:13.166667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:B5BE2EFB plane_checksum:[0C4BC982 97EC2048 2E3F4522] mean:[91 106 187] stdev:[55.2 12.4 40.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 13.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 13.15,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S30b.jpg",
+          "time": 13.47,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 165888,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 13.5,
+            "log": "[Parsed_showinfo_0 @ 0x118604090] n:   0 pts: 165888 pts_time:13.5    duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:01E23A1E plane_checksum:[C1569B70 7FC98E8A 0CDB1015] mean:[137 106 141] stdev:[58.7 18.8 10.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 13.5,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 13.47,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S31",
+      "title": "逆光照牌楼",
+      "start": 13.541667,
+      "end": 13.708333,
+      "seconds": 0.166666,
+      "motion": 73.896,
+      "size": "wide",
+      "category": "empty",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "牌楼横梁掩在树冠下，阳光从左侧立柱旁漏出。",
+      "fight": "枝叶的亮点落到建筑边，迅速换成巷口。",
+      "beats": [
+        [
+          "13.542s",
+          "枝叶的亮点落到建筑边，迅速换成巷口"
+        ]
+      ],
+      "cameraRead": "低角度向上，逆光把结构切成深浅面。",
+      "spatial": "阳光从左侧立柱旁漏出。低角度向上。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "借建筑横梁接住树杈方向。",
+      "note": "对应第 325–328 帧。保留街景或人物实拍。",
+      "rhythm": "beat",
+      "rhythmNote": "4 帧。迅速换成巷口。",
+      "frames": {
+        "a": {
+          "src": "frames/S31a.jpg",
+          "time": 13.57,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 166912,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 13.583333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x133e04e60] n:   0 pts: 166912 pts_time:13.583333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:2ED9D080 plane_checksum:[DD25A1B0 E9F2A54E BE908973] mean:[107 114 137] stdev:[51.7 12.8 10.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 13.583333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 13.57,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S31b.jpg",
+          "time": 13.541667,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 166400,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 13.541666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x136006230] n:   0 pts: 166400 pts_time:13.541667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:D41AAEA0 plane_checksum:[231AD830 9D20DD46 A125F90C] mean:[107 114 137] stdev:[51.7 12.8 10.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 13.541666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 13.541667,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S32",
+      "title": "暗巷留一线天",
+      "start": 13.708333,
+      "end": 13.916667,
+      "seconds": 0.208334,
+      "motion": null,
+      "size": "wide",
+      "category": "establishing",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "G": "背景"
+      },
+      "frame": "两面灰墙围出窄亮口，右侧树冠横过巷道。",
+      "fight": "强光留在远端，视线沿巷子进入纵深。",
+      "beats": [
+        [
+          "13.708s",
+          "强光留在远端，视线沿巷子进入纵深"
+        ]
+      ],
+      "cameraRead": "近墙暗，远处小人靠近明暗交界。",
+      "spatial": "右侧树冠横过巷道。近墙暗。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "用窄巷做一次明度下潜。",
+      "note": "对应第 329–333 帧。保留街景或人物实拍。",
+      "rhythm": "beat",
+      "rhythmNote": "5 帧。视线沿巷子进入纵深。",
+      "frames": {
+        "a": {
+          "src": "frames/S32a.jpg",
+          "time": 13.74,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 168960,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 13.75,
+            "log": "[Parsed_showinfo_0 @ 0x159f73580] n:   0 pts: 168960 pts_time:13.75   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:12353552 plane_checksum:[62803F36 18F347A0 A646AE6D] mean:[81 131 122] stdev:[57.1 13.0 11.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 13.75,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 13.74,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S32b.jpg",
+          "time": 13.708333,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 168448,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 13.708333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x152805a90] n:   0 pts: 168448 pts_time:13.708333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:8E5491F2 plane_checksum:[64474ADA 10FBD908 999F6E01] mean:[81 131 122] stdev:[57.1 13.0 11.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 13.708333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 13.708333,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S33",
+      "title": "回到成片金黄",
+      "start": 13.916667,
+      "end": 14.666667,
+      "seconds": 0.75,
+      "motion": 18.622,
+      "size": "wide",
+      "category": "empty",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "几棵树从下方向右撑开，黄叶占据大部分天空。",
+      "fight": "连续的树冠比前两次建筑闪切停得久。",
+      "beats": [
+        [
+          "13.917s",
+          "连续的树冠比前两次建筑闪切停得久"
+        ]
+      ],
+      "cameraRead": "仰看树顶，细枝在亮叶前分叉。",
+      "spatial": "黄叶占据大部分天空。仰看树顶。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "让眼睛有时间辨认叶片。",
+      "note": "对应第 334–351 帧。保留街景或人物实拍。",
+      "rhythm": "breath",
+      "rhythmNote": "18 帧。连续的树冠比前两次建筑闪切停得久。",
+      "frames": {
+        "a": {
+          "src": "frames/S33a.jpg",
+          "time": 14.03,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 172544,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 14.041666666666666,
+            "log": "[Parsed_showinfo_0 @ 0x12e605cc0] n:   0 pts: 172544 pts_time:14.041667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:DA16B542 plane_checksum:[0B37B09E A4BF9FAB 122464EA] mean:[99 100 142] stdev:[51.5 24.3 11.0]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 14.041666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 14.03,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S33b.jpg",
+          "time": 14.55,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 179200,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 14.583333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x135006360] n:   0 pts: 179200 pts_time:14.583333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:2C4F3F1C plane_checksum:[17E4B901 D617296F E3945C9D] mean:[103 101 141] stdev:[51.6 24.3 12.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 14.583333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 14.55,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S34",
+      "title": "青天切开金叶",
+      "start": 14.666667,
+      "end": 15.125,
+      "seconds": 0.458333,
+      "motion": 2.749,
+      "size": "wide",
+      "category": "empty",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "浅色墙角斜切下半幅，屋脊上方留出青天。",
+      "fight": "金叶退到上边沿，墙影显出枝条轮廓。",
+      "beats": [
+        [
+          "14.667s",
+          "金叶退到上边沿，墙影显出枝条轮廓"
+        ]
+      ],
+      "cameraRead": "视线沿墙角抬向屋脊，画面留空。",
+      "spatial": "屋脊上方留出青天。视线沿墙角抬向屋脊。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "不要让树叶填满每个仰拍。",
+      "note": "对应第 352–362 帧。保留街景或人物实拍。",
+      "rhythm": "breath",
+      "rhythmNote": "11 帧。墙影显出枝条轮廓。",
+      "frames": {
+        "a": {
+          "src": "frames/S34a.jpg",
+          "time": 14.74,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 181248,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 14.75,
+            "log": "[Parsed_showinfo_0 @ 0x135006dd0] n:   0 pts: 181248 pts_time:14.75   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:FF72DEA5 plane_checksum:[B0DC9705 D8C7F9BE 21434DD3] mean:[129 129 113] stdev:[42.8 23.0 32.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 14.75,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 14.74,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S34b.jpg",
+          "time": 15.06,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 185344,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 15.083333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x13c6735c0] n:   0 pts: 185344 pts_time:15.083333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:5279AD81 plane_checksum:[EDC27595 5F5139B8 2095FE25] mean:[129 129 113] stdev:[42.8 23.0 32.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 15.083333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 15.06,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S35",
+      "title": "树干夹出太阳",
+      "start": 15.125,
+      "end": 15.708333,
+      "seconds": 0.583333,
+      "motion": 16.3,
+      "size": "wide",
+      "category": "empty",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "深色树干从两侧高高伸向中央亮斑。",
+      "fight": "亮斑夹在树杈间，石块在下边缘掠过。",
+      "beats": [
+        [
+          "15.125s",
+          "亮斑夹在树杈间，石块在下边缘掠过"
+        ]
+      ],
+      "cameraRead": "低视角略移动，树干前后层分开。",
+      "spatial": "深色树干从两侧高高伸向中央亮斑。低视角略移动。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "以暗枝挡住一部分高光。",
+      "note": "对应第 363–376 帧。保留街景或人物实拍。",
+      "rhythm": "breath",
+      "rhythmNote": "14 帧。石块在下边缘掠过。",
+      "frames": {
+        "a": {
+          "src": "frames/S35a.jpg",
+          "time": 15.21,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 187392,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 15.25,
+            "log": "[Parsed_showinfo_0 @ 0x1116042e0] n:   0 pts: 187392 pts_time:15.25   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:BD04A84E plane_checksum:[3BD6F846 B8F3912F FB231ECA] mean:[121 111 138] stdev:[65.4 17.0 8.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 15.25,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 15.21,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S35b.jpg",
+          "time": 15.62,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 192000,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 15.625,
+            "log": "[Parsed_showinfo_0 @ 0x13a807730] n:   0 pts: 192000 pts_time:15.625  duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:CED9BAF7 plane_checksum:[E043591A C33F9994 CCB4C83A] mean:[119 111 138] stdev:[65.3 17.1 8.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 15.625,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 15.62,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S36",
+      "title": "斜看屋角",
+      "start": 15.708333,
+      "end": 16.291667,
+      "seconds": 0.583334,
+      "motion": 14.975,
+      "size": "wide",
+      "category": "empty",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "屋角从左下斜入，黄树向右上天空延伸。",
+      "fight": "斜线停留，下一镜的房角接到画面中央。",
+      "beats": [
+        [
+          "15.708s",
+          "斜线停留，下一镜的房角接到画面中央"
+        ]
+      ],
+      "cameraRead": "倾斜构图稳定，不能据此判定相机滚转。",
+      "spatial": "黄树向右上天空延伸。倾斜构图稳定。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "用两处屋角建立造型呼应。",
+      "note": "对应第 377–390 帧。保留街景或人物实拍。",
+      "rhythm": "breath",
+      "rhythmNote": "14 帧。下一镜的房角接到画面中央。",
+      "frames": {
+        "a": {
+          "src": "frames/S36a.jpg",
+          "time": 15.8,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 194560,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 15.833333333333334,
+            "log": "[Parsed_showinfo_0 @ 0x14a604e60] n:   0 pts: 194560 pts_time:15.833333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:B26DD936 plane_checksum:[1D285A50 E899776E 4B440778] mean:[112 118 127] stdev:[51.7 21.1 16.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 15.833333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 15.8,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S36b.jpg",
+          "time": 16.2,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 199168,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 16.208333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x151e74140] n:   0 pts: 199168 pts_time:16.208333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:DDB05D01 plane_checksum:[13F999D1 71A5F768 B100CBAA] mean:[112 118 127] stdev:[51.1 21.5 17.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 16.208333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 16.2,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S37",
+      "title": "行人变成红剪影",
+      "start": 16.291667,
+      "end": 16.833333,
+      "seconds": 0.541666,
+      "motion": 3.649,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "D"
+      ],
+      "principalSubjects": [
+        "D"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "D": "主要"
+      },
+      "frame": "蓝衣长裤行人横过灰房拐角，逆光从左侧透出。",
+      "fight": "人向左跨步，轮廓白闪一帧再红三帧，街景不变。",
+      "beats": [
+        [
+          "16.292s",
+          "人向左跨步，轮廓白闪一帧再红三帧，街景不变"
+        ]
+      ],
+      "cameraRead": "低机位静看人过墙角，红形沿用步态。",
+      "spatial": "逆光从左侧透出。低机位静看人过墙角。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "在两脚分开的瞬间提取轮廓，白一帧再红三帧。",
+      "note": "对应第 391–403 帧。按图层关系观察。",
+      "rhythm": "payoff",
+      "rhythmNote": "13 帧。街景不变。",
+      "frames": {
+        "a": {
+          "src": "frames/S37a.jpg",
+          "time": 16.37,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 201216,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 16.375,
+            "log": "[Parsed_showinfo_0 @ 0x127e5a740] n:   0 pts: 201216 pts_time:16.375  duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:55CC2E94 plane_checksum:[59D38782 CC6494B9 C229124A] mean:[134 133 114] stdev:[65.4 12.7 20.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 16.375,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 16.37,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S37b.jpg",
+          "time": 16.75,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 205824,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 16.75,
+            "log": "[Parsed_showinfo_0 @ 0x155805950] n:   0 pts: 205824 pts_time:16.75   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:9D6DF336 plane_checksum:[7EC51100 C2E4618C BC0380AA] mean:[133 131 119] stdev:[65.2 13.7 29.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 16.75,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 16.75,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S38",
+      "title": "蓝公交占满横幅",
+      "start": 16.833333,
+      "end": 17.125,
+      "seconds": 0.291667,
+      "motion": 23.757,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "蓝白公交车门朝向镜头，后面还停着另一辆车。",
+      "fight": "整块冷色车身接过红色步行轮廓，随后切近景。",
+      "beats": [
+        [
+          "16.833s",
+          "整块冷色车身接过红色步行轮廓，随后切近景"
+        ]
+      ],
+      "cameraRead": "车身横跨中层，地面只占下缘。",
+      "spatial": "后面还停着另一辆车。车身横跨中层。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "保留大面积冷色来接红块。",
+      "note": "对应第 404–410 帧。保留街景或人物实拍。",
+      "rhythm": "build",
+      "rhythmNote": "7 帧。随后切近景。",
+      "frames": {
+        "a": {
+          "src": "frames/S38a.jpg",
+          "time": 16.88,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 207872,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 16.916666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x147805950] n:   0 pts: 207872 pts_time:16.916667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:6CDC7401 plane_checksum:[B41558C5 A9AD0465 93DB16D7] mean:[108 132 113] stdev:[44.3 12.4 24.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 16.916666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 16.88,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S38b.jpg",
+          "time": 17.08,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 209920,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 17.083333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x12ce1f070] n:   0 pts: 209920 pts_time:17.083333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:EA5E8838 plane_checksum:[06D6EDB3 916EF149 377CA91E] mean:[106 133 111] stdev:[45.7 12.4 25.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.083333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.08,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S39",
+      "title": "从圆边回望",
+      "start": 17.125,
+      "end": 17.5,
+      "seconds": 0.375,
+      "motion": 2.473,
+      "size": "medium-close",
+      "category": "product",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "G"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "A": "主要",
+        "G": "背景"
+      },
+      "frame": "暗边围住墨镜和蓝衣，持机人把镜头正对观众。",
+      "fight": "相机遮住下半张脸，手指停在机身两侧。",
+      "beats": [
+        [
+          "17.125s",
+          "相机遮住下半张脸，手指停在机身两侧"
+        ]
+      ],
+      "cameraRead": "近距离仰看，弧形边缘呼应开头。",
+      "spatial": "持机人把镜头正对观众。近距离仰看。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "把圆框留给片尾反射镜作呼应。",
+      "note": "对应第 411–419 帧。保留街景或人物实拍。",
+      "rhythm": "build",
+      "rhythmNote": "9 帧。手指停在机身两侧。",
+      "frames": {
+        "a": {
+          "src": "frames/S39a.jpg",
+          "time": 17.18,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 211456,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 17.208333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x153004610] n:   0 pts: 211456 pts_time:17.208333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:13FCD899 plane_checksum:[22E8B065 07A0A9E5 8E177E40] mean:[102 126 128] stdev:[72.9 9.7 12.7]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.208333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.18,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S39b.jpg",
+          "time": 17.44,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 214528,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 17.458333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x151005600] n:   0 pts: 214528 pts_time:17.458333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:8C426A6C plane_checksum:[238DF8F6 7508C6E4 8E2FAA74] mean:[102 126 128] stdev:[72.8 9.7 12.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.458333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.44,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S40",
+      "title": "红页打开拱桥",
+      "start": 17.5,
+      "end": 17.791667,
+      "seconds": 0.291667,
+      "motion": 43.807,
+      "size": "wide",
+      "category": "transition",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "整幅红色闪过，中央的桥景从负色回到低饱和。",
+      "fight": "细白英文分列左右，中央方窗锁定。",
+      "beats": [
+        [
+          "17.500s",
+          "细白英文分列左右，中央方窗锁定"
+        ]
+      ],
+      "cameraRead": "红底固定，桥弧从左向右伸远。",
+      "spatial": "中央的桥景从负色回到低饱和。红底固定。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Golden / Autumn",
+      "remake": "把两个英文词压窄放在照片外。",
+      "note": "对应第 420–426 帧。按图层关系观察。",
+      "rhythm": "setup",
+      "rhythmNote": "7 帧。中央方窗锁定。",
+      "frames": {
+        "a": {
+          "src": "frames/S40a.jpg",
+          "time": 17.54,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 215552,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 17.541666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x13be050a0] n:   0 pts: 215552 pts_time:17.541667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:D6C84441 plane_checksum:[C99C1664 9B89F1D0 9E593BFE] mean:[95 120 173] stdev:[59.7 13.3 48.2]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.541666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.54,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S40b.jpg",
+          "time": 17.75,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 218112,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 17.75,
+            "log": "[Parsed_showinfo_0 @ 0x159f06340] n:   0 pts: 218112 pts_time:17.75   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:D55DEAFF plane_checksum:[720E72DB CC6700F1 E4017733] mean:[96 116 170] stdev:[61.5 11.5 45.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.75,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.75,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S41",
+      "title": "窗里转金",
+      "start": 17.791667,
+      "end": 17.916667,
+      "seconds": 0.125,
+      "motion": null,
+      "size": "wide",
+      "category": "empty",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "黄叶和逆光替代灰白桥面，两侧白字不动。",
+      "fight": "树梢向天心收拢，暖色先占据右侧。",
+      "beats": [
+        [
+          "17.792s",
+          "树梢向天心收拢，暖色先占据右侧"
+        ]
+      ],
+      "cameraRead": "仰角进入固定矩形窗。",
+      "spatial": "两侧白字不动。仰角进入固定矩形窗。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Golden / Autumn",
+      "remake": "只换图，标题位置不跳。",
+      "note": "对应第 427–429 帧。按图层关系观察。",
+      "rhythm": "beat",
+      "rhythmNote": "3 帧。暖色先占据右侧。",
+      "frames": {
+        "a": {
+          "src": "frames/S41a.jpg",
+          "time": 17.81,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 219136,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 17.833333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x152674270] n:   0 pts: 219136 pts_time:17.833333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:AE575318 plane_checksum:[023A6FE3 8FDF5AB6 80D18870] mean:[103 103 174] stdev:[57.1 21.4 42.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.833333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.81,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S41b.jpg",
+          "time": 17.791667,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 218624,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 17.791666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x11ce04f80] n:   0 pts: 218624 pts_time:17.791667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:F27F593C plane_checksum:[4B3774E6 D9E65955 763A8AF2] mean:[103 103 174] stdev:[57.1 21.4 42.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.791666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.791667,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S42",
+      "title": "枝条穿过亮黄",
+      "start": 17.916667,
+      "end": 18.041667,
+      "seconds": 0.125,
+      "motion": null,
+      "size": "wide",
+      "category": "empty",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "细枝分叉铺开，黄叶把天空挤成几个小孔。",
+      "fight": "画面更密，停三帧即切出。",
+      "beats": [
+        [
+          "17.917s",
+          "画面更密，停三帧即切出"
+        ]
+      ],
+      "cameraRead": "仰看的枝条压在近层。",
+      "spatial": "黄叶把天空挤成几个小孔。仰看的枝条压在近层。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Golden / Autumn",
+      "remake": "挑出最密一格作为重复画面。",
+      "note": "对应第 430–432 帧。按图层关系观察。",
+      "rhythm": "beat",
+      "rhythmNote": "3 帧。停三帧即切出。",
+      "frames": {
+        "a": {
+          "src": "frames/S42a.jpg",
+          "time": 17.94,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 220672,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 17.958333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x153005770] n:   0 pts: 220672 pts_time:17.958333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:0193D35B plane_checksum:[D372E7B3 EE03ABDE ABEE3FBB] mean:[112 89 180] stdev:[59.4 25.0 36.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.958333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.94,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S42b.jpg",
+          "time": 17.916667,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 220160,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 17.916666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x132e04e60] n:   0 pts: 220160 pts_time:17.916667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:9F4FC8E8 plane_checksum:[B4C1DDBB 4DA4ACBD 47FF3E61] mean:[112 89 180] stdev:[59.4 25.0 36.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 17.916666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 17.916667,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S43",
+      "title": "冷色屋檐插一拍",
+      "start": 18.041667,
+      "end": 18.166667,
+      "seconds": 0.125,
+      "motion": null,
+      "size": "wide",
+      "category": "empty",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "深绿斗拱和红柱沿右边斜入，左侧露出浅天。",
+      "fight": "连续黄叶中短暂插入规则的建筑线条。",
+      "beats": [
+        [
+          "18.042s",
+          "连续黄叶中短暂插入规则的建筑线条"
+        ]
+      ],
+      "cameraRead": "斜仰视，直线打断枝杈。",
+      "spatial": "左侧露出浅天。斜仰视。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Golden / Autumn",
+      "remake": "三帧冷色过后回到相同黄叶。",
+      "note": "对应第 433–435 帧。按图层关系观察。",
+      "rhythm": "beat",
+      "rhythmNote": "3 帧。连续黄叶中短暂插入规则的建筑线条。",
+      "frames": {
+        "a": {
+          "src": "frames/S43a.jpg",
+          "time": 18.06,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 222208,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 18.083333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x1231051a0] n:   0 pts: 222208 pts_time:18.083333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:15213A04 plane_checksum:[106C314D 0C57F1BE 790616EA] mean:[88 117 169] stdev:[57.5 12.6 46.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 18.083333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 18.06,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S43b.jpg",
+          "time": 18.041667,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 221696,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 18.041666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x1340066d0] n:   0 pts: 221696 pts_time:18.041667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:33683736 plane_checksum:[FA0B2CC4 92D5FC3F 62900E24] mean:[88 117 169] stdev:[57.5 12.6 46.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 18.041666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 18.041667,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S44",
+      "title": "同一树冠再现",
+      "start": 18.166667,
+      "end": 18.291667,
+      "seconds": 0.125,
+      "motion": null,
+      "size": "wide",
+      "category": "empty",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "先前的亮黄分叉再次填满方窗，左右字仍然固定。",
+      "fight": "黄叶在建筑之后复现，随后让出路牌。",
+      "beats": [
+        [
+          "18.167s",
+          "黄叶在建筑之后复现，随后让出路牌"
+        ]
+      ],
+      "cameraRead": "枝条交点回到原来位置。",
+      "spatial": "左右字仍然固定。枝条交点回到原来位置。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Golden / Autumn",
+      "remake": "重复同一画面，让观众认出回跳。",
+      "note": "对应第 436–438 帧。按图层关系观察。",
+      "rhythm": "beat",
+      "rhythmNote": "3 帧。随后让出路牌。",
+      "frames": {
+        "a": {
+          "src": "frames/S44a.jpg",
+          "time": 18.19,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 223744,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 18.208333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x11d9053f0] n:   0 pts: 223744 pts_time:18.208333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:D7BED308 plane_checksum:[15AFE88B 8918AC26 1E533E48] mean:[112 89 180] stdev:[59.4 25.0 36.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 18.208333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 18.19,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S44b.jpg",
+          "time": 18.166667,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 223232,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 18.166666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x120f04900] n:   0 pts: 223232 pts_time:18.166667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:BE95CA33 plane_checksum:[F7E2E180 F65EAA81 AD1D3E23] mean:[112 89 180] stdev:[59.4 25.0 36.9]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 18.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 18.166667,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S45",
+      "title": "给路牌三帧",
+      "start": 18.291667,
+      "end": 18.416667,
+      "seconds": 0.125,
+      "motion": null,
+      "size": "wide",
+      "category": "empty",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "浅色指示牌斜搭在绿叶上，牌杆延伸到窗底。",
+      "fight": "树叶颜色转淡，视线落在斜长矩形上。",
+      "beats": [
+        [
+          "18.292s",
+          "树叶颜色转淡，视线落在斜长矩形上"
+        ]
+      ],
+      "cameraRead": "仰角保持，牌面成为主要形状。",
+      "spatial": "牌杆延伸到窗底。仰角保持。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Golden / Autumn",
+      "remake": "把路牌当图形使用，避免承载需阅读的信息。",
+      "note": "对应第 439–441 帧。按图层关系观察。",
+      "rhythm": "beat",
+      "rhythmNote": "3 帧。视线落在斜长矩形上。",
+      "frames": {
+        "a": {
+          "src": "frames/S45a.jpg",
+          "time": 18.31,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 225280,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 18.333333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x138f05080] n:   0 pts: 225280 pts_time:18.333333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:01C5B3BE plane_checksum:[E6293A7A 448FB93F C785BFF6] mean:[96 111 170] stdev:[57.7 14.8 46.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 18.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 18.31,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S45b.jpg",
+          "time": 18.291667,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 224768,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 18.291666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x136706230] n:   0 pts: 224768 pts_time:18.291667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:D9D5F3ED plane_checksum:[78C0777A 11A1BA15 5F99C24F] mean:[96 111 170] stdev:[57.7 14.8 46.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 18.291666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 18.291667,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S46",
+      "title": "红门预告",
+      "start": 18.416667,
+      "end": 18.541667,
+      "seconds": 0.125,
+      "motion": null,
+      "size": "wide",
+      "category": "empty",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [],
+      "principalSubjects": [],
+      "backgroundSubjects": [],
+      "castPresence": {},
+      "frame": "窗内树干贴右，红色门墙从下方探出。",
+      "fight": "三帧后红色边栏和英文一起消失。",
+      "beats": [
+        [
+          "18.417s",
+          "三帧后红色边栏和英文一起消失"
+        ]
+      ],
+      "cameraRead": "树干和门楣构成斜夹角。",
+      "spatial": "红色门墙从下方探出。树干和门楣构成斜夹角。",
+      "audio": "本次只看画面。",
+      "onscreenText": "Golden / Autumn",
+      "remake": "保留门墙与树干组合，稍后回到同类构图。",
+      "note": "对应第 442–444 帧。按图层关系观察。",
+      "rhythm": "beat",
+      "rhythmNote": "3 帧。三帧后红色边栏和英文一起消失。",
+      "frames": {
+        "a": {
+          "src": "frames/S46a.jpg",
+          "time": 18.44,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 226816,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 18.458333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x130e73700] n:   0 pts: 226816 pts_time:18.458333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:6777A1F3 plane_checksum:[D8531139 EFE3562C BBFA3A8E] mean:[105 100 176] stdev:[58.0 21.8 41.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 18.458333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 18.44,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S46b.jpg",
+          "time": 18.416667,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 226304,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 18.416666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x115f05b40] n:   0 pts: 226304 pts_time:18.416667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:A3999BF6 plane_checksum:[543B0CCA D3A05447 79503AE5] mean:[105 100 176] stdev:[58.0 21.8 41.8]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 18.416666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 18.416667,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S47",
+      "title": "街道恢复全宽",
+      "start": 18.541667,
+      "end": 18.916667,
+      "seconds": 0.375,
+      "motion": 44.327,
+      "size": "wide",
+      "category": "establishing",
+      "camera": "tracking",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "G": "背景"
+      },
+      "frame": "左侧白车、右侧排队行人围住一条亮街。",
+      "fight": "镜头向前，近处车身和人快速退向边沿。",
+      "beats": [
+        [
+          "18.542s",
+          "镜头向前，近处车身和人快速退向边沿"
+        ]
+      ],
+      "cameraRead": "广角沿道路进入，红边退尽。",
+      "spatial": "左侧白车、右侧排队行人围住一条亮街。广角沿道路进入。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "让原街景承担向前的速度。",
+      "note": "对应第 445–453 帧。保留街景或人物实拍。",
+      "rhythm": "turn",
+      "rhythmNote": "9 帧。近处车身和人快速退向边沿。",
+      "frames": {
+        "a": {
+          "src": "frames/S47a.jpg",
+          "time": 18.6,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 228864,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 18.625,
+            "log": "[Parsed_showinfo_0 @ 0x157f74220] n:   0 pts: 228864 pts_time:18.625  duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:BF45B315 plane_checksum:[2BEFF98C 50A9E612 375AD359] mean:[129 114 134] stdev:[63.9 19.6 11.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 18.625,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 18.6,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S47b.jpg",
+          "time": 18.86,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 231936,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 18.875,
+            "log": "[Parsed_showinfo_0 @ 0x144e74380] n:   0 pts: 231936 pts_time:18.875  duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:3B563BE9 plane_checksum:[1C16EE77 2F881694 625436CF] mean:[130 114 134] stdev:[65.0 19.3 10.6]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 18.875,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 18.86,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S48",
+      "title": "从两轮车后经过",
+      "start": 18.916667,
+      "end": 19.5,
+      "seconds": 0.583333,
+      "motion": 18.2,
+      "size": "wide",
+      "category": "establishing",
+      "camera": "tracking",
+      "transitionIn": "cut",
+      "subjects": [
+        "G"
+      ],
+      "principalSubjects": [],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "G": "背景"
+      },
+      "frame": "前方有骑车人的背影，右边是一排黄色单车。",
+      "fight": "路面下流，前车偏向左侧，远处树冠打开。",
+      "beats": [
+        [
+          "18.917s",
+          "路面下流，前车偏向左侧，远处树冠打开"
+        ]
+      ],
+      "cameraRead": "向前跟行，近处单车掠过更快。",
+      "spatial": "右边是一排黄色单车。向前跟行。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "用路面中线接回步行方向。",
+      "note": "对应第 454–467 帧。保留街景或人物实拍。",
+      "rhythm": "build",
+      "rhythmNote": "14 帧。远处树冠打开。",
+      "frames": {
+        "a": {
+          "src": "frames/S48a.jpg",
+          "time": 19.0,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 233472,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 19.0,
+            "log": "[Parsed_showinfo_0 @ 0x127e04400] n:   0 pts: 233472 pts_time:19      duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:296C5015 plane_checksum:[F9598267 BEC1BF80 BBFF0E1F] mean:[103 118 130] stdev:[46.4 17.2 14.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 19.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 19.0,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S48b.jpg",
+          "time": 19.41,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 238592,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 19.416666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x1277043d0] n:   0 pts: 238592 pts_time:19.416667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:4BDAE497 plane_checksum:[61EBEC3E 8127EE10 1B540A3A] mean:[104 118 130] stdev:[45.8 16.4 13.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 19.416666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 19.41,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S49",
+      "title": "脚下长出一条路",
+      "start": 19.5,
+      "end": 21.958333,
+      "seconds": 2.458333,
+      "motion": 6.532,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "D"
+      ],
+      "principalSubjects": [
+        "D"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "D": "主要"
+      },
+      "frame": "红门和黄树先占满画面，蓝衣背影出现在门的上方。",
+      "fight": "白人形落成背影和弯路，左上、右上、右下、左下依次换成秋景，脚步仍连贯。",
+      "beats": [
+        [
+          "19.500s",
+          "红门与树冠先保持十九帧"
+        ],
+        [
+          "20.292s",
+          "白形先出现两帧"
+        ],
+        [
+          "20.375s",
+          "背影和路落入实景"
+        ],
+        [
+          "20.667s",
+          "左上负色闪入"
+        ],
+        [
+          "20.917s",
+          "右上补齐"
+        ],
+        [
+          "21.250s",
+          "右下替换"
+        ],
+        [
+          "21.500s",
+          "左下收尾，弯路仍在"
+        ]
+      ],
+      "cameraRead": "底层机位仰看门楣，前层是平望背影，弯路盖住拼缝。",
+      "spatial": "蓝衣背影出现在门的上方。底层机位仰看门楣。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "把人和弯路保留在前层，四格按顺时针更替。",
+      "note": "对应第 468–526 帧。按图层关系观察。",
+      "rhythm": "setup",
+      "rhythmNote": "59 帧。脚步仍连贯。",
+      "frames": {
+        "a": {
+          "src": "frames/S49a.jpg",
+          "time": 19.87,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 244224,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 19.875,
+            "log": "[Parsed_showinfo_0 @ 0x11e75f600] n:   0 pts: 244224 pts_time:19.875  duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:D3A0E760 plane_checksum:[942FFDE8 B9DC86F2 54D06277] mean:[101 105 143] stdev:[48.5 18.6 15.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 19.875,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 19.87,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S49b.jpg",
+          "time": 21.59,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 265728,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 21.625,
+            "log": "[Parsed_showinfo_0 @ 0x13f006960] n:   0 pts: 265728 pts_time:21.625  duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:2B9D7D62 plane_checksum:[D878CA9F 8DCB3743 2FC37B71] mean:[134 93 145] stdev:[51.2 23.7 11.5]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 21.625,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 21.59,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S50",
+      "title": "圆片吞掉相册",
+      "start": 21.958333,
+      "end": 23.208333,
+      "seconds": 1.25,
+      "motion": 10.219,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A",
+        "G"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "A": "主要",
+        "G": "背景"
+      },
+      "frame": "红底中央出现凸面镜，左上拱门与右下黄叶随后补齐。",
+      "fight": "两侧图块保持，圆镜越变越大，逐渐显出方形素材的边界。",
+      "beats": [
+        [
+          "21.958s",
+          "清空红底"
+        ],
+        [
+          "22.042s",
+          "圆镜出现"
+        ],
+        [
+          "22.125s",
+          "左上门洞进入"
+        ],
+        [
+          "22.292s",
+          "右下黄叶进入"
+        ],
+        [
+          "22.417s",
+          "中心镜面逐渐放大"
+        ]
+      ],
+      "cameraRead": "圆镜覆盖两个角，中央暗人影随镜面放大。",
+      "spatial": "左上拱门与右下黄叶随后补齐。圆镜覆盖两个角。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "给中心圆片细黄边，扩大后让矩形边也露出来。",
+      "note": "对应第 527–556 帧。按图层关系观察。",
+      "rhythm": "close",
+      "rhythmNote": "30 帧。逐渐显出方形素材的边界。",
+      "frames": {
+        "a": {
+          "src": "frames/S50a.jpg",
+          "time": 22.15,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 272384,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 22.166666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x129707180] n:   0 pts: 272384 pts_time:22.166667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:A5AD7CEE plane_checksum:[1E1B94D0 912CC638 1C6C21D7] mean:[71 106 202] stdev:[36.7 10.7 34.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 22.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 22.15,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S50b.jpg",
+          "time": 23.02,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 283136,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 23.041666666666668,
+            "log": "[Parsed_showinfo_0 @ 0x12de05c60] n:   0 pts: 283136 pts_time:23.041667 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:F4DBF8FD plane_checksum:[F3C8E5A1 563D5BF3 92DEB75A] mean:[95 106 175] stdev:[56.3 18.0 42.1]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 23.041666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 23.02,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    },
+    {
+      "id": "S51",
+      "title": "镜里的人是终点",
+      "start": 23.208333,
+      "end": 23.5,
+      "seconds": 0.291667,
+      "motion": 16.051,
+      "size": "medium-close",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "match-cut",
+      "subjects": [
+        "A",
+        "G"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [
+        "G"
+      ],
+      "castPresence": {
+        "A": "主要",
+        "G": "背景"
+      },
+      "frame": "凸面镜填满画面，红色镜沿仍在左边，举机人映在下方。",
+      "fight": "街道和人影一起进入全屏，举机姿势留到结束。",
+      "beats": [
+        [
+          "23.208s",
+          "街道和人影一起进入全屏，举机姿势留到结束"
+        ]
+      ],
+      "cameraRead": "视野由镜面弯曲，人的脸被相机部分挡住。",
+      "spatial": "举机人映在下方。视野由镜面弯曲。",
+      "audio": "本次只看画面。",
+      "onscreenText": "",
+      "remake": "以同一镜面满幅收尾，保留一点红边说明反射关系。",
+      "note": "对应第 557–563 帧。按图层关系观察。",
+      "rhythm": "close",
+      "rhythmNote": "7 帧。举机姿势留到结束。",
+      "frames": {
+        "a": {
+          "src": "frames/S51a.jpg",
+          "time": 23.25,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 285696,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 23.25,
+            "log": "[Parsed_showinfo_0 @ 0x13fe73ee0] n:   0 pts: 285696 pts_time:23.25   duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:2DDC5728 plane_checksum:[CBAC6A7C 1E3F26D7 B5C7C5C6] mean:[116 116 137] stdev:[63.0 15.9 23.3]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 23.25,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 23.25,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        },
+        "b": {
+          "src": "frames/S51b.jpg",
+          "time": 23.208333,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 285184,
+            "timeBase": {
+              "num": 1,
+              "den": 12288
+            },
+            "sourcePtsTime": 23.208333333333332,
+            "log": "[Parsed_showinfo_0 @ 0x12c806fe0] n:   0 pts: 285184 pts_time:23.208333 duration:    512 duration_time:0.0416667 fmt:yuv420p cl:left sar:1/1 s:3840x2160 i:P iskey:0 type:B checksum:FD8D6941 plane_checksum:[4F0115A4 10742177 F1523226] mean:[115 116 137] stdev:[63.0 15.7 23.4]",
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 23.208333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 23.208333,
+            "sourceSha256": "04ef482a9c91989ada429225b9d12b11c5a5225411c02b9d2c68352dc8a9e4f1"
+          }
+        }
+      }
+    }
+  ],
+  "report": {
+    "title": "当你拥有一台微单形态的徕卡运动相机",
+    "actionLabel": "画面变化",
+    "promptGuides": [
+      "先核对动作连续的部分，再替换背景。",
+      "实拍保留段只标位置。创意迁移均为新作构思。"
+    ],
+    "kicker": "FREDTALK SHOTS / 逐帧研究",
+    "headline": "当你拥有一台微单形态的徕卡运动相机",
+    "intro": "相机不挪，配件和底图轮换。车轮不停，墙后经过六个地点。最值得借的是先找到观众能一直认出来的东西，再决定画面里哪一部分可以跳。 下方规格为源片测量，播放的是完整静音预览。",
+    "audioFallback": "未标注可确认的对白或声音内容；请参照原片音轨与观察边界。",
+    "shotHeading": "逐镜动作档案",
+    "peopleHeading": "先分清人物，再看空间关系",
+    "peopleIntro": "人物与背景群体分开记录。头像来自对应主体，出场关系包含镜内的短暂变化。",
+    "analysisHeading": "把观察拆成可用的关系",
+    "statsHeading": "镜头长度与景别分布",
+    "cameraIntro": "标明切镜点与镜内变化。机位、焦段和未能实测的接触安排属于复刻设计，不能作为原片事实。",
+    "promptIntro": "时间轴版逐段写明景别、机位、运镜、动作和结束状态。共同设定与分段方案可单独复制。"
+  },
+  "media": [
+    {
+      "src": "preview-web.mp4",
+      "label": "全片静音预览 · 640×360"
+    }
+  ]
+}

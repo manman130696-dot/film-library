@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dimension": 10,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-16",
   "groups": [
     {
       "name": "跟拍、平移与俯仰缓移",
@@ -37,7 +37,11 @@
         "byte-days-c32",
         "splash-lab-c01",
         "boss-out-c01",
-        "boss-out-c05"
+        "boss-out-c05",
+        "ace-beijing-c02",
+        "ace-beijing-c04",
+        "ace-beijing-c06",
+        "ace-beijing-c08"
       ],
       "note": "按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
       "kind": "camera"

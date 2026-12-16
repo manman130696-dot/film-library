@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "03d7ac63afeec9f9c72c0322316e6a5d869bd83186f835f7b0beefec14554846",
+  "source_digest": "1e3b1fe18f88f4032fa6f1cf9600eba5319daad9bbf0fb8a8aa19c15e545044a",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 1118,
+  "entry_count": 1130,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,897 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "ace-beijing-c01",
+      "film_id": "ace-beijing",
+      "case_id": "ace-beijing-c01",
+      "title": "底图换了六次，手却能直接拿走相机",
+      "work": "当你拥有一台微单形态的徕卡运动相机",
+      "source_range": {
+        "label": "00:00.000–00:01.417",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 0,
+        "end": 1.416667
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让观众在一秒多里认清一件东西，关键是每换一次背景，都能在原处找到镜筒。手伸进来，平面产品图才有了真实尺度。"
+      },
+      "observation": "可借鉴｜视觉风格、人物与物件造型、配色、动效方式、转场与画面衔接",
+      "understanding": "让观众在一秒多里认清一件东西，关键是每换一次背景，都能在原处找到镜筒。手伸进来，平面产品图才有了真实尺度。",
+      "scene": "中心换装",
+      "fun": "0.00秒，第二帧红字露头，圆和机身仍相叠。0.08秒，红字在机顶后方，黑屏重新显形。0.29秒，浅色轮廓闪过，深色手柄留住。0.42秒，机身自亮转暗，字高继续增加。0.54秒，字向两侧扩，机身把中间的字母挡住。0.79秒，明暗闪换后，红色型号铺到左右边缘。1.04秒，手与机身一起从浅色恢复，手指盖住左端。",
+      "visual_observations": {
+        "视觉风格": "让观众在一秒多里认清一件东西，关键是每换一次背景，都能在原处找到镜筒。手伸进来，平面产品图才有了真实尺度。",
+        "人物与物件造型": "黄圆压在灰绿切割垫上，黑色机身正面居中。一只手从左上压住握柄，红字黄圆仍留在后面。",
+        "配色": "黄圆压在灰绿切割垫上，黑色机身正面居中。一只手从左上压住握柄，红字黄圆仍留在后面。",
+        "动效方式": "0.00秒，第二帧红字露头，圆和机身仍相叠。0.08秒，红字在机顶后方，黑屏重新显形。0.29秒，浅色轮廓闪过，深色手柄留住。0.42秒，机身自亮转暗，字高继续增加。0.54秒，字向两侧扩，机身把中间的字母挡住。0.79秒，明暗闪换后，红色型号铺到左右边缘。1.04秒，手与机身一起从浅色恢复，手指盖住左端。",
+        "转场与画面衔接": "手与机身一起从浅色恢复，手指盖住左端。让观众在一秒多里认清一件东西，关键是每换一次背景，都能在原处找到镜筒。手伸进来，平面产品图才有了真实尺度。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "高饱和波普与撞色广告",
+        "真实物件特写与线索道具",
+        "高饱和撞色与活泼广告色",
+        "前景锁定 + 背景动态切换",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "0.00秒，第二帧红字露头，圆和机身仍相叠。0.08秒，红字在机顶后方，黑屏重新显形。0.29秒，浅色轮廓闪过，深色手柄留住。0.42秒，机身自亮转暗，字高继续增加。0.54秒，字向两侧扩，机身把中间的字母挡住。0.79秒，明暗闪换后，红色型号铺到左右边缘。1.04秒，手与机身一起从浅色恢复，手指盖住左端。"
+      },
+      "search_aliases": [
+        "中心换装",
+        "产品拼贴",
+        "配件跳切",
+        "黄圆",
+        "反色闪帧"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/evidence/00016.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ace-beijing-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ace-beijing.html#ace-beijing-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ace-beijing&case=ace-beijing-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/preview-web.mp4",
+        "start": 0,
+        "end": 1.416667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "逐一核对 0–23.50 秒的 564 帧及其解码时间戳，以第 0 帧为起点。自动初分 54 段，按背景、动作与图层关系复核为 51 个镜头单元。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ace-beijing-c02",
+      "film_id": "ace-beijing",
+      "case_id": "ace-beijing-c02",
+      "title": "把一串相机收回到举机人的手里",
+      "work": "当你拥有一台微单形态的徕卡运动相机",
+      "source_range": {
+        "label": "00:01.417–00:03.500",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 1.416667,
+        "end": 3.5
+      },
+      "purpose_ids": [
+        "introduce"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "片头先把一个动作拆成几层，等残像消失，天空才空出来写字。大数字和地标共享轮廓，标题自然落在景里。"
+      },
+      "observation": "可借鉴｜人物与物件造型、构图与空间、动效方式、文字与图形设计、镜头运动",
+      "understanding": "片头先把一个动作拆成几层，等残像消失，天空才空出来写字。大数字和地标共享轮廓，标题自然落在景里。",
+      "scene": "残像收束",
+      "fun": "1.42秒，手握姿势短暂保留，背景快速掠过。1.58秒，方形天空先露，低角度人像铺开，末帧又叠出亮人形。1.96秒，白块转红再退，残像收掉，5、DAYS IN、BEIJING、中文依次占据天空。",
+      "visual_observations": {
+        "人物与物件造型": "相机被托在中央，后方屋檐拉出横向模糊。祈年殿在左，蓝衣人居右，头后叠着数个机身轮廓。",
+        "构图与空间": "视点从看相机变成从下往上看持机人。片头先把一个动作拆成几层，等残像消失，天空才空出来写字。大数字和地标共享轮廓，标题自然落在景里。",
+        "动效方式": "1.42秒，手握姿势短暂保留，背景快速掠过。1.58秒，方形天空先露，低角度人像铺开，末帧又叠出亮人形。1.96秒，白块转红再退，残像收掉，5、DAYS IN、BEIJING、中文依次占据天空。",
+        "文字与图形设计": "片头先把一个动作拆成几层，等残像消失，天空才空出来写字。大数字和地标共享轮廓，标题自然落在景里。",
+        "镜头运动": "近物相对清楚，远景有强方向拖影。 视点从看相机变成从下往上看持机人。 低机位基本不动，建筑与手臂遮住部分大字。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "methods": [
+        "实拍抠像与拼贴组合",
+        "前中后景遮挡与框式构图",
+        "图卡与元素错峰逐项入场",
+        "章节体系、列表导航与片名大字",
+        "广角、俯拍与特色视角"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "1.42秒，手握姿势短暂保留，背景快速掠过。1.58秒，方形天空先露，低角度人像铺开，末帧又叠出亮人形。1.96秒，白块转红再退，残像收掉，5、DAYS IN、BEIJING、中文依次占据天空。"
+      },
+      "search_aliases": [
+        "残像收束",
+        "姿态匹配",
+        "天坛",
+        "压字",
+        "旅行片头"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/evidence/00050.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ace-beijing-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ace-beijing.html#ace-beijing-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ace-beijing&case=ace-beijing-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/preview-web.mp4",
+        "start": 1.416667,
+        "end": 3.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "逐一核对 0–23.50 秒的 564 帧及其解码时间戳，以第 0 帧为起点。自动初分 54 段，按背景、动作与图层关系复核为 51 个镜头单元。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ace-beijing-c03",
+      "film_id": "ace-beijing",
+      "case_id": "ace-beijing-c03",
+      "title": "先让“北京”挡住风景，再让它漏出秋天",
+      "work": "当你拥有一台微单形态的徕卡运动相机",
+      "source_range": {
+        "label": "00:03.500–00:04.333",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 3.5,
+        "end": 4.333333
+      },
+      "purpose_ids": [
+        "reveal"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "第一眼读地点，第二眼从同样的笔画里读出季节。两种状态各占十帧，轮廓相同，视线无需重新寻找。"
+      },
+      "observation": "可借鉴｜材质与纹理、配色、动效方式、文字与图形设计、转场与画面衔接。迁移方法｜保持轮廓不动，把图形从遮挡物变成通往下一场的窗口。",
+      "understanding": "第一眼读地点，第二眼从同样的笔画里读出季节。两种状态各占十帧，轮廓相同，视线无需重新寻找。",
+      "scene": "字内换景",
+      "fun": "3.50秒，字位保持，实景沿斜墙伸向屋顶。3.92秒，同一字形从挡住景物变成让人看见景物的窗口。",
+      "visual_observations": {
+        "材质与纹理": "红色铺满字外，金色叶片和树枝只在笔画内可见。",
+        "配色": "红色北京二字横跨画面，殿顶在两字之间露出。红色铺满字外，金色叶片和树枝只在笔画内可见。",
+        "动效方式": "3.50秒，字位保持，实景沿斜墙伸向屋顶。3.92秒，同一字形从挡住景物变成让人看见景物的窗口。",
+        "文字与图形设计": "第一眼读地点，第二眼从同样的笔画里读出季节。两种状态各占十帧，轮廓相同，视线无需重新寻找。",
+        "转场与画面衔接": "同一字形从挡住景物变成让人看见景物的窗口。第一眼读地点，第二眼从同样的笔画里读出季节。两种状态各占十帧，轮廓相同，视线无需重新寻找。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "配色",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸张颗粒、笔刷与撕边网点",
+        "高饱和撞色与活泼广告色",
+        "遮罩洗画、翻页与粒子爆发",
+        "章节体系、列表导航与片名大字",
+        "物件遮挡与遮罩擦除"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "3.50秒，字位保持，实景沿斜墙伸向屋顶。3.92秒，同一字形从挡住景物变成让人看见景物的窗口。"
+      },
+      "search_aliases": [
+        "字内换景",
+        "图底反转",
+        "字形遮罩",
+        "地名转场",
+        "金叶"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/evidence/00094.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ace-beijing-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ace-beijing.html#ace-beijing-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ace-beijing&case=ace-beijing-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/preview-web.mp4",
+        "start": 3.5,
+        "end": 4.333333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "逐一核对 0–23.50 秒的 564 帧及其解码时间戳，以第 0 帧为起点。自动初分 54 段，按背景、动作与图层关系复核为 51 个镜头单元。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ace-beijing-c04",
+      "film_id": "ace-beijing",
+      "case_id": "ace-beijing-c04",
+      "title": "先把秋天刷出来，再把人放进来",
+      "work": "当你拥有一台微单形态的徕卡运动相机",
+      "source_range": {
+        "label": "00:04.333–00:07.292",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 4.333333,
+        "end": 7.291667
+      },
+      "purpose_ids": [
+        "compare"
+      ],
+      "purpose_labels": [
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "第一遍教会观众看分界线，第二遍沿用同一方向。等眼睛以为变化结束，树根下又多了两个人。"
+      },
+      "observation": "可借鉴｜配色、动效方式、运动节奏、镜头运动",
+      "understanding": "第一遍教会观众看分界线，第二遍沿用同一方向。等眼睛以为变化结束，树根下又多了两个人。",
+      "scene": "秋色擦入",
+      "fun": "4.33秒，灰调画面自左向右变成金叶青天，扫完后停留。5.71秒，金色覆盖灰绿后，下缘两处人影先后闪白，再落回蓝衣。",
+      "visual_observations": {
+        "配色": "贴地望向一排游人，左侧树干垂直切开草地与天空。镜头贴近树根向上看，树干朝天心收拢。",
+        "动效方式": "4.33秒，灰调画面自左向右变成金叶青天，扫完后停留。5.71秒，金色覆盖灰绿后，下缘两处人影先后闪白，再落回蓝衣。",
+        "运动节奏": "4.33秒 灰调草地 → 4.62秒 半幅秋色 → 4.83秒 第一遍完成 → 5.71秒 转仰角 → 6.04秒 树干两色 → 6.54秒 白形 → 6.92秒 第二人入画 → 7.17秒 两人停住",
+        "镜头运动": "地平线低，色界穿过树和草却没有挪动它们。 仰角不变，两个人影大小相差很大。"
+      },
+      "dimensions": [
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "镜头运动"
+      ],
+      "methods": [
+        "冷暖与明暗情绪对照",
+        "遮罩洗画、翻页与粒子爆发",
+        "镜内重复与逐次递进",
+        "广角、俯拍与特色视角"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "4.33秒，灰调画面自左向右变成金叶青天，扫完后停留。5.71秒，金色覆盖灰绿后，下缘两处人影先后闪白，再落回蓝衣。"
+      },
+      "search_aliases": [
+        "秋色擦入",
+        "调色对比",
+        "竖向划像",
+        "白闪入画",
+        "仰拍"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/evidence/00145.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ace-beijing-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ace-beijing.html#ace-beijing-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ace-beijing&case=ace-beijing-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/preview-web.mp4",
+        "start": 4.333333,
+        "end": 7.291667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "逐一核对 0–23.50 秒的 564 帧及其解码时间戳，以第 0 帧为起点。自动初分 54 段，按背景、动作与图层关系复核为 51 个镜头单元。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ace-beijing-c05",
+      "film_id": "ace-beijing",
+      "case_id": "ace-beijing-c05",
+      "title": "走向一座建筑的同时，把四张照片看完",
+      "work": "当你拥有一台微单形态的徕卡运动相机",
+      "source_range": {
+        "label": "00:07.292–00:09.542",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 7.291667,
+        "end": 9.541667
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "左边提供一路走近的时间，右边在同一段时间里交代拍摄结果。把花坛和合影拆成全屏切镜，走路的过程就会断掉。"
+      },
+      "observation": "可借鉴｜视觉风格、构图与空间、动效方式、运动节奏、文字与图形设计、转场与画面衔接。迁移方法｜让一个连续动作决定整段长度，把不同时刻的结果排进旁边的固定框。",
+      "understanding": "左边提供一路走近的时间，右边在同一段时间里交代拍摄结果。把花坛和合影拆成全屏切镜，走路的过程就会断掉。",
+      "scene": "双窗游览",
+      "fun": "7.29秒，手指围住镜头，建筑只留上部，紧接广场。7.71秒，底部石地变少，最上层檐顶进入取景。8.04秒，小窗阶梯式长大，到满屏时两角的字还在。8.75秒，左侧行进延续，右窗从墙后殿顶换到花坛、正立面、人物合影。",
+      "visual_observations": {
+        "视觉风格": "左边提供一路走近的时间，右边在同一段时间里交代拍摄结果。把花坛和合影拆成全屏切镜，走路的过程就会断掉。",
+        "构图与空间": "窗边移动，树干占比变化远小于窗宽变化。左边提供一路走近的时间，右边在同一段时间里交代拍摄结果。把花坛和合影拆成全屏切镜，走路的过程就会断掉。",
+        "动效方式": "7.29秒，手指围住镜头，建筑只留上部，紧接广场。7.71秒，底部石地变少，最上层檐顶进入取景。8.04秒，小窗阶梯式长大，到满屏时两角的字还在。8.75秒，左侧行进延续，右窗从墙后殿顶换到花坛、正立面、人物合影。",
+        "运动节奏": "7.46秒 明信片 → 7.96秒 实景仰起 → 8.12秒 署名小窗 → 8.54秒 开满 → 8.79秒 墙后屋顶 → 9.00秒 花坛 → 9.25秒 正面 → 9.42秒 合影",
+        "文字与图形设计": "左边提供一路走近的时间，右边在同一段时间里交代拍摄结果。把花坛和合影拆成全屏切镜，走路的过程就会断掉。",
+        "转场与画面衔接": "左侧行进延续，右窗从墙后殿顶换到花坛、正立面、人物合影。左边提供一路走近的时间，右边在同一段时间里交代拍摄结果。把花坛和合影拆成全屏切镜，走路的过程就会断掉。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "杂志画册与白边相册",
+        "主副分层、色块分区与竖向边栏",
+        "固定模板换项、分支与流程运转",
+        "错峰进入 + 整组停读",
+        "竖排文字与边栏/角标排版",
+        "固定框/设备内替换画面"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "7.29秒，手指围住镜头，建筑只留上部，紧接广场。7.71秒，底部石地变少，最上层檐顶进入取景。8.04秒，小窗阶梯式长大，到满屏时两角的字还在。8.75秒，左侧行进延续，右窗从墙后殿顶换到花坛、正立面、人物合影。"
+      },
+      "search_aliases": [
+        "双窗游览",
+        "画中画",
+        "竖幅相册",
+        "异步分屏",
+        "窗口扩张"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/evidence/00211.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ace-beijing-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ace-beijing.html#ace-beijing-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ace-beijing&case=ace-beijing-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/preview-web.mp4",
+        "start": 7.291667,
+        "end": 9.541667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "逐一核对 0–23.50 秒的 564 帧及其解码时间戳，以第 0 帧为起点。自动初分 54 段，按背景、动作与图层关系复核为 51 个镜头单元。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ace-beijing-c06",
+      "film_id": "ace-beijing",
+      "case_id": "ace-beijing-c06",
+      "title": "脚、车把和背影交代一次出发",
+      "work": "当你拥有一台微单形态的徕卡运动相机",
+      "source_range": {
+        "label": "00:09.542–00:11.750",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 9.541667,
+        "end": 11.75
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "镜头从看人到贴车底，再到自己在骑。每次换位置都有黄车的一部分可认，省略了上车的完整过程。"
+      },
+      "observation": "可借鉴｜构图与空间、动效方式、运动节奏、文字与图形设计、镜头运动",
+      "understanding": "镜头从看人到贴车底，再到自己在骑。每次换位置都有黄车的一部分可认，省略了上车的完整过程。",
+      "scene": "踩踏接力",
+      "fun": "9.54秒，人向车靠，脚还落在白线之间。9.88秒，裤腿从边缘靠近，鞋底遮过部分亮区。10.33秒，右下随后压入整车背影，左窗只被遮一角。10.83秒，膝盖上下交替，路面向下流，车把横在中段。11.12秒，骑手向纵深走，两侧栏杆向远处汇聚。",
+      "visual_observations": {
+        "构图与空间": "局部在左，人物全身在右，画框彼此错位。镜头从看人到贴车底，再到自己在骑。每次换位置都有黄车的一部分可认，省略了上车的完整过程。",
+        "动效方式": "9.54秒，人向车靠，脚还落在白线之间。9.88秒，裤腿从边缘靠近，鞋底遮过部分亮区。10.33秒，右下随后压入整车背影，左窗只被遮一角。10.83秒，膝盖上下交替，路面向下流，车把横在中段。11.12秒，骑手向纵深走，两侧栏杆向远处汇聚。",
+        "运动节奏": "9.62秒 人还站着 → 10.17秒 鞋底遮光 → 10.38秒 脚踩上车 → 10.67秒 背影叠入 → 11.00秒 影子前行 → 11.50秒 车驶入远处",
+        "文字与图形设计": "镜头从看人到贴车底，再到自己在骑。每次换位置都有黄车的一部分可认，省略了上车的完整过程。",
+        "镜头运动": "平视中轴略偏左，黄车在身侧。 视线倒向车底，踏板近大，身体被切碎。 局部在左，人物全身在右，画框彼此错位。 俯看行进，影子延长了前方的空间。 视线平着追向前方，树和路边形成透视。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "methods": [
+        "左右/上下对照分屏",
+        "图卡与元素错峰逐项入场",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "竖排文字与边栏/角标排版",
+        "广角、俯拍与特色视角"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "9.54秒，人向车靠，脚还落在白线之间。9.88秒，裤腿从边缘靠近，鞋底遮过部分亮区。10.33秒，右下随后压入整车背影，左窗只被遮一角。10.83秒，膝盖上下交替，路面向下流，车把横在中段。11.12秒，骑手向纵深走，两侧栏杆向远处汇聚。"
+      },
+      "search_aliases": [
+        "踩踏接力",
+        "踏板视角",
+        "错位双框",
+        "主观镜头",
+        "黄车"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/evidence/00256.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ace-beijing-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ace-beijing.html#ace-beijing-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ace-beijing&case=ace-beijing-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/preview-web.mp4",
+        "start": 9.541667,
+        "end": 11.75,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "逐一核对 0–23.50 秒的 564 帧及其解码时间戳，以第 0 帧为起点。自动初分 54 段，按背景、动作与图层关系复核为 51 个镜头单元。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ace-beijing-c07",
+      "film_id": "ace-beijing",
+      "case_id": "ace-beijing-c07",
+      "title": "一脚还没蹬完，已经穿过六个地方",
+      "work": "当你拥有一台微单形态的徕卡运动相机",
+      "source_range": {
+        "label": "00:11.750–00:13.083",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 11.75,
+        "end": 13.083333
+      },
+      "purpose_ids": [
+        "process"
+      ],
+      "purpose_labels": [
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "骑手负责说明时间还在连续向前，墙上方的跳变负责说明已经走了很远。石墙同时给车轮一条可信的地面，挡住六个背景互不相干的路面。"
+      },
+      "observation": "可借鉴｜人物与物件造型、构图与空间、动效方式、运动节奏、转场与画面衔接。迁移方法｜给一个不断向前的动作找一条天然分界线。跨地点只切线的另一侧，接触面和动作一起保留。",
+      "understanding": "骑手负责说明时间还在连续向前，墙上方的跳变负责说明已经走了很远。石墙同时给车轮一条可信的地面，挡住六个背景互不相干的路面。",
+      "scene": "骑行换景",
+      "fun": "11.750 秒切到侧面。楼群占 2 帧，高楼 4 帧，街道、广场、水边各 6 帧，黄树 8 帧。骑手在矮墙前持续向右，墙上方跳换五次。",
+      "visual_observations": {
+        "人物与物件造型": "黄车出现在左下，横向石墙上方是一排建筑。一排黄树落在建筑前，骑手移向画面右侧。",
+        "构图与空间": "人群在远层，车把越过石墙线。骑手负责说明时间还在连续向前，墙上方的跳变负责说明已经走了很远。石墙同时给车轮一条可信的地面，挡住六个背景互不相干的路面。",
+        "动效方式": "11.750 秒切到侧面。楼群占 2 帧，高楼 4 帧，街道、广场、水边各 6 帧，黄树 8 帧。骑手在矮墙前持续向右，墙上方跳换五次。",
+        "运动节奏": "11.75秒 楼前出发 → 11.83秒 高楼 → 12.00秒 街道 → 12.25秒 广场 → 12.50秒 水边 → 12.75秒 黄树 → 13.04秒 骑至右侧",
+        "转场与画面衔接": "最后一景比起点多留数帧，未等出画就切。骑手负责说明时间还在连续向前，墙上方的跳变负责说明已经走了很远。石墙同时给车轮一条可信的地面，挡住六个背景互不相干的路面。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍抠像与拼贴组合",
+        "前中后景遮挡与框式构图",
+        "前景锁定 + 背景动态切换",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "11.750 秒切到侧面。楼群占 2 帧，高楼 4 帧，街道、广场、水边各 6 帧，黄树 8 帧。骑手在矮墙前持续向右，墙上方跳换五次。"
+      },
+      "search_aliases": [
+        "骑行换景",
+        "前景连续",
+        "矮墙遮罩",
+        "多地压缩",
+        "横向骑行"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/evidence/00294.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ace-beijing-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ace-beijing.html#ace-beijing-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ace-beijing&case=ace-beijing-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/preview-web.mp4",
+        "start": 11.75,
+        "end": 13.083333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "逐一核对 0–23.50 秒的 564 帧及其解码时间戳，以第 0 帧为起点。自动初分 54 段，按背景、动作与图层关系复核为 51 个镜头单元。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ace-beijing-c08",
+      "film_id": "ace-beijing",
+      "case_id": "ace-beijing-c08",
+      "title": "骑行的横向速度，交给树枝接住",
+      "work": "当你拥有一台微单形态的徕卡运动相机",
+      "source_range": {
+        "label": "00:13.083–00:16.292",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 13.083333,
+        "end": 16.291667
+      },
+      "purpose_ids": [
+        "mood"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先沿用上一段横向窄带，随后让观看方向转成向上。牌楼和暗巷只闪一下，树冠、墙角和天空各有半秒左右，密集段之后能缓口气。"
+      },
+      "observation": "可借鉴｜配色、动效方式、运动节奏、光影处理、镜头运动",
+      "understanding": "先沿用上一段横向窄带，随后让观看方向转成向上。牌楼和暗巷只闪一下，树冠、墙角和天空各有半秒左右，密集段之后能缓口气。",
+      "scene": "横缝开画",
+      "fun": "13.08秒，横带分次增高，最后露出整棵树的仰视画面。13.54秒，枝叶的亮点落到建筑边，迅速换成巷口。13.71秒，强光留在远端，视线沿巷子进入纵深。13.92秒，连续的树冠比前两次建筑闪切停得久。14.67秒，金叶退到上边沿，墙影显出枝条轮廓。15.12秒，亮斑夹在树杈间，石块在下边缘掠过。15.71秒，斜线停留，下一镜的房角接到画面中央。",
+      "visual_observations": {
+        "配色": "画面上下被红色遮住，只留一条穿过树干的横带。屋角从左下斜入，黄树向右上天空延伸。",
+        "动效方式": "13.08秒，横带分次增高，最后露出整棵树的仰视画面。13.54秒，枝叶的亮点落到建筑边，迅速换成巷口。13.71秒，强光留在远端，视线沿巷子进入纵深。13.92秒，连续的树冠比前两次建筑闪切停得久。14.67秒，金叶退到上边沿，墙影显出枝条轮廓。15.12秒，亮斑夹在树杈间，石块在下边缘掠过。15.71秒，斜线停留，下一镜的房角接到画面中央。",
+        "运动节奏": "13.12秒 红缝 → 13.38秒 露出树冠 → 13.50秒 全幅 → 13.62秒 牌楼 → 13.79秒 暗巷 → 14.29秒 黄叶 → 14.79秒 青天 → 15.33秒 逆光 → 15.92秒 斜屋角",
+        "光影处理": "画面上下被红色遮住，只留一条穿过树干的横带。屋角从左下斜入，黄树向右上天空延伸。",
+        "镜头运动": "上下边退开，树枝位置保持连贯。 低角度向上，逆光把结构切成深浅面。 近墙暗，远处小人靠近明暗交界。 仰看树顶，细枝在亮叶前分叉。 视线沿墙角抬向屋脊，画面留空。 低视角略移动，树干前后层分开。 倾斜构图稳定，不能据此判定相机滚转。"
+      },
+      "dimensions": [
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "光影处理",
+        "镜头运动"
+      ],
+      "methods": [
+        "冷暖与明暗情绪对照",
+        "遮罩洗画、翻页与粒子爆发",
+        "密集之后留白/留黑呼吸",
+        "自然光影、逆光与氛围光晕",
+        "广角、俯拍与特色视角"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "13.08秒，横带分次增高，最后露出整棵树的仰视画面。13.54秒，枝叶的亮点落到建筑边，迅速换成巷口。13.71秒，强光留在远端，视线沿巷子进入纵深。13.92秒，连续的树冠比前两次建筑闪切停得久。14.67秒，金叶退到上边沿，墙影显出枝条轮廓。15.12秒，亮斑夹在树杈间，石块在下边缘掠过。15.71秒，斜线停留，下一镜的房角接到画面中央。"
+      },
+      "search_aliases": [
+        "横缝开画",
+        "红色遮幅",
+        "逆光",
+        "仰拍组接",
+        "冷暖"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/evidence/00331.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ace-beijing-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ace-beijing.html#ace-beijing-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ace-beijing&case=ace-beijing-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/preview-web.mp4",
+        "start": 13.083333,
+        "end": 16.291667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "逐一核对 0–23.50 秒的 564 帧及其解码时间戳，以第 0 帧为起点。自动初分 54 段，按背景、动作与图层关系复核为 51 个镜头单元。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ace-beijing-c09",
+      "film_id": "ace-beijing",
+      "case_id": "ace-beijing-c09",
+      "title": "白一帧，红三帧，行人变成自己的标记",
+      "work": "当你拥有一台微单形态的徕卡运动相机",
+      "source_range": {
+        "label": "00:16.292–00:17.500",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 16.291667,
+        "end": 17.5
+      },
+      "purpose_ids": [
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "街角和房顶没有动，只有人的颜色失真。观众会在切走前重新注意到这一步，紧接的蓝车又把红色迅速清掉。"
+      },
+      "observation": "可借鉴｜人物与物件造型、配色、动效方式、运动节奏、转场与画面衔接",
+      "understanding": "街角和房顶没有动，只有人的颜色失真。观众会在切走前重新注意到这一步，紧接的蓝车又把红色迅速清掉。",
+      "scene": "步态显色",
+      "fun": "16.29秒，人向左跨步，轮廓白闪一帧再红三帧，街景不变。16.83秒，整块冷色车身接过红色步行轮廓，随后切近景。17.12秒，相机遮住下半张脸，手指停在机身两侧。",
+      "visual_observations": {
+        "人物与物件造型": "蓝衣长裤行人横过灰房拐角，逆光从左侧透出。暗边围住墨镜和蓝衣，持机人把镜头正对观众。",
+        "配色": "蓝衣长裤行人横过灰房拐角，逆光从左侧透出。暗边围住墨镜和蓝衣，持机人把镜头正对观众。",
+        "动效方式": "16.29秒，人向左跨步，轮廓白闪一帧再红三帧，街景不变。16.83秒，整块冷色车身接过红色步行轮廓，随后切近景。17.12秒，相机遮住下半张脸，手指停在机身两侧。",
+        "运动节奏": "16.42秒 人过街角 → 16.62秒 跨步 → 16.67秒 白形 → 16.71秒 红形 → 16.79秒 末帧红形 → 16.92秒 蓝色公交 → 17.33秒 圆边持机",
+        "转场与画面衔接": "相机遮住下半张脸，手指停在机身两侧。街角和房顶没有动，只有人的颜色失真。观众会在切走前重新注意到这一步，紧接的蓝车又把红色迅速清掉。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍抠像与拼贴组合",
+        "高饱和撞色与活泼广告色",
+        "实拍联动与局部夸张变形",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "16.29秒，人向左跨步，轮廓白闪一帧再红三帧，街景不变。16.83秒，整块冷色车身接过红色步行轮廓，随后切近景。17.12秒，相机遮住下半张脸，手指停在机身两侧。"
+      },
+      "search_aliases": [
+        "步态显色",
+        "人物剪影",
+        "轮廓闪白",
+        "冷暖撞色",
+        "公交车"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/evidence/00401.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ace-beijing-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ace-beijing.html#ace-beijing-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ace-beijing&case=ace-beijing-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/preview-web.mp4",
+        "start": 16.291667,
+        "end": 17.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "逐一核对 0–23.50 秒的 564 帧及其解码时间戳，以第 0 帧为起点。自动初分 54 段，按背景、动作与图层关系复核为 51 个镜头单元。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ace-beijing-c10",
+      "film_id": "ace-beijing",
+      "case_id": "ace-beijing-c10",
+      "title": "让边栏替观众记住主题",
+      "work": "当你拥有一台微单形态的徕卡运动相机",
+      "source_range": {
+        "label": "00:17.500–00:19.500",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 17.5,
+        "end": 19.5
+      },
+      "purpose_ids": [
+        "mood"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "阅读时间和看图时间可以分开。Golden 与 Autumn 固定在两侧，中央从第 427 帧起每三帧换图，重复一次树冠，观众仍能抓住季节。"
+      },
+      "observation": "可借鉴｜视觉风格、构图与空间、动效方式、运动节奏、文字与图形设计、转场与画面衔接",
+      "understanding": "阅读时间和看图时间可以分开。Golden 与 Autumn 固定在两侧，中央从第 427 帧起每三帧换图，重复一次树冠，观众仍能抓住季节。",
+      "scene": "三帧相册",
+      "fun": "红纸和桥面先建立版式。17.792 秒起，树梢、黄叶、屋檐、黄叶、路牌、门墙各占三帧。18.542 秒撤掉边栏和英文，街道恢复全幅。",
+      "visual_observations": {
+        "视觉风格": "阅读时间和看图时间可以分开。Golden 与 Autumn 固定在两侧，中央从第 427 帧起每三帧换图，重复一次树冠，观众仍能抓住季节。",
+        "构图与空间": "枝条交点回到原来位置。阅读时间和看图时间可以分开。Golden 与 Autumn 固定在两侧，中央从第 427 帧起每三帧换图，重复一次树冠，观众仍能抓住季节。",
+        "动效方式": "红纸和桥面先建立版式。17.792 秒起，树梢、黄叶、屋檐、黄叶、路牌、门墙各占三帧。18.542 秒撤掉边栏和英文，街道恢复全幅。",
+        "运动节奏": "17.50秒 整红 → 17.62秒 桥面 → 17.83秒 逆光黄树 → 17.96秒 枝叶 → 18.08秒 屋檐 → 18.21秒 枝叶返回 → 18.33秒 路牌 → 18.46秒 门墙 → 18.71秒 街道全宽 → 19.25秒 单车掠过",
+        "文字与图形设计": "阅读时间和看图时间可以分开。Golden 与 Autumn 固定在两侧，中央从第 427 帧起每三帧换图，重复一次树冠，观众仍能抓住季节。",
+        "转场与画面衔接": "路面下流，前车偏向左侧，远处树冠打开。阅读时间和看图时间可以分开。Golden 与 Autumn 固定在两侧，中央从第 427 帧起每三帧换图，重复一次树冠，观众仍能抓住季节。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "杂志画册与白边相册",
+        "主副分层、色块分区与竖向边栏",
+        "固定模板换项、分支与流程运转",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "竖排文字与边栏/角标排版",
+        "固定框/设备内替换画面"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "红纸和桥面先建立版式。17.792 秒起，树梢、黄叶、屋檐、黄叶、路牌、门墙各占三帧。18.542 秒撤掉边栏和英文，街道恢复全幅。"
+      },
+      "search_aliases": [
+        "三帧相册",
+        "固定版式",
+        "金秋",
+        "快切回跳",
+        "英文侧标"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/evidence/00437.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ace-beijing-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ace-beijing.html#ace-beijing-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ace-beijing&case=ace-beijing-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/preview-web.mp4",
+        "start": 17.5,
+        "end": 19.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "逐一核对 0–23.50 秒的 564 帧及其解码时间戳，以第 0 帧为起点。自动初分 54 段，按背景、动作与图层关系复核为 51 个镜头单元。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ace-beijing-c11",
+      "film_id": "ace-beijing",
+      "case_id": "ace-beijing-c11",
+      "title": "让人走进四张本来接不上的照片",
+      "work": "当你拥有一台微单形态的徕卡运动相机",
+      "source_range": {
+        "label": "00:19.500–00:21.958",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 19.5,
+        "end": 21.958333
+      },
+      "purpose_ids": [
+        "fun"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "如果先铺四格，眼睛会先看分界线。先让脚下有路，再把四周换掉，四张照片便像是同一次散步经过的景物。"
+      },
+      "observation": "可借鉴｜人物与物件造型、构图与空间、动效方式、运动节奏、转场与画面衔接。迁移方法｜先让角色踩在一条可信的路径上，再沿角色周围逐块替换环境，路径和落脚点始终不断。",
+      "understanding": "如果先铺四格，眼睛会先看分界线。先让脚下有路，再把四周换掉，四张照片便像是同一次散步经过的景物。",
+      "scene": "弯路拼贴",
+      "fun": "19.50秒，白人形落成背影和弯路，左上、右上、右下、左下依次换成秋景，脚步仍连贯。",
+      "visual_observations": {
+        "人物与物件造型": "红门和黄树先占满画面，蓝衣背影出现在门的上方。红门和黄树先占满画面，蓝衣背影出现在门的上方。",
+        "构图与空间": "底层机位仰看门楣，前层是平望背影，弯路盖住拼缝。如果先铺四格，眼睛会先看分界线。先让脚下有路，再把四周换掉，四张照片便像是同一次散步经过的景物。",
+        "动效方式": "19.50秒，白人形落成背影和弯路，左上、右上、右下、左下依次换成秋景，脚步仍连贯。",
+        "运动节奏": "20.00秒 红门原景 → 20.29秒 白色背影 → 20.42秒 弯路落地 → 20.67秒 左上 → 20.92秒 右上 → 21.25秒 右下 → 21.50秒 左下 → 21.83秒 四景合拢",
+        "转场与画面衔接": "白人形落成背影和弯路，左上、右上、右下、左下依次换成秋景，脚步仍连贯。如果先铺四格，眼睛会先看分界线。先让脚下有路，再把四周换掉，四张照片便像是同一次散步经过的景物。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍抠像与拼贴组合",
+        "多格网格、三联与照片墙",
+        "前景锁定 + 背景动态切换",
+        "错峰进入 + 整组停读",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "19.50秒，白人形落成背影和弯路，左上、右上、右下、左下依次换成秋景，脚步仍连贯。"
+      },
+      "search_aliases": [
+        "弯路拼贴",
+        "顺时针换景",
+        "曲线路径",
+        "四格拼贴",
+        "旅行背影"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/evidence/00502.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ace-beijing-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ace-beijing.html#ace-beijing-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ace-beijing&case=ace-beijing-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/preview-web.mp4",
+        "start": 19.5,
+        "end": 21.958333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "逐一核对 0–23.50 秒的 564 帧及其解码时间戳，以第 0 帧为起点。自动初分 54 段，按背景、动作与图层关系复核为 51 个镜头单元。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
+      "prompt_available": true
+    },
+    {
+      "id": "ace-beijing-c12",
+      "film_id": "ace-beijing",
+      "case_id": "ace-beijing-c12",
+      "title": "相册中间的小圆点，最后装着拍摄者",
+      "work": "当你拥有一台微单形态的徕卡运动相机",
+      "source_range": {
+        "label": "00:21.958–00:23.500",
+        "note": "按源片时间戳与包装动作定位",
+        "start": 21.958333,
+        "end": 23.5
+      },
+      "purpose_ids": [
+        "reveal"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先读到圆形，才读出它是凸面镜，最后发现拍照的人也在里面。开头在看一台相机，结尾借镜子看到了拿相机的人。"
+      },
+      "observation": "可借鉴｜人物与物件造型、构图与空间、动效方式、运动节奏、转场与画面衔接。迁移方法｜让答案从一开始就在小画面里，只改变它的面积，让观众晚一点认出它。",
+      "understanding": "先读到圆形，才读出它是凸面镜，最后发现拍照的人也在里面。开头在看一台相机，结尾借镜子看到了拿相机的人。",
+      "scene": "圆镜回收",
+      "fun": "21.96秒，两侧图块保持，圆镜越变越大，逐渐显出方形素材的边界。23.21秒，街道和人影一起进入全屏，举机姿势留到结束。",
+      "visual_observations": {
+        "人物与物件造型": "红底中央出现凸面镜，左上拱门与右下黄叶随后补齐。凸面镜填满画面，红色镜沿仍在左边，举机人映在下方。",
+        "构图与空间": "视野由镜面弯曲，人的脸被相机部分挡住。先读到圆形，才读出它是凸面镜，最后发现拍照的人也在里面。开头在看一台相机，结尾借镜子看到了拿相机的人。",
+        "动效方式": "21.96秒，两侧图块保持，圆镜越变越大，逐渐显出方形素材的边界。23.21秒，街道和人影一起进入全屏，举机姿势留到结束。",
+        "运动节奏": "21.96秒 红底清空 → 22.04秒 负色圆片 → 22.12秒 拱门加入 → 22.29秒 黄叶加入 → 22.71秒 圆镜压住边图 → 23.12秒 镜面扩张 → 23.21秒 全幅 → 23.46秒 举机人",
+        "转场与画面衔接": "街道和人影一起进入全屏，举机姿势留到结束。先读到圆形，才读出它是凸面镜，最后发现拍照的人也在里面。开头在看一台相机，结尾借镜子看到了拿相机的人。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "前中后景遮挡与框式构图",
+        "虚拟画布推拉与层级缩放",
+        "因果工序、提问比对与反转揭晓",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "21.96秒，两侧图块保持，圆镜越变越大，逐渐显出方形素材的边界。23.21秒，街道和人影一起进入全屏，举机姿势留到结束。"
+      },
+      "search_aliases": [
+        "圆镜回收",
+        "凸面镜",
+        "容器放大",
+        "镜中自拍",
+        "首尾呼应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/evidence/00545.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/ace-beijing-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/ace-beijing.html#ace-beijing-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=ace-beijing&case=ace-beijing-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/ace-beijing/preview-web.mp4",
+        "start": 21.958333,
+        "end": 23.5,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "逐一核对 0–23.50 秒的 564 帧及其解码时间戳，以第 0 帧为起点。自动初分 54 段，按背景、动作与图层关系复核为 51 个镜头单元。",
+      "pending": "字体与缓动参数未核实，声音不分析。",
       "prompt_available": true
     },
     {
