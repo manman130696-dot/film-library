@@ -1,0 +1,168 @@
+name: Import market show reference
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-market-show.yml']
+permissions:
+  contents: write
+jobs:
+  prepare:
+    if: "github.event.before == 'ab84c380ae86ee120699839dbabec9caef509c5b' && github.run_attempt == 1 && github.event.head_commit.message == 'Import 不就是菜市场 · 23 references and silent 640×480 preview'"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Guard this one-time market-show import against duplicate publication
+        run: |
+          test ! -e entries/market-show.json
+          test ! -e reports/market-show
+          test -e entries/ace-beijing.json
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+      - name: Prepare frame extraction
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg python3-pil
+      - name: Verify files, decode preview and connect 23 references
+        run: |
+          /usr/bin/python3 - <<'PY'
+          from pathlib import Path as P
+          import json,hashlib,re,subprocess
+          from PIL import Image
+          stage=P('.market-show-import')
+          root=P('reports/market-show')
+          def load(p):return json.loads(P(p).read_text())
+          def save(p,d):P(p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          assert not root.exists() and not P('entries/market-show.json').exists()
+          manifest=load(stage/'manifest.json')
+          for f,h in manifest['text'].items():
+              assert f in ['entries/market-show.json','references/market-show-integration.json'] or re.fullmatch(r'reports/market-show/[a-z-]+\.(?:md|html|txt|json)',f)
+              src=stage/f
+              assert not src.is_symlink() and not P(f).exists()
+              assert hashlib.sha256(src.read_bytes()).hexdigest()==h
+              P(f).parent.mkdir(parents=True,exist_ok=True)
+              P(f).write_bytes(src.read_bytes())
+          parts=[]
+          for i,h in enumerate(manifest['previewParts']):
+              part=stage/f'preview-{i:02}.part'
+              assert not part.is_symlink()
+              b=part.read_bytes()
+              assert len(b)==(147617 if i==30 else 320000)
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==h
+              parts.append(b)
+          data=b''.join(parts)
+          assert len(data)==9747617 and hashlib.sha256(data).hexdigest()=='587dcf7a47c2714a3bdee4913b965ac9937068fb7f60ed399f15633d4a029307'
+          media=root/'preview-web.mp4'
+          media.write_bytes(data)
+          streams=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(media)]))['streams']
+          assert len(streams)==1 and (streams[0]['codec_name'],streams[0]['width'],streams[0]['height'],streams[0]['nb_frames'])==('h264',640,480,'5210')
+          e=load('entries/market-show.json')
+          shots=load(root/'shots.json')
+          assert e['id']=='market-show' and len(e['cases'])==len(e['shots'])==23 and e['fullPreview'] and abs(e['duration']-217.083333)<.0001
+          assert len(shots['shots'])==120 and len(load(root/'timed-camera-prompts.json')['windows'])==120
+          assert len(load(root/'reverse-prompts.json'))==16
+          assert e['sourceSha256']=='8a2966471cee4619a9001d7162c820aa356edc0e124f257dfe2bf1c5d9c4b201'
+          jobs={}
+          def frame(idx,f,box=None):
+              assert 0<=idx<5210 and re.fullmatch('(?:frames|evidence|portraits)/[A-Za-z0-9]+[.]jpg',f)
+              jobs.setdefault(idx,[]).append((root/f,box))
+          for c in e['cases']:
+              assert 0<=c['start']<c['end']<=e['duration']
+              for t in c['visualAnnotations']['evidenceFrames']:
+                  assert c['start']<=t['time']<c['end'] and abs(t['frameIndex']/24-t['time'])<.00001
+                  frame(t['frameIndex'],str(P(t['image']).relative_to(root)))
+          for s in shots['shots']:
+              for fr in s['frames'].values():frame(fr['publicFrameIndex'],fr['src'])
+          for who in shots['cast']:
+              q=who['portraitSource']['crop']
+              box=[round(j*2/3) for j in (q['x'],q['y'],q['x']+q['width'],q['y']+q['height'])]
+              frame(round(who['portraitTime']*24),who['portrait'],box)
+          p=subprocess.Popen(['ffmpeg','-v','error','-i',str(media),'-pix_fmt','rgb24','-f','rawvideo','-'],stdout=subprocess.PIPE)
+          for i in range(5210):
+              b=p.stdout.read(640*480*3)
+              assert len(b)==640*480*3
+              if i in jobs:
+                  im=Image.frombytes('RGB',(640,480),b)
+                  for f,box in jobs.pop(i):
+                      f.parent.mkdir(exist_ok=True)
+                      (im.crop(box) if box else im).save(f,quality=85,optimize=True)
+          assert not jobs and p.wait()==0
+          assert [len(list((root/k).glob('*.jpg'))) for k in ['frames','portraits','evidence']]==[240,2,115]
+          assert all(P(e[k]).is_file() for k in ('poster','report','preview'))
+          assert all(P(c['image']).is_file() for c in e['cases'])
+          patch=load('references/market-show-integration.json')
+          P('references/market-show-integration.json').unlink()
+          p=P('archive-loader.js')
+          s=p.read_text()
+          assert s.count("'entries/boss-out.json'")==1 and 'market-show' not in s
+          s=s.replace("'entries/boss-out.json'","'entries/boss-out.json', 'entries/market-show.json'")
+          s,n=re.subn(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-16';",s)
+          assert n==1
+          p.write_text(s)
+          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data'])]:
+              p=P(name)
+              s=p.read_text()
+              for f in files:
+                  s,n=re.subn(f+r'\.js\?v=[\w-]+',f+'.js?v=20261216-market-show',s)
+                  assert n>=1
+              p.write_text(s)
+          p=P('references/search-purpose-editorial.json')
+          d=load(p)
+          assert not set(d['records']).intersection(patch['purposeRecords'])
+          d['records'].update(patch['purposeRecords'])
+          save(p,d)
+          p=P('references/dimension-editorial.tsv')
+          p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
+          count=0
+          for i in range(12):
+              p=P(f'references/collections/dimension-{i}.json')
+              d=load(p)
+              count+=len(d['groups'])
+              changed=False
+              for di,name,cid in patch['links']:
+                  if di!=i:continue
+                  g=next(g for g in d['groups'] if g['name']==name)
+                  if cid not in g['ids']:g['ids'].append(cid);changed=True
+              if changed:
+                  d['updatedAt']='2026-12-16'
+                  save(p,d)
+          assert count==91
+          p=P('scripts/build-dimension-summary.mjs')
+          s=p.read_text()
+          old=' records.push(r);'
+          assert s.count(old)==1
+          p.write_text(s.replace(old," if(f.id==='market-show'){r.evidence=c.evidenceBasis;r.range='按 24 帧源片定位，截图取自静音预览';r.pending='字体、缓动曲线未核实。仅分析视觉。';r.editorialStatus='source_frames_reviewed';if(c.adaptation_suggestion.startsWith('实拍')){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}\n"+old))
+          p=P('README.md')
+          p.write_text(p.read_text().rstrip()+'\n\n## 不就是菜市场\n\n[片库作品](index.html?video=market-show) · [23 组综艺包装与 B 镜](reports/market-show/market.html) · [120 个逐镜单元](reports/market-show/shots-report.html)\n\n完整 640×480 静音预览。可查价签放大、番茄采访、同位换物与人物小志。\n')
+          print('Verified silent 5210-frame preview, 357 images, 120 units, 23 references and 91 collections')
+          PY
+      - name: Build and verify search, reading and dimensions
+        run: |
+          for action in '' '--check'; do
+            node scripts/build-reading-index.mjs $action
+            node scripts/build-dimension-summary.mjs $action
+            node scripts/build-reference-search.mjs $action
+          done
+          node .github/scripts/check_dimension_summary.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
+          node - <<'JS'
+          const assert=require('node:assert/strict'),film=require('./read/films/market-show.json'),data=require('./read/references.json').entries,search=require('./reference-search.js');
+          assert.equal(film.visual_annotation_count,23);
+          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length===5));
+          const mine=data.filter(e=>e.film_id==='market-show');
+          assert.equal(mine.length,23);
+          assert.ok(mine.every(e=>e.methods.length&&e.playback.available));
+          const idx=require('node:fs').readFileSync('read/reference-index.json','utf8');
+          for(const c of film.cases)assert.ok(idx.includes(c.id));
+          for(const [query,n] of [['价签放大',5],['番茄采访',8],['同位换物',15],['人物小志',18]])assert.ok(search.search(data,{query}).some(x=>x.entry.id===film.cases[n-1].id));
+          JS
+      - name: Commit only the new report and its indexes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md reports/market-show entries/market-show.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js
+          git rm -r -- .market-show-import
+          git commit -m '[market-show-published] Add 23 market references to 91 existing collections'
+          git push origin HEAD:main
