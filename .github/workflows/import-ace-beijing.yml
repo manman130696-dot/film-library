@@ -1,135 +1,123 @@
-name: Import Beijing camera travel references
+name: Verify Beijing camera motion and B-roll public playback
 on:
   push:
     branches: [main]
     paths: ['.github/workflows/import-ace-beijing.yml']
+  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
-  import:
-    if: "github.event.head_commit.message == 'Import 北京五日 · 12 creative references, silent 640×360 preview'"
-    runs-on: ubuntu-latest
+  playback:
     timeout-minutes: 15
+    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify the silent preview, visual references and catalogue
+      - name: Check published site in Chrome
         run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import hashlib,io,json,re,tarfile
-          def read(p):return json.loads(Path(p).read_text())
-          def save(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
-          manifest={"images":{"size":8572618,"sha":"2e470cfa1e938a1ed7960b147aec970fab2e8594211a67e4489e3c6b7ab5c216","parts":[["acebj-images-0.part",420000,"e1b4fc9816480934dd913fb8222375668e5f69f9fb3ce8aa07d091c4881d9d73","f1475f3cf0ea85ebe9c21a21e83693303c5eaa29"],["acebj-images-1.part",420000,"ba45f28df6e2f7fb6c71e73047ec2b4eb8f04876c3934a4b18b8cf7c5a8617ea","7dfc60841542fc1a9d9da90d645969b6701f1635"],["acebj-images-2.part",420000,"6c7d160df65353cae082b793785a7a22eca8ec0d9d6fdda5a222b40ce7b843cf","d119d80d48de58835e0868d1e5134a5f388065bb"],["acebj-images-3.part",420000,"fb7d3b4bdcecf6be9fe6091fe3d019c6b001327063708bf28785e4c6513f0496","f131d979ae06002700293d6c5a1351274b6da1fa"],["acebj-images-4.part",420000,"cd5fa6c5403c2af0c9ece9a8f78e80f80cf938ac5436ad6be67848c62a1ba9c7","2af95e4a7d87ab82b1fe53186bbee60460cc6202"],["acebj-images-5.part",420000,"b134be543854698bac3002d6148a80f84cffae7f478c5d6eb82b9c805e36b546","9cc6c4ce3f52315d9e7a6b9c366878f9ebccf9c3"],["acebj-images-6.part",420000,"c4373664bb2eb7a28232a2f8a527f363e43e4e0e10e0da483f1c386493f57415","f5b791e3e87636d1f57d5c1c41693936dc4a6823"],["acebj-images-7.part",420000,"34c47e0486b94ea8ed75fa8c61060f81408b5a0d15e1eb36544365d76a7f18f4","47461a0f805a71f5f64dd58973e1da14d5e9ac1f"],["acebj-images-8.part",420000,"f318ab81eb61f16cdfd0b8ababecbc0befe0632127f3585fc5380ef35fcb1c41","3607ccd62d698bc7d54217d17e6a861f81697102"],["acebj-images-9.part",420000,"4460cbd9df6012c775c961276db9a72f0e18e63b10a4371781cf9020b47e1c1d","8caa578bd83eac3d19c9fbba3d233be18e2a33da"],["acebj-images-10.part",420000,"10bf85987d939afc67b305d0cb7fb51fa585abac657261cea9d9203155eea0b0","5df4c891a5e748b283b288917b88ab285c1d25af"],["acebj-images-11.part",420000,"5996b90f5cbc372d8d53e6dff05cec7b91e03291145ed15d6c8bfda170b053b5","d182760785d30ff148061a2d4dc69520495f01ea"],["acebj-images-12.part",420000,"9b04c9ae3a5e40c650d7ada7202b72b4b33e72414d3e7c0d4c1218e97577b957","d8109da655212f2a2c3dac71459f192a898d6780"],["acebj-images-13.part",420000,"d035b29dee96980f0880cab8ed917f756f7db1ef6c89d9d7e3716468f4354482","64c0c5b1480b3b251b4cbe6552b80ad95d2eb138"],["acebj-images-14.part",420000,"1f982d67ade495b006d9415e0b2cfd3e040e1dbcb84fc02b2aea650a1ccec201","567a5b31cb2b96f0d0a09ac82630b940c375288b"],["acebj-images-15.part",420000,"42352f72bce06771e6e06346fb96f7fd46ff6c54de18d317ae9c1e462d9cdc11","a372b75ed6b5e419918d19cec23c53e482783ba5"],["acebj-images-16.part",420000,"aed6bc06941af3485983f091f5c3bc02168e3251770c4e6791f9d43f8a21a886","138c4cbf62155f066c1b302696b54c09b5f8ac65"],["acebj-images-17.part",420000,"54929be76ebebbea45c3ca7ed97f7d7887fe76b678fb9f13f67a7ef2693eeebc","7a1d1c08547ce9a1760c16c04c195ff7baa875f8"],["acebj-images-18.part",420000,"463650a38e14c474ce7323137c95a8c80a9092f6b4f6d14ea0623437df9818c4","2e1f78ef28ca06c707e53379957cc5c0e28421b4"],["acebj-images-19.part",420000,"633bbad9f7fc7afd02ccc31848a189871ddda1030e6b7daf32d39ecbf81d2712","73da0f3e6e2afba5fd01c9082319950b7ee57f08"],["acebj-images-20.part",172618,"62df5627d8f6e0b68bea8b1804c7dea7df4375ed1a49cc5a35ffd23760ba1015","ee39d1721ef8cb23d27a729662a466eb54d44f05"]]},"data":{"size":149080,"sha":"00d154f3aa40dff66205011262856b9e74dd07918562d39d987cd4779ca6fc3a","parts":[["acebj-data-0.part",149080,"00d154f3aa40dff66205011262856b9e74dd07918562d39d987cd4779ca6fc3a","dddd2f0cee8b42b2b4328fa46eec20fabe0dc3e0"]]},"media":{"size":3644674,"sha":"adab646cfd73f5cfa1310182e75b02d803c9f71c2ceffcf260996bcc746622c4","parts":[["acebj-media-0.part",420000,"ed059331405cb9364751a7bf8bb53ff69effdcc1525b8161504a33be35b3bd20","4ea8ffc0e70ac46f9e13d98b52b91ad2835cb040"],["acebj-media-1.part",420000,"454e667d950d615ac3ffa3dfc60c253ab46d8f18c0fea03fd7e3aa0bdc6f8c8d","27735a333109b6ac1d510bf40987ebb8db3602b5"],["acebj-media-2.part",420000,"b3994dee69f6731ee0e11e710c69a3c8eb8a04d17001d95b9b89d6173b862dfc","ea0941664fc2d10b2bf4194a8513950fd708cfe1"],["acebj-media-3.part",420000,"4757cabda2b6ab0ec24c4dbe0508b895956a877efe561fbf181f55dc61e5cb2c","f22ce601bf50a455248f8fb4895f43910656e687"],["acebj-media-4.part",420000,"2c413621a981029049175272356fa61ae6968b9e0a4799c236e1e6b06ce26441","e5e9559e336ee93dab776f17409557a6e18d32fa"],["acebj-media-5.part",420000,"caeef725a7951a6983ac359c4c49398c6c1d134a39e13c58c2ae3287680e1277","b2bf2415561242bb9639861086f564d02f68a026"],["acebj-media-6.part",420000,"1bae0b7673adc23b4377f31a3cf35cc64f0842e6d69b8035bc78b625eaca5eac","156876befe9c91de8e8ae82877b7d6ddc80733a6"],["acebj-media-7.part",420000,"f568d514b9ac53619d43c20895188b68b854e732bedbebb81cdedac511eb66c3","1aa27e3e0a6d8fe3391a7c5476e342c8bfc8031e"],["acebj-media-8.part",284674,"ae1fe1dbe018b478175fc7baccfd6858beecfcb2a1e07a5702c39c7a2cbd0819","73706b4bbdb2339c29485b4955219c3ec0dd1feb"]]}}
-          allowed=set(["reports/ace-beijing/evidence/00000.jpg","reports/ace-beijing/evidence/00002.jpg","reports/ace-beijing/evidence/00008.jpg","reports/ace-beijing/evidence/00016.jpg","reports/ace-beijing/evidence/00023.jpg","reports/ace-beijing/evidence/00029.jpg","reports/ace-beijing/evidence/00035.jpg","reports/ace-beijing/evidence/00039.jpg","reports/ace-beijing/evidence/00046.jpg","reports/ace-beijing/evidence/00050.jpg","reports/ace-beijing/evidence/00057.jpg","reports/ace-beijing/evidence/00067.jpg","reports/ace-beijing/evidence/00074.jpg","reports/ace-beijing/evidence/00084.jpg","reports/ace-beijing/evidence/00093.jpg","reports/ace-beijing/evidence/00094.jpg","reports/ace-beijing/evidence/00098.jpg","reports/ace-beijing/evidence/00103.jpg","reports/ace-beijing/evidence/00104.jpg","reports/ace-beijing/evidence/00111.jpg","reports/ace-beijing/evidence/00116.jpg","reports/ace-beijing/evidence/00137.jpg","reports/ace-beijing/evidence/00145.jpg","reports/ace-beijing/evidence/00157.jpg","reports/ace-beijing/evidence/00166.jpg","reports/ace-beijing/evidence/00172.jpg","reports/ace-beijing/evidence/00179.jpg","reports/ace-beijing/evidence/00191.jpg","reports/ace-beijing/evidence/00195.jpg","reports/ace-beijing/evidence/00205.jpg","reports/ace-beijing/evidence/00211.jpg","reports/ace-beijing/evidence/00216.jpg","reports/ace-beijing/evidence/00222.jpg","reports/ace-beijing/evidence/00226.jpg","reports/ace-beijing/evidence/00231.jpg","reports/ace-beijing/evidence/00244.jpg","reports/ace-beijing/evidence/00249.jpg","reports/ace-beijing/evidence/00256.jpg","reports/ace-beijing/evidence/00264.jpg","reports/ace-beijing/evidence/00276.jpg","reports/ace-beijing/evidence/00282.jpg","reports/ace-beijing/evidence/00284.jpg","reports/ace-beijing/evidence/00288.jpg","reports/ace-beijing/evidence/00294.jpg","reports/ace-beijing/evidence/00300.jpg","reports/ace-beijing/evidence/00306.jpg","reports/ace-beijing/evidence/00313.jpg","reports/ace-beijing/evidence/00315.jpg","reports/ace-beijing/evidence/00321.jpg","reports/ace-beijing/evidence/00324.jpg","reports/ace-beijing/evidence/00327.jpg","reports/ace-beijing/evidence/00331.jpg","reports/ace-beijing/evidence/00343.jpg","reports/ace-beijing/evidence/00355.jpg","reports/ace-beijing/evidence/00368.jpg","reports/ace-beijing/evidence/00382.jpg","reports/ace-beijing/evidence/00394.jpg","reports/ace-beijing/evidence/00399.jpg","reports/ace-beijing/evidence/00400.jpg","reports/ace-beijing/evidence/00401.jpg","reports/ace-beijing/evidence/00403.jpg","reports/ace-beijing/evidence/00406.jpg","reports/ace-beijing/evidence/00416.jpg","reports/ace-beijing/evidence/00420.jpg","reports/ace-beijing/evidence/00423.jpg","reports/ace-beijing/evidence/00428.jpg","reports/ace-beijing/evidence/00431.jpg","reports/ace-beijing/evidence/00434.jpg","reports/ace-beijing/evidence/00437.jpg","reports/ace-beijing/evidence/00440.jpg","reports/ace-beijing/evidence/00443.jpg","reports/ace-beijing/evidence/00449.jpg","reports/ace-beijing/evidence/00462.jpg","reports/ace-beijing/evidence/00480.jpg","reports/ace-beijing/evidence/00487.jpg","reports/ace-beijing/evidence/00490.jpg","reports/ace-beijing/evidence/00496.jpg","reports/ace-beijing/evidence/00502.jpg","reports/ace-beijing/evidence/00510.jpg","reports/ace-beijing/evidence/00516.jpg","reports/ace-beijing/evidence/00524.jpg","reports/ace-beijing/evidence/00527.jpg","reports/ace-beijing/evidence/00529.jpg","reports/ace-beijing/evidence/00531.jpg","reports/ace-beijing/evidence/00535.jpg","reports/ace-beijing/evidence/00545.jpg","reports/ace-beijing/evidence/00555.jpg","reports/ace-beijing/evidence/00557.jpg","reports/ace-beijing/evidence/00563.jpg","reports/ace-beijing/frames/S01a.jpg","reports/ace-beijing/frames/S01b.jpg","reports/ace-beijing/frames/S02a.jpg","reports/ace-beijing/frames/S02b.jpg","reports/ace-beijing/frames/S03a.jpg","reports/ace-beijing/frames/S03b.jpg","reports/ace-beijing/frames/S04a.jpg","reports/ace-beijing/frames/S04b.jpg","reports/ace-beijing/frames/S05a.jpg","reports/ace-beijing/frames/S05b.jpg","reports/ace-beijing/frames/S06a.jpg","reports/ace-beijing/frames/S06b.jpg","reports/ace-beijing/frames/S07a.jpg","reports/ace-beijing/frames/S07b.jpg","reports/ace-beijing/frames/S08a.jpg","reports/ace-beijing/frames/S08b.jpg","reports/ace-beijing/frames/S09a.jpg","reports/ace-beijing/frames/S09b.jpg","reports/ace-beijing/frames/S10a.jpg","reports/ace-beijing/frames/S10b.jpg","reports/ace-beijing/frames/S11a.jpg","reports/ace-beijing/frames/S11b.jpg","reports/ace-beijing/frames/S12a.jpg","reports/ace-beijing/frames/S12b.jpg","reports/ace-beijing/frames/S13a.jpg","reports/ace-beijing/frames/S13b.jpg","reports/ace-beijing/frames/S14a.jpg","reports/ace-beijing/frames/S14b.jpg","reports/ace-beijing/frames/S15a.jpg","reports/ace-beijing/frames/S15b.jpg","reports/ace-beijing/frames/S16a.jpg","reports/ace-beijing/frames/S16b.jpg","reports/ace-beijing/frames/S17a.jpg","reports/ace-beijing/frames/S17b.jpg","reports/ace-beijing/frames/S18a.jpg","reports/ace-beijing/frames/S18b.jpg","reports/ace-beijing/frames/S19a.jpg","reports/ace-beijing/frames/S19b.jpg","reports/ace-beijing/frames/S20a.jpg","reports/ace-beijing/frames/S20b.jpg","reports/ace-beijing/frames/S21a.jpg","reports/ace-beijing/frames/S21b.jpg","reports/ace-beijing/frames/S22a.jpg","reports/ace-beijing/frames/S22b.jpg","reports/ace-beijing/frames/S23a.jpg","reports/ace-beijing/frames/S23b.jpg","reports/ace-beijing/frames/S24a.jpg","reports/ace-beijing/frames/S24b.jpg","reports/ace-beijing/frames/S25a.jpg","reports/ace-beijing/frames/S25b.jpg","reports/ace-beijing/frames/S26a.jpg","reports/ace-beijing/frames/S26b.jpg","reports/ace-beijing/frames/S27a.jpg","reports/ace-beijing/frames/S27b.jpg","reports/ace-beijing/frames/S28a.jpg","reports/ace-beijing/frames/S28b.jpg","reports/ace-beijing/frames/S29a.jpg","reports/ace-beijing/frames/S29b.jpg","reports/ace-beijing/frames/S30a.jpg","reports/ace-beijing/frames/S30b.jpg","reports/ace-beijing/frames/S31a.jpg","reports/ace-beijing/frames/S31b.jpg","reports/ace-beijing/frames/S32a.jpg","reports/ace-beijing/frames/S32b.jpg","reports/ace-beijing/frames/S33a.jpg","reports/ace-beijing/frames/S33b.jpg","reports/ace-beijing/frames/S34a.jpg","reports/ace-beijing/frames/S34b.jpg","reports/ace-beijing/frames/S35a.jpg","reports/ace-beijing/frames/S35b.jpg","reports/ace-beijing/frames/S36a.jpg","reports/ace-beijing/frames/S36b.jpg","reports/ace-beijing/frames/S37a.jpg","reports/ace-beijing/frames/S37b.jpg","reports/ace-beijing/frames/S38a.jpg","reports/ace-beijing/frames/S38b.jpg","reports/ace-beijing/frames/S39a.jpg","reports/ace-beijing/frames/S39b.jpg","reports/ace-beijing/frames/S40a.jpg","reports/ace-beijing/frames/S40b.jpg","reports/ace-beijing/frames/S41a.jpg","reports/ace-beijing/frames/S41b.jpg","reports/ace-beijing/frames/S42a.jpg","reports/ace-beijing/frames/S42b.jpg","reports/ace-beijing/frames/S43a.jpg","reports/ace-beijing/frames/S43b.jpg","reports/ace-beijing/frames/S44a.jpg","reports/ace-beijing/frames/S44b.jpg","reports/ace-beijing/frames/S45a.jpg","reports/ace-beijing/frames/S45b.jpg","reports/ace-beijing/frames/S46a.jpg","reports/ace-beijing/frames/S46b.jpg","reports/ace-beijing/frames/S47a.jpg","reports/ace-beijing/frames/S47b.jpg","reports/ace-beijing/frames/S48a.jpg","reports/ace-beijing/frames/S48b.jpg","reports/ace-beijing/frames/S49a.jpg","reports/ace-beijing/frames/S49b.jpg","reports/ace-beijing/frames/S50a.jpg","reports/ace-beijing/frames/S50b.jpg","reports/ace-beijing/frames/S51a.jpg","reports/ace-beijing/frames/S51b.jpg","reports/ace-beijing/portraits/A.jpg","reports/ace-beijing/portraits/B.jpg","reports/ace-beijing/portraits/C.jpg","reports/ace-beijing/portraits/D.jpg","reports/ace-beijing/portraits/G.jpg","entries/ace-beijing.json","references/ace-beijing-integration.json","reports/ace-beijing/analysis.json","reports/ace-beijing/analysis.md","reports/ace-beijing/index.html","reports/ace-beijing/reverse-prompts.json","reports/ace-beijing/reverse-prompts.md","reports/ace-beijing/shots-report.html","reports/ace-beijing/shots.json","reports/ace-beijing/shots.md","reports/ace-beijing/source.json","reports/ace-beijing/timed-camera-prompts.json","reports/ace-beijing/timed-camera-prompts.md","reports/ace-beijing/track.json","reports/ace-beijing/validation.json","reports/ace-beijing/validation.txt"])
-          def joined(kind):
-              chunks=[]
-              for name,n,h,_ in manifest[kind]['parts']:
-                  b=Path(name).read_bytes()
-                  assert len(b)==n and hashlib.sha256(b).hexdigest()==h
-                  chunks.append(b)
-              data=b''.join(chunks)
-              assert len(data)==manifest[kind]['size'] and hashlib.sha256(data).hexdigest()==manifest[kind]['sha']
-              return data
-          for kind in ['images','data']:
-              with tarfile.open(fileobj=io.BytesIO(joined(kind)),mode='r:gz') as t:
-                  for x in t.getmembers():
-                      p=Path(x.name)
-                      assert x.isfile() and not p.is_absolute() and '..' not in p.parts and not p.exists() and x.name in allowed
-                      assert p.suffix in ('.json','.html','.jpg','.md','.txt') and 'source-original' not in x.name
-                      assert not any(y.is_symlink() for y in p.parents)
-                      allowed.remove(x.name)
-                      p.parent.mkdir(parents=True,exist_ok=True)
-                      with p.open('xb') as out: out.write(t.extractfile(x).read())
-          assert not allowed
-          media=Path('reports/ace-beijing/preview-web.mp4')
-          with media.open('xb') as out: out.write(joined('media'))
-          e=read('entries/ace-beijing.json')
-          assert e['id']=='ace-beijing' and e['duration']==23.5 and e['fullPreview'] and len(e['cases'])==12
-          assert len(e["prompts"])==len(e["shots"])==12 and Path("reports/ace-beijing/shots-report.html").is_file()
-          assert Path(e['report']).is_file() and Path(e['poster']).is_file() and Path(e['preview'])==media
-          for c in e['cases']:
-              assert 0<=c['start']<c['end']<=23.5 and Path(c['image']).is_file()
-              frames=c['visualAnnotations']['evidenceFrames']
-              assert len(frames)>=5 and all(c['start']<=f['time']<c['end'] and Path(f['image']).is_file() for f in frames)
-          assert len(list(Path('reports/ace-beijing/evidence').glob('*.jpg')))==89
-          assert len(list(Path('reports/ace-beijing/frames').glob('*.jpg')))==102
-          assert len(list(Path('reports/ace-beijing/portraits').glob('*.jpg')))==5
-          assert len(read('reports/ace-beijing/shots.json')['shots'])==51
-          assert len(read('reports/ace-beijing/reverse-prompts.json'))==15
-          assert len(read('reports/ace-beijing/timed-camera-prompts.json')['windows'])==72
-          p=Path('README.md')
-          p.write_text(p.read_text().rstrip()+'\n\n## 当你拥有一台微单形态的徕卡运动相机\n\n[片库作品](index.html?video=ace-beijing) · [12 组创意效果提示词](reports/ace-beijing/index.html) · [逐镜拉片](reports/ace-beijing/shots-report.html)\n\n23.50 秒完整静音预览，51 镜、12 组参考、5 组创意迁移。可搜索骑行换景、弯路拼贴、圆镜回收。\n')
-          patch=read('references/ace-beijing-integration.json')
-          Path('references/ace-beijing-integration.json').unlink()
-          p=Path('archive-loader.js')
-          s=p.read_text()
-          assert s.count("'entries/boss-out.json'")==1 and 'entries/ace-beijing.json' not in s
-          s,n=re.subn(r"(const entryPaths = \[[^\]]+)(\];)",r"\1, 'entries/ace-beijing.json'\2",s)
-          assert n==1
-          s,n=re.subn(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-16';",s)
-          assert n==1
-          p.write_text(s)
-          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data'])]:
-              p=Path(name)
-              s=p.read_text()
-              for f in files:
-                  s,n=re.subn(f+r'\.js\?v=[\w-]+',f+'.js?v=20261216-ace-beijing',s)
-                  assert n>=1
-              p.write_text(s)
-          p=Path('references/search-purpose-editorial.json')
-          d=read(p)
-          d['records'].update(patch['purposeRecords'])
-          save(p,d)
-          p=Path('references/dimension-editorial.tsv')
-          p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
-          count=0
-          for i in range(12):
-              p=Path(f'references/collections/dimension-{i}.json')
-              d=read(p)
-              count+=len(d['groups'])
-              for di,name,cid in patch['links']:
-                  if di!=i:continue
-                  g=next(g for g in d['groups'] if g['name']==name)
-                  if cid not in g['ids']:g['ids'].append(cid)
-              d['updatedAt']='2026-12-16'
-              save(p,d)
-          assert count==91
-          p=Path('scripts/build-dimension-summary.mjs')
-          s=p.read_text()
-          old=' records.push(r);'
-          assert s.count(old)==1
-          p.write_text(s.replace(old," if(f.id==='ace-beijing'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}\n"+old))
-          PY
-      - name: Build and check all 91 existing collections and search
-        run: |
-          for action in '' '--check'; do
-            node scripts/build-reading-index.mjs $action
-            node scripts/build-dimension-summary.mjs $action
-            node scripts/build-reference-search.mjs $action
-          done
-          node .github/scripts/check_dimension_summary.mjs
-          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
-          node - <<'JS'
-          const assert = require('node:assert/strict');
-          const film=require('./read/films/ace-beijing.json');
-          assert.equal(film.visual_annotation_count,12);
-          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=3));
-          const body=require('node:fs').readFileSync('read/reference-index.json','utf8');
-          for(const c of film.cases)assert.ok(body.includes(c.id));
-          const search=require('./reference-search.js'),entries=require('./read/references.json').entries;
-          const mine=entries.filter(e=>e.film_id==='ace-beijing');
-          assert.equal(mine.length,12);
-          for (const e of mine) assert.ok(e.methods.length);
-          for(const [query,n] of [['骑行换景',7],['弯路拼贴',11],['圆镜回收',12]])assert.ok(search.search(entries,{query}).some(x=>x.entry.id===film.cases[n-1].id));
+          npm install --ignore-scripts --no-fund --no-audit --prefix "$RUNNER_TEMP/ui" playwright-core@1.56.1
+          NODE_PATH="$RUNNER_TEMP/ui/node_modules" node - <<'JS'
+          const {chromium}=require('playwright-core'),assert=require('node:assert/strict');
+          (async()=>{
+            const root='https://manman130696-dot.github.io/film-library/';
+            const report=root+'reports/ace-beijing/';
+            let ready=false;
+            for(let i=0;i<48;i++){
+              try{
+                const res=await fetch(root+'archive-loader.js?check=ace-beijing-'+Date.now(),{signal:AbortSignal.timeout(12000)});
+                if(res.ok&&(await res.text()).includes('entries/ace-beijing.json')){ready=true;break}
+              }catch(e){console.log(e.message)}
+              console.log('Waiting for Pages',i);
+              await new Promise(r=>setTimeout(r,12000));
+            }
+            assert.ok(ready);
+            const browser=await chromium.launch({channel:'chrome',headless:true});
+            try{
+              for(const [path,n] of [['entries/ace-beijing.json',12],['read/films/ace-beijing.json',12]]){
+                const json=await (await fetch(root+path)).json();assert.equal(json.cases.length,n);
+              }
+              for(const path of ['dimensions-data.js','reference-search-data.js']){
+                const s=await (await fetch(root+path)).text();assert.ok(s.includes('ace-beijing-c07'));console.log(path,'includes Beijing camera');
+              }
+              const p=await browser.newPage({permissions:['clipboard-read','clipboard-write'],viewport:{width:1440,height:900}});
+              p.on('pageerror',e=>console.error(e.message));
+              p.on('response',r=>{if(r.status()>=400)console.log(r.status(),r.url())});
+              await p.goto(report+'index.html#ace-beijing-c07',{waitUntil:'domcontentloaded'});
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#player').duration-23.5)<.04);
+              assert.equal(await p.locator('article').count(),12);
+              assert.equal(await p.locator('article img').count(),89);
+              for(const width of [1440,390,1440]){
+                await p.setViewportSize({width,height:900});
+                assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+              }
+              const card=p.locator('#ace-beijing-c07');
+              await card.locator('[data-at]').nth(2).click();
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#player').currentTime-12)<.04);
+              await card.locator('.go').click();
+              await p.waitForFunction(()=>{const v=document.querySelector('#player');return v.paused&&Math.abs(v.currentTime-13.042)<.05});
+              await card.locator('details').nth(1).locator('summary').click();
+              await card.locator('.copy').click();
+              await p.waitForFunction(async()=> (await navigator.clipboard.readText()).includes('曲柄角度'));
+              console.log('12 references, rider cut, pause and copy OK');
+              await p.evaluate(async()=>{const nodes=[...document.querySelectorAll('article img')];for(const el of nodes)el.loading='eager';await Promise.all(nodes.map(el=>el.decode()));if(nodes.some(el=>el.naturalWidth!==640||el.naturalHeight!==360))throw Error("frame size")});
+              console.log("All 89 evidence frames decoded");
+              await p.goto(report+'shots-report.html',{waitUntil:'domcontentloaded'});
+              await p.waitForFunction(()=>document.querySelectorAll('#shot-list .shot').length===51);
+              await p.waitForFunction(()=>document.querySelector('#film').readyState>0);
+              await p.locator('[data-segment="S49"]').evaluate(b=>b.click());
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').currentTime-19.5)<.04);
+              await p.locator('#play-shot').evaluate(b=>b.click());
+              await p.waitForFunction(()=>{const v=document.querySelector('#film');return v.paused&&Math.abs(v.currentTime-21.9167)<.06});
+              await p.locator('#next-shot').evaluate(b=>b.click());
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').currentTime-21.95833)<.1);
+              console.log('51 shots and next shot OK');
+              await p.locator('#search').fill('矮墙');
+              assert.ok(await p.locator('#shot-list .shot').count()>0);
+              await p.locator('#search').fill('no-match-3377');
+              assert.equal(await p.locator('#shot-list .shot').count(),0);
+              await p.locator('#clear-filters').click();
+              await p.locator('#sort').selectOption('longest');
+              await p.locator('.filters [data-category="subject"]').first().click();
+              await p.locator('#clear-filters').click();
+              await p.locator('[data-cast="A"]').first().click();
+              assert.ok(await p.locator('#shot-list .shot').count()<51);
+              await p.locator('#clear-filters').click();
+              await p.locator('[data-frame]').first().click();
+              await p.locator('#frame-b').click();
+              await p.locator('#frame-close').click();
+              await p.evaluate(async()=>{let imgs=[...document.querySelectorAll('#shot-list img,.cast-card img')];for(let i of imgs)i.loading='eager';await Promise.all(imgs.map(i=>i.decode()));console.log('decoded shots/portraits',imgs.length)});
+              const prompts=await (await p.request.get(report+'reverse-prompts.json')).json();
+              assert.equal(prompts.length,15);
+              await p.evaluate(list=>{for(const [i,q] of list.entries()){
+                document.querySelector('[data-prompt="'+i+'"]').click();
+                if(document.querySelector('#prompt-text').value!==q.text)throw Error('prompt mismatch '+i);
+              }document.querySelector('[data-prompt="0"]').click()},prompts);
+              await p.locator('#copy-prompt').click();
+              await p.waitForFunction(async()=>await navigator.clipboard.readText()===document.querySelector('#prompt-text').value);
+              for(const width of [1440,390]){
+                await p.setViewportSize({width,height:900});
+                console.log('width, scroll, cue overlap',width,await p.evaluate(()=>[document.documentElement.scrollWidth,[...document.querySelectorAll('.camera-cue')].filter(el=>el.querySelector('.cue-time').getBoundingClientRect().bottom>el.querySelector('h4').getBoundingClientRect().top+1).length]));
+              }
+              await p.setViewportSize({width:1440,height:900});
+              for(const sel of ['#analysis [data-seek]','.camera-cue [data-seek]']){
+                const el=p.locator(sel).first();const t=Number(await el.getAttribute('data-seek'));await el.click();
+                await p.waitForFunction(t=>Math.abs(document.querySelector('#film').currentTime-t)<.1,t);
+              }
+              console.log('Filters, portraits, prompts, seeking OK');
+              await p.evaluate(async()=>{const v=document.querySelector('#film');v.muted=true;v.currentTime=0;v.playbackRate=1;await v.play()});
+              await p.waitForFunction(()=>document.querySelector('#film').ended,null,{timeout:240000});
+              assert.ok(await p.evaluate(()=>{const v=document.querySelector('#film');return v.videoWidth===640&&v.videoHeight===360&&v.played.start(0)<.1&&v.played.end(v.played.length-1)>23.45}));
+              console.log('Playback to end',await p.evaluate(()=>{const v=document.querySelector('#film');return [v.played.start(0),v.played.end(0),document.querySelector('#current-id').textContent]}));
+              await p.goto(root+'index.html?video=ace-beijing',{waitUntil:'domcontentloaded',timeout:90000});
+              await p.waitForSelector('#detail-dialog[open]',{timeout:90000});
+              await p.locator('[data-analysis="shots"]').click();
+              assert.equal(await p.locator('.shot-item').count(),12);
+              console.log('Public work page OK');
+              assert.ok(await p.evaluate(()=>window.FILM_LIBRARY.videos.some(x=>x.id==='ace-beijing')&&window.FILM_LIBRARY.cases.filter(x=>x.videoId==='ace-beijing').length===12));
+              await p.goto(root+'dimensions.html#/record/ace-beijing-c07',{waitUntil:'domcontentloaded',timeout:90000});
+              await p.waitForFunction(()=>document.body.innerText.includes('一脚还没蹬完')||document.body.innerText.includes('骑行换景'),null,{timeout:60000});
+              console.log('Dimensions page OK');
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1});
           JS
-      - name: Publish the verified report and indexes
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- README.md reports/ace-beijing entries/ace-beijing.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js
-          git rm -- acebj-images-0.part acebj-images-1.part acebj-images-2.part acebj-images-3.part acebj-images-4.part acebj-images-5.part acebj-images-6.part acebj-images-7.part acebj-images-8.part acebj-images-9.part acebj-images-10.part acebj-images-11.part acebj-images-12.part acebj-images-13.part acebj-images-14.part acebj-images-15.part acebj-images-16.part acebj-images-17.part acebj-images-18.part acebj-images-19.part acebj-images-20.part acebj-data-0.part acebj-media-0.part acebj-media-1.part acebj-media-2.part acebj-media-3.part acebj-media-4.part acebj-media-5.part acebj-media-6.part acebj-media-7.part acebj-media-8.part
-          git commit -m '[ace-beijing-published] Add 12 effects and five creative transfers to existing film collections'
-          git push origin HEAD:main
