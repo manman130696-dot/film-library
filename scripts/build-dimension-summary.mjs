@@ -247,7 +247,7 @@ for(const [id,{film:f,case:c}] of byCase){
  if(f.id==='byte-days'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
  if(f.id==='splash-lab'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
  if(f.id==='boss-out'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
- if(f.id==='ace-beijing'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
+ if(['ace-beijing','cat-king'].includes(f.id)){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
  if(f.id==='market-show'){r.evidence=c.evidenceBasis;r.range='按 24 帧源片定位，截图取自静音预览';r.pending='字体、缓动曲线未核实。仅分析视觉。';r.editorialStatus='source_frames_reviewed';if(c.noPrompt){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}
  records.push(r);
 }

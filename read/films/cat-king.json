@@ -1,0 +1,2491 @@
+{
+  "id": "cat-king",
+  "title": "你家猫是国王型？｜综艺包装与B镜",
+  "summary": "六轮三选一建立答题习惯，最后三个选项都变成“跑！”。从毛毡国王到爱心蓝屏，拆解花字如何替猫说话，B 镜如何把性格演出来。全长 2 分 43.7 秒，含 19 组参考、71 个观察段落和 7 份提示词。",
+  "subtitle": "测试题分屏 · 皇冠隐喻 · 吐槽花字 · 爱心反讽",
+  "categories": [
+    "综艺包装",
+    "视觉动效",
+    "Vlog"
+  ],
+  "tags": [
+    "综艺风格",
+    "测试题",
+    "对比分屏",
+    "花字",
+    "拟人化",
+    "毛毡",
+    "微缩",
+    "爱心反讽",
+    "伪监控",
+    "B镜",
+    "镜头包装"
+  ],
+  "preference": "重点参考综艺包装与 B 镜配合，尤其是选择题结构、拟人花字与视觉反差。",
+  "related_works": [],
+  "visual_annotation_count": 19,
+  "reference_clips": [],
+  "duration": 163.7,
+  "preview_duration": 163.7,
+  "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king",
+  "report_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+  "preview_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+  "preview_access": "direct_file",
+  "poster_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c04-1.jpg",
+  "details_json": "https://manman130696-dot.github.io/film-library/read/films/cat-king.json",
+  "details_html": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html",
+  "cases": [
+    {
+      "id": "cat-king-c01",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "眼神横框与类型牌展开",
+      "start": 0,
+      "end": 5.3,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "眼神钩子",
+        "类型揭晓",
+        "卡片错峰"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c01",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c01",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c01-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 0,
+      "playback_end": 5.3,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "眼睛先占狭长横框，再退到猫牌板；单张国王牌后转为四张错峰竖卡。",
+        "typography": "近黑墨绿包围暖色猫插画，米白粗字命名类型。",
+        "motion": "眼睛先占狭长横框，再退到猫牌板；单张国王牌后转为四张错峰竖卡。",
+        "why": "眼神建立好奇，类型卡让观众预先寻找自己的答案。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n只用一张自己的表情或主体局部做狭长横框；随后露出完整牌板；再把三个不同类型的插画卡依次移入，最后出现短标签并停住阅读。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "眼睛先占狭长横框，再退到猫牌板；单张国王牌后转为四张错峰竖卡。",
+        "borrowScope": [
+          "视觉风格",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "眼神钩子",
+          "类型揭晓",
+          "卡片错峰"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c01",
+          "start": 0,
+          "end": 5.3,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c01-0.jpg",
+            "time": 0.6,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c01-1.jpg",
+            "time": 3.8,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "近黑墨绿包围暖色猫插画，米白粗字命名类型。",
+            "tags": [
+              "视觉风格",
+              "眼神钩子",
+              "类型揭晓",
+              "卡片错峰"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "眼睛先占狭长横框，再退到猫牌板；单张国王牌后转为四张错峰竖卡。",
+            "tags": [
+              "构图与空间",
+              "眼神钩子",
+              "类型揭晓",
+              "卡片错峰"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "眼睛先占狭长横框，再退到猫牌板；单张国王牌后转为四张错峰竖卡。",
+            "tags": [
+              "动效方式",
+              "眼神钩子",
+              "类型揭晓",
+              "卡片错峰"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "眼睛先占狭长横框，再退到猫牌板；单张国王牌后转为四张错峰竖卡。",
+            "tags": [
+              "文字与图形设计",
+              "眼神钩子",
+              "类型揭晓",
+              "卡片错峰"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "眼睛先占狭长横框，再退到猫牌板；单张国王牌后转为四张错峰竖卡。",
+            "tags": [
+              "转场与画面衔接",
+              "眼神钩子",
+              "类型揭晓",
+              "卡片错峰"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c02",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "巨字退场，仪器围合",
+      "start": 5.3,
+      "end": 8.066667,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "概念场",
+        "实验仪器",
+        "巨字",
+        "B镜"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c02",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c02",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c02-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 5.3,
+      "playback_end": 8.066667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "橘白猫居中，猫咪性格测试巨字在后；白橙仪器从两侧聚拢，巨字退开。",
+        "typography": "白灰设备、橘色面板和橘白猫形成统一强调色。",
+        "motion": "橘白猫居中，猫咪性格测试巨字在后；白橙仪器从两侧聚拢，巨字退开。",
+        "why": "把娱乐测试包装成夸张的实验现场，主题一眼成立。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n建立浅灰空间，把主体置于中央，题名先作为巨大后层出现；两侧检测装置逐渐围合，文字移出后保留主体和仪器。素材遮挡关系清楚，主体外观不随设备运动改变。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "橘白猫居中，猫咪性格测试巨字在后；白橙仪器从两侧聚拢，巨字退开。",
+        "borrowScope": [
+          "人物与物件造型",
+          "配色",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "概念场",
+          "实验仪器",
+          "巨字",
+          "B镜"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c02",
+          "start": 5.3,
+          "end": 8.066667,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c02-0.jpg",
+            "time": 5.8,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c02-1.jpg",
+            "time": 7,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "白灰设备、橘色面板和橘白猫形成统一强调色。",
+            "tags": [
+              "人物与物件造型",
+              "概念场",
+              "实验仪器",
+              "巨字",
+              "B镜"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "白灰设备、橘色面板和橘白猫形成统一强调色。",
+            "tags": [
+              "配色",
+              "概念场",
+              "实验仪器",
+              "巨字",
+              "B镜"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "橘白猫居中，猫咪性格测试巨字在后；白橙仪器从两侧聚拢，巨字退开。",
+            "tags": [
+              "构图与空间",
+              "概念场",
+              "实验仪器",
+              "巨字",
+              "B镜"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "橘白猫居中，猫咪性格测试巨字在后；白橙仪器从两侧聚拢，巨字退开。",
+            "tags": [
+              "动效方式",
+              "概念场",
+              "实验仪器",
+              "巨字",
+              "B镜"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "橘白猫居中，猫咪性格测试巨字在后；白橙仪器从两侧聚拢，巨字退开。",
+            "tags": [
+              "文字与图形设计",
+              "概念场",
+              "实验仪器",
+              "巨字",
+              "B镜"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c03",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "如厕测试三选项",
+      "start": 8.066667,
+      "end": 12.766667,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "测试题",
+        "选择题",
+        "三卡并排"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c03",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c03",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c03-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 8.066667,
+      "playback_end": 12.766667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "猫砂盆进入圆角窗口，题干后出现；接着三张选项卡依次展开并补齐A/B/C和行为短句。",
+        "typography": "墨绿外框保持留白，黄色猫砂盆和米白题号建立层级。",
+        "motion": "猫砂盆进入圆角窗口，题干后出现；接着三张选项卡依次展开并补齐A/B/C和行为短句。",
+        "why": "同一问题下并列三个可见行为，观众可以对照选择。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n先显示一句问题和已有行为素材，再出现三个等高圆角视频窗。各卡错峰进场，A/B/C和各一行行为说明在窗口稳定后出现，保持完整布局让观众比较。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "猫砂盆进入圆角窗口，题干后出现；接着三张选项卡依次展开并补齐A/B/C和行为短句。",
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "测试题",
+          "选择题",
+          "三卡并排"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c03",
+          "start": 8.066667,
+          "end": 12.766667,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c03-0.jpg",
+            "time": 9,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c03-1.jpg",
+            "time": 10.8,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "猫砂盆进入圆角窗口，题干后出现；接着三张选项卡依次展开并补齐A/B/C和行为短句。",
+            "tags": [
+              "构图与空间",
+              "测试题",
+              "选择题",
+              "三卡并排"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "猫砂盆进入圆角窗口，题干后出现；接着三张选项卡依次展开并补齐A/B/C和行为短句。",
+            "tags": [
+              "动效方式",
+              "测试题",
+              "选择题",
+              "三卡并排"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "猫砂盆进入圆角窗口，题干后出现；接着三张选项卡依次展开并补齐A/B/C和行为短句。",
+            "tags": [
+              "运动节奏",
+              "测试题",
+              "选择题",
+              "三卡并排"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "猫砂盆进入圆角窗口，题干后出现；接着三张选项卡依次展开并补齐A/B/C和行为短句。",
+            "tags": [
+              "文字与图形设计",
+              "测试题",
+              "选择题",
+              "三卡并排"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c04",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "橙色国王猫与皇冠",
+      "start": 12.766667,
+      "end": 19.733333,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "身份隐喻",
+        "国王",
+        "皇冠",
+        "同色场景"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c04",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c04",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c04-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 12.766667,
+      "playback_end": 19.733333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "戴皇冠的猫坐在同色黄色猫砂盆里，白色国王型大字在后；猫起身离开后，标签和盆仍留下。",
+        "typography": "橘黄背景、猫、盆同色，皇冠与米白巨字提供辨识。",
+        "motion": "戴皇冠的猫坐在同色黄色猫砂盆里，白色国王型大字在后；猫起身离开后，标签和盆仍留下。",
+        "why": "皇冠把国王身份可视化；离场后留下盆和结论，形成轻巧笑点。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n以自己的主体素材建立橘黄色场景；主体位于大字前，身份道具跟随头部。先揭晓身份标签，再让主体完成已有离开动作，最后留道具场景和结论一小段阅读。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "戴皇冠的猫坐在同色黄色猫砂盆里，白色国王型大字在后；猫起身离开后，标签和盆仍留下。",
+        "borrowScope": [
+          "人物与物件造型",
+          "配色",
+          "构图与空间",
+          "文字与图形设计"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "身份隐喻",
+          "国王",
+          "皇冠",
+          "同色场景"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c04",
+          "start": 12.766667,
+          "end": 19.733333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c04-0.jpg",
+            "time": 14,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c04-1.jpg",
+            "time": 18,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "橘黄背景、猫、盆同色，皇冠与米白巨字提供辨识。",
+            "tags": [
+              "人物与物件造型",
+              "身份隐喻",
+              "国王",
+              "皇冠",
+              "同色场景"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "橘黄背景、猫、盆同色，皇冠与米白巨字提供辨识。",
+            "tags": [
+              "配色",
+              "身份隐喻",
+              "国王",
+              "皇冠",
+              "同色场景"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "戴皇冠的猫坐在同色黄色猫砂盆里，白色国王型大字在后；猫起身离开后，标签和盆仍留下。",
+            "tags": [
+              "构图与空间",
+              "身份隐喻",
+              "国王",
+              "皇冠",
+              "同色场景"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "戴皇冠的猫坐在同色黄色猫砂盆里，白色国王型大字在后；猫起身离开后，标签和盆仍留下。",
+            "tags": [
+              "文字与图形设计",
+              "身份隐喻",
+              "国王",
+              "皇冠",
+              "同色场景"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c05",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "毛毡国王与镊子代劳",
+      "start": 19.733333,
+      "end": 22.766667,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "毛毡",
+        "微缩",
+        "镊子",
+        "代劳",
+        "尺度反差"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c05",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c05",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c05-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 19.733333,
+      "playback_end": 22.766667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "毛毡质感的戴冠橘白猫举着便便造型道具，镊子从右上进入，夹住并抬走道具。",
+        "typography": "毛毡毛纤维、小皇冠和金属镊子形成材质与尺度对照。",
+        "motion": "毛毡质感的戴冠橘白猫举着便便造型道具，镊子从右上进入，夹住并抬走道具。",
+        "why": "用尺度反差和他人代劳的具体动作，解释国王式被照料。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n在浅色微缩场景中放置自有毛毡主体和可替换的小任务道具；巨大的工具从右上靠近，明确接触道具后才抬走。主体位置不变，工具离开后留下任务已完成的状态。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "毛毡质感的戴冠橘白猫举着便便造型道具，镊子从右上进入，夹住并抬走道具。",
+        "borrowScope": [
+          "人物与物件造型",
+          "材质与纹理",
+          "构图与空间",
+          "动效方式"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "毛毡",
+          "微缩",
+          "镊子",
+          "代劳",
+          "尺度反差"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c05",
+          "start": 19.733333,
+          "end": 22.766667,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c05-0.jpg",
+            "time": 20,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c05-1.jpg",
+            "time": 22.2,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "毛毡毛纤维、小皇冠和金属镊子形成材质与尺度对照。",
+            "tags": [
+              "人物与物件造型",
+              "毛毡",
+              "微缩",
+              "镊子",
+              "代劳",
+              "尺度反差"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "毛毡毛纤维、小皇冠和金属镊子形成材质与尺度对照。",
+            "tags": [
+              "材质与纹理",
+              "毛毡",
+              "微缩",
+              "镊子",
+              "代劳",
+              "尺度反差"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "毛毡质感的戴冠橘白猫举着便便造型道具，镊子从右上进入，夹住并抬走道具。",
+            "tags": [
+              "构图与空间",
+              "毛毡",
+              "微缩",
+              "镊子",
+              "代劳",
+              "尺度反差"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "毛毡质感的戴冠橘白猫举着便便造型道具，镊子从右上进入，夹住并抬走道具。",
+            "tags": [
+              "动效方式",
+              "毛毡",
+              "微缩",
+              "镊子",
+              "代劳",
+              "尺度反差"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c06",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "微缩马桶与猫立牌",
+      "start": 24.4,
+      "end": 26.4,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "微缩",
+        "照片立牌",
+        "装置",
+        "指向箭头"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c06",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c06",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c06-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 24.4,
+      "playback_end": 26.4,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "小马桶、猫照片立牌、侧方倒数牌和红箭头在黑底上组成装置；手持杆靠近后画面尺度增大，出现B敏感型。",
+        "typography": "白色装置与照片剪贴在深底中分离，红箭头负责指向。",
+        "motion": "小马桶、猫照片立牌、侧方倒数牌和红箭头在黑底上组成装置；手持杆靠近后画面尺度增大，出现B敏感型。",
+        "why": "把抽象类别做成一眼可辨的桌面小装置。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n把照片主体制成立牌，置于一个与话题有关的小道具上；侧边放一个明确指向的红箭头。先交代整体关系，再用合成缩放强调中心，并补短标签；不增加没有表达任务的小装饰。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "小马桶、猫照片立牌、侧方倒数牌和红箭头在黑底上组成装置；手持杆靠近后画面尺度增大，出现B敏感型。",
+        "borrowScope": [
+          "人物与物件造型",
+          "材质与纹理",
+          "构图与空间",
+          "文字与图形设计"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "微缩",
+          "照片立牌",
+          "装置",
+          "指向箭头"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c06",
+          "start": 24.4,
+          "end": 26.4,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c06-0.jpg",
+            "time": 24.8,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c06-1.jpg",
+            "time": 25.8,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "白色装置与照片剪贴在深底中分离，红箭头负责指向。",
+            "tags": [
+              "人物与物件造型",
+              "微缩",
+              "照片立牌",
+              "装置",
+              "指向箭头"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "白色装置与照片剪贴在深底中分离，红箭头负责指向。",
+            "tags": [
+              "材质与纹理",
+              "微缩",
+              "照片立牌",
+              "装置",
+              "指向箭头"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "小马桶、猫照片立牌、侧方倒数牌和红箭头在黑底上组成装置；手持杆靠近后画面尺度增大，出现B敏感型。",
+            "tags": [
+              "构图与空间",
+              "微缩",
+              "照片立牌",
+              "装置",
+              "指向箭头"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "小马桶、猫照片立牌、侧方倒数牌和红箭头在黑底上组成装置；手持杆靠近后画面尺度增大，出现B敏感型。",
+            "tags": [
+              "文字与图形设计",
+              "微缩",
+              "照片立牌",
+              "装置",
+              "指向箭头"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c07",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "吃饭三横条对比",
+      "start": 38.366667,
+      "end": 42.033333,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "三横条",
+        "行为差异",
+        "并列比较"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c07",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c07",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c07-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 38.366667,
+      "playback_end": 42.033333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "题号2与吃饭题名后切到三条横窗；A/B/C及一口气吃完、分几次吃、不喜欢就不吃逐步补齐。",
+        "typography": "墨绿分隔带稳定暖色实拍，粗黑字放在各自画面可读区域。",
+        "motion": "题号2与吃饭题名后切到三条横窗；A/B/C及一口气吃完、分几次吃、不喜欢就不吃逐步补齐。",
+        "why": "同一阅读方向比较行为差异，短句与各自画面绑定。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n将三段同一任务素材放入上中下横窗。先让三段行为成立，再逐条补字母和短句；文字不遮口部和操作对象。末尾完整停留后只放大将要解释的选项。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "题号2与吃饭题名后切到三条横窗；A/B/C及一口气吃完、分几次吃、不喜欢就不吃逐步补齐。",
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "三横条",
+          "行为差异",
+          "并列比较"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c07",
+          "start": 38.366667,
+          "end": 42.033333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c07-0.jpg",
+            "time": 39.4,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c07-1.jpg",
+            "time": 40.8,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "题号2与吃饭题名后切到三条横窗；A/B/C及一口气吃完、分几次吃、不喜欢就不吃逐步补齐。",
+            "tags": [
+              "构图与空间",
+              "三横条",
+              "行为差异",
+              "并列比较"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "题号2与吃饭题名后切到三条横窗；A/B/C及一口气吃完、分几次吃、不喜欢就不吃逐步补齐。",
+            "tags": [
+              "动效方式",
+              "三横条",
+              "行为差异",
+              "并列比较"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "题号2与吃饭题名后切到三条横窗；A/B/C及一口气吃完、分几次吃、不喜欢就不吃逐步补齐。",
+            "tags": [
+              "运动节奏",
+              "三横条",
+              "行为差异",
+              "并列比较"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "题号2与吃饭题名后切到三条横窗；A/B/C及一口气吃完、分几次吃、不喜欢就不吃逐步补齐。",
+            "tags": [
+              "文字与图形设计",
+              "三横条",
+              "行为差异",
+              "并列比较"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c08",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "肉块飞入口的夸张B镜",
+      "start": 42.033333,
+      "end": 44,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "飞入",
+        "聚拢",
+        "一口吃完",
+        "夸张B镜"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c08",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c08",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c08-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 42.033333,
+      "playback_end": 44,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "灰绿棚景里一排肉块在猫旁，肉块抬起聚拢并朝张开的嘴移动。",
+        "typography": "灰绿背景让红肉与橘白主体成为两个注意力点。",
+        "motion": "三条实拍横窗先给出进食差异。切到灰绿背景，左下肉块分批离地，右侧的猫张嘴接住，肉块消失后还留着张嘴的动作。",
+        "why": "先让观众横向比较，再单独把“一口气吃完”演到极致。食物自己跑向嘴，省去咀嚼过程。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n用自有主体与食物资产建立简单侧向关系；先让食物在地面排成一列，再让它们依次离地、聚拢，朝主体张开的口部移动；完成后恢复稳定姿态。只突出一个夸张动作，避免无因飞散。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "灰绿棚景里一排肉块在猫旁，肉块抬起聚拢并朝张开的嘴移动。",
+        "borrowScope": [
+          "人物与物件造型",
+          "配色",
+          "动效方式",
+          "构图与空间"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "飞入",
+          "聚拢",
+          "一口吃完",
+          "夸张B镜"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c08",
+          "start": 42.033333,
+          "end": 44,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c08-0.jpg",
+            "time": 42.4,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c08-1.jpg",
+            "time": 43,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "灰绿背景让红肉与橘白主体成为两个注意力点。",
+            "tags": [
+              "人物与物件造型",
+              "飞入",
+              "聚拢",
+              "一口吃完",
+              "夸张B镜"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "灰绿背景让红肉与橘白主体成为两个注意力点。",
+            "tags": [
+              "配色",
+              "飞入",
+              "聚拢",
+              "一口吃完",
+              "夸张B镜"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "三条实拍横窗先给出进食差异。切到灰绿背景，左下肉块分批离地，右侧的猫张嘴接住，肉块消失后还留着张嘴的动作。",
+            "tags": [
+              "动效方式",
+              "飞入",
+              "聚拢",
+              "一口吃完",
+              "夸张B镜"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "灰绿棚景里一排肉块在猫旁，肉块抬起聚拢并朝张开的嘴移动。",
+            "tags": [
+              "构图与空间",
+              "飞入",
+              "聚拢",
+              "一口吃完",
+              "夸张B镜"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c09",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "多时段进食拼贴",
+      "start": 52.933333,
+      "end": 57.333333,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "频次",
+        "多次发生",
+        "时间拼贴",
+        "日程"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c09",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c09",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c09-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 52.933333,
+      "playback_end": 57.333333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "嘴部特写从全幅收为上方宽窗，下方三张进食小窗依次加入，再出现不同时间标记。",
+        "typography": "上宽下窄形成主次，墨绿空隙把暖色素材分离。",
+        "motion": "嘴部特写从全幅收为上方宽窗，下方三张进食小窗依次加入，再出现不同时间标记。",
+        "why": "把一天里多次发生的行为压到同一画面，频次不再依赖长解释。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n先用一次行为近景建立主题，将其缩到上方横窗；下方三张小窗逐个补齐，每个窗口出现后才补准确时间。完整布局保持，让不同时间的相同行为同时可见。时间使用新作核实的信息，不照抄原片混合时制。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "嘴部特写从全幅收为上方宽窗，下方三张进食小窗依次加入，再出现不同时间标记。",
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "频次",
+          "多次发生",
+          "时间拼贴",
+          "日程"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c09",
+          "start": 52.933333,
+          "end": 57.333333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c09-0.jpg",
+            "time": 53,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c09-1.jpg",
+            "time": 54.4,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "嘴部特写从全幅收为上方宽窗，下方三张进食小窗依次加入，再出现不同时间标记。",
+            "tags": [
+              "构图与空间",
+              "频次",
+              "多次发生",
+              "时间拼贴",
+              "日程"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "嘴部特写从全幅收为上方宽窗，下方三张进食小窗依次加入，再出现不同时间标记。",
+            "tags": [
+              "动效方式",
+              "频次",
+              "多次发生",
+              "时间拼贴",
+              "日程"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "嘴部特写从全幅收为上方宽窗，下方三张进食小窗依次加入，再出现不同时间标记。",
+            "tags": [
+              "运动节奏",
+              "频次",
+              "多次发生",
+              "时间拼贴",
+              "日程"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "嘴部特写从全幅收为上方宽窗，下方三张进食小窗依次加入，再出现不同时间标记。",
+            "tags": [
+              "文字与图形设计",
+              "频次",
+              "多次发生",
+              "时间拼贴",
+              "日程"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "嘴部特写从全幅收为上方宽窗，下方三张进食小窗依次加入，再出现不同时间标记。",
+            "tags": [
+              "转场与画面衔接",
+              "频次",
+              "多次发生",
+              "时间拼贴",
+              "日程"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c10",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "国王餐桌与上菜巨字",
+      "start": 57.333333,
+      "end": 60.033333,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "上菜",
+        "巨字",
+        "背后标题",
+        "国王排场"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c10",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c10",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c10-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 57.333333,
+      "playback_end": 60.033333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "戴冠猫坐在满桌餐盘后，先标C国王型，之后巨大上菜二字占背景；猫抬前肢，桌面物件位置变化。",
+        "typography": "低饱和绿墙与暖色餐食相对，白色巨字成为后层重音。",
+        "motion": "戴冠猫坐在满桌餐盘后，先标C国王型，之后巨大上菜二字占背景；猫抬前肢，桌面物件位置变化。",
+        "why": "夸张排场与命令式大字共同兑现被服务的身份。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n先建立中央主体、身份道具和前景餐桌；用短标签确认身份，再让一句两字命令从主体后层放大显露。主体抬肢时前景物件有明确反馈，阅读期巨字保持。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "戴冠猫坐在满桌餐盘后，先标C国王型，之后巨大上菜二字占背景；猫抬前肢，桌面物件位置变化。",
+        "borrowScope": [
+          "人物与物件造型",
+          "构图与空间",
+          "文字与图形设计",
+          "动效方式"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "上菜",
+          "巨字",
+          "背后标题",
+          "国王排场"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c10",
+          "start": 57.333333,
+          "end": 60.033333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c10-0.jpg",
+            "time": 57.8,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c10-1.jpg",
+            "time": 58.6,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "低饱和绿墙与暖色餐食相对，白色巨字成为后层重音。",
+            "tags": [
+              "人物与物件造型",
+              "上菜",
+              "巨字",
+              "背后标题",
+              "国王排场"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "戴冠猫坐在满桌餐盘后，先标C国王型，之后巨大上菜二字占背景；猫抬前肢，桌面物件位置变化。",
+            "tags": [
+              "构图与空间",
+              "上菜",
+              "巨字",
+              "背后标题",
+              "国王排场"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "戴冠猫坐在满桌餐盘后，先标C国王型，之后巨大上菜二字占背景；猫抬前肢，桌面物件位置变化。",
+            "tags": [
+              "文字与图形设计",
+              "上菜",
+              "巨字",
+              "背后标题",
+              "国王排场"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "戴冠猫坐在满桌餐盘后，先标C国王型，之后巨大上菜二字占背景；猫抬前肢，桌面物件位置变化。",
+            "tags": [
+              "动效方式",
+              "上菜",
+              "巨字",
+              "背后标题",
+              "国王排场"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c11",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "回家题与主次竖卡",
+      "start": 70.066667,
+      "end": 74.5,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "主次分屏",
+        "中间大卡",
+        "两侧窄卡"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c11",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c11",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c11-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 70.066667,
+      "playback_end": 74.5,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "题号3和主人回家先显露，再出现开门画面；随后中间B竖卡较大，两边A/C较窄，猫走向镜头。",
+        "typography": "深墨绿外底统一三段实拍，中间大窗确定第一阅读点。",
+        "motion": "题号3和主人回家先显露，再出现开门画面；随后中间B竖卡较大，两边A/C较窄，猫走向镜头。",
+        "why": "先建立同一情境，再用卡片大小提示主要行为。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n先显示题号、短题名和一段情境素材，再把该素材收进中央大竖卡；左右各加入一张窄卡。三张卡分别绑定准确短句，中卡保留完整动作，侧卡作补充。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "题号3和主人回家先显露，再出现开门画面；随后中间B竖卡较大，两边A/C较窄，猫走向镜头。",
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "主次分屏",
+          "中间大卡",
+          "两侧窄卡"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c11",
+          "start": 70.066667,
+          "end": 74.5,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c11-0.jpg",
+            "time": 71,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c11-1.jpg",
+            "time": 73.4,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "题号3和主人回家先显露，再出现开门画面；随后中间B竖卡较大，两边A/C较窄，猫走向镜头。",
+            "tags": [
+              "构图与空间",
+              "主次分屏",
+              "中间大卡",
+              "两侧窄卡"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "题号3和主人回家先显露，再出现开门画面；随后中间B竖卡较大，两边A/C较窄，猫走向镜头。",
+            "tags": [
+              "动效方式",
+              "主次分屏",
+              "中间大卡",
+              "两侧窄卡"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "题号3和主人回家先显露，再出现开门画面；随后中间B竖卡较大，两边A/C较窄，猫走向镜头。",
+            "tags": [
+              "文字与图形设计",
+              "主次分屏",
+              "中间大卡",
+              "两侧窄卡"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "题号3和主人回家先显露，再出现开门画面；随后中间B竖卡较大，两边A/C较窄，猫走向镜头。",
+            "tags": [
+              "转场与画面衔接",
+              "主次分屏",
+              "中间大卡",
+              "两侧窄卡"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c12",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "墙角探头与白色描边",
+      "start": 74.5,
+      "end": 80.433333,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "探头",
+        "白描边",
+        "小动作",
+        "角色人设"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c12",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c12",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c12-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 74.5,
+      "playback_end": 80.433333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "浅色猫从墙角逐渐前探，轮廓有白描边，右侧固定A高冷猫中猫看一眼就走。",
+        "typography": "浅蓝灰墙面与暖粉猫毛协调，白色轮廓隔开背景。",
+        "motion": "浅色猫从墙角逐渐前探，轮廓有白描边，右侧固定A高冷猫中猫看一眼就走。",
+        "why": "小幅真实动作被轮廓强化，文字补出一种节目化人设。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n在已有探头视频上沿主体轮廓加白色边线，边线随可见形状变化；画面空侧放一行行为短评，脸露出前不抢先遮住入口。短评保持，主体完成动作后再退出。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "浅色猫从墙角逐渐前探，轮廓有白描边，右侧固定A高冷猫中猫看一眼就走。",
+        "borrowScope": [
+          "人物与物件造型",
+          "构图与空间",
+          "动效方式",
+          "文字与图形设计"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "探头",
+          "白描边",
+          "小动作",
+          "角色人设"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c12",
+          "start": 74.5,
+          "end": 80.433333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c12-0.jpg",
+            "time": 75,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c12-1.jpg",
+            "time": 79,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "浅蓝灰墙面与暖粉猫毛协调，白色轮廓隔开背景。",
+            "tags": [
+              "人物与物件造型",
+              "探头",
+              "白描边",
+              "小动作",
+              "角色人设"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "浅色猫从墙角逐渐前探，轮廓有白描边，右侧固定A高冷猫中猫看一眼就走。",
+            "tags": [
+              "构图与空间",
+              "探头",
+              "白描边",
+              "小动作",
+              "角色人设"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "浅色猫从墙角逐渐前探，轮廓有白描边，右侧固定A高冷猫中猫看一眼就走。",
+            "tags": [
+              "动效方式",
+              "探头",
+              "白描边",
+              "小动作",
+              "角色人设"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "浅色猫从墙角逐渐前探，轮廓有白描边，右侧固定A高冷猫中猫看一眼就走。",
+            "tags": [
+              "文字与图形设计",
+              "探头",
+              "白描边",
+              "小动作",
+              "角色人设"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c13",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "迎接爱心情绪层",
+      "start": 85.233333,
+      "end": 87.333333,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "爱心",
+        "情绪贴纸",
+        "亲近",
+        "迎接"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c13",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c13",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c13-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 85.233333,
+      "playback_end": 87.333333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "猫靠近门前人的腿脚，彩色半透明爱心漂在前层。",
+        "typography": "暖色玄关保持真实，少量彩色爱心在前层提供情绪提示。",
+        "motion": "猫靠近门前人的腿脚，彩色半透明爱心漂在前层。",
+        "why": "把靠近的行为明确框为亲昵，改变观看立场。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n保留靠近人物的完整动作，在前层加入大小不同、透明度不同的爱心，缓慢漂移；主体脸部留清楚。每个图标不单独抢焦点，整体情绪只服务同一种立场。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "猫靠近门前人的腿脚，彩色半透明爱心漂在前层。",
+        "borrowScope": [
+          "动效方式",
+          "构图与空间",
+          "整体审美气质"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "爱心",
+          "情绪贴纸",
+          "亲近",
+          "迎接"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c13",
+          "start": 85.233333,
+          "end": 87.333333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c13-0.jpg",
+            "time": 86,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c13-1.jpg",
+            "time": 87,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "animation",
+            "description": "猫靠近门前人的腿脚，彩色半透明爱心漂在前层。",
+            "tags": [
+              "动效方式",
+              "爱心",
+              "情绪贴纸",
+              "亲近",
+              "迎接"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "猫靠近门前人的腿脚，彩色半透明爱心漂在前层。",
+            "tags": [
+              "构图与空间",
+              "爱心",
+              "情绪贴纸",
+              "亲近",
+              "迎接"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "审美归纳：把靠近的行为明确框为亲昵，改变观看立场。",
+            "tags": [
+              "整体审美气质",
+              "爱心",
+              "情绪贴纸",
+              "亲近",
+              "迎接"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c14",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "叫名字题三横条",
+      "start": 93.533333,
+      "end": 98.033333,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "手机取景",
+        "三横条",
+        "反应对比"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c14",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c14",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c14-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 93.533333,
+      "playback_end": 98.033333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "题号4搭配手机取景界面，随后三横条对照随叫随到、动动尾巴耳朵、压根不理；中条先亮，另外两条后补。",
+        "typography": "暖红实拍被墨绿边框分隔，字母和短句分别固定在栏内。",
+        "motion": "题号4搭配手机取景界面，随后三横条对照随叫随到、动动尾巴耳朵、压根不理；中条先亮，另外两条后补。",
+        "why": "将一个问题下不同反应并列，眼睛不必来回找对应说明。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n先给手机取景中的情境和一句问题；切到三横窗，先显示主要一栏，再补另外两栏。每栏只保留一种反应及一句解释，标签出现后停止大幅移动，给观众看反应。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "题号4搭配手机取景界面，随后三横条对照随叫随到、动动尾巴耳朵、压根不理；中条先亮，另外两条后补。",
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "手机取景",
+          "三横条",
+          "反应对比"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c14",
+          "start": 93.533333,
+          "end": 98.033333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c14-0.jpg",
+            "time": 94.4,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c14-1.jpg",
+            "time": 97,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "题号4搭配手机取景界面，随后三横条对照随叫随到、动动尾巴耳朵、压根不理；中条先亮，另外两条后补。",
+            "tags": [
+              "构图与空间",
+              "手机取景",
+              "三横条",
+              "反应对比"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "题号4搭配手机取景界面，随后三横条对照随叫随到、动动尾巴耳朵、压根不理；中条先亮，另外两条后补。",
+            "tags": [
+              "动效方式",
+              "手机取景",
+              "三横条",
+              "反应对比"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "题号4搭配手机取景界面，随后三横条对照随叫随到、动动尾巴耳朵、压根不理；中条先亮，另外两条后补。",
+            "tags": [
+              "运动节奏",
+              "手机取景",
+              "三横条",
+              "反应对比"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "题号4搭配手机取景界面，随后三横条对照随叫随到、动动尾巴耳朵、压根不理；中条先亮，另外两条后补。",
+            "tags": [
+              "文字与图形设计",
+              "手机取景",
+              "三横条",
+              "反应对比"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c15",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "听见了不想理你吐槽花字",
+      "start": 103.6,
+      "end": 106.7,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "吐槽",
+        "花字",
+        "拟人",
+        "潜台词",
+        "冷淡"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c15",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c15",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c15-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 103.6,
+      "playback_end": 106.7,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "椅上猫侧卧，头从边缘探出；听见了和不想理你两行白色巨字分居主体上下。",
+        "typography": "深椅面与暖木地板为白字提供对比，猫脸不被遮住。",
+        "motion": "猫横卧在椅上，尾巴摆动，头从右边露出。粗白字“听见了”和“不想理你”夹住身体，猫抬眼时字仍留在原位。",
+        "why": "上句描述回应，下句替猫找借口。两句同时可读，笑点落在猫有动作却没起身。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n先保留一小段已发生的反应，再在主体上方放第一句、下方放第二句短评。文字短促进场后稳住，避开面部和关键动作。两句形成递进关系，心理话明确属于新作拟人设定。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "椅上猫侧卧，头从边缘探出；听见了和不想理你两行白色巨字分居主体上下。",
+        "borrowScope": [
+          "构图与空间",
+          "文字与图形设计",
+          "整体审美气质"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "吐槽",
+          "花字",
+          "拟人",
+          "潜台词",
+          "冷淡"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c15",
+          "start": 103.6,
+          "end": 106.7,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c15-0.jpg",
+            "time": 104,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c15-1.jpg",
+            "time": 106,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "椅上猫侧卧，头从边缘探出；听见了和不想理你两行白色巨字分居主体上下。",
+            "tags": [
+              "构图与空间",
+              "吐槽",
+              "花字",
+              "拟人",
+              "潜台词",
+              "冷淡"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "椅上猫侧卧，头从边缘探出；听见了和不想理你两行白色巨字分居主体上下。",
+            "tags": [
+              "文字与图形设计",
+              "吐槽",
+              "花字",
+              "拟人",
+              "潜台词",
+              "冷淡"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "aesthetic",
+            "description": "审美归纳：猫的小动作与旁白式短评组成笑点，花字像旁边吐槽的人。",
+            "tags": [
+              "整体审美气质",
+              "吐槽",
+              "花字",
+              "拟人",
+              "潜台词",
+              "冷淡"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c16",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "爱心工作蒙太奇与蓝屏反差",
+      "start": 114.666667,
+      "end": 123.033333,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "爱心反讽",
+        "工作干扰",
+        "蓝屏",
+        "快切",
+        "反差"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c16",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c16",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c16-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 114.666667,
+      "playback_end": 123.033333,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "工作三卡中右侧猫经过电脑是主窗；之后猫靠手臂、扒屏、靠杯子等连续短镜都沿用爱心，切到蓝屏时爱心仍在，接着切回人的表情。",
+        "typography": "暖色生活素材、轻柔彩色爱心与突然蓝屏形成色彩和情绪转折。",
+        "motion": "先用工作场景做选项。猫碰键盘、探过屏幕、凑向杯子，彩色爱心随短镜持续出现。约 121.7 秒切入蓝屏，爱心仍在，随后切到人的脸。",
+        "why": "标签退掉后，爱心仍替主人表达宠溺。蓝屏让前面的一连串亲近变成了干扰，人的表情接住笑点。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n先用主次分屏建立三种工作关系；选最黏人的一类做短镜连缀，沿用同一标签和爱心层。出现明确干扰结果时不要立即撤掉爱心，让甜蜜包装继续覆盖结果，停留后再切到另一类。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "工作三卡中右侧猫经过电脑是主窗；之后猫靠手臂、扒屏、靠杯子等连续短镜都沿用爱心，切到蓝屏时爱心仍在，接着切回人的表情。",
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "爱心反讽",
+          "工作干扰",
+          "蓝屏",
+          "快切",
+          "反差"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c16",
+          "start": 114.666667,
+          "end": 123.033333,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c16-0.jpg",
+            "time": 115.6,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c16-1.jpg",
+            "time": 121.8,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "工作三卡中右侧猫经过电脑是主窗；之后猫靠手臂、扒屏、靠杯子等连续短镜都沿用爱心，切到蓝屏时爱心仍在，接着切回人的表情。",
+            "tags": [
+              "构图与空间",
+              "爱心反讽",
+              "工作干扰",
+              "蓝屏",
+              "快切",
+              "反差"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "先用工作场景做选项。猫碰键盘、探过屏幕、凑向杯子，彩色爱心随短镜持续出现。约 121.7 秒切入蓝屏，爱心仍在，随后切到人的脸。",
+            "tags": [
+              "动效方式",
+              "爱心反讽",
+              "工作干扰",
+              "蓝屏",
+              "快切",
+              "反差"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "工作三卡中右侧猫经过电脑是主窗；之后猫靠手臂、扒屏、靠杯子等连续短镜都沿用爱心，切到蓝屏时爱心仍在，接着切回人的表情。",
+            "tags": [
+              "运动节奏",
+              "爱心反讽",
+              "工作干扰",
+              "蓝屏",
+              "快切",
+              "反差"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "工作三卡中右侧猫经过电脑是主窗；之后猫靠手臂、扒屏、靠杯子等连续短镜都沿用爱心，切到蓝屏时爱心仍在，接着切回人的表情。",
+            "tags": [
+              "文字与图形设计",
+              "爱心反讽",
+              "工作干扰",
+              "蓝屏",
+              "快切",
+              "反差"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "工作三卡中右侧猫经过电脑是主窗；之后猫靠手臂、扒屏、靠杯子等连续短镜都沿用爱心，切到蓝屏时爱心仍在，接着切回人的表情。",
+            "tags": [
+              "转场与画面衔接",
+              "爱心反讽",
+              "工作干扰",
+              "蓝屏",
+              "快切",
+              "反差"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c17",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "远处观察的伪监控",
+      "start": 124.4,
+      "end": 126.466667,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "监控",
+        "扫描线",
+        "时间码",
+        "远处观察"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c17",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c17",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c17-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 124.4,
+      "playback_end": 126.466667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "暗色固定视角中椅背遮住人物，叠有递增时间码、通道01和Camera 01，B类型文字放在左侧。",
+        "typography": "低亮度冷暗画面与白色等宽时间码形成监视器质感。",
+        "motion": "暗色固定视角中椅背遮住人物，叠有递增时间码、通道01和Camera 01，B类型文字放在左侧。",
+        "why": "把远远观察这一关系转换为监控观看形式。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n选择自己的固定机位素材，先让前后景距离清楚；加入轻微扫描线、Camera标记和明确虚构的递增时间码。短标签说明观察关系，避免把装饰码当真实拍摄记录。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "暗色固定视角中椅背遮住人物，叠有递增时间码、通道01和Camera 01，B类型文字放在左侧。",
+        "borrowScope": [
+          "视觉风格",
+          "材质与纹理",
+          "文字与图形设计",
+          "构图与空间"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "监控",
+          "扫描线",
+          "时间码",
+          "远处观察"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c17",
+          "start": 124.4,
+          "end": 126.466667,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c17-0.jpg",
+            "time": 125,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c17-1.jpg",
+            "time": 126,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "低亮度冷暗画面与白色等宽时间码形成监视器质感。",
+            "tags": [
+              "视觉风格",
+              "监控",
+              "扫描线",
+              "时间码",
+              "远处观察"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "texture",
+            "description": "低亮度冷暗画面与白色等宽时间码形成监视器质感。",
+            "tags": [
+              "材质与纹理",
+              "监控",
+              "扫描线",
+              "时间码",
+              "远处观察"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "暗色固定视角中椅背遮住人物，叠有递增时间码、通道01和Camera 01，B类型文字放在左侧。",
+            "tags": [
+              "文字与图形设计",
+              "监控",
+              "扫描线",
+              "时间码",
+              "远处观察"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "暗色固定视角中椅背遮住人物，叠有递增时间码、通道01和Camera 01，B类型文字放在左侧。",
+            "tags": [
+              "构图与空间",
+              "监控",
+              "扫描线",
+              "时间码",
+              "远处观察"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c18",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "床上拟人国王舞",
+      "start": 137.5,
+      "end": 144.166667,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "拟人化",
+        "国王",
+        "跳舞",
+        "冷暖灯光"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c18",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c18",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c18-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 137.5,
+      "playback_end": 144.166667,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "戴冠拟人化猫在蓝橙灯光的床上直立，交替抬前肢与腿，B和国王分列两侧。",
+        "typography": "橙红与蓝青冷暖分区，米白短字与皇冠加强身份。",
+        "motion": "戴冠拟人化猫在蓝橙灯光的床上直立，交替抬前肢与腿，B和国王分列两侧。",
+        "why": "把随心所欲的标签夸张成人物登台，构成局部视觉高潮。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n用用户提供并有权使用的主体形象建立同一外观，设计床上小舞台和橙蓝光区；主体保持在中心，交替抬肢、下落收稳。两侧各保留一个短标签，不让文字跟着身体乱跳。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "戴冠拟人化猫在蓝橙灯光的床上直立，交替抬前肢与腿，B和国王分列两侧。",
+        "borrowScope": [
+          "人物与物件造型",
+          "配色",
+          "光影处理",
+          "动效方式",
+          "构图与空间"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "拟人化",
+          "国王",
+          "跳舞",
+          "冷暖灯光"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c18",
+          "start": 137.5,
+          "end": 144.166667,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c18-0.jpg",
+            "time": 138,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c18-1.jpg",
+            "time": 142,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "subjects",
+            "description": "橙红与蓝青冷暖分区，米白短字与皇冠加强身份。",
+            "tags": [
+              "人物与物件造型",
+              "拟人化",
+              "国王",
+              "跳舞",
+              "冷暖灯光"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "color",
+            "description": "橙红与蓝青冷暖分区，米白短字与皇冠加强身份。",
+            "tags": [
+              "配色",
+              "拟人化",
+              "国王",
+              "跳舞",
+              "冷暖灯光"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "lighting",
+            "description": "可见橙红与蓝青的画面分区，不反推实际灯位。",
+            "tags": [
+              "光影处理",
+              "拟人化",
+              "国王",
+              "跳舞",
+              "冷暖灯光"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "戴冠拟人化猫在蓝橙灯光的床上直立，交替抬前肢与腿，B和国王分列两侧。",
+            "tags": [
+              "动效方式",
+              "拟人化",
+              "国王",
+              "跳舞",
+              "冷暖灯光"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "composition",
+            "description": "戴冠拟人化猫在蓝橙灯光的床上直立，交替抬前肢与腿，B和国王分列两侧。",
+            "tags": [
+              "构图与空间",
+              "拟人化",
+              "国王",
+              "跳舞",
+              "冷暖灯光"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat-king-c19",
+      "videoId": "cat-king",
+      "kind": "packaging",
+      "title": "终极测试与三个跑字",
+      "start": 148.2,
+      "end": 155.8,
+      "tags": [
+        "综艺包装",
+        "B镜",
+        "镜头包装",
+        "终极测试",
+        "重复花字",
+        "共同反应",
+        "结尾梗"
+      ],
+      "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+      "details_url": "https://manman130696-dot.github.io/film-library/read/films/cat-king.html#cat-king-c19",
+      "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=cat-king&case=cat-king-c19",
+      "image_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c19-1.jpg",
+      "playback_url": "https://manman130696-dot.github.io/film-library/reports/cat-king/preview-web.mp4",
+      "playback_start": 148.2,
+      "playback_end": 155.8,
+      "playback_source_start": 0,
+      "preview_covers_range": true,
+      "existing_record": {
+        "structure": "中央窄窗中金属碗落地翻滚，左右为终极测试和出现巨响；接着三个小窗和跑字交替显露，最后两猫从沙发先后逃离。",
+        "typography": "墨绿底与白色巨字维持节目外壳，红沙发实拍作为最终结果。",
+        "motion": "中央窄窗里金属碗落地翻滚。三格陆续显出相同的“跑！”，红底闪现。约 151.8 秒切回红沙发，两只猫先坐着，约 154.6 秒才相继蹿走，最后留下一张空沙发。",
+        "why": "前六轮让观众习惯比较，最后保留三个位置、撤掉选择。先给答案，再等真实动作兑现，空沙发就是收尾。"
+      },
+      "adaptation_suggestion": "【新作视觉提示词】\n先呈现一个清楚的触发事件，再在三张小窗依次显示同一个短动词，背景卡交替显隐。随后回到一个真实可见的共同反应结果，完整保留结果。声音仅按新作需要另行核对，不由触发动作猜音效。\n【使用边界】普通实拍保留，默认不生成声音；参数为新作建议。",
+      "evidence_status": "existing_archive_record_not_reverified_by_this_build",
+      "visual_annotations": {
+        "summary": "中央窄窗中金属碗落地翻滚，左右为终极测试和出现巨响；接着三个小窗和跑字交替显露，最后两猫从沙发先后逃离。",
+        "borrowScope": [
+          "构图与空间",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "转场与画面衔接"
+        ],
+        "searchTags": [
+          "综艺包装",
+          "B镜",
+          "镜头包装",
+          "终极测试",
+          "重复花字",
+          "共同反应",
+          "结尾梗"
+        ],
+        "evidenceBasis": "全片1秒PTS采样与全部前后代表帧已查看；重点包装查看0.2秒序列，工作段两处硬切另查源帧。属于画面取样分析；连续动态审看、配乐和音效听辨未完成。",
+        "pending": [
+          "全片连续动态审看、精确缓动曲线与部分候选切点待核验",
+          "声音未实际听辨；具体制作软件和生成模型未知"
+        ],
+        "source": {
+          "filmId": "cat-king",
+          "caseId": "cat-king-c19",
+          "start": 148.2,
+          "end": 155.8,
+          "report": "https://manman130696-dot.github.io/film-library/reports/cat-king/shots-report.html",
+          "sha256": "0e086ff4cb7cd786f0d6ce4f3991066148c65a200f178410ed2fa83f7f79b714"
+        },
+        "evidenceFrames": [
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c19-0.jpg",
+            "time": 149.2,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          },
+          {
+            "image": "https://manman130696-dot.github.io/film-library/reports/cat-king/evidence/cat-king-c19-1.jpg",
+            "time": 151.2,
+            "caption": "源PTS代表画面，非严格首尾帧"
+          }
+        ],
+        "dimensions": [
+          {
+            "key": "composition",
+            "description": "中央窄窗中金属碗落地翻滚，左右为终极测试和出现巨响；接着三个小窗和跑字交替显露，最后两猫从沙发先后逃离。",
+            "tags": [
+              "构图与空间",
+              "终极测试",
+              "重复花字",
+              "共同反应",
+              "结尾梗"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "中央窄窗里金属碗落地翻滚。三格陆续显出相同的“跑！”，红底闪现。约 151.8 秒切回红沙发，两只猫先坐着，约 154.6 秒才相继蹿走，最后留下一张空沙发。",
+            "tags": [
+              "动效方式",
+              "终极测试",
+              "重复花字",
+              "共同反应",
+              "结尾梗"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "中央窄窗中金属碗落地翻滚，左右为终极测试和出现巨响；接着三个小窗和跑字交替显露，最后两猫从沙发先后逃离。",
+            "tags": [
+              "运动节奏",
+              "终极测试",
+              "重复花字",
+              "共同反应",
+              "结尾梗"
+            ],
+            "status": "sequence_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "中央窄窗中金属碗落地翻滚，左右为终极测试和出现巨响；接着三个小窗和跑字交替显露，最后两猫从沙发先后逃离。",
+            "tags": [
+              "文字与图形设计",
+              "终极测试",
+              "重复花字",
+              "共同反应",
+              "结尾梗"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "中央窄窗中金属碗落地翻滚，左右为终极测试和出现巨响；接着三个小窗和跑字交替显露，最后两猫从沙发先后逃离。",
+            "tags": [
+              "转场与画面衔接",
+              "终极测试",
+              "重复花字",
+              "共同反应",
+              "结尾梗"
+            ],
+            "status": "sequence_reviewed"
+          }
+        ]
+      }
+    }
+  ]
+}
