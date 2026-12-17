@@ -1,0 +1,28 @@
+name: Import Cat King references
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-cat-king-1217.yml', '.cat-king-1217/integrate.py']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify approved files, build indexes and run checks
+        run: python3 .cat-king-1217/integrate.py "$GITHUB_SHA"
+      - name: Commit checked catalog and remove temporary package
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -r -- .cat-king-1217
+          git add -- entries/cat-king.json reports/cat-king/ index.html archive-loader.js dimensions.html creative-transfer.html creative-transfer-data.js creative-transfer-extensions.js references/dimension-editorial.tsv references/search-purpose-editorial.json references/collections/dimension-*.json scripts/build-dimension-summary.mjs read/ dimensions-data.js reference-search-data.js
+          git diff --cached --stat | tail -12
+          git commit -m "收录《你家猫是国王型？》19 组综艺包装与 B 镜，补充 2 组创意迁移和延伸"
+          git push origin HEAD:main
