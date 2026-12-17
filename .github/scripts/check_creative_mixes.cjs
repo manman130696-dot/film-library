@@ -4,7 +4,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
 const base='https://manman130696-dot.github.io/film-library/';
-const assets=['creative-mixes.html','creative-mixes.js','creative-mixes-data.js','creative-mixes.css','creative-transfer-data.js','creative-transfer.html','creative-transfer.js'];
+const assets=['creative-mixes.html','creative-transfer.html','creative-transfer.js'];
 async function verify(browser,width,live){
  const page=await browser.newPage({viewport:{width,height:844}});
  const errors=[];page.on('pageerror',error=>errors.push(error.message));
@@ -21,30 +21,15 @@ async function verify(browser,width,live){
   return route.fulfill({path:absolute});
  });
  try{
-  await page.goto(base+'creative-mixes.html?story=seven',{waitUntil:'domcontentloaded'});
-  await page.locator('#shots .card').first().waitFor();
-  const cards=page.locator('#shots .card');
-  assert.equal(await cards.count(),3);
-  const fits=()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1);
-  assert(await fits(),'shelf or shots overflow');
-  const first=await page.locator('#outcome').innerText();
-  await page.locator('[data-stage="2"][data-part="2"]').click();
-  assert.notEqual(await page.locator('#outcome').innerText(),first);
-  await page.locator('#compare').click();assert.equal(await page.locator('[data-version]').count(),4);
-  await page.locator('[data-version="3"]').click();
-  const reference=await page.locator('#shots .source').first().getAttribute('href');
-  assert(reference.startsWith('creative-transfer.html?case='));
-  await page.locator('#fork').click();assert.equal(await page.locator('#draft .card').count(),3);
-  await page.locator('#brief').fill('本地草稿测试');await page.locator('#two').click();
-  assert.equal(await page.locator('#draft .card').count(),2);
-  await page.locator('#three').click();assert.equal(await page.locator('#draft .card').count(),3);
-  assert.equal(await page.locator('#brief').inputValue(),'本地草稿测试');
-  assert(!decodeURI(page.url()).includes('本地草稿测试'));assert(await fits(),'draft overflow');
-  await page.locator('#check').click();assert(await page.locator('#notice').innerText());
-  await page.goto(new URL(reference,base).href,{waitUntil:'domcontentloaded'});
-  const a=page.locator('dialog[open] a[href*="mode=edit"]');await a.waitFor();await a.click();
-  await page.locator('#draft select').first().waitFor();assert.equal(await page.locator('#draft select').count(),3);
-  assert.deepEqual(errors,[]);console.log(live?'Published page passed':'Repository page passed',width,reference)
+  await page.goto(base+'creative-mixes.html',{waitUntil:'domcontentloaded'});
+  await page.waitForURL('**/creative-transfer.html');
+  await page.locator('#cards .card').first().waitFor();
+  assert.equal(await page.locator('a[href*="creative-mixes.html"]').count(),0);
+  await page.locator('#cards .card').first().click();
+  await page.locator('dialog[open] #replay').waitFor();
+  assert.equal(await page.locator('dialog a[href*="creative-mixes.html"]').count(),0);
+  assert.deepEqual(errors,[]);
+  console.log(live?'Public redirect passed':'Repository redirect passed',width);
  }finally{await page.close()}
 }
 (async()=>{

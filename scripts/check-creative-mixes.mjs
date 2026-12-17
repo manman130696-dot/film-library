@@ -25,8 +25,11 @@ for(const story of stories){
   assert(!routes.has(key));routes.add(key);assert(story.outcomes[(mid-1)*2+last-3])
  }
 }
-for(const name of ['creative-mixes.js','creative-transfer.js'])new vm.Script(read(name));
-const html=read('creative-mixes.html');
-for(const x of ['creative-mixes.css','creative-mixes.js','creative-transfer-data.js','creative-mixes-data.js'])assert(html.includes(x)&&read(x).length>0);
-for(const name of ['index.html','creative-transfer.html','creative-transfer.js'])assert(read(name).includes('creative-mixes.html'));
+// The combination archive feeds planning in chat. Only the transfer view has a public entry.
+new vm.Script(read('creative-transfer.js'));
+for(const name of ['index.html','creative-transfer.html','creative-transfer.js','dimensions.html']){
+  assert(!read(name).includes('creative-mixes.html'),name)
+}
+assert(read('index.html').includes('creative-transfer.html'));
+assert(read('creative-mixes.html').includes('0;url=creative-transfer.html'));
 console.log({themes:stories.length,routes:routes.size,clips:all.size,films:films.size,methods:used.size,available:refs.size});
