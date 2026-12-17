@@ -15,13 +15,14 @@ dialog{width:min(980px,95vw);max-height:93dvh;color:inherit;border:none;border-r
 @media(max-width:1150px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{gap:16px;grid-template-columns:215px minmax(0,1fr)}}
 @media(max-width:850px){aside{display:none}.layout{display:block}.hero{display:block;padding-top:24px}.meta{margin-top:16px;gap:18px}.meta b{font-size:23px}.controls{display:grid;grid-template-columns:1fr 1fr auto;gap:8px}.controls label{grid-column:1/-1}select{width:100%;max-width:100%;font-size:14px;height:42px}#mobileMethods{display:block}nav{gap:13px;font-size:13px}.focus{display:block}.content{padding:14px 18px}.content h2{font-size:20px}.bar{padding:9px 13px}.hero p{font-size:14px}.brand{font-size:16px}}
 @media(max-width:560px){#cards{grid-template-columns:1fr}.hero{padding:18px 0}nav a:first-child{display:none}.row h2{font-size:17px}.pill{margin-bottom:15px}.pill button{padding:4px 10px}.bar{font-size:12px}.clock{font-size:12px}.card .q{margin-bottom:10px}header div{height:54px}.meta{justify-content:space-between;gap:6px}.meta span{font-size:12px}input{font-size:16px}.controls .reset{padding:3px}.intro{font-size:14px}}
+@media(max-width:650px){nav a:nth-child(2){display:none}nav{gap:10px}}@media(max-width:365px){nav a:nth-child(3){display:none}}
 </style></head>
 <body>
-<header><div><a class="brand" href="index.html"><i></i>满的片库</a><nav><a href="index.html">全部作品</a><a href="dimensions.html">十二维参考合集</a><a href="creative-transfer.html" aria-current="page">创意迁移</a></nav></div></header>
+<header><div><a class="brand" href="index.html"><i></i>满的片库</a><nav><a href="index.html">全部作品</a><a href="dimensions.html">十二维参考合集</a><a href="creative-transfer.html" aria-current="page">创意迁移</a><a href="creative-mixes.html">组合创意 ↗</a></nav></div></header>
 <main><div class="hero"><div><h1>创意迁移</h1><p>从一句想表达的话出发，找原片、看手法，再换个题材试一遍。</p></div><div class="meta" id="stats"></div></div>
 <div class="controls"><label><input id="query" type="search" aria-label="搜索创意" placeholder="试试「压力」「反转」「旅行」或片名"></label><select id="mobileMethods" aria-label="按手法"></select><select id="film" aria-label="按作品"></select><button class="reset" id="reset">重置</button></div>
 <div class="pill" id="shortcuts" aria-label="按表达问题筛选"></div>
 <div class="layout"><aside id="methods" aria-label="创意方法"></aside><section><div class="row"><h2 id="heading">全部方法</h2><small id="count" aria-live="polite"></small></div><p id="intro" class="intro"></p><div id="cards"></div></section></div>
 <footer id="foot"></footer></main>
 <dialog id="detail" aria-label="创意片段"><div class="bar"><span id="origin"></span><button id="close" aria-label="关闭">×</button></div><div class="content" id="body"></div></dialog>
-<script src="creative-transfer-data.js?v=20261217"></script><script src="creative-transfer.js?v=20261217"></script></body></html>
+<script src="creative-transfer-data.js?v=20261217"></script><script src="creative-transfer.js?v=20261217-2"></script></body></html>

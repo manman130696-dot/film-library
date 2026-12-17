@@ -1,0 +1,32 @@
+// Run from repository root with node scripts/check-creative-mixes.mjs
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import vm from 'node:vm';
+const read=f=>readFileSync(f,'utf8'),window={};
+for(const name of ['creative-transfer-data.js','creative-mixes-data.js'])vm.runInNewContext(read(name),{window},{timeout:3000});
+const data=window.CREATIVE_TRANSFER,stories=window.CREATIVE_MIXES;
+const refs=new Map(data.cases.filter(x=>x.creativeTransfer.method_id).map(x=>[x.id,x]));
+const methods=new Set(data.methods.map(m=>m.id)),all=new Set(),films=new Set(),used=new Set(),routes=new Set();
+assert.equal(new Set(stories.map(g=>g.id)).size,stories.length);
+for(const story of stories){
+ assert(/^[a-z][a-z0-9-]*$/.test(story.id));assert.equal(story.beats.length,5);assert.equal(story.outcomes.length,4);
+ assert.equal(new Set(story.outcomes).size,4);assert(story.question&&story.genre&&story.shoot&&story.motif&&story.title);
+ for(const beat of story.beats){
+  const r=refs.get(beat.source);assert(r,beat.source);
+  assert(beat.name&&beat.shot&&beat.reason&&beat.without&&beat.sec>0,beat.source);
+  assert(r.video&&r.image&&r.source&&r.end>r.start&&r.to>r.from&&r.review.samples.length);
+  const m=r.creativeTransfer.method_id;assert(methods.has(m));all.add(beat.source);films.add(r.filmId);used.add(m)
+ }
+ for(const mid of [1,2])for(const last of [3,4]){
+  const plan=[0,mid,last].map(k=>refs.get(story.beats[k].source));
+  assert.equal(new Set(plan.map(r=>r.filmId)).size,3,story.id);
+  assert.equal(new Set(plan.map(r=>r.creativeTransfer.method_id)).size,3,story.id);
+  const key=plan.map(r=>r.id).join('/');
+  assert(!routes.has(key));routes.add(key);assert(story.outcomes[(mid-1)*2+last-3])
+ }
+}
+for(const name of ['creative-mixes.js','creative-transfer.js'])new vm.Script(read(name));
+const html=read('creative-mixes.html');
+for(const x of ['creative-mixes.css','creative-mixes.js','creative-transfer-data.js','creative-mixes-data.js'])assert(html.includes(x)&&read(x).length>0);
+for(const name of ['index.html','creative-transfer.html','creative-transfer.js'])assert(read(name).includes('creative-mixes.html'));
+console.log({themes:stories.length,routes:routes.size,clips:all.size,films:films.size,methods:used.size,available:refs.size});
