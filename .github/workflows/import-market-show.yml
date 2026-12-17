@@ -7,7 +7,7 @@ permissions:
   contents: write
 jobs:
   prepare:
-    if: "github.event.before == 'ab84c380ae86ee120699839dbabec9caef509c5b' && github.run_attempt == 1 && github.event.head_commit.message == 'Import 不就是菜市场 · 23 references and silent 640×480 preview'"
+    if: "github.event.before == '1ae27eee662ff2df6f359527735452ba0bdd6ef2' && github.run_attempt == 1 && github.event.head_commit.message == 'Import 不就是菜市场 · 23 references and silent 640×480 preview'"
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -59,6 +59,10 @@ jobs:
           streams=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(media)]))['streams']
           assert len(streams)==1 and (streams[0]['codec_name'],streams[0]['width'],streams[0]['height'],streams[0]['nb_frames'])==('h264',640,480,'5210')
           e=load('entries/market-show.json')
+          for c in e['cases']:
+              c['noPrompt']=c['apply'].startswith('实拍剪辑参考')
+          assert sum(c['noPrompt'] for c in e['cases'])==10
+          save('entries/market-show.json',e)
           shots=load(root/'shots.json')
           assert e['id']=='market-show' and len(e['cases'])==len(e['shots'])==23 and e['fullPreview'] and abs(e['duration']-217.083333)<.0001
           assert len(shots['shots'])==120 and len(load(root/'timed-camera-prompts.json')['windows'])==120
@@ -133,7 +137,7 @@ jobs:
           s=p.read_text()
           old=' records.push(r);'
           assert s.count(old)==1
-          p.write_text(s.replace(old," if(f.id==='market-show'){r.evidence=c.evidenceBasis;r.range='按 24 帧源片定位，截图取自静音预览';r.pending='字体、缓动曲线未核实。仅分析视觉。';r.editorialStatus='source_frames_reviewed';if(c.adaptation_suggestion.startsWith('实拍')){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}\n"+old))
+          p.write_text(s.replace(old," if(f.id==='market-show'){r.evidence=c.evidenceBasis;r.range='按 24 帧源片定位，截图取自静音预览';r.pending='字体、缓动曲线未核实。仅分析视觉。';r.editorialStatus='source_frames_reviewed';if(c.noPrompt){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}\n"+old))
           p=P('README.md')
           p.write_text(p.read_text().rstrip()+'\n\n## 不就是菜市场\n\n[片库作品](index.html?video=market-show) · [23 组综艺包装与 B 镜](reports/market-show/market.html) · [120 个逐镜单元](reports/market-show/shots-report.html)\n\n完整 640×480 静音预览。可查价签放大、番茄采访、同位换物与人物小志。\n')
           print('Verified silent 5210-frame preview, 357 images, 120 units, 23 references and 91 collections')
