@@ -1,172 +1,126 @@
-name: Import market show reference
+name: Verify market show public playback
 on:
   push:
     branches: [main]
     paths: ['.github/workflows/import-market-show.yml']
+  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
-  prepare:
-    if: "github.event.before == '1ae27eee662ff2df6f359527735452ba0bdd6ef2' && github.run_attempt == 1 && github.event.head_commit.message == 'Import 不就是菜市场 · 23 references and silent 640×480 preview'"
-    runs-on: ubuntu-latest
+  playback:
     timeout-minutes: 15
+    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Guard this one-time market-show import against duplicate publication
+      - name: Check published site in Chrome
         run: |
-          test ! -e entries/market-show.json
-          test ! -e reports/market-show
-          test -e entries/ace-beijing.json
-          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
-      - name: Prepare frame extraction
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg python3-pil
-      - name: Verify files, decode preview and connect 23 references
-        run: |
-          /usr/bin/python3 - <<'PY'
-          from pathlib import Path as P
-          import json,hashlib,re,subprocess
-          from PIL import Image
-          stage=P('.market-show-import')
-          root=P('reports/market-show')
-          def load(p):return json.loads(P(p).read_text())
-          def save(p,d):P(p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
-          assert not root.exists() and not P('entries/market-show.json').exists()
-          manifest=load(stage/'manifest.json')
-          for f,h in manifest['text'].items():
-              assert f in ['entries/market-show.json','references/market-show-integration.json'] or re.fullmatch(r'reports/market-show/[a-z-]+\.(?:md|html|txt|json)',f)
-              src=stage/f
-              assert not src.is_symlink() and not P(f).exists()
-              assert hashlib.sha256(src.read_bytes()).hexdigest()==h
-              P(f).parent.mkdir(parents=True,exist_ok=True)
-              P(f).write_bytes(src.read_bytes())
-          parts=[]
-          for i,h in enumerate(manifest['previewParts']):
-              part=stage/f'preview-{i:02}.part'
-              assert not part.is_symlink()
-              b=part.read_bytes()
-              assert len(b)==(147617 if i==30 else 320000)
-              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==h
-              parts.append(b)
-          data=b''.join(parts)
-          assert len(data)==9747617 and hashlib.sha256(data).hexdigest()=='587dcf7a47c2714a3bdee4913b965ac9937068fb7f60ed399f15633d4a029307'
-          media=root/'preview-web.mp4'
-          media.write_bytes(data)
-          streams=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(media)]))['streams']
-          assert len(streams)==1 and (streams[0]['codec_name'],streams[0]['width'],streams[0]['height'],streams[0]['nb_frames'])==('h264',640,480,'5210')
-          e=load('entries/market-show.json')
-          for c in e['cases']:
-              c['noPrompt']=c['apply'].startswith('实拍剪辑参考')
-          assert sum(c['noPrompt'] for c in e['cases'])==10
-          save('entries/market-show.json',e)
-          shots=load(root/'shots.json')
-          assert e['id']=='market-show' and len(e['cases'])==len(e['shots'])==23 and e['fullPreview'] and abs(e['duration']-217.083333)<.0001
-          assert len(shots['shots'])==120 and len(load(root/'timed-camera-prompts.json')['windows'])==120
-          assert len(load(root/'reverse-prompts.json'))==16
-          assert e['sourceSha256']=='8a2966471cee4619a9001d7162c820aa356edc0e124f257dfe2bf1c5d9c4b201'
-          jobs={}
-          def frame(idx,f,box=None):
-              assert 0<=idx<5210 and re.fullmatch('(?:frames|evidence|portraits)/[A-Za-z0-9]+[.]jpg',f)
-              jobs.setdefault(idx,[]).append((root/f,box))
-          for c in e['cases']:
-              assert 0<=c['start']<c['end']<=e['duration']
-              for t in c['visualAnnotations']['evidenceFrames']:
-                  assert c['start']<=t['time']<c['end'] and abs(t['frameIndex']/24-t['time'])<.00001
-                  frame(t['frameIndex'],str(P(t['image']).relative_to(root)))
-          for s in shots['shots']:
-              for fr in s['frames'].values():frame(fr['publicFrameIndex'],fr['src'])
-          for who in shots['cast']:
-              q=who['portraitSource']['crop']
-              box=[round(j*2/3) for j in (q['x'],q['y'],q['x']+q['width'],q['y']+q['height'])]
-              frame(round(who['portraitTime']*24),who['portrait'],box)
-          p=subprocess.Popen(['ffmpeg','-v','error','-i',str(media),'-pix_fmt','rgb24','-f','rawvideo','-'],stdout=subprocess.PIPE)
-          for i in range(5210):
-              b=p.stdout.read(640*480*3)
-              assert len(b)==640*480*3
-              if i in jobs:
-                  im=Image.frombytes('RGB',(640,480),b)
-                  for f,box in jobs.pop(i):
-                      f.parent.mkdir(exist_ok=True)
-                      (im.crop(box) if box else im).save(f,quality=85,optimize=True)
-          assert not jobs and p.wait()==0
-          assert [len(list((root/k).glob('*.jpg'))) for k in ['frames','portraits','evidence']]==[240,2,115]
-          assert all(P(e[k]).is_file() for k in ('poster','report','preview'))
-          assert all(P(c['image']).is_file() for c in e['cases'])
-          patch=load('references/market-show-integration.json')
-          P('references/market-show-integration.json').unlink()
-          p=P('archive-loader.js')
-          s=p.read_text()
-          assert s.count("'entries/boss-out.json'")==1 and 'market-show' not in s
-          s=s.replace("'entries/boss-out.json'","'entries/boss-out.json', 'entries/market-show.json'")
-          s,n=re.subn(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-16';",s)
-          assert n==1
-          p.write_text(s)
-          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data'])]:
-              p=P(name)
-              s=p.read_text()
-              for f in files:
-                  s,n=re.subn(f+r'\.js\?v=[\w-]+',f+'.js?v=20261216-market-show',s)
-                  assert n>=1
-              p.write_text(s)
-          p=P('references/search-purpose-editorial.json')
-          d=load(p)
-          assert not set(d['records']).intersection(patch['purposeRecords'])
-          d['records'].update(patch['purposeRecords'])
-          save(p,d)
-          p=P('references/dimension-editorial.tsv')
-          p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
-          count=0
-          for i in range(12):
-              p=P(f'references/collections/dimension-{i}.json')
-              d=load(p)
-              count+=len(d['groups'])
-              changed=False
-              for di,name,cid in patch['links']:
-                  if di!=i:continue
-                  g=next(g for g in d['groups'] if g['name']==name)
-                  if cid not in g['ids']:g['ids'].append(cid);changed=True
-              if changed:
-                  d['updatedAt']='2026-12-16'
-                  save(p,d)
-          assert count==91
-          p=P('scripts/build-dimension-summary.mjs')
-          s=p.read_text()
-          old=' records.push(r);'
-          assert s.count(old)==1
-          p.write_text(s.replace(old," if(f.id==='market-show'){r.evidence=c.evidenceBasis;r.range='按 24 帧源片定位，截图取自静音预览';r.pending='字体、缓动曲线未核实。仅分析视觉。';r.editorialStatus='source_frames_reviewed';if(c.noPrompt){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}\n"+old))
-          p=P('README.md')
-          p.write_text(p.read_text().rstrip()+'\n\n## 不就是菜市场\n\n[片库作品](index.html?video=market-show) · [23 组综艺包装与 B 镜](reports/market-show/market.html) · [120 个逐镜单元](reports/market-show/shots-report.html)\n\n完整 640×480 静音预览。可查价签放大、番茄采访、同位换物与人物小志。\n')
-          print('Verified silent 5210-frame preview, 357 images, 120 units, 23 references and 91 collections')
-          PY
-      - name: Build and verify search, reading and dimensions
-        run: |
-          for action in '' '--check'; do
-            node scripts/build-reading-index.mjs $action
-            node scripts/build-dimension-summary.mjs $action
-            node scripts/build-reference-search.mjs $action
-          done
-          node .github/scripts/check_dimension_summary.mjs
-          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
-          node - <<'JS'
-          const assert=require('node:assert/strict'),film=require('./read/films/market-show.json'),data=require('./read/references.json').entries,search=require('./reference-search.js');
-          assert.equal(film.visual_annotation_count,23);
-          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length===5));
-          const mine=data.filter(e=>e.film_id==='market-show');
-          assert.equal(mine.length,23);
-          assert.ok(mine.every(e=>e.methods.length&&e.playback.available));
-          const idx=require('node:fs').readFileSync('read/reference-index.json','utf8');
-          for(const c of film.cases)assert.ok(idx.includes(c.id));
-          for(const [query,n] of [['价签放大',5],['番茄采访',8],['同位换物',15],['人物小志',18]])assert.ok(search.search(data,{query}).some(x=>x.entry.id===film.cases[n-1].id));
+          npm install --ignore-scripts --no-fund --no-audit --prefix "$RUNNER_TEMP/ui" playwright-core@1.56.1
+          NODE_PATH="$RUNNER_TEMP/ui/node_modules" node - <<'JS'
+          const {chromium}=require('playwright-core'),assert=require('node:assert/strict');
+          (async()=>{
+            const root='https://manman130696-dot.github.io/film-library/';
+            const report=root+'reports/market-show/';
+            let ready=false;
+            for(let i=0;i<48;i++){
+              try{
+                const res=await fetch(root+'archive-loader.js?check=market-show-'+Date.now(),{signal:AbortSignal.timeout(12000)});
+                if(res.ok&&(await res.text()).includes('entries/market-show.json')){ready=true;break}
+              }catch(e){console.log(e.message)}
+              console.log('Waiting for Pages',i);
+              await new Promise(r=>setTimeout(r,12000));
+            }
+            assert.ok(ready);
+            const browser=await chromium.launch({channel:'chrome',headless:true});
+            try{
+              for(const [path,n] of [['entries/market-show.json',23],['read/films/market-show.json',23]]){
+                const json=await (await fetch(root+path)).json();assert.equal(json.cases.length,n);
+              }
+              for(const path of ['dimensions-data.js','reference-search-data.js']){
+                const s=await (await fetch(root+path)).text();assert.ok(s.includes('market-show-c08'));console.log(path,'includes market show');
+              }
+              const p=await browser.newPage({permissions:['clipboard-read','clipboard-write'],viewport:{width:1440,height:900}});
+              p.on('pageerror',e=>console.error(e.message));
+              p.on('response',r=>{if(r.status()>=400)console.log(r.status(),r.url())});
+              await p.goto(report+'market.html#market-show-c08',{waitUntil:'domcontentloaded'});
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').duration-217.083333)<.04);
+              assert.equal(await p.locator('article').count(),23);
+              assert.equal(await p.locator('article img').count(),115);
+              for(const width of [1440,390,1440]){
+                await p.setViewportSize({width,height:900});
+                assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+              }
+              const card=p.locator('#market-show-c08');
+              await card.locator('[data-t]').nth(2).click();
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').currentTime-36.375)<.05);
+              await p.locator('#rate').selectOption('.25');
+              await card.locator('[data-play]').click();
+              await p.waitForFunction(()=>{const v=document.querySelector('#film');return !v.paused&&v.currentTime>29.8&&v.currentTime<35});
+              await p.evaluate(()=>{document.querySelector('#film').currentTime=40.92});
+              await p.waitForFunction(()=>{const v=document.querySelector('#film');return v.playbackRate===.25&&v.paused&&Math.abs(v.currentTime-41.25)<.08});
+              await card.locator('details').last().locator('summary').click();
+              await card.locator('.copy').click();
+              await p.waitForFunction(async()=> (await navigator.clipboard.readText()).includes('转腕'));
+              console.log('23 references, 115 frames, tomato, 0.25x playback, stop and prompt copy OK');
+              await p.evaluate(async()=>{const nodes=[...document.querySelectorAll('article img')];for(const el of nodes)el.loading='eager';await Promise.all(nodes.map(el=>el.decode()));if(nodes.some(el=>el.naturalWidth!==640||el.naturalHeight!==480))throw Error("frame size")});
+              console.log("All 115 evidence frames decoded");
+              await p.goto(report+'shots-report.html',{waitUntil:'domcontentloaded'});
+              await p.waitForFunction(()=>document.querySelectorAll('#shot-list .shot').length===120);
+              await p.waitForFunction(()=>document.querySelector('#film').readyState>0);
+              await p.locator('#play-shot').click();
+              await p.waitForFunction(()=>{const v=document.querySelector('#film');return v.paused&&Math.abs(v.currentTime-1.042)<.06});
+              await p.locator('#next-shot').click();
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').currentTime-1.0833)<.1);
+              console.log('120 units and next shot OK');
+              await p.locator('#search').fill('番茄');
+              assert.ok(await p.locator('#shot-list .shot').count()>0);
+              await p.locator('#search').fill('no-match-3377');
+              assert.equal(await p.locator('#shot-list .shot').count(),0);
+              await p.locator('#clear-filters').click();
+              await p.locator('#sort').selectOption('longest');
+              await p.locator('.filters [data-category="subject"]').first().click();
+              await p.locator('#clear-filters').click();
+              await p.locator('[data-cast="A"]').first().click();
+              assert.ok(await p.locator('#shot-list .shot').count()<120);
+              await p.locator('#clear-filters').click();
+              await p.locator('[data-frame]').first().click();
+              await p.locator('#frame-b').click();
+              await p.locator('#frame-close').click();
+              const prompts=await (await p.request.get(report+'reverse-prompts.json')).json();
+              assert.equal(prompts.length,16);
+              await p.evaluate(list=>{for(const [i,q] of list.entries()){
+                document.querySelector('[data-prompt="'+i+'"]').click();
+                if(document.querySelector('#prompt-text').value!==q.text)throw Error('prompt mismatch '+i);
+              }document.querySelector('[data-prompt="0"]').click()},prompts);
+              await p.locator('#copy-prompt').click();
+              await p.waitForFunction(async()=>await navigator.clipboard.readText()===document.querySelector('#prompt-text').value);
+              for(const width of [1440,390]){
+                await p.setViewportSize({width,height:900});
+                console.log('width, scroll, cue overlap',width,await p.evaluate(()=>[document.documentElement.scrollWidth,[...document.querySelectorAll('.camera-cue')].filter(el=>el.querySelector('.cue-time').getBoundingClientRect().bottom>el.querySelector('h4').getBoundingClientRect().top+1).length]));
+              }
+              await p.setViewportSize({width:1440,height:900});
+              for(const sel of ['#analysis [data-seek]','.camera-cue [data-seek]']){
+                const el=p.locator(sel).first();const t=Number(await el.getAttribute('data-seek'));await el.click();
+                await p.waitForFunction(t=>Math.abs(document.querySelector('#film').currentTime-t)<.1,t);
+              }
+              console.log('Filters, portraits, prompts, seeking OK');
+              await p.evaluate(async()=>{const v=document.querySelector('#film');v.muted=true;v.currentTime=0;v.playbackRate=3;await v.play()});
+              await p.waitForFunction(()=>document.querySelector('#film').ended,null,{timeout:240000});
+              assert.ok(await p.evaluate(()=>{const v=document.querySelector('#film');return v.videoWidth===640&&v.videoHeight===480&&v.played.start(0)<.1&&v.played.end(v.played.length-1)>217.02}));
+              console.log('Playback to end',await p.evaluate(()=>{const v=document.querySelector('#film');return [v.played.start(0),v.played.end(0),document.querySelector('#current-id').textContent]}));
+              await p.goto(root+'index.html?video=market-show',{waitUntil:'domcontentloaded',timeout:90000});
+              await p.waitForSelector('#detail-dialog[open]',{timeout:90000});
+              await p.locator('[data-analysis="shots"]').click();
+              assert.equal(await p.locator('.shot-item').count(),23);
+              console.log('Public work page OK');
+              await p.goto(root+'dimensions.html#/record/market-show-c08',{waitUntil:'domcontentloaded',timeout:90000});
+              await p.waitForFunction(()=>document.body.innerText.includes('胡萝卜话筒'),null,{timeout:60000});
+              console.log('Market detail linked on dimensions page');
+              const sr=await (await fetch(root+'read/references.json')).json();
+              const mine=sr.entries.filter(e=>e.film_id==='market-show');assert.equal(mine.length,23);
+              assert.ok(mine.every(e=>e.playback.available&&e.methods.length));
+              console.log('23 playable searchable records with methods');
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1});
           JS
-      - name: Commit only the new report and its indexes
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- README.md reports/market-show entries/market-show.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js
-          git rm -r -- .market-show-import
-          git commit -m '[market-show-published] Add 23 market references to 91 existing collections'
-          git push origin HEAD:main
