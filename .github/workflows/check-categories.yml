@@ -4,6 +4,10 @@ on:
     branches: [main, codex/film-categories, codex/film-palettes, codex/visual-reference]
     paths:
       - index.html
+      - creative-mixes*
+      - creative-transfer*
+      - scripts/check-creative-mixes.mjs
+      - .github/scripts/check_creative_mixes.cjs
       - archive-loader.js
       - visual-reference.mjs
       - visual-reference.css
@@ -37,6 +41,12 @@ jobs:
       - name: Check desktop and mobile behavior
         if: github.ref != 'refs/heads/codex/visual-reference'
         run: node .github/scripts/check_categories.cjs
+
+      - name: Check creative combinations
+        if: github.ref == 'refs/heads/main'
+        run: |
+          node scripts/check-creative-mixes.mjs
+          node .github/scripts/check_creative_mixes.cjs
 
       - name: Check visual reference archive
         if: github.ref == 'refs/heads/codex/visual-reference'
