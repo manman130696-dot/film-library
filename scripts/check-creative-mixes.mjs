@@ -8,6 +8,18 @@ const data=window.CREATIVE_TRANSFER,stories=window.CREATIVE_MIXES;
 const refs=new Map(data.cases.filter(x=>x.creativeTransfer.method_id).map(x=>[x.id,x]));
 const methods=new Set(data.methods.map(m=>m.id)),all=new Set(),films=new Set(),used=new Set(),routes=new Set();
 assert.equal(new Set(stories.map(g=>g.id)).size,stories.length);
+const combinations=new Set();
+for(const [id,r] of refs){
+ const t=r.creativeTransfer,m=t.combination;if(!m)continue;
+ const partner=refs.get(m.partnerId);assert(partner,m.partnerId);assert.notEqual(partner.filmId,r.filmId,id);
+ assert.notEqual(partner.creativeTransfer.method_id,t.method_id,id);
+ assert(Number.isInteger(m.exampleIndex)&&t.new_examples[m.exampleIndex]&&m.bridge,id);
+ assert.equal(new Set(t.new_examples).size,t.new_examples.length,id);
+ assert(!combinations.has(t.new_examples[m.exampleIndex]),id);
+ combinations.add(t.new_examples[m.exampleIndex]);
+}
+assert(combinations.size>=63);
+console.log(combinations.size,'distinct cross-film ideas with verified partner scenes');
 for(const story of stories){
  assert(/^[a-z][a-z0-9-]*$/.test(story.id));assert.equal(story.beats.length,5);assert.equal(story.outcomes.length,4);
  assert.equal(new Set(story.outcomes).size,4);assert(story.question&&story.genre&&story.shoot&&story.motif&&story.title);

@@ -23,7 +23,8 @@ if(films.has(params.get('film')))$('film').value=params.get('film');
 $('query').value=params.get('q')||'';
 $('mobileMethods').innerHTML=options.map(([k,t])=>'<option value="'+k+'">'+esc(t)+'</option>').join('');
 $('foot').textContent=data.date+' · '+data.coverage.reduce((n,f)=>n+f.count,0).toLocaleString('en-US')+' 条原片段记录经过索引筛选。入选片段与普通参考按预览或本地素材抽帧核对，仅看画面。普通参考的试用建议不计入重点构思。';
-const searchText=x=>[films.get(x.filmId),x.caseId,x.archiveTitle,x.observed,method(x)?.name,method(x)?.use_when,method(x)?.keywords,...Object.values(x.creativeTransfer)].flat().join(' ').toLowerCase();
+const byId=new Map(records.map(r=>[r.id,r]));
+const searchText=x=>[x.creativeTransfer.combination?("跨片组合 "+x.creativeTransfer.combination.bridge+" "+films.get(byId.get(x.creativeTransfer.combination.partnerId)?.filmId)):"",films.get(x.filmId),x.caseId,x.archiveTitle,x.observed,method(x)?.name,method(x)?.use_when,method(x)?.keywords,...Object.values(x.creativeTransfer)].flat().filter(v=>typeof v==="string").join(' ').toLowerCase();
 function render(sync=true){
  const f=$('film').value,q=$('query').value.trim(),terms=q.toLowerCase().split(/\s+/);
  const base=records.filter(x=>(!f||x.filmId===f)&&terms.every(t=>searchText(x).includes(t)));
@@ -48,10 +49,14 @@ function clear(){active='';$('film').value='';$('query').value='';render()}
 function show(id){
  const x=records.find(v=>v.id===id);if(!x)return;
  const t=x.creativeTransfer,m=method(x),r=x.review,eg=t.new_examples;
+ const mix=t.combination, partner=mix&&byId.get(mix.partnerId);
+ const refURL=partner?('creative-transfer.html?case='+encodeURIComponent(partner.id)):'';
+ const label=partner?'《'+films.get(partner.filmId)+'》 '+span(partner)+' · '+partner.creativeTransfer.title:'';
+ const credit=partner?'<div class="crossRef">'+esc(mix.bridge)+'<a href="'+refURL+'" target="_blank" rel="noopener">搭配参考 · '+esc(label)+' ↗</a></div>':'';
  $('origin').textContent=films.get(x.filmId)+'　·　'+span(x);
  const para=(k,v)=>'<h3>'+k+'</h3><p>'+esc(v)+'</p>';
  $('body').innerHTML='<div class="focus"><div><video controls muted playsinline preload="none" poster="'+esc(x.image)+'" id="filmPlayer" aria-label="片段预览"></video><div class="src"><button id="replay">▶ 播放选段</button><a href="'+esc(x.viewer)+'" target="_blank" rel="noopener">作品页 ↗</a><a href="'+esc(x.source)+'" target="_blank" rel="noopener">原档 ↗</a>'+(x.recordId?'<a href="dimensions.html#/record/'+encodeURIComponent(x.recordId)+'" target="_blank" rel="noopener">十二维 ↗</a>':'')+'</div><div id="playStatus" class="muted"></div>'+para('原片画面 · 抽帧与归档',x.observed)+'</div><div><span class="muted">'+esc(m?.name||'普通参考')+'</span><h2>'+esc(t.title)+'</h2>'+para('创意出发点 · 分析判断',t.starting_point)+para(m?'创意逻辑':'筛选依据',t.logic)+para(m?'可借的手法':'可借之处',t.technique)+'</div></div>'+
- (eg.length?'<h3>'+(m?'创意迁移 · 新作构思':'新片试用建议')+'</h3>'+eg.map(e=>{let [kind,...rest]=e.split('｜');return '<div class="idea"><strong>'+esc(kind)+'</strong>'+esc(rest.join('｜'))+'</div>'}).join(''):'')+
+ (eg.length?'<h3>'+(m?'创意迁移 · 新作构思':'新片试用建议')+'</h3>'+eg.map((e,i)=>{let [kind,...rest]=e.split('｜');const isMix=partner&&mix.exampleIndex===i;return '<div class="idea'+(isMix?' combined':'')+'"><strong>'+(isMix?'跨片组合　':'')+esc(kind)+'</strong>'+esc(rest.join('｜'))+(isMix?credit:'')+'</div>'}).join(''):'')+
  '<div class="actions">'+(m?'<button id="same">同一手法的片段</button>':'')+'<button id="copy">复制手法与构思</button><button id="related">本片全部参考</button></div><div id="message" role="status"></div>'+
  '<details><summary>核对依据与范围</summary>归档题名　'+esc(x.archiveTitle)+'<br>定位　'+esc(x.caseId||x.filmId)+'　·　第 '+r.batch+' 批　·　'+esc(t.criteria.join(' / '))+'<br>原片轴近似取帧点（含必要前镜）　'+r.samples.map(fmt).join(' / ')+'<br>预览文件内　'+fmt(x.from)+' – '+fmt(x.to)+'<br>'+esc(r.notes)+' 画面抽样不能确认精确运动曲线与声音。</details>';
  const v=$('filmPlayer');
@@ -68,7 +73,7 @@ function show(id){
  if(m)$('same').onclick=()=>{modal.close();$('film').value='';$('query').value='';active=m.id;render();scrollTo(0,0)};
  $('related').onclick=()=>{modal.close();active='';$('query').value='';$('film').value=x.filmId;render();scrollTo(0,0)};
  $('copy').onclick=async()=>{
-   const txt=[t.title,films.get(x.filmId)+' '+span(x),t.starting_point,t.technique,...eg.map(e=>'新构思 · '+e),location.href].join('\n');
+   const txt=[t.title,films.get(x.filmId)+' '+span(x),t.starting_point,t.technique,...eg.map(e=>'新构思 · '+e),...(partner?['跨片组合 · '+mix.bridge,'搭配参考 · '+label,new URL(refURL,location.href).href]:[]),location.href].join('\n');
    try{await navigator.clipboard.writeText(txt);$('message').textContent='已复制'}catch{const a=document.createElement('textarea');a.value=txt;$('message').replaceChildren(a);a.select()}
  };
  modal.showModal();modal.scrollTop=0;url(id);

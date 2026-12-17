@@ -4,7 +4,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
 const base='https://manman130696-dot.github.io/film-library/';
-const assets=['creative-mixes.html','creative-transfer.html','creative-transfer.js'];
+const assets=['creative-mixes.html','creative-transfer.html','creative-transfer.js','creative-transfer-data.js'];
 async function verify(browser,width,live){
  const page=await browser.newPage({viewport:{width,height:844}});
  const errors=[];page.on('pageerror',error=>errors.push(error.message));
@@ -28,6 +28,16 @@ async function verify(browser,width,live){
   await page.locator('#cards .card').first().click();
   await page.locator('dialog[open] #replay').waitFor();
   assert.equal(await page.locator('dialog a[href*="creative-mixes.html"]').count(),0);
+  const combined=page.locator('dialog[open] .combined');
+  await combined.waitFor();
+  assert.equal(await page.locator('dialog[open] .idea').count(),3);
+  const link=await combined.locator('a').getAttribute('href');
+  assert(link.includes('?case='));
+  const partner=new URL(link,base);
+  assert.notEqual(partner.href,page.url());
+  await page.goto(partner.href,{waitUntil:'domcontentloaded'});
+  await page.locator('dialog[open] .combined').waitFor();
+  assert.equal(new URL(page.url()).searchParams.get('case'),partner.searchParams.get('case'));
   assert.deepEqual(errors,[]);
   console.log(live?'Public redirect passed':'Repository redirect passed',width);
  }finally{await page.close()}
@@ -37,9 +47,13 @@ async function verify(browser,width,live){
  try{
   for(const width of [390,1366])await verify(browser,width,false);
   // Validate production when its scripts and markup already match this checkout.
-  const matching=await Promise.all(assets.map(async name=>{
+  const match=async()=>Promise.all(assets.map(async name=>{
    try{const r=await fetch(base+name,{signal:AbortSignal.timeout(15000)});return r.ok&&(await r.text()).trim()===fs.readFileSync(name,'utf8').trim()}catch{return false}
   }));
+  let matching=await match();
+  for(let attempt=0;!matching.every(Boolean)&&attempt<8;attempt++){
+   await new Promise(resolve=>setTimeout(resolve,10000));matching=await match();
+  }
   if(matching.every(Boolean))for(const width of [390,1366])await verify(browser,width,true);
   else console.log('Published version not matched. Checked local pages only.',assets.filter((_,i)=>!matching[i]));
  }finally{await browser.close()}
