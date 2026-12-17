@@ -219,3 +219,9 @@ GPT 先读轻量的 `read/reference-index.json` 定位候选，再读条目指�
 [片库作品](index.html?video=ace-beijing) · [12 组创意效果提示词](reports/ace-beijing/index.html) · [逐镜拉片](reports/ace-beijing/shots-report.html)
 
 23.50 秒完整静音预览，51 镜、12 组参考、5 组创意迁移。可搜索骑行换景、弯路拼贴、圆镜回收。
+
+## 不就是菜市场
+
+[片库作品](index.html?video=market-show) · [23 组综艺包装与 B 镜](reports/market-show/market.html) · [120 个逐镜单元](reports/market-show/shots-report.html)
+
+完整 640×480 静音预览。可查价签放大、番茄采访、同位换物与人物小志。
