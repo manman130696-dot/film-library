@@ -4,7 +4,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
 const base='https://manman130696-dot.github.io/film-library/';
-const assets=['creative-mixes.html','creative-transfer.html','creative-transfer.js','creative-transfer-data.js'];
+const assets=['creative-mixes.html','creative-transfer.html','creative-transfer.js','creative-transfer-data.js','creative-transfer-extensions.js'];
 async function verify(browser,width,live){
  const page=await browser.newPage({viewport:{width,height:844}});
  const errors=[];page.on('pageerror',error=>errors.push(error.message));
@@ -38,6 +38,45 @@ async function verify(browser,width,live){
   await page.goto(partner.href,{waitUntil:'domcontentloaded'});
   await page.locator('dialog[open] .combined').waitFor();
   assert.equal(new URL(page.url()).searchParams.get('case'),partner.searchParams.get('case'));
+  await page.locator('#close').click();
+  const filters=page.locator('#abilities button');
+  assert.equal(await filters.count(),8);
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  for(let i=0;i<8;i++){
+   const btn=filters.nth(i);
+   await btn.click();
+   const count=Number(await btn.locator('small').textContent());
+   assert(count>0);
+   assert.equal(await page.locator('#cards .card[data-idea]').count(),count);
+   assert.equal(await btn.getAttribute('aria-pressed'),'true');
+  }
+  await page.locator('#reset').click();
+  await page.locator('#abilities [data-ability="sound"]').click();
+  await page.locator('#query').fill('普拉达 空屋的声场');
+  const sound=page.locator('#cards .card[data-id="prada-c08"]');
+  assert.equal(await sound.count(),1);
+  await sound.click();
+  const pick=page.locator('dialog[open] .extension.pick');
+  assert((await pick.textContent()).includes('空屋的声场'));
+  assert.equal(await page.locator('dialog[open] .extension').count(),5);
+  assert(await pick.evaluate(el=>el.getBoundingClientRect().top<innerHeight&&el.getBoundingClientRect().bottom>0));
+  assert(await page.locator('dialog').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+  const direct=page.url();
+  assert(new URL(direct).searchParams.has('idea'));
+  await page.reload({waitUntil:'domcontentloaded'});
+  await pick.waitFor();
+  await pick.locator('[data-source]').click();
+  assert(await page.locator('dialog').evaluate(el=>el.scrollTop<2));
+  await page.locator('#close').click();
+  assert.equal(await page.locator('#query').inputValue(),'普拉达 空屋的声场');
+  assert.equal(new URL(page.url()).searchParams.get('ability'),'sound');
+  await page.locator('#query').fill('离开前是否存档');
+  assert.equal(await page.locator('#cards .card').count(),0);
+  await page.locator('#clear').click();
+  assert.equal(await page.locator('#abilities [aria-pressed=true]').count(),0);
+  await page.locator('#query').fill('创意延伸');
+  assert((await page.locator('#cards .card').count())>=72);
+  console.log(live?'Public creative abilities passed':'Repository creative abilities passed',width);
   assert.deepEqual(errors,[]);
   console.log(live?'Public redirect passed':'Repository redirect passed',width);
  }finally{await page.close()}

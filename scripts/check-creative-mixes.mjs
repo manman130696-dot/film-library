@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
 const read=f=>readFileSync(f,'utf8'),window={};
-for(const name of ['creative-transfer-data.js','creative-mixes-data.js'])vm.runInNewContext(read(name),{window},{timeout:3000});
+for(const name of ['creative-transfer-data.js','creative-mixes-data.js','creative-transfer-extensions.js'])vm.runInNewContext(read(name),{window},{timeout:3000});
 const data=window.CREATIVE_TRANSFER,stories=window.CREATIVE_MIXES;
 const refs=new Map(data.cases.filter(x=>x.creativeTransfer.method_id).map(x=>[x.id,x]));
 const methods=new Set(data.methods.map(m=>m.id)),all=new Set(),films=new Set(),used=new Set(),routes=new Set();
@@ -45,3 +45,30 @@ for(const name of ['index.html','creative-transfer.html','creative-transfer.js',
 assert(read('index.html').includes('creative-transfer.html'));
 assert(read('creative-mixes.html').includes('0;url=creative-transfer.html'));
 console.log({themes:stories.length,routes:routes.size,clips:all.size,films:films.size,methods:used.size,available:refs.size});
+
+const {abilities,entries}=window.CREATIVE_EXTENSIONS;
+const ids=new Set(abilities.map(a=>a.id)),titles=new Set(),counts=new Map(abilities.map(a=>[a.id,0]));
+assert.equal(ids.size,8);
+assert.equal(abilities.length,ids.size);
+let tagged=0;
+for(const a of abilities)assert(a.name&&a.hint&&/^[a-z]+$/.test(a.id),a.id);
+for(const [id,en] of Object.entries(entries)){
+  assert(refs.has(id),'Unknown source '+id);
+  assert.equal(en.tags.length,refs.get(id).creativeTransfer.new_examples.length,id);
+  const keys=new Set(en.tags.map((tag,i)=>{
+    assert(tag===null||ids.has(tag),id);
+    if(tag)tagged++;
+    return 'e'+(i+1);
+  }));
+  for(const item of en.extensions){
+    assert(ids.has(item.ability),id);
+    assert(/^x[1-9][0-9]*$/.test(item.id)&&!keys.has(item.id),id);
+    assert(item.title&&item.idea&&item.note&&!titles.has(item.title),id);
+    titles.add(item.title); keys.add(item.id);
+    counts.set(item.ability,counts.get(item.ability)+1);
+  }
+  for(const t of en.trials||[])assert(keys.has(t.ideaId)&&t.work&&t.result&&t.lesson,id);
+}
+for(const [k,n] of counts)assert(n>0,k);
+assert(Object.values(entries).length>=63&&titles.size>=72,'Missing original extension records');
+console.log('Creative abilities checked',{sources:Object.keys(entries).length,tagged,extensions:titles.size,abilities:counts.size});

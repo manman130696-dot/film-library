@@ -15,13 +15,49 @@ dialog{width:min(980px,95vw);max-height:93dvh;color:inherit;border:none;border-r
 @media(max-width:1150px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{gap:16px;grid-template-columns:215px minmax(0,1fr)}}
 @media(max-width:850px){aside{display:none}.layout{display:block}.hero{display:block;padding-top:24px}.meta{margin-top:16px;gap:18px}.meta b{font-size:23px}.controls{display:grid;grid-template-columns:1fr 1fr auto;gap:8px}.controls label{grid-column:1/-1}select{width:100%;max-width:100%;font-size:14px;height:42px}#mobileMethods{display:block}nav{gap:13px;font-size:13px}.focus{display:block}.content{padding:14px 18px}.content h2{font-size:20px}.bar{padding:9px 13px}.hero p{font-size:14px}.brand{font-size:16px}}
 @media(max-width:560px){#cards{grid-template-columns:1fr}.hero{padding:18px 0}nav a:first-child{display:none}.row h2{font-size:17px}.pill{margin-bottom:15px}.pill button{padding:4px 10px}.bar{font-size:12px}.clock{font-size:12px}.card .q{margin-bottom:10px}header div{height:54px}.meta{justify-content:space-between;gap:6px}.meta span{font-size:12px}input{font-size:16px}.controls .reset{padding:3px}.intro{font-size:14px}}
-.content .crossRef{display:block;border-top:1px solid #cbd9bb;margin-top:10px;padding:9px 0 1px;color:#36503a;font-size:13px;line-height:1.7}.content .crossRef a{display:block;margin-top:4px;font-weight:600;color:#234633;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.content .combined{background:#e4eedb;border-left:3px solid #7b9b5f}.combined strong{font-size:14px}</style></head>
+.content .crossRef{display:block;border-top:1px solid #cbd9bb;margin-top:10px;padding:9px 0 1px;color:#36503a;font-size:13px;line-height:1.7}.content .crossRef a{display:block;margin-top:4px;font-weight:600;color:#234633;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.content .combined{background:#e4eedb;border-left:3px solid #7b9b5f}.combined strong{font-size:14px}
+/* Keep ideas and reference footage visually distinct. */
+.hero p{max-width:36em}.pill{margin-bottom:14px}
+.ability-bar{display:flex;gap:16px;align-items:center;margin:0 0 20px}
+.ability-bar>strong{font-size:14px;white-space:nowrap;font-weight:600}
+#abilities{display:grid;flex:1;min-width:0;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px}
+#abilities button{display:flex;align-items:center;justify-content:center;gap:6px;min-height:42px;line-height:1.35;border-radius:8px;background:#e8eddf;color:#2e4e33;font-size:14px;padding:8px 3px;border:1px solid transparent;white-space:nowrap}
+#abilities button:hover{border-color:#739169}#abilities .chosen{background:var(--green);color:white}
+#abilities small{font-size:12px;font-variant-numeric:tabular-nums;opacity:.85}
+#abilities .chosen small{color:var(--lime);opacity:1}
+#undoAbility{color:var(--green);font-size:13px;padding:4px 0;text-decoration:underline;text-underline-offset:3px}
+#undoAbility:not([hidden]){display:block;margin-top:3px}
+.card .more-ideas{color:#335b3d;display:block;font-size:13px;padding:9px 0 0;border-top:1px solid #e5e9de;margin-top:10px}
+.card .more-ideas i{font-style:normal;float:right}.card .previewText{line-height:1.65;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.card .kind{font-weight:600;color:#3d612c;font-size:12px;margin-top:8px;letter-spacing:.035em}
+.card .copy{overflow-wrap:anywhere}.still,.still img{flex-shrink:0}
+.content h3.extend-title{margin:22px 0 4px;font-size:17px;color:var(--green)}
+.ext-sub{font-size:13px;color:var(--mute);margin:0 0 10px}
+.extension{margin-top:10px;padding:15px 17px;border:1px solid #d7e1cd;border-radius:10px;background:#fafbf6;overflow-wrap:anywhere}
+.extension .ext-header{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.ext-header strong{font-size:17px}.ability-label{color:#365938;background:#e5efd8;border-radius:5px;font-size:12px;display:inline-block;padding:3px 8px;vertical-align:middle;font-weight:550}
+.extension .note{border-top:1px solid #e0e6d6;margin-top:10px;padding-top:9px;font-size:14px;color:#4d604b}
+.content .pick{box-shadow:0 0 0 2px #64813b;background:#f1f7e5}
+.content .idea .ability-label{border:1px solid #c6d5b6;margin-left:7px;padding:1px 6px}
+.ext-tools{display:flex;align-items:center;gap:14px;font-size:13px;margin-top:11px;flex-wrap:wrap}
+.ext-tools button{padding:2px 0;color:#284e31;text-decoration:underline;text-underline-offset:3px}
+.ext-tools small{font-size:13px;color:#375f36}.ext-tools textarea{width:100%;min-height:9em}
+.trace{display:flex;gap:12px;justify-content:space-between;align-items:center;margin:0 0 14px;flex-wrap:wrap}
+.trace a,.trace button{font-size:13px;color:#335a32;text-decoration:underline;text-underline-offset:3px;padding:3px 0}
+#detail .pick{scroll-margin-top:85px}#origin{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.content .trial{padding:9px;margin-top:10px;border-left:3px solid var(--green);font-size:14px}
+@media(max-width:1210px){#abilities button{font-size:13px;gap:4px}.ability-bar{gap:9px}}
+@media(max-width:1070px){#abilities{grid-template-columns:repeat(4,minmax(0,1fr))}.hero{gap:12px}}
+@media(max-width:690px){.ability-bar{display:block;margin-bottom:15px}.ability-bar>strong{display:block;margin:0 0 7px}#abilities{gap:5px}#abilities button{flex-direction:column;gap:1px;white-space:normal;font-size:13px;padding:6px 1px}#abilities small{font-size:11px}.row{flex-wrap:wrap}.pill{gap:5px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding:2px 0 5px;margin-bottom:8px}.pill button{white-space:nowrap;min-height:34px}.extension{padding:13px}.intro{font-size:13px}.layout{padding-top:14px}.content{padding:14px}.bar{gap:6px}.meta{flex-wrap:wrap}.content .idea .ability-label{margin-left:4px}}
+@media(max-width:380px){#abilities button{font-size:12px}.hero p{font-size:13px}.meta{gap:4px}.meta span{font-size:11px}.brand{font-size:14px}nav{gap:7px;font-size:12px}header div{gap:4px}}
+</style></head>
 <body>
 <header><div><a class="brand" href="index.html"><i></i>满的片库</a><nav><a href="index.html">全部作品</a><a href="dimensions.html">十二维参考合集</a><a href="creative-transfer.html" aria-current="page">创意迁移</a></nav></div></header>
-<main><div class="hero"><div><h1>创意迁移</h1><p>从一句想表达的话出发，找原片、看手法，再换个题材试一遍。</p></div><div class="meta" id="stats"></div></div>
-<div class="controls"><label><input id="query" type="search" aria-label="搜索创意" placeholder="搜「跨片组合」「反转」「旅行」或片名"></label><select id="mobileMethods" aria-label="按手法"></select><select id="film" aria-label="按作品"></select><button class="reset" id="reset">重置</button></div>
+<main><div class="hero"><div><h1>创意迁移</h1><p>从原片学手法，或按创意能力直接找新构思。</p></div><div class="meta" id="stats"></div></div>
+<div class="controls"><label><input id="query" type="search" aria-label="搜索创意" placeholder="搜「创意延伸」「跨片组合」或片名"></label><select id="mobileMethods" aria-label="按手法"></select><select id="film" aria-label="按作品"></select><button class="reset" id="reset">重置</button></div>
 <div class="pill" id="shortcuts" aria-label="按表达问题筛选"></div>
-<div class="layout"><aside id="methods" aria-label="创意方法"></aside><section><div class="row"><h2 id="heading">全部方法</h2><small id="count" aria-live="polite"></small></div><p id="intro" class="intro"></p><div id="cards"></div></section></div>
+<section class="ability-bar" aria-labelledby="ability-title"><strong id="ability-title">按创意能力</strong><div id="abilities" role="group" aria-labelledby="ability-title"></div></section>
+<div class="layout"><aside id="methods" aria-label="创意方法"></aside><section><div class="row"><h2 id="heading">全部方法</h2><small id="count" aria-live="polite"></small></div><div class="intro" id="introBlock"><p id="intro"></p><button id="undoAbility" hidden>清除能力筛选</button></div><div id="cards"></div></section></div>
 <footer id="foot"></footer></main>
 <dialog id="detail" aria-label="创意片段"><div class="bar"><span id="origin"></span><button id="close" aria-label="关闭">×</button></div><div class="content" id="body"></div></dialog>
-<script src="creative-transfer-data.js?v=20261217c"></script><script src="creative-transfer.js?v=20261217c"></script></body></html>
+<script src="creative-transfer-data.js?v=20261217d"></script><script src="creative-transfer-extensions.js?v=20261217d"></script><script src="creative-transfer.js?v=20261217d"></script></body></html>
