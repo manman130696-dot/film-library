@@ -75,7 +75,16 @@ async function verify(browser,width,live){
   await page.locator('#clear').click();
   assert.equal(await page.locator('#abilities [aria-pressed=true]').count(),0);
   await page.locator('#query').fill('创意延伸');
-  assert((await page.locator('#cards .card').count())>=72);
+  assert((await page.locator('#cards .card').count())>=94);
+  for(const [query,n] of [['四部补齐',4],['第二轮',14]]){
+   await page.locator('#query').fill(query);
+   assert.equal(await page.locator('#cards .card').count(),n);
+   assert.equal(await page.locator('#cards .card .more-ideas').count(),n);
+  }
+  await page.locator('#cards .card[data-id="if-discovered-c06"]').click();
+  await page.locator('dialog[open] .combined').waitFor();
+  assert((await page.locator('dialog[open] .extension').textContent()).includes('第六只饺子包好时'));
+  await page.locator('#close').click();
   console.log(live?'Public creative abilities passed':'Repository creative abilities passed',width);
   assert.deepEqual(errors,[]);
   console.log(live?'Public redirect passed':'Repository redirect passed',width);

@@ -70,5 +70,19 @@ for(const [id,en] of Object.entries(entries)){
   for(const t of en.trials||[])assert(keys.has(t.ideaId)&&t.work&&t.result&&t.lesson,id);
 }
 for(const [k,n] of counts)assert(n>0,k);
-assert(Object.values(entries).length>=63&&titles.size>=72,'Missing original extension records');
+// One qualifying scene must carry the method, a cross-film example and an extension together.
+const covered=new Set();
+for(const [id,r] of refs){
+  const t=r.creativeTransfer;
+  assert(methods.has(t.method_id)&&new Set(t.criteria).size>=2,id);
+  assert(r.observed&&r.review.samples.length&&t.starting_point&&t.logic&&t.technique,id);
+  assert([2,3].includes(t.new_examples.length)&&t.new_examples.every(v=>v.trim()),id);
+  assert(t.combination&&entries[id]?.extensions.length,'Missing creative content for '+id);
+  covered.add(r.filmId);
+}
+const missing=data.coverage.filter(f=>!covered.has(f.id)).map(f=>f.title);
+assert.equal(missing.length,0,'Missing creative coverage for '+missing.join(', '));
+assert.equal(covered.size,data.coverage.length);
+console.log('Films with both transfer ideas and extensions',covered.size);
+assert(Object.values(entries).length>=81&&titles.size>=94,'Missing original extension records');
 console.log('Creative abilities checked',{sources:Object.keys(entries).length,tagged,extensions:titles.size,abilities:counts.size});

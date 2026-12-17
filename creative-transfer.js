@@ -17,6 +17,7 @@ const params=new URLSearchParams(location.search);
 const library=window.CREATIVE_EXTENSIONS||{abilities:[],entries:{}};
 const abilities=new Map(library.abilities.map(a=>[a.id,a]));
 const entry=x=>library.entries[x.id]||{tags:[],extensions:[]};
+const coveredFilms=new Set(selected.filter(x=>entry(x).extensions.length).map(x=>x.filmId));
 const extensionCount=selected.reduce((n,x)=>n+entry(x).extensions.length,0);
 let ability=abilities.has(params.get('ability'))?params.get('ability'):'';
 const abilityLabel=k=>abilities.has(k)?'<span class="ability-label">'+esc(abilities.get(k).name)+'</span>':'';
@@ -28,13 +29,13 @@ $('film').innerHTML='<option value="">全部作品</option>'+Array.from(films,([
 if(films.has(params.get('film')))$('film').value=params.get('film');
 $('query').value=params.get('q')||'';
 $('mobileMethods').innerHTML=options.map(([k,t])=>'<option value="'+k+'">'+esc(t)+'</option>').join('');
-$('foot').textContent=data.date+' · '+data.coverage.reduce((n,f)=>n+f.count,0).toLocaleString('en-US')+' 条原片段记录经过索引筛选。'+countIdeas+' 条创意迁移与 '+extensionCount+' 条创意延伸均为新作建议。没有明确归类的构思可在原片详情和搜索中查看。入选片段与普通参考按预览或本地素材抽帧核对，仅看画面。普通参考的试用建议不计入重点构思。';
+$('foot').textContent=data.date+' · '+data.coverage.reduce((n,f)=>n+f.count,0).toLocaleString('en-US')+' 条原片段记录经过索引筛选。'+coveredFilms.size+' / '+films.size+' 部作品同时有创意迁移和创意延伸。'+countIdeas+' 条创意迁移与 '+extensionCount+' 条创意延伸均为新作建议。没有明确归类的构思可在原片详情和搜索中查看。入选片段与普通参考按预览或本地素材抽帧核对，仅看画面。普通参考的试用建议不计入重点构思。';
 const byId=new Map(records.map(r=>[r.id,r]));
 
 // Search each proposed idea independently so terms cannot come from two unrelated ideas.
 const searchable=records.map(x=>{
  const t=x.creativeTransfer,m=t.combination,en=entry(x);
- const source=[films.get(x.filmId),x.caseId,x.archiveTitle,x.observed,method(x)?.name,method(x)?.use_when,method(x)?.keywords,t.title,t.starting_point,t.logic,t.technique,t.criteria].flat().join(' ').toLowerCase();
+ const source=[films.get(x.filmId),x.caseId,x.review.group,x.archiveTitle,x.observed,method(x)?.name,method(x)?.use_when,method(x)?.keywords,t.title,t.starting_point,t.logic,t.technique,t.criteria].flat().join(' ').toLowerCase();
  const examples=t.new_examples.map((raw,i)=>{
    const [name,...body]=raw.split('｜'),mix=m?.exampleIndex===i;
    const extra=mix?['跨片组合',m.bridge,films.get(byId.get(m.partnerId)?.filmId)]:[];
