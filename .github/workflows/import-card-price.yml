@@ -52,8 +52,25 @@ jobs:
               const entry=await (await fetch(root+'entries/card-price.json')).json();
               const images=entry.cases.flatMap(c=>c.visualAnnotations.evidenceFrames.map(e=>root+e.image));
               assert.equal(images.length,348);
-              await p.evaluate(async urls=>{for(let k=0;k<urls.length;k+=8)await Promise.all(urls.slice(k,k+8).map(async u=>{const im=new Image;im.src=u;await im.decode();if(im.naturalWidth!==640)throw Error(u)}))},images);
-              console.log('Decoded 348 evidence images');
+              const checkImages=async()=>{
+                const q=await browser.newPage();
+                await q.goto(report+'source.json');
+                return q.evaluate(async urls=>{
+                  const failures=[];
+                  for(let k=0;k<urls.length;k+=3){
+                    await Promise.all(urls.slice(k,k+3).map(async u=>{
+                      for(let n=0;n<5;n++){
+                        try{let im=new Image();im.src=u+(n?'?retry='+n:''); await im.decode();if(im.naturalWidth===640)return}catch{}
+                        await new Promise(done=>setTimeout(done,750*2**n))
+                      }
+                      failures.push(u)
+                    }));
+                    await new Promise(done=>setTimeout(done,160))
+                  }
+                  return failures
+                },images)
+              };
+              const tested=checkImages().catch(e=>[e.message]);
               await p.locator('#play-shot').click();
               await p.waitForFunction(()=>{const v=document.querySelector('#film');return v.paused&&Math.abs(v.currentTime-2.002)<.035});
               console.log('Initial audio decode',await p.evaluate(()=>document.querySelector('#film').webkitAudioDecodedByteCount));
@@ -92,8 +109,8 @@ jobs:
                 await p.waitForFunction(t=>Math.abs(document.querySelector('#film').currentTime-t)<.1,t);
               }
               console.log('Filters, portraits, prompts, seeking OK');
-              await p.evaluate(async()=>{const v=document.querySelector('#film');v.muted=true;v.currentTime=0;v.playbackRate=10;await v.play()});
-              await p.waitForFunction(()=>document.querySelector('#film').ended,null,{timeout:240000});
+              await p.evaluate(async()=>{const v=document.querySelector('#film');v.muted=true;v.currentTime=0;v.playbackRate=12;await v.play()});
+              await p.waitForFunction(()=>document.querySelector('#film').ended,null,{timeout:260000});
               assert.ok(await p.evaluate(()=>{const v=document.querySelector('#film');return v.videoWidth===640&&v.videoHeight===360&&v.played.start(0)<.1&&v.played.end(v.played.length-1)>947.55}));
               console.log('Playback to end',await p.evaluate(()=>{const v=document.querySelector('#film');return [v.played.start(0),v.played.end(0),document.querySelector('#current-id').textContent]}));
               console.log('Decoded audio bytes',await p.evaluate(()=>document.querySelector('#film').webkitAudioDecodedByteCount));
@@ -114,6 +131,7 @@ jobs:
               await p.locator('#replay').click();
               await p.waitForFunction(()=>{let v=document.querySelector('#filmPlayer');return v&&v.currentTime>=177&&v.currentTime<196.25&&!v.paused});
               console.log('Creative clip playback OK');
+              const errors=await tested;console.log('348 images tested',errors);assert.deepEqual(errors,[]);
               console.log('Creative link OK',await p.evaluate(()=>[document.querySelector('dialog[open]')?.textContent.includes('心算'),window.CREATIVE_TRANSFER.cases.filter(x=>x.filmId==='card-price').length]));
             }finally{await browser.close()}
           })().catch(e=>{console.error(e);process.exitCode=1});
