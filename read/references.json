@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "ffc7292b0cbb072f819bf45d16a70794ff2103bd4dea2deee615ba1e9aac7bf0",
+  "source_digest": "f8de73e3d40f3145444a7d646a49f12da4c0bfbb42fd67808139db9907d404d3",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 1192,
+  "entry_count": 1237,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,3182 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c01",
+      "film_id": "card-price",
+      "case_id": "card-price-c01",
+      "title": "过亿的排场，十八元的真相",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "00:00.000–00:13.722",
+        "note": "全片同轴，保留原混音",
+        "start": 0,
+        "end": 13.722055
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让人接受仪式感，便宜才有落差。列表把一次口误变成随处可买的证据。"
+      },
+      "observation": "桌前举卡切到黑场红绒展台，先报满分，金色数字才铺满上沿。切回手里后留一次吸气，补出山寨版，再亮出卖家列表。 声音｜明亮的高音旋律托起长报价，约8秒吸气后口气陡轻，十八元后短促怪响，列表段伴奏明显变薄。",
+      "understanding": "先让人接受仪式感，便宜才有落差。列表把一次口误变成随处可买的证据。",
+      "scene": "过亿的排场，十八元的真相",
+      "fun": "主物钉中线，红布收向黑底，金色细衬线数字与大写金额上下夹住卡。",
+      "visual_observations": {
+        "视觉风格": "主物钉中线，红布收向黑底，金色细衬线数字与大写金额上下夹住卡。",
+        "配色": "主物钉中线，红布收向黑底，金色细衬线数字与大写金额上下夹住卡。",
+        "构图与空间": "主物钉中线，红布收向黑底，金色细衬线数字与大写金额上下夹住卡。",
+        "运动节奏": "桌前举卡切到黑场红绒展台，先报满分，金色数字才铺满上沿。切回手里后留一次吸气，补出山寨版，再亮出卖家列表。",
+        "文字与图形设计": "主物钉中线，红布收向黑底，金色细衬线数字与大写金额上下夹住卡。",
+        "转场与画面衔接": "桌前举卡切到黑场红绒展台，先报满分，金色数字才铺满上沿。切回手里后留一次吸气，补出山寨版，再亮出卖家列表。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗黑高对比与情绪影调",
+        "暗底/虚化实拍 + 高亮前景字图",
+        "中心主体 + 四周环绕与引线标注",
+        "因果工序、提问比对与反转揭晓",
+        "身份、物件与价格标签",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。主物钉中线，红布收向黑底，金色细衬线数字与大写金额上下夹住卡。"
+      },
+      "search_aliases": [
+        "山寨反转",
+        "红幕报价",
+        "音乐抽离"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/00175.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 0,
+        "end": 13.722055,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c02",
+      "film_id": "card-price",
+      "case_id": "card-price-c02",
+      "title": "把自己刚说过的两个字拎出来",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "00:13.722–00:25.567",
+        "note": "全片同轴，保留原混音",
+        "start": 13.722055,
+        "end": 25.567234
+      },
+      "purpose_ids": [
+        "compare",
+        "fun"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众先比较数字，再和说话者一起质疑用词。"
+      },
+      "observation": "并排评级盒只差一分，单卡缩回让成交资料占下方。回脸两边出现红色“只值”，随反问消失。 声音｜短促亮音点出评分区别，价格后重复“只值”并换气，反问由人声领拍。",
+      "understanding": "观众先比较数字，再和说话者一起质疑用词。",
+      "scene": "把自己刚说过的两个字拎出来",
+      "fun": "暗底白数与实景红字分工，字分到面部左右，不遮嘴。",
+      "visual_observations": {
+        "构图与空间": "暗底白数与实景红字分工，字分到面部左右，不遮嘴。",
+        "运动节奏": "并排评级盒只差一分，单卡缩回让成交资料占下方。回脸两边出现红色“只值”，随反问消失。",
+        "文字与图形设计": "暗底白数与实景红字分工，字分到面部左右，不遮嘴。",
+        "转场与画面衔接": "并排评级盒只差一分，单卡缩回让成交资料占下方。回脸两边出现红色“只值”，随反问消失。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "左右/上下对照分屏",
+        "实拍反应与花字/空镜对切",
+        "对举短词、判断符号与文字改写",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。暗底白数与实景红字分工，字分到面部左右，不遮嘴。"
+      },
+      "search_aliases": [
+        "只值",
+        "副词反问",
+        "红字"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/00472.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 13.722055,
+        "end": 25.567234,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c03",
+      "film_id": "card-price",
+      "case_id": "card-price-c03",
+      "title": "天价两字钉住，卡从手里挂到胸前",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "00:25.567–00:34.368",
+        "note": "全片同轴，保留原混音",
+        "start": 25.567234,
+        "end": 34.367701
+      },
+      "purpose_ids": [
+        "process",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "两端固定就能认出中间那张卡，也能看懂它怎样从纸变成身份标志。"
+      },
+      "observation": "先从绒布取卡再弯给观众看。天、价分居两边，约30.57至31.07秒中间连换网页、佩戴画面、金链照，再让佩戴者举手。 声音｜问句收尾后密集滚响填过几次换图，回人声说揭秘时留出较长一拍。",
+      "understanding": "两端固定就能认出中间那张卡，也能看懂它怎样从纸变成身份标志。",
+      "scene": "天价两字钉住，卡从手里挂到胸前",
+      "fun": "左右白字等高，中间留出竖长物轮廓，背景从浅灰切到黑金。",
+      "visual_observations": {
+        "动效方式": "先从绒布取卡再弯给观众看。天、价分居两边，约30.57至31.07秒中间连换网页、佩戴画面、金链照，再让佩戴者举手。",
+        "运动节奏": "先从绒布取卡再弯给观众看。天、价分居两边，约30.57至31.07秒中间连换网页、佩戴画面、金链照，再让佩戴者举手。",
+        "文字与图形设计": "左右白字等高，中间留出竖长物轮廓，背景从浅灰切到黑金。",
+        "转场与画面衔接": "先从绒布取卡再弯给观众看。天、价分居两边，约30.57至31.07秒中间连换网页、佩戴画面、金链照，再让佩戴者举手。"
+      },
+      "dimensions": [
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前景锁定 + 背景动态切换",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "对举短词、判断符号与文字改写",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。左右白字等高，中间留出竖长物轮廓，背景从浅灰切到黑金。"
+      },
+      "search_aliases": [
+        "定字换景",
+        "实物匹配",
+        "天价"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/00737.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 25.567234,
+        "end": 34.367701,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c04",
+      "film_id": "card-price",
+      "case_id": "card-price-c04",
+      "title": "鼓点切展会，最后一拍留给问题",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "00:34.368–00:44.378",
+        "note": "全片同轴，保留原混音",
+        "start": 34.367701,
+        "end": 44.377711
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先展示后面会发生的事，让人带着问题进历史段。声音保持连续，画面可以换介质。"
+      },
+      "observation": "背影入场接四个签名细节，插进现场人声、检查动作和两帧式拼贴预告，再从剪袋、表情走到展柜压黑变章题。 声音｜约0.40秒脉冲里还有0.20秒细分。35.58、38.38、41.37秒附近都有明显起音和换镜。42.54后展柜与章题共用约1.84秒，断奏、纸样短响接下一句。",
+      "understanding": "先展示后面会发生的事，让人带着问题进历史段。声音保持连续，画面可以换介质。",
+      "scene": "鼓点切展会，最后一拍留给问题",
+      "fun": "前面用透明盒的边线对齐，尾部改黑底两行白色粗字，先乱后清。",
+      "visual_observations": {
+        "运动节奏": "背影入场接四个签名细节，插进现场人声、检查动作和两帧式拼贴预告，再从剪袋、表情走到展柜压黑变章题。",
+        "文字与图形设计": "前面用透明盒的边线对齐，尾部改黑底两行白色粗字，先乱后清。",
+        "转场与画面衔接": "背影入场接四个签名细节，插进现场人声、检查动作和两帧式拼贴预告，再从剪袋、表情走到展柜压黑变章题。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "密集之后留白/留黑呼吸",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "章节体系、列表导航与片名大字",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。前面用透明盒的边线对齐，尾部改黑底两行白色粗字，先乱后清。"
+      },
+      "search_aliases": [
+        "鼓点蒙太奇",
+        "密后留白",
+        "音乐卡点"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/00949.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 34.367701,
+        "end": 44.377711,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c05",
+      "film_id": "card-price",
+      "case_id": "card-price-c05",
+      "title": "一张硬纸片怎样变成收藏",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "00:44.378–00:52.094",
+        "note": "全片同轴，保留原混音",
+        "start": 44.377711,
+        "end": 52.09376
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让观众看懂纸片的原用途，收集的动机由不同图案自行解释。"
+      },
+      "observation": "手指翻面，卡插进烟盒，盒盖压下。黑白手部把同一动作接到买卖现场，再跳成彩色画册。 声音｜沉一点的起拍后转为轻快短音，叙述压住画册快换，图变快时旁白仍说完一句。",
+      "understanding": "先让观众看懂纸片的原用途，收集的动机由不同图案自行解释。",
+      "scene": "一张硬纸片怎样变成收藏",
+      "fun": "实物特写保留手指，旧影保留窄画幅，三列人像页保持相同边距。",
+      "visual_observations": {
+        "人物与物件造型": "手指翻面，卡插进烟盒，盒盖压下。黑白手部把同一动作接到买卖现场，再跳成彩色画册。",
+        "运动节奏": "手指翻面，卡插进烟盒，盒盖压下。黑白手部把同一动作接到买卖现场，再跳成彩色画册。",
+        "转场与画面衔接": "手指翻面，卡插进烟盒，盒盖压下。黑白手部把同一动作接到买卖现场，再跳成彩色画册。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "因果工序、提问比对与反转揭晓",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。实物特写保留手指，旧影保留窄画幅，三列人像页保持相同边距。"
+      },
+      "search_aliases": [
+        "实物演示",
+        "档案接力",
+        "烟卡"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/01148.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 44.377711,
+        "end": 52.09376,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": false
+    },
+    {
+      "id": "card-price-c06",
+      "film_id": "card-price",
+      "case_id": "card-price-c06",
+      "title": "同一个收集动作，穿过三代媒介",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "00:52.094–01:16.952",
+        "note": "全片同轴，保留原混音",
+        "start": 52.09376,
+        "end": 76.951952
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "历史材料交代确有其事，游戏让今天的观众体验想集齐的欲望。"
+      },
+      "observation": "从展示两张实物到黑白柜橱与交易人群，再让游戏角色拾取卡片，最后回到讲述者手中。 声音｜轻跳的有音高短音和较长底音交替，插入游戏时解说不断，重点听“想要”到“标价”的句间距。",
+      "understanding": "历史材料交代确有其事，游戏让今天的观众体验想集齐的欲望。",
+      "scene": "同一个收集动作，穿过三代媒介",
+      "fun": "竖窄档案留黑边，游戏保留拾取提示，回实物对齐手指。",
+      "visual_observations": {
+        "人物与物件造型": "从展示两张实物到黑白柜橱与交易人群，再让游戏角色拾取卡片，最后回到讲述者手中。",
+        "运动节奏": "从展示两张实物到黑白柜橱与交易人群，再让游戏角色拾取卡片，最后回到讲述者手中。",
+        "转场与画面衔接": "从展示两张实物到黑白柜橱与交易人群，再让游戏角色拾取卡片，最后回到讲述者手中。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "因果工序、提问比对与反转揭晓",
+        "固定框/设备内替换画面",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。竖窄档案留黑边，游戏保留拾取提示，回实物对齐手指。"
+      },
+      "search_aliases": [
+        "跨媒介",
+        "游戏拾取",
+        "收集欲"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/01585.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 52.09376,
+        "end": 76.951952,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": false
+    },
+    {
+      "id": "card-price-c07",
+      "film_id": "card-price",
+      "case_id": "card-price-c07",
+      "title": "卡包接住一个新名词",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "01:16.952–01:34.553",
+        "note": "全片同轴，保留原混音",
+        "start": 76.951952,
+        "end": 94.552886
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让观众先看到共同动作，再看多出的那个词。"
+      },
+      "observation": "居中球星卡向两侧排开，经老包装、生产线到手里拿的现代封包。英文缩写对应的中英文分两次补齐。 声音｜“TC”逐字说开，换场问“TCG”时语气上扬。背景持续托住跨年代素材。",
+      "understanding": "让观众先看到共同动作，再看多出的那个词。",
+      "scene": "卡包接住一个新名词",
+      "fun": "白色主词下置，新增英文与“游戏”用红色，与前段位置对齐。",
+      "visual_observations": {
+        "配色": "白色主词下置，新增英文与“游戏”用红色，与前段位置对齐。",
+        "动效方式": "居中球星卡向两侧排开，经老包装、生产线到手里拿的现代封包。英文缩写对应的中英文分两次补齐。",
+        "文字与图形设计": "白色主词下置，新增英文与“游戏”用红色，与前段位置对齐。",
+        "转场与画面衔接": "居中球星卡向两侧排开，经老包装、生产线到手里拿的现代封包。英文缩写对应的中英文分两次补齐。"
+      },
+      "dimensions": [
+        "配色",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "角色分色与信息图层级配色",
+        "图卡与元素错峰逐项入场",
+        "对举短词、判断符号与文字改写",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。白色主词下置，新增英文与“游戏”用红色，与前段位置对齐。"
+      },
+      "search_aliases": [
+        "术语增字",
+        "球星排卡",
+        "换场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/02043.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 76.951952,
+        "end": 94.552886,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c08",
+      "film_id": "card-price",
+      "case_id": "card-price-c08",
+      "title": "旧广告里的魔法落到桌面",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "01:34.553–02:00.996",
+        "note": "全片同轴，保留原混音",
+        "start": 94.552886,
+        "end": 120.995996
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从宣传的奇观回到手能执行的规则。"
+      },
+      "observation": "火光中浮起标志，黑边内依次是牌堆、对局和商品。大卡翻面后切成左卡右局的示范。 声音｜标题处低沉冲击和拉长底音，讲打牌时有较干的拍击，和旧广告的火光不能逐次对应。",
+      "understanding": "从宣传的奇观回到手能执行的规则。",
+      "scene": "旧广告里的魔法落到桌面",
+      "fun": "窄画幅保留外黑边，规则演示把单张卡放大到左半，动作放右半。",
+      "visual_observations": {
+        "构图与空间": "窄画幅保留外黑边，规则演示把单张卡放大到左半，动作放右半。",
+        "运动节奏": "火光中浮起标志，黑边内依次是牌堆、对局和商品。大卡翻面后切成左卡右局的示范。",
+        "转场与画面衔接": "火光中浮起标志，黑边内依次是牌堆、对局和商品。大卡翻面后切成左卡右局的示范。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "左右/上下对照分屏",
+        "因果工序、提问比对与反转揭晓",
+        "固定框/设备内替换画面",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。窄画幅保留外黑边，规则演示把单张卡放大到左半，动作放右半。"
+      },
+      "search_aliases": [
+        "规则对局",
+        "桌面分屏",
+        "旧广告"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/02443.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 94.552886,
+        "end": 120.995996,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c09",
+      "film_id": "card-price",
+      "case_id": "card-price-c09",
+      "title": "竞价人越来越多，最后只剩一只手",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "02:00.996–02:11.757",
+        "note": "全片同轴，保留原混音",
+        "start": 120.995996,
+        "end": 131.756757
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "买家越多，留给每只手的空间越窄。最后一人留下比写出竞争激烈更有结果感。"
+      },
+      "observation": "纸底上方悬卡，底部一排剪报手向上挤，钞票从两边露出，群手退去只剩一把钱和卡。 声音｜低层脉冲稳，追价时人声重读，画面后半减项时伴奏仍在行进。",
+      "understanding": "买家越多，留给每只手的空间越窄。最后一人留下比写出竞争激烈更有结果感。",
+      "scene": "竞价人越来越多，最后只剩一只手",
+      "fun": "灰黑手臂留毛白边，米色旧纸上少量红色印章，单卡压住中轴。",
+      "visual_observations": {
+        "视觉风格": "灰黑手臂留毛白边，米色旧纸上少量红色印章，单卡压住中轴。",
+        "材质与纹理": "纸底上方悬卡，底部一排剪报手向上挤，钞票从两边露出，群手退去只剩一把钱和卡。",
+        "构图与空间": "灰黑手臂留毛白边，米色旧纸上少量红色印章，单卡压住中轴。",
+        "动效方式": "纸底上方悬卡，底部一排剪报手向上挤，钞票从两边露出，群手退去只剩一把钱和卡。",
+        "运动节奏": "纸底上方悬卡，底部一排剪报手向上挤，钞票从两边露出，群手退去只剩一把钱和卡。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "纸张颗粒、笔刷与撕边网点",
+        "前中后景遮挡与框式构图",
+        "图卡与元素错峰逐项入场",
+        "镜内重复与逐次递进"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。灰黑手臂留毛白边，米色旧纸上少量红色印章，单卡压住中轴。"
+      },
+      "search_aliases": [
+        "竞价剪报",
+        "群手加价",
+        "拼贴"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/03016.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 120.995996,
+        "end": 131.756757,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c10",
+      "film_id": "card-price",
+      "case_id": "card-price-c10",
+      "title": "让利益受损的一方突然开口",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "02:11.757–02:22.601",
+        "note": "全片同轴，保留原混音",
+        "start": 131.756757,
+        "end": 142.600934
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先问钱进了谁的口袋，再让没拿到钱的一方亲自回答。"
+      },
+      "observation": "私人交易的桌面和人群接讲述者空手比画。旧报风人物压在钱堆后，右下砸出“赚少了”。 声音｜女声收句后短暂扬起伴奏，粗声插话中夹一声遮字的高音，喊完马上切回女声。",
+      "understanding": "先问钱进了谁的口袋，再让没拿到钱的一方亲自回答。",
+      "scene": "让利益受损的一方突然开口",
+      "fun": "杂色剪报衬灰阶人物，米白斜纸条上红黑大字和红色叹号。",
+      "visual_observations": {
+        "视觉风格": "杂色剪报衬灰阶人物，米白斜纸条上红黑大字和红色叹号。",
+        "材质与纹理": "私人交易的桌面和人群接讲述者空手比画。旧报风人物压在钱堆后，右下砸出“赚少了”。",
+        "运动节奏": "私人交易的桌面和人群接讲述者空手比画。旧报风人物压在钱堆后，右下砸出“赚少了”。",
+        "文字与图形设计": "杂色剪报衬灰阶人物，米白斜纸条上红黑大字和红色叹号。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "多媒介拼贴混搭与撕裂层",
+        "实拍反应与花字/空镜对切",
+        "手写旁注与综艺趣味花字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。杂色剪报衬灰阶人物，米白斜纸条上红黑大字和红色叹号。"
+      },
+      "search_aliases": [
+        "代言吐槽",
+        "赚少了",
+        "变声"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/03354.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 131.756757,
+        "end": 142.600934,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c11",
+      "film_id": "card-price",
+      "case_id": "card-price-c11",
+      "title": "从卡包里抽出来的却是彩票",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "02:22.601–02:34.446",
+        "note": "全片同轴，保留原混音",
+        "start": 142.600934,
+        "end": 154.446113
+      },
+      "purpose_ids": [
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把付钱买一次机会这层意思做成一次拆包。"
+      },
+      "observation": "袋口与上封条分开，粉红彩票向上露出，回到真人手里的大卡，白色烟团一散就成了包装袋。 声音｜说到“本质”“彩票”时咬字分开，揭晓由名词确认，后句把重音延后落到“可能性”。",
+      "understanding": "把付钱买一次机会这层意思做成一次拆包。",
+      "scene": "从卡包里抽出来的却是彩票",
+      "fun": "牛皮纸底、窄袋居中，粉票黑字与棕色袋子拉开层级。",
+      "visual_observations": {
+        "人物与物件造型": "袋口与上封条分开，粉红彩票向上露出，回到真人手里的大卡，白色烟团一散就成了包装袋。",
+        "动效方式": "袋口与上封条分开，粉红彩票向上露出，回到真人手里的大卡，白色烟团一散就成了包装袋。",
+        "运动节奏": "袋口与上封条分开，粉红彩票向上露出，回到真人手里的大卡，白色烟团一散就成了包装袋。",
+        "转场与画面衔接": "袋口与上封条分开，粉红彩票向上露出，回到真人手里的大卡，白色烟团一散就成了包装袋。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "超现实物件隐喻与道具化",
+        "遮罩洗画、翻页与粒子爆发",
+        "因果工序、提问比对与反转揭晓",
+        "物件遮挡与遮罩擦除"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。牛皮纸底、窄袋居中，粉票黑字与棕色袋子拉开层级。"
+      },
+      "search_aliases": [
+        "卡包变彩票",
+        "视觉隐喻",
+        "道具替换"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/03532.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 142.600934,
+        "end": 154.446113,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c12",
+      "film_id": "card-price",
+      "case_id": "card-price-c12",
+      "title": "好看与好用分开比较",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "02:34.446–02:57.427",
+        "note": "全片同轴，保留原混音",
+        "start": 154.446113,
+        "end": 177.427427
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让观众先被反光吸引，再辨别同一功能下外观怎样变化。"
+      },
+      "observation": "先在手里拨开闪面，再用红条标明卡名与版本。切到黑底，两张并排后整组替换。 声音｜说“更好看、更难抽”时出现并列重音，底乐渐清；句间短停引向真人开包。",
+      "understanding": "让观众先被反光吸引，再辨别同一功能下外观怎样变化。",
+      "scene": "好看与好用分开比较",
+      "fun": "红底白字贴下缘，价格用更小一行，卡图宽度统一。",
+      "visual_observations": {
+        "人物与物件造型": "先在手里拨开闪面，再用红条标明卡名与版本。切到黑底，两张并排后整组替换。",
+        "构图与空间": "红底白字贴下缘，价格用更小一行，卡图宽度统一。",
+        "动效方式": "先在手里拨开闪面，再用红条标明卡名与版本。切到黑底，两张并排后整组替换。",
+        "文字与图形设计": "红底白字贴下缘，价格用更小一行，卡图宽度统一。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "左右/上下对照分屏",
+        "固定模板换项、分支与流程运转",
+        "身份、物件与价格标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。红底白字贴下缘，价格用更小一行，卡图宽度统一。"
+      },
+      "search_aliases": [
+        "异画对照",
+        "红条标签",
+        "闪面"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/03961.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 154.446113,
+        "end": 177.427427,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": false
+    },
+    {
+      "id": "card-price-c13",
+      "film_id": "card-price",
+      "case_id": "card-price-c13",
+      "title": "把拆卡剪成一笔观众会心算的账",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "02:57.427–03:16.196",
+        "note": "全片同轴，保留原混音",
+        "start": 177.427427,
+        "end": 196.196196
+      },
+      "purpose_ids": [
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众对下一张有了具体期待，失败和犹豫也能留在正片里。"
+      },
+      "observation": "先把费用贴到人身上，再把净值固定在左上。撕袋、亮卡、看表情换机位，值得结算时才补大图、红签与增量。 声音｜先听见紧张的自语，184秒附近跳音键盘与弹拨感低音前移。留笑、迟疑和“诶”，提示声只给结算。",
+      "understanding": "观众对下一张有了具体期待，失败和犹豫也能留在正片里。",
+      "scene": "把拆卡剪成一笔观众会心算的账",
+      "fun": "荧黄条让余额跨镜可找，左下红签交代卡名，避免盖住脸和手。",
+      "visual_observations": {
+        "视觉风格": "荧黄条让余额跨镜可找，左下红签交代卡名，避免盖住脸和手。",
+        "运动节奏": "先把费用贴到人身上，再把净值固定在左上。撕袋、亮卡、看表情换机位，值得结算时才补大图、红签与增量。",
+        "文字与图形设计": "荧黄条让余额跨镜可找，左下红签交代卡名，避免盖住脸和手。",
+        "转场与画面衔接": "先把费用贴到人身上，再把净值固定在左上。撕袋、亮卡、看表情换机位，值得结算时才补大图、红签与增量。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "镜内重复与逐次递进",
+        "实拍反应与花字/空镜对切",
+        "身份、物件与价格标签",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。荧黄条让余额跨镜可找，左下红签交代卡名，避免盖住脸和手。"
+      },
+      "search_aliases": [
+        "拆卡记账",
+        "盈亏角标",
+        "综艺音效"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/04438.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 177.427427,
+        "end": 196.196196,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c14",
+      "film_id": "card-price",
+      "case_id": "card-price-c14",
+      "title": "先剪刀连跳，再让五张卡逐一报数",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "03:16.196–03:28.500",
+        "note": "全片同轴，保留原混音",
+        "start": 196.196196,
+        "end": 208.500167
+      },
+      "purpose_ids": [
+        "process",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先压短重复劳动，再给每次结果两拍左右。笑声讲出了最后的净值。"
+      },
+      "observation": "剪刀、袋口和落桌压成约半秒一格。约198.8秒后连续五个亮卡单元各约一秒，最后一张多停，再回本人笑。 声音｜混音约0.49秒一轮。剪刀的短击后，亮音与机械咔声反复成对出现，约205秒笑声盖过结算，随后一声扫过换章。",
+      "understanding": "先压短重复劳动，再给每次结果两拍左右。笑声讲出了最后的净值。",
+      "scene": "先剪刀连跳，再让五张卡逐一报数",
+      "fun": "上方黄色总额位置不动，单张增量靠近当前牌，红白小签留左下。",
+      "visual_observations": {
+        "运动节奏": "剪刀、袋口和落桌压成约半秒一格。约198.8秒后连续五个亮卡单元各约一秒，最后一张多停，再回本人笑。",
+        "文字与图形设计": "上方黄色总额位置不动，单张增量靠近当前牌，红白小签留左下。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "镜内重复与逐次递进",
+        "实拍反应与花字/空镜对切",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "身份、物件与价格标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。上方黄色总额位置不动，单张增量靠近当前牌，红白小签留左下。"
+      },
+      "search_aliases": [
+        "两拍亮卡",
+        "音乐卡点",
+        "结算音"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/04807.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 196.196196,
+        "end": 208.500167,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c15",
+      "film_id": "card-price",
+      "case_id": "card-price-c15",
+      "title": "把抽象公式摆成一桌牌",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "03:28.500–03:48.187",
+        "note": "全片同轴，保留原混音",
+        "start": 208.500167,
+        "end": 228.18652
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "手在做什么，观众就知道现在讲哪个变量。问号指向人数难算，下一段才换可测的稀缺度。"
+      },
+      "observation": "两字从肩后拉开，俯拍手沿乘号、括号逐张翻出蓝红绿牌。拉远看总式，再靠近红牌，下面摊开问号牌。 声音｜提问时底乐让开，切俯视后轻快的有音高短音回来。问号处有一阵轻擦响，讲解仍清楚。",
+      "understanding": "手在做什么，观众就知道现在讲哪个变量。问号指向人数难算，下一段才换可测的稀缺度。",
+      "scene": "把抽象公式摆成一桌牌",
+      "fun": "米白桌布作底，运算符黑色，变量各有卡色，上方圆章空位留给机构。",
+      "visual_observations": {
+        "配色": "米白桌布作底，运算符黑色，变量各有卡色，上方圆章空位留给机构。",
+        "构图与空间": "米白桌布作底，运算符黑色，变量各有卡色，上方圆章空位留给机构。",
+        "动效方式": "两字从肩后拉开，俯拍手沿乘号、括号逐张翻出蓝红绿牌。拉远看总式，再靠近红牌，下面摊开问号牌。",
+        "文字与图形设计": "米白桌布作底，运算符黑色，变量各有卡色，上方圆章空位留给机构。",
+        "转场与画面衔接": "两字从肩后拉开，俯拍手沿乘号、括号逐张翻出蓝红绿牌。拉远看总式，再靠近红牌，下面摊开问号牌。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "角色分色与信息图层级配色",
+        "俯视/桌面台面与微缩空间",
+        "图卡与元素错峰逐项入场",
+        "数据图表、时间轴与条件图形",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。米白桌布作底，运算符黑色，变量各有卡色，上方圆章空位留给机构。"
+      },
+      "search_aliases": [
+        "桌面公式",
+        "变量翻牌",
+        "问号"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/05244.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 208.500167,
+        "end": 228.18652,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c16",
+      "film_id": "card-price",
+      "case_id": "card-price-c16",
+      "title": "一次提问，四个回答共用一个剪点逻辑",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "03:48.187–03:57.863",
+        "note": "全片同轴，保留原混音",
+        "start": 228.18652,
+        "end": 237.862863
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "省去重复提问，观众仍能听到四种语气与现场空间。"
+      },
+      "observation": "圆标举近后切展会。第一个人听完问题才回答，后三人直接从答案起，脸在画心接力。 声音｜圆标出现附近有亮音，进展馆后环境底突然打开。四句PSA前后紧接，同词本身承担拍点。",
+      "understanding": "省去重复提问，观众仍能听到四种语气与现场空间。",
+      "scene": "一次提问，四个回答共用一个剪点逻辑",
+      "fun": "红色场合条留在左上，正脸居中，背景的摊位随回答替换。",
+      "visual_observations": {
+        "视觉风格": "红色场合条留在左上，正脸居中，背景的摊位随回答替换。",
+        "运动节奏": "圆标举近后切展会。第一个人听完问题才回答，后三人直接从答案起，脸在画心接力。",
+        "转场与画面衔接": "圆标举近后切展会。第一个人听完问题才回答，后三人直接从答案起，脸在画心接力。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "自然生活与纪实实景",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "锚点保持、跨镜漂浮与匹配剪辑",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。红色场合条留在左上，正脸居中，背景的摊位随回答替换。"
+      },
+      "search_aliases": [
+        "同词接力",
+        "街采四连",
+        "现场声"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/05630.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 228.18652,
+        "end": 237.862863,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": false
+    },
+    {
+      "id": "card-price-c17",
+      "film_id": "card-price",
+      "case_id": "card-price-c17",
+      "title": "铺满十级，再拿走参考项",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "03:57.863–04:18.467",
+        "note": "全片同轴，保留原混音",
+        "start": 237.862863,
+        "end": 258.4668
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让人看到数据来源，再压缩成两项关系。"
+      },
+      "observation": "数字牌从左向右一字摊开，右侧补齐报告和指南。网页下方一个格子被简化为蓝色公式。 声音｜清脆短音间夹一个上滑小音，恰在说指南只能作参考附近。后面给长句留整段伴奏。",
+      "understanding": "先让人看到数据来源，再压缩成两项关系。",
+      "scene": "铺满十级，再拿走参考项",
+      "fun": "数字沿水平线递增，截图降噪后只让蓝字留在最后一格。",
+      "visual_observations": {
+        "构图与空间": "数字沿水平线递增，截图降噪后只让蓝字留在最后一格。",
+        "动效方式": "数字牌从左向右一字摊开，右侧补齐报告和指南。网页下方一个格子被简化为蓝色公式。",
+        "文字与图形设计": "数字沿水平线递增，截图降噪后只让蓝字留在最后一格。",
+        "转场与画面衔接": "数字牌从左向右一字摊开，右侧补齐报告和指南。网页下方一个格子被简化为蓝色公式。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "同底并列与进度/时间轴",
+        "描线、高亮迁移与原位淡化",
+        "数据图表、时间轴与条件图形",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。数字沿水平线递增，截图降噪后只让蓝字留在最后一格。"
+      },
+      "search_aliases": [
+        "分级刻度",
+        "网页化简",
+        "指标"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/05946.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 237.862863,
+        "end": 258.4668,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c18",
+      "film_id": "card-price",
+      "case_id": "card-price-c18",
+      "title": "一扇卡片伸出一圈价格",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "04:18.467–04:30.354",
+        "note": "全片同轴，保留原混音",
+        "start": 258.4668,
+        "end": 270.353687
+      },
+      "purpose_ids": [
+        "introduce",
+        "explain"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先有引人注意的数字，后让另一个人交代它们从哪来。"
+      },
+      "observation": "扇形卡套上方沿角度补黄价，回蓝底讲述者，再用文字块和右侧旧资料接续。 声音｜男声进入时节奏底色也变了，紧凑低音与清晰小拍更靠前，引用结束后切回女声。",
+      "understanding": "先有引人注意的数字，后让另一个人交代它们从哪来。",
+      "scene": "一扇卡片伸出一圈价格",
+      "fun": "黄字贴扇缘，资料段黑底左白框，右图可替换。",
+      "visual_observations": {
+        "构图与空间": "黄字贴扇缘，资料段黑底左白框，右图可替换。",
+        "动效方式": "扇形卡套上方沿角度补黄价，回蓝底讲述者，再用文字块和右侧旧资料接续。",
+        "文字与图形设计": "黄字贴扇缘，资料段黑底左白框，右图可替换。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "中心主体 + 四周环绕与引线标注",
+        "左右/上下对照分屏",
+        "图卡与元素错峰逐项入场",
+        "身份、物件与价格标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。黄字贴扇缘，资料段黑底左白框，右图可替换。"
+      },
+      "search_aliases": [
+        "扇形价签",
+        "资料旁证",
+        "受访者"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/06351.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 258.4668,
+        "end": 270.353687,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c19",
+      "film_id": "card-price",
+      "case_id": "card-price-c19",
+      "title": "指尖把人从卡面带进数据库",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "04:30.354–04:50.457",
+        "note": "全片同轴，保留原混音",
+        "start": 270.353687,
+        "end": 290.457124
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "让人知道为什么看这个格子，避免整页资料同时扑面而来。"
+      },
+      "observation": "一手十分一手九分，切小号数字牌再出手机。指尖落在对应行，切去手机边框，查询页同一位置变黄。 声音｜“这个数字”前后速度放慢，短促气音和扫动感把注意力带向屏幕，后面一与十分列两句。",
+      "understanding": "让人知道为什么看这个格子，避免整页资料同时扑面而来。",
+      "scene": "指尖把人从卡面带进数据库",
+      "fun": "暗色人像衬浅屏，黑边承接竖页，黄块只压两个数值。",
+      "visual_observations": {
+        "人物与物件造型": "一手十分一手九分，切小号数字牌再出手机。指尖落在对应行，切去手机边框，查询页同一位置变黄。",
+        "动效方式": "一手十分一手九分，切小号数字牌再出手机。指尖落在对应行，切去手机边框，查询页同一位置变黄。",
+        "文字与图形设计": "暗色人像衬浅屏，黑边承接竖页，黄块只压两个数值。",
+        "转场与画面衔接": "一手十分一手九分，切小号数字牌再出手机。指尖落在对应行，切去手机边框，查询页同一位置变黄。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息元件物件化与局部放大",
+        "描线、高亮迁移与原位淡化",
+        "连线标注、局部放大与关系图",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。暗色人像衬浅屏，黑边承接竖页，黄块只压两个数值。"
+      },
+      "search_aliases": [
+        "指尖导视",
+        "数据高亮",
+        "页面放大"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/06747.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 270.353687,
+        "end": 290.457124,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c20",
+      "film_id": "card-price",
+      "case_id": "card-price-c20",
+      "title": "两列报价，先停的一列当尺子",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "04:50.457–05:12.187",
+        "note": "全片同轴，保留原混音",
+        "start": 290.457124,
+        "end": 312.187187
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众不用在两处来回追数，只需看还没停的一列能跑多远。"
+      },
+      "observation": "桌上重组数量和品相，切到两张卡下同时滚数。右列停在1,406,250并变暗，左列继续往上翻。 声音｜两个短分句分别落在桌面和翻数段，“十倍”说完马上换成提问，数字不需要额外报读一遍。",
+      "understanding": "观众不用在两处来回追数，只需看还没停的一列能跑多远。",
+      "scene": "两列报价，先停的一列当尺子",
+      "fun": "暗底金数，评级盒与金额上下成列，停下的一边降低亮度。",
+      "visual_observations": {
+        "构图与空间": "暗底金数，评级盒与金额上下成列，停下的一边降低亮度。",
+        "动效方式": "桌上重组数量和品相，切到两张卡下同时滚数。右列停在1,406,250并变暗，左列继续往上翻。",
+        "运动节奏": "桌上重组数量和品相，切到两张卡下同时滚数。右列停在1,406,250并变暗，左列继续往上翻。",
+        "文字与图形设计": "暗底金数，评级盒与金额上下成列，停下的一边降低亮度。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "左右/上下对照分屏",
+        "固定模板换项、分支与流程运转",
+        "错峰进入 + 整组停读",
+        "数据图表、时间轴与条件图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。暗底金数，评级盒与金额上下成列，停下的一边降低亮度。"
+      },
+      "search_aliases": [
+        "双列滚数",
+        "十倍差",
+        "先停一列"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/07284.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 290.457124,
+        "end": 312.187187,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c21",
+      "film_id": "card-price",
+      "case_id": "card-price-c21",
+      "title": "旧片里拆到的卡，带到今天验伤",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "05:12.187–05:26.368",
+        "note": "全片同轴，保留原混音",
+        "start": 312.187187,
+        "end": 326.368035
+      },
+      "purpose_ids": [
+        "process",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一张卡把资料回顾变成一个有结果要等的现场任务。"
+      },
+      "observation": "旧桌拆封，手举单卡叠到展馆同一张，切人群后回当事人，斜侧大特写看表面划痕。 声音｜进入展会后底层节奏更清晰，约0.54秒的间距反复出现。本人谈划伤时有现场空间感，开价前短暂停顿。",
+      "understanding": "一张卡把资料回顾变成一个有结果要等的现场任务。",
+      "scene": "旧片里拆到的卡，带到今天验伤",
+      "fun": "浅色桌面转橙色展台，红条标地点，卡框方向保持相近。",
+      "visual_observations": {
+        "人物与物件造型": "旧桌拆封，手举单卡叠到展馆同一张，切人群后回当事人，斜侧大特写看表面划痕。",
+        "运动节奏": "旧桌拆封，手举单卡叠到展馆同一张，切人群后回当事人，斜侧大特写看表面划痕。",
+        "镜头运动": "旧桌拆封，手举单卡叠到展馆同一张，切人群后回当事人，斜侧大特写看表面划痕。",
+        "转场与画面衔接": "旧桌拆封，手举单卡叠到展馆同一张，切人群后回当事人，斜侧大特写看表面划痕。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "因果工序、提问比对与反转揭晓",
+        "焦点切换与景深变化",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。浅色桌面转橙色展台，红条标地点，卡框方向保持相近。"
+      },
+      "search_aliases": [
+        "旧片接现场",
+        "划痕伏笔",
+        "物件跨时"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/07624.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c21",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c21",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c21",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 312.187187,
+        "end": 326.368035,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": false
+    },
+    {
+      "id": "card-price-c22",
+      "film_id": "card-price",
+      "case_id": "card-price-c22",
+      "title": "从黑手套到付款键，评级有了工序",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "05:26.368–06:07.117",
+        "note": "全片同轴，保留原混音",
+        "start": 326.368035,
+        "end": 367.117117
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "动作说明流程，脱离实景的特写专门解释肉眼难辨的扣分项。"
+      },
+      "observation": "交卡、灯检、收据连续推进。讲印刷缺陷时短暂离开现场，把一张卡推到边缘再复位，回手中单据，最后放大按钮。 声音｜讲扣分项时连续列举，付款前明亮的几声短音突出费用，后面现场小声报数，质感与棚录不同。",
+      "understanding": "动作说明流程，脱离实景的特写专门解释肉眼难辨的扣分项。",
+      "scene": "从黑手套到付款键，评级有了工序",
+      "fun": "现场保留白单、黑手套，示例改纯黑底，黄字放上缘。",
+      "visual_observations": {
+        "人物与物件造型": "交卡、灯检、收据连续推进。讲印刷缺陷时短暂离开现场，把一张卡推到边缘再复位，回手中单据，最后放大按钮。",
+        "动效方式": "交卡、灯检、收据连续推进。讲印刷缺陷时短暂离开现场，把一张卡推到边缘再复位，回手中单据，最后放大按钮。",
+        "运动节奏": "交卡、灯检、收据连续推进。讲印刷缺陷时短暂离开现场，把一张卡推到边缘再复位，回手中单据，最后放大按钮。",
+        "转场与画面衔接": "交卡、灯检、收据连续推进。讲印刷缺陷时短暂离开现场，把一张卡推到边缘再复位，回手中单据，最后放大按钮。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "虚拟画布推拉与层级缩放",
+        "因果工序、提问比对与反转揭晓",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。现场保留白单、黑手套，示例改纯黑底，黄字放上缘。"
+      },
+      "search_aliases": [
+        "工序特写",
+        "局部放大",
+        "手机确认"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/08440.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c22",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c22",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c22",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 326.368035,
+        "end": 367.117117,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": false
+    },
+    {
+      "id": "card-price-c23",
+      "film_id": "card-price",
+      "case_id": "card-price-c23",
+      "title": "先看奇观，再看稀有的标记",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "06:07.117–06:29.765",
+        "note": "全片同轴，保留原混音",
+        "start": 367.117117,
+        "end": 389.764765
+      },
+      "purpose_ids": [
+        "explain",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "大场面只服务于一个很小的细节，后面用手势延续指引。"
+      },
+      "observation": "火中旋转的金环接实体卡，黄色短线牵向印字。球星卡则由手指依次指编号、签名和嵌片。 声音｜金环段有较长的铺底和抬升感，列举工艺时短音更清楚，重读逐个落在名词上。",
+      "understanding": "大场面只服务于一个很小的细节，后面用手势延续指引。",
+      "scene": "先看奇观，再看稀有的标记",
+      "fun": "橙红火光压到灰底，黄引线靠边，下一组让手指替代线条。",
+      "visual_observations": {
+        "人物与物件造型": "火中旋转的金环接实体卡，黄色短线牵向印字。球星卡则由手指依次指编号、签名和嵌片。",
+        "运动节奏": "火中旋转的金环接实体卡，黄色短线牵向印字。球星卡则由手指依次指编号、签名和嵌片。",
+        "文字与图形设计": "橙红火光压到灰底，黄引线靠边，下一组让手指替代线条。",
+        "转场与画面衔接": "火中旋转的金环接实体卡，黄色短线牵向印字。球星卡则由手指依次指编号、签名和嵌片。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息元件物件化与局部放大",
+        "因果工序、提问比对与反转揭晓",
+        "连线标注、局部放大与关系图",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。橙红火光压到灰底，黄引线靠边，下一组让手指替代线条。"
+      },
+      "search_aliases": [
+        "引线换手指",
+        "稀有标记",
+        "火光"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/09046.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c23",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c23",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c23",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 367.117117,
+        "end": 389.764765,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c24",
+      "film_id": "card-price",
+      "case_id": "card-price-c24",
+      "title": "拿起公式里的红牌，翻进一段人物史",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "06:29.765–07:04.383",
+        "note": "全片同轴，保留原混音",
+        "start": 389.764765,
+        "end": 424.382716
+      },
+      "purpose_ids": [
+        "explain",
+        "process"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从道具回到真实人物，补上价格公式中很难直接统计的人气。"
+      },
+      "observation": "俯拍拿走红牌，半身举起相同颜色。小烟卡接旧图、不同评级壳和黑白比赛，最后回双手持卡。 声音｜“根据我们的公式”听觉上先点题，之后是轻弹的短音和匀速讲述。比赛旧影没有盖过旁白。",
+      "understanding": "从道具回到真实人物，补上价格公式中很难直接统计的人气。",
+      "scene": "拿起公式里的红牌，翻进一段人物史",
+      "fun": "卡牌中心位置稳定，换材质、背景和年代；旧影保持黑边。",
+      "visual_observations": {
+        "人物与物件造型": "俯拍拿走红牌，半身举起相同颜色。小烟卡接旧图、不同评级壳和黑白比赛，最后回双手持卡。",
+        "转场与画面衔接": "俯拍拿走红牌，半身举起相同颜色。小烟卡接旧图、不同评级壳和黑白比赛，最后回双手持卡。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "锚点保持、跨镜漂浮与匹配剪辑",
+        "固定框/设备内替换画面",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。卡牌中心位置稳定，换材质、背景和年代；旧影保持黑边。"
+      },
+      "search_aliases": [
+        "取走变量",
+        "档案回溯",
+        "人气"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/09753.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c24",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c24",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c24",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 389.764765,
+        "end": 424.382716,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c25",
+      "film_id": "card-price",
+      "case_id": "card-price-c25",
+      "title": "三列数字让观众自己发现例外",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "07:04.383–07:41.336",
+        "note": "全片同轴，保留原混音",
+        "start": 424.382716,
+        "end": 461.336336
+      },
+      "purpose_ids": [
+        "compare",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先给观众按数量猜的机会，再让中间那张卡的价格推翻猜测。"
+      },
+      "observation": "成交网页上逐笔点黄金额，再回单包。三张卡向左右排开，先亮各自数量，稍后才给同列价格。 声音｜讲同一组卡时语流连续，回到脸上才用口语短句和一声轻笑松开节奏。",
+      "understanding": "先给观众按数量猜的机会，再让中间那张卡的价格推翻猜测。",
+      "scene": "三列数字让观众自己发现例外",
+      "fun": "黑底三列用绿、橙、蓝配对卡与数量，价格统一白色，避免两排争抢。",
+      "visual_observations": {
+        "配色": "黑底三列用绿、橙、蓝配对卡与数量，价格统一白色，避免两排争抢。",
+        "构图与空间": "黑底三列用绿、橙、蓝配对卡与数量，价格统一白色，避免两排争抢。",
+        "运动节奏": "成交网页上逐笔点黄金额，再回单包。三张卡向左右排开，先亮各自数量，稍后才给同列价格。",
+        "文字与图形设计": "黑底三列用绿、橙、蓝配对卡与数量，价格统一白色，避免两排争抢。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "角色分色与信息图层级配色",
+        "同底并列与进度/时间轴",
+        "错峰进入 + 整组停读",
+        "数据图表、时间轴与条件图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。黑底三列用绿、橙、蓝配对卡与数量，价格统一白色，避免两排争抢。"
+      },
+      "search_aliases": [
+        "三列反例",
+        "数量价格",
+        "数据晚出"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/10660.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c25",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c25",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c25",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 424.382716,
+        "end": 461.336336,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c26",
+      "film_id": "card-price",
+      "case_id": "card-price-c26",
+      "title": "相同的手势，串起新闻与直播",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "07:41.336–08:01.899",
+        "note": "全片同轴，保留原混音",
+        "start": 461.336336,
+        "end": 481.898565
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先说明规模，再让人看见线上交易背后的手工步骤。"
+      },
+      "observation": "包装货架接直播撕袋，几条不同来源的新闻保留各自下栏，再由手写单、装套结束。 声音｜底乐开始有更明显的向前推力。新闻片段换得勤，女声仍连续叙述，不让几套音源同时抢话。",
+      "understanding": "先说明规模，再让人看见线上交易背后的手工步骤。",
+      "scene": "相同的手势，串起新闻与直播",
+      "fun": "画中画人脸留角落，卡与手居中，新闻条不另叠长句。",
+      "visual_observations": {
+        "人物与物件造型": "包装货架接直播撕袋，几条不同来源的新闻保留各自下栏，再由手写单、装套结束。",
+        "运动节奏": "包装货架接直播撕袋，几条不同来源的新闻保留各自下栏，再由手写单、装套结束。",
+        "转场与画面衔接": "包装货架接直播撕袋，几条不同来源的新闻保留各自下栏，再由手写单、装套结束。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "固定框/设备内替换画面"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。画中画人脸留角落，卡与手居中，新闻条不另叠长句。"
+      },
+      "search_aliases": [
+        "档案蒙太奇",
+        "直播拆包",
+        "订单"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/11353.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c26",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c26",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c26",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 461.336336,
+        "end": 481.898565,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": false
+    },
+    {
+      "id": "card-price-c27",
+      "film_id": "card-price",
+      "case_id": "card-price-c27",
+      "title": "几个人的欢呼，缩成一张卡",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "08:01.899–08:22.503",
+        "note": "全片同轴，保留原混音",
+        "start": 481.898565,
+        "end": 502.502503
+      },
+      "purpose_ids": [
+        "mood",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把“出圈”的声势先放大，再用小小一张牌把前面所有画面装回去。"
+      },
+      "observation": "开封特写与直播小窗保留结果等待，切群体起身，约499.1秒起连续九个蓝调画面越换越快，缩成卡面翻到背面。 声音｜“出圈”前后出现更宽的高音和近似合唱的延长音，跨过多张闪图，落回卡背时旋律仍在。没有逐图补冲击声。",
+      "understanding": "把“出圈”的声势先放大，再用小小一张牌把前面所有画面装回去。",
+      "scene": "几个人的欢呼，缩成一张卡",
+      "fun": "多色现场骤然统一成冷蓝，轮廓和高光保留，黑底中央再出全彩卡背。",
+      "visual_observations": {
+        "配色": "多色现场骤然统一成冷蓝，轮廓和高光保留，黑底中央再出全彩卡背。",
+        "动效方式": "开封特写与直播小窗保留结果等待，切群体起身，约499.1秒起连续九个蓝调画面越换越快，缩成卡面翻到背面。",
+        "运动节奏": "开封特写与直播小窗保留结果等待，切群体起身，约499.1秒起连续九个蓝调画面越换越快，缩成卡面翻到背面。",
+        "转场与画面衔接": "开封特写与直播小窗保留结果等待，切群体起身，约499.1秒起连续九个蓝调画面越换越快，缩成卡面翻到背面。"
+      },
+      "dimensions": [
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "黑白灰阶底 + 单色高亮",
+        "虚拟画布推拉与层级缩放",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。多色现场骤然统一成冷蓝，轮廓和高光保留，黑底中央再出全彩卡背。"
+      },
+      "search_aliases": [
+        "蓝色闪切",
+        "缩回卡背",
+        "音乐高潮"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/11969.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c27",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c27",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c27",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 481.898565,
+        "end": 502.502503,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c28",
+      "film_id": "card-price",
+      "case_id": "card-price-c28",
+      "title": "采访的后景也能接一句话",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "08:22.503–08:56.703",
+        "note": "全片同轴，保留原混音",
+        "start": 502.502503,
+        "end": 536.70337
+      },
+      "purpose_ids": [
+        "fun",
+        "process"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "在连续采访中插入一次观察者视角，既有小笑点又回到人数问题。"
+      },
+      "observation": "名人竖屏资料转到两位受访者。红帽男子说话时突然放大后方埋头的人，黄字点一下再退回，接展会人流。 声音｜男声接替旁白，场馆底噪更近。切到后景时话没有被截掉，回现场人流仍由同一个声音串联。",
+      "understanding": "在连续采访中插入一次观察者视角，既有小笑点又回到人数问题。",
+      "scene": "采访的后景也能接一句话",
+      "fun": "黑边竖片换明亮蓝底和红墙，旁注贴背景人物上方。",
+      "visual_observations": {
+        "视觉风格": "黑边竖片换明亮蓝底和红墙，旁注贴背景人物上方。",
+        "动效方式": "名人竖屏资料转到两位受访者。红帽男子说话时突然放大后方埋头的人，黄字点一下再退回，接展会人流。",
+        "运动节奏": "名人竖屏资料转到两位受访者。红帽男子说话时突然放大后方埋头的人，黄字点一下再退回，接展会人流。",
+        "文字与图形设计": "黑边竖片换明亮蓝底和红墙，旁注贴背景人物上方。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "虚拟画布推拉与层级缩放",
+        "实拍反应与花字/空镜对切",
+        "手写旁注与综艺趣味花字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。黑边竖片换明亮蓝底和红墙，旁注贴背景人物上方。"
+      },
+      "search_aliases": [
+        "后景抢戏",
+        "采访插镜",
+        "会场人流"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/12434.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c28",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c28",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c28",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 502.502503,
+        "end": 536.70337,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c29",
+      "film_id": "card-price",
+      "case_id": "card-price-c29",
+      "title": "一叠真卡长成柱状图",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "08:56.703–09:09.842",
+        "note": "全片同轴，保留原混音",
+        "start": 536.70337,
+        "end": 549.841508
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "数据的单位变成片中反复摸过的东西。第二堆给尺度，赛场的声音把规模变成体感。"
+      },
+      "observation": "橙色卡堆随百分比升到205%，版面让出右侧，蓝色参照堆升到162%。随后从看卡的人叠到赛场和胸前卡坠。 声音｜数字由清楚的女声读出。约545秒场馆报幕长音接管，混响跨过叠化，到约549.8秒回明亮房间，声场突然收窄。",
+      "understanding": "数据的单位变成片中反复摸过的东西。第二堆给尺度，赛场的声音把规模变成体感。",
+      "scene": "一叠真卡长成柱状图",
+      "fun": "斜排白标题与实体卡边形成透视，橙蓝数字各随本列，黑底不加网格。",
+      "visual_observations": {
+        "人物与物件造型": "橙色卡堆随百分比升到205%，版面让出右侧，蓝色参照堆升到162%。随后从看卡的人叠到赛场和胸前卡坠。",
+        "配色": "斜排白标题与实体卡边形成透视，橙蓝数字各随本列，黑底不加网格。",
+        "动效方式": "橙色卡堆随百分比升到205%，版面让出右侧，蓝色参照堆升到162%。随后从看卡的人叠到赛场和胸前卡坠。",
+        "文字与图形设计": "斜排白标题与实体卡边形成透视，橙蓝数字各随本列，黑底不加网格。",
+        "转场与画面衔接": "橙色卡堆随百分比升到205%，版面让出右侧，蓝色参照堆升到162%。随后从看卡的人叠到赛场和胸前卡坠。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "配色",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息元件物件化与局部放大",
+        "双色/三色平权对照",
+        "图卡与元素错峰逐项入场",
+        "数据图表、时间轴与条件图形",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。斜排白标题与实体卡边形成透视，橙蓝数字各随本列，黑底不加网格。"
+      },
+      "search_aliases": [
+        "卡堆柱图",
+        "实物数据化",
+        "橙蓝对照"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/12993.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c29",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c29",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c29",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 536.70337,
+        "end": 549.841508,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c30",
+      "film_id": "card-price",
+      "case_id": "card-price-c30",
+      "title": "把大场面的尾音切回一个小疑问",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "09:09.842–09:31.947",
+        "note": "全片同轴，保留原混音",
+        "start": 549.841508,
+        "end": 571.946947
+      },
+      "purpose_ids": [
+        "mood",
+        "fun"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众刚跟着热闹起来，一句贴脸反问就转向质疑。"
+      },
+      "observation": "报幕结束切窗边，讲述者停下来问公平吗。黄字靠墙浮现，镜头收紧，再回桌上圆章。 声音｜长混响消失后女声近而干，公平附近有两下清亮提示。说八卦后低音线条和弦乐感的滑动开始明显。",
+      "understanding": "观众刚跟着热闹起来，一句贴脸反问就转向质疑。",
+      "scene": "把大场面的尾音切回一个小疑问",
+      "fun": "黄字放右侧墙纸，切近后撤字。圆标先在俯视中，再到脸旁。",
+      "visual_observations": {
+        "运动节奏": "报幕结束切窗边，讲述者停下来问公平吗。黄字靠墙浮现，镜头收紧，再回桌上圆章。",
+        "文字与图形设计": "黄字放右侧墙纸，切近后撤字。圆标先在俯视中，再到脸旁。",
+        "转场与画面衔接": "报幕结束切窗边，讲述者停下来问公平吗。黄字靠墙浮现，镜头收紧，再回桌上圆章。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "密集之后留白/留黑呼吸",
+        "实拍反应与花字/空镜对切",
+        "手写旁注与综艺趣味花字",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。黄字放右侧墙纸，切近后撤字。圆标先在俯视中，再到脸旁。"
+      },
+      "search_aliases": [
+        "报幕急停",
+        "公平反问",
+        "章间换气"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/13508.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c30",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c30",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c30",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 549.841508,
+        "end": 571.946947,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c31",
+      "film_id": "card-price",
+      "case_id": "card-price-c31",
+      "title": "一栋楼包办一圈生意",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "09:31.947–09:52.885",
+        "note": "全片同轴，保留原混音",
+        "start": 571.946947,
+        "end": 592.884551
+      },
+      "purpose_ids": [
+        "process",
+        "explain"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先认出机构，后看见它同时站在几个位置。环形比一长列业务更能传达循环关系。"
+      },
+      "observation": "小楼先拼满，缩到中间。五组图围住楼，红标签按业务落下，黄色弧箭串成环。回人之后借影视对白再点一次。 声音｜每个业务名短而分明，低音和轻巧的旋律在动。约586.5秒切影视男声，最后一记干响截断并回叙述。",
+      "understanding": "先认出机构，后看见它同时站在几个位置。环形比一长列业务更能传达循环关系。",
+      "scene": "一栋楼包办一圈生意",
+      "fun": "米纸、灰黑楼体、红色斜标签和黄箭分工，外环保留清楚间隔。",
+      "visual_observations": {
+        "视觉风格": "米纸、灰黑楼体、红色斜标签和黄箭分工，外环保留清楚间隔。",
+        "构图与空间": "米纸、灰黑楼体、红色斜标签和黄箭分工，外环保留清楚间隔。",
+        "动效方式": "小楼先拼满，缩到中间。五组图围住楼，红标签按业务落下，黄色弧箭串成环。回人之后借影视对白再点一次。",
+        "文字与图形设计": "米纸、灰黑楼体、红色斜标签和黄箭分工，外环保留清楚间隔。",
+        "转场与画面衔接": "小楼先拼满，缩到中间。五组图围住楼，红标签按业务落下，黄色弧箭串成环。回人之后借影视对白再点一次。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纸片拼贴与剪报手工感",
+        "中心主体 + 四周环绕与引线标注",
+        "图卡与元素错峰逐项入场",
+        "连线标注、局部放大与关系图",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。米纸、灰黑楼体、红色斜标签和黄箭分工，外环保留清楚间隔。"
+      },
+      "search_aliases": [
+        "业务闭环",
+        "剪报建筑",
+        "环形箭头"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/13851.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c31",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c31",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c31",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 571.946947,
+        "end": 592.884551,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c32",
+      "film_id": "card-price",
+      "case_id": "card-price-c32",
+      "title": "把一长段指控压成一条线",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "09:52.885–10:11.403",
+        "note": "全片同轴，保留原混音",
+        "start": 592.884551,
+        "end": 611.40307
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从原资料移到最需要比较的区域。此处仅记录影片的说法和剪法。"
+      },
+      "observation": "原帖移近，高亮具体一行。转黑底一张卡再复制出对照，青色弧线只连顶部两处评级。 声音｜语速在具体数量和末尾“十分”处放慢，紧接两声感叹。长音承住对比，落点是人的反应。",
+      "understanding": "从原资料移到最需要比较的区域。此处仅记录影片的说法和剪法。",
+      "scene": "把一长段指控压成一条线",
+      "fun": "白色小字密页先局部标黄，双卡两枚红框上横跨一根青线。",
+      "visual_observations": {
+        "构图与空间": "白色小字密页先局部标黄，双卡两枚红框上横跨一根青线。",
+        "动效方式": "原帖移近，高亮具体一行。转黑底一张卡再复制出对照，青色弧线只连顶部两处评级。",
+        "运动节奏": "原帖移近，高亮具体一行。转黑底一张卡再复制出对照，青色弧线只连顶部两处评级。",
+        "文字与图形设计": "白色小字密页先局部标黄，双卡两枚红框上横跨一根青线。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "左右/上下对照分屏",
+        "描线、高亮迁移与原位淡化",
+        "因果工序、提问比对与反转揭晓",
+        "连线标注、局部放大与关系图"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。白色小字密页先局部标黄，双卡两枚红框上横跨一根青线。"
+      },
+      "search_aliases": [
+        "材料摘录",
+        "双卡连线",
+        "评分变化"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/14422.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c32",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c32",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c32",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 592.884551,
+        "end": 611.40307,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c33",
+      "film_id": "card-price",
+      "case_id": "card-price-c33",
+      "title": "一张替孩子留着的卡，迟到半分钟才露脸",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "10:11.403–10:57.449",
+        "note": "全片同轴，保留原混音",
+        "start": 611.40307,
+        "end": 657.449116
+      },
+      "purpose_ids": [
+        "mood",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先记住等谁来取，再看清在等他的是什么。结尾的两张脸比再打一枚价格更能说明收藏的意义。"
+      },
+      "observation": "三段夸张反应后进入红帽男子的故事。先见柜台、指尖与拆盒，再回长回答，约647.9秒才看清留存的卡，最后把两人并在一起。 声音｜约616.7秒换成带环境底的男声，轻柔旋律垫在下面。说到以后重逢时允许停顿；问快乐吗、答快乐后，音乐从人声间隙露出来。",
+      "understanding": "先记住等谁来取，再看清在等他的是什么。结尾的两张脸比再打一枚价格更能说明收藏的意义。",
+      "scene": "一张替孩子留着的卡，迟到半分钟才露脸",
+      "fun": "采访保持红墙与桌角，竖屏留黑边，实物特写后左右并置，保留原有遮脸处理。",
+      "visual_observations": {
+        "构图与空间": "采访保持红墙与桌角，竖屏留黑边，实物特写后左右并置，保留原有遮脸处理。",
+        "运动节奏": "三段夸张反应后进入红帽男子的故事。先见柜台、指尖与拆盒，再回长回答，约647.9秒才看清留存的卡，最后把两人并在一起。",
+        "转场与画面衔接": "三段夸张反应后进入红帽男子的故事。先见柜台、指尖与拆盒，再回长回答，约647.9秒才看清留存的卡，最后把两人并在一起。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "左右/上下对照分屏",
+        "密集之后留白/留黑呼吸",
+        "因果工序、提问比对与反转揭晓",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。采访保持红墙与桌角，竖屏留黑边，实物特写后左右并置，保留原有遮脸处理。"
+      },
+      "search_aliases": [
+        "替孩子留卡",
+        "延迟揭物",
+        "情绪换挡"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/15110.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c33",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c33",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c33",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 611.40307,
+        "end": 657.449116,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": false
+    },
+    {
+      "id": "card-price-c34",
+      "film_id": "card-price",
+      "case_id": "card-price-c34",
+      "title": "先让回忆占满，再把价格贴回来",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "10:57.449–11:25.477",
+        "note": "全片同轴，保留原混音",
+        "start": 657.449116,
+        "end": 685.477144
+      },
+      "purpose_ids": [
+        "mood",
+        "compare"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一种物件在私人记忆和市场标价间换了两次身份。"
+      },
+      "observation": "旧相册到旧闻里的拆袋、翻卡和交换，回到现在的双手。先一张报金额，再铺成满桌，最后撤字留下红底排列。 声音｜讲“记忆与时光”时旋律突出，随后鼓点和低音变清晰，画面逐步恢复抢眼的黄色读数。",
+      "understanding": "同一种物件在私人记忆和市场标价间换了两次身份。",
+      "scene": "先让回忆占满，再把价格贴回来",
+      "fun": "历史影像窄框，金额改为饱和黄粗体，每个标签顺着不同的卡边倾斜。",
+      "visual_observations": {
+        "材质与纹理": "旧相册到旧闻里的拆袋、翻卡和交换，回到现在的双手。先一张报金额，再铺成满桌，最后撤字留下红底排列。",
+        "运动节奏": "旧相册到旧闻里的拆袋、翻卡和交换，回到现在的双手。先一张报金额，再铺成满桌，最后撤字留下红底排列。",
+        "文字与图形设计": "历史影像窄框，金额改为饱和黄粗体，每个标签顺着不同的卡边倾斜。",
+        "转场与画面衔接": "旧相册到旧闻里的拆袋、翻卡和交换，回到现在的双手。先一张报金额，再铺成满桌，最后撤字留下红底排列。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "胶片噪点、漏光与复古划痕",
+        "镜内重复与逐次递进",
+        "身份、物件与价格标签",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。历史影像窄框，金额改为饱和黄粗体，每个标签顺着不同的卡边倾斜。"
+      },
+      "search_aliases": [
+        "旧影回忆",
+        "满桌价签",
+        "情绪反差"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/16273.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c34",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c34",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c34",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 657.449116,
+        "end": 685.477144,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c35",
+      "film_id": "card-price",
+      "case_id": "card-price-c35",
+      "title": "把价格拆成套在一起的两块",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "11:25.477–11:53.422",
+        "note": "全片同轴，保留原混音",
+        "start": 685.477144,
+        "end": 713.421755
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前面是别人报出的总价，后面让人追问总价里有几部分。圆面积没有给出比例。"
+      },
+      "observation": "真实拆袋接庆祝和高价消息。翻开收藏册，底图压暗，白圆扩大，内嵌蓝色小圆，分开标出两项。 声音｜约695秒“但是”明显拉长，低沉扫响切断上一句的轻快感。圆形展开时语速转匀。",
+      "understanding": "前面是别人报出的总价，后面让人追问总价里有几部分。圆面积没有给出比例。",
+      "scene": "把价格拆成套在一起的两块",
+      "fun": "蓝白圆靠中线，藏在后面的网格卡册仍能辨认。",
+      "visual_observations": {
+        "视觉风格": "蓝白圆靠中线，藏在后面的网格卡册仍能辨认。",
+        "动效方式": "真实拆袋接庆祝和高价消息。翻开收藏册，底图压暗，白圆扩大，内嵌蓝色小圆，分开标出两项。",
+        "文字与图形设计": "蓝白圆靠中线，藏在后面的网格卡册仍能辨认。",
+        "转场与画面衔接": "真实拆袋接庆祝和高价消息。翻开收藏册，底图压暗，白圆扩大，内嵌蓝色小圆，分开标出两项。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "虚拟画布推拉与层级缩放",
+        "数据图表、时间轴与条件图形",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。蓝白圆靠中线，藏在后面的网格卡册仍能辨认。"
+      },
+      "search_aliases": [
+        "价格拆分",
+        "内嵌圆",
+        "图形解释"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/16810.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c35",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c35",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c35",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 685.477144,
+        "end": 713.421755,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c36",
+      "film_id": "card-price",
+      "case_id": "card-price-c36",
+      "title": "撤掉开场价格，让观众自己开价",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "11:53.422–12:02.639",
+        "note": "全片同轴，保留原混音",
+        "start": 713.421755,
+        "end": 722.639306
+      },
+      "purpose_ids": [
+        "compare",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众已认得展台，这次没有现成答案。问句停得比任何一张背景久，留出自己估价的时间。"
+      },
+      "observation": "开头的红绒展台回来了，两侧换成价值分类和问号。实拍底图压暗，同一句“只能收藏，你愿意付多少？”跨卡背、界面与几段桌游画面。 声音｜前景是完整设问，后半仍留着字让观众读。没有每换一层背景就重击一次，声音延续到交易现场。",
+      "understanding": "观众已认得展台，这次没有现成答案。问句停得比任何一张背景久，留出自己估价的时间。",
+      "scene": "撤掉开场价格，让观众自己开价",
+      "fun": "黑红展台复用，黄色问号点右侧，白色衬线问句居中不动。",
+      "visual_observations": {
+        "动效方式": "开头的红绒展台回来了，两侧换成价值分类和问号。实拍底图压暗，同一句“只能收藏，你愿意付多少？”跨卡背、界面与几段桌游画面。",
+        "运动节奏": "开头的红绒展台回来了，两侧换成价值分类和问号。实拍底图压暗，同一句“只能收藏，你愿意付多少？”跨卡背、界面与几段桌游画面。",
+        "文字与图形设计": "黑红展台复用，黄色问号点右侧，白色衬线问句居中不动。",
+        "转场与画面衔接": "开头的红绒展台回来了，两侧换成价值分类和问号。实拍底图压暗，同一句“只能收藏，你愿意付多少？”跨卡背、界面与几段桌游画面。"
+      },
+      "dimensions": [
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前景锁定 + 背景动态切换",
+        "密集之后留白/留黑呼吸",
+        "对举短词、判断符号与文字改写",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。黑红展台复用，黄色问号点右侧，白色衬线问句居中不动。"
+      },
+      "search_aliases": [
+        "固定问句",
+        "价格留空",
+        "首尾呼应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/17229.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c36",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c36",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c36",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 713.421755,
+        "end": 722.639306,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c37",
+      "film_id": "card-price",
+      "case_id": "card-price-c37",
+      "title": "握手之后才画走势",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "12:02.639–12:18.071",
+        "note": "全片同轴，保留原混音",
+        "start": 722.639306,
+        "end": 738.071405
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "握手是一次成交，曲线讲多次变化。用不同时间尺度解释同一个价格。"
+      },
+      "observation": "展柜、报价、两人握手。切到卡图和空图表，金线向右生长后急抬；替换对象后重新向下画。 声音｜规则的弹跳低音在推进，画线没有跟着每一次语音起伏改变方向，留一整句读图。",
+      "understanding": "握手是一次成交，曲线讲多次变化。用不同时间尺度解释同一个价格。",
+      "scene": "握手之后才画走势",
+      "fun": "左列保留对象，右列细金线配暗色坐标底，两个对象同一版式。",
+      "visual_observations": {
+        "视觉风格": "左列保留对象，右列细金线配暗色坐标底，两个对象同一版式。",
+        "动效方式": "展柜、报价、两人握手。切到卡图和空图表，金线向右生长后急抬；替换对象后重新向下画。",
+        "文字与图形设计": "左列保留对象，右列细金线配暗色坐标底，两个对象同一版式。",
+        "转场与画面衔接": "展柜、报价、两人握手。切到卡图和空图表，金线向右生长后急抬；替换对象后重新向下画。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "固定模板换项、分支与流程运转",
+        "数据图表、时间轴与条件图形",
+        "图解与叙事形态接力"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。左列保留对象，右列细金线配暗色坐标底，两个对象同一版式。"
+      },
+      "search_aliases": [
+        "交易接折线",
+        "走势对照",
+        "时间尺度"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/17502.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c37",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c37",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c37",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 722.639306,
+        "end": 738.071405,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c38",
+      "film_id": "card-price",
+      "case_id": "card-price-c38",
+      "title": "同一张卡接股票、黄金和画作",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "12:18.071–12:47.309",
+        "note": "全片同轴，保留原混音",
+        "start": 738.071405,
+        "end": 767.308976
+      },
+      "purpose_ids": [
+        "compare",
+        "explain"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "解释概念与关系"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "每一次比喻都有一件实物接手，观众知道此刻比较的是权利、材质还是时间。"
+      },
+      "observation": "卡和股证并列，接金色卡的反光，再钻进印刷小字和工厂。油画头像与手里的相近造型接续，最后又回到滚筒。 声音｜较稳定的低音和短拍支撑长段排比。每次“和……比”都另起语气，约0.30与0.90秒的起音间隔在这一带反复。",
+      "understanding": "每一次比喻都有一件实物接手，观众知道此刻比较的是权利、材质还是时间。",
+      "scene": "同一张卡接股票、黄金和画作",
+      "fun": "黑底双列、亮黄关键词与手持细节交替，保留真实纸边和机械纹理。",
+      "visual_observations": {
+        "人物与物件造型": "卡和股证并列，接金色卡的反光，再钻进印刷小字和工厂。油画头像与手里的相近造型接续，最后又回到滚筒。",
+        "构图与空间": "黑底双列、亮黄关键词与手持细节交替，保留真实纸边和机械纹理。",
+        "运动节奏": "卡和股证并列，接金色卡的反光，再钻进印刷小字和工厂。油画头像与手里的相近造型接续，最后又回到滚筒。",
+        "转场与画面衔接": "卡和股证并列，接金色卡的反光，再钻进印刷小字和工厂。油画头像与手里的相近造型接续，最后又回到滚筒。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "构图与空间",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "左右/上下对照分屏",
+        "因果工序、提问比对与反转揭晓",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。黑底双列、亮黄关键词与手持细节交替，保留真实纸边和机械纹理。"
+      },
+      "search_aliases": [
+        "跨物类比",
+        "反光接力",
+        "印刷滚筒"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/18095.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c38",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c38",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c38",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 738.071405,
+        "end": 767.308976,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c39",
+      "film_id": "card-price",
+      "case_id": "card-price-c39",
+      "title": "从评级标签切到画廊，又跌进折线",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "12:47.309–13:09.206",
+        "note": "全片同轴，保留原混音",
+        "start": 767.308976,
+        "end": 789.205873
+      },
+      "purpose_ids": [
+        "compare",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "竖长框接竖长框，观众能跟上复杂类比；最后把风险交给一个看得见的动作。"
+      },
+      "observation": "盒内卡拉到评分，换墙上画框并收近肖像。回翻牌手势时叠双行判断，再接行情界面，折线末端急跌。 声音｜两句短判断跟翻牌同段出现，接近789秒切男声，音乐明显收下去，留下吸气和现场声。",
+      "understanding": "竖长框接竖长框，观众能跟上复杂类比；最后把风险交给一个看得见的动作。",
+      "scene": "从评级标签切到画廊，又跌进折线",
+      "fun": "浅墙留白对照黑底金线，红字只在下落结果出现。",
+      "visual_observations": {
+        "运动节奏": "盒内卡拉到评分，换墙上画框并收近肖像。回翻牌手势时叠双行判断，再接行情界面，折线末端急跌。",
+        "文字与图形设计": "浅墙留白对照黑底金线，红字只在下落结果出现。",
+        "转场与画面衔接": "盒内卡拉到评分，换墙上画框并收近肖像。回翻牌手势时叠双行判断，再接行情界面，折线末端急跌。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "因果工序、提问比对与反转揭晓",
+        "对举短词、判断符号与文字改写",
+        "数据图表、时间轴与条件图形",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。浅墙留白对照黑底金线，红字只在下落结果出现。"
+      },
+      "search_aliases": [
+        "画框匹配",
+        "急跌收尾",
+        "结论双行"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/18718.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c39",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c39",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c39",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 767.308976,
+        "end": 789.205873,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c40",
+      "film_id": "card-price",
+      "case_id": "card-price-c40",
+      "title": "亏了多少，让当事人说完",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "13:09.206–13:51.039",
+        "note": "全片同轴，保留原混音",
+        "start": 789.205873,
+        "end": 831.039373
+      },
+      "purpose_ids": [
+        "mood",
+        "compare"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "两人说同一件事，第一段给市场的拥挤，第二段给说不清原因的迟疑。"
+      },
+      "observation": "第一位讲价格变化，用货架、横排和单盒交替遮住剪口。第二位只插一张单卡，约819至831秒留在脸和手上。 声音｜第一句“我对卡牌投资一直”后有明显空当，远处噪声可闻。换到蓝底讲述者时音色更干，随后旋律又渐渐清楚。",
+      "understanding": "两人说同一件事，第一段给市场的拥挤，第二段给说不清原因的迟疑。",
+      "scene": "亏了多少，让当事人说完",
+      "fun": "红色场地和蓝色棚景分段，单卡保留四周黑底。",
+      "visual_observations": {
+        "视觉风格": "红色场地和蓝色棚景分段，单卡保留四周黑底。",
+        "人物与物件造型": "第一位讲价格变化，用货架、横排和单盒交替遮住剪口。第二位只插一张单卡，约819至831秒留在脸和手上。",
+        "运动节奏": "第一位讲价格变化，用货架、横排和单盒交替遮住剪口。第二位只插一张单卡，约819至831秒留在脸和手上。",
+        "转场与画面衔接": "第一位讲价格变化，用货架、横排和单盒交替遮住剪口。第二位只插一张单卡，约819至831秒留在脸和手上。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "自然生活与纪实实景",
+        "真实物件特写与线索道具",
+        "密集之后留白/留黑呼吸",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。红色场地和蓝色棚景分段，单卡保留四周黑底。"
+      },
+      "search_aliases": [
+        "采访留白",
+        "价格回落",
+        "长回答"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/19334.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c40",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c40",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c40",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 789.205873,
+        "end": 831.039373,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": false
+    },
+    {
+      "id": "card-price-c41",
+      "film_id": "card-price",
+      "case_id": "card-price-c41",
+      "title": "九宫格让人先感受凑齐",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "13:51.039–14:28.702",
+        "note": "全片同轴，保留原混音",
+        "start": 831.039373,
+        "end": 868.702035
+      },
+      "purpose_ids": [
+        "explain",
+        "mood"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "听到“只差这一张”时，观众已有了补齐整套的直觉。原画面不强行解读成缺格动画。"
+      },
+      "observation": "从旧货架、翻钱和装盒回桌面，再切蓝底讲述者。三套图依次按网格对齐，最后一组相邻画面能连成一片。 声音｜男声说到“最后这一张”时读得格外清楚，音乐音量让在人声下面，换图沿句意走。",
+      "understanding": "听到“只差这一张”时，观众已有了补齐整套的直觉。原画面不强行解读成缺格动画。",
+      "scene": "九宫格让人先感受凑齐",
+      "fun": "米色纸底，卡与卡只隔窄缝，整组替换不动外框。",
+      "visual_observations": {
+        "材质与纹理": "从旧货架、翻钱和装盒回桌面，再切蓝底讲述者。三套图依次按网格对齐，最后一组相邻画面能连成一片。",
+        "构图与空间": "米色纸底，卡与卡只隔窄缝，整组替换不动外框。",
+        "动效方式": "从旧货架、翻钱和装盒回桌面，再切蓝底讲述者。三套图依次按网格对齐，最后一组相邻画面能连成一片。",
+        "运动节奏": "从旧货架、翻钱和装盒回桌面，再切蓝底讲述者。三套图依次按网格对齐，最后一组相邻画面能连成一片。"
+      },
+      "dimensions": [
+        "材质与纹理",
+        "构图与空间",
+        "动效方式",
+        "运动节奏"
+      ],
+      "methods": [
+        "纸张颗粒、笔刷与撕边网点",
+        "多格网格、三联与照片墙",
+        "固定模板换项、分支与流程运转",
+        "镜内重复与逐次递进"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。米色纸底，卡与卡只隔窄缝，整组替换不动外框。"
+      },
+      "search_aliases": [
+        "凑套九宫格",
+        "整组替换",
+        "情绪溢价"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/20545.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c41",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c41",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c41",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 831.039373,
+        "end": 868.702035,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": true
+    },
+    {
+      "id": "card-price-c42",
+      "film_id": "card-price",
+      "case_id": "card-price-c42",
+      "title": "镜头从卡面退到一张桌子",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "14:28.702–14:51.141",
+        "note": "全片同轴，保留原混音",
+        "start": 868.702035,
+        "end": 891.141141
+      },
+      "purpose_ids": [
+        "mood",
+        "process"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先看他拥有什么，再看到他因此能和谁见面。"
+      },
+      "observation": "受访者谈别人羡慕，焦点从前排转给后面的卡。接桌边出牌、店面、活动表和整排柜子，再回人。 声音｜同一个男声贯穿桌游与店铺。底乐渐饱满，最后在“赠予”的迟疑里等他自己选词。",
+      "understanding": "先看他拥有什么，再看到他因此能和谁见面。",
+      "scene": "镜头从卡面退到一张桌子",
+      "fun": "近处虚边框住清晰卡面，店内改用能看清人物距离的宽画面。",
+      "visual_observations": {
+        "构图与空间": "近处虚边框住清晰卡面，店内改用能看清人物距离的宽画面。",
+        "镜头运动": "受访者谈别人羡慕，焦点从前排转给后面的卡。接桌边出牌、店面、活动表和整排柜子，再回人。",
+        "转场与画面衔接": "受访者谈别人羡慕，焦点从前排转给后面的卡。接桌边出牌、店面、活动表和整排柜子，再回人。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "纵深透视与尺度缩放空间",
+        "焦点切换与景深变化",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。近处虚边框住清晰卡面，店内改用能看清人物距离的宽画面。"
+      },
+      "search_aliases": [
+        "焦点传递",
+        "从物到人",
+        "社交空间"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/21051.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c42",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c42",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c42",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 868.702035,
+        "end": 891.141141,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": false
+    },
+    {
+      "id": "card-price-c43",
+      "film_id": "card-price",
+      "case_id": "card-price-c43",
+      "title": "猜分之前，先把卡背朝向观众",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "14:51.141–15:17.751",
+        "note": "全片同轴，保留原混音",
+        "start": 891.141141,
+        "end": 917.751084
+      },
+      "purpose_ids": [
+        "reveal",
+        "fun"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "旧单据给猜测设起点，把前面送评的线索收回来。"
+      },
+      "observation": "桌前先亮背面，邀请猜分，再插回展位低分单据。转正后切独立陈列，最后回脸复述两个八分两个十分。 声音｜语气抬高，先让观众猜，揭晓时把“不得了”拖长。伴奏有持续和声，留给人自己报出分数。",
+      "understanding": "旧单据给猜测设起点，把前面送评的线索收回来。",
+      "scene": "猜分之前，先把卡背朝向观众",
+      "fun": "手里扇形、回忆单据、桌面直立三种状态，评分贴不被字幕遮住。",
+      "visual_observations": {
+        "人物与物件造型": "桌前先亮背面，邀请猜分，再插回展位低分单据。转正后切独立陈列，最后回脸复述两个八分两个十分。",
+        "运动节奏": "桌前先亮背面，邀请猜分，再插回展位低分单据。转正后切独立陈列，最后回脸复述两个八分两个十分。",
+        "转场与画面衔接": "桌前先亮背面，邀请猜分，再插回展位低分单据。转正后切独立陈列，最后回脸复述两个八分两个十分。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "因果工序、提问比对与反转揭晓",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。手里扇形、回忆单据、桌面直立三种状态，评分贴不被字幕遮住。"
+      },
+      "search_aliases": [
+        "卡背猜分",
+        "预评回收",
+        "揭晓反应"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/21741.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c43",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c43",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c43",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 891.141141,
+        "end": 917.751084,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": false
+    },
+    {
+      "id": "card-price-c44",
+      "film_id": "card-price",
+      "case_id": "card-price-c44",
+      "title": "开头那张假卡，终于有了去处",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "15:17.751–15:24.591",
+        "note": "全片同轴，保留原混音",
+        "start": 917.751084,
+        "end": 924.591258
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "真正的句号是卡消失。开场那个限定词隔了十五分钟还有一个动作回应。"
+      },
+      "observation": "从四张真卡换回单张，手松开，卡降进机器。切正面刀齿和碎屑，画面转黑。 声音｜“比较好”在落卡附近结束。随后有鼓的收束和明亮延音，黑场再留换气；无法单独分出机器原声。",
+      "understanding": "真正的句号是卡消失。开场那个限定词隔了十五分钟还有一个动作回应。",
+      "scene": "开头那张假卡，终于有了去处",
+      "fun": "黄卡、灰色水平槽口和下一镜横排刀齿尺度衔接，末端留黑。",
+      "visual_observations": {
+        "人物与物件造型": "从四张真卡换回单张，手松开，卡降进机器。切正面刀齿和碎屑，画面转黑。",
+        "运动节奏": "从四张真卡换回单张，手松开，卡降进机器。切正面刀齿和碎屑，画面转黑。",
+        "转场与画面衔接": "从四张真卡换回单张，手松开，卡降进机器。切正面刀齿和碎屑，画面转黑。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "密集之后留白/留黑呼吸",
+        "因果工序、提问比对与反转揭晓",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。黄卡、灰色水平槽口和下一镜横排刀齿尺度衔接，末端留黑。"
+      },
+      "search_aliases": [
+        "假卡回收",
+        "动作句号",
+        "音乐收束"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/22120.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c44",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c44",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c44",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 917.751084,
+        "end": 924.591258,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
+      "prompt_available": false
+    },
+    {
+      "id": "card-price-c45",
+      "film_id": "card-price",
+      "case_id": "card-price-c45",
+      "title": "尾贴换一套拍子，包不动颜色动",
+      "work": "揭秘天价卡牌！",
+      "source_range": {
+        "label": "15:24.591–15:47.656",
+        "note": "全片同轴，保留原混音",
+        "start": 924.591258,
+        "end": 947.655989
+      },
+      "purpose_ids": [
+        "compare",
+        "mood"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从故事收尾切到独立商品节奏。机位一致时换色容易比较，手的触感又打断机械重复。"
+      },
+      "observation": "暗场轮廓亮起，斜面铭牌和提把按同角度换色。切手掌、按贴纸，白底同位换款，缩成一排后收在搜索框。 声音｜鼓花后切入明亮切分短音、低音和规整鼓点。约929至944秒重复周期0.50秒，夹0.25秒细分。掠过声用在换组，末尾短促电子音后留静。",
+      "understanding": "从故事收尾切到独立商品节奏。机位一致时换色容易比较，手的触感又打断机械重复。",
+      "scene": "尾贴换一套拍子，包不动颜色动",
+      "fun": "蓝黑渐层到白底，外壳占满近景，短卖点靠上，片尾缩到中心。",
+      "visual_observations": {
+        "动效方式": "暗场轮廓亮起，斜面铭牌和提把按同角度换色。切手掌、按贴纸，白底同位换款，缩成一排后收在搜索框。",
+        "运动节奏": "暗场轮廓亮起，斜面铭牌和提把按同角度换色。切手掌、按贴纸，白底同位换款，缩成一排后收在搜索框。",
+        "转场与画面衔接": "暗场轮廓亮起，斜面铭牌和提把按同角度换色。切手掌、按贴纸，白底同位换款，缩成一排后收在搜索框。"
+      },
+      "dimensions": [
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "固定模板换项、分支与流程运转",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "锚点保持、跨镜漂浮与匹配剪辑",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。蓝黑渐层到白底，外壳占满近景，短卖点靠上，片尾缩到中心。"
+      },
+      "search_aliases": [
+        "商品尾贴",
+        "同位换色",
+        "半秒拍"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/card-price/evidence/22437.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/card-price-c45",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/card-price.html#card-price-c45",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=card-price&case=card-price-c45",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/card-price/preview-web.mp4",
+        "start": 924.591258,
+        "end": 947.655989,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "全片23.976帧/秒，共22721帧。逐镜前后帧、每半秒采样与疑点邻帧复查。新增42个切点，合并同一火光标志的5个亮度变化。起止按视频流，截图取同帧率预览。",
+      "pending": "全片原混音分段听辨；曲名、分轨和精确缓动未确认。",
       "prompt_available": true
     },
     {

@@ -1523,6 +1523,111 @@ window.CREATIVE_EXTENSIONS = {
           "note": "先把摇头完整留下。大人起身后再切全景，最后才写“单人位，合格”。"
         }
       ]
+    },
+    "card-price-c01": {
+      "tags": [
+        "twist",
+        "borrow"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "sound",
+          "title": "只剩一句不合时宜的报站声",
+          "idea": "海浪声配着一排躺椅，报站声进来，镜头拉开是候车厅的按摩椅。",
+          "note": "在观众认出椅子以前，让声音先泄露地点。"
+        }
+      ]
+    },
+    "card-price-c11": {
+      "tags": [
+        "twist",
+        "emotion"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "audience",
+          "title": "拆之前先猜谁寄来的",
+          "idea": "包裹上写着今天的日期，里面依次掉出儿时的橡皮和一张歪歪扭扭的寄件单。最后给出十年前写的收件人名字。",
+          "note": "前两次只露物件，第三次才读寄件时间。"
+        }
+      ]
+    },
+    "card-price-c13": {
+      "tags": [
+        "emotion",
+        "camera"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "sound",
+          "title": "楼梯间的最后一件行李",
+          "idea": "每放下一只箱子就响一次电梯提示音，最后一次只有楼道回声，老人回头把门牌擦干净。",
+          "note": "前面固定音色，最后空掉提示，让观众主动等。"
+        }
+      ]
+    },
+    "card-price-c15": {
+      "tags": [
+        "hidden",
+        "twist"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "audience",
+          "title": "让观众选最后一味",
+          "idea": "三只碗依次装进盐、油和一张纸。展开写着祖母手里的“一点点”，镜头转给她本人抓一把。",
+          "note": "未知项保留空碗的尺度，最后用手势作答。"
+        }
+      ]
+    },
+    "card-price-c29": {
+      "tags": [
+        "borrow",
+        "camera"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "hidden",
+          "title": "叠到最后才发现少了一个人",
+          "idea": "餐桌旁每个人面前逐日堆起外卖盒，空位置一直只有一把勺。最后拉开，是每天送饭来的那个人留下的位置。",
+          "note": "给空位留边，前半段不标注，让观众自己发现。"
+        }
+      ]
+    },
+    "card-price-c33": {
+      "tags": [
+        "emotion",
+        "camera"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "sound",
+          "title": "录音里多等三秒",
+          "idea": "父亲总在录音结束后忘记关机，女儿一直没舍得剪。最后那点底噪里传来他悄悄问母亲，她吃过饭了吗。",
+          "note": "适用于确有此类录音的素材，保留尾巴，不替真实人物编对白。"
+        }
+      ]
+    },
+    "card-price-c36": {
+      "tags": [
+        "audience",
+        "emotion"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "twist",
+          "title": "最后一页菜单没有标价",
+          "idea": "前面三道菜都明码标价，最后一盘只写“回家需要几小时”。火车、轮渡、夜班车轮换，菜名不动。",
+          "note": "保留与前页一致的字级，换掉价格单位就够了。"
+        }
+      ]
     }
   }
 };
