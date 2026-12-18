@@ -1,105 +1,118 @@
-name: Add Alice CG vlog with original mix
+name: Verify Alice CG public playback
 on:
   push:
     branches: [main]
     paths: ['.github/workflows/import-alice-cg.yml']
+  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
-  import:
-    if: "github.event.head_commit.message == 'Import Alice CG vlog with 20 references and original audio'"
+  playback:
+    timeout-minutes: 15
     runs-on: ubuntu-latest
-    timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Check every block and build the Alice entry
+      - name: Check published site in Chrome
         run: |
-          python3 - <<'PY'
-          from pathlib import Path as P
-          import io,json,zipfile,re,hashlib,stat,subprocess
-          s=P('.alice-import');root=P('reports/alice-cg')
-          def load(p):return json.loads(P(p).read_text())
-          def save(p,d):P(p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
-          def h(b):return hashlib.sha256(b).hexdigest()
-          assert h((s/'manifest.json').read_bytes())=='0d11ce120ea554081baefa07e9ac149cd7bb0be55cfb79b298322e9846663028'
-          m=load(s/'manifest.json')
-          def combine(k,l,key):
-           out=[]
-           for i,(n,sha) in enumerate(m[l]):
-            p=s/f'{k}{i:02}';assert not p.is_symlink();b=p.read_bytes()
-            assert len(b)==n and h(b)==sha, str(p)
-            out.append(b)
-           data=b''.join(out);assert h(data)==m[key];return data
-          assert not root.exists() and not P('entries/alice-cg.json').exists()
-          with zipfile.ZipFile(io.BytesIO(combine('a','blocks','archive'))) as z:
-           assert sorted(z.namelist())==sorted(m['files'])
-           for f in z.infolist():
-            n=f.filename;target=P(n);assert not stat.S_ISLNK(f.external_attr>>16) and '..' not in target.parts and not target.is_absolute()
-            assert n in ['entries/alice-cg.json','patch.json'] or re.fullmatch(r'reports/alice-cg/(?:(?:frames|portraits|evidence)/[A-Za-z0-9]+\.jpg|[a-z-]+\.(?:json|txt|html|md))',n),n
-            b=z.read(f);assert [len(b),h(b)]==m['files'][n]
-            if n=='patch.json':patch=json.loads(b);continue
-            assert not target.exists();target.parent.mkdir(exist_ok=True,parents=True);target.write_bytes(b)
-          media=root/'preview-web.mp4';media.write_bytes(combine('p','parts','sha'))
-          e=load('entries/alice-cg.json')
-          assert len(e['cases'])==20 and e['fullPreview'] and len(load(root/'shots.json')['shots'])==155 and len(load(root/'reverse-prompts.json'))==19
-          assert all(P(e[k]).is_file() for k in ('report','poster','preview'))
-          assert all(P(x['image']).exists() and c['start']<=x['time']<c['end'] for c in e['cases'] for x in c['visualAnnotations']['evidenceFrames'])
-          p=P('archive-loader.js');d=p.read_text();anchor="'entries/cat-king.json'"
-          assert d.count(anchor)==1 and 'alice-cg' not in d
-          d=d.replace(anchor,anchor+", 'entries/alice-cg.json'")
-          p.write_text(re.sub(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-18';",d))
-          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data']),('creative-transfer.html',['creative-transfer-data','creative-transfer-extensions'])]:
-           p=P(name);d=p.read_text()
-           for f in files:d=re.sub(f+r'\.js\?v=[\w-]+',f+'.js?v=20261218-alice',d)
-           p.write_text(d)
-          p=P('references/search-purpose-editorial.json');d=load(p);d['records'].update(patch['purposeRecords']);save(p,d)
-          p=P('references/dimension-editorial.tsv');p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
-          count=0
-          for i in range(12):
-           p=P(f'references/collections/dimension-{i}.json');d=load(p);count+=len(d['groups']);changed=False
-           for di,name,cid in patch['links']:
-            if di!=i:continue
-            g=next(g for g in d['groups'] if g['name']==name)
-            if cid not in g['ids']:g['ids'].append(cid);changed=True
-           if changed:d['updatedAt']='2026-12-18';save(p,d)
-          assert count==91
-          p=P('scripts/build-dimension-summary.mjs');d=p.read_text();anchor=' records.push(r);';assert d.count(anchor)==1
-          p.write_text(d.replace(anchor," if(f.id==='alice-cg'){r.evidence=c.evidenceBasis||c.visual_annotations.evidenceBasis;r.range='全片同轴，保留原混音';r.pending='混音起音周期已测，配器和音效未听辨。';r.editorialStatus='source_frames_reviewed';if(c.adaptation_suggestion.startsWith('实拍')){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}\n"+anchor))
-          for k in ['build-reading-index','build-dimension-summary','build-reference-search']:subprocess.run(['node','scripts/'+k+'.mjs'],check=True)
-          subprocess.run(['node','scripts/check-creative-transfer.mjs','--pending'],check=True)
-          idx=load('read/index.json')
-          p=P('creative-transfer-data.js');d=json.loads(p.read_text().split('=',1)[1].strip().rstrip(';'))
-          d['source']='c064c39aef0f0c8a71d4ad9ccf8c40d4436d8d64';d['sourceDigest']=idx['source_digest'];d['date']='2026-12-18'
-          d['coverage'].insert(0,dict(id='alice-cg',title=e['title'],count=20));d['cases']=patch['picks']+d['cases']
-          p.write_text('window.CREATIVE_TRANSFER='+json.dumps(d,ensure_ascii=False,separators=(',',':'))+';\n')
-          p=P('creative-transfer-extensions.js');head,raw=p.read_text().split('window.CREATIVE_EXTENSIONS =',1);d=json.loads(raw.strip().rstrip(';'))
-          d['entries'].update(patch['ext']);p.write_text(head+'window.CREATIVE_EXTENSIONS = '+json.dumps(d,ensure_ascii=False,indent=2)+';\n')
-          print('Integrated',len(m['files']),'files, 20 references, 4 creative clips, 91 groups')
-          PY
-      - name: Test all four indexes and creative links
-        run: |
-          node scripts/build-reading-index.mjs --check
-          node scripts/build-dimension-summary.mjs --check
-          node scripts/build-reference-search.mjs --check
-          node scripts/check-creative-transfer.mjs
-          node scripts/check-creative-mixes.mjs
-          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
-          node - <<'JS'
-          const assert=require('node:assert/strict'),film=require('./read/films/alice-cg.json'),data=require('./read/references.json').entries,search=require('./reference-search.js');
-          assert.equal(film.visual_annotation_count,20);
-          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=4));
-          const mine=data.filter(e=>e.film_id==='alice-cg');
-          assert.equal(mine.length,20);assert.ok(mine.every(e=>e.methods.length&&e.playback.available));
-          for(const [query,n] of [['时间差笑点',13],['门框舞蹈',14],['公主食评',20]])assert.ok(search.search(data,{query}).some(x=>x.entry.id===film.cases[n-1].id),query);
+          npm install --ignore-scripts --no-fund --no-audit --prefix "$RUNNER_TEMP/ui" playwright-core@1.56.1
+          NODE_PATH="$RUNNER_TEMP/ui/node_modules" node - <<'JS'
+          const {chromium}=require('playwright-core'),assert=require('node:assert/strict');
+          (async()=>{
+            const root='https://manman130696-dot.github.io/film-library/';
+            const report=root+'reports/alice-cg/';
+            let ready=false;
+            for(let i=0;i<48;i++){
+              try{
+                const res=await fetch(root+'archive-loader.js?check=alice-cg-'+Date.now(),{signal:AbortSignal.timeout(12000)});
+                if(res.ok&&(await res.text()).includes('entries/alice-cg.json')){
+                  const test=await fetch(report+'shots-report.html');if(test.ok){ready=true;break}
+                }
+              }catch(e){console.log(e.message)}
+              console.log('Waiting for Pages',i);
+              await new Promise(r=>setTimeout(r,12000));
+            }
+            assert.ok(ready);
+            const browser=await chromium.launch({channel:'chrome',headless:true});
+            try{
+              for(const [path,n] of [['entries/alice-cg.json',20],['read/films/alice-cg.json',20]]){
+                const json=await (await fetch(root+path)).json();assert.equal(json.cases.length,n);
+              }
+              for(const path of ['dimensions-data.js','reference-search-data.js']){
+                const s=await (await fetch(root+path)).text();assert.ok(s.includes('alice-cg-c13'));console.log(path,'includes Alice CG');
+              }
+              const p=await browser.newPage({permissions:['clipboard-read','clipboard-write'],viewport:{width:1440,height:900}});
+              p.on('pageerror',e=>console.error(e.message));
+              p.on('response',r=>{if(r.status()>=400)console.log(r.status(),r.url())});
+              await p.goto(report+'shots-report.html',{waitUntil:'domcontentloaded'});
+              await p.waitForFunction(()=>document.querySelectorAll('#shot-list .shot').length===155);
+              await p.waitForFunction(()=>document.querySelector('#film').readyState>0);
+              const entry=await (await fetch(root+'entries/alice-cg.json')).json();
+              const images=entry.cases.flatMap(c=>c.visualAnnotations.evidenceFrames.map(e=>root+e.image));
+              assert.equal(images.length,109);
+              await p.evaluate(async urls=>{for(let k=0;k<urls.length;k+=8)await Promise.all(urls.slice(k,k+8).map(async u=>{const im=new Image;im.src=u;await im.decode();if(im.naturalWidth!==640)throw Error(u)}))},images);
+              console.log('Decoded 109 evidence images');
+              await p.locator('#play-shot').click();
+              await p.waitForFunction(()=>{const v=document.querySelector('#film');return v.paused&&Math.abs(v.currentTime-.16683)<.035});
+              await p.locator('#next-shot').click();
+              await p.waitForFunction(()=>Math.abs(document.querySelector('#film').currentTime-.20854)<.03);
+              console.log('155 units and next shot OK');
+              await p.locator('#search').fill('振作');
+              assert.ok(await p.locator('#shot-list .shot').count()>0);
+              await p.locator('#search').fill('no-match-3377');
+              assert.equal(await p.locator('#shot-list .shot').count(),0);
+              await p.locator('#clear-filters').click();
+              await p.locator('#sort').selectOption('longest');
+              await p.locator('.filters [data-category="subject"]').first().click();
+              await p.locator('#clear-filters').click();
+              await p.locator('[data-cast="A"]').first().click();
+              assert.ok(await p.locator('#shot-list .shot').count()<155);
+              await p.locator('#clear-filters').click();
+              await p.locator('[data-frame]').first().click();
+              await p.locator('#frame-b').click();
+              await p.locator('#frame-close').click();
+              const prompts=await (await p.request.get(report+'reverse-prompts.json')).json();
+              assert.equal(prompts.length,19);
+              await p.evaluate(list=>{for(const [i,q] of list.entries()){
+                document.querySelector('[data-prompt="'+i+'"]').click();
+                if(document.querySelector('#prompt-text').value!==q.text)throw Error('prompt mismatch '+i);
+              }document.querySelector('[data-prompt="0"]').click()},prompts);
+              await p.locator('#copy-prompt').click();
+              await p.waitForFunction(async()=>await navigator.clipboard.readText()===document.querySelector('#prompt-text').value);
+              for(const width of [1440,390]){
+                await p.setViewportSize({width,height:900});
+                console.log('width, scroll, cue overlap',width,await p.evaluate(()=>[document.documentElement.scrollWidth,[...document.querySelectorAll('.camera-cue')].filter(el=>el.querySelector('.cue-time').getBoundingClientRect().bottom>el.querySelector('h4').getBoundingClientRect().top+1).length]));
+              }
+              await p.setViewportSize({width:1440,height:900});
+              for(const sel of ['#analysis [data-seek]','.camera-cue [data-seek]']){
+                const el=p.locator(sel).first();const t=Number(await el.getAttribute('data-seek'));await el.click();
+                await p.waitForFunction(t=>Math.abs(document.querySelector('#film').currentTime-t)<.1,t);
+              }
+              console.log('Filters, portraits, prompts, seeking OK');
+              await p.evaluate(async()=>{const v=document.querySelector('#film');v.muted=true;v.currentTime=0;v.playbackRate=3;await v.play()});
+              await p.waitForFunction(()=>document.querySelector('#film').ended,null,{timeout:240000});
+              assert.ok(await p.evaluate(()=>{const v=document.querySelector('#film');return v.videoWidth===640&&v.videoHeight===360&&v.played.start(0)<.1&&v.played.end(v.played.length-1)>171.16}));
+              console.log('Playback to end',await p.evaluate(()=>{const v=document.querySelector('#film');return [v.played.start(0),v.played.end(0),document.querySelector('#current-id').textContent]}));
+              console.log('Decoded audio bytes',await p.evaluate(()=>document.querySelector('#film').webkitAudioDecodedByteCount));
+              await p.goto(root+'index.html?video=alice-cg',{waitUntil:'domcontentloaded',timeout:90000});
+              await p.waitForSelector('#detail-dialog[open]',{timeout:90000});
+              await p.locator('[data-analysis="shots"]').click();
+              assert.equal(await p.locator('.shot-item').count(),20);
+              console.log('Public work page OK');
+              await p.goto(root+'dimensions.html#/record/alice-cg-c13',{waitUntil:'domcontentloaded',timeout:90000});
+              await p.waitForFunction(()=>document.body.innerText.includes('振作'),null,{timeout:60000});
+              console.log('Alice detail linked on dimensions page');
+              const sr=await (await fetch(root+'read/references.json')).json();
+              const mine=sr.entries.filter(e=>e.film_id==='alice-cg');assert.equal(mine.length,20);
+              assert.ok(mine.every(e=>e.playback.available&&e.methods.length));
+              console.log('20 playable searchable records with methods');
+              await p.goto(root+'creative-transfer.html?case=alice-cg-c13',{waitUntil:'domcontentloaded'});
+              await p.waitForFunction(()=>document.body.innerText.includes('旅行结束前的一声叫号')||document.body.innerText.includes('能支配的时间'));
+              await p.locator('#replay').click();
+              await p.waitForFunction(()=>{let v=document.querySelector('#filmPlayer');return v&&v.currentTime>=84&&v.currentTime<92.01&&!v.paused});
+              console.log('Creative clip playback OK');
+              console.log('Creative link OK',await p.evaluate(()=>[document.querySelector('dialog[open]')?.textContent.includes('一分钟'),window.CREATIVE_TRANSFER.cases.filter(x=>x.filmId==='alice-cg').length]));
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1});
           JS
-      - name: Publish only the reviewed film, media and indexes
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- reports/alice-cg entries/alice-cg.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js creative-transfer-data.js creative-transfer-extensions.js creative-transfer.html
-          git rm -r -- .alice-import
-          git commit -m 'Add Alice CG vlog with original mix, 155 shot windows and four creative transfers'
-          git push origin HEAD:main
