@@ -1,0 +1,105 @@
+name: Add Alice CG vlog with original mix
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-alice-cg.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: "github.event.head_commit.message == 'Import Alice CG vlog with 20 references and original audio'"
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify hashes and connect references
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path as P
+          import io,json,zipfile,re,hashlib,stat,subprocess
+          s=P('.alice-import');root=P('reports/alice-cg')
+          def load(p):return json.loads(P(p).read_text())
+          def save(p,d):P(p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          def h(b):return hashlib.sha256(b).hexdigest()
+          assert h((s/'manifest.json').read_bytes())=='0d11ce120ea554081baefa07e9ac149cd7bb0be55cfb79b298322e9846663028'
+          m=load(s/'manifest.json')
+          def combine(k,l,key):
+           out=[]
+           for i,(n,sha) in enumerate(m[l]):
+            p=s/f'{k}{i:02}';assert not p.is_symlink();b=p.read_bytes()
+            assert len(b)==n and h(b)==sha
+            out.append(b)
+           data=b''.join(out);assert h(data)==m[key];return data
+          assert not root.exists() and not P('entries/alice-cg.json').exists()
+          with zipfile.ZipFile(io.BytesIO(combine('a','blocks','archive'))) as z:
+           assert sorted(z.namelist())==sorted(m['files'])
+           for f in z.infolist():
+            n=f.filename;target=P(n);assert not stat.S_ISLNK(f.external_attr>>16) and '..' not in target.parts and not target.is_absolute()
+            assert n in ['entries/alice-cg.json','patch.json'] or re.fullmatch(r'reports/alice-cg/(?:(?:frames|portraits|evidence)/[A-Za-z0-9]+\.jpg|[a-z-]+\.(?:json|txt|html|md))',n),n
+            b=z.read(f);assert [len(b),h(b)]==m['files'][n]
+            if n=='patch.json':patch=json.loads(b);continue
+            assert not target.exists();target.parent.mkdir(exist_ok=True,parents=True);target.write_bytes(b)
+          media=root/'preview-web.mp4';media.write_bytes(combine('p','parts','sha'))
+          e=load('entries/alice-cg.json')
+          assert len(e['cases'])==20 and e['fullPreview'] and len(load(root/'shots.json')['shots'])==155 and len(load(root/'reverse-prompts.json'))==19
+          assert all(P(e[k]).is_file() for k in ('report','poster','preview'))
+          assert all(P(x['image']).exists() and c['start']<=x['time']<c['end'] for c in e['cases'] for x in c['visualAnnotations']['evidenceFrames'])
+          p=P('archive-loader.js');d=p.read_text();anchor="'entries/cat-king.json'"
+          assert d.count(anchor)==1 and 'alice-cg' not in d
+          d=d.replace(anchor,anchor+", 'entries/alice-cg.json'")
+          p.write_text(re.sub(r"data.updatedAt = '[^']+';", "data.updatedAt = '2026-12-18';",d))
+          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data']),('creative-transfer.html',['creative-transfer-data','creative-transfer-extensions'])]:
+           p=P(name);d=p.read_text()
+           for f in files:d=re.sub(f+r'\.js\?v=[\w-]+',f+'.js?v=20261218-alice',d)
+           p.write_text(d)
+          p=P('references/search-purpose-editorial.json');d=load(p);d['records'].update(patch['purposeRecords']);save(p,d)
+          p=P('references/dimension-editorial.tsv');p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
+          count=0
+          for i in range(12):
+           p=P(f'references/collections/dimension-{i}.json');d=load(p);count+=len(d['groups']);changed=False
+           for di,name,cid in patch['links']:
+            if di!=i:continue
+            g=next(g for g in d['groups'] if g['name']==name)
+            if cid not in g['ids']:g['ids'].append(cid);changed=True
+           if changed:d['updatedAt']='2026-12-18';save(p,d)
+          assert count==91
+          p=P('scripts/build-dimension-summary.mjs');d=p.read_text();anchor=' records.push(r);';assert d.count(anchor)==1
+          p.write_text(d.replace(anchor," if(f.id==='alice-cg'){r.evidence=c.evidenceBasis||c.visual_annotations.evidenceBasis;r.range='全片同轴，保留原混音';r.pending='混音起音周期已测，配器和音效未听辨。';r.editorialStatus='source_frames_reviewed';if(c.adaptation_suggestion.startsWith('实拍')){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}\n"+anchor))
+          for k in ['build-reading-index','build-dimension-summary','build-reference-search']:subprocess.run(['node','scripts/'+k+'.mjs'],check=True)
+          subprocess.run(['node','scripts/check-creative-transfer.mjs','--pending'],check=True)
+          idx=load('read/index.json')
+          p=P('creative-transfer-data.js');d=json.loads(p.read_text().split('=',1)[1].strip().rstrip(';'))
+          d['sourceDigest']=idx['source_digest'];d['date']='2026-12-18'
+          d['coverage'].insert(0,dict(id='alice-cg',title=e['title'],count=20));d['cases']=patch['picks']+d['cases']
+          p.write_text('window.CREATIVE_TRANSFER='+json.dumps(d,ensure_ascii=False,separators=(',',':'))+';\n')
+          p=P('creative-transfer-extensions.js');head,raw=p.read_text().split('window.CREATIVE_EXTENSIONS =',1);d=json.loads(raw.strip().rstrip(';'))
+          d['entries'].update(patch['ext']);p.write_text(head+'window.CREATIVE_EXTENSIONS = '+json.dumps(d,ensure_ascii=False,indent=2)+';\n')
+          print('Integrated',len(m['files']),'files, 20 references, 4 creative clips, 91 groups')
+          PY
+      - name: Test all four indexes and creative links
+        run: |
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node scripts/check-creative-transfer.mjs
+          node scripts/check-creative-mixes.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
+          node - <<'JS'
+          const assert=require('node:assert/strict'),film=require('./read/films/alice-cg.json'),data=require('./read/references.json').entries,search=require('./reference-search.js');
+          assert.equal(film.visual_annotation_count,20);
+          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=4));
+          const mine=data.filter(e=>e.film_id==='alice-cg');
+          assert.equal(mine.length,20);assert.ok(mine.every(e=>e.methods.length&&e.playback.available));
+          for(const [query,n] of [['时间差笑点',13],['门框舞蹈',14],['公主食评',20]])assert.ok(search.search(data,{query}).some(x=>x.entry.id===film.cases[n-1].id),query);
+          JS
+      - name: Publish only the reviewed film, media and indexes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- reports/alice-cg entries/alice-cg.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js creative-transfer-data.js creative-transfer-extensions.js creative-transfer.html
+          git rm -r -- .alice-import
+          git commit -m 'Add Alice CG vlog with original mix, 155 shot windows and four creative transfers'
+          git push origin HEAD:main
