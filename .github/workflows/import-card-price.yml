@@ -7,7 +7,7 @@ permissions:
   contents: write
 jobs:
   import:
-    if: "github.event.head_commit.message == 'Import Card Price with 45 references and original audio'"
+    if: "github.event.head_commit.message == 'Connect the waiting story with the triptych and import Card Price'"
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -85,6 +85,8 @@ jobs:
           idx=load('read/index.json')
           p=P('creative-transfer-data.js');d=json.loads(p.read_text().split('=',1)[1].strip().rstrip(';'))
           d['source']=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();d['sourceDigest']=idx['source_digest'];d['date']='2026-12-18'
+          retained=next(i for i in patch['picks'] if i['caseId']=='card-price-c33')
+          retained['creativeTransfer']['combination'].update(partnerId='SO14',bridge='借三联画的同位轮廓并置空座、靠岸与两人抬凳，前两格先静止，等最后一格的动作完整落下。')
           d['coverage'].insert(0,dict(id='card-price',title=e['title'],count=45));d['cases']=patch['picks']+d['cases']
           p.write_text('window.CREATIVE_TRANSFER='+json.dumps(d,ensure_ascii=False,separators=(',',':'))+';\n')
           p=P('creative-transfer-extensions.js');head,raw=p.read_text().split('window.CREATIVE_EXTENSIONS =',1);d=json.loads(raw.strip().rstrip(';'))
