@@ -1463,6 +1463,66 @@ window.CREATIVE_EXTENSIONS = {
         "sound",
         "emotion"
       ]
+    },
+    "alice-cg-c13": {
+      "tags": [
+        "twist",
+        "emotion"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "sound",
+          "title": "旅行结束前的一声叫号",
+          "idea": "洗衣机转了四十分钟。人刚在阳台摊开书，画外取件铃响。切回书页，页码还是一。",
+          "note": "铃声压在书脊刚摊平那一刻。再给书页一秒，保留没翻页的证据。"
+        }
+      ]
+    },
+    "alice-cg-c14": {
+      "tags": [
+        "camera",
+        "borrow"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "hidden",
+          "title": "窗外的人也学会了",
+          "idea": "舞室里孩子一直练同一拍，门外等她的父亲先点脚，后来背对玻璃也把动作做全。",
+          "note": "锁住门内外两层，第一遍就保留门外鞋尖，最后才把焦点交过去。"
+        }
+      ]
+    },
+    "alice-cg-c18": {
+      "tags": [
+        "sound",
+        "twist"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "audience",
+          "title": "先猜这一场雨落在哪里",
+          "idea": "先听雨，给湿街、屋檐和伞面三个选择，停一下。手撤开滤网，一把豆子正滚过铁盘。",
+          "note": "先拍真实拟音动作做声底。揭晓时让最后一粒豆子停在盘里，声音也停。"
+        }
+      ]
+    },
+    "alice-cg-c20": {
+      "tags": [
+        "borrow",
+        "audience"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "twist",
+          "title": "全场最严的质检员",
+          "idea": "全家让小孩试坐新沙发，坐下就摇头。大人起身检查，他马上摊平双臂躺满整张。",
+          "note": "先把摇头完整留下。大人起身后再切全景，最后才写“单人位，合格”。"
+        }
+      ]
     }
   }
 };

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "f13abce741a524fb8f302a70b238ffa2f931c76e8a61fd4e76ce1a23a978abab",
+  "source_digest": "ffc7292b0cbb072f819bf45d16a70794ff2103bd4dea2deee615ba1e9aac7bf0",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 1172,
+  "entry_count": 1192,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1433 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c01",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c01",
+      "title": "作品履历只闪一秒，工位自嘲留给人读",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "00:00.000–00:04.671",
+        "note": "全片同轴，保留原混音",
+        "start": 0,
+        "end": 4.671338
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一秒多装不下作品细节，刚好够建立“很厉害”的预期。回桌前才让观众读完一句自嘲。"
+      },
+      "observation": "同一张桌子先挂青色签名。2.50–3.92 秒连换 11 张作品图，再切回原位，职业称谓变成“纯牛马”。",
+      "understanding": "一秒多装不下作品细节，刚好够建立“很厉害”的预期。回桌前才让观众读完一句自嘲。",
+      "scene": "作品履历只闪一秒，工位自嘲留给人读",
+      "fun": "名字在胸前横排，细白中文压在青色斜体上边，第二次用同一颜色换身份。",
+      "visual_observations": {
+        "视觉风格": "名字在胸前横排，细白中文压在青色斜体上边，第二次用同一颜色换身份。",
+        "运动节奏": "同一张桌子先挂青色签名。2.50–3.92 秒连换 11 张作品图，再切回原位，职业称谓变成“纯牛马”。",
+        "文字与图形设计": "名字在胸前横排，细白中文压在青色斜体上边，第二次用同一颜色换身份。",
+        "转场与画面衔接": "同一张桌子先挂青色签名。2.50–3.92 秒连换 11 张作品图，再切回原位，职业称谓变成“纯牛马”。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "身份、物件与价格标签",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。名字在胸前横排，细白中文压在青色斜体上边，第二次用同一颜色换身份。"
+      },
+      "search_aliases": [
+        "履历闪切",
+        "身份反差",
+        "自嘲"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/00085.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 0,
+        "end": 4.671338,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c02",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c02",
+      "title": "键盘不动，衣服按四分之一秒换",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "00:04.671–00:10.511",
+        "note": "全片同轴，保留原混音",
+        "start": 4.671338,
+        "end": 10.510511
+      },
+      "purpose_ids": [
+        "process",
+        "compare"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前景键盘把不同时间连成同一件事。混音在 9.64、9.89、10.15 秒有明显起音，与后三刀节距相近，声音稍靠后。"
+      },
+      "observation": "手划过屏幕、转笔、放饮料，再回到键盘低机位。9.301、9.551、9.801、10.052 秒接连换衣服和手势。",
+      "understanding": "前景键盘把不同时间连成同一件事。混音在 9.64、9.89、10.15 秒有明显起音，与后三刀节距相近，声音稍靠后。",
+      "scene": "键盘不动，衣服按四分之一秒换",
+      "fun": "下面一行话跨过多次切换，让眼睛只比衣袖和手。",
+      "visual_observations": {
+        "构图与空间": "下面一行话跨过多次切换，让眼睛只比衣袖和手。",
+        "运动节奏": "手划过屏幕、转笔、放饮料，再回到键盘低机位。9.301、9.551、9.801、10.052 秒接连换衣服和手势。",
+        "镜头运动": "手划过屏幕、转笔、放饮料，再回到键盘低机位。9.301、9.551、9.801、10.052 秒接连换衣服和手势。",
+        "转场与画面衔接": "手划过屏幕、转笔、放饮料，再回到键盘低机位。9.301、9.551、9.801、10.052 秒接连换衣服和手势。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "镜内重复与逐次递进",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "固定机位（静候主体与局部动作）",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。下面一行话跨过多次切换，让眼睛只比衣袖和手。"
+      },
+      "search_aliases": [
+        "同机位换装",
+        "键盘卡点",
+        "动作匹配"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/00206.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 4.671338,
+        "end": 10.510511,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": false
+    },
+    {
+      "id": "alice-cg-c03",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c03",
+      "title": "发音相似，字号改写一句话",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "00:10.511–00:13.889",
+        "note": "全片同轴，保留原混音",
+        "start": 10.510511,
+        "end": 13.888889
+      },
+      "purpose_ids": [
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先用声音相近的字把职业和育儿串起来，再只放大自嘲的结论。即便跳着读也能抓住笑点。"
+      },
+      "observation": "mom、mama 和“马马”自上而下排列，底字幕给“妈妈”。随后换宽景，“一无所有”四个白字大过两边的句子。",
+      "understanding": "先用声音相近的字把职业和育儿串起来，再只放大自嘲的结论。即便跳着读也能抓住笑点。",
+      "scene": "发音相似，字号改写一句话",
+      "fun": "手写青字、细注音、白色大字分三层；后句改成一条长短错落的横线。",
+      "visual_observations": {
+        "视觉风格": "手写青字、细注音、白色大字分三层；后句改成一条长短错落的横线。",
+        "整体审美气质": "先用声音相近的字把职业和育儿串起来，再只放大自嘲的结论。即便跳着读也能抓住笑点。",
+        "文字与图形设计": "手写青字、细注音、白色大字分三层；后句改成一条长短错落的横线。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "轻松自嘲、喜剧与年轻综艺感",
+        "对举短词、判断符号与文字改写",
+        "手写旁注与综艺趣味花字"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。手写青字、细注音、白色大字分三层；后句改成一条长短错落的横线。"
+      },
+      "search_aliases": [
+        "谐音梗",
+        "马马",
+        "文字层级"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/00301.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 10.510511,
+        "end": 13.888889,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c04",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c04",
+      "title": "从评论区直接切到委托对象",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "00:13.889–00:18.018",
+        "note": "全片同轴，保留原混音",
+        "start": 13.888889,
+        "end": 18.018018
+      },
+      "purpose_ids": [
+        "introduce",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "剧情的起点来自观众的一句话。下一镜猫的视线像在回应评论，省去第二遍解释。"
+      },
+      "observation": "手在床上滑屏，两条评论越切越近。紧接沙发上的猫，再换近景让猫转头。",
+      "understanding": "剧情的起点来自观众的一句话。下一镜猫的视线像在回应评论，省去第二遍解释。",
+      "scene": "从评论区直接切到委托对象",
+      "fun": "评论原样斜放，第一张留指尖，第二张让关键词更清楚。",
+      "visual_observations": {
+        "人物与物件造型": "手在床上滑屏，两条评论越切越近。紧接沙发上的猫，再换近景让猫转头。",
+        "运动节奏": "手在床上滑屏，两条评论越切越近。紧接沙发上的猫，再换近景让猫转头。",
+        "转场与画面衔接": "手在床上滑屏，两条评论越切越近。紧接沙发上的猫，再换近景让猫转头。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "因果工序、提问比对与反转揭晓",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。评论原样斜放，第一张留指尖，第二张让关键词更清楚。"
+      },
+      "search_aliases": [
+        "评论引题",
+        "视线回应",
+        "选题来源"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/00393.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 13.888889,
+        "end": 18.018018,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": false
+    },
+    {
+      "id": "alice-cg-c05",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c05",
+      "title": "猫的海报落回手机",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "00:18.018–00:21.063",
+        "note": "全片同轴，保留原混音",
+        "start": 18.018018,
+        "end": 21.062729
+      },
+      "purpose_ids": [
+        "reveal",
+        "mood"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "一张海报把“给猫做数字替身”变成可见目标。再缩进手机，手可以接着把它放下。"
+      },
+      "observation": "沙发上实拍猫先被两侧细英文夹住，黄字“赛博”和“永生”占左下右上。色调转蓝绿，下一镜手里拿着同一张图。",
+      "understanding": "一张海报把“给猫做数字替身”变成可见目标。再缩进手机，手可以接着把它放下。",
+      "scene": "猫的海报落回手机",
+      "fun": "斜对角大字避开猫脸，英文横向贴近背线，冷色变化发生在构图稳定之后。",
+      "visual_observations": {
+        "配色": "斜对角大字避开猫脸，英文横向贴近背线，冷色变化发生在构图稳定之后。",
+        "动效方式": "沙发上实拍猫先被两侧细英文夹住，黄字“赛博”和“永生”占左下右上。色调转蓝绿，下一镜手里拿着同一张图。",
+        "文字与图形设计": "斜对角大字避开猫脸，英文横向贴近背线，冷色变化发生在构图稳定之后。",
+        "转场与画面衔接": "沙发上实拍猫先被两侧细英文夹住，黄字“赛博”和“永生”占左下右上。色调转蓝绿，下一镜手里拿着同一张图。"
+      },
+      "dimensions": [
+        "配色",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗底/虚化实拍 + 高亮前景字图",
+        "图卡与元素错峰逐项入场",
+        "章节体系、列表导航与片名大字",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。斜对角大字避开猫脸，英文横向贴近背线，冷色变化发生在构图稳定之后。"
+      },
+      "search_aliases": [
+        "赛博永生",
+        "海报入屏",
+        "对角大字"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/00480.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 18.018018,
+        "end": 21.062729,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c06",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c06",
+      "title": "先堆设备，再把片名铺满工位",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "00:21.063–00:30.989",
+        "note": "全片同轴，保留原混音",
+        "start": 21.062729,
+        "end": 30.989323
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把打算开工说两次，第一次用物件，第二次用文字。27.90 秒以后画面开始减法，给凌晨般的暗卧室让路。"
+      },
+      "observation": "手机、白盒、线材、键盘、硬盘在一个软垫上越叠越高。人坐下后，名字、创作、CG 和猫分批填满墙；暗下来只留集号，随后连集号也撤掉。",
+      "understanding": "把打算开工说两次，第一次用物件，第二次用文字。27.90 秒以后画面开始减法，给凌晨般的暗卧室让路。",
+      "scene": "先堆设备，再把片名铺满工位",
+      "fun": "白色手写大字与薄荷青点词相间，最大字放在头顶和两侧，集号单独居中。",
+      "visual_observations": {
+        "构图与空间": "白色手写大字与薄荷青点词相间，最大字放在头顶和两侧，集号单独居中。",
+        "动效方式": "手机、白盒、线材、键盘、硬盘在一个软垫上越叠越高。人坐下后，名字、创作、CG 和猫分批填满墙；暗下来只留集号，随后连集号也撤掉。",
+        "运动节奏": "手机、白盒、线材、键盘、硬盘在一个软垫上越叠越高。人坐下后，名字、创作、CG 和猫分批填满墙；暗下来只留集号，随后连集号也撤掉。",
+        "文字与图形设计": "白色手写大字与薄荷青点词相间，最大字放在头顶和两侧，集号单独居中。",
+        "光影处理": "手机、白盒、线材、键盘、硬盘在一个软垫上越叠越高。人坐下后，名字、创作、CG 和猫分批填满墙；暗下来只留集号，随后连集号也撤掉。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "光影处理"
+      ],
+      "methods": [
+        "大面积留白与杂志版式",
+        "图卡与元素错峰逐项入场",
+        "错峰进入 + 整组停读",
+        "章节体系、列表导航与片名大字",
+        "后期压暗、渐暗底缘与局部聚光"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。白色手写大字与薄荷青点词相间，最大字放在头顶和两侧，集号单独居中。"
+      },
+      "search_aliases": [
+        "片头",
+        "物件累加",
+        "错峰出字"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/00619.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 21.062729,
+        "end": 30.989323,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c07",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c07",
+      "title": "用闹钟开一份宫廷值班表",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "00:30.989–00:38.872",
+        "note": "全片同轴，保留原混音",
+        "start": 30.989323,
+        "end": 38.872206
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "计时格式很可信，排名和称谓却在开玩笑。一个“女仆”就交代谁围着谁转，后面一整天都能沿用。"
+      },
+      "observation": "手机上的 07:19 对上左侧时间。孩子出现后多一行 33% 的起床战绩，07:35 变成“女仆洗漱”。",
+      "understanding": "计时格式很可信，排名和称谓却在开玩笑。一个“女仆”就交代谁围着谁转，后面一整天都能沿用。",
+      "scene": "用闹钟开一份宫廷值班表",
+      "fun": "白色时间大一档，下方小字左对齐，贴暗处。底部另保留粗白字幕。",
+      "visual_observations": {
+        "视觉风格": "白色时间大一档，下方小字左对齐，贴暗处。底部另保留粗白字幕。",
+        "构图与空间": "白色时间大一档，下方小字左对齐，贴暗处。底部另保留粗白字幕。",
+        "整体审美气质": "计时格式很可信，排名和称谓却在开玩笑。一个“女仆”就交代谁围着谁转，后面一整天都能沿用。",
+        "文字与图形设计": "白色时间大一档，下方小字左对齐，贴暗处。底部另保留粗白字幕。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "同底并列与进度/时间轴",
+        "轻松自嘲、喜剧与年轻综艺感",
+        "数据图表、时间轴与条件图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。白色时间大一档，下方小字左对齐，贴暗处。底部另保留粗白字幕。"
+      },
+      "search_aliases": [
+        "宫廷值班表",
+        "起床排名",
+        "时间角标"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/00861.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 30.989323,
+        "end": 38.872206,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c08",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c08",
+      "title": "一份早餐有了特技项目名",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "00:38.872–00:49.550",
+        "note": "全片同轴，保留原混音",
+        "start": 38.872206,
+        "end": 49.54955
+      },
+      "purpose_ids": [
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "连续三次抛接先教人看动作。到字幕写“1800度旋转”时，普通早餐被说成比赛，数字属于夸张文案。"
+      },
+      "observation": "先抛接牙膏，再把鸡蛋放在盘子上弹，手一压变成切片。香蕉飞向顶面，手接住，回俯拍从整根变成一盘切片。",
+      "understanding": "连续三次抛接先教人看动作。到字幕写“1800度旋转”时，普通早餐被说成比赛，数字属于夸张文案。",
+      "scene": "一份早餐有了特技项目名",
+      "fun": "时间栏保持清淡，长菜名留在下沿，食物的飞行线路不放贴纸。",
+      "visual_observations": {
+        "人物与物件造型": "先抛接牙膏，再把鸡蛋放在盘子上弹，手一压变成切片。香蕉飞向顶面，手接住，回俯拍从整根变成一盘切片。",
+        "运动节奏": "先抛接牙膏，再把鸡蛋放在盘子上弹，手一压变成切片。香蕉飞向顶面，手接住，回俯拍从整根变成一盘切片。",
+        "镜头运动": "先抛接牙膏，再把鸡蛋放在盘子上弹，手一压变成切片。香蕉飞向顶面，手接住，回俯拍从整根变成一盘切片。",
+        "转场与画面衔接": "先抛接牙膏，再把鸡蛋放在盘子上弹，手一压变成切片。香蕉飞向顶面，手接住，回俯拍从整根变成一盘切片。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "因果工序、提问比对与反转揭晓",
+        "广角、俯拍与特色视角",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。时间栏保持清淡，长菜名留在下沿，食物的飞行线路不放贴纸。"
+      },
+      "search_aliases": [
+        "早餐特技",
+        "动作省略",
+        "夸张菜名"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/01111.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 38.872206,
+        "end": 49.54955,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c09",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c09",
+      "title": "规格越写越高，饭却洒了",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "00:49.550–00:56.598",
+        "note": "全片同轴，保留原混音",
+        "start": 49.54955,
+        "end": 56.598265
+      },
+      "purpose_ids": [
+        "fun",
+        "compare"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "给早餐抬身价，然后让现实拆台。只给关键词上色，眼睛会在“用膳”和“饲料”之间自己发现落差。"
+      },
+      "observation": "粉盘右移，小碗接上。燕麦先被写成特供，饭桌上出现“男仆”“用膳”，再把溢出的小事故写进同一栏。",
+      "understanding": "给早餐抬身价，然后让现实拆台。只给关键词上色，眼睛会在“用膳”和“饲料”之间自己发现落差。",
+      "scene": "规格越写越高，饭却洒了",
+      "fun": "台面留白承接细白字，08:45 下方局部青字，其余行不抢食物。",
+      "visual_observations": {
+        "配色": "台面留白承接细白字，08:45 下方局部青字，其余行不抢食物。",
+        "构图与空间": "台面留白承接细白字，08:45 下方局部青字，其余行不抢食物。",
+        "整体审美气质": "给早餐抬身价，然后让现实拆台。只给关键词上色，眼睛会在“用膳”和“饲料”之间自己发现落差。",
+        "文字与图形设计": "台面留白承接细白字，08:45 下方局部青字，其余行不抢食物。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "低饱和大底 + 小面积焦点色",
+        "同底并列与进度/时间轴",
+        "轻松自嘲、喜剧与年轻综艺感",
+        "对举短词、判断符号与文字改写"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。台面留白承接细白字，08:45 下方局部青字，其余行不抢食物。"
+      },
+      "search_aliases": [
+        "御膳",
+        "饲料溢出",
+        "文案降级"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/01254.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 49.54955,
+        "end": 56.598265,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c10",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c10",
+      "title": "同一分钟，换人下班",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "00:56.598–01:03.480",
+        "note": "全片同轴，保留原混音",
+        "start": 56.598265,
+        "end": 63.480147
+      },
+      "purpose_ids": [
+        "process",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "从孩子睡觉写到大人获得时间，第二行字改变了同一镜头的主角。"
+      },
+      "observation": "从红袜、俯看孩子到另一个大人接手，最后用监视画面标 10:50。画面没换，任务栏从哄睡改成女仆下班。",
+      "understanding": "从孩子睡觉写到大人获得时间，第二行字改变了同一镜头的主角。",
+      "scene": "同一分钟，换人下班",
+      "fun": "白字靠暗边，一次只改一行，前后共用时间。",
+      "visual_observations": {
+        "构图与空间": "白字靠暗边，一次只改一行，前后共用时间。",
+        "动效方式": "从红袜、俯看孩子到另一个大人接手，最后用监视画面标 10:50。画面没换，任务栏从哄睡改成女仆下班。",
+        "文字与图形设计": "白字靠暗边，一次只改一行，前后共用时间。",
+        "转场与画面衔接": "从红袜、俯看孩子到另一个大人接手，最后用监视画面标 10:50。画面没换，任务栏从哄睡改成女仆下班。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "同底并列与进度/时间轴",
+        "固定模板换项、分支与流程运转",
+        "身份、物件与价格标签",
+        "固定框/设备内替换画面"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。白字靠暗边，一次只改一行，前后共用时间。"
+      },
+      "search_aliases": [
+        "交班",
+        "同框换字",
+        "母职"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/01446.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 56.598265,
+        "end": 63.480147,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c11",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c11",
+      "title": "说要搜资料，却先搜音乐",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "01:03.480–01:15.158",
+        "note": "全片同轴，保留原混音",
+        "start": 63.480147,
+        "end": 75.158492
+      },
+      "purpose_ids": [
+        "fun",
+        "process"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "把本来可以藏在剪辑软件里的配乐选择，变成主角上班前要做的事。脚尖给观众一个看节拍的位置。"
+      },
+      "observation": "脚上楼、手开机、坐下，底字幕把“搜集”悬住，先找 music。搜索页切到圆形播放界面，再给椅轮旁的红袜和全景。",
+      "understanding": "把本来可以藏在剪辑软件里的配乐选择，变成主角上班前要做的事。脚尖给观众一个看节拍的位置。",
+      "scene": "说要搜资料，却先搜音乐",
+      "fun": "播放图标来自屏幕，工作时段稍后才出现，先把操作让给观众看。",
+      "visual_observations": {
+        "人物与物件造型": "脚上楼、手开机、坐下，底字幕把“搜集”悬住，先找 music。搜索页切到圆形播放界面，再给椅轮旁的红袜和全景。",
+        "运动节奏": "脚上楼、手开机、坐下，底字幕把“搜集”悬住，先找 music。搜索页切到圆形播放界面，再给椅轮旁的红袜和全景。",
+        "镜头运动": "脚上楼、手开机、坐下，底字幕把“搜集”悬住，先找 music。搜索页切到圆形播放界面，再给椅轮旁的红袜和全景。",
+        "转场与画面衔接": "脚上楼、手开机、坐下，底字幕把“搜集”悬住，先找 music。搜索页切到圆形播放界面，再给椅轮旁的红袜和全景。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "因果工序、提问比对与反转揭晓",
+        "固定机位（静候主体与局部动作）",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。播放图标来自屏幕，工作时段稍后才出现，先把操作让给观众看。"
+      },
+      "search_aliases": [
+        "音乐入戏",
+        "红袜",
+        "播放器"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/01688.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 63.480147,
+        "end": 75.158492,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": false
+    },
+    {
+      "id": "alice-cg-c12",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c12",
+      "title": "四十分钟只解释两个名词",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "01:15.158–01:24.001",
+        "note": "全片同轴，保留原混音",
+        "start": 75.158492,
+        "end": 84.000667
+      },
+      "purpose_ids": [
+        "explain",
+        "compare"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "时间概括工作量，两个专名解释工作内容。反光里人抬手，悄悄把注意力带到下一段走神。"
+      },
+      "observation": "同一时间区间盖在资料板、肌肉图、骨骼图、肩背和机箱反光上。中间两张图才配大号说明。",
+      "understanding": "时间概括工作量，两个专名解释工作内容。反光里人抬手，悄悄把注意力带到下一段走神。",
+      "scene": "四十分钟只解释两个名词",
+      "fun": "左侧小时间连续，右侧较大的白字贴对应结构图，人物回来后撤掉术语。",
+      "visual_observations": {
+        "视觉风格": "左侧小时间连续，右侧较大的白字贴对应结构图，人物回来后撤掉术语。",
+        "构图与空间": "左侧小时间连续，右侧较大的白字贴对应结构图，人物回来后撤掉术语。",
+        "动效方式": "同一时间区间盖在资料板、肌肉图、骨骼图、肩背和机箱反光上。中间两张图才配大号说明。",
+        "文字与图形设计": "左侧小时间连续，右侧较大的白字贴对应结构图，人物回来后撤掉术语。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "信息图解、资料卡片与简报",
+        "同底并列与进度/时间轴",
+        "固定模板换项、分支与流程运转",
+        "身份、物件与价格标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。左侧小时间连续，右侧较大的白字贴对应结构图，人物回来后撤掉术语。"
+      },
+      "search_aliases": [
+        "专业解释",
+        "参考图",
+        "留白"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/01868.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 75.158492,
+        "end": 84.000667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c13",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c13",
+      "title": "拖了十五分钟，只振作了一分钟",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "01:24.001–01:32.009",
+        "note": "全片同轴，保留原混音",
+        "start": 84.000667,
+        "end": 92.008675
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先跳五分钟、十分钟，再连走两次一分钟。时间单位突然变小，观众能自己算出自由有多短。"
+      },
+      "observation": "11:45、11:50、12:00，人物姿势变，手机没放下。12:01 回到桌前，12:02 已经抱娃。右侧“当事人很后悔”与底部“没事”并存。",
+      "understanding": "先跳五分钟、十分钟，再连走两次一分钟。时间单位突然变小，观众能自己算出自由有多短。",
+      "scene": "拖了十五分钟，只振作了一分钟",
+      "fun": "时间压在暗屏上，“沉迷”放大；抱娃后移到左墙，最后只剩一句旁注。",
+      "visual_observations": {
+        "构图与空间": "时间压在暗屏上，“沉迷”放大；抱娃后移到左墙，最后只剩一句旁注。",
+        "动效方式": "11:45、11:50、12:00，人物姿势变，手机没放下。12:01 回到桌前，12:02 已经抱娃。右侧“当事人很后悔”与底部“没事”并存。",
+        "运动节奏": "11:45、11:50、12:00，人物姿势变，手机没放下。12:01 回到桌前，12:02 已经抱娃。右侧“当事人很后悔”与底部“没事”并存。",
+        "文字与图形设计": "时间压在暗屏上，“沉迷”放大；抱娃后移到左墙，最后只剩一句旁注。",
+        "转场与画面衔接": "11:45、11:50、12:00，人物姿势变，手机没放下。12:01 回到桌前，12:02 已经抱娃。右侧“当事人很后悔”与底部“没事”并存。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "同底并列与进度/时间轴",
+        "固定模板换项、分支与流程运转",
+        "因果工序、提问比对与反转揭晓",
+        "数据图表、时间轴与条件图形",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。时间压在暗屏上，“沉迷”放大；抱娃后移到左墙，最后只剩一句旁注。"
+      },
+      "search_aliases": [
+        "时间差笑点",
+        "振作起来",
+        "当事人很后悔",
+        "刷手机"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/02113.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 84.000667,
+        "end": 92.008675,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c14",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c14",
+      "title": "钟停在12:10，门里跳了二十二秒",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "01:32.009–01:54.281",
+        "note": "全片同轴，保留原混音",
+        "start": 92.008675,
+        "end": 114.280948
+      },
+      "purpose_ids": [
+        "mood",
+        "compare"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "比较差异"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前一段用五个时间压缩十七分钟，这里只留一个时刻。混音约 1.43 秒的重复组持续出现，画面从长留变成半秒上下的短切。"
+      },
+      "observation": "12:10 固定在左墙，音符下一行短句在换。门内抱着、转身、放下、扶站。先留六秒多，后半段连换伸手、蹲下、站起的姿势。",
+      "understanding": "前一段用五个时间压缩十七分钟，这里只留一个时刻。混音约 1.43 秒的重复组持续出现，画面从长留变成半秒上下的短切。",
+      "scene": "钟停在12:10，门里跳了二十二秒",
+      "fun": "左墙像现成的字幕纸，人物只占右边门缝。细字有音符引导，大小不随裁近变化。",
+      "visual_observations": {
+        "构图与空间": "左墙像现成的字幕纸，人物只占右边门缝。细字有音符引导，大小不随裁近变化。",
+        "运动节奏": "12:10 固定在左墙，音符下一行短句在换。门内抱着、转身、放下、扶站。先留六秒多，后半段连换伸手、蹲下、站起的姿势。",
+        "文字与图形设计": "左墙像现成的字幕纸，人物只占右边门缝。细字有音符引导，大小不随裁近变化。",
+        "镜头运动": "12:10 固定在左墙，音符下一行短句在换。门内抱着、转身、放下、扶站。先留六秒多，后半段连换伸手、蹲下、站起的姿势。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "methods": [
+        "前中后景遮挡与框式构图",
+        "镜内重复与逐次递进",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "竖排文字与边栏/角标排版",
+        "固定机位（静候主体与局部动作）"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。左墙像现成的字幕纸，人物只占右边门缝。细字有音符引导，大小不随裁近变化。"
+      },
+      "search_aliases": [
+        "门框舞蹈",
+        "音乐段落",
+        "歌词旁注",
+        "固定时刻"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/02503.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 92.008675,
+        "end": 114.280948,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c15",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c15",
+      "title": "镜头装包，孩子也被写进清单",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "01:54.281–02:01.872",
+        "note": "全片同轴，保留原混音",
+        "start": 114.280948,
+        "end": 121.871872
+      },
+      "purpose_ids": [
+        "process",
+        "fun"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "前两次“收拾”和“换好”把人带进备忘录语气，最后一个动词把孩子和相机装进同一张清单。"
+      },
+      "observation": "午饭叫续命。13:00 拿器材，13:30 换衣，13:35 镜中出现一大一小，配字“拿上宝公主”。",
+      "understanding": "前两次“收拾”和“换好”把人带进备忘录语气，最后一个动词把孩子和相机装进同一张清单。",
+      "scene": "镜头装包，孩子也被写进清单",
+      "fun": "根据柜子、衣服和镜面轮流换边，行距和字重始终相同。",
+      "visual_observations": {
+        "动效方式": "午饭叫续命。13:00 拿器材，13:30 换衣，13:35 镜中出现一大一小，配字“拿上宝公主”。",
+        "运动节奏": "午饭叫续命。13:00 拿器材，13:30 换衣，13:35 镜中出现一大一小，配字“拿上宝公主”。",
+        "整体审美气质": "前两次“收拾”和“换好”把人带进备忘录语气，最后一个动词把孩子和相机装进同一张清单。",
+        "文字与图形设计": "根据柜子、衣服和镜面轮流换边，行距和字重始终相同。"
+      },
+      "dimensions": [
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "固定模板换项、分支与流程运转",
+        "因果工序、提问比对与反转揭晓",
+        "轻松自嘲、喜剧与年轻综艺感",
+        "身份、物件与价格标签"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。根据柜子、衣服和镜面轮流换边，行距和字重始终相同。"
+      },
+      "search_aliases": [
+        "出发清单",
+        "拿上宝公主",
+        "随手文案"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/02827.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 114.280948,
+        "end": 121.871872,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c16",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c16",
+      "title": "指圈不换，地点连跳",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "02:01.872–02:08.962",
+        "note": "全片同轴，保留原混音",
+        "start": 121.871872,
+        "end": 128.962296
+      },
+      "purpose_ids": [
+        "process",
+        "mood"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "眼睛只需追一个洞，背景可以连跳。回车内才把表演放开，随后两个前窗镜头交代车程。"
+      },
+      "observation": "车门、方向盘之后，同一个 OK 手势掠过发光键盘、木纹和暗背景，指圈逼近镜头，露出驾驶位的人。",
+      "understanding": "眼睛只需追一个洞，背景可以连跳。回车内才把表演放开，随后两个前窗镜头交代车程。",
+      "scene": "指圈不换，地点连跳",
+      "fun": "中段让手势独占画面。回到车内才恢复时间小字。",
+      "visual_observations": {
+        "人物与物件造型": "车门、方向盘之后，同一个 OK 手势掠过发光键盘、木纹和暗背景，指圈逼近镜头，露出驾驶位的人。",
+        "动效方式": "车门、方向盘之后，同一个 OK 手势掠过发光键盘、木纹和暗背景，指圈逼近镜头，露出驾驶位的人。",
+        "运动节奏": "车门、方向盘之后，同一个 OK 手势掠过发光键盘、木纹和暗背景，指圈逼近镜头，露出驾驶位的人。",
+        "转场与画面衔接": "车门、方向盘之后，同一个 OK 手势掠过发光键盘、木纹和暗背景，指圈逼近镜头，露出驾驶位的人。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "动效方式",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "前景锁定 + 背景动态切换",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。中段让手势独占画面。回到车内才恢复时间小字。"
+      },
+      "search_aliases": [
+        "指圈匹配",
+        "手势转场",
+        "出发"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/02992.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 121.871872,
+        "end": 128.962296,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": false
+    },
+    {
+      "id": "alice-cg-c17",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c17",
+      "title": "白天收工，自己的夜晚才开始",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "02:08.962–02:20.557",
+        "note": "全片同轴，保留原混音",
+        "start": 128.962296,
+        "end": 140.557224
+      },
+      "purpose_ids": [
+        "mood",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "用同一个动作“抱”交接拍猫和照顾孩子。睡觉通常结束一天，这里却开启主角的工作时间。"
+      },
+      "observation": "肩上的猫切到逆光侧脸，17:50 抱娃回去，19:50 暗房里孩子睡了，20:00 亮着机箱的桌边取卡。",
+      "understanding": "用同一个动作“抱”交接拍猫和照顾孩子。睡觉通常结束一天，这里却开启主角的工作时间。",
+      "scene": "白天收工，自己的夜晚才开始",
+      "fun": "明亮猫毛、暗床、暖屏构成三次换光；细白时间在明暗处选择空边。",
+      "visual_observations": {
+        "配色": "明亮猫毛、暗床、暖屏构成三次换光；细白时间在明暗处选择空边。",
+        "运动节奏": "肩上的猫切到逆光侧脸，17:50 抱娃回去，19:50 暗房里孩子睡了，20:00 亮着机箱的桌边取卡。",
+        "文字与图形设计": "明亮猫毛、暗床、暖屏构成三次换光；细白时间在明暗处选择空边。",
+        "光影处理": "肩上的猫切到逆光侧脸，17:50 抱娃回去，19:50 暗房里孩子睡了，20:00 亮着机箱的桌边取卡。"
+      },
+      "dimensions": [
+        "配色",
+        "运动节奏",
+        "文字与图形设计",
+        "光影处理"
+      ],
+      "methods": [
+        "冷暖与明暗情绪对照",
+        "因果工序、提问比对与反转揭晓",
+        "数据图表、时间轴与条件图形",
+        "自然光影、逆光与氛围光晕"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。明亮猫毛、暗床、暖屏构成三次换光；细白时间在明暗处选择空边。"
+      },
+      "search_aliases": [
+        "夜晚才开始",
+        "叙事换班",
+        "冷暖切换"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/03211.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 128.962296,
+        "end": 140.557224,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c18",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c18",
+      "title": "看了半天猫，从狗开始",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "02:20.557–02:32.903",
+        "note": "全片同轴，保留原混音",
+        "start": 140.557224,
+        "end": 152.902903
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众刚被猫的脸填满，心里已经补出了名词。字幕把名词压到最后才换对象，实拍操作替笑话提供证据。"
+      },
+      "observation": "三幅猫图各停约半秒，侧脸细节多留两秒。预设库里笔尖点向四足模型，“一切都将从这个”接“狗子开始”，再给灰色模型全身。",
+      "understanding": "观众刚被猫的脸填满，心里已经补出了名词。字幕把名词压到最后才换对象，实拍操作替笑话提供证据。",
+      "scene": "看了半天猫，从狗开始",
+      "fun": "留软件原界面，底字幕分句，建模区间到动笔时再标。",
+      "visual_observations": {
+        "人物与物件造型": "三幅猫图各停约半秒，侧脸细节多留两秒。预设库里笔尖点向四足模型，“一切都将从这个”接“狗子开始”，再给灰色模型全身。",
+        "运动节奏": "三幅猫图各停约半秒，侧脸细节多留两秒。预设库里笔尖点向四足模型，“一切都将从这个”接“狗子开始”，再给灰色模型全身。",
+        "转场与画面衔接": "三幅猫图各停约半秒，侧脸细节多留两秒。预设库里笔尖点向四足模型，“一切都将从这个”接“狗子开始”，再给灰色模型全身。"
+      },
+      "dimensions": [
+        "人物与物件造型",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "真实物件特写与线索道具",
+        "因果工序、提问比对与反转揭晓",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。留软件原界面，底字幕分句，建模区间到动笔时再标。"
+      },
+      "search_aliases": [
+        "狗子开始",
+        "延迟名词",
+        "建模反差"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/03436.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c18",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c18",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c18",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 140.557224,
+        "end": 152.902903,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c19",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c19",
+      "title": "夜班结束，文字还在说话",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "02:32.903–02:39.368",
+        "note": "全片同轴，保留原混音",
+        "start": 152.902903,
+        "end": 159.367701
+      },
+      "purpose_ids": [
+        "mood",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "镜头不再忙着证明工作量。屏幕保持亮着，文字替疲倦的人把收尾分成三次说完。"
+      },
+      "observation": "背影留了约六秒半。工作区间变成 23:00，下面从“困了”换到未做完、下期见，最后留彩蛋入口。",
+      "understanding": "镜头不再忙着证明工作量。屏幕保持亮着，文字替疲倦的人把收尾分成三次说完。",
+      "scene": "夜班结束，文字还在说话",
+      "fun": "左边薄白字对齐暗部，屏幕和机箱留在右方做光源。",
+      "visual_observations": {
+        "构图与空间": "左边薄白字对齐暗部，屏幕和机箱留在右方做光源。",
+        "动效方式": "背影留了约六秒半。工作区间变成 23:00，下面从“困了”换到未做完、下期见，最后留彩蛋入口。",
+        "运动节奏": "背影留了约六秒半。工作区间变成 23:00，下面从“困了”换到未做完、下期见，最后留彩蛋入口。",
+        "文字与图形设计": "左边薄白字对齐暗部，屏幕和机箱留在右方做光源。"
+      },
+      "dimensions": [
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计"
+      ],
+      "methods": [
+        "大面积留白与杂志版式",
+        "固定模板换项、分支与流程运转",
+        "错峰进入 + 整组停读",
+        "数据图表、时间轴与条件图形"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。左边薄白字对齐暗部，屏幕和机箱留在右方做光源。"
+      },
+      "search_aliases": [
+        "未完成结尾",
+        "彩蛋预告",
+        "背影"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/03759.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c19",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c19",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c19",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 152.902903,
+        "end": 159.367701,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
+      "prompt_available": true
+    },
+    {
+      "id": "alice-cg-c20",
+      "film_id": "alice-cg",
+      "case_id": "alice-cg-c20",
+      "title": "彩蛋让公主自己写食评",
+      "work": "好莱坞特效师休产假做CG小猫 Vlog｜第一集",
+      "source_range": {
+        "label": "02:39.368–02:49.962",
+        "note": "全片同轴，保留原混音",
+        "start": 159.367701,
+        "end": 169.961628
+      },
+      "purpose_ids": [
+        "fun",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "早餐段的称谓终于有了第一人称。最重要的一拍是睁眼时不写字，让观众先判断她改没改主意。"
+      },
+      "observation": "喂饭时先出现“有刁民要害朕”，闭眼写“严肃品鉴中”，睁眼时撤字，再改口。最后两次张嘴对应“好吃”“爱吃”。",
+      "understanding": "早餐段的称谓终于有了第一人称。最重要的一拍是睁眼时不写字，让观众先判断她改没改主意。",
+      "scene": "彩蛋让公主自己写食评",
+      "fun": "白色细字先居中再挪到脸旁。越到结尾句子越短，脸越大，字也越大。",
+      "visual_observations": {
+        "视觉风格": "白色细字先居中再挪到脸旁。越到结尾句子越短，脸越大，字也越大。",
+        "运动节奏": "喂饭时先出现“有刁民要害朕”，闭眼写“严肃品鉴中”，睁眼时撤字，再改口。最后两次张嘴对应“好吃”“爱吃”。",
+        "整体审美气质": "早餐段的称谓终于有了第一人称。最重要的一拍是睁眼时不写字，让观众先判断她改没改主意。",
+        "文字与图形设计": "白色细字先居中再挪到脸旁。越到结尾句子越短，脸越大，字也越大。",
+        "转场与画面衔接": "喂饭时先出现“有刁民要害朕”，闭眼写“严肃品鉴中”，睁眼时撤字，再改口。最后两次张嘴对应“好吃”“爱吃”。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "实拍反应与花字/空镜对切",
+        "轻松自嘲、喜剧与年轻综艺感",
+        "对举短词、判断符号与文字改写",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "可换用有相同动作关系的素材。白色细字先居中再挪到脸旁。越到结尾句子越短，脸越大，字也越大。"
+      },
+      "search_aliases": [
+        "公主食评",
+        "内心旁白",
+        "表情字幕",
+        "彩蛋"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/evidence/04018.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/alice-cg-c20",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/alice-cg.html#alice-cg-c20",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=alice-cg&case=alice-cg-c20",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/alice-cg/preview-web.mp4",
+        "start": 159.367701,
+        "end": 169.961628,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "原片 23.976 帧/秒，4106 帧。全片间隔取样、逐镜前后帧和重点连续帧核对。补入 29 处短切，含同位跳切、单帧过渡。真实截图按原帧序取自同帧率预览。",
+      "pending": "混音起音周期已测，配器和音效未听辨。",
       "prompt_available": true
     },
     {

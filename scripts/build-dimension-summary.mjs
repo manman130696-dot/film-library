@@ -249,6 +249,7 @@ for(const [id,{film:f,case:c}] of byCase){
  if(f.id==='boss-out'){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
  if(['ace-beijing','cat-king'].includes(f.id)){r.evidence=c.evidenceBasis;r.range='按源片时间戳与包装动作定位';r.pending='字体与缓动参数未核实，声音不分析。';r.editorialStatus='source_frames_reviewed';}
  if(f.id==='market-show'){r.evidence=c.evidenceBasis;r.range='按 24 帧源片定位，截图取自静音预览';r.pending='字体、缓动曲线未核实。仅分析视觉。';r.editorialStatus='source_frames_reviewed';if(c.noPrompt){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}
+ if(f.id==='alice-cg'){r.evidence=c.evidenceBasis||c.visual_annotations.evidenceBasis;r.range='全片同轴，保留原混音';r.pending='混音起音周期已测，配器和音效未听辨。';r.editorialStatus='source_frames_reviewed';if(c.adaptation_suggestion.startsWith('实拍')){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}
  records.push(r);
 }
 const rhythm=films.find(f=>f.id==='five-digit-rhythm');
