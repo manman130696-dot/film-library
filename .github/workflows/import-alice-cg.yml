@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify hashes and connect references
+      - name: Check every block and build the Alice entry
         run: |
           python3 - <<'PY'
           from pathlib import Path as P
@@ -30,7 +30,7 @@ jobs:
            out=[]
            for i,(n,sha) in enumerate(m[l]):
             p=s/f'{k}{i:02}';assert not p.is_symlink();b=p.read_bytes()
-            assert len(b)==n and h(b)==sha
+            assert len(b)==n and h(b)==sha, str(p)
             out.append(b)
            data=b''.join(out);assert h(data)==m[key];return data
           assert not root.exists() and not P('entries/alice-cg.json').exists()
@@ -72,7 +72,7 @@ jobs:
           subprocess.run(['node','scripts/check-creative-transfer.mjs','--pending'],check=True)
           idx=load('read/index.json')
           p=P('creative-transfer-data.js');d=json.loads(p.read_text().split('=',1)[1].strip().rstrip(';'))
-          d['sourceDigest']=idx['source_digest'];d['date']='2026-12-18'
+          d['source']='c064c39aef0f0c8a71d4ad9ccf8c40d4436d8d64';d['sourceDigest']=idx['source_digest'];d['date']='2026-12-18'
           d['coverage'].insert(0,dict(id='alice-cg',title=e['title'],count=20));d['cases']=patch['picks']+d['cases']
           p.write_text('window.CREATIVE_TRANSFER='+json.dumps(d,ensure_ascii=False,separators=(',',':'))+';\n')
           p=P('creative-transfer-extensions.js');head,raw=p.read_text().split('window.CREATIVE_EXTENSIONS =',1);d=json.loads(raw.strip().rstrip(';'))
