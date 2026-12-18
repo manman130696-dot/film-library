@@ -77,7 +77,7 @@ jobs:
               await p.locator('#next-shot').click();
               await p.waitForFunction(()=>Math.abs(document.querySelector('#film').currentTime-2.04371)<.03);
               console.log('393 units and next shot OK');
-              await p.locator('#search').fill('拆卡');
+              await p.locator('#search').fill('评级');
               assert.ok(await p.locator('#shot-list .shot').count()>0);
               await p.locator('#search').fill('no-match-3377');
               assert.equal(await p.locator('#shot-list .shot').count(),0);
@@ -114,6 +114,7 @@ jobs:
               assert.ok(await p.evaluate(()=>{const v=document.querySelector('#film');return v.videoWidth===640&&v.videoHeight===360&&v.played.start(0)<.1&&v.played.end(v.played.length-1)>947.55}));
               console.log('Playback to end',await p.evaluate(()=>{const v=document.querySelector('#film');return [v.played.start(0),v.played.end(0),document.querySelector('#current-id').textContent]}));
               console.log('Decoded audio bytes',await p.evaluate(()=>document.querySelector('#film').webkitAudioDecodedByteCount));
+              const errors=await tested;console.log('348 images tested',errors);assert.deepEqual(errors,[]);
               await p.goto(root+'index.html?video=card-price',{waitUntil:'domcontentloaded',timeout:90000});
               await p.waitForSelector('#detail-dialog[open]',{timeout:90000});
               await p.locator('[data-analysis="shots"]').click();
@@ -131,7 +132,6 @@ jobs:
               await p.locator('#replay').click();
               await p.waitForFunction(()=>{let v=document.querySelector('#filmPlayer');return v&&v.currentTime>=177&&v.currentTime<196.25&&!v.paused});
               console.log('Creative clip playback OK');
-              const errors=await tested;console.log('348 images tested',errors);assert.deepEqual(errors,[]);
               console.log('Creative link OK',await p.evaluate(()=>[document.querySelector('dialog[open]')?.textContent.includes('心算'),window.CREATIVE_TRANSFER.cases.filter(x=>x.filmId==='card-price').length]));
             }finally{await browser.close()}
           })().catch(e=>{console.error(e);process.exitCode=1});
