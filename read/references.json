@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "f8de73e3d40f3145444a7d646a49f12da4c0bfbb42fd67808139db9907d404d3",
+  "source_digest": "f84fb92d21b99f9c19f4f9b965ead5a6470542d37a01e9a30dd7ed25bb6384df",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 1237,
+  "entry_count": 1252,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,1277 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c01",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c01",
+      "title": "父亲｜回头的一刻，长出拳头",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "00:00.000–00:05.033",
+        "note": "全片同轴，保留原混音",
+        "start": 0,
+        "end": 5.033333
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "肩膀替观众认出力量，左下的车说明职业。看脸就能认人，看边角才读到身份。"
+      },
+      "observation": "镜头从车头跟到驾驶室旁，男人拿着纸回头。侧脸将停的一刻，黑线拳头、带刺肩甲、紫色名条和小货车同时切入。眼神和车间背景留在原处。",
+      "understanding": "肩膀替观众认出力量，左下的车说明职业。看脸就能认人，看边角才读到身份。",
+      "scene": "父亲｜回头的一刻，长出拳头",
+      "fun": "紫色竖排姓名压右，黑色外框套住实景，黄点沿衣襟往下排。标题贴边，拳头绕开眉眼。",
+      "visual_observations": {
+        "视觉风格": "紫色竖排姓名压右，黑色外框套住实景，黄点沿衣襟往下排。标题贴边，拳头绕开眉眼。",
+        "人物与物件造型": "镜头从车头跟到驾驶室旁，男人拿着纸回头。侧脸将停的一刻，黑线拳头、带刺肩甲、紫色名条和小货车同时切入。眼神和车间背景留在原处。",
+        "材质与纹理": "紫色竖排姓名压右，黑色外框套住实景，黄点沿衣襟往下排。标题贴边，拳头绕开眉眼。",
+        "配色": "紫色竖排姓名压右，黑色外框套住实景，黄点沿衣襟往下排。标题贴边，拳头绕开眉眼。",
+        "构图与空间": "紫色竖排姓名压右，黑色外框套住实景，黄点沿衣襟往下排。标题贴边，拳头绕开眉眼。",
+        "动效方式": "镜头从车头跟到驾驶室旁，男人拿着纸回头。侧脸将停的一刻，黑线拳头、带刺肩甲、紫色名条和小货车同时切入。眼神和车间背景留在原处。",
+        "运动节奏": "镜头从车头跟到驾驶室旁，男人拿着纸回头。侧脸将停的一刻，黑线拳头、带刺肩甲、紫色名条和小货车同时切入。眼神和车间背景留在原处。",
+        "文字与图形设计": "紫色竖排姓名压右，黑色外框套住实景，黄点沿衣襟往下排。标题贴边，拳头绕开眉眼。",
+        "转场与画面衔接": "镜头从车头跟到驾驶室旁，男人拿着纸回头。侧脸将停的一刻，黑线拳头、带刺肩甲、紫色名条和小货车同时切入。眼神和车间背景留在原处。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "线稿插画与符号化小人",
+        "纸张颗粒、笔刷与撕边网点",
+        "角色分色与信息图层级配色",
+        "主副分层、色块分区与竖向边栏",
+        "实拍联动与局部夸张变形",
+        "错峰进入 + 整组停读",
+        "身份、物件与价格标签",
+        "竖排文字与边栏/角标排版",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "紫色竖排姓名压右，黑色外框套住实景，黄点沿衣襟往下排。标题贴边，拳头绕开眉眼。"
+      },
+      "search_aliases": [
+        "漫画名片",
+        "父亲",
+        "手绘拳头",
+        "职业道具",
+        "人物定格",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/00098.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 0,
+        "end": 5.033333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c02",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c02",
+      "title": "黑白照片｜先认脸，再认出一群人",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "00:05.033–00:07.533",
+        "note": "全片同轴，保留原混音",
+        "start": 5.033333,
+        "end": 7.533333
+      },
+      "purpose_ids": [
+        "reveal",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先给认脸的时间，再给认关系的空间。最外一档补上群体规模。"
+      },
+      "observation": "黑白照片先裁到两张脸。5.70、5.80、5.90 秒连续放宽，最后才看见整排人、蹲姿与右边的手写题字。",
+      "understanding": "先给认脸的时间，再给认关系的空间。最外一档补上群体规模。",
+      "scene": "黑白照片｜先认脸，再认出一群人",
+      "fun": "黑白灰制服和旧建筑统一明度，斜放照片露出黑角。右边窄白墙上落竖字。",
+      "visual_observations": {
+        "视觉风格": "黑白灰制服和旧建筑统一明度，斜放照片露出黑角。右边窄白墙上落竖字。",
+        "配色": "黑白灰制服和旧建筑统一明度，斜放照片露出黑角。右边窄白墙上落竖字。",
+        "构图与空间": "黑白灰制服和旧建筑统一明度，斜放照片露出黑角。右边窄白墙上落竖字。",
+        "动效方式": "黑白照片先裁到两张脸。5.70、5.80、5.90 秒连续放宽，最后才看见整排人、蹲姿与右边的手写题字。",
+        "运动节奏": "黑白照片先裁到两张脸。5.70、5.80、5.90 秒连续放宽，最后才看见整排人、蹲姿与右边的手写题字。",
+        "整体审美气质": "先给认脸的时间，再给认关系的空间。最外一档补上群体规模。",
+        "文字与图形设计": "黑白灰制服和旧建筑统一明度，斜放照片露出黑角。右边窄白墙上落竖字。",
+        "转场与画面衔接": "黑白照片先裁到两张脸。5.70、5.80、5.90 秒连续放宽，最后才看见整排人、蹲姿与右边的手写题字。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "杂志画册与白边相册",
+        "黑白灰阶底 + 单色高亮",
+        "纵深透视与尺度缩放空间",
+        "虚拟画布推拉与层级缩放",
+        "镜内重复与逐次递进",
+        "克制高级与摄影杂志册页感",
+        "竖排文字与边栏/角标排版",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑白灰制服和旧建筑统一明度，斜放照片露出黑角。右边窄白墙上落竖字。"
+      },
+      "search_aliases": [
+        "分档拉远",
+        "照片补叙",
+        "黑白合照",
+        "延迟揭晓",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/00177.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 5.033333,
+        "end": 7.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c03",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c03",
+      "title": "母亲｜双臂张开，给标题腾出位置",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "00:07.533–00:14.133",
+        "note": "全片同轴，保留原混音",
+        "start": 7.533333,
+        "end": 14.133333
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "手臂撑起了版面的宽度。大字介绍人物，绕到肩膀的小字像她脑子里没说完的话。"
+      },
+      "observation": "从红色店面下移到队伍，女子挤到前面，双臂举平，张嘴朝镜头喊。动作达到最大幅度后，头顶徽章、左右字栏和思绪泡一同压上来。",
+      "understanding": "手臂撑起了版面的宽度。大字介绍人物，绕到肩膀的小字像她脑子里没说完的话。",
+      "scene": "母亲｜双臂张开，给标题腾出位置",
+      "fun": "豹纹与黑粉刷字挨在一起，左边是白底宣言，右边大名分两层，面部保留自然肤色。",
+      "visual_observations": {
+        "视觉风格": "豹纹与黑粉刷字挨在一起，左边是白底宣言，右边大名分两层，面部保留自然肤色。",
+        "材质与纹理": "豹纹与黑粉刷字挨在一起，左边是白底宣言，右边大名分两层，面部保留自然肤色。",
+        "配色": "豹纹与黑粉刷字挨在一起，左边是白底宣言，右边大名分两层，面部保留自然肤色。",
+        "构图与空间": "豹纹与黑粉刷字挨在一起，左边是白底宣言，右边大名分两层，面部保留自然肤色。",
+        "运动节奏": "从红色店面下移到队伍，女子挤到前面，双臂举平，张嘴朝镜头喊。动作达到最大幅度后，头顶徽章、左右字栏和思绪泡一同压上来。",
+        "整体审美气质": "手臂撑起了版面的宽度。大字介绍人物，绕到肩膀的小字像她脑子里没说完的话。",
+        "文字与图形设计": "豹纹与黑粉刷字挨在一起，左边是白底宣言，右边大名分两层，面部保留自然肤色。",
+        "镜头运动": "从红色店面下移到队伍，女子挤到前面，双臂举平，张嘴朝镜头喊。动作达到最大幅度后，头顶徽章、左右字栏和思绪泡一同压上来。",
+        "转场与画面衔接": "从红色店面下移到队伍，女子挤到前面，双臂举平，张嘴朝镜头喊。动作达到最大幅度后，头顶徽章、左右字栏和思绪泡一同压上来。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "纸张颗粒、笔刷与撕边网点",
+        "角色分色与信息图层级配色",
+        "主副分层、色块分区与竖向边栏",
+        "实拍反应与花字/空镜对切",
+        "轻松自嘲、喜剧与年轻综艺感",
+        "手写旁注与综艺趣味花字",
+        "跟拍、平移与俯仰缓移",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "豹纹与黑粉刷字挨在一起，左边是白底宣言，右边大名分两层，面部保留自然肤色。"
+      },
+      "search_aliases": [
+        "母亲",
+        "张臂定格",
+        "综艺花字",
+        "黑粉撞色",
+        "思绪泡",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/00381.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 7.533333,
+        "end": 14.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c04",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c04",
+      "title": "红衣合照｜用一根白线找回主角",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "00:14.133–00:16.633",
+        "note": "全片同轴，保留原混音",
+        "start": 14.133333,
+        "end": 16.633333
+      },
+      "purpose_ids": [
+        "introduce",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "人越多，原来的主角越难找。最后出现的线让观众能在群像中重新认出她。"
+      },
+      "observation": "红衣女子在局部正中，镜头逐档放宽，最后露出后排站立的人、统一红衣和左侧题字。一根浅色引线从文字指回前排。",
+      "understanding": "人越多，原来的主角越难找。最后出现的线让观众能在群像中重新认出她。",
+      "scene": "红衣合照｜用一根白线找回主角",
+      "fun": "深色照片上用红衣连成一块，白字沿左边斜排，细线朝中央伸出。",
+      "visual_observations": {
+        "视觉风格": "深色照片上用红衣连成一块，白字沿左边斜排，细线朝中央伸出。",
+        "配色": "深色照片上用红衣连成一块，白字沿左边斜排，细线朝中央伸出。",
+        "构图与空间": "深色照片上用红衣连成一块，白字沿左边斜排，细线朝中央伸出。",
+        "动效方式": "红衣女子在局部正中，镜头逐档放宽，最后露出后排站立的人、统一红衣和左侧题字。一根浅色引线从文字指回前排。",
+        "运动节奏": "红衣女子在局部正中，镜头逐档放宽，最后露出后排站立的人、统一红衣和左侧题字。一根浅色引线从文字指回前排。",
+        "文字与图形设计": "深色照片上用红衣连成一块，白字沿左边斜排，细线朝中央伸出。",
+        "光影处理": "深色照片上用红衣连成一块，白字沿左边斜排，细线朝中央伸出。",
+        "转场与画面衔接": "红衣女子在局部正中，镜头逐档放宽，最后露出后排站立的人、统一红衣和左侧题字。一根浅色引线从文字指回前排。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "杂志画册与白边相册",
+        "暗底/虚化实拍 + 高亮前景字图",
+        "纵深透视与尺度缩放空间",
+        "虚拟画布推拉与层级缩放",
+        "镜内重复与逐次递进",
+        "连线标注、局部放大与关系图",
+        "暗底高反差、剪影与发光图形",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "深色照片上用红衣连成一块，白字沿左边斜排，细线朝中央伸出。"
+      },
+      "search_aliases": [
+        "红衣合照",
+        "分档拉远",
+        "引线标注",
+        "群像定位",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/00450.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 14.133333,
+        "end": 16.633333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c05",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c05",
+      "title": "妹妹｜握车把的手变成猫爪",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "00:16.633–00:21.233",
+        "note": "全片同轴，保留原混音",
+        "start": 16.633333,
+        "end": 21.233333
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "双手本来就像两只伸出的爪，观众会把补画读成她自己的动作。"
+      },
+      "observation": "骑车女孩朝镜头靠近，握把的手向两侧打开。真人笑脸停住，手指外侧连出爪线，头顶长出猫耳，面颊添须，边上散开音符和色条。",
+      "understanding": "双手本来就像两只伸出的爪，观众会把补画读成她自己的动作。",
+      "scene": "妹妹｜握车把的手变成猫爪",
+      "fun": "粉色衣袖延续到爪线。青色身份块在左，黄黑姓名块在右，车把和脸保留中间的空隙。",
+      "visual_observations": {
+        "视觉风格": "粉色衣袖延续到爪线。青色身份块在左，黄黑姓名块在右，车把和脸保留中间的空隙。",
+        "人物与物件造型": "骑车女孩朝镜头靠近，握把的手向两侧打开。真人笑脸停住，手指外侧连出爪线，头顶长出猫耳，面颊添须，边上散开音符和色条。",
+        "配色": "粉色衣袖延续到爪线。青色身份块在左，黄黑姓名块在右，车把和脸保留中间的空隙。",
+        "构图与空间": "粉色衣袖延续到爪线。青色身份块在左，黄黑姓名块在右，车把和脸保留中间的空隙。",
+        "动效方式": "骑车女孩朝镜头靠近，握把的手向两侧打开。真人笑脸停住，手指外侧连出爪线，头顶长出猫耳，面颊添须，边上散开音符和色条。",
+        "整体审美气质": "双手本来就像两只伸出的爪，观众会把补画读成她自己的动作。",
+        "文字与图形设计": "粉色衣袖延续到爪线。青色身份块在左，黄黑姓名块在右，车把和脸保留中间的空隙。",
+        "转场与画面衔接": "骑车女孩朝镜头靠近，握把的手向两侧打开。真人笑脸停住，手指外侧连出爪线，头顶长出猫耳，面颊添须，边上散开音符和色条。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "线稿插画与符号化小人",
+        "高饱和撞色与活泼广告色",
+        "中心主体 + 四周环绕与引线标注",
+        "实拍联动与局部夸张变形",
+        "俏皮奇想与手工拼贴童趣",
+        "身份、物件与价格标签",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "粉色衣袖延续到爪线。青色身份块在左，黄黑姓名块在右，车把和脸保留中间的空隙。"
+      },
+      "search_aliases": [
+        "猫爪联想",
+        "握把",
+        "妹妹",
+        "猫耳",
+        "轮廓接画",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/00598.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c05",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c05",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c05",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 16.633333,
+        "end": 21.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c06",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c06",
+      "title": "合影里的秘密｜退开才看清她在和谁合照",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "00:21.233–00:23.733",
+        "note": "全片同轴，保留原混音",
+        "start": 21.233333,
+        "end": 23.733333
+      },
+      "purpose_ids": [
+        "reveal",
+        "fun"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "近裁让人先相信合照里有两个人。看到墙面和海报边缘，才明白她是怎样合影的。"
+      },
+      "observation": "照片先给女孩笑脸和两个手势，旁边只见下巴。画面分档退远，男人的脸、平面海报边界和箭头题字逐级露出来。",
+      "understanding": "近裁让人先相信合照里有两个人。看到墙面和海报边缘，才明白她是怎样合影的。",
+      "scene": "合影里的秘密｜退开才看清她在和谁合照",
+      "fun": "粉袖与暗色海报分出前后，题字放右上浅墙，箭头向左下，最外层留出斜黑边。",
+      "visual_observations": {
+        "视觉风格": "粉袖与暗色海报分出前后，题字放右上浅墙，箭头向左下，最外层留出斜黑边。",
+        "配色": "粉袖与暗色海报分出前后，题字放右上浅墙，箭头向左下，最外层留出斜黑边。",
+        "构图与空间": "粉袖与暗色海报分出前后，题字放右上浅墙，箭头向左下，最外层留出斜黑边。",
+        "动效方式": "照片先给女孩笑脸和两个手势，旁边只见下巴。画面分档退远，男人的脸、平面海报边界和箭头题字逐级露出来。",
+        "运动节奏": "照片先给女孩笑脸和两个手势，旁边只见下巴。画面分档退远，男人的脸、平面海报边界和箭头题字逐级露出来。",
+        "整体审美气质": "近裁让人先相信合照里有两个人。看到墙面和海报边缘，才明白她是怎样合影的。",
+        "文字与图形设计": "粉袖与暗色海报分出前后，题字放右上浅墙，箭头向左下，最外层留出斜黑边。",
+        "转场与画面衔接": "照片先给女孩笑脸和两个手势，旁边只见下巴。画面分档退远，男人的脸、平面海报边界和箭头题字逐级露出来。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "杂志画册与白边相册",
+        "低饱和大底 + 小面积焦点色",
+        "前中后景遮挡与框式构图",
+        "虚拟画布推拉与层级缩放",
+        "因果工序、提问比对与反转揭晓",
+        "轻松自嘲、喜剧与年轻综艺感",
+        "手写旁注与综艺趣味花字",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "粉袖与暗色海报分出前后，题字放右上浅墙，箭头向左下，最外层留出斜黑边。"
+      },
+      "search_aliases": [
+        "海报合影",
+        "延迟揭晓",
+        "分档拉远",
+        "合照反转",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/00663.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c06",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c06",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c06",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 21.233333,
+        "end": 23.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c07",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c07",
+      "title": "哥哥｜发型接出牛角，红衣接上名字",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "00:23.733–00:30.000",
+        "note": "全片同轴，保留原混音",
+        "start": 23.733333,
+        "end": 30
+      },
+      "purpose_ids": [
+        "introduce",
+        "fun"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "在颜色和轮廓上各接一次，观众会把夸张当作真人气势的延伸。"
+      },
+      "observation": "机台夹出的通道里，前景人物让开，红衣男子仰头转身。画面一停，头发两边接出角，额头加字，火焰围着肩膀，左侧红色大名与衣服连成一片。",
+      "understanding": "在颜色和轮廓上各接一次，观众会把夸张当作真人气势的延伸。",
+      "scene": "哥哥｜发型接出牛角，红衣接上名字",
+      "fun": "左大右小的竖栏以红黑米白为主，右下红刷横过画角，手写对白填进脑后空处。",
+      "visual_observations": {
+        "视觉风格": "左大右小的竖栏以红黑米白为主，右下红刷横过画角，手写对白填进脑后空处。",
+        "人物与物件造型": "机台夹出的通道里，前景人物让开，红衣男子仰头转身。画面一停，头发两边接出角，额头加字，火焰围着肩膀，左侧红色大名与衣服连成一片。",
+        "材质与纹理": "左大右小的竖栏以红黑米白为主，右下红刷横过画角，手写对白填进脑后空处。",
+        "配色": "左大右小的竖栏以红黑米白为主，右下红刷横过画角，手写对白填进脑后空处。",
+        "构图与空间": "左大右小的竖栏以红黑米白为主，右下红刷横过画角，手写对白填进脑后空处。",
+        "动效方式": "机台夹出的通道里，前景人物让开，红衣男子仰头转身。画面一停，头发两边接出角，额头加字，火焰围着肩膀，左侧红色大名与衣服连成一片。",
+        "文字与图形设计": "左大右小的竖栏以红黑米白为主，右下红刷横过画角，手写对白填进脑后空处。",
+        "转场与画面衔接": "机台夹出的通道里，前景人物让开，红衣男子仰头转身。画面一停，头发两边接出角，额头加字，火焰围着肩膀，左侧红色大名与衣服连成一片。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "高饱和波普与撞色广告",
+        "线稿插画与符号化小人",
+        "纸张颗粒、笔刷与撕边网点",
+        "角色分色与信息图层级配色",
+        "主副分层、色块分区与竖向边栏",
+        "实拍联动与局部夸张变形",
+        "手写旁注与综艺趣味花字",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "左大右小的竖栏以红黑米白为主，右下红刷横过画角，手写对白填进脑后空处。"
+      },
+      "search_aliases": [
+        "哥哥",
+        "牛角",
+        "服装取色",
+        "红黑笔刷",
+        "漫画名片",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/00854.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c07",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c07",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c07",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 23.733333,
+        "end": 30,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c08",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c08",
+      "title": "夜间合照｜黑底不动，队伍越退越大",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "00:30.000–00:32.733",
+        "note": "全片同轴，保留原混音",
+        "start": 30,
+        "end": 32.733333
+      },
+      "purpose_ids": [
+        "reveal",
+        "introduce"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "介绍人物、物品与地点"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先把领头的人记牢，再让队伍规模变成他的背景。最后一档的横幅补上集体身份。"
+      },
+      "observation": "夜间合影从中间三人开始，逐档显出两侧成员，再露地上横幅与头顶弧形字。黑底把照片边缘隐去。",
+      "understanding": "先把领头的人记牢，再让队伍规模变成他的背景。最后一档的横幅补上集体身份。",
+      "scene": "夜间合照｜黑底不动，队伍越退越大",
+      "fun": "闪光照亮脸部，暗背景与黑边融在一起，浅色弧字包住上沿，下沿给横幅。",
+      "visual_observations": {
+        "视觉风格": "闪光照亮脸部，暗背景与黑边融在一起，浅色弧字包住上沿，下沿给横幅。",
+        "配色": "闪光照亮脸部，暗背景与黑边融在一起，浅色弧字包住上沿，下沿给横幅。",
+        "构图与空间": "闪光照亮脸部，暗背景与黑边融在一起，浅色弧字包住上沿，下沿给横幅。",
+        "动效方式": "夜间合影从中间三人开始，逐档显出两侧成员，再露地上横幅与头顶弧形字。黑底把照片边缘隐去。",
+        "运动节奏": "夜间合影从中间三人开始，逐档显出两侧成员，再露地上横幅与头顶弧形字。黑底把照片边缘隐去。",
+        "文字与图形设计": "闪光照亮脸部，暗背景与黑边融在一起，浅色弧字包住上沿，下沿给横幅。",
+        "光影处理": "闪光照亮脸部，暗背景与黑边融在一起，浅色弧字包住上沿，下沿给横幅。",
+        "转场与画面衔接": "夜间合影从中间三人开始，逐档显出两侧成员，再露地上横幅与头顶弧形字。黑底把照片边缘隐去。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "杂志画册与白边相册",
+        "暗底/虚化实拍 + 高亮前景字图",
+        "纵深透视与尺度缩放空间",
+        "虚拟画布推拉与层级缩放",
+        "镜内重复与逐次递进",
+        "章节体系、列表导航与片名大字",
+        "暗底高反差、剪影与发光图形",
+        "缩放与容器进出转场"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "闪光照亮脸部，暗背景与黑边融在一起，浅色弧字包住上沿，下沿给横幅。"
+      },
+      "search_aliases": [
+        "夜间合照",
+        "分档拉远",
+        "弧形标题",
+        "群像规模",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/00926.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c08",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c08",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c08",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 30,
+        "end": 32.733333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c09",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c09",
+      "title": "从成年到童年｜侧脸叠到另一张脸上",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "00:36.233–00:39.967",
+        "note": "全片同轴，保留原混音",
+        "start": 36.233333,
+        "end": 39.966667
+      },
+      "purpose_ids": [
+        "compare",
+        "mood"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "相似的转头方向先交代人物关系，冷暖变化再把人带回童年。"
+      },
+      "observation": "白衣金发者回望，天空和口罩渐淡，暖色草地与红衣男孩的轮廓浮起。两张脸在画面中部短暂重叠。",
+      "understanding": "相似的转头方向先交代人物关系，冷暖变化再把人带回童年。",
+      "scene": "从成年到童年｜侧脸叠到另一张脸上",
+      "fun": "近脸占据左中，浅蓝与黄绿在过渡中互换，眼睛比衣服更早吸引注意。",
+      "visual_observations": {
+        "视觉风格": "近脸占据左中，浅蓝与黄绿在过渡中互换，眼睛比衣服更早吸引注意。",
+        "配色": "近脸占据左中，浅蓝与黄绿在过渡中互换，眼睛比衣服更早吸引注意。",
+        "构图与空间": "近脸占据左中，浅蓝与黄绿在过渡中互换，眼睛比衣服更早吸引注意。",
+        "整体审美气质": "相似的转头方向先交代人物关系，冷暖变化再把人带回童年。",
+        "转场与画面衔接": "白衣金发者回望，天空和口罩渐淡，暖色草地与红衣男孩的轮廓浮起。两张脸在画面中部短暂重叠。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "整体审美气质",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "自然生活与纪实实景",
+        "冷暖与明暗情绪对照",
+        "中心主体 + 四周环绕与引线标注",
+        "浪漫抒情与精致平面设计感",
+        "锚点保持、跨镜漂浮与匹配剪辑",
+        "漏光、色彩与模糊过渡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "近脸占据左中，浅蓝与黄绿在过渡中互换，眼睛比衣服更早吸引注意。"
+      },
+      "search_aliases": [
+        "回忆转场",
+        "侧脸叠化",
+        "童年",
+        "冷暖转换",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/01131.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c09",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c09",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c09",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 36.233333,
+        "end": 39.966667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": false
+    },
+    {
+      "id": "nanba-cards-c10",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c10",
+      "title": "两段奔跑｜童年与长大后的背影轮流接力",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "01:10.300–01:16.567",
+        "note": "全片同轴，保留原混音",
+        "start": 70.3,
+        "end": 76.566667
+      },
+      "purpose_ids": [
+        "compare",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众先跟着奔跑方向走，再发现地点和年龄换了。中间短切把两段人生接成一个决定。"
+      },
+      "observation": "红衣孩子沿草地向远处跑去，桥下的背影插进来。两边来回切换，跑者都在向一群人靠近，最后才完整留在桥下。",
+      "understanding": "观众先跟着奔跑方向走，再发现地点和年龄换了。中间短切把两段人生接成一个决定。",
+      "scene": "两段奔跑｜童年与长大后的背影轮流接力",
+      "fun": "暖褐色草地与青白桥洞交替，跑者都在中间偏下的位置，目标落在远处。",
+      "visual_observations": {
+        "视觉风格": "暖褐色草地与青白桥洞交替，跑者都在中间偏下的位置，目标落在远处。",
+        "配色": "暖褐色草地与青白桥洞交替，跑者都在中间偏下的位置，目标落在远处。",
+        "构图与空间": "暖褐色草地与青白桥洞交替，跑者都在中间偏下的位置，目标落在远处。",
+        "运动节奏": "红衣孩子沿草地向远处跑去，桥下的背影插进来。两边来回切换，跑者都在向一群人靠近，最后才完整留在桥下。",
+        "镜头运动": "红衣孩子沿草地向远处跑去，桥下的背影插进来。两边来回切换，跑者都在向一群人靠近，最后才完整留在桥下。",
+        "转场与画面衔接": "红衣孩子沿草地向远处跑去，桥下的背影插进来。两边来回切换，跑者都在向一群人靠近，最后才完整留在桥下。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "自然生活与纪实实景",
+        "冷暖与明暗情绪对照",
+        "纵深透视与尺度缩放空间",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "跟拍、平移与俯仰缓移",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "暖褐色草地与青白桥洞交替，跑者都在中间偏下的位置，目标落在远处。"
+      },
+      "search_aliases": [
+        "跨年龄接力",
+        "动作匹配",
+        "平行剪辑",
+        "跑步",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/02229.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c10",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c10",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c10",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 70.3,
+        "end": 76.566667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": false
+    },
+    {
+      "id": "nanba-cards-c11",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c11",
+      "title": "动作闪白｜让亮部吞掉动作交界",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "01:16.567–01:19.567",
+        "note": "全片同轴，保留原混音",
+        "start": 76.566667,
+        "end": 79.566667
+      },
+      "purpose_ids": [
+        "emphasize",
+        "mood"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "动作本身很密，明暗的突变让人更容易记住转折。白帧前后仍能对上人物方向。"
+      },
+      "observation": "桥下逆光中数次突然提亮，白光吞掉上半身细节，动作轮廓随即重新显出。换到立柱角度后，画面短暂再亮一次。",
+      "understanding": "动作本身很密，明暗的突变让人更容易记住转折。白帧前后仍能对上人物方向。",
+      "scene": "动作闪白｜让亮部吞掉动作交界",
+      "fun": "亮部沿桥洞出口扩张，深色剪影留在下方。部分曝光变化与原始拍摄的关系无法确认。",
+      "visual_observations": {
+        "视觉风格": "亮部沿桥洞出口扩张，深色剪影留在下方。部分曝光变化与原始拍摄的关系无法确认。",
+        "配色": "亮部沿桥洞出口扩张，深色剪影留在下方。部分曝光变化与原始拍摄的关系无法确认。",
+        "运动节奏": "桥下逆光中数次突然提亮，白光吞掉上半身细节，动作轮廓随即重新显出。换到立柱角度后，画面短暂再亮一次。",
+        "光影处理": "亮部沿桥洞出口扩张，深色剪影留在下方。部分曝光变化与原始拍摄的关系无法确认。",
+        "转场与画面衔接": "桥下逆光中数次突然提亮，白光吞掉上半身细节，动作轮廓随即重新显出。换到立柱角度后，画面短暂再亮一次。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "运动节奏",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗黑高对比与情绪影调",
+        "冷暖与明暗情绪对照",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "暗底高反差、剪影与发光图形",
+        "漏光、色彩与模糊过渡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "亮部沿桥洞出口扩张，深色剪影留在下方。部分曝光变化与原始拍摄的关系无法确认。"
+      },
+      "search_aliases": [
+        "逆光闪白",
+        "剪影",
+        "动作重音",
+        "亮部过渡",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/02311.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c11",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c11",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c11",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 76.566667,
+        "end": 79.566667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c12",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c12",
+      "title": "难破刚的第一张脸｜先让人看见眼神",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "01:25.267–01:28.200",
+        "note": "全片同轴，保留原混音",
+        "start": 85.266667,
+        "end": 88.2
+      },
+      "purpose_ids": [
+        "introduce",
+        "mood"
+      ],
+      "purpose_labels": [
+        "介绍人物、物品与地点",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "身份信息很多，表情线索却只留一双眼睛。观众顺着两边的字回到中央。"
+      },
+      "observation": "桥下人群散开后切到蒙面者的眼睛。暗脸定住，红黑姓名、地图、火焰和纵排校名同时围住，头顶横条横跨画面。",
+      "understanding": "身份信息很多，表情线索却只留一双眼睛。观众顺着两边的字回到中央。",
+      "scene": "难破刚的第一张脸｜先让人看见眼神",
+      "fun": "白色逆光接上白纸底，红字和黑刷集中在上沿，两边向下生长，眼睛所在的横带避开大字。",
+      "visual_observations": {
+        "视觉风格": "白色逆光接上白纸底，红字和黑刷集中在上沿，两边向下生长，眼睛所在的横带避开大字。",
+        "材质与纹理": "白色逆光接上白纸底，红字和黑刷集中在上沿，两边向下生长，眼睛所在的横带避开大字。",
+        "配色": "白色逆光接上白纸底，红字和黑刷集中在上沿，两边向下生长，眼睛所在的横带避开大字。",
+        "构图与空间": "白色逆光接上白纸底，红字和黑刷集中在上沿，两边向下生长，眼睛所在的横带避开大字。",
+        "运动节奏": "桥下人群散开后切到蒙面者的眼睛。暗脸定住，红黑姓名、地图、火焰和纵排校名同时围住，头顶横条横跨画面。",
+        "文字与图形设计": "白色逆光接上白纸底，红字和黑刷集中在上沿，两边向下生长，眼睛所在的横带避开大字。",
+        "光影处理": "白色逆光接上白纸底，红字和黑刷集中在上沿，两边向下生长，眼睛所在的横带避开大字。",
+        "转场与画面衔接": "桥下人群散开后切到蒙面者的眼睛。暗脸定住，红黑姓名、地图、火焰和纵排校名同时围住，头顶横条横跨画面。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "文字与图形设计",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "暗黑高对比与情绪影调",
+        "纸张颗粒、笔刷与撕边网点",
+        "冷暖与明暗情绪对照",
+        "中心主体 + 四周环绕与引线标注",
+        "实拍反应与花字/空镜对切",
+        "身份、物件与价格标签",
+        "暗底高反差、剪影与发光图形",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "白色逆光接上白纸底，红字和黑刷集中在上沿，两边向下生长，眼睛所在的横带避开大字。"
+      },
+      "search_aliases": [
+        "难破刚",
+        "逆光名片",
+        "肖像留白",
+        "红黑地图",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/02600.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c12",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c12",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c12",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 85.266667,
+        "end": 88.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c13",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c13",
+      "title": "樱花叠化｜从巨大黑影里走出白衣人",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "01:28.200–01:31.067",
+        "note": "全片同轴，保留原混音",
+        "start": 88.2,
+        "end": 91.066667
+      },
+      "purpose_ids": [
+        "mood",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一位置从脸部特写换成远处全身，人物在画面里突然变小，前一刻的压迫感也退去。"
+      },
+      "observation": "红黑名片逐渐透出樱花枝条。大脸的暗部仍在，白衣人先从画面下方浮现，随后暗影与旧字消失，留下花树下向前走的人。",
+      "understanding": "同一位置从脸部特写换成远处全身，人物在画面里突然变小，前一刻的压迫感也退去。",
+      "scene": "樱花叠化｜从巨大黑影里走出白衣人",
+      "fun": "黑影和白衣在纵轴上相叠，枝条先接住原先密集的文字区域，淡粉最终替代大红。",
+      "visual_observations": {
+        "配色": "黑影和白衣在纵轴上相叠，枝条先接住原先密集的文字区域，淡粉最终替代大红。",
+        "构图与空间": "黑影和白衣在纵轴上相叠，枝条先接住原先密集的文字区域，淡粉最终替代大红。",
+        "动效方式": "红黑名片逐渐透出樱花枝条。大脸的暗部仍在，白衣人先从画面下方浮现，随后暗影与旧字消失，留下花树下向前走的人。",
+        "整体审美气质": "同一位置从脸部特写换成远处全身，人物在画面里突然变小，前一刻的压迫感也退去。",
+        "光影处理": "黑影和白衣在纵轴上相叠，枝条先接住原先密集的文字区域，淡粉最终替代大红。",
+        "转场与画面衔接": "红黑名片逐渐透出樱花枝条。大脸的暗部仍在，白衣人先从画面下方浮现，随后暗影与旧字消失，留下花树下向前走的人。"
+      },
+      "dimensions": [
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "整体审美气质",
+        "光影处理",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "冷暖与明暗情绪对照",
+        "纵深透视与尺度缩放空间",
+        "前景锁定 + 背景动态切换",
+        "浪漫抒情与精致平面设计感",
+        "自然光影、逆光与氛围光晕",
+        "漏光、色彩与模糊过渡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑影和白衣在纵轴上相叠，枝条先接住原先密集的文字区域，淡粉最终替代大红。"
+      },
+      "search_aliases": [
+        "樱花叠化",
+        "尺度反差",
+        "名片退场",
+        "暗部显影",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/02668.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c13",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c13",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c13",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 88.2,
+        "end": 91.066667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c14",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c14",
+      "title": "同一条路｜两种造型交替走近",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "01:31.067–01:34.400",
+        "note": "全片同轴，保留原混音",
+        "start": 91.066667,
+        "end": 94.4
+      },
+      "purpose_ids": [
+        "compare",
+        "mood"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "地平线和步态给了稳定参照，观众会比较他在两个身份里怎么笑、怎样走路。"
+      },
+      "observation": "同一条河堤上，暖调背心和冷调黑校服交替出现。两次都向镜头走近，肩线、脸和路的消失点基本落在同一带。",
+      "understanding": "地平线和步态给了稳定参照，观众会比较他在两个身份里怎么笑、怎样走路。",
+      "scene": "同一条路｜两种造型交替走近",
+      "fun": "暖黄与冷青分开两种状态。道路居中，两边黄花和远处设施提供固定参照。",
+      "visual_observations": {
+        "视觉风格": "暖黄与冷青分开两种状态。道路居中，两边黄花和远处设施提供固定参照。",
+        "配色": "暖黄与冷青分开两种状态。道路居中，两边黄花和远处设施提供固定参照。",
+        "构图与空间": "暖黄与冷青分开两种状态。道路居中，两边黄花和远处设施提供固定参照。",
+        "运动节奏": "同一条河堤上，暖调背心和冷调黑校服交替出现。两次都向镜头走近，肩线、脸和路的消失点基本落在同一带。",
+        "转场与画面衔接": "同一条河堤上，暖调背心和冷调黑校服交替出现。两次都向镜头走近，肩线、脸和路的消失点基本落在同一带。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "自然生活与纪实实景",
+        "冷暖与明暗情绪对照",
+        "纵深透视与尺度缩放空间",
+        "动作快切、静态闪切与剪辑节奏对照",
+        "锚点保持、跨镜漂浮与匹配剪辑",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "暖黄与冷青分开两种状态。道路居中，两边黄花和远处设施提供固定参照。"
+      },
+      "search_aliases": [
+        "双重身份",
+        "同路换装",
+        "匹配剪辑",
+        "冷暖切换",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/02806.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c14",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c14",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c14",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 91.066667,
+        "end": 94.4,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": false
+    },
+    {
+      "id": "nanba-cards-c15",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c15",
+      "title": "难破刚的第二张脸｜同名换了一种愿望",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "01:34.400–01:37.233",
+        "note": "全片同轴，保留原混音",
+        "start": 94.4,
+        "end": 97.233333
+      },
+      "purpose_ids": [
+        "compare",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "比较差异",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "同一个名字，上一张卡写对外的威名，这一张给了他想要的普通青春。结尾继续走，让这个愿望回到日常。"
+      },
+      "observation": "黑校服男生走近时突然定住。脸颊画上红圈，手绘头发向外翻起，右侧一只大手托住竖排愿望，心形和花瓣绕到四周。整版撤去，男生继续走。",
+      "understanding": "同一个名字，上一张卡写对外的威名，这一张给了他想要的普通青春。结尾继续走，让这个愿望回到日常。",
+      "scene": "难破刚的第二张脸｜同名换了一种愿望",
+      "fun": "留住黑字和红名，把火焰与地图换成白手掌、粉花瓣和红心。脸部明亮，侧边图形比第一张更轻。",
+      "visual_observations": {
+        "视觉风格": "留住黑字和红名，把火焰与地图换成白手掌、粉花瓣和红心。脸部明亮，侧边图形比第一张更轻。",
+        "人物与物件造型": "黑校服男生走近时突然定住。脸颊画上红圈，手绘头发向外翻起，右侧一只大手托住竖排愿望，心形和花瓣绕到四周。整版撤去，男生继续走。",
+        "材质与纹理": "留住黑字和红名，把火焰与地图换成白手掌、粉花瓣和红心。脸部明亮，侧边图形比第一张更轻。",
+        "配色": "留住黑字和红名，把火焰与地图换成白手掌、粉花瓣和红心。脸部明亮，侧边图形比第一张更轻。",
+        "构图与空间": "留住黑字和红名，把火焰与地图换成白手掌、粉花瓣和红心。脸部明亮，侧边图形比第一张更轻。",
+        "动效方式": "黑校服男生走近时突然定住。脸颊画上红圈，手绘头发向外翻起，右侧一只大手托住竖排愿望，心形和花瓣绕到四周。整版撤去，男生继续走。",
+        "运动节奏": "黑校服男生走近时突然定住。脸颊画上红圈，手绘头发向外翻起，右侧一只大手托住竖排愿望，心形和花瓣绕到四周。整版撤去，男生继续走。",
+        "整体审美气质": "同一个名字，上一张卡写对外的威名，这一张给了他想要的普通青春。结尾继续走，让这个愿望回到日常。",
+        "文字与图形设计": "留住黑字和红名，把火焰与地图换成白手掌、粉花瓣和红心。脸部明亮，侧边图形比第一张更轻。",
+        "转场与画面衔接": "黑校服男生走近时突然定住。脸颊画上红圈，手绘头发向外翻起，右侧一只大手托住竖排愿望，心形和花瓣绕到四周。整版撤去，男生继续走。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "材质与纹理",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "线稿插画与符号化小人",
+        "纸张颗粒、笔刷与撕边网点",
+        "角色分色与信息图层级配色",
+        "中心主体 + 四周环绕与引线标注",
+        "实拍联动与局部夸张变形",
+        "因果工序、提问比对与反转揭晓",
+        "轻松自嘲、喜剧与年轻综艺感",
+        "手写旁注与综艺趣味花字",
+        "实拍与 B 镜/图文互转及叠化"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "留住黑字和红名，把火焰与地图换成白手掌、粉花瓣和红心。脸部明亮，侧边图形比第一张更轻。"
+      },
+      "search_aliases": [
+        "双面名片",
+        "普通青春",
+        "难破刚",
+        "漫画人物登场",
+        "反差",
+        "日式真人漫画化动效",
+        "日剧人物登场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/evidence/02885.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c15",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c15",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c15",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/preview-web.mp4",
+        "start": 94.4,
+        "end": 97.233333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
       "prompt_available": true
     },
     {

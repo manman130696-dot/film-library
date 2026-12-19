@@ -1628,6 +1628,96 @@ window.CREATIVE_EXTENSIONS = {
           "note": "保留与前页一致的字级，换掉价格单位就够了。"
         }
       ]
+    },
+    "nanba-cards-c01": {
+      "tags": [
+        "borrow",
+        "emotion"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "hidden",
+          "title": "厨师帽里有座山",
+          "idea": "厨师直起腰，帽子顶端延伸成山脊，沿山脊仔细看才发现那是每天早餐前要送完的路线。",
+          "note": "先让人看出帽子，再读出路线。"
+        }
+      ]
+    },
+    "nanba-cards-c04": {
+      "tags": [
+        "camera",
+        "emotion"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "audience",
+          "title": "请先找到合影的摄影师",
+          "idea": "合照中每个人都指向不同方向，指尖延长线汇合在玻璃上的倒影。",
+          "note": "倒影要能在手机上认出，再揭开提示。"
+        }
+      ]
+    },
+    "nanba-cards-c05": {
+      "tags": [
+        "borrow",
+        "camera"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "sound",
+          "title": "谁在偷吃节拍",
+          "idea": "架子鼓手手指像鸟嘴一开一合，停奏时让后台的一只木夹子接完最后几下。",
+          "note": "用相近的开合节奏建立联想。"
+        }
+      ]
+    },
+    "nanba-cards-c06": {
+      "tags": [
+        "twist",
+        "audience"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "emotion",
+          "title": "有人替他留着位置",
+          "idea": "老人在车厢里对着旁边微笑，退开才看清窗上贴着一张年轻时的双人合影。",
+          "note": "停在他和照片同时清楚的那一档，让情绪落下。"
+        }
+      ]
+    },
+    "nanba-cards-c10": {
+      "tags": [
+        "camera",
+        "emotion"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "hidden",
+          "title": "鞋带认出了接棒人",
+          "idea": "田径场里换了几代跑者，只有一段褪色的橙鞋带始终在同一侧摆动，最后被系到孩子的鞋上。",
+          "note": "中间别给鞋带特写，最后才把连接点说清。"
+        }
+      ]
+    },
+    "nanba-cards-c15": {
+      "tags": [
+        "emotion",
+        "twist"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "audience",
+          "title": "自己签发的证件",
+          "idea": "让观众先看家人给一个人写的头衔。结尾交还同一张卡，他划掉头衔，在背面画了一间想开的修车铺。",
+          "note": "把最后一笔留给本人，成片可用真实笔迹。"
+        }
+      ]
     }
   }
 };

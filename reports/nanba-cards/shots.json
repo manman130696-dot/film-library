@@ -1,0 +1,4015 @@
+{
+  "source": "preview-web.mp4",
+  "title": "日剧人物登场包装｜漫画名片与照片补叙",
+  "lang": "zh-CN",
+  "meta": {
+    "durationSeconds": 97.233333,
+    "fps": 30.0,
+    "width": 1920,
+    "height": 1080,
+    "aspect": 1.777778,
+    "codec": "h264",
+    "hasAudio": true,
+    "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+  },
+  "params": {
+    "threshold": 0.3,
+    "hz": 8.0,
+    "cutMethod": "ffmpeg-scene",
+    "motionMethod": "fredtalk-luma-delta-v2"
+  },
+  "seedCuts": [
+    2.533333,
+    5.033333,
+    5.7,
+    5.8,
+    5.9,
+    7.533333,
+    10.6,
+    11.633333,
+    14.133333,
+    14.8,
+    14.9,
+    16.633333,
+    21.233333,
+    21.9,
+    22.0,
+    22.1,
+    23.733333,
+    30.0,
+    32.733333,
+    36.233333,
+    39.966667,
+    41.233333,
+    44.5,
+    50.266667,
+    53.0,
+    65.266667,
+    68.2,
+    70.3,
+    73.0,
+    73.266667,
+    73.7,
+    73.833333,
+    74.066667,
+    74.3,
+    74.966667,
+    76.566667,
+    76.633333,
+    76.833333,
+    77.066667,
+    77.133333,
+    77.166667,
+    77.4,
+    77.7,
+    77.766667,
+    78.233333,
+    79.066667,
+    79.166667,
+    79.566667,
+    85.266667,
+    85.933333,
+    91.066667,
+    94.4,
+    96.9
+  ],
+  "manualCuts": [
+    18.733333,
+    27.5,
+    37.633333,
+    88.633333,
+    92.366667,
+    92.733333,
+    93.533333
+  ],
+  "removedCuts": [
+    5.7,
+    5.8,
+    5.9,
+    14.8,
+    14.9,
+    21.9,
+    22.0,
+    22.1,
+    76.566667,
+    76.633333,
+    77.066667,
+    77.133333,
+    77.166667,
+    77.7,
+    77.766667,
+    79.166667
+  ],
+  "cast": [
+    {
+      "portrait": "portraits/A.jpg",
+      "portraitTime": 2.4,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 690,
+          "y": 20,
+          "width": 690,
+          "height": 690
+        }
+      },
+      "id": "A",
+      "name": "父亲",
+      "note": "深色花衫、货车，配紫色名片。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/B.jpg",
+      "portraitTime": 11.5,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 635,
+          "y": 160,
+          "width": 545,
+          "height": 545
+        }
+      },
+      "id": "B",
+      "name": "母亲",
+      "note": "豹纹外套、粉色长裤，配黑粉名片。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/C.jpg",
+      "portraitTime": 18.65,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 715,
+          "y": 70,
+          "width": 510,
+          "height": 510
+        }
+      },
+      "id": "C",
+      "name": "妹妹",
+      "note": "骑车时戴上手绘猫耳，照片中穿粉色。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/D.jpg",
+      "portraitTime": 27.4,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 635,
+          "y": 70,
+          "width": 560,
+          "height": 560
+        }
+      },
+      "id": "D",
+      "name": "哥哥",
+      "note": "红外套与高发型，配红黑名片。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/E.jpg",
+      "portraitTime": 36.8,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 445,
+          "y": 0,
+          "width": 885,
+          "height": 885
+        }
+      },
+      "id": "E",
+      "name": "白衣形象",
+      "note": "金发、白外套、口罩。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/F.jpg",
+      "portraitTime": 39.0,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 345,
+          "y": 60,
+          "width": 705,
+          "height": 705
+        }
+      },
+      "id": "F",
+      "name": "童年男孩",
+      "note": "红色花衫，后来系白头带。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/G.jpg",
+      "portraitTime": 53.9,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 790,
+          "y": 0,
+          "width": 600,
+          "height": 600
+        }
+      },
+      "id": "G",
+      "name": "回忆中黑衣男子",
+      "note": "深色刺绣外套，在坡顶俯身。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/H.jpg",
+      "portraitTime": 60.5,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 840,
+          "y": 110,
+          "width": 600,
+          "height": 600
+        }
+      },
+      "id": "H",
+      "name": "回忆中粉衣女子",
+      "note": "粉色上衣，蹲下替男孩系头带。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/J.jpg",
+      "portraitTime": 85.6,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 465,
+          "y": 0,
+          "width": 950,
+          "height": 950
+        }
+      },
+      "id": "J",
+      "name": "背心形象",
+      "note": "背心造型与逆光剪影按段落关联，远处人群未逐人辨认。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/K.jpg",
+      "portraitTime": 94.0,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 660,
+          "y": 10,
+          "width": 590,
+          "height": 590
+        }
+      },
+      "id": "K",
+      "name": "校服形象",
+      "note": "黑发校服，和背心造型以同一姓名呼应。角色按视觉造型拆列。",
+      "entityType": "character"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "title": "男子拿着纸向车门走",
+      "start": 0.0,
+      "end": 2.533333,
+      "seconds": 2.533333,
+      "motion": 12.167,
+      "size": "medium",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "镜头从车头转向驾驶室，男人从背面转为侧脸。男子拿着纸向车门走，侧身回头。",
+      "fight": "男子拿着纸向车门走，侧身回头。",
+      "beats": [
+        [
+          "00:00.400",
+          "走向车头"
+        ],
+        [
+          "00:01.633",
+          "侧身"
+        ],
+        [
+          "00:02.500",
+          "回头末帧"
+        ]
+      ],
+      "cameraRead": "镜头从车头转向驾驶室，男人从背面转为侧脸。以人物和图形在画内的相对位移为准。",
+      "spatial": "镜头从车头转向驾驶室，男人从背面转为侧脸。紫色竖排姓名压右，黑色外框套住实景，黄点沿衣襟往下排。标题贴边，拳头绕开眉眼。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "在回头快到顶点时截住动作，把一件职业道具缩到角落，把一处身体轮廓画大。整版同时亮相，停到能读清姓名。",
+      "note": "父亲｜回头的一刻，长出拳头",
+      "rhythm": "hook",
+      "rhythmNote": "2.533 秒 · 肩膀替观众认出力量，左下的车说明职业。看脸就能认人，看边角才读到身份。",
+      "frames": {
+        "a": {
+          "src": "frames/S01a.jpg",
+          "time": 0.38,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 240,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 0.4,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.4,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.38,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S01b.jpg",
+          "time": 2.15,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1300,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 2.1666666666666665,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 2.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 2.15,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "title": "真人侧脸定住",
+      "start": 2.533333,
+      "end": 5.033333,
+      "seconds": 2.5,
+      "motion": 0.887,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "人物头部居中，左右空位分给拳头与姓名。真人侧脸定住，拳头、肩甲和竖排标题一起出现。",
+      "fight": "真人侧脸定住，拳头、肩甲和竖排标题一起出现。",
+      "beats": [
+        [
+          "00:02.533",
+          "整版落位"
+        ],
+        [
+          "00:03.267",
+          "拳与肩甲"
+        ],
+        [
+          "00:05.000",
+          "卡面尾"
+        ]
+      ],
+      "cameraRead": "人物头部居中，左右空位分给拳头与姓名。以人物和图形在画内的相对位移为准。",
+      "spatial": "人物头部居中，左右空位分给拳头与姓名。紫色竖排姓名压右，黑色外框套住实景，黄点沿衣襟往下排。标题贴边，拳头绕开眉眼。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "難破 勝",
+      "remake": "在回头快到顶点时截住动作，把一件职业道具缩到角落，把一处身体轮廓画大。整版同时亮相，停到能读清姓名。",
+      "note": "父亲｜回头的一刻，长出拳头",
+      "rhythm": "build",
+      "rhythmNote": "2.500 秒 · 肩膀替观众认出力量，左下的车说明职业。看脸就能认人，看边角才读到身份。",
+      "frames": {
+        "a": {
+          "src": "frames/S02a.jpg",
+          "time": 2.91,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1760,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 2.933333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 2.933333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 2.91,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S02b.jpg",
+          "time": 4.66,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 2800,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 4.666666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 4.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 4.66,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "title": "两侧同伴进入画面",
+      "start": 5.033333,
+      "end": 7.533333,
+      "seconds": 2.5,
+      "motion": 0.094,
+      "size": "medium",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "黑白照片由近脸逐档放宽至完整群像。两侧同伴进入画面，照片边缘和右侧题字一起显出。",
+      "fight": "两侧同伴进入画面，照片边缘和右侧题字一起显出。",
+      "beats": [
+        [
+          "00:05.033",
+          "切进局部"
+        ],
+        [
+          "00:05.667",
+          "近脸保持"
+        ],
+        [
+          "00:05.700",
+          "第一档"
+        ],
+        [
+          "00:05.800",
+          "第二档"
+        ],
+        [
+          "00:05.900",
+          "全幅定住"
+        ],
+        [
+          "00:07.300",
+          "右侧题字"
+        ]
+      ],
+      "cameraRead": "黑白照片由近脸逐档放宽至完整群像。以人物和图形在画内的相对位移为准。",
+      "spatial": "黑白照片由近脸逐档放宽至完整群像。黑白灰制服和旧建筑统一明度，斜放照片露出黑角。右边窄白墙上落竖字。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "千葉最強",
+      "remake": "选一张能从局部读出人物、从全幅读出关系的照片。依次切换清晰裁幅，最后一档再显字。没有新信息的中间档可以删掉。",
+      "note": "黑白照片｜先认脸，再认出一群人",
+      "rhythm": "build",
+      "rhythmNote": "2.500 秒 · 先给认脸的时间，再给认关系的空间。最外一档补上群体规模。",
+      "frames": {
+        "a": {
+          "src": "frames/S03a.jpg",
+          "time": 5.41,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 3260,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 5.433333333333334,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 5.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 5.41,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S03b.jpg",
+          "time": 7.16,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 4300,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 7.166666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 7.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 7.16,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "title": "队伍前的人让出位置",
+      "start": 7.533333,
+      "end": 10.6,
+      "seconds": 3.066667,
+      "motion": 11.772,
+      "size": "wide",
+      "category": "establishing",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "由店招落到门前队伍，沿着红色路锥接近。队伍前的人让出位置，豹纹女子从人群里向前挤。",
+      "fight": "队伍前的人让出位置，豹纹女子从人群里向前挤。",
+      "beats": [
+        [
+          "00:07.967",
+          "门头"
+        ],
+        [
+          "00:09.267",
+          "排队"
+        ]
+      ],
+      "cameraRead": "由店招落到门前队伍，沿着红色路锥接近。以人物和图形在画内的相对位移为准。",
+      "spatial": "由店招落到门前队伍，沿着红色路锥接近。豹纹与黑粉刷字挨在一起，左边是白底宣言，右边大名分两层，面部保留自然肤色。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "TIGER",
+      "remake": "挑四肢伸展最清楚的姿势，顺着手臂排标题。先让真人做完动作，版面落定后只保留一条可读的旁注。",
+      "note": "母亲｜双臂张开，给标题腾出位置",
+      "rhythm": "build",
+      "rhythmNote": "3.067 秒 · 手臂撑起了版面的宽度。大字介绍人物，绕到肩膀的小字像她脑子里没说完的话。",
+      "frames": {
+        "a": {
+          "src": "frames/S04a.jpg",
+          "time": 7.99,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 4800,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 8.0,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 8.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 7.99,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S04b.jpg",
+          "time": 10.14,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 6100,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 10.166666666666666,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 10.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 10.14,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "title": "女子一臂搭住旁人",
+      "start": 10.6,
+      "end": 11.633333,
+      "seconds": 1.033333,
+      "motion": 15.1,
+      "size": "medium",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "平视切近，排队的人向身后延伸。女子一臂搭住旁人，另一臂伸展开来。",
+      "fight": "女子一臂搭住旁人，另一臂伸展开来。",
+      "beats": [
+        [
+          "00:10.600",
+          "切近"
+        ],
+        [
+          "00:11.167",
+          "张臂"
+        ],
+        [
+          "00:11.600",
+          "实拍末帧"
+        ]
+      ],
+      "cameraRead": "平视切近，排队的人向身后延伸。以人物和图形在画内的相对位移为准。",
+      "spatial": "平视切近，排队的人向身后延伸。豹纹与黑粉刷字挨在一起，左边是白底宣言，右边大名分两层，面部保留自然肤色。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "挑四肢伸展最清楚的姿势，顺着手臂排标题。先让真人做完动作，版面落定后只保留一条可读的旁注。",
+      "note": "母亲｜双臂张开，给标题腾出位置",
+      "rhythm": "build",
+      "rhythmNote": "1.033 秒 · 手臂撑起了版面的宽度。大字介绍人物，绕到肩膀的小字像她脑子里没说完的话。",
+      "frames": {
+        "a": {
+          "src": "frames/S05a.jpg",
+          "time": 10.75,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 6460,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 10.766666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 10.766666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 10.75,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S05b.jpg",
+          "time": 11.48,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 6900,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 11.5,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 11.5,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 11.48,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "title": "人物张嘴停住",
+      "start": 11.633333,
+      "end": 14.133333,
+      "seconds": 2.5,
+      "motion": 0.463,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "靠近正面，双臂穿过文字下方。人物张嘴停住，徽章和黑粉标题压入版面。",
+      "fight": "人物张嘴停住，徽章和黑粉标题压入版面。",
+      "beats": [
+        [
+          "00:11.633",
+          "名片落下"
+        ],
+        [
+          "00:12.700",
+          "思绪线与粉字"
+        ],
+        [
+          "00:14.100",
+          "末态"
+        ]
+      ],
+      "cameraRead": "靠近正面，双臂穿过文字下方。以人物和图形在画内的相对位移为准。",
+      "spatial": "靠近正面，双臂穿过文字下方。豹纹与黑粉刷字挨在一起，左边是白底宣言，右边大名分两层，面部保留自然肤色。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "難破 ナオミ",
+      "remake": "挑四肢伸展最清楚的姿势，顺着手臂排标题。先让真人做完动作，版面落定后只保留一条可读的旁注。",
+      "note": "母亲｜双臂张开，给标题腾出位置",
+      "rhythm": "build",
+      "rhythmNote": "2.500 秒 · 手臂撑起了版面的宽度。大字介绍人物，绕到肩膀的小字像她脑子里没说完的话。",
+      "frames": {
+        "a": {
+          "src": "frames/S06a.jpg",
+          "time": 12.01,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 7220,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 12.033333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 12.033333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 12.01,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S06b.jpg",
+          "time": 13.76,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 8260,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 13.766666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 13.766666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 13.76,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "title": "照片逐次缩小",
+      "start": 14.133333,
+      "end": 16.633333,
+      "seconds": 2.5,
+      "motion": 0.151,
+      "size": "medium",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B"
+      ],
+      "principalSubjects": [
+        "B"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "B": "主要"
+      },
+      "frame": "红衣照片从前排面孔跳到完整队形。照片逐次缩小，白线从题字指回前排。",
+      "fight": "照片逐次缩小，白线从题字指回前排。",
+      "beats": [
+        [
+          "00:14.133",
+          "三人局部"
+        ],
+        [
+          "00:14.767",
+          "第一档末"
+        ],
+        [
+          "00:14.800",
+          "扩至半身"
+        ],
+        [
+          "00:14.900",
+          "更多同伴"
+        ],
+        [
+          "00:15.000",
+          "全图与引线"
+        ],
+        [
+          "00:16.533",
+          "合照停留"
+        ]
+      ],
+      "cameraRead": "红衣照片从前排面孔跳到完整队形。以人物和图形在画内的相对位移为准。",
+      "spatial": "红衣照片从前排面孔跳到完整队形。深色照片上用红衣连成一块，白字沿左边斜排，细线朝中央伸出。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "先裁到主角的眼神，再放宽到队形。若同色服装让人混淆，在最宽一档加一根引线，仅指向一个人。",
+      "note": "红衣合照｜用一根白线找回主角",
+      "rhythm": "build",
+      "rhythmNote": "2.500 秒 · 人越多，原来的主角越难找。最后出现的线让观众能在群像中重新认出她。",
+      "frames": {
+        "a": {
+          "src": "frames/S07a.jpg",
+          "time": 14.51,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 8720,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 14.533333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 14.533333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 14.51,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S07b.jpg",
+          "time": 16.26,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 9760,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 16.266666666666666,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 16.266666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 16.26,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S08",
+      "title": "女孩握着车把骑来",
+      "start": 16.633333,
+      "end": 18.733333,
+      "seconds": 2.1,
+      "motion": 13.938,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "C"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要"
+      },
+      "frame": "道路纵深居中，人物从远处向镜头靠近。女孩握着车把骑来，笑着偏头。",
+      "fight": "女孩握着车把骑来，笑着偏头。",
+      "beats": [
+        [
+          "00:17.133",
+          "迎面骑近"
+        ],
+        [
+          "00:18.233",
+          "张开手臂"
+        ],
+        [
+          "00:18.700",
+          "定格前"
+        ]
+      ],
+      "cameraRead": "道路纵深居中，人物从远处向镜头靠近。以人物和图形在画内的相对位移为准。",
+      "spatial": "道路纵深居中，人物从远处向镜头靠近。粉色衣袖延续到爪线。青色身份块在左，黄黑姓名块在右，车把和脸保留中间的空隙。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "先检查手势与轮廓是否容易辨认。挑一个和动作相像的动物特征，从指尖接线。近景裁掉手时，改用耳尖或眼神表达。",
+      "note": "妹妹｜握车把的手变成猫爪",
+      "rhythm": "build",
+      "rhythmNote": "2.100 秒 · 双手本来就像两只伸出的爪，观众会把补画读成她自己的动作。",
+      "frames": {
+        "a": {
+          "src": "frames/S08a.jpg",
+          "time": 16.95,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 10180,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 16.966666666666665,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 16.966666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 16.95,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S08b.jpg",
+          "time": 18.42,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 11060,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 18.433333333333334,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 18.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 18.42,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S09",
+      "title": "握把的手上添出爪线",
+      "start": 18.733333,
+      "end": 21.233333,
+      "seconds": 2.5,
+      "motion": 0.746,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "C"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要"
+      },
+      "frame": "手和头部分居上下，标题在脸的两侧。握把的手上添出爪线，耳尖和胡须包住表情。",
+      "fight": "握把的手上添出爪线，耳尖和胡须包住表情。",
+      "beats": [
+        [
+          "00:18.733",
+          "爪与耳朵"
+        ],
+        [
+          "00:19.933",
+          "姓名条"
+        ],
+        [
+          "00:21.200",
+          "卡面末"
+        ]
+      ],
+      "cameraRead": "手和头部分居上下，标题在脸的两侧。以人物和图形在画内的相对位移为准。",
+      "spatial": "手和头部分居上下，标题在脸的两侧。粉色衣袖延续到爪线。青色身份块在左，黄黑姓名块在右，车把和脸保留中间的空隙。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "妹・難破 吟子",
+      "remake": "先检查手势与轮廓是否容易辨认。挑一个和动作相像的动物特征，从指尖接线。近景裁掉手时，改用耳尖或眼神表达。",
+      "note": "妹妹｜握车把的手变成猫爪",
+      "rhythm": "build",
+      "rhythmNote": "2.500 秒 · 双手本来就像两只伸出的爪，观众会把补画读成她自己的动作。",
+      "frames": {
+        "a": {
+          "src": "frames/S09a.jpg",
+          "time": 19.11,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 11480,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 19.133333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 19.133333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 19.11,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S09b.jpg",
+          "time": 20.86,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 12520,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 20.866666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 20.866666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 20.86,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S10",
+      "title": "两个手势先入眼",
+      "start": 21.233333,
+      "end": 23.733333,
+      "seconds": 2.5,
+      "motion": 0.128,
+      "size": "medium",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "C"
+      ],
+      "principalSubjects": [
+        "C"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "C": "主要"
+      },
+      "frame": "粉衣照片由近及远，最后露出黑边。两个手势先入眼，后方海报和右上题字逐档露出。",
+      "fight": "两个手势先入眼，后方海报和右上题字逐档露出。",
+      "beats": [
+        [
+          "00:21.233",
+          "贴脸双手"
+        ],
+        [
+          "00:21.867",
+          "近照停读"
+        ],
+        [
+          "00:21.900",
+          "露出下巴"
+        ],
+        [
+          "00:22.000",
+          "露出海报"
+        ],
+        [
+          "00:22.100",
+          "箭头与题字"
+        ],
+        [
+          "00:23.533",
+          "斜放全图"
+        ]
+      ],
+      "cameraRead": "粉衣照片由近及远，最后露出黑边。以人物和图形在画内的相对位移为准。",
+      "spatial": "粉衣照片由近及远，最后露出黑边。粉袖与暗色海报分出前后，题字放右上浅墙，箭头向左下，最外层留出斜黑边。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "イケオジ大好き",
+      "remake": "把能改变答案的边缘藏在首幅外。先让观众形成判断，再切宽露出证据。若手机上看不清海报边，宁可放大边缘也别先加解释。",
+      "note": "合影里的秘密｜退开才看清她在和谁合照",
+      "rhythm": "build",
+      "rhythmNote": "2.500 秒 · 近裁让人先相信合照里有两个人。看到墙面和海报边缘，才明白她是怎样合影的。",
+      "frames": {
+        "a": {
+          "src": "frames/S10a.jpg",
+          "time": 21.61,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 12980,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 21.633333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 21.633333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 21.61,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S10b.jpg",
+          "time": 23.36,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 14020,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 23.366666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 23.366666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 23.36,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S11",
+      "title": "豹纹女子让开",
+      "start": 23.733333,
+      "end": 27.5,
+      "seconds": 3.766667,
+      "motion": 26.888,
+      "size": "medium",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "D",
+        "B"
+      ],
+      "principalSubjects": [
+        "D"
+      ],
+      "backgroundSubjects": [
+        "B"
+      ],
+      "castPresence": {
+        "D": "主要",
+        "B": "背景或边缘"
+      },
+      "frame": "机台形成向内收拢的走廊，画面逼近红衣人物。豹纹女子让开，红衣男子转身抬高下巴。",
+      "fight": "豹纹女子让开，红衣男子转身抬高下巴。",
+      "beats": [
+        [
+          "00:24.600",
+          "过道远景"
+        ],
+        [
+          "00:26.367",
+          "人物让位"
+        ],
+        [
+          "00:27.200",
+          "靠近红衣"
+        ],
+        [
+          "00:27.467",
+          "最后实拍"
+        ]
+      ],
+      "cameraRead": "机台形成向内收拢的走廊，画面逼近红衣人物。以人物和图形在画内的相对位移为准。",
+      "spatial": "机台形成向内收拢的走廊，画面逼近红衣人物。左大右小的竖栏以红黑米白为主，右下红刷横过画角，手写对白填进脑后空处。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "选择发型、帽沿或衣领的单一特征往外画。取服装主色做最大字块。动作够强时直接切入完稿，省去逐字弹跳。",
+      "note": "哥哥｜发型接出牛角，红衣接上名字",
+      "rhythm": "build",
+      "rhythmNote": "3.767 秒 · 在颜色和轮廓上各接一次，观众会把夸张当作真人气势的延伸。",
+      "frames": {
+        "a": {
+          "src": "frames/S11a.jpg",
+          "time": 24.3,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 14580,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 24.3,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 24.3,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 24.3,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S11b.jpg",
+          "time": 26.93,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 16160,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 26.933333333333334,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 26.933333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 26.93,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S12",
+      "title": "发型上补出牛角",
+      "start": 27.5,
+      "end": 30.0,
+      "seconds": 2.5,
+      "motion": 0.689,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "D"
+      ],
+      "principalSubjects": [
+        "D"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "D": "主要"
+      },
+      "frame": "将脸留在正中，两边字栏一粗一细。发型上补出牛角，红色刷字贴近衣服。",
+      "fight": "发型上补出牛角，红色刷字贴近衣服。",
+      "beats": [
+        [
+          "00:27.500",
+          "角与题字"
+        ],
+        [
+          "00:28.467",
+          "火焰"
+        ],
+        [
+          "00:29.967",
+          "卡面尾"
+        ]
+      ],
+      "cameraRead": "将脸留在正中，两边字栏一粗一细。以人物和图形在画内的相对位移为准。",
+      "spatial": "将脸留在正中，两边字栏一粗一细。左大右小的竖栏以红黑米白为主，右下红刷横过画角，手写对白填进脑后空处。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "難破 猛",
+      "remake": "选择发型、帽沿或衣领的单一特征往外画。取服装主色做最大字块。动作够强时直接切入完稿，省去逐字弹跳。",
+      "note": "哥哥｜发型接出牛角，红衣接上名字",
+      "rhythm": "build",
+      "rhythmNote": "2.500 秒 · 在颜色和轮廓上各接一次，观众会把夸张当作真人气势的延伸。",
+      "frames": {
+        "a": {
+          "src": "frames/S12a.jpg",
+          "time": 27.88,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 16740,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 27.9,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 27.9,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 27.88,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S12b.jpg",
+          "time": 29.62,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 17780,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 29.633333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 29.633333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 29.62,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S13",
+      "title": "暗处同伴逐档现身",
+      "start": 30.0,
+      "end": 32.733333,
+      "seconds": 2.733333,
+      "motion": 0.091,
+      "size": "medium",
+      "category": "insert",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "D"
+      ],
+      "principalSubjects": [
+        "D"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "D": "主要"
+      },
+      "frame": "夜照从三张脸扩大到整个队伍。暗处同伴逐档现身，最后露出横幅和弧形字。",
+      "fight": "暗处同伴逐档现身，最后露出横幅和弧形字。",
+      "beats": [
+        [
+          "00:30.000",
+          "近脸"
+        ],
+        [
+          "00:30.633",
+          "近景尾"
+        ],
+        [
+          "00:30.667",
+          "露出同伴"
+        ],
+        [
+          "00:30.767",
+          "第二档"
+        ],
+        [
+          "00:30.867",
+          "全队"
+        ],
+        [
+          "00:32.367",
+          "上方弧形字"
+        ]
+      ],
+      "cameraRead": "夜照从三张脸扩大到整个队伍。以人物和图形在画内的相对位移为准。",
+      "spatial": "夜照从三张脸扩大到整个队伍。闪光照亮脸部，暗背景与黑边融在一起，浅色弧字包住上沿，下沿给横幅。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "把主角的脸留在相近位置，依队伍和地面道具分档放宽。黑场里先校准人脸亮度，标题等队形展开再出现。",
+      "note": "夜间合照｜黑底不动，队伍越退越大",
+      "rhythm": "build",
+      "rhythmNote": "2.733 秒 · 先把领头的人记牢，再让队伍规模变成他的背景。最后一档的横幅补上集体身份。",
+      "frames": {
+        "a": {
+          "src": "frames/S13a.jpg",
+          "time": 30.41,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 18260,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 30.433333333333334,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 30.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 30.41,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S13b.jpg",
+          "time": 32.32,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 19400,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 32.333333333333336,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 32.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 32.32,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S14",
+      "title": "金发男子走过树下",
+      "start": 32.733333,
+      "end": 36.233333,
+      "seconds": 3.5,
+      "motion": 21.357,
+      "size": "wide",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "E"
+      ],
+      "principalSubjects": [
+        "E"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "E": "主要"
+      },
+      "frame": "侧面中远景，镜头横向跟随白衣人物。金发男子走过树下，转过头去看远处。",
+      "fight": "金发男子走过树下，转过头去看远处。",
+      "beats": [
+        [
+          "00:32.733",
+          "金发男子走过树下，转过头去看远处"
+        ]
+      ],
+      "cameraRead": "侧面中远景，镜头横向跟随白衣人物。金发男子走过树下，转过头去看远处。",
+      "spatial": "侧面中远景，镜头横向跟随白衣人物。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍过渡，保留原动作与视线。",
+      "note": "实拍衔接",
+      "rhythm": "build",
+      "rhythmNote": "3.500 秒 · 金发男子走过树下，转过头去看远处",
+      "frames": {
+        "a": {
+          "src": "frames/S14a.jpg",
+          "time": 33.26,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 19960,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 33.266666666666666,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 33.266666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 33.26,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S14b.jpg",
+          "time": 35.71,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 21440,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 35.733333333333334,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 35.733333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 35.71,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S15",
+      "title": "男子扭头看向侧方",
+      "start": 36.233333,
+      "end": 37.633333,
+      "seconds": 1.4,
+      "motion": 14.595,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "E"
+      ],
+      "principalSubjects": [
+        "E"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "E": "主要"
+      },
+      "frame": "低角度近脸，口罩对着镜头，天空压亮。男子扭头看向侧方，脸部逐渐与草地重叠。",
+      "fight": "男子扭头看向侧方，脸部逐渐与草地重叠。",
+      "beats": [
+        [
+          "00:36.667",
+          "回头"
+        ],
+        [
+          "00:37.300",
+          "叠化起"
+        ],
+        [
+          "00:37.500",
+          "双重轮廓"
+        ]
+      ],
+      "cameraRead": "低角度近脸，口罩对着镜头，天空压亮。以人物和图形在画内的相对位移为准。",
+      "spatial": "低角度近脸，口罩对着镜头，天空压亮。近脸占据左中，浅蓝与黄绿在过渡中互换，眼睛比衣服更早吸引注意。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍衔接。选两次方向相近的回望，让视线对齐后再叠化。重影时间以能认清后一张脸为准。",
+      "note": "从成年到童年｜侧脸叠到另一张脸上",
+      "rhythm": "build",
+      "rhythmNote": "1.400 秒 · 相似的转头方向先交代人物关系，冷暖变化再把人带回童年。",
+      "frames": {
+        "a": {
+          "src": "frames/S15a.jpg",
+          "time": 36.44,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 21880,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 36.46666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 36.466666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 36.44,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S15b.jpg",
+          "time": 37.42,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 22460,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 37.43333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 37.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 37.42,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S16",
+      "title": "男孩抬头",
+      "start": 37.633333,
+      "end": 39.966667,
+      "seconds": 2.333334,
+      "motion": 15.746,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "dissolve",
+      "subjects": [
+        "F"
+      ],
+      "principalSubjects": [
+        "F"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要"
+      },
+      "frame": "两张脸交叠后转入童年，男孩在左侧。男孩抬头，画面右边伸来两只手搭住肩膀。",
+      "fight": "男孩抬头，画面右边伸来两只手搭住肩膀。",
+      "beats": [
+        [
+          "00:37.700",
+          "童年占优"
+        ],
+        [
+          "00:37.967",
+          "男孩"
+        ],
+        [
+          "00:38.833",
+          "手搭肩"
+        ]
+      ],
+      "cameraRead": "两张脸交叠后转入童年，男孩在左侧。以人物和图形在画内的相对位移为准。",
+      "spatial": "两张脸交叠后转入童年，男孩在左侧。近脸占据左中，浅蓝与黄绿在过渡中互换，眼睛比衣服更早吸引注意。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍衔接。选两次方向相近的回望，让视线对齐后再叠化。重影时间以能认清后一张脸为准。",
+      "note": "从成年到童年｜侧脸叠到另一张脸上",
+      "rhythm": "build",
+      "rhythmNote": "2.333 秒 · 相似的转头方向先交代人物关系，冷暖变化再把人带回童年。",
+      "frames": {
+        "a": {
+          "src": "frames/S16a.jpg",
+          "time": 37.98,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 22800,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 38.0,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 38.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 37.98,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S16b.jpg",
+          "time": 39.62,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 23780,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 39.63333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 39.633333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 39.62,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S17",
+      "title": "红衣男孩落到草地上",
+      "start": 39.966667,
+      "end": 41.233333,
+      "seconds": 1.266666,
+      "motion": 16.228,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "F"
+      ],
+      "principalSubjects": [
+        "F"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要"
+      },
+      "frame": "视线贴近草地，身体从画外倒入。红衣男孩落到草地上，侧转身体。",
+      "fight": "红衣男孩落到草地上，侧转身体。",
+      "beats": [
+        [
+          "00:39.967",
+          "红衣男孩落到草地上，侧转身体"
+        ]
+      ],
+      "cameraRead": "视线贴近草地，身体从画外倒入。红衣男孩落到草地上，侧转身体。",
+      "spatial": "视线贴近草地，身体从画外倒入。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍过渡，保留原动作与视线。",
+      "note": "实拍衔接",
+      "rhythm": "build",
+      "rhythmNote": "1.267 秒 · 红衣男孩落到草地上，侧转身体",
+      "frames": {
+        "a": {
+          "src": "frames/S17a.jpg",
+          "time": 40.16,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 24100,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 40.166666666666664,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 40.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 40.16,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S17b.jpg",
+          "time": 41.04,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 24640,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 41.06666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 41.066666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 41.04,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S18",
+      "title": "其他孩子朝滑梯方向跑去",
+      "start": 41.233333,
+      "end": 44.5,
+      "seconds": 3.266667,
+      "motion": 8.513,
+      "size": "wide",
+      "category": "establishing",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "F"
+      ],
+      "principalSubjects": [
+        "F"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要"
+      },
+      "frame": "远处树枝横跨全景，右侧滑梯提供方位。其他孩子朝滑梯方向跑去，男孩留在草地上。",
+      "fight": "其他孩子朝滑梯方向跑去，男孩留在草地上。",
+      "beats": [
+        [
+          "00:41.233",
+          "其他孩子朝滑梯方向跑去，男孩留在草地上"
+        ]
+      ],
+      "cameraRead": "远处树枝横跨全景，右侧滑梯提供方位。其他孩子朝滑梯方向跑去，男孩留在草地上。",
+      "spatial": "远处树枝横跨全景，右侧滑梯提供方位。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍过渡，保留原动作与视线。",
+      "note": "实拍衔接",
+      "rhythm": "build",
+      "rhythmNote": "3.267 秒 · 其他孩子朝滑梯方向跑去，男孩留在草地上",
+      "frames": {
+        "a": {
+          "src": "frames/S18a.jpg",
+          "time": 41.72,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 25040,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 41.733333333333334,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 41.733333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 41.72,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S18b.jpg",
+          "time": 44.01,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 26420,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 44.03333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 44.033333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 44.01,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S19",
+      "title": "男孩站在两位成人的视线交会处",
+      "start": 44.5,
+      "end": 50.266667,
+      "seconds": 5.766667,
+      "motion": 0.488,
+      "size": "wide",
+      "category": "establishing",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "F",
+        "G",
+        "H"
+      ],
+      "principalSubjects": [
+        "F",
+        "G",
+        "H"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要",
+        "G": "主要",
+        "H": "主要"
+      },
+      "frame": "低处越过草坡远看三人，太阳靠右。男孩站在两位成人的视线交会处，三人停下交谈。",
+      "fight": "男孩站在两位成人的视线交会处，三人停下交谈。",
+      "beats": [
+        [
+          "00:44.500",
+          "男孩站在两位成人的视线交会处，三人停下交谈"
+        ]
+      ],
+      "cameraRead": "低处越过草坡远看三人，太阳靠右。男孩站在两位成人的视线交会处，三人停下交谈。",
+      "spatial": "低处越过草坡远看三人，太阳靠右。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍过渡，保留原动作与视线。",
+      "note": "实拍衔接",
+      "rhythm": "build",
+      "rhythmNote": "5.767 秒 · 男孩站在两位成人的视线交会处，三人停下交谈",
+      "frames": {
+        "a": {
+          "src": "frames/S19a.jpg",
+          "time": 45.37,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 27240,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 45.4,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 45.4,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 45.37,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S19b.jpg",
+          "time": 49.4,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 29640,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 49.4,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 49.4,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 49.4,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S20",
+      "title": "男孩抬头",
+      "start": 50.266667,
+      "end": 53.0,
+      "seconds": 2.733333,
+      "motion": 1.194,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "F",
+        "G",
+        "H"
+      ],
+      "principalSubjects": [
+        "F",
+        "G",
+        "H"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要",
+        "G": "主要",
+        "H": "主要"
+      },
+      "frame": "收近到三人，孩子在左，成人在右。男孩抬头，两位成人低头看他。",
+      "fight": "男孩抬头，两位成人低头看他。",
+      "beats": [
+        [
+          "00:50.267",
+          "男孩抬头，两位成人低头看他"
+        ]
+      ],
+      "cameraRead": "收近到三人，孩子在左，成人在右。男孩抬头，两位成人低头看他。",
+      "spatial": "收近到三人，孩子在左，成人在右。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍过渡，保留原动作与视线。",
+      "note": "实拍衔接",
+      "rhythm": "build",
+      "rhythmNote": "2.733 秒 · 男孩抬头，两位成人低头看他",
+      "frames": {
+        "a": {
+          "src": "frames/S20a.jpg",
+          "time": 50.68,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 30420,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 50.7,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 50.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 50.68,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S20b.jpg",
+          "time": 52.59,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 31560,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 52.6,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 52.6,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 52.59,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S21",
+      "title": "男人俯身说话",
+      "start": 53.0,
+      "end": 65.266667,
+      "seconds": 12.266667,
+      "motion": 4.625,
+      "size": "close",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "F",
+        "G",
+        "H"
+      ],
+      "principalSubjects": [
+        "F",
+        "G",
+        "H"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要",
+        "G": "主要",
+        "H": "主要"
+      },
+      "frame": "从孩子背后仰看男人，画面随女子蹲下而下移。男人俯身说话，女子蹲到孩子面前继续交谈。",
+      "fight": "男人俯身说话，女子蹲到孩子面前继续交谈。",
+      "beats": [
+        [
+          "00:53.000",
+          "男人俯身说话，女子蹲到孩子面前继续交谈"
+        ]
+      ],
+      "cameraRead": "从孩子背后仰看男人，画面随女子蹲下而下移。男人俯身说话，女子蹲到孩子面前继续交谈。",
+      "spatial": "从孩子背后仰看男人，画面随女子蹲下而下移。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍过渡，保留原动作与视线。",
+      "note": "实拍衔接",
+      "rhythm": "build",
+      "rhythmNote": "12.267 秒 · 男人俯身说话，女子蹲到孩子面前继续交谈",
+      "frames": {
+        "a": {
+          "src": "frames/S21a.jpg",
+          "time": 54.84,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 32920,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 54.86666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 54.866666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 54.84,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S21b.jpg",
+          "time": 63.43,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 38060,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 63.43333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 63.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 63.43,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S22",
+      "title": "女子系上白色头带",
+      "start": 65.266667,
+      "end": 68.2,
+      "seconds": 2.933333,
+      "motion": 11.85,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "F",
+        "H"
+      ],
+      "principalSubjects": [
+        "F",
+        "H"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要",
+        "H": "主要"
+      },
+      "frame": "正面近景，双手从孩子脑后伸出。女子系上白色头带，双手落到孩子肩头。",
+      "fight": "女子系上白色头带，双手落到孩子肩头。",
+      "beats": [
+        [
+          "01:05.267",
+          "女子系上白色头带，双手落到孩子肩头"
+        ]
+      ],
+      "cameraRead": "正面近景，双手从孩子脑后伸出。女子系上白色头带，双手落到孩子肩头。",
+      "spatial": "正面近景，双手从孩子脑后伸出。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍过渡，保留原动作与视线。",
+      "note": "实拍衔接",
+      "rhythm": "build",
+      "rhythmNote": "2.933 秒 · 女子系上白色头带，双手落到孩子肩头",
+      "frames": {
+        "a": {
+          "src": "frames/S22a.jpg",
+          "time": 65.71,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 39440,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 65.73333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 65.733333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 65.71,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S22b.jpg",
+          "time": 67.76,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 40660,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 67.76666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 67.766666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 67.76,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S23",
+      "title": "男孩回头后转身跑出画面",
+      "start": 68.2,
+      "end": 70.3,
+      "seconds": 2.1,
+      "motion": 16.652,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "F"
+      ],
+      "principalSubjects": [
+        "F"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要"
+      },
+      "frame": "侧脸转向镜头，头巾尾端垂在脑后。男孩回头后转身跑出画面。",
+      "fight": "男孩回头后转身跑出画面。",
+      "beats": [
+        [
+          "01:08.200",
+          "男孩回头后转身跑出画面"
+        ]
+      ],
+      "cameraRead": "侧脸转向镜头，头巾尾端垂在脑后。男孩回头后转身跑出画面。",
+      "spatial": "侧脸转向镜头，头巾尾端垂在脑后。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍过渡，保留原动作与视线。",
+      "note": "实拍衔接",
+      "rhythm": "build",
+      "rhythmNote": "2.100 秒 · 男孩回头后转身跑出画面",
+      "frames": {
+        "a": {
+          "src": "frames/S23a.jpg",
+          "time": 68.52,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 41120,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 68.53333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 68.533333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 68.52,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S23b.jpg",
+          "time": 69.98,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 42000,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 70.0,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 70.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 69.98,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S24",
+      "title": "男孩从右下跑向远处的人群",
+      "start": 70.3,
+      "end": 73.0,
+      "seconds": 2.7,
+      "motion": 6.714,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "F"
+      ],
+      "principalSubjects": [
+        "F"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要"
+      },
+      "frame": "公园全景，树干和远处的滑梯指示去向。男孩从右下跑向远处的人群。",
+      "fight": "男孩从右下跑向远处的人群。",
+      "beats": [
+        [
+          "01:12.467",
+          "公园起跑"
+        ]
+      ],
+      "cameraRead": "公园全景，树干和远处的滑梯指示去向。以人物和图形在画内的相对位移为准。",
+      "spatial": "公园全景，树干和远处的滑梯指示去向。暖褐色草地与青白桥洞交替，跑者都在中间偏下的位置，目标落在远处。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍剪辑。先对齐运动方向、脚落地的相位和目标位置，再按现场动作挑切点。观众一旦理解两条线的关系，就结束交替。",
+      "note": "两段奔跑｜童年与长大后的背影轮流接力",
+      "rhythm": "build",
+      "rhythmNote": "2.700 秒 · 观众先跟着奔跑方向走，再发现地点和年龄换了。中间短切把两段人生接成一个决定。",
+      "frames": {
+        "a": {
+          "src": "frames/S24a.jpg",
+          "time": 70.7,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 42420,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 70.7,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 70.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 70.7,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S24b.jpg",
+          "time": 72.59,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 43560,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 72.6,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 72.6,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 72.59,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S25",
+      "title": "背心跑者第一次接过奔跑动作",
+      "start": 73.0,
+      "end": 73.266667,
+      "seconds": 0.266667,
+      "motion": 2.707,
+      "size": "wide",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "J"
+      ],
+      "principalSubjects": [
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "J": "主要"
+      },
+      "frame": "桥下背影居中，出口在前方发亮。背心跑者第一次接过奔跑动作。",
+      "fight": "背心跑者第一次接过奔跑动作。",
+      "beats": [
+        [
+          "01:13.000",
+          "桥下背影"
+        ]
+      ],
+      "cameraRead": "桥下背影居中，出口在前方发亮。以人物和图形在画内的相对位移为准。",
+      "spatial": "桥下背影居中，出口在前方发亮。暖褐色草地与青白桥洞交替，跑者都在中间偏下的位置，目标落在远处。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍剪辑。先对齐运动方向、脚落地的相位和目标位置，再按现场动作挑切点。观众一旦理解两条线的关系，就结束交替。",
+      "note": "两段奔跑｜童年与长大后的背影轮流接力",
+      "rhythm": "beat",
+      "rhythmNote": "0.267 秒 · 观众先跟着奔跑方向走，再发现地点和年龄换了。中间短切把两段人生接成一个决定。",
+      "frames": {
+        "a": {
+          "src": "frames/S25a.jpg",
+          "time": 73.04,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 43840,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 73.06666666666666,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 73.066666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 73.04,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S25b.jpg",
+          "time": 73.23,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 43940,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 73.23333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 73.233333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 73.23,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S26",
+      "title": "男孩向远处的孩子继续跑去",
+      "start": 73.266667,
+      "end": 73.7,
+      "seconds": 0.433333,
+      "motion": 10.86,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "F"
+      ],
+      "principalSubjects": [
+        "F"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要"
+      },
+      "frame": "公园道路居中，树枝罩住画面上沿。男孩向远处的孩子继续跑去。",
+      "fight": "男孩向远处的孩子继续跑去。",
+      "beats": [
+        [
+          "01:13.267",
+          "切回公园"
+        ]
+      ],
+      "cameraRead": "公园道路居中，树枝罩住画面上沿。以人物和图形在画内的相对位移为准。",
+      "spatial": "公园道路居中，树枝罩住画面上沿。暖褐色草地与青白桥洞交替，跑者都在中间偏下的位置，目标落在远处。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍剪辑。先对齐运动方向、脚落地的相位和目标位置，再按现场动作挑切点。观众一旦理解两条线的关系，就结束交替。",
+      "note": "两段奔跑｜童年与长大后的背影轮流接力",
+      "rhythm": "beat",
+      "rhythmNote": "0.433 秒 · 观众先跟着奔跑方向走，再发现地点和年龄换了。中间短切把两段人生接成一个决定。",
+      "frames": {
+        "a": {
+          "src": "frames/S26a.jpg",
+          "time": 73.33,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 44000,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 73.33333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 73.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 73.33,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S26b.jpg",
+          "time": 73.64,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 44200,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 73.66666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 73.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 73.64,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S27",
+      "title": "成年形象再出现",
+      "start": 73.7,
+      "end": 73.833333,
+      "seconds": 0.133333,
+      "motion": null,
+      "size": "wide",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "J"
+      ],
+      "principalSubjects": [
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "J": "主要"
+      },
+      "frame": "桥下背影，人物沿相同方向移动。成年形象再出现，手臂向后摆。",
+      "fight": "成年形象再出现，手臂向后摆。",
+      "beats": [
+        [
+          "01:13.700",
+          "桥下再现"
+        ]
+      ],
+      "cameraRead": "桥下背影，人物沿相同方向移动。以人物和图形在画内的相对位移为准。",
+      "spatial": "桥下背影，人物沿相同方向移动。暖褐色草地与青白桥洞交替，跑者都在中间偏下的位置，目标落在远处。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍剪辑。先对齐运动方向、脚落地的相位和目标位置，再按现场动作挑切点。观众一旦理解两条线的关系，就结束交替。",
+      "note": "两段奔跑｜童年与长大后的背影轮流接力",
+      "rhythm": "beat",
+      "rhythmNote": "0.133 秒 · 观众先跟着奔跑方向走，再发现地点和年龄换了。中间短切把两段人生接成一个决定。",
+      "frames": {
+        "a": {
+          "src": "frames/S27a.jpg",
+          "time": 73.72,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 44240,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 73.73333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 73.733333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 73.72,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S27b.jpg",
+          "time": 73.7,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 44220,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 73.7,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 73.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 73.7,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S28",
+      "title": "男孩又向同伴靠近几步",
+      "start": 73.833333,
+      "end": 74.066667,
+      "seconds": 0.233334,
+      "motion": 5.504,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "F"
+      ],
+      "principalSubjects": [
+        "F"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要"
+      },
+      "frame": "草地暖色，跑者位于中间偏下。男孩又向同伴靠近几步。",
+      "fight": "男孩又向同伴靠近几步。",
+      "beats": [
+        [
+          "01:13.833",
+          "孩子接跑"
+        ]
+      ],
+      "cameraRead": "草地暖色，跑者位于中间偏下。以人物和图形在画内的相对位移为准。",
+      "spatial": "草地暖色，跑者位于中间偏下。暖褐色草地与青白桥洞交替，跑者都在中间偏下的位置，目标落在远处。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍剪辑。先对齐运动方向、脚落地的相位和目标位置，再按现场动作挑切点。观众一旦理解两条线的关系，就结束交替。",
+      "note": "两段奔跑｜童年与长大后的背影轮流接力",
+      "rhythm": "beat",
+      "rhythmNote": "0.233 秒 · 观众先跟着奔跑方向走，再发现地点和年龄换了。中间短切把两段人生接成一个决定。",
+      "frames": {
+        "a": {
+          "src": "frames/S28a.jpg",
+          "time": 73.87,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 44340,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 73.9,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 73.9,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 73.87,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S28b.jpg",
+          "time": 74.03,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 44420,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 74.03333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 74.033333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 74.03,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S29",
+      "title": "背心跑者迎向一群正跑来的人",
+      "start": 74.066667,
+      "end": 74.3,
+      "seconds": 0.233333,
+      "motion": null,
+      "size": "wide",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "J"
+      ],
+      "principalSubjects": [
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "J": "主要"
+      },
+      "frame": "桥洞的亮端在高处，跑者仍在中间。背心跑者迎向一群正跑来的人。",
+      "fight": "背心跑者迎向一群正跑来的人。",
+      "beats": [
+        [
+          "01:14.067",
+          "奔向亮处"
+        ]
+      ],
+      "cameraRead": "桥洞的亮端在高处，跑者仍在中间。以人物和图形在画内的相对位移为准。",
+      "spatial": "桥洞的亮端在高处，跑者仍在中间。暖褐色草地与青白桥洞交替，跑者都在中间偏下的位置，目标落在远处。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍剪辑。先对齐运动方向、脚落地的相位和目标位置，再按现场动作挑切点。观众一旦理解两条线的关系，就结束交替。",
+      "note": "两段奔跑｜童年与长大后的背影轮流接力",
+      "rhythm": "beat",
+      "rhythmNote": "0.233 秒 · 观众先跟着奔跑方向走，再发现地点和年龄换了。中间短切把两段人生接成一个决定。",
+      "frames": {
+        "a": {
+          "src": "frames/S29a.jpg",
+          "time": 74.1,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 44460,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 74.1,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 74.1,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 74.1,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S29b.jpg",
+          "time": 74.066667,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 44440,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 74.06666666666666,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 74.066666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 74.066667,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S30",
+      "title": "几名孩子朝男孩跑来",
+      "start": 74.3,
+      "end": 74.966667,
+      "seconds": 0.666667,
+      "motion": 6.711,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "F"
+      ],
+      "principalSubjects": [
+        "F"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "F": "主要"
+      },
+      "frame": "公园同向取景，人物朝中线汇拢。几名孩子朝男孩跑来，双方距离迅速缩短。",
+      "fight": "几名孩子朝男孩跑来，双方距离迅速缩短。",
+      "beats": [
+        [
+          "01:14.300",
+          "迎上同伴"
+        ]
+      ],
+      "cameraRead": "公园同向取景，人物朝中线汇拢。以人物和图形在画内的相对位移为准。",
+      "spatial": "公园同向取景，人物朝中线汇拢。暖褐色草地与青白桥洞交替，跑者都在中间偏下的位置，目标落在远处。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍剪辑。先对齐运动方向、脚落地的相位和目标位置，再按现场动作挑切点。观众一旦理解两条线的关系，就结束交替。",
+      "note": "两段奔跑｜童年与长大后的背影轮流接力",
+      "rhythm": "beat",
+      "rhythmNote": "0.667 秒 · 观众先跟着奔跑方向走，再发现地点和年龄换了。中间短切把两段人生接成一个决定。",
+      "frames": {
+        "a": {
+          "src": "frames/S30a.jpg",
+          "time": 74.4,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 44640,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 74.4,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 74.4,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 74.4,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S30b.jpg",
+          "time": 74.87,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 44940,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 74.9,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 74.9,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 74.87,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S31",
+      "title": "奔跑留在桥下",
+      "start": 74.966667,
+      "end": 76.833333,
+      "seconds": 1.866666,
+      "motion": 7.535,
+      "size": "medium",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "J"
+      ],
+      "principalSubjects": [
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "J": "主要"
+      },
+      "frame": "逆光跟随，桥下出口与背影形成明暗反差。奔跑留在桥下，前方人群围上来，强光一闪。",
+      "fight": "奔跑留在桥下，前方人群围上来，强光一闪。",
+      "beats": [
+        [
+          "01:14.967",
+          "留在桥下"
+        ],
+        [
+          "01:16.567",
+          "亮部扩大"
+        ],
+        [
+          "01:16.633",
+          "恢复"
+        ]
+      ],
+      "cameraRead": "逆光跟随，桥下出口与背影形成明暗反差。以人物和图形在画内的相对位移为准。",
+      "spatial": "逆光跟随，桥下出口与背影形成明暗反差。暖褐色草地与青白桥洞交替，跑者都在中间偏下的位置，目标落在远处。 亮部沿桥洞出口扩张，深色剪影留在下方。部分曝光变化与原始拍摄的关系无法确认。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍剪辑。先对齐运动方向、脚落地的相位和目标位置，再按现场动作挑切点。观众一旦理解两条线的关系，就结束交替。 借场景中已有的亮区做短暂强调，动作前后留下可辨的姿势。画面已经很亮就省去额外闪烁，可用遮挡或一次切近替代。",
+      "note": "两段奔跑｜童年与长大后的背影轮流接力 动作闪白｜让亮部吞掉动作交界",
+      "rhythm": "build",
+      "rhythmNote": "1.867 秒 · 观众先跟着奔跑方向走，再发现地点和年龄换了。中间短切把两段人生接成一个决定。 动作本身很密，明暗的突变让人更容易记住转折。白帧前后仍能对上人物方向。",
+      "frames": {
+        "a": {
+          "src": "frames/S31a.jpg",
+          "time": 75.25,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 45160,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 75.26666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 75.266666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 75.25,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S31b.jpg",
+          "time": 76.55,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 45940,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 76.56666666666666,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 76.566666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 76.55,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S32",
+      "title": "抬腿动作掠过画面",
+      "start": 76.833333,
+      "end": 77.4,
+      "seconds": 0.566667,
+      "motion": 77.339,
+      "size": "medium",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "J"
+      ],
+      "principalSubjects": [
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "J": "主要"
+      },
+      "frame": "中近景，动作向右侧伸出，亮部在上沿。抬腿动作掠过画面，短促的白光盖过轮廓。",
+      "fight": "抬腿动作掠过画面，短促的白光盖过轮廓。",
+      "beats": [
+        [
+          "01:17.033",
+          "横向动作"
+        ],
+        [
+          "01:17.100",
+          "轮廓压白"
+        ],
+        [
+          "01:17.200",
+          "恢复曝光"
+        ]
+      ],
+      "cameraRead": "中近景，动作向右侧伸出，亮部在上沿。以人物和图形在画内的相对位移为准。",
+      "spatial": "中近景，动作向右侧伸出，亮部在上沿。亮部沿桥洞出口扩张，深色剪影留在下方。部分曝光变化与原始拍摄的关系无法确认。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "借场景中已有的亮区做短暂强调，动作前后留下可辨的姿势。画面已经很亮就省去额外闪烁，可用遮挡或一次切近替代。",
+      "note": "动作闪白｜让亮部吞掉动作交界",
+      "rhythm": "beat",
+      "rhythmNote": "0.567 秒 · 动作本身很密，明暗的突变让人更容易记住转折。白帧前后仍能对上人物方向。",
+      "frames": {
+        "a": {
+          "src": "frames/S32a.jpg",
+          "time": 76.92,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 46160,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 76.93333333333334,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 76.933333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 76.92,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S32b.jpg",
+          "time": 77.31,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 46400,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 77.33333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 77.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 77.31,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S33",
+      "title": "人物靠近并交错",
+      "start": 77.4,
+      "end": 78.233333,
+      "seconds": 0.833333,
+      "motion": 30.25,
+      "size": "medium",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "J"
+      ],
+      "principalSubjects": [
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "J": "主要"
+      },
+      "frame": "近处两人交叠，左侧墙面提供方向参照。人物靠近并交错，画面又亮一下。",
+      "fight": "人物靠近并交错，画面又亮一下。",
+      "beats": [
+        [
+          "01:17.733",
+          "再闪"
+        ]
+      ],
+      "cameraRead": "近处两人交叠，左侧墙面提供方向参照。以人物和图形在画内的相对位移为准。",
+      "spatial": "近处两人交叠，左侧墙面提供方向参照。亮部沿桥洞出口扩张，深色剪影留在下方。部分曝光变化与原始拍摄的关系无法确认。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "借场景中已有的亮区做短暂强调，动作前后留下可辨的姿势。画面已经很亮就省去额外闪烁，可用遮挡或一次切近替代。",
+      "note": "动作闪白｜让亮部吞掉动作交界",
+      "rhythm": "beat",
+      "rhythmNote": "0.833 秒 · 动作本身很密，明暗的突变让人更容易记住转折。白帧前后仍能对上人物方向。",
+      "frames": {
+        "a": {
+          "src": "frames/S33a.jpg",
+          "time": 77.52,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 46520,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 77.53333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 77.533333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 77.52,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S33b.jpg",
+          "time": 78.11,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 46880,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 78.13333333333334,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 78.133333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 78.11,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S34",
+      "title": "背心男子转身",
+      "start": 78.233333,
+      "end": 79.066667,
+      "seconds": 0.833334,
+      "motion": 45.65,
+      "size": "medium",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "J"
+      ],
+      "principalSubjects": [
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "J": "主要"
+      },
+      "frame": "镜头转到立柱侧面，前景柱子反复遮住身体。背心男子转身，一道人影从柱子后翻起。",
+      "fight": "背心男子转身，一道人影从柱子后翻起。",
+      "beats": [
+        [
+          "01:18.267",
+          "柱间遮挡"
+        ]
+      ],
+      "cameraRead": "镜头转到立柱侧面，前景柱子反复遮住身体。以人物和图形在画内的相对位移为准。",
+      "spatial": "镜头转到立柱侧面，前景柱子反复遮住身体。亮部沿桥洞出口扩张，深色剪影留在下方。部分曝光变化与原始拍摄的关系无法确认。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "借场景中已有的亮区做短暂强调，动作前后留下可辨的姿势。画面已经很亮就省去额外闪烁，可用遮挡或一次切近替代。",
+      "note": "动作闪白｜让亮部吞掉动作交界",
+      "rhythm": "beat",
+      "rhythmNote": "0.833 秒 · 动作本身很密，明暗的突变让人更容易记住转折。白帧前后仍能对上人物方向。",
+      "frames": {
+        "a": {
+          "src": "frames/S34a.jpg",
+          "time": 78.36,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 47020,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 78.36666666666666,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 78.366666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 78.36,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S34b.jpg",
+          "time": 78.94,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 47380,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 78.96666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 78.966666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 78.94,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S35",
+      "title": "亮部突然扩大",
+      "start": 79.066667,
+      "end": 79.566667,
+      "seconds": 0.5,
+      "motion": 25.488,
+      "size": "medium",
+      "category": "subject",
+      "camera": "handheld",
+      "transitionIn": "cut",
+      "subjects": [
+        "J"
+      ],
+      "principalSubjects": [
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "J": "主要"
+      },
+      "frame": "面向桥外逆光，一前一后两人叠在画心。亮部突然扩大，人物重新显出后拉开距离。",
+      "fight": "亮部突然扩大，人物重新显出后拉开距离。",
+      "beats": [
+        [
+          "01:19.100",
+          "逆光闪白"
+        ],
+        [
+          "01:19.333",
+          "人物显出"
+        ]
+      ],
+      "cameraRead": "面向桥外逆光，一前一后两人叠在画心。以人物和图形在画内的相对位移为准。",
+      "spatial": "面向桥外逆光，一前一后两人叠在画心。亮部沿桥洞出口扩张，深色剪影留在下方。部分曝光变化与原始拍摄的关系无法确认。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "借场景中已有的亮区做短暂强调，动作前后留下可辨的姿势。画面已经很亮就省去额外闪烁，可用遮挡或一次切近替代。",
+      "note": "动作闪白｜让亮部吞掉动作交界",
+      "rhythm": "beat",
+      "rhythmNote": "0.500 秒 · 动作本身很密，明暗的突变让人更容易记住转折。白帧前后仍能对上人物方向。",
+      "frames": {
+        "a": {
+          "src": "frames/S35a.jpg",
+          "time": 79.14,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 47500,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 79.16666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 79.166666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 79.14,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S35b.jpg",
+          "time": 79.49,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 47700,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 79.5,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 79.5,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 79.49,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S36",
+      "title": "中间的人站直",
+      "start": 79.566667,
+      "end": 85.266667,
+      "seconds": 5.7,
+      "motion": 8.189,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "J"
+      ],
+      "principalSubjects": [
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "J": "主要"
+      },
+      "frame": "桥下宽景，画面亮处通向外面。中间的人站直，周围人逐渐退向远处。",
+      "fight": "中间的人站直，周围人逐渐退向远处。",
+      "beats": [
+        [
+          "01:19.567",
+          "中间的人站直，周围人逐渐退向远处"
+        ]
+      ],
+      "cameraRead": "桥下宽景，画面亮处通向外面。中间的人站直，周围人逐渐退向远处。",
+      "spatial": "桥下宽景，画面亮处通向外面。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍过渡，保留原动作与视线。",
+      "note": "实拍衔接",
+      "rhythm": "build",
+      "rhythmNote": "5.700 秒 · 中间的人站直，周围人逐渐退向远处",
+      "frames": {
+        "a": {
+          "src": "frames/S36a.jpg",
+          "time": 80.42,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 48260,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 80.43333333333334,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 80.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 80.42,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S36b.jpg",
+          "time": 84.41,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 50660,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 84.43333333333334,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 84.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 84.41,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S37",
+      "title": "男子低头从乱发下看向镜头",
+      "start": 85.266667,
+      "end": 85.933333,
+      "seconds": 0.666666,
+      "motion": 1.034,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "J"
+      ],
+      "principalSubjects": [
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "J": "主要"
+      },
+      "frame": "正面大特写，背光仅留下眼神和面部暗影。男子低头从乱发下看向镜头。",
+      "fight": "男子低头从乱发下看向镜头。",
+      "beats": [
+        [
+          "01:25.300",
+          "逆光人像"
+        ],
+        [
+          "01:25.900",
+          "脸部暗影"
+        ]
+      ],
+      "cameraRead": "正面大特写，背光仅留下眼神和面部暗影。以人物和图形在画内的相对位移为准。",
+      "spatial": "正面大特写，背光仅留下眼神和面部暗影。白色逆光接上白纸底，红字和黑刷集中在上沿，两边向下生长，眼睛所在的横带避开大字。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "保持逆光反差，先让观众看见眼神。用与角色经历有关的图形包住两侧，为后面更柔和的身份留一个能重复的姓名标记。",
+      "note": "难破刚的第一张脸｜先让人看见眼神",
+      "rhythm": "beat",
+      "rhythmNote": "0.667 秒 · 身份信息很多，表情线索却只留一双眼睛。观众顺着两边的字回到中央。",
+      "frames": {
+        "a": {
+          "src": "frames/S37a.jpg",
+          "time": 85.37,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 51240,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 85.4,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 85.4,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 85.37,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S37b.jpg",
+          "time": 85.83,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 51500,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 85.83333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 85.833333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 85.83,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S38",
+      "title": "红黑标题与地图同时压入",
+      "start": 85.933333,
+      "end": 88.633333,
+      "seconds": 2.7,
+      "motion": 1.404,
+      "size": "close",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "J"
+      ],
+      "principalSubjects": [
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "J": "主要"
+      },
+      "frame": "人脸居中，地图和竖字分列两边。红黑标题与地图同时压入，末尾逐渐透出枝条。",
+      "fight": "红黑标题与地图同时压入，末尾逐渐透出枝条。",
+      "beats": [
+        [
+          "01:25.933",
+          "整版进入"
+        ],
+        [
+          "01:26.667",
+          "地图火焰"
+        ],
+        [
+          "01:28.133",
+          "定版尾"
+        ]
+      ],
+      "cameraRead": "人脸居中，地图和竖字分列两边。以人物和图形在画内的相对位移为准。",
+      "spatial": "人脸居中，地图和竖字分列两边。白色逆光接上白纸底，红字和黑刷集中在上沿，两边向下生长，眼睛所在的横带避开大字。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "難破 剛・中学全国制覇",
+      "remake": "保持逆光反差，先让观众看见眼神。用与角色经历有关的图形包住两侧，为后面更柔和的身份留一个能重复的姓名标记。",
+      "note": "难破刚的第一张脸｜先让人看见眼神",
+      "rhythm": "build",
+      "rhythmNote": "2.700 秒 · 身份信息很多，表情线索却只留一双眼睛。观众顺着两边的字回到中央。",
+      "frames": {
+        "a": {
+          "src": "frames/S38a.jpg",
+          "time": 86.34,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 51820,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 86.36666666666666,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 86.366666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 86.34,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S38b.jpg",
+          "time": 88.23,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 52940,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 88.23333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 88.233333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 88.23,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S39",
+      "title": "树枝和花朵覆盖旧画面",
+      "start": 88.633333,
+      "end": 91.066667,
+      "seconds": 2.433334,
+      "motion": 6.076,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "dissolve",
+      "subjects": [
+        "E",
+        "J"
+      ],
+      "principalSubjects": [
+        "E",
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "E": "主要",
+        "J": "主要"
+      },
+      "frame": "巨大的暗脸在背景淡去，白衣全身出现在下方。树枝和花朵覆盖旧画面，白衣人走向镜头。",
+      "fight": "树枝和花朵覆盖旧画面，白衣人走向镜头。",
+      "beats": [
+        [
+          "01:28.667",
+          "白衣浮现"
+        ],
+        [
+          "01:28.933",
+          "旧字退去"
+        ],
+        [
+          "01:29.167",
+          "黑影残留"
+        ],
+        [
+          "01:29.567",
+          "白衣居中"
+        ],
+        [
+          "01:30.967",
+          "樱花路"
+        ]
+      ],
+      "cameraRead": "巨大的暗脸在背景淡去，白衣全身出现在下方。以人物和图形在画内的相对位移为准。",
+      "spatial": "巨大的暗脸在背景淡去，白衣全身出现在下方。黑影和白衣在纵轴上相叠，枝条先接住原先密集的文字区域，淡粉最终替代大红。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "将新主体放在旧画面最暗的一块，先让新轮廓可读，再让旧标题消失。主体不够亮时，用局部遮罩保护轮廓，别让两层互相吃掉。",
+      "note": "樱花叠化｜从巨大黑影里走出白衣人",
+      "rhythm": "build",
+      "rhythmNote": "2.433 秒 · 同一位置从脸部特写换成远处全身，人物在画面里突然变小，前一刻的压迫感也退去。",
+      "frames": {
+        "a": {
+          "src": "frames/S39a.jpg",
+          "time": 89.0,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 53400,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 89.0,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 89.0,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 89.0,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S39b.jpg",
+          "time": 90.7,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 54420,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 90.7,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 90.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 90.7,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S40",
+      "title": "金发背心男子迎面走来",
+      "start": 91.066667,
+      "end": 92.366667,
+      "seconds": 1.3,
+      "motion": 3.071,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "J"
+      ],
+      "principalSubjects": [
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "J": "主要"
+      },
+      "frame": "暖色河堤，浅色道路从中间向后延伸。金发背心男子迎面走来。",
+      "fight": "金发背心男子迎面走来。",
+      "beats": [
+        [
+          "01:31.333",
+          "暖调背心"
+        ],
+        [
+          "01:32.333",
+          "前景走近"
+        ]
+      ],
+      "cameraRead": "暖色河堤，浅色道路从中间向后延伸。以人物和图形在画内的相对位移为准。",
+      "spatial": "暖色河堤，浅色道路从中间向后延伸。暖黄与冷青分开两种状态。道路居中，两边黄花和远处设施提供固定参照。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍匹配剪辑。保留同一透视和走近方向，按步态挑切点。表情变化比服装更关键时，给第二种状态更多停留。",
+      "note": "同一条路｜两种造型交替走近",
+      "rhythm": "close",
+      "rhythmNote": "1.300 秒 · 地平线和步态给了稳定参照，观众会比较他在两个身份里怎么笑、怎样走路。",
+      "frames": {
+        "a": {
+          "src": "frames/S40a.jpg",
+          "time": 91.26,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 54760,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 91.26666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 91.266666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 91.26,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S40b.jpg",
+          "time": 92.17,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 55320,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 92.2,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 92.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 92.17,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S41",
+      "title": "黑发校服男生走向前方",
+      "start": 92.366667,
+      "end": 92.733333,
+      "seconds": 0.366666,
+      "motion": 6.752,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "K"
+      ],
+      "principalSubjects": [
+        "K"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "K": "主要"
+      },
+      "frame": "同样的河堤位置切到偏冷的画面。黑发校服男生走向前方。",
+      "fight": "黑发校服男生走向前方。",
+      "beats": [
+        [
+          "01:32.367",
+          "冷调校服"
+        ],
+        [
+          "01:32.700",
+          "正中"
+        ]
+      ],
+      "cameraRead": "同样的河堤位置切到偏冷的画面。以人物和图形在画内的相对位移为准。",
+      "spatial": "同样的河堤位置切到偏冷的画面。暖黄与冷青分开两种状态。道路居中，两边黄花和远处设施提供固定参照。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍匹配剪辑。保留同一透视和走近方向，按步态挑切点。表情变化比服装更关键时，给第二种状态更多停留。",
+      "note": "同一条路｜两种造型交替走近",
+      "rhythm": "close",
+      "rhythmNote": "0.367 秒 · 地平线和步态给了稳定参照，观众会比较他在两个身份里怎么笑、怎样走路。",
+      "frames": {
+        "a": {
+          "src": "frames/S41a.jpg",
+          "time": 92.42,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 55460,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 92.43333333333334,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 92.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 92.42,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S41b.jpg",
+          "time": 92.68,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 55620,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 92.7,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 92.7,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 92.68,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S42",
+      "title": "背心男子笑着继续走近",
+      "start": 92.733333,
+      "end": 93.533333,
+      "seconds": 0.8,
+      "motion": 7.609,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "J"
+      ],
+      "principalSubjects": [
+        "J"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "J": "主要"
+      },
+      "frame": "暖调回到中轴，肩膀在画面里变宽。背心男子笑着继续走近。",
+      "fight": "背心男子笑着继续走近。",
+      "beats": [
+        [
+          "01:32.733",
+          "背心再次出现"
+        ]
+      ],
+      "cameraRead": "暖调回到中轴，肩膀在画面里变宽。以人物和图形在画内的相对位移为准。",
+      "spatial": "暖调回到中轴，肩膀在画面里变宽。暖黄与冷青分开两种状态。道路居中，两边黄花和远处设施提供固定参照。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍匹配剪辑。保留同一透视和走近方向，按步态挑切点。表情变化比服装更关键时，给第二种状态更多停留。",
+      "note": "同一条路｜两种造型交替走近",
+      "rhythm": "close",
+      "rhythmNote": "0.800 秒 · 地平线和步态给了稳定参照，观众会比较他在两个身份里怎么笑、怎样走路。",
+      "frames": {
+        "a": {
+          "src": "frames/S42a.jpg",
+          "time": 92.85,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 55720,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 92.86666666666666,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 92.866666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 92.85,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S42b.jpg",
+          "time": 93.41,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 56060,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 93.43333333333334,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 93.433333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 93.41,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S43",
+      "title": "校服男生带着笑意向镜头走",
+      "start": 93.533333,
+      "end": 94.4,
+      "seconds": 0.866667,
+      "motion": 10.131,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "K"
+      ],
+      "principalSubjects": [
+        "K"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "K": "主要"
+      },
+      "frame": "同路切换黑校服，上身在画面中央。校服男生带着笑意向镜头走。",
+      "fight": "校服男生带着笑意向镜头走。",
+      "beats": [
+        [
+          "01:33.533",
+          "再回校服"
+        ],
+        [
+          "01:34.367",
+          "名片前"
+        ]
+      ],
+      "cameraRead": "同路切换黑校服，上身在画面中央。以人物和图形在画内的相对位移为准。",
+      "spatial": "同路切换黑校服，上身在画面中央。暖黄与冷青分开两种状态。道路居中，两边黄花和远处设施提供固定参照。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "实拍匹配剪辑。保留同一透视和走近方向，按步态挑切点。表情变化比服装更关键时，给第二种状态更多停留。",
+      "note": "同一条路｜两种造型交替走近",
+      "rhythm": "close",
+      "rhythmNote": "0.867 秒 · 地平线和步态给了稳定参照，观众会比较他在两个身份里怎么笑、怎样走路。",
+      "frames": {
+        "a": {
+          "src": "frames/S43a.jpg",
+          "time": 93.66,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 56200,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 93.66666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 93.666666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 93.66,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S43b.jpg",
+          "time": 94.27,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 56580,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 94.3,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 94.3,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 94.27,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S44",
+      "title": "粉色腮红、翻起的头发和举起的手替他写出愿望",
+      "start": 94.4,
+      "end": 96.9,
+      "seconds": 2.5,
+      "motion": 1.275,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "K"
+      ],
+      "principalSubjects": [
+        "K"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "K": "主要"
+      },
+      "frame": "上半身居中，右侧手掌内写着长句。粉色腮红、翻起的头发和举起的手替他写出愿望。",
+      "fight": "粉色腮红、翻起的头发和举起的手替他写出愿望。",
+      "beats": [
+        [
+          "01:34.400",
+          "粉色名片"
+        ],
+        [
+          "01:34.900",
+          "脸颊涂鸦"
+        ],
+        [
+          "01:36.167",
+          "举手与花瓣"
+        ],
+        [
+          "01:36.867",
+          "定格末"
+        ]
+      ],
+      "cameraRead": "上半身居中，右侧手掌内写着长句。以人物和图形在画内的相对位移为准。",
+      "spatial": "上半身居中，右侧手掌内写着长句。留住黑字和红名，把火焰与地图换成白手掌、粉花瓣和红心。脸部明亮，侧边图形比第一张更轻。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "難破 剛・普通の青春をしたい高校生",
+      "remake": "跨两张名片保留同一标识，第二次用人物私下的愿望改写道具和表情。定格时保留步态，退出接回下一步，别让角色永久停在标签里。",
+      "note": "难破刚的第二张脸｜同名换了一种愿望",
+      "rhythm": "close",
+      "rhythmNote": "2.500 秒 · 同一个名字，上一张卡写对外的威名，这一张给了他想要的普通青春。结尾继续走，让这个愿望回到日常。",
+      "frames": {
+        "a": {
+          "src": "frames/S44a.jpg",
+          "time": 94.78,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 56880,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 94.8,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 94.8,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 94.78,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S44b.jpg",
+          "time": 96.53,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 57920,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 96.53333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 96.533333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 96.53,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    },
+    {
+      "id": "S45",
+      "title": "画笔和文字一起消失",
+      "start": 96.9,
+      "end": 97.233333,
+      "seconds": 0.333333,
+      "motion": 28.503,
+      "size": "medium",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "K"
+      ],
+      "principalSubjects": [
+        "K"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "K": "主要"
+      },
+      "frame": "恢复正面实景，延续上一张定格的肩线。画笔和文字一起消失，男生接着走。",
+      "fight": "画笔和文字一起消失，男生接着走。",
+      "beats": [
+        [
+          "01:36.900",
+          "回到实拍"
+        ],
+        [
+          "01:37.200",
+          "继续走"
+        ]
+      ],
+      "cameraRead": "恢复正面实景，延续上一张定格的肩线。以人物和图形在画内的相对位移为准。",
+      "spatial": "恢复正面实景，延续上一张定格的肩线。留住黑字和红名，把火焰与地图换成白手掌、粉花瓣和红心。脸部明亮，侧边图形比第一张更轻。",
+      "audio": "预览保留原混音，未听辨配乐、音效与对白。",
+      "onscreenText": "",
+      "remake": "跨两张名片保留同一标识，第二次用人物私下的愿望改写道具和表情。定格时保留步态，退出接回下一步，别让角色永久停在标签里。",
+      "note": "难破刚的第二张脸｜同名换了一种愿望",
+      "rhythm": "close",
+      "rhythmNote": "0.333 秒 · 同一个名字，上一张卡写对外的威名，这一张给了他想要的普通青春。结尾继续走，让这个愿望回到日常。",
+      "frames": {
+        "a": {
+          "src": "frames/S45a.jpg",
+          "time": 96.95,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 58180,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 96.96666666666667,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 96.966666667,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 96.95,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        },
+        "b": {
+          "src": "frames/S45b.jpg",
+          "time": 97.18,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 58320,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 97.2,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 97.2,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 97.18,
+            "sourceSha256": "5368b8308680cbdf5e2ea8fcb79f0578a40ae51f490b3bfad955182f040bf745"
+          }
+        }
+      }
+    }
+  ],
+  "report": {
+    "title": "日剧人物登场包装｜漫画名片与照片补叙",
+    "actionLabel": "表演与版式变化",
+    "headline": "先认出这个人，\n再看他从哪里来",
+    "intro": "45 个镜头单元 · 15 组参考 · 6 组创意迁移。日式真人漫画化动效。先看人物的真实动作，再选最能代表他的姿态。换片时根据表演、台词、音乐和可读性确定停留时间，不套用原片帧数。预览保留原混音，未听辨配乐、音效与对白。",
+    "kicker": "FREDTALK SHOTS / 逐帧研究",
+    "audioFallback": "未标注可确认的对白或声音内容；请参照原片音轨与观察边界。",
+    "shotHeading": "逐镜动作档案",
+    "peopleHeading": "先分清人物，再看空间关系",
+    "peopleIntro": "人物与背景群体分开记录。头像来自对应主体，出场关系包含镜内的短暂变化。",
+    "analysisHeading": "把观察拆成可用的关系",
+    "statsHeading": "镜头长度与景别分布",
+    "cameraIntro": "标明切镜点与镜内变化。机位、焦段和未能实测的接触安排属于复刻设计，不能作为原片事实。",
+    "promptIntro": "时间轴版逐段写明景别、机位、运镜、动作和结束状态。共同设定与分段方案可单独复制。",
+    "promptGuides": [
+      "先提供与本片对应的人物和场景参考，确认外观、数量与相对位置。",
+      "按时间窗安排镜头；同一动作窗内连续完成起势、应对、接触或状态变化。",
+      "生成后检查动作衔接、空间方向、人物身份与状态的跨镜连续性。"
+    ]
+  },
+  "media": [
+    {
+      "src": "preview-web.mp4",
+      "label": "完整带声预览 · 640×360"
+    }
+  ]
+}

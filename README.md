@@ -225,3 +225,9 @@ GPT 先读轻量的 `read/reference-index.json` 定位候选，再读条目指�
 [片库作品](index.html?video=market-show) · [23 组综艺包装与 B 镜](reports/market-show/market.html) · [120 个逐镜单元](reports/market-show/shots-report.html)
 
 完整 640×480 静音预览。可查价签放大、番茄采访、同位换物与人物小志。
+
+## 难破 MG5｜日剧人物登场包装
+
+[片库条目](https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards) · [名片与照片的 15 段对照](https://manman130696-dot.github.io/film-library/docs/nanba-cards.html) · [45 个镜头单元](https://manman130696-dot.github.io/film-library/reports/nanba-cards/shots-report.html)
+
+约 97 秒，640×360 完整带声预览。重点看真人定格、照片分档拉远、同一人物的两张名片。帧数用于回看，新片按表演和阅读速度定节奏。
