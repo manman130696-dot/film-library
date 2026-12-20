@@ -72,7 +72,7 @@ jobs:
           a='<section class="section" id="shots">'
           change(p,a,patch['panel'].replace('@@','')+'\n'+a)
           change(p,'<a href="#study">包装拆解</a>','<a href="#study">包装拆解</a><a href="#fantasy">补充片</a>')
-          change(p,'45 个镜头单元 · 15 组参考 · 6 组创意迁移。','主片 45 个镜头单元 · 15 组参考，补充片 2 组参考，共 8 组创意迁移。')
+          change(p,'<p class="intro">45 个镜头单元 · 15 组参考 · 6 组创意迁移。','<p class="intro">主片 45 个镜头单元 · 15 组参考，补充片 2 组参考，共 8 组创意迁移。')
           for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data']),('creative-transfer.html',['creative-transfer-data','creative-transfer-extensions'])]:
            p=P(name);d=p.read_text()
            for f in files:d=re.sub(f+r'\.js\?v=[\w-]+',f+'.js?v=20261220-fantasy',d)
