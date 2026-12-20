@@ -254,6 +254,7 @@ for(const [id,{film:f,case:c}] of byCase){
  if(f.id==='nanba-cards'){r.evidence=c.evidenceBasis||c.visual_annotations.evidenceBasis;r.range='全片同轴，保留原混音';r.pending='分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。';r.editorialStatus='source_frames_reviewed';if(c.adaptation_suggestion.startsWith('实拍')){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}
  if(c.supplement_label){r.range=c.supplement_label;r.previewDuration=c.supplement_duration;}
  if(c.companion){const x=c.companion;r.companion={video:x.url,title:x.title,report:x.report,duration:x.sourceEnd};r.range+=' · 对照《包装4》另计时';r.pending='合影段已试听混音，具体乐器与音源待确认。';r.prompt+='\n'+x.prompt+'\n'+x.music;}
+ if(f.id==='aki-title'){r.evidence=c.evidenceBasis||c.visual_annotations.evidenceBasis;r.range='全片同轴，保留原混音';r.pending='画面与原混音已核对。时间按 30 fps 取样，尾段淡出为估计。';r.editorialStatus='source_frames_reviewed';if(c.adaptation_suggestion.startsWith('实拍')){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}
  records.push(r);
 }
 const rhythm=films.find(f=>f.id==='five-digit-rhythm');

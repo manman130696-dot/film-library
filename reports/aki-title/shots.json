@@ -1,0 +1,336 @@
+{
+  "source": "preview-web.mp4",
+  "title": "秋 Aki｜跟着柴犬开口的章节字",
+  "lang": "zh-CN",
+  "meta": {
+    "durationSeconds": 6.466667,
+    "fps": 30.0,
+    "width": 1920,
+    "height": 1080,
+    "aspect": 1.777778,
+    "codec": "h264",
+    "hasAudio": true,
+    "sourceSha256": "57787e35fa6ac5b3c4c601c9670955e38d2a593b7b74660dc41150c71964d19f"
+  },
+  "params": {
+    "threshold": 0.3,
+    "hz": 8.0,
+    "cutMethod": "ffmpeg-scene",
+    "motionMethod": "fredtalk-luma-delta-v2"
+  },
+  "seedCuts": [
+    2.133333
+  ],
+  "manualCuts": [],
+  "removedCuts": [],
+  "cast": [
+    {
+      "portrait": "portraits/A.jpg",
+      "portraitTime": 0.0,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 830,
+          "y": 87,
+          "width": 560,
+          "height": 560
+        }
+      },
+      "id": "A",
+      "name": "柴犬",
+      "note": "浅黄毛、竖耳、红项圈。先见正脸，切到门前只见背影。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/B.jpg",
+      "portraitTime": 6.266667,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 652,
+          "y": 295,
+          "width": 290,
+          "height": 290
+        }
+      },
+      "id": "B",
+      "name": "红衣男子",
+      "note": "红色长袖、深色长裤，手里端着一小碟黄色食物。",
+      "entityType": "character"
+    },
+    {
+      "portrait": "portraits/C.jpg",
+      "portraitTime": 6.266667,
+      "portraitSource": {
+        "width": 1920,
+        "height": 1080,
+        "coordinateBasis": "source pixels without auto rotation",
+        "crop": {
+          "x": 337,
+          "y": 155,
+          "width": 180,
+          "height": 180
+        }
+      },
+      "id": "C",
+      "name": "桌边人物",
+      "note": "室内画左，粉红上衣，坐在桌边。远景只作位置参照。",
+      "entityType": "character"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "title": "柴犬三次仰头，标题跟着换档",
+      "start": 0.0,
+      "end": 2.133333,
+      "seconds": 2.133333,
+      "motion": 3.834,
+      "size": "medium-close",
+      "category": "reaction",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "A"
+      ],
+      "principalSubjects": [
+        "A"
+      ],
+      "backgroundSubjects": [],
+      "castPresence": {
+        "A": "主要"
+      },
+      "frame": "狗屋写着「松」，柴犬正面居中偏右。浅色口鼻藏在空心字中间。",
+      "fight": "柴犬先张嘴露舌，仰起下巴，口鼻落回正前。又两次抬头张嘴，末次很快收住，视线仍向前。",
+      "beats": [
+        [
+          "00:00.000",
+          "先认狗脸和左边的狗屋"
+        ],
+        [
+          "00:00.233",
+          "嘴已张开，字还没来"
+        ],
+        [
+          "00:00.267",
+          "第一下，轮廓突然撑开"
+        ],
+        [
+          "00:00.300",
+          "嘴旁的放射短线"
+        ],
+        [
+          "00:00.400",
+          "回小，短线消失"
+        ],
+        [
+          "00:01.033",
+          "下一次仰头前"
+        ],
+        [
+          "00:01.067",
+          "第二下大字"
+        ],
+        [
+          "00:01.233",
+          "回落到常态"
+        ],
+        [
+          "00:01.833",
+          "第三下最短"
+        ],
+        [
+          "00:01.933",
+          "常态字先稳住"
+        ],
+        [
+          "00:02.100",
+          "正面近景末帧"
+        ]
+      ],
+      "cameraRead": "狗屋屋檐与后方格栅稳定。头向上扬，字向两侧张开。跳变来自字形切换，实拍没有跟着放大。",
+      "spatial": "左边屋檐守住参照点，右半个字围住狗嘴，读音压在胸前，底部给对白留行。",
+      "audio": "原混音听辨。开头短促低音和人声交叠，接着是几句抬高音调的短喊。能听到短而尖的叫声，未能分离出三次独立的字效音。",
+      "onscreenText": "秋 / Aki。画内字幕有「什么 猛哥 好像很好吃」「喂 阿松」。",
+      "remake": "在正面近景上叠两张对位的透明字稿。常态用略错开的浅线和暗边，右下配小号手写读音。强调态把字横向撑开，在发声点两侧添短线。选几次最清楚的开口瞬间直接换稿，嘴一收就撤线回小，实拍始终播放。按表演改变停留长度。",
+      "note": "先让观众认出嘴，再把字的中空处套在嘴上。大字多出的短线像把声音画了出来。缩回后还读得见季节，三个重音便不用重报三遍标题。",
+      "rhythm": "hook",
+      "rhythmNote": "先给狗脸。第 8 帧，空心「秋」和实心 Aki 同时出现，狗嘴两侧多出放射短线。第 12 帧切回小字，短线消失。第 32、55 帧又各冲大一次，分别在第 37、58 帧回小。狗屋的屋檐没变大。",
+      "frames": {
+        "a": {
+          "src": "frames/S01a.jpg",
+          "time": 0.32,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 200,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 0.3333333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 0.333333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 0.32,
+            "sourceSha256": "57787e35fa6ac5b3c4c601c9670955e38d2a593b7b74660dc41150c71964d19f"
+          }
+        },
+        "b": {
+          "src": "frames/S01b.jpg",
+          "time": 1.81,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1100,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 1.8333333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 1.833333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 1.81,
+            "sourceSha256": "57787e35fa6ac5b3c4c601c9670955e38d2a593b7b74660dc41150c71964d19f"
+          }
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "title": "门前见到背影，标题慢慢退去",
+      "start": 2.133333,
+      "end": 6.466667,
+      "seconds": 4.333334,
+      "motion": 1.268,
+      "size": "wide",
+      "category": "subject",
+      "camera": "static",
+      "transitionIn": "cut",
+      "subjects": [
+        "B",
+        "A",
+        "C"
+      ],
+      "principalSubjects": [
+        "B",
+        "A"
+      ],
+      "backgroundSubjects": [
+        "C"
+      ],
+      "castPresence": {
+        "B": "主要",
+        "A": "主要",
+        "C": "背景或边缘"
+      },
+      "frame": "绿叶与红枫分列两边，狗背靠画面下缘，门内红衣男子从桌旁向外走。",
+      "fight": "柴犬在门外仰视。红衣男子从桌面收手，手持黄色食物走到门槛，弯腰向下伸手。屋内另有人坐着，片段结束前没有看到狗吃下东西。",
+      "beats": [
+        [
+          "00:02.133",
+          "硬切，原位字叠在门口"
+        ],
+        [
+          "00:02.667",
+          "右侧枫叶呼应秋字"
+        ],
+        [
+          "00:04.600",
+          "门框和字仍在原位"
+        ],
+        [
+          "00:05.333",
+          "字变淡，男子端碟走近"
+        ],
+        [
+          "00:05.833",
+          "弯腰时只余弱轮廓"
+        ],
+        [
+          "00:06.133",
+          "手伸向狗，字近乎消失"
+        ],
+        [
+          "00:06.433",
+          "人物与狗接管画面"
+        ]
+      ],
+      "cameraRead": "从狗的对面切到狗身后更远的位置，两侧枝条虚化。门柱不动，红衣男子从深处向镜头靠近并下蹲。",
+      "spatial": "门框隔开室内餐桌和室外狗背。本人弯腰后，脸、手与狗头在中央连成一条向下的斜线。",
+      "audio": "原混音听辨。切后较长的一句问话占前景，接着几声短促应答和细响挤在一起，结尾又有人插话。",
+      "onscreenText": "秋 / Aki 渐退。画内字幕有「你要吃栗金团吗」「我要吃 我要吃」，末句提到拉肚子。",
+      "remake": "把常态标题放在两段实拍上方同一轨，先回小再换底片。近景硬切到有季节线索的全景，字组不重播入场。按人物走近的时间慢慢降透明度，手与小动物相遇处保持干净，字幕独立排在下方。",
+      "note": "观众先把这个字和狗的开口连在一起，换景才看到满院枫叶。一个字先替角色发声，随后给整段故事标出季节。等人弯腰，视线顺着他的手落回狗身上。",
+      "rhythm": "close",
+      "rhythmNote": "1.933 秒字回小。2.133 秒，正脸换成门前背影，秋和 Aki 在切点两侧位置一致。红叶从右侧伸进画面，红衣男子从桌边走近。约 4.6 秒起线条逐渐变淡，约 6.1 秒近乎消失。",
+      "frames": {
+        "a": {
+          "src": "frames/S02a.jpg",
+          "time": 2.78,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 1680,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 2.8,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 2.8,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 2.78,
+            "sourceSha256": "57787e35fa6ac5b3c4c601c9670955e38d2a593b7b74660dc41150c71964d19f"
+          }
+        },
+        "b": {
+          "src": "frames/S02b.jpg",
+          "time": 5.82,
+          "timeBasis": "requested-seek",
+          "decodedEvidence": {
+            "pts": 3500,
+            "timeBase": {
+              "num": 1,
+              "den": 600
+            },
+            "sourcePtsTime": 5.833333333333333,
+            "method": "ffmpeg-showinfo",
+            "ptsTime": 5.833333333,
+            "sourceStartPtsTime": 0.0,
+            "inputSeekTime": 5.82,
+            "sourceSha256": "57787e35fa6ac5b3c4c601c9670955e38d2a593b7b74660dc41150c71964d19f"
+          }
+        }
+      }
+    }
+  ],
+  "report": {
+    "title": "秋 Aki｜跟着柴犬开口的章节字",
+    "actionLabel": "表演与字形变化",
+    "headline": "狗一张嘴，\n“秋”就跟着喊",
+    "intro": "先看狗嘴两侧的短线，再看门框。字在前一镜跟着表演跳了三次，到了后一镜，才安静下来做季节标题。",
+    "kicker": "FREDTALK SHOTS / 逐帧研究",
+    "audioFallback": "未标注可确认的对白或声音内容；请参照原片音轨与观察边界。",
+    "shotHeading": "逐镜动作档案",
+    "peopleHeading": "先分清人物，再看空间关系",
+    "peopleIntro": "人物与背景群体分开记录。头像来自对应主体，出场关系包含镜内的短暂变化。",
+    "analysisHeading": "把观察拆成可用的关系",
+    "statsHeading": "镜头长度与景别分布",
+    "cameraIntro": "标明切镜点与镜内变化。机位、焦段和未能实测的接触安排属于复刻设计，不能作为原片事实。",
+    "promptIntro": "时间轴版逐段写明景别、机位、运镜、动作和结束状态。共同设定与分段方案可单独复制。",
+    "promptGuides": [
+      "先提供与本片对应的人物和场景参考，确认外观、数量与相对位置。",
+      "按时间窗安排镜头；同一动作窗内连续完成起势、应对、接触或状态变化。",
+      "生成后检查动作衔接、空间方向、人物身份与状态的跨镜连续性。"
+    ]
+  },
+  "media": [
+    {
+      "src": "preview-web.mp4",
+      "label": "完整原声预览 · 640×360"
+    }
+  ]
+}

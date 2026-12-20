@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "8015301bac53d157ec5c229da985b23ffefb7fd4eadd389afcdbc329d87369fb",
+  "source_digest": "b7e45e7c1172bc49b6c2b6c34e3ee9e6ae32c2c4c7d7e95164c818d7f55d6cc1",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 1254,
+  "entry_count": 1256,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,186 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "aki-title-c01",
+      "film_id": "aki-title",
+      "case_id": "aki-title-c01",
+      "title": "柴犬开口｜两档手绘字，三次短促放大",
+      "work": "秋 Aki｜跟着柴犬开口的章节字",
+      "source_range": {
+        "label": "00:00.000–00:02.133",
+        "note": "全片同轴，保留原混音",
+        "start": 0,
+        "end": 2.133333
+      },
+      "purpose_ids": [
+        "emphasize",
+        "fun"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让观众认出嘴，再把字的中空处套在嘴上。大字多出的短线像把声音画了出来。缩回后还读得见季节，三个重音便不用重报三遍标题。"
+      },
+      "observation": "先给狗脸。第 8 帧，空心「秋」和实心 Aki 同时出现，狗嘴两侧多出放射短线。第 12 帧切回小字，短线消失。第 32、55 帧又各冲大一次，分别在第 37、58 帧回小。狗屋的屋檐没变大。",
+      "understanding": "先让观众认出嘴，再把字的中空处套在嘴上。大字多出的短线像把声音画了出来。缩回后还读得见季节，三个重音便不用重报三遍标题。",
+      "scene": "宠物、人物口头禅、器具发声都能用动作带出标题。",
+      "fun": "「秋」的火字旁围住口鼻，笔画内部透明。偏白的手写 Aki 靠在右下捺上，实心压住细轮廓。",
+      "visual_observations": {
+        "视觉风格": "狗的毛发和口鼻仍然活动，手绘字在前景切换。",
+        "材质与纹理": "线段端头互相穿出，深浅两道边没有完全重合。",
+        "配色": "深绿枝叶托住偏白的细线，浅毛处靠深边辨字。",
+        "动效方式": "开口时换成宽字加短线，合口附近收回，实拍底图保持连续。",
+        "运动节奏": "大态连续保持 4、5、3 帧，前两段小态分别持续 20、18 帧。",
+        "文字与图形设计": "「秋」的火字旁围住口鼻，笔画内部透明。偏白的手写 Aki 靠在右下捺上，实心压住细轮廓。",
+        "镜头运动": "狗屋屋檐与后方格栅稳定。头向上扬，字向两侧张开。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "材质与纹理",
+        "配色",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "镜头运动"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "纸张颗粒、笔刷与撕边网点",
+        "暗底/虚化实拍 + 高亮前景字图",
+        "实拍联动与局部夸张变形",
+        "镜内重复与逐次递进",
+        "章节体系、列表导航与片名大字",
+        "固定机位（静候主体与局部动作）"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "一段正面重复动作近景，两张共用中心的透明字稿，保留现场声音。"
+      },
+      "search_aliases": [
+        "两档跳字",
+        "柴犬张嘴",
+        "放射短线",
+        "手绘空心字",
+        "动作卡点",
+        "拟声字",
+        "秋 Aki",
+        "包装5",
+        "章节标题",
+        "日式手绘"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aki-title/evidence/00009.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aki-title-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aki-title.html#aki-title-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aki-title&case=aki-title-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aki-title/preview-web.mp4",
+        "start": 0,
+        "end": 2.133333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "《包装5.mp4》视频 6.467 秒，30 fps。按解码时间连续看完 194 帧，以字边位置比对两档图形。帧号从 0 起，区间含起点、不含终点。",
+      "pending": "画面与原混音已核对。时间按 30 fps 取样，尾段淡出为估计。",
+      "prompt_available": true
+    },
+    {
+      "id": "aki-title-c02",
+      "film_id": "aki-title",
+      "case_id": "aki-title-c02",
+      "title": "字留在原地｜从狗的声音变成秋天的标题",
+      "work": "秋 Aki｜跟着柴犬开口的章节字",
+      "source_range": {
+        "label": "00:01.933–00:06.467",
+        "note": "全片同轴，保留原混音",
+        "start": 1.933333,
+        "end": 6.466667
+      },
+      "purpose_ids": [
+        "mood",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "观众先把这个字和狗的开口连在一起，换景才看到满院枫叶。一个字先替角色发声，随后给整段故事标出季节。等人弯腰，视线顺着他的手落回狗身上。"
+      },
+      "observation": "1.933 秒字回小。2.133 秒，正脸换成门前背影，秋和 Aki 在切点两侧位置一致。红叶从右侧伸进画面，红衣男子从桌边走近。约 4.6 秒起线条逐渐变淡，约 6.1 秒近乎消失。",
+      "understanding": "观众先把这个字和狗的开口连在一起，换景才看到满院枫叶。一个字先替角色发声，随后给整段故事标出季节。等人弯腰，视线顺着他的手落回狗身上。",
+      "scene": "章节切换、旅行日记、从局部动作交代地点和时令。",
+      "fun": "大字像透明窗，门柱和红衣都能从笔画里穿过。右下 Aki 仍和主字一起退去，下方对白另占一行或两行。",
+      "visual_observations": {
+        "视觉风格": "实景里的红叶、庭院与家常动作，接替图形交代时节。",
+        "配色": "左绿右红，中央红衣和右侧红叶隔着白色门框呼应。",
+        "构图与空间": "近处枝叶框住门洞，狗背在下沿，男人从室内往门槛靠近。",
+        "动效方式": "第 63、64 帧背景整幅更换，常态字保持原位，随后只见轮廓渐弱。",
+        "运动节奏": "第三次强调结束后不再复跳。切后完整保留约两秒半，才开始慢退。",
+        "整体审美气质": "日常感来自室内有人吃东西，院子里有狗仰头等，两个方向在门槛碰面。",
+        "文字与图形设计": "大字像透明窗，门柱和红衣都能从笔画里穿过。右下 Aki 仍和主字一起退去，下方对白另占一行或两行。",
+        "镜头运动": "固定门框，男子靠近形成尺度变化。",
+        "转场与画面衔接": "同一组字跨过正反向硬切，先看狗的脸，接着沿狗的视线看进屋。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "镜头运动",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "自然生活与纪实实景",
+        "冷暖与明暗情绪对照",
+        "前中后景遮挡与框式构图",
+        "前景锁定 + 背景动态切换",
+        "密集之后留白/留黑呼吸",
+        "温暖治愈与日常烟火气",
+        "章节体系、列表导航与片名大字",
+        "固定机位（静候主体与局部动作）",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "带有相同视觉中心的近景与环境全景，第二镜需要能解释标题的新线索。"
+      },
+      "search_aliases": [
+        "跨镜留字",
+        "季节转场",
+        "前景锁定",
+        "框景",
+        "枫叶",
+        "原位淡出",
+        "秋 Aki",
+        "包装5",
+        "章节标题",
+        "日式手绘"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/aki-title/evidence/00080.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/aki-title-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/aki-title.html#aki-title-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=aki-title&case=aki-title-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/aki-title/preview-web.mp4",
+        "start": 1.933333,
+        "end": 6.466667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "《包装5.mp4》视频 6.467 秒，30 fps。按解码时间连续看完 194 帧，以字边位置比对两档图形。帧号从 0 起，区间含起点、不含终点。",
+      "pending": "画面与原混音已核对。时间按 30 fps 取样，尾段淡出为估计。",
       "prompt_available": true
     },
     {

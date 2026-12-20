@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dimension": 10,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "groups": [
     {
       "name": "跟拍、平移与俯仰缓移",
@@ -72,7 +72,9 @@
         "market-show-c19",
         "alice-cg-c02",
         "alice-cg-c11",
-        "alice-cg-c14"
+        "alice-cg-c14",
+        "aki-title-c01",
+        "aki-title-c02"
       ],
       "note": "固定机位对照参考：相机本身不运动，运动来自被摄主体或局部操作。 按共同方法归类；各片段的原有做法、画风差异和核验范围分别保留。",
       "kind": "fixed"
