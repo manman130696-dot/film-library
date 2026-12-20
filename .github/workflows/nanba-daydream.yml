@@ -1,0 +1,112 @@
+name: Pair Nanba fantasy examples
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/nanba-daydream.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: "github.event.head_commit.message == 'Pair the photo daydream with the existing Nanba psychology study'"
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check every block and build the Nanba Cards entry
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path as P
+          import io,json,zipfile,re,hashlib,stat,subprocess
+          def load(p):return json.loads(P(p).read_text())
+          def save(p,d):P(p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          def change(p,a,b):
+           p=P(p);t=p.read_text();assert t.count(a)==1,(p,a,t.count(a));p.write_text(t.replace(a,b))
+          s=P('.nanba-daydream')
+          b=b''.join((s/f'part{i}').read_bytes() for i in range(4))
+          assert hashlib.sha256(b).hexdigest()=='e81ab4fbb6629bc78cefc9810243eae5b896f9ba07d5d8d7b9b70cd9fc211fa9'
+          root=P('reports/nanba-cards')
+          with zipfile.ZipFile(io.BytesIO(b)) as z:
+           assert len(z.namelist())==19
+           for path in z.namelist():
+            assert re.fullmatch(r'daydream(?:\.mp4|/f[0-9]{3}\.jpg)',path)
+            dest=root/path
+            assert not dest.exists() and not dest.parent.is_symlink()
+            dest.parent.mkdir(exist_ok=True);dest.write_bytes(z.read(path))
+          assert subprocess.check_output(['git','hash-object',str(s/'patch.json')],text=True).strip()=='307a1a1862e61c518a72749c0653257c0fb27215'
+          q=load(s/'patch.json');cid=q['id'];x=q['companion']
+          assert cid=='nanba-cards-c17' and len(x['evidenceFrames'])==18
+          assert all(P(f['image']).is_file() and f['time']<x['sourceEnd'] for f in x['evidenceFrames'])
+          assert hashlib.sha256(P(x['url']).read_bytes()).hexdigest()=='11a1c1edae82e542854417fd3ca9c0449582a6a1f971122d44ab34be525451f8'
+          for path,pairs in q['changes'].items():
+           assert path in ['index.html','dimensions.html','creative-transfer.js','archive-loader.js','scripts/build-reading-index.mjs','scripts/build-dimension-summary.mjs','scripts/build-reference-search.mjs']
+           for old,new in pairs:change(path,old,new)
+          p=P('entries/nanba-cards.json');e=load(p);c=e['cases'][-1]
+          assert len(e['cases'])==17 and c['id']==cid and 'companion' not in c
+          assert c['supplement']['url'].endswith('/fantasy.mp4')
+          e['tags']+=q['tags'];e['statusLabel']='17 组参考 · 主片和两条补充片均可带声回看'
+          e['summary']+=' 《包装4》用定格合影里的剪刀手串起真人反应与手绘幻想。'
+          c['title']=q['title'];c['companion']=x;c['tags']+=q['tags'];c['structure']=q['compare'];c['why']+=' '+q['why']
+          c['apply']+=' 合影段可用另一种做法。'+q['apply']+q['music']
+          a=c['visualAnnotations'];a['searchTags']+=q['tags'];a['summary']=q['compare'];a['companionReport']=x['report']
+          c['creativeTransfer']['手法']+=' '+q['apply']+q['music']
+          c['creativeTransfer']['新作建议']+=' '+q['example'];c['creativeTransfer']['创意延伸']+=' '+q['ext']['idea']
+          e['notes'].append(dict(title='17 B · 合影与配乐',text=q['observed']+q['audio']+q['music']))
+          e['prompts'].append(dict(kind='segment',label='17 B · 合影里的脑内小剧场',caption='补充片《包装4》 · 0.00–7.73 秒',text=q['prompt']+q['music']))
+          e['prompts'][-2]['text']+=' 新作配乐建议。幻想展开时引入短促的节奏，纸币掠过时给旋律让出空隙，笑脸重现时接回，切到对方反应时收住。'
+          save(p,e)
+          for p,prefix in [(P('docs/nanba-cards.html'),'../reports/nanba-cards/'),(root/'shots-report.html','')]:
+           change(p,'<p>以上时码均对应补充片。新作按表演、信息量和阅读时间调整节奏。</p></section>',q['panel'].replace('@@',prefix)+'</section>')
+           change(p,'17　心理活动可视化｜让纸币挡住笑脸</h3>','17 A　心理活动可视化｜让纸币挡住笑脸</h3><p><a style="color:#ffda8a" href="#daydream">↓ 对照 B · 合影里的脑内小剧场与配乐</a></p>')
+           change(p,'补充片　/　包装3　　18.6 秒 · 带声','包装3 与 包装4　/　18.6 秒与 7.73 秒 · 各自带声')
+           change(p,'先看周围的人怎么靠近，再看纸币什么时候让开。','先看群像如何围住人物，再对照纸币遮脸和合影定格两种内心戏。')
+          change('docs/nanba-cards.html','补充片 · 两段幻想 ↓','补充片 ↓</a><a href="#daydream">合影与配乐 ↓')
+          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data']),('creative-transfer.html',['creative-transfer-data','creative-transfer-extensions','creative-transfer'])]:
+           p=P(name);d=p.read_text()
+           for f in files:d=re.sub(f+r'\.js\?v=[\w-]+',f+'.js?v=20261220-daydream',d)
+           p.write_text(d)
+          p=P('references/search-purpose-editorial.json');d=load(p);r=d['records'][cid];r['aliases']+=q['tags'];r['basis']=q['compare'];r['materials']+=' '+q['layout'];save(p,d)
+          p=P('references/dimension-editorial.tsv');rows=p.read_text().splitlines()
+          i=next(i for i,row in enumerate(rows) if row.startswith(cid+'|'));row=rows[i].split('|');row[1]=q['title'];row[2]=q['compare'];row[3]+=' '+q['layout'];row[4]+=' '+q['apply'];rows[i]='|'.join(row);p.write_text('\n'.join(rows)+'\n')
+          assert sum(len(load(P(f'references/collections/dimension-{i}.json'))['groups']) for i in range(12))==91
+          for k in ['build-reading-index','build-dimension-summary','build-reference-search']:subprocess.run(['node','scripts/'+k+'.mjs'],check=True)
+          idx=load('read/index.json')
+          p=P('creative-transfer-data.js');d=json.loads(p.read_text().split('=',1)[1].strip().rstrip(';'))
+          d['source']=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();d['sourceDigest']=idx['source_digest']
+          item=next(j for j in d['cases'] if j['id']==cid);item['archiveTitle']=q['title'];item['observed']+=' 《包装4》'+q['observed']
+          item['companion']={'video':x['url'],'image':x['image'],'report':x['report'],'from':0,'to':x['sourceEnd']}
+          t=item['creativeTransfer'];t['title']=q['title'];t['logic']=q['compare'];t['technique']+=' '+q['apply']+q['music'];t['new_examples'].append(q['example'])
+          p.write_text('window.CREATIVE_TRANSFER='+json.dumps(d,ensure_ascii=False,separators=(',',':'))+';\n')
+          p=P('creative-transfer-extensions.js');head,raw=p.read_text().split('window.CREATIVE_EXTENSIONS =',1);d=json.loads(raw.strip().rstrip(';'))
+          v=d['entries'][cid];v['tags'].append('sound');v['extensions'].append(q['ext'])
+          p.write_text(head+'window.CREATIVE_EXTENSIONS = '+json.dumps(d,ensure_ascii=False,indent=2)+';\n')
+          PY
+      - name: Test all four indexes and creative links
+        run: |
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node scripts/check-creative-transfer.mjs
+          node scripts/check-creative-mixes.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
+          node - <<'JS'
+          const assert=require('node:assert/strict'),film=require('./read/films/nanba-cards.json'),data=require('./read/references.json').entries,search=require('./reference-search.js');
+          assert.equal(film.visual_annotation_count,17);
+          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=4));
+          const mine=data.filter(e=>e.film_id==='nanba-cards');
+          assert.equal(mine.length,17);assert.ok(mine.every(e=>e.methods.length&&e.playback.available));
+          for(const [query,n] of [['漫画名片',1],['海报合影',6],['双面名片',15],['真人动态漫画合成',16],['心理活动可视化',17],['脑内小剧场',17],['包装4',17]])assert.ok(search.search(data,{query}).some(x=>x.entry.id===film.cases[n-1].id),query);
+          for(const c of film.cases){const file=c.supplement_label?'fantasy.mp4':'preview-web.mp4';assert.ok(c.playback_url.endsWith('/'+file));assert.ok(mine.find(x=>x.id===c.id).playback.video_url.endsWith('/'+file));}
+          assert.equal(film.cases[16].companion.evidenceFrames.length,18);
+          assert.ok(mine.find(x=>x.id==='nanba-cards-c17').companion.video.endsWith('/daydream.mp4'));
+          JS
+      - name: Publish only the reviewed film, media and indexes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- creative-transfer.js scripts/build-reference-search.mjs docs/nanba-cards.html scripts/build-reading-index.mjs reports/nanba-cards entries/nanba-cards.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js creative-transfer-data.js creative-transfer-extensions.js creative-transfer.html
+          git rm -r -- .nanba-daydream
+          git commit -m 'Pair Nanba photo and money fantasies with separate playback and scoring notes'
+          git push origin HEAD:main
