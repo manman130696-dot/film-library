@@ -1,7 +1,7 @@
 {
   "id": "nanba-cards",
   "title": "日剧人物登场包装｜漫画名片与照片补叙",
-  "summary": "家人登场时，真人动作给出性格，漫画名片报姓名，合照退远揭开来历。主角两次报出同一个名字，第一次写威名，第二次写愿望。 补充片《包装3》用会动的群像海报和反复掠过笑脸的纸币，把人物的幻想演出来。",
+  "summary": "家人登场时，真人动作给出性格，漫画名片报姓名，合照退远揭开来历。主角两次报出同一个名字，第一次写威名，第二次写愿望。 补充片《包装3》用会动的群像海报和反复掠过笑脸的纸币，把人物的幻想演出来。 《包装4》用定格合影里的剪刀手串起真人反应与手绘幻想。",
   "subtitle": "日式真人漫画化动效 · 动作定格、照片分档、双面人物卡",
   "categories": [
     "视觉动效",
@@ -22,7 +22,16 @@
     "真人动态漫画合成",
     "心理活动可视化",
     "包装3",
-    "纸币遮脸"
+    "纸币遮脸",
+    "合影定格",
+    "黑场跳切",
+    "表情放大",
+    "脑内小剧场",
+    "剪刀手",
+    "手绘移门",
+    "背景音乐",
+    "包装4",
+    "反应镜头"
   ],
   "preference": "日式真人漫画化动效。先看人物的真实动作，再选最能代表他的姿态。换片时根据表演、台词、音乐和可读性确定停留时间，不套用原片帧数。",
   "related_works": [],
@@ -3127,7 +3136,7 @@
       "videoId": "nanba-cards",
       "start": 11.633333,
       "end": 17.533333,
-      "title": "心理活动可视化｜让纸币挡住笑脸",
+      "title": "心理活动可视化｜纸币遮脸与合影里的脑内小剧场",
       "kind": "packaging",
       "tags": [
         "心理活动可视化",
@@ -3136,7 +3145,16 @@
         "幻想切回现实",
         "横向拖影",
         "折线生长",
-        "包装3"
+        "包装3",
+        "合影定格",
+        "黑场跳切",
+        "表情放大",
+        "脑内小剧场",
+        "剪刀手",
+        "手绘移门",
+        "背景音乐",
+        "包装4",
+        "反应镜头"
       ],
       "uses": [
         "先由符号说清他在想钱，再让钱近到妨碍观众看脸。每次纸币飞走，观众都会重新看见他笑得有多开心。切回餐桌后，旁人的表情给幻想收尾。"
@@ -3151,9 +3169,155 @@
       "creativeTransfer": {
         "出发点（推断）": "怎样把一句心里话拍成有开始、有升级、还能突然结束的小戏？",
         "逻辑": "11.63 秒，餐桌上的人低头，横向拖影把暗景带进蓝天金字。白衣人张开手，折线从左下向右生长。14.47 秒切近，纸币在镜头前反复掠过，遮住脸又露出笑容。17.53 秒硬切回白衬衫男子。先由符号说清他在想钱，再让钱近到妨碍观众看脸。每次纸币飞走，观众都会重新看见他笑得有多开心。切回餐桌后，旁人的表情给幻想收尾。",
-        "手法": "在远处放符号，中景让人接住愿望，近处让物件干扰视线。进幻想用拖影，出幻想用硬切。",
-        "新作建议": "加班的人盯着假期余额。日历格铺成海岸线，纸页飞到镜头前，露出一副墨镜。硬切回办公室，他手里只有一张请假单。 等快递时，地图上的小车变成一辆辆推车。纸箱从下方越堆越高，只剩眼睛还在找自己的单号。门铃响，门外是邻居的小信封。",
-        "创意延伸": "旅客盯着窗外，雪山明信片铺满天空。大片白雪蒙住镜头，散开时才看清是出票机吐出的候补单。"
+        "手法": "在远处放符号，中景让人接住愿望，近处让物件干扰视线。进幻想用拖影，出幻想用硬切。 先找一个能在结尾再做一次的真实动作。把合影裁到看清表情，给目光前方留空。让幻想从空处出现，再逐层改变眼神、肤色、肢体。裁切档数和停顿按新片表演调整。以后做这类心理活动可视化，默认设计一段背景音乐。现实段给人声留空间，合影定住时引入短促的节奏动机，分档切近时重复它。最后一档让鼓点停一下，留出看表情的时间。门打开时让旋律回来，双手张开时放出重音。若下一镜回到现实，就在反应切点收住音乐。",
+        "新作建议": "加班的人盯着假期余额。日历格铺成海岸线，纸页飞到镜头前，露出一副墨镜。硬切回办公室，他手里只有一张请假单。 等快递时，地图上的小车变成一辆辆推车。纸箱从下方越堆越高，只剩眼睛还在找自己的单号。门铃响，门外是邻居的小信封。 合影｜临上台前，搭档伸手邀请击掌，新人僵在原地。切近他的眼睛，瞳孔旁拉开一块小幕布，脑海里的两只手已练了好几次。现实里终于拍上，掌声接住音乐的最后一拍。",
+        "创意延伸": "旅客盯着窗外，雪山明信片铺满天空。大片白雪蒙住镜头，散开时才看清是出票机吐出的候补单。 短跑选手站在起跑线上。心里的小人已经冲过终点，乐队却一直重复起跑前的短句。切回现实，教练刚刚把哨子放到嘴边。"
+      },
+      "companion": {
+        "url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream.mp4",
+        "sourceStart": 0,
+        "sourceEnd": 7.733333,
+        "label": "《包装4》 · 7.73 秒 · 带声 · 独立时间轴",
+        "title": "合影里的脑内小剧场",
+        "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f198.jpg",
+        "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6",
+        "report": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/shots-report.html#daydream",
+        "observed": "手机取景时，女生张开双臂比耶，旁边的男生张着嘴。合影定住后，三次短黑场把画面逐级裁向男生。黑线沿头发、衣领和五官长出来，右边画出移门。门里的人一动，他的眼睛跟着变圆，脸涨红，手从胸前弹开。画中人和男生都比出剪刀手，呼应了开头的姿势。片段停在满屏粉心。",
+        "why": "前面每次切近都在问他看见了什么。等右边的门打开，观众才找到答案。最后把女生真实做过的动作还给男生，心里话就有了具体的样子。",
+        "layout": "保留真人脸和张嘴的轮廓，黑色竖线压暗背景。移门占画面右侧，黄色门缝和星点先吸引视线，再由红脸、白色气流与粉心把注意力带回男生。",
+        "audio": "《包装4》原混音试听。前段人声靠前，约 2.4 秒，短促的咔嗒声和密集鼓点接住定格。约 4.8 秒一记重音后，尾响逐渐退下去。约 5.9 秒，带颤动的持续音随移门画面进入。混音里配乐和音效有重叠，未确认具体乐器或曲名。",
+        "music": "以后做这类心理活动可视化，默认设计一段背景音乐。现实段给人声留空间，合影定住时引入短促的节奏动机，分档切近时重复它。最后一档让鼓点停一下，留出看表情的时间。门打开时让旋律回来，双手张开时放出重音。若下一镜回到现实，就在反应切点收住音乐。",
+        "apply": "先找一个能在结尾再做一次的真实动作。把合影裁到看清表情，给目光前方留空。让幻想从空处出现，再逐层改变眼神、肤色、肢体。裁切档数和停顿按新片表演调整。",
+        "prompt": "16:9 真人喜剧包装，固定同一张双人合影。用短黑场隔开几次阶跃裁切，每次少留一部分环境，最后保留惊讶的脸和视线前方的空位。沿发丝和衣领接上粗细不匀的黑线，右侧逐笔画出移门。门里的人做出开头同伴的招牌动作，主角先瞪眼，再红脸，最后张开双臂回应。让表情先于装饰出现，特效避开眼睛。",
+        "comparison": "《包装3》把人带进想象中的场景，纸币飞走才看清笑脸。《包装4》让人留在原地，用一扇画出来的门解释他为什么愣住。想让观众看愿望有多大，就换掉整个环境。想让观众盯住一个人的反应，就把幻想画在他的视线旁。",
+        "evidenceFrames": [
+          {
+            "frameIndex": 0,
+            "time": 0,
+            "caption": "手机取景，两人入画",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f000.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 48,
+            "time": 1.6,
+            "caption": "女生张臂、抬脚比耶",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f048.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 68,
+            "time": 2.266667,
+            "caption": "短黑场，取景结束",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f068.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 70,
+            "time": 2.333333,
+            "caption": "合影定住",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f070.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 108,
+            "time": 3.6,
+            "caption": "第一跳，裁到两人上身",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f108.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 123,
+            "time": 4.1,
+            "caption": "第二跳，焦点偏向男生",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f123.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 138,
+            "time": 4.6,
+            "caption": "第三跳，惊讶占据画面",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f138.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 158,
+            "time": 5.266667,
+            "caption": "画框与第一笔发线",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f158.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 165,
+            "time": 5.5,
+            "caption": "黑线沿五官、衣领加深",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f165.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 174,
+            "time": 5.8,
+            "caption": "右侧框出双扇移门",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f174.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 186,
+            "time": 6.2,
+            "caption": "门面画出树和水",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f186.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 192,
+            "time": 6.4,
+            "caption": "门缝露出人影，眼睛画圆",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f192.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 198,
+            "time": 6.6,
+            "caption": "放大脸和画中人",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f198.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 206,
+            "time": 6.866667,
+            "caption": "脸从下方开始变红",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f206.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 216,
+            "time": 7.2,
+            "caption": "双手攥紧，蓄势",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f216.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 218,
+            "time": 7.266667,
+            "caption": "双臂张开，比耶回应",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f218.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 222,
+            "time": 7.4,
+            "caption": "白色气流和粉心冲出",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f222.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          },
+          {
+            "frameIndex": 231,
+            "time": 7.7,
+            "caption": "停在情绪最满处",
+            "image": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/daydream/f231.jpg",
+            "sourceSha256": "3e744cb36271d38b72aa9849020395b25f744ae9d219df00a01afd7dda06bff6"
+          }
+        ]
       },
       "details_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c17",
       "viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c17",
@@ -3166,15 +3330,15 @@
       "supplement_label": "补充片《包装3》 · 独立时间轴 · 18.6 秒 · 带声",
       "supplement_duration": 18.6,
       "existing_record": {
-        "structure": "11.63 秒，餐桌上的人低头，横向拖影把暗景带进蓝天金字。白衣人张开手，折线从左下向右生长。14.47 秒切近，纸币在镜头前反复掠过，遮住脸又露出笑容。17.53 秒硬切回白衬衫男子。",
+        "structure": "《包装3》把人带进想象中的场景，纸币飞走才看清笑脸。《包装4》让人留在原地，用一扇画出来的门解释他为什么愣住。想让观众看愿望有多大，就换掉整个环境。想让观众盯住一个人的反应，就把幻想画在他的视线旁。",
         "typography": "弧形金字做顶，左右是铃铛与 777，底部叠加折线。远处的货币符号很小，近处的纸币大到能盖住一张脸。",
         "motion": "11.63 秒，餐桌上的人低头，横向拖影把暗景带进蓝天金字。白衣人张开手，折线从左下向右生长。14.47 秒切近，纸币在镜头前反复掠过，遮住脸又露出笑容。17.53 秒硬切回白衬衫男子。",
-        "why": "先由符号说清他在想钱，再让钱近到妨碍观众看脸。每次纸币飞走，观众都会重新看见他笑得有多开心。切回餐桌后，旁人的表情给幻想收尾。"
+        "why": "先由符号说清他在想钱，再让钱近到妨碍观众看脸。每次纸币飞走，观众都会重新看见他笑得有多开心。切回餐桌后，旁人的表情给幻想收尾。 前面每次切近都在问他看见了什么。等右边的门打开，观众才找到答案。最后把女生真实做过的动作还给男生，心里话就有了具体的样子。"
       },
-      "adaptation_suggestion": "从现实里一个短暂停顿进入幻想。用远景图标点题，再让同一主题的实物穿过前景。遮挡后留出读表情的空隙，笑容最清楚时切回现场。",
+      "adaptation_suggestion": "从现实里一个短暂停顿进入幻想。用远景图标点题，再让同一主题的实物穿过前景。遮挡后留出读表情的空隙，笑容最清楚时切回现场。 合影段可用另一种做法。先找一个能在结尾再做一次的真实动作。把合影裁到看清表情，给目光前方留空。让幻想从空处出现，再逐层改变眼神、肤色、肢体。裁切档数和停顿按新片表演调整。以后做这类心理活动可视化，默认设计一段背景音乐。现实段给人声留空间，合影定住时引入短促的节奏动机，分档切近时重复它。最后一档让鼓点停一下，留出看表情的时间。门打开时让旋律回来，双手张开时放出重音。若下一镜回到现实，就在反应切点收住音乐。",
       "evidence_status": "existing_archive_record_not_reverified_by_this_build",
       "visual_annotations": {
-        "summary": "先由符号说清他在想钱，再让钱近到妨碍观众看脸。每次纸币飞走，观众都会重新看见他笑得有多开心。切回餐桌后，旁人的表情给幻想收尾。",
+        "summary": "《包装3》把人带进想象中的场景，纸币飞走才看清笑脸。《包装4》让人留在原地，用一扇画出来的门解释他为什么愣住。想让观众看愿望有多大，就换掉整个环境。想让观众盯住一个人的反应，就把幻想画在他的视线旁。",
         "searchTags": [
           "心理活动可视化",
           "纸币遮脸",
@@ -3182,7 +3346,16 @@
           "幻想切回现实",
           "横向拖影",
           "折线生长",
-          "包装3"
+          "包装3",
+          "合影定格",
+          "黑场跳切",
+          "表情放大",
+          "脑内小剧场",
+          "剪刀手",
+          "手绘移门",
+          "背景音乐",
+          "包装4",
+          "反应镜头"
         ],
         "borrowScope": [
           "视觉风格",
@@ -3370,7 +3543,8 @@
           "report": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/shots-report.html#fantasy",
           "video": "reports/nanba-cards/fantasy.mp4"
         },
-        "evidenceBasis": "补充片《包装3.mp4》独立时间轴，18.6 秒，30 帧/秒。按连续画面核对，帧号从 0 起，仅供定位。"
+        "evidenceBasis": "补充片《包装3.mp4》独立时间轴，18.6 秒，30 帧/秒。按连续画面核对，帧号从 0 起，仅供定位。",
+        "companionReport": "reports/nanba-cards/shots-report.html#daydream"
       }
     }
   ]

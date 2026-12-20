@@ -1737,7 +1737,8 @@ window.CREATIVE_EXTENSIONS = {
     "nanba-cards-c17": {
       "tags": [
         "surreal",
-        "emotion"
+        "emotion",
+        "sound"
       ],
       "extensions": [
         {
@@ -1746,6 +1747,13 @@ window.CREATIVE_EXTENSIONS = {
           "title": "吹到眼前的雪",
           "idea": "旅客盯着窗外，雪山明信片铺满天空。大片白雪蒙住镜头，散开时才看清是出票机吐出的候补单。",
           "note": "先让白色把两地连起来，最后才露出纸上的字。"
+        },
+        {
+          "id": "x2",
+          "ability": "sound",
+          "title": "等不到的落拍",
+          "idea": "短跑选手站在起跑线上。心里的小人已经冲过终点，乐队却一直重复起跑前的短句。切回现实，教练刚刚把哨子放到嘴边。",
+          "note": "让音乐停在未解决的音上，把真正的落拍留给迈出去的第一步。"
         }
       ]
     }

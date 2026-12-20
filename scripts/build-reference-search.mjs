@@ -35,6 +35,7 @@ const entries=records.map(r=>{
     thumbnail_url:absolute(r.image||(r.type==='image'?'style-references/landmark-postcards/reference-01.jpg':'')),
     detail_url:absolute('dimensions.html#/record/'+r.id),source_url:absolute(r.source),film_viewer_url:absolute(r.playback),
     playback:{available:playable,video_url:playable?absolute(r.video):null,start:playable?(r.playbackStart??r.start):null,end:playable?(r.playbackEnd??r.end):null,preview_covers_range:r.previewCoversRange??null,note:r.type==='image'?'静态样本；不据此推断原片运动。':playable?'视频按文件内时间播放；原片定位时间另列。':'站内视频未确认覆盖完整范围；以截图和归档记录为准。'},
+    ...(r.companion?{companion:r.companion}:{}),
     evidence:r.evidence,pending:r.pending,prompt_available:!r.noPrompt&&!!r.prompt};
 });
 const digest=createHash('sha256');

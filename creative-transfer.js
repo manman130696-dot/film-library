@@ -124,22 +124,25 @@ function show(id,ideaId){
  const credit=partner?'<div class="crossRef">'+esc(mix.bridge)+'<a href="'+refURL+'" target="_blank" rel="noopener">搭配参考 · '+esc(label)+' ↗</a></div>':'';
  $('origin').textContent=films.get(x.filmId)+'　·　'+span(x);
  const para=(k,v)=>'<h3>'+k+'</h3><p>'+esc(v)+'</p>';
- $('body').innerHTML='<div class="focus"><div><video controls muted playsinline preload="none" poster="'+esc(x.image)+'" id="filmPlayer" aria-label="片段预览"></video><div class="src"><button id="replay">▶ 播放选段</button><a href="'+esc(x.viewer)+'" target="_blank" rel="noopener">作品页 ↗</a><a href="'+esc(x.source)+'" target="_blank" rel="noopener">原档 ↗</a>'+(x.recordId?'<a href="dimensions.html#/record/'+encodeURIComponent(x.recordId)+'" target="_blank" rel="noopener">十二维 ↗</a>':'')+'</div><div id="playStatus" class="muted"></div>'+para('原片画面 · 抽帧与归档',x.observed)+'</div><div><span class="muted">'+esc(m?.name||'普通参考')+'</span><h2>'+esc(t.title)+'</h2>'+para('创意出发点 · 分析判断',t.starting_point)+para(m?'创意逻辑':'筛选依据',t.logic)+para(m?'可借的手法':'可借之处',t.technique)+'</div></div>'+
+ $('body').innerHTML='<div class="focus"><div><video controls muted playsinline preload="none" poster="'+esc(x.image)+'" id="filmPlayer" aria-label="片段预览"></video><div class="src"><button id="replay">▶ 播放选段</button>'+(x.companion?'<button id="replayCompanion">▶ 合影与配乐</button><a href="'+esc(x.companion.report)+'" target="_blank" rel="noopener">并排拆解 ↗</a>':'')+'<a href="'+esc(x.viewer)+'" target="_blank" rel="noopener">作品页 ↗</a><a href="'+esc(x.source)+'" target="_blank" rel="noopener">原档 ↗</a>'+(x.recordId?'<a href="dimensions.html#/record/'+encodeURIComponent(x.recordId)+'" target="_blank" rel="noopener">十二维 ↗</a>':'')+'</div><div id="playStatus" class="muted"></div>'+para('原片画面 · 抽帧与归档',x.observed)+'</div><div><span class="muted">'+esc(m?.name||'普通参考')+'</span><h2>'+esc(t.title)+'</h2>'+para('创意出发点 · 分析判断',t.starting_point)+para(m?'创意逻辑':'筛选依据',t.logic)+para(m?'可借的手法':'可借之处',t.technique)+'</div></div>'+
  (eg.length?'<h3>'+(m?'创意迁移 · 新作构思':'新片试用建议')+'</h3>'+eg.map((e,i)=>{let [kind,...rest]=e.split('｜');const isMix=partner&&mix.exampleIndex===i;const key='e'+(i+1);return '<div class="idea'+(isMix?' combined':'')+(focus===key?' pick':'')+'" data-key="'+key+'"><strong>'+(isMix?'跨片组合　':'')+esc(kind)+abilityLabel(en.tags[i])+'</strong>'+esc(rest.join('｜'))+(isMix?credit:'')+trials(en,key)+'</div>'}).join(''):'')+
  extensions(en,focus)+
  '<div class="actions">'+(m?'<button id="same">同一手法的片段</button>':'')+'<button id="copy">复制手法与构思</button><button id="related">本片全部参考</button></div><div id="message" role="status"></div>'+
  '<details><summary>核对依据与范围</summary>归档题名　'+esc(x.archiveTitle)+'<br>定位　'+esc(x.caseId||x.filmId)+'　·　第 '+r.batch+' 批　·　'+esc(t.criteria.join(' / '))+'<br>原片轴近似取帧点（含必要前镜）　'+r.samples.map(fmt).join(' / ')+'<br>预览文件内　'+fmt(x.from)+' – '+fmt(x.to)+'<br>'+esc(r.notes)+' 画面抽样不能确认精确运动曲线与声音。</details>';
  const v=$('filmPlayer');
+ let clip=x;
  function play(){
-   if(!v.getAttribute('src'))v.src=x.video+'#t='+x.from+','+x.to;
-   if(v.readyState)v.currentTime=x.from;
-   v.muted=true;v.play().catch(e=>{if(e.name!=='AbortError')$('playStatus').textContent='预览暂不可用，可进入作品页查看。'});
+   if(!v.getAttribute('src'))v.src=clip.video+'#t='+clip.from+','+clip.to;
+   if(v.readyState)v.currentTime=clip.from;
+   v.muted=clip===x;v.play().catch(e=>{if(e.name!=='AbortError')$('playStatus').textContent='预览暂不可用，可进入作品页查看。'});
  }
- v.addEventListener('timeupdate',()=>{if(v.currentTime>=x.to&&!v.paused)v.pause()});
- v.addEventListener('play',()=>{if(v.currentTime>=x.to-.01||v.currentTime<x.from-.05)v.currentTime=x.from});
- v.addEventListener('loadedmetadata',()=>{if(x.from&&v.currentTime<x.from-.05)v.currentTime=x.from},{once:true});
- v.src=x.video+'#t='+x.from+','+x.to;
- $('replay').onclick=play;
+ v.addEventListener('timeupdate',()=>{if(v.currentTime>=clip.to&&!v.paused)v.pause()});
+ v.addEventListener('play',()=>{if(v.currentTime>=clip.to-.01||v.currentTime<clip.from-.05)v.currentTime=clip.from});
+ v.addEventListener('loadedmetadata',()=>{if(clip.from&&v.currentTime<clip.from-.05)v.currentTime=clip.from},{once:true});
+ v.src=clip.video+'#t='+clip.from+','+clip.to;
+ function choose(next){if(clip!==next){v.pause();clip=next;v.poster=clip.image;v.src=clip.video+'#t='+clip.from+','+clip.to;}play()}
+ $('replay').onclick=()=>choose(x);
+ if(x.companion)$('replayCompanion').onclick=()=>choose(x.companion);
  if(m)$('same').onclick=()=>{modal.close();ability='';$('film').value='';$('query').value='';active=m.id;render();scrollTo(0,0)};
  $('related').onclick=()=>{modal.close();ability='';active='';$('query').value='';$('film').value=x.filmId;render();scrollTo(0,0)};
 
