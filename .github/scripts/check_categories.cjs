@@ -22,9 +22,17 @@ const fs = require('node:fs');
     page.on('pageerror', e => errors.push(e.message));
     await page.goto('http://127.0.0.1:8765/', { waitUntil: 'load' });
     await page.evaluate(() => window.FILM_LIBRARY_READY);
-    await page.waitForFunction(count => document.querySelectorAll('#video-grid .video-card').length === count, expectedFilmCount);
-    const cards = page.locator('#video-grid .video-card');
+    await page.waitForFunction(count => document.querySelectorAll('#video-grid [data-open]').length === count, expectedFilmCount);
+    const cards = page.locator('#video-grid [data-open]');
     assert.equal(await cards.count(), expectedFilmCount);
+    const groups = page.locator('#video-grid .series-card');
+    assert.equal(await groups.count(),4);
+    assert.equal(await page.locator('#video-grid .video-card').count(),expectedFilmCount-4);
+    const expectedPairs = [["tuscany","home"],["business-packaging","songmont"],["startup-debt","company-illness"],["ralph-trademark","commodity-economy"]];
+    for (const pair of expectedPairs) {
+      const row = groups.filter({has:page.locator('[data-open="'+pair[0]+'"]')});
+      assert.deepEqual((await row.locator('[data-open]').evaluateAll(nodes=>nodes.map(n=>n.dataset.open))).sort(),pair.slice().sort());
+    }
     const integrity = await page.evaluate(() => ({
       assets: Object.keys(window.FILM_ASSETS).length,
       validAssets: Object.values(window.FILM_ASSETS).every(v => v.startsWith('data:') && v.length > 1000 && !v.includes('[embedded-media]')),
