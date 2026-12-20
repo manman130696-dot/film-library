@@ -5,7 +5,13 @@ module.exports = async function checkVisualReference(page) {
   await page.setViewportSize({width:1440,height:1000});
   await page.goto(base + '/');
   await page.evaluate(() => window.FILM_LIBRARY_READY);
-  await page.waitForFunction(() => document.querySelectorAll('#video-grid .video-card').length === window.FILM_LIBRARY.videos.length);
+  // A shared card has a separate opener for each film. Verify every ID is present once.
+  await page.waitForFunction(() => document.querySelectorAll('#video-grid [data-open]').length === window.FILM_LIBRARY.videos.length);
+  const catalogue = await page.evaluate(() => ({
+    actual: [...document.querySelectorAll('#video-grid [data-open]')].map(b => b.dataset.open).sort(),
+    expected: window.FILM_LIBRARY.videos.map(v => v.id).sort()
+  }));
+  assert.deepEqual(catalogue.actual, catalogue.expected);
   await page.locator('#search').fill('卫星影像');
   assert.equal(await page.locator('#video-grid .video-card').count(), 1);
   await page.locator('#video-grid [data-open="amazonia"]').click();
