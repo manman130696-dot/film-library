@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "f84fb92d21b99f9c19f4f9b965ead5a6470542d37a01e9a30dd7ed25bb6384df",
+  "source_digest": "ed26c0ef88ff29f9ebbb2c007326dbeec1eeb071f1949e64b1e20ea45d17d148",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 1252,
+  "entry_count": 1254,
   "entries": [
     {
       "id": "travel-card",
@@ -1382,6 +1382,186 @@
         "note": "视频按文件内时间播放；原片定位时间另列。"
       },
       "evidence": "97.23 秒原片，30 帧/秒。依据解码时间戳，逐段核对连续画面。帧号从 0 起，只定位本片动作。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c16",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c16",
+      "title": "真人动态漫画合成｜海报里的人还在动",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "00:00.100–00:03.367",
+        "note": "补充片《包装3》 · 独立时间轴 · 18.6 秒 · 带声",
+        "start": 0.1,
+        "end": 3.366667
+      },
+      "purpose_ids": [
+        "fun",
+        "emphasize"
+      ],
+      "purpose_labels": [
+        "制造趣味与反差",
+        "突出重点与结果"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "全景先让人看懂他有多受欢迎，近景才让人看清他有多淡定。周围的人越卖力，中间那张脸越好笑。"
+      },
+      "observation": "粉色全景中，白衣男人抱臂居中。0.63 秒切近，皇冠仍扣在头顶，大字分到脸的两侧，红心落到西装上。周围几张脸不断凑近、歪头，中间的人几乎没反应。3.37 秒硬切回餐桌。",
+      "understanding": "全景先让人看懂他有多受欢迎，近景才让人看清他有多淡定。周围的人越卖力，中间那张脸越好笑。",
+      "scene": "真人动态漫画合成｜海报里的人还在动",
+      "fun": "黑色手写斜体沿头顶展开，黄冠压住中轴。全景让红心填人群外沿，近景把小心形挪到翻领和肩头，给眉眼留空。",
+      "visual_observations": {
+        "视觉风格": "保留真人表情，把手绘字和皇冠贴在人物轮廓附近。",
+        "人物与物件造型": "主角抱臂不动，两侧真人依次把脸探进画面。",
+        "配色": "粉色铺满底，白西装分离主体，黄冠在发顶形成亮点。",
+        "构图与空间": "主角在中轴，两边的脸按不同高度朝他倾斜。",
+        "动效方式": "由全身换到胸像时，心形从群像外缘移到衣襟一带。",
+        "运动节奏": "先交代阵势，再等近景里的表情，最后切回旁观者。",
+        "整体审美气质": "把中心的冷静和周围的热情同时放在画面里。",
+        "文字与图形设计": "手写大字在近景主动让开发顶，分到两肩上方。",
+        "转场与画面衔接": "从粉色群像直接切到昏暗餐桌，留给对方接住笑点。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "实拍抠像与拼贴组合",
+        "高饱和撞色与活泼广告色",
+        "中心主体 + 四周环绕与引线标注",
+        "实拍联动与局部夸张变形",
+        "实拍反应与花字/空镜对切",
+        "轻松自嘲、喜剧与年轻综艺感",
+        "手写旁注与综艺趣味花字",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "黑色手写斜体沿头顶展开，黄冠压住中轴。全景让红心填人群外沿，近景把小心形挪到翻领和肩头，给眉眼留空。"
+      },
+      "search_aliases": [
+        "真人动态漫画合成",
+        "动态海报",
+        "群像表演",
+        "景别重排",
+        "粉色手绘",
+        "真人漫画化",
+        "包装3"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/fantasy/f056.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c16",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c16",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c16",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/fantasy.mp4",
+        "start": 0.1,
+        "end": 3.366667,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "补充片《包装3.mp4》独立时间轴，18.6 秒，30 帧/秒。按连续画面核对，帧号从 0 起，仅供定位。",
+      "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
+      "prompt_available": true
+    },
+    {
+      "id": "nanba-cards-c17",
+      "film_id": "nanba-cards",
+      "case_id": "nanba-cards-c17",
+      "title": "心理活动可视化｜让纸币挡住笑脸",
+      "work": "日剧人物登场包装｜漫画名片与照片补叙",
+      "source_range": {
+        "label": "00:11.633–00:17.533",
+        "note": "补充片《包装3》 · 独立时间轴 · 18.6 秒 · 带声",
+        "start": 11.633333,
+        "end": 17.533333
+      },
+      "purpose_ids": [
+        "mood",
+        "fun"
+      ],
+      "purpose_labels": [
+        "表现情绪与氛围",
+        "制造趣味与反差"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先由符号说清他在想钱，再让钱近到妨碍观众看脸。每次纸币飞走，观众都会重新看见他笑得有多开心。切回餐桌后，旁人的表情给幻想收尾。"
+      },
+      "observation": "11.63 秒，餐桌上的人低头，横向拖影把暗景带进蓝天金字。白衣人张开手，折线从左下向右生长。14.47 秒切近，纸币在镜头前反复掠过，遮住脸又露出笑容。17.53 秒硬切回白衬衫男子。",
+      "understanding": "先由符号说清他在想钱，再让钱近到妨碍观众看脸。每次纸币飞走，观众都会重新看见他笑得有多开心。切回餐桌后，旁人的表情给幻想收尾。",
+      "scene": "心理活动可视化｜让纸币挡住笑脸",
+      "fun": "弧形金字做顶，左右是铃铛与 777，底部叠加折线。远处的货币符号很小，近处的纸币大到能盖住一张脸。",
+      "visual_observations": {
+        "视觉风格": "蓝天、金字和密集图标把现实谈话夸张成中奖舞台。",
+        "人物与物件造型": "把想要的钱变成有体积、能遮脸的道具。",
+        "配色": "从昏黄室内跳到明亮蓝金，再切回原有暗调。",
+        "构图与空间": "云层在后，人物居中，虚焦纸币在最前。",
+        "动效方式": "折线沿画面下半部向右增加，肩膀和脸保持可读。",
+        "运动节奏": "切近后反复遮脸与露笑，两次之间都看得清表情。",
+        "整体审美气质": "夸张的满足感由餐桌上愣住的表情收尾。",
+        "文字与图形设计": "顶部弧字定主题，底部折线承担增长过程。",
+        "转场与画面衔接": "用短促的横向模糊跨过现实与幻想的亮度差。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "人物与物件造型",
+        "配色",
+        "构图与空间",
+        "动效方式",
+        "运动节奏",
+        "整体审美气质",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "高饱和波普与撞色广告",
+        "超现实物件隐喻与道具化",
+        "冷暖与明暗情绪对照",
+        "前中后景遮挡与框式构图",
+        "描线、高亮迁移与原位淡化",
+        "镜内重复与逐次递进",
+        "轻松自嘲、喜剧与年轻综艺感",
+        "数据图表、时间轴与条件图形",
+        "漏光、色彩与模糊过渡"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "弧形金字做顶，左右是铃铛与 777，底部叠加折线。远处的货币符号很小，近处的纸币大到能盖住一张脸。"
+      },
+      "search_aliases": [
+        "心理活动可视化",
+        "纸币遮脸",
+        "内心戏",
+        "幻想切回现实",
+        "横向拖影",
+        "折线生长",
+        "包装3"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/fantasy/f433.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/nanba-cards-c17",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/nanba-cards.html#nanba-cards-c17",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=nanba-cards&case=nanba-cards-c17",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/nanba-cards/fantasy.mp4",
+        "start": 11.633333,
+        "end": 17.533333,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "补充片《包装3.mp4》独立时间轴，18.6 秒，30 帧/秒。按连续画面核对，帧号从 0 起，仅供定位。",
       "pending": "分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。",
       "prompt_available": true
     },

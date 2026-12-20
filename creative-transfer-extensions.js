@@ -1718,6 +1718,36 @@ window.CREATIVE_EXTENSIONS = {
           "note": "把最后一笔留给本人，成片可用真实笔迹。"
         }
       ]
+    },
+    "nanba-cards-c16": {
+      "tags": [
+        "borrow",
+        "emotion"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "hidden",
+          "title": "掌声是给谁的",
+          "idea": "合影时，领奖者居中微笑。两旁的人越过他的肩膀鼓掌，镜头退开，露出后排终于学会走路的小狗。",
+          "note": "把视线偏差留到第二遍才容易看见，给观众一次自己发现的机会。"
+        }
+      ]
+    },
+    "nanba-cards-c17": {
+      "tags": [
+        "surreal",
+        "emotion"
+      ],
+      "extensions": [
+        {
+          "id": "x1",
+          "ability": "twist",
+          "title": "吹到眼前的雪",
+          "idea": "旅客盯着窗外，雪山明信片铺满天空。大片白雪蒙住镜头，散开时才看清是出票机吐出的候补单。",
+          "note": "先让白色把两地连起来，最后才露出纸上的字。"
+        }
+      ]
     }
   }
 };

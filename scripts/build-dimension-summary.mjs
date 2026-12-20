@@ -252,6 +252,7 @@ for(const [id,{film:f,case:c}] of byCase){
  if(f.id==='alice-cg'){r.evidence=c.evidenceBasis||c.visual_annotations.evidenceBasis;r.range='全片同轴，保留原混音';r.pending='混音起音周期已测，配器和音效未听辨。';r.editorialStatus='source_frames_reviewed';if(c.adaptation_suggestion.startsWith('实拍')){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}
  if(f.id==='card-price'){r.evidence=c.evidenceBasis||c.visual_annotations.evidenceBasis;r.range='全片同轴，保留原混音';r.pending='全片原混音分段听辨；曲名、分轨和精确缓动未确认。';r.editorialStatus='source_frames_reviewed';if(c.adaptation_suggestion.startsWith('实拍')){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}
  if(f.id==='nanba-cards'){r.evidence=c.evidenceBasis||c.visual_annotations.evidenceBasis;r.range='全片同轴，保留原混音';r.pending='分析画面，保留原声供回看。帧数只定位原片，新片节奏按表演和信息量调整。';r.editorialStatus='source_frames_reviewed';if(c.adaptation_suggestion.startsWith('实拍')){r.noPrompt=true;r.prompt='';r.suggestion=c.adaptation_suggestion;}}
+ if(c.supplement_label){r.range=c.supplement_label;r.previewDuration=c.supplement_duration;}
  records.push(r);
 }
 const rhythm=films.find(f=>f.id==='five-digit-rhythm');

@@ -77,7 +77,7 @@ window.FILM_LIBRARY_READY = (async () => {
     video.referenceClips = media.clips;
   }
   data.categories = config.categories;
-  data.updatedAt = '2026-12-19';
+  data.updatedAt = '2026-12-20';
   window.FILM_LIBRARY = data;
   window.FILM_PROMPTS = prompts;
   window.FILM_ASSETS = assets;

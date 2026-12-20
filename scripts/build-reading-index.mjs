@@ -103,7 +103,11 @@ export function makeReadingFiles({ data, assets, resources, sources }) {
         ...source,
         details_url: absolute(`read/films/${v.id}.html#${c.id}`),
         viewer_url: viewer(v, c), image_url: image(c.image || v.poster),
-        ...playback(c.start, c.end),
+        ...(c.supplement ? {
+          playback_url: absolute(c.supplement.url), playback_start:c.start, playback_end:c.end,
+          playback_source_start:0, preview_covers_range:c.end<=c.supplement.sourceEnd,
+          supplement_label:c.supplement.label, supplement_duration:c.supplement.sourceEnd
+        } : playback(c.start, c.end)),
         existing_record: { structure: c.structure || '', typography: c.typography || '', motion: c.motion || '', why: c.why || '' },
         adaptation_suggestion: c.apply || '',
         ...(groups ? { palette: { note: c.palette.note, groups } } : {}),
