@@ -7,7 +7,7 @@ permissions:
   contents: write
 jobs:
   import:
-    if: "github.event.head_commit.message == 'Import Aki title with 2 references and original audio'"
+    if: "github.event.head_commit.message == 'Pair Aki studies with the deflating text and circle reveals'"
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -88,6 +88,8 @@ jobs:
           idx=load('read/index.json')
           p=P('creative-transfer-data.js');d=json.loads(p.read_text().split('=',1)[1].strip().rstrip(';'))
           d['source']=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();d['sourceDigest']=idx['source_digest'];d['date']='2026-12-20'
+          patch['picks'][0]['creativeTransfer']['combination']=dict(exampleIndex=0,partnerId='busy-vlog-c14',bridge='借用 I’m Fine 的字形先泄露真相。打气筒还在压，“满”字的左右两边已经瘪了，等师傅停手才听清漏气。')
+          patch['picks'][1]['creativeTransfer']['combination']=dict(exampleIndex=1,partnerId='ace-beijing-c12',bridge='借用小圆图里藏着拍摄者的构图。先用手指圈住“圆”，再把圆心对准桌上最后一处空位，等端菜的人也坐下才露出全家。')
           d['coverage'].insert(0,dict(id='aki-title',title=e['title'],count=2));d['cases']=patch['picks']+d['cases']
           p.write_text('window.CREATIVE_TRANSFER='+json.dumps(d,ensure_ascii=False,separators=(',',':'))+';\n')
           p=P('creative-transfer-extensions.js');head,raw=p.read_text().split('window.CREATIVE_EXTENSIONS =',1);d=json.loads(raw.strip().rstrip(';'))
