@@ -47,6 +47,9 @@ jobs:
               const p=await browser.newPage({viewport:{width:1440,height:900}});
               p.setDefaultTimeout(45000);
               p.on('pageerror',err=>console.log('Page error',err.message));
+              p.on('console',msg=>{if(msg.type()==='error')console.log('Console',msg.text().slice(0,300))});
+              p.on('requestfailed',r=>{if(!r.url().includes('.mp4'))console.log(r.url().slice(0,160),r.failure()?.errorText)});
+              p.on('response',r=>{if(r.status()>=400)console.log(r.status(),r.url().slice(0,170))});
               const open=async path=>{console.log(path);await p.goto(root+path,{waitUntil:'domcontentloaded',timeout:90000})};
               await open(e.report+'#daydream');
               await p.waitForSelector('#daydream-player');
@@ -59,7 +62,10 @@ jobs:
               let m=await p.evaluate(()=>{let v=document.querySelector('#daydream-player');return [v.videoWidth,v.videoHeight,v.played.start(0),v.played.end(v.played.length-1),v.webkitAudioDecodedByteCount]});
               console.log('Playback and decoded audio bytes',m);assert.ok(m[0]===640&&m[1]===360&&m[2]<.1&&m[3]>7.70&&m[4]>0);
               await open('index.html?video=nanba-cards&case=nanba-cards-c16');
-              await p.waitForSelector('#detail-dialog[open]',{timeout:90000});
+              for(let i=0;i<3;i++){
+                try{await p.waitForSelector('#detail-dialog[open]',{timeout:28000});break}
+                catch(err){console.log('UI',await p.evaluate(()=>[document.body.innerText.slice(0,250),typeof window.FILM_LIBRARY,!!window.FILM_LIBRARY_READY]));if(i===2)throw err;await open('index.html?video=nanba-cards&case=nanba-cards-c16&check='+Date.now())}
+              }
               const check=async(f,t)=>{await p.waitForFunction(([f,t])=>{const v=document.querySelector('#detail-video');return v.src.endsWith(f)&&v.readyState>0&&v.currentTime>=t-.05&&v.currentTime<t+2.5},[f,t]);console.log('OK',f,t)};
               await check('fantasy.mp4',.10);
               for(const n of [1,17,3,16,17]){
