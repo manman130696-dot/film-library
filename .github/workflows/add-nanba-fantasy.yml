@@ -1,0 +1,126 @@
+name: Merge two Nanba fantasy studies
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/add-nanba-fantasy.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: "github.event.head_commit.message == 'Merge two fantasy studies into Nanba Cards with an independent full audio preview'"
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check every block and build the Nanba Cards entry
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path as P
+          import io,json,zipfile,re,hashlib,stat,subprocess
+          def load(p):return json.loads(P(p).read_text())
+          def save(p,d):P(p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          def change(p,a,b):
+           p=P(p);t=p.read_text();assert t.count(a)==1,(p,a,t.count(a));p.write_text(t.replace(a,b))
+          s=P('.nanba-fantasy')
+          b=b''.join((s/f'part{i}').read_bytes() for i in range(7))
+          assert hashlib.sha256(b).hexdigest()=='6c1e4e7bbe04c08e1f12e92a7cc38c67cd045691a700f636fcc07b7d592a6aa0'
+          root=P('reports/nanba-cards')
+          with zipfile.ZipFile(io.BytesIO(b)) as z:
+           assert len(z.namelist())==19
+           for path in z.namelist():
+            assert re.fullmatch(r'fantasy(?:\.mp4|/f[0-9]{3}\.jpg)',path)
+            dest=root/path
+            assert not dest.exists() and not dest.parent.is_symlink()
+            dest.parent.mkdir(exist_ok=True);dest.write_bytes(z.read(path))
+          patch=load(s/'patch.json')
+          p=P('entries/nanba-cards.json');e=load(p)
+          assert len(e['cases'])==15 and len(e['shots'])==15 and e['fullPreview']
+          assert hashlib.sha256(P(e['preview']).read_bytes()).hexdigest()=='e6de4508c9c829b738a5b77df2ef205a99271bb5377773cdf3289d56544a9c1a'
+          for k in ['shots','notes','prompts','cases']:e[k].extend(patch[k])
+          e['tags']+=['真人动态漫画合成','心理活动可视化','包装3','纸币遮脸']
+          e['summary']+=' 补充片《包装3》用会动的群像海报和反复掠过笑脸的纸币，把人物的幻想演出来。'
+          e['statusLabel']='主片 15 组 · 补充片 2 组 · 两段完整带声预览'
+          assert all(P(x['image']).exists() and c['start']<=x['time']<c['end'] for c in e['cases'] for x in c['visualAnnotations']['evidenceFrames'])
+          save(p,e)
+          change('archive-loader.js',"data.updatedAt = '2026-12-19';","data.updatedAt = '2026-12-20';")
+          p='index.html'
+          change(p,'function jump(time){','function jump(time,caseId){')
+          change(p,'const clip = !isLocal && selected.referenceClips?.find',"""const supplement=caseId && data.cases.find(c=>c.videoId===selected.id&&c.id===caseId)?.supplement;
+              const clip = supplement || !isLocal && selected.referenceClips?.find""")
+          change(p,"textContent='参考片段 · 原片 '","textContent=clip.label || '参考片段 · 原片 '")
+          change(p,"jump(c.start);","jump(c.start,c.id);")
+          change(p,'jump(b.dataset.jump);',"""jump(b.dataset.jump,b.closest('[data-media-case]')?.dataset.mediaCase);""")
+          for cls in ['detail-case','visual-case']:
+           a='<article class="'+cls+'" id='
+           change(p,a,'<article class="'+cls+'" data-media-case="\u0024{esc(c.id)}" id=')
+          change(p,'<article class="shot-item">','<article class="shot-item" data-media-case="\u0024{esc(s.caseId||\'\')}">')
+          change(p,'\u0024{times([c.start])}\u0024{renderVisualAnnotations','\u0024{c.supplement?\u0060<p>\u0024{esc(c.supplement.label)}</p>\u0060:""}\u0024{times([c.start])}\u0024{renderVisualAnnotations')
+          change(p,'\u0024{times([c.start])}\u0024{c.visualAnnotations?', '\u0024{c.supplement?\u0060<p>\u0024{esc(c.supplement.label)}</p>\u0060:""}\u0024{times([c.start])}\u0024{c.visualAnnotations?')
+          change('scripts/build-reading-index.mjs','...playback(c.start, c.end),',"""...(c.supplement ? {
+                    playback_url: absolute(c.supplement.url), playback_start:c.start, playback_end:c.end,
+                    playback_source_start:0, preview_covers_range:c.end<=c.supplement.sourceEnd,
+                    supplement_label:c.supplement.label, supplement_duration:c.supplement.sourceEnd
+                  } : playback(c.start, c.end)),""")
+          change('scripts/build-dimension-summary.mjs',' records.push(r);'," if(c.supplement_label){r.range=c.supplement_label;r.previewDuration=c.supplement_duration;}\n records.push(r);")
+          p='docs/nanba-cards.html'
+          change(p,'<footer>',patch['panel'].replace('@@','../reports/nanba-cards/')+'\n<footer>')
+          change(p,'<span>视觉动效 / 人物登场</span>','<a href="#fantasy">补充片 · 两段幻想 ↓</a>')
+          p=root/'shots-report.html'
+          a='<section class="section" id="shots">'
+          change(p,a,patch['panel'].replace('@@','')+'\n'+a)
+          change(p,'<a href="#study">包装拆解</a>','<a href="#study">包装拆解</a><a href="#fantasy">补充片</a>')
+          change(p,'45 个镜头单元 · 15 组参考 · 6 组创意迁移。','主片 45 个镜头单元 · 15 组参考，补充片 2 组参考，共 8 组创意迁移。')
+          for name,files in [('index.html',['archive-loader']),('dimensions.html',['dimensions-data','reference-search-data']),('creative-transfer.html',['creative-transfer-data','creative-transfer-extensions'])]:
+           p=P(name);d=p.read_text()
+           for f in files:d=re.sub(f+r'\.js\?v=[\w-]+',f+'.js?v=20261220-fantasy',d)
+           p.write_text(d)
+          p=P('references/search-purpose-editorial.json');d=load(p);d['records'].update(patch['purposeRecords']);save(p,d)
+          p=P('references/dimension-editorial.tsv');p.write_text(p.read_text().rstrip()+'\n'+'\n'.join(patch['editorial'])+'\n')
+          count=0
+          for i in range(12):
+           p=P(f'references/collections/dimension-{i}.json');d=load(p);count+=len(d['groups']);changed=False
+           for di,name,cid in patch['links']:
+            if di!=i:continue
+            g=next(g for g in d['groups'] if g['name']==name)
+            if cid not in g['ids']:g['ids'].append(cid);changed=True
+           if changed:d['updatedAt']='2026-12-20';save(p,d)
+          assert count==91
+          for k in ['build-reading-index','build-dimension-summary','build-reference-search']:subprocess.run(['node','scripts/'+k+'.mjs'],check=True)
+          subprocess.run(['node','scripts/check-creative-transfer.mjs','--pending'],check=True)
+          idx=load('read/index.json')
+          p=P('creative-transfer-data.js');d=json.loads(p.read_text().split('=',1)[1].strip().rstrip(';'))
+          d['source']=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();d['sourceDigest']=idx['source_digest'];d['date']='2026-12-20'
+          next(row for row in d['coverage'] if row['id']=='nanba-cards')['count']=17;d['cases']=patch['picks']+d['cases']
+          p.write_text('window.CREATIVE_TRANSFER='+json.dumps(d,ensure_ascii=False,separators=(',',':'))+';\n')
+          p=P('creative-transfer-extensions.js');head,raw=p.read_text().split('window.CREATIVE_EXTENSIONS =',1);d=json.loads(raw.strip().rstrip(';'))
+          d['entries'].update(patch['ext']);p.write_text(head+'window.CREATIVE_EXTENSIONS = '+json.dumps(d,ensure_ascii=False,indent=2)+';\n')
+          print('Integrated two supplemental cases')
+          PY
+      - name: Test all four indexes and creative links
+        run: |
+          node scripts/build-reading-index.mjs --check
+          node scripts/build-dimension-summary.mjs --check
+          node scripts/build-reference-search.mjs --check
+          node scripts/check-creative-transfer.mjs
+          node scripts/check-creative-mixes.mjs
+          node --test tests/reading-index.test.mjs tests/reference-search.test.mjs
+          node - <<'JS'
+          const assert=require('node:assert/strict'),film=require('./read/films/nanba-cards.json'),data=require('./read/references.json').entries,search=require('./reference-search.js');
+          assert.equal(film.visual_annotation_count,17);
+          assert.ok(film.cases.every(c=>c.preview_covers_range&&c.visual_annotations.evidenceFrames.length>=4));
+          const mine=data.filter(e=>e.film_id==='nanba-cards');
+          assert.equal(mine.length,17);assert.ok(mine.every(e=>e.methods.length&&e.playback.available));
+          for(const [query,n] of [['漫画名片',1],['海报合影',6],['双面名片',15],['真人动态漫画合成',16],['心理活动可视化',17]])assert.ok(search.search(data,{query}).some(x=>x.entry.id===film.cases[n-1].id),query);
+          for(const c of film.cases){const file=c.supplement_label?'fantasy.mp4':'preview-web.mp4';assert.ok(c.playback_url.endsWith('/'+file));assert.ok(mine.find(x=>x.id===c.id).playback.video_url.endsWith('/'+file));}
+          JS
+      - name: Publish only the reviewed film, media and indexes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- docs/nanba-cards.html scripts/build-reading-index.mjs reports/nanba-cards entries/nanba-cards.json archive-loader.js index.html dimensions.html references/collections/dimension-*.json references/search-purpose-editorial.json references/dimension-editorial.tsv scripts/build-dimension-summary.mjs read dimensions-data.js reference-search-data.js creative-transfer-data.js creative-transfer-extensions.js creative-transfer.html
+          git rm -r -- .nanba-fantasy
+          git commit -m 'Add two motion studies to Nanba Cards with source-specific playback and creative examples'
+          git push origin HEAD:main
