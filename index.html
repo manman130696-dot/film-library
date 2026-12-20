@@ -40,6 +40,26 @@ a.nav-button{text-decoration:none}.sidebar{overflow-y:auto}.resource-label{margi
 </style>
 <link rel="stylesheet" href="visual-reference.css">
 <link rel="alternate" type="application/json" href="read/index.json" title="片库视觉参考索引">
+<style>
+.film-sources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.video-card .film-sources{margin:0 12px 12px;gap:5px}
+.film-source{cursor:pointer;border:1px solid #dbe3d3;background:#f8faf6;color:#34442e;border-radius:8px;text-align:center;padding:4px 3px 6px;min-width:0;font:inherit}
+.film-source:hover,.film-source.match,.film-source[aria-pressed=true]{background:#e9f2de;border-color:#587240;box-shadow:inset 0 0 0 1px #587240}
+.film-source strong,.film-source>span,.film-source small{display:block;line-height:1.5;font-size:12px}
+.film-source strong{font-size:14px;margin-top:3px}
+.film-source small{font-size:11px;color:#57694e}
+.film-source .source-picture{display:grid;place-items:center;position:relative;overflow:hidden;border-radius:5px;background:#273120;aspect-ratio:16/8}
+.film-source img{display:block;width:100%;height:100%;position:absolute;object-fit:cover}
+.film-source svg{z-index:1;color:white;fill:white;background:#15200e99;border-radius:50%;width:24px;height:24px;padding:5px}
+.video-card .film-source>span:not(.source-picture){display:none}
+.video-card .film-source strong{font-size:12px}
+#source-select{margin-bottom:12px}
+#source-select[hidden]{display:none}
+.source-header{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:13px;color:#425936;margin-bottom:9px}
+#source-direct{color:#476a35;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:620px){.video-card .film-sources{margin:0 6px 10px;gap:3px}.video-card .film-source{padding:2px 1px 5px}.video-card .film-source strong,.video-card .film-source small{font-size:10px}.video-card .film-source svg{width:16px;height:16px;padding:3px}}
+@media(max-height:620px){#source-select .source-picture{display:none}}
+</style>
 </head>
 <body>
 <svg class="icon-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -122,7 +142,7 @@ a.nav-button{text-decoration:none}.sidebar{overflow-y:auto}.resource-label{margi
 
 <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title">
  <div class="detail-top"><span class="detail-eyebrow" id="detail-eyebrow">作品档案</span><div><button class="icon-button" id="detail-save" aria-label="标记这部作品"><svg><use href="#i-bookmark"/></svg></button><button class="icon-button" id="detail-close" aria-label="关闭作品详情"><svg><use href="#i-close"/></svg></button></div></div>
- <div class="detail-layout"><div class="detail-player-column"><div class="video-player-wrap"><video id="detail-video" controls playsinline preload="metadata"></video></div><div class="playback-state"><span id="playback-label">片段预览</span><button id="choose-video" class="text-button">选择完整原片</button></div><p id="playback-notice" class="playback-notice" hidden></p><div class="detail-overview-title"><span id="detail-categories"></span><h2 id="detail-title"></h2><p id="detail-subtitle"></p></div><div class="detail-facts" id="detail-facts"></div><a id="creative-link" style="display:inline-flex;font-size:14px;margin:8px 0 12px;color:#284638;font-weight:600;text-decoration:underline;text-underline-offset:4px" href="creative-transfer.html">查看本片的创意迁移 ↗</a><div class="detail-tags" id="detail-tags"></div><div id="detail-reference-summary" hidden></div><div class="detail-preference" id="detail-preference"></div><div class="detail-action-row"><button class="button button-dark" id="open-original-report"><svg><use href="#i-file"/></svg>打开原拉片报告</button><button class="button button-outline" id="copy-detail">复制研究笔记</button></div></div>
+ <div class="detail-layout"><div class="detail-player-column"><div id="source-select" hidden><div class="source-header"><strong>选择视频 · 3 条</strong><a id="source-direct" target="_blank" rel="noopener">单独打开 ↗</a></div><div id="source-options"></div></div><div class="video-player-wrap"><video id="detail-video" controls playsinline preload="metadata"></video></div><div class="playback-state"><span id="playback-label">片段预览</span><button id="choose-video" class="text-button">选择完整原片</button></div><p id="playback-notice" class="playback-notice" hidden></p><div class="detail-overview-title"><span id="detail-categories"></span><h2 id="detail-title"></h2><p id="detail-subtitle"></p></div><div class="detail-facts" id="detail-facts"></div><a id="creative-link" style="display:inline-flex;font-size:14px;margin:8px 0 12px;color:#284638;font-weight:600;text-decoration:underline;text-underline-offset:4px" href="creative-transfer.html">查看本片的创意迁移 ↗</a><div class="detail-tags" id="detail-tags"></div><div id="detail-reference-summary" hidden></div><div class="detail-preference" id="detail-preference"></div><div class="detail-action-row"><button class="button button-dark" id="open-original-report"><svg><use href="#i-file"/></svg>打开原拉片报告</button><button class="button button-outline" id="copy-detail">复制研究笔记</button></div></div>
  <div class="detail-notes-column"><div class="detail-tabs" role="tablist"><button role="tab" id="tab-overview" aria-controls="detail-panel" data-detail-tab="overview" aria-selected="true">拉片分析</button><button role="tab" id="tab-visuals" aria-controls="detail-panel" data-detail-tab="visuals" aria-selected="false">视觉标注</button><button role="tab" id="tab-cases" aria-controls="detail-panel" data-detail-tab="cases" aria-selected="false">包装与 B 镜</button><button role="tab" id="tab-prompts" aria-controls="detail-panel" data-detail-tab="prompts" aria-selected="false">包装提示词</button><button role="tab" id="tab-notes" aria-controls="detail-panel" data-detail-tab="notes" aria-selected="false">资料笔记</button></div><div class="detail-panel" id="detail-panel" role="tabpanel" aria-labelledby="tab-overview" tabindex="0"></div></div></div>
 </dialog>
 
@@ -173,10 +193,65 @@ a.nav-button{text-decoration:none}.sidebar{overflow-y:auto}.resource-label{margi
   const tagPatterns={片头:/片头|开头|开场|钩子|片名|前奏/,B镜:/B\s*镜|辅助画面|解释|道具|资料|组合/i,包装:/包装|花字|版式|留白|标签|贴纸|抠像|边框|图卡/,叙事:/叙事|文案|递进|结构|观点|案例/,动画:/动画|动效|拼贴|MG|纸艺|拟人/i,节奏:/剪辑节奏|快慢对比|动作剪辑|结果揭晓/,声音:/音乐|音效|声音|配音/};
   function matches(v,extra=''){
     const q=$('#search').value.trim().toLowerCase(), text=searchable(v)+' '+extra.toLowerCase();
-    return (!q||text.includes(q))&&($('#status-filter').value==='all'||v.status===$('#status-filter').value)&&(direction==='all'||v.categories.includes(direction))&&(tag==='all'||tagPatterns[tag].test(text));
+    return (!q||text.includes(q)||!!requestedSource(v))&&($('#status-filter').value==='all'||v.status===$('#status-filter').value)&&(direction==='all'||v.categories.includes(direction))&&(tag==='all'||tagPatterns[tag].test(text));
   }
-  function videoCard(v){return `<article class="video-card"><button class="card-open" data-open="${esc(v.id)}"><div class="card-poster"><img loading="lazy" src="${esc(asset(v.poster))}" alt="${esc(v.title)}${v.preview ? '原片画面' : '资料封面'}"><span class="card-status ${esc(v.status)}">${esc(v.statusLabel)}</span><span class="duration">${v.duration == null ? '待测量' : clock(v.duration)}</span><span class="card-hover-play">${icon('play')}</span></div><div class="card-body"><span class="card-category">${esc(v.categories.join(' / '))}</span><h3>${esc(v.title)}</h3><p class="card-summary">${esc(v.subtitle)}</p></div></button><div class="card-footer"><div class="card-tags">${v.tags.slice(0,3).map(t=>`<span>${esc(t)}</span>`).join('')}</div><button class="bookmark-button ${isSaved(v.id)?'saved':''}" data-save="${esc(v.id)}" aria-label="${isSaved(v.id)?'取消标记':'标记'}${esc(v.title)}" aria-pressed="${isSaved(v.id)}">${icon('bookmark')}</button></div></article>`;}
-  function caseCard(c){const v=byId[c.videoId];return `<article class="video-card case-card"><button class="card-open" data-open="${esc(v.id)}" data-case="${esc(c.id)}"><div class="card-poster"><img loading="lazy" src="${esc(asset(c.image||v.poster))}" alt="${esc(c.title)}"><span class="duration">${c.kind==='palette'?'配色参考 · '+c.palette.groups.length+' 组':clock(c.start)+'–'+clock(c.end)}</span><span class="card-hover-play">${c.kind==='palette'?'配色':icon('play')}</span></div><div class="card-body"><span class="card-category">${esc(c.tags.slice(0,3).join(' / '))}</span><h3>${esc(c.title)}</h3>${c.visualAnnotations?'<span class="annotation-badge">视觉标注已补</span>':''}<p class="card-summary">${esc(c.why||c.structure)}</p>${c.kind==='palette'?paletteStrip(c):''}<p class="case-source">${esc(v.title)}</p></div></button></article>`;}
+  function filmSources(v){
+    if(v?.id!=='nanba-cards')return [];
+    const pair=data.cases.find(c=>c.videoId===v.id&&c.supplement&&c.companion);
+    if(!pair)return [];
+    return [
+      {key:'main',name:'包装',title:'人物登场',length:'1:37',url:v.preview,poster:v.poster},
+      {key:'fantasy',name:'包装3',title:'群像与纸币',length:'18.6 秒',url:pair.supplement.url,poster:pair.image,caseId:pair.id},
+      {key:'daydream',name:'包装4',title:'合影小剧场',length:'7.73 秒',url:pair.companion.url,poster:pair.companion.image,caseId:pair.id,alternate:true}
+    ];
+  }
+  function requestedSource(v){
+    const q=$('#search').value.trim().toLowerCase().replace(/\s/g,'').replace(/\.mp4$/,'');
+    return filmSources(v).find(s=>s.name===q||s.title===q||(s.alternate&&['脑内小剧场','合影定格','手绘移门','剪刀手'].includes(q)));
+  }
+  function sourceButtons(v,inPlayer=false){
+    const items=filmSources(v);
+    if(!items.length)return '';
+    const active=inPlayer?null:requestedSource(v);
+    return '<div class="film-sources" role="group" aria-label="选择视频">'+items.map(s=>
+      '<button type="button" class="film-source'+(active?.key===s.key?' match':'')+'" data-source="'+s.key+'" data-work="'+esc(v.id)+'" aria-label="播放'+s.name+' · '+s.title+' · '+s.length+'">'+
+      '<span class="source-picture"><img loading="lazy" src="'+esc(asset(s.poster))+'" alt="">'+icon('play')+'</span><strong>'+s.name+'</strong><span>'+s.title+'</span><small>'+s.length+'</small></button>').join('')+'</div>';
+  }
+  function refreshSource(){
+    const box=$('#source-select');
+    if(box.hidden||!selected)return;
+    const item=filmSources(selected).find(s=>asset(s.url)===player.src);
+    box.querySelectorAll('[data-source]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.source===item?.key)));
+    if(!item)return;
+    player.poster=asset(item.poster);
+    $('#playback-label').textContent=item.name+'.mp4 · '+item.length+' · 带声';
+    $('#source-direct').href=asset(item.url);
+    $('#source-direct').textContent='单独打开'+item.name+' ↗';
+  }
+  function revealPlayer(){
+    const layout=detail.querySelector('.detail-layout');
+    layout.scrollTop=0;
+    detail.querySelector('.detail-player-column').scrollTop=0;
+    detail.scrollTop=0;
+  }
+  function startSource(source,play=true){
+    if(!source)return;
+    player.pause();
+    player.dataset.fallback='false';
+    if(source.caseId){
+      player.dataset.clipStart='0';player.dataset.full='false';
+    }else{
+      delete player.dataset.clipStart;player.dataset.full=String(selected.fullPreview);
+    }
+    if(player.src!==asset(source.url))player.src=asset(source.url);
+    if(player.readyState)player.currentTime=0;
+    $('#playback-notice').hidden=true;
+    refreshSource();revealPlayer();
+    if(play){player.muted=false;player.play().catch(()=>{});}
+  }
+  player.addEventListener('loadstart',refreshSource);
+  function videoCard(v){return `<article class="video-card"><button class="card-open" data-open="${esc(v.id)}"><div class="card-poster"><img loading="lazy" src="${esc(asset(v.poster))}" alt="${esc(v.title)}${v.preview ? '原片画面' : '资料封面'}"><span class="card-status ${esc(v.status)}">${esc(v.statusLabel)}</span><span class="duration">${v.duration == null ? '待测量' : clock(v.duration)}</span><span class="card-hover-play">${icon('play')}</span></div><div class="card-body"><span class="card-category">${esc(v.categories.join(' / '))}</span><h3>${esc(v.title)}</h3><p class="card-summary">${esc(v.subtitle)}</p></div></button>${sourceButtons(v)}<div class="card-footer"><div class="card-tags">${v.tags.slice(0,3).map(t=>`<span>${esc(t)}</span>`).join('')}</div><button class="bookmark-button ${isSaved(v.id)?'saved':''}" data-save="${esc(v.id)}" aria-label="${isSaved(v.id)?'取消标记':'标记'}${esc(v.title)}" aria-pressed="${isSaved(v.id)}">${icon('bookmark')}</button></div></article>`;}
+  function caseCard(c){const v=byId[c.videoId];return `<article class="video-card case-card"><button class="card-open" data-open="${esc(v.id)}" data-case="${esc(c.id)}"><div class="card-poster"><img loading="lazy" src="${esc(asset(c.image||v.poster))}" alt="${esc(c.title)}"><span class="duration">${c.kind==='palette'?'配色参考 · '+c.palette.groups.length+' 组':clock(c.start)+'–'+clock(c.end)}</span><span class="card-hover-play">${c.kind==='palette'?'配色':icon('play')}</span></div><div class="card-body"><span class="card-category">${esc(c.tags.slice(0,3).join(' / '))}</span><h3>${esc(c.title)}</h3>${c.visualAnnotations?'<span class="annotation-badge">视觉标注已补</span>':''}<p class="card-summary">${esc(c.why||c.structure)}</p>${c.kind==='palette'?paletteStrip(c):''}<p class="case-source">${esc(v.title)}</p></div></button>${c.companion?sourceButtons(v):''}</article>`;}
   function render(){
     const labels={videos:'全部作品',cases:'包装与 B 镜',saved:'我的标记'};
     $$('.nav-button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));
@@ -186,6 +261,10 @@ a.nav-button{text-decoration:none}.sidebar{overflow-y:auto}.resource-label{margi
     $('#section-description').textContent=view==='cases'?'从真实片段里，找回具体的制作方法。':view==='saved'?'把想反复回看的作品放在这里。':(direction==='all'?'收藏的是方法，创作时再作选择。':data.categories.find(c=>c.name===direction)?.description||'');
     $('#total-count').textContent=videos.length;$('#saved-count').textContent=saved.size;
     let list=view==='cases'?data.cases.filter(c=>matches(byId[c.videoId],[c.title,...c.tags,c.structure,c.typography,c.motion,c.why,annotationSearchText(c.visualAnnotations)].join(' '))):videos.filter(v=>matches(v)&&(view!=='saved'||isSaved(v.id)));
+    if(view==='cases'&&$('#search').value.trim())list=list.filter(c=>{
+      const target=requestedSource(byId[c.videoId]);
+      return !target?.caseId||(target.alternate?!!c.companion:!!c.supplement);
+    });
     const sort=$('#sort').value;
     if(sort==='short')list.sort((a,b)=>(view==='cases'?a.end-a.start:a.duration)-(view==='cases'?b.end-b.start:b.duration));
     if(sort==='long')list.sort((a,b)=>(view==='cases'?b.end-b.start:b.duration)-(view==='cases'?a.end-a.start:a.duration));
@@ -292,7 +371,7 @@ ${c.apply||'根据新片的叙事重点调整元素、版式与节奏。'}
     if(tab==='overview'||tab==='shots') panel.insertAdjacentHTML('afterbegin',`<div class="analysis-switch" aria-label="拉片分析视图"><button data-analysis="overview" class="${tab==='overview'?'active':''}">研究概览</button><button data-analysis="shots" class="${tab==='shots'?'active':''}">逐镜观察 · ${(selected.shots||[]).length}</button></div>`);
     panel.scrollTop=0;
   }
-  function openVideo(id,caseId){
+  function openVideo(id,caseId,sourceKey,playSource=false){
     const v=byId[id];if(!v)return;selected=v;delete player.dataset.clipStart;
     $$('.detail-tabs button').forEach(b=>{b.hidden=(v.excludedAnalysis||[]).includes(b.dataset.detailTab)||(b.dataset.detailTab==='visuals'&&(v.excludedAnalysis||[]).includes('cases')&&!data.cases.some(c=>c.videoId===v.id&&c.visualAnnotations));});promptIndex=0;tab=caseId?'cases':'overview';analysisMode='overview';player.dataset.fallback='false';
     $('#creative-link').href='creative-transfer.html?film='+encodeURIComponent(v.id);$('#detail-title').textContent=v.title;$('#detail-subtitle').textContent=v.subtitle||v.summary;$('#detail-categories').textContent=v.categories.join(' / ');$('#detail-eyebrow').textContent='我的片库 · 作品档案';
@@ -303,14 +382,28 @@ ${c.apply||'根据新片的叙事重点调整元素、版式与节奏。'}
     $('#playback-notice').hidden=true;player.poster=asset(v.poster);if(local[id]?.playback||v.preview)player.src=local[id]?.playback||asset(v.preview);else{player.removeAttribute('src');player.load();$('#playback-notice').hidden=false;$('#playback-notice').textContent='逐镜观察、B 镜位置和提示词已整理。视频与截图待确认公开；可选择完整原片在本机回看。配乐与音效仍待实际试听。';}player.dataset.full=String(!!local[id]?.playback||v.fullPreview);
     $('#playback-label').textContent=!v.preview&&!local[id]?.playback?'视频待确认公开':local[id]?.playback?'本地完整视频':v.previewLabel||(v.fullPreview?'完整轻量预览':'原片前10秒预览');
     $('#open-original-report').disabled=!(local[id]?.report||v.report);
+    const sources=filmSources(v);
+    $('#source-select').hidden=!sources.length;
+    $('#source-options').innerHTML=sourceButtons(v,true);
     updateDetailSave();renderPanel();if(!detail.open)detail.showModal();
-    if(caseId){const c=data.cases.find(c=>c.id===caseId);if(c&&c.kind!=='palette')jump(c.start,c.id);requestAnimationFrame(()=>document.getElementById('case-'+caseId)?.scrollIntoView({block:'start'}));}
+    if(sources.length){
+      refreshSource();revealPlayer();
+      const source=sources.find(s=>s.key===sourceKey);
+      if(source){startSource(source,playSource);return;}
+    }
+    if(caseId){const c=data.cases.find(c=>c.id===caseId);if(c&&c.kind!=='palette')jump(c.start,c.id);requestAnimationFrame(()=>{if(sources.length){const el=document.getElementById('case-'+caseId),panel=$('#detail-panel');if(el&&panel.scrollHeight>panel.clientHeight)panel.scrollTop+=el.getBoundingClientRect().top-panel.getBoundingClientRect().top;revealPlayer();}else document.getElementById('case-'+caseId)?.scrollIntoView({block:'start'});});}
   }
-  player.addEventListener('error',()=>{if(!selected||!detail.open||!player.hasAttribute('src')||!selected.preview)return;if(player.dataset.fallback!=='true'){player.dataset.fallback='true';delete player.dataset.clipStart;player.src=asset(selected.preview);player.dataset.full=String(selected.fullPreview);$('#playback-label').textContent=selected.previewLabel||(selected.fullPreview?'完整轻量预览':'原片前10秒预览');$('#playback-notice').hidden=false;$('#playback-notice').textContent='当前浏览器未能打开本地原片，已切换到随附的兼容预览。可用“选择完整原片”重新指定视频。';}});
+  player.addEventListener('error',()=>{if(!selected||!detail.open||!player.hasAttribute('src')||!selected.preview)return;if(player.dataset.clipStart&&filmSources(selected).length){$('#playback-notice').hidden=false;$('#playback-notice').textContent='这条预览暂时无法播放，请点播放器上方的“单独打开”。';return;}if(player.dataset.fallback!=='true'){player.dataset.fallback='true';delete player.dataset.clipStart;player.src=asset(selected.preview);player.dataset.full=String(selected.fullPreview);$('#playback-label').textContent=selected.previewLabel||(selected.fullPreview?'完整轻量预览':'原片前10秒预览');$('#playback-notice').hidden=false;$('#playback-notice').textContent='当前浏览器未能打开本地原片，已切换到随附的兼容预览。可用“选择完整原片”重新指定视频。';}});
   detail.addEventListener('close',()=>{player.pause();player.removeAttribute('src');player.load();player.dataset.fallback='false';selected=null;});
   document.addEventListener('click',e=>{
     const b=e.target.closest('button');if(!b)return;
-    if(b.dataset.open)openVideo(b.dataset.open,b.dataset.case);
+    if(b.dataset.source&&b.dataset.work){
+      const work=byId[b.dataset.work],source=filmSources(work).find(s=>s.key===b.dataset.source);
+      if(detail.open&&selected===work)startSource(source);else if(source)openVideo(work.id,null,source.key,true);
+    }else if(b.dataset.open){
+      const target=requestedSource(byId[b.dataset.open]);
+      openVideo(b.dataset.open,b.dataset.case,target?.key,!!target);
+    }
     else if(b.dataset.save){toggleSave(b.dataset.save);}
     else if(b.dataset.view){view=b.dataset.view;reset();}
     else if(b.dataset.direction){direction=b.dataset.direction;render();}
@@ -321,7 +414,7 @@ ${c.apply||'根据新片的叙事重点调整元素、版式与节奏。'}
     else if(b.dataset.focusCase){document.getElementById('case-'+b.dataset.focusCase)?.scrollIntoView({block:'start'});}
     else if(b.dataset.copyVisual){const c=data.cases.find(x=>x.id===b.dataset.copyVisual&&x.videoId===selected.id);if(c?.visualAnnotations)copyText(annotationPlan(c));}
     else if(b.dataset.copyCase){const c=data.cases.find(x=>x.id===b.dataset.copyCase);copyText(casePlan(c));}
-    else if(b.dataset.jump)jump(b.dataset.jump,b.closest('[data-media-case]')?.dataset.mediaCase,b.hasAttribute('data-companion'));
+    else if(b.dataset.jump){jump(b.dataset.jump,b.closest('[data-media-case]')?.dataset.mediaCase,b.hasAttribute('data-companion'));if(filmSources(selected).length){refreshSource();revealPlayer();}}
   });
   $('.brand').addEventListener('click',e=>{e.preventDefault();view='videos';reset();});
   $('#featured').addEventListener('click',()=>openVideo('autumn'));
@@ -343,7 +436,7 @@ ${c.apply||'根据新片的叙事重点调整元素、版式与节奏。'}
   const linkedVideo = linkedReference.get('video');
   if (videos.some(v=>v.id===linkedVideo)) {
     const linkedCase = data.cases.find(c=>c.id===linkedReference.get('case')&&c.videoId===linkedVideo);
-    openVideo(linkedVideo,linkedCase?.id);
+    openVideo(linkedVideo,linkedCase?.id,linkedReference.get('source'));
   }
 })();
 </script></body></html>
