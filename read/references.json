@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "片库 · 按表达目的查片段",
-  "source_digest": "b7e45e7c1172bc49b6c2b6c34e3ee9e6ae32c2c4c7d7e95164c818d7f55d6cc1",
+  "source_digest": "538bdc3be117519fab53a9ccc8accf4db2a031a6f2999b5daabfb2acc4d14177",
   "scope": "既有片段、独立配色色组与静态技巧样本；用途是基于归档记录的编辑判断，新作素材条件另行标注。本次未重新审看全部原片。",
   "usage": [
     "先按表达目的和关键词选候选，再读 detail_url 或 source_url 核对；不要求题材相同。",
@@ -43,7 +43,7 @@
       "label": "建立悬念与揭晓"
     }
   ],
-  "entry_count": 1256,
+  "entry_count": 1260,
   "entries": [
     {
       "id": "travel-card",
@@ -112,6 +112,298 @@
       },
       "evidence": "原文件截图与文字记录",
       "pending": "动效方式、运动节奏、镜头运动和转场未在本次连续回看。",
+      "prompt_available": true
+    },
+    {
+      "id": "date-rewind-c01",
+      "film_id": "date-rewind",
+      "case_id": "date-rewind-c01",
+      "title": "日期先停，背景继续倒带",
+      "work": "一个月前｜日期落下，画面倒带",
+      "source_range": {
+        "label": "00:00.000–00:04.900",
+        "note": "全段带声，预览与原片同轴",
+        "start": 0,
+        "end": 4.9
+      },
+      "purpose_ids": [
+        "explain",
+        "reveal"
+      ],
+      "purpose_labels": [
+        "解释概念与关系",
+        "建立悬念与揭晓"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "时间信息最先读清，后面的碎切和余响让人感到还在往回找。先读到多久以前，再看清当时发生了什么。"
+      },
+      "observation": "中央横排大字占画宽约七成。人物在字的空隙和下沿不断换位，最底部留给译字和对白。",
+      "understanding": "时间信息最先读清，后面的碎切和余响让人感到还在往回找。先读到多久以前，再看清当时发生了什么。",
+      "scene": "从结果倒叙原因、章节回跳或交代时间跨度。",
+      "fun": "字往下掉，黑带往上走，两种方向和一条长余响把时间跳转说清。",
+      "visual_observations": {
+        "视觉风格": "实拍人群上叠带笔触的大字，右下手写小字贴着标题。",
+        "动效方式": "整组字先倾斜落下，F28 起主字保持，后方人物和构图继续换。",
+        "运动节奏": "字稳、到新机位、横纹消失分别在 F28、36、48。",
+        "文字与图形设计": "黑描边和浅排线填色让时间字跨过明暗背景仍能读清。",
+        "转场与画面衔接": "同一标题的位置连接雨地、河堤和草坡。"
+      },
+      "dimensions": [
+        "视觉风格",
+        "动效方式",
+        "运动节奏",
+        "文字与图形设计",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "实拍 + 综艺花字/旁注",
+        "前景锁定 + 背景动态切换",
+        "错峰进入 + 整组停读",
+        "章节体系、列表导航与片名大字",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "现在与过去两组实拍、时间字稿、连接两场的冲击和衰减尾音。"
+      },
+      "search_aliases": [
+        "一个月前",
+        "日期包装",
+        "1ヶ月前",
+        "快速倒带",
+        "日期下落",
+        "时间跳转",
+        "闪回",
+        "声画错位",
+        "倒叙",
+        "时间回溯"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/date-rewind/evidence/00060.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/date-rewind-c01",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/date-rewind.html#date-rewind-c01",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=date-rewind&case=date-rewind-c01",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/date-rewind/preview-web.mp4",
+        "start": 0,
+        "end": 4.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "《日期.mp4》全段 4.90 秒，30 fps，147 帧。按播放顺序逐帧核对，复听原混音。F0 起算，区间含首帧、不含结束帧。",
+      "pending": "画面与原混音已核对。响声时间近似，不能确认每个镜头都经过反放。",
+      "prompt_available": true
+    },
+    {
+      "id": "date-rewind-c02",
+      "film_id": "date-rewind",
+      "case_id": "date-rewind-c02",
+      "title": "换场扰动｜先撕开旧镜头，再一帧一换",
+      "work": "一个月前｜日期落下，画面倒带",
+      "source_range": {
+        "label": "00:00.000–00:01.200",
+        "note": "全段带声，预览与原片同轴",
+        "start": 0,
+        "end": 1.2
+      },
+      "purpose_ids": [
+        "process",
+        "mood"
+      ],
+      "purpose_labels": [
+        "展示过程与变化",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "旧画面提前露出变化，横纹和滑音又跨过切点。地点和景别虽然跳得快，看起来仍像一次连续的倒带。"
+      },
+      "observation": "窗框和脸被几道窄横纹局部拉开。撕裂越过反打、全景和纸笔特写，一直到雨天和晴天。",
+      "understanding": "旧画面提前露出变化，横纹和滑音又跨过切点。地点和景别虽然跳得快，看起来仍像一次连续的倒带。",
+      "scene": "同一人物从眼前回到往事，或在极短时间穿过几个地点。",
+      "fun": "眼睛来不及看完每一刀，耳朵却听到一个连贯动作。",
+      "visual_observations": {
+        "运动节奏": "4、3、1 帧短切后换地点，主字落稳时又有三张单帧画面。",
+        "转场与画面衔接": "同一组窄横纹连续穿过不同构图，雨景与晴景直接跳切。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "动作快切、静态闪切与剪辑节奏对照",
+        "状态跳切、并置对照与反差硬切"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "旧场正反打和全景、手部细节、过去场景的三张动作帧、贯穿音效。"
+      },
+      "search_aliases": [
+        "转场扰动",
+        "横向撕裂",
+        "画面扰动",
+        "快速倒带",
+        "一帧一切",
+        "反打",
+        "闪切",
+        "滑音",
+        "故障转场"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/date-rewind/evidence/00005.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/date-rewind-c02",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/date-rewind.html#date-rewind-c02",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=date-rewind&case=date-rewind-c02",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/date-rewind/preview-web.mp4",
+        "start": 0,
+        "end": 1.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "《日期.mp4》全段 4.90 秒，30 fps，147 帧。按播放顺序逐帧核对，复听原混音。F0 起算，区间含首帧、不含结束帧。",
+      "pending": "画面与原混音已核对。响声时间近似，不能确认每个镜头都经过反放。",
+      "prompt_available": true
+    },
+    {
+      "id": "date-rewind-c03",
+      "film_id": "date-rewind",
+      "case_id": "date-rewind-c03",
+      "title": "六帧滚屏｜背景翻卷，时间字不动",
+      "work": "一个月前｜日期落下，画面倒带",
+      "source_range": {
+        "label": "00:01.200–00:02.200",
+        "note": "全段带声，预览与原片同轴",
+        "start": 1.2,
+        "end": 2.2
+      },
+      "purpose_ids": [
+        "reveal",
+        "mood"
+      ],
+      "purpose_labels": [
+        "建立悬念与揭晓",
+        "表现情绪与氛围"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先把观众送到目的地，再让背景短暂翻一圈。对比树冠和字的位置，就能看出哪些内容在卷动。"
+      },
+      "observation": "草坡右下的人卷至上部，树冠从底部再次出现。接缝是一道夹白短线的黑带。",
+      "understanding": "先把观众送到目的地，再让背景短暂翻一圈。对比树冠和字的位置，就能看出哪些内容在卷动。",
+      "scene": "倒带结束、重放接回现场、资料回看落到一个明确地点。",
+      "fun": "黑带下面提前露出同一棵树，像旧放映画面重新对齐。",
+      "visual_observations": {
+        "动效方式": "草坡和人物上下循环，字和译字留在原位置。",
+        "转场与画面衔接": "同一树冠从下边缘回来，标题位置一路相同。"
+      },
+      "dimensions": [
+        "动效方式",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "前景锁定 + 背景动态切换",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "目的地连续画面、上下循环的背景、带白色噪点的窄黑条、独立文字层。"
+      },
+      "search_aliases": [
+        "滚屏",
+        "黑带",
+        "雪花",
+        "录像带",
+        "画面扰动",
+        "背景翻卷",
+        "竖向滚动",
+        "低频尾音",
+        "图层分离"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/date-rewind/evidence/00044.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/date-rewind-c03",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/date-rewind.html#date-rewind-c03",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=date-rewind&case=date-rewind-c03",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/date-rewind/preview-web.mp4",
+        "start": 1.2,
+        "end": 2.2,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "《日期.mp4》全段 4.90 秒，30 fps，147 帧。按播放顺序逐帧核对，复听原混音。F0 起算，区间含首帧、不含结束帧。",
+      "pending": "画面与原混音已核对。响声时间近似，不能确认每个镜头都经过反放。",
+      "prompt_available": true
+    },
+    {
+      "id": "date-rewind-c04",
+      "film_id": "date-rewind",
+      "case_id": "date-rewind-c04",
+      "title": "先切全景，八帧后标题再掉下去",
+      "work": "一个月前｜日期落下，画面倒带",
+      "source_range": {
+        "label": "00:03.333–00:04.900",
+        "note": "全段带声，预览与原片同轴",
+        "start": 3.333333,
+        "end": 4.9
+      },
+      "purpose_ids": [
+        "emphasize",
+        "process"
+      ],
+      "purpose_labels": [
+        "突出重点与结果",
+        "展示过程与变化"
+      ],
+      "purpose_basis": {
+        "kind": "editorial_inference_from_archived_record",
+        "text": "先让眼睛适应新景别，再让字让开。开头从上方入，结尾继续往下出，方向连贯。"
+      },
+      "observation": "近处人物换成台阶和一群人的全景，标题继续占住中央，等它掉下去才看全人物关系。",
+      "understanding": "先让眼睛适应新景别，再让字让开。开头从上方入，结尾继续往下出，方向连贯。",
+      "scene": "章节结束、字幕把注意力交还给下一场的人物。",
+      "fun": "字像中途停了一下，又接着往下走。",
+      "visual_observations": {
+        "运动节奏": "先换全景，8 帧后动字，出画后余 21 帧。",
+        "转场与画面衔接": "切换景别时保持字的位置，动作留到切点之后。"
+      },
+      "dimensions": [
+        "运动节奏",
+        "转场与画面衔接"
+      ],
+      "methods": [
+        "错峰进入 + 整组停读",
+        "锚点保持、跨镜漂浮与匹配剪辑"
+      ],
+      "suggested_materials": {
+        "kind": "new_work_suggestion",
+        "text": "同一地点的两个景别、能独立移动的标题、带余音的现场底声。"
+      },
+      "search_aliases": [
+        "跨镜留字",
+        "日期退场",
+        "错峰退出",
+        "下坠",
+        "先声后画",
+        "全景",
+        "时间字"
+      ],
+      "thumbnail_url": "https://manman130696-dot.github.io/film-library/reports/date-rewind/evidence/00121.jpg",
+      "detail_url": "https://manman130696-dot.github.io/film-library/dimensions.html#/record/date-rewind-c04",
+      "source_url": "https://manman130696-dot.github.io/film-library/read/films/date-rewind.html#date-rewind-c04",
+      "film_viewer_url": "https://manman130696-dot.github.io/film-library/index.html?video=date-rewind&case=date-rewind-c04",
+      "playback": {
+        "available": true,
+        "video_url": "https://manman130696-dot.github.io/film-library/reports/date-rewind/preview-web.mp4",
+        "start": 3.333333,
+        "end": 4.9,
+        "preview_covers_range": true,
+        "note": "视频按文件内时间播放；原片定位时间另列。"
+      },
+      "evidence": "《日期.mp4》全段 4.90 秒，30 fps，147 帧。按播放顺序逐帧核对，复听原混音。F0 起算，区间含首帧、不含结束帧。",
+      "pending": "画面与原混音已核对。响声时间近似，不能确认每个镜头都经过反放。",
       "prompt_available": true
     },
     {

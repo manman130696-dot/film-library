@@ -1,0 +1,996 @@
+{
+  "id": "date-rewind",
+  "title": "一个月前｜日期落下，画面倒带",
+  "subtitle": "回忆转场 · 横向撕裂 · 快速倒带 · 声画错位",
+  "summary": "画面先扭，冲击声随后响起，日期才从上面掉下来。字在 0.93 秒站稳，身后的镜头还在一帧一换。直到黑带往上卷完，观众才真正回到一个月前。",
+  "preference": "本条点名关注换场时的扰动、日期下落时的快速倒带，以及原声怎样把它们连起来。可借声画先后关系，字形、故障效果和音色按新片选择。",
+  "categories": [
+    "剧情短片",
+    "视觉动效",
+    "综艺包装"
+  ],
+  "subjects": [
+    "时间跳转",
+    "日期包装",
+    "回忆转场"
+  ],
+  "tags": [
+    "日期.mp4",
+    "一个月前",
+    "1ヶ月前",
+    "扰动转场",
+    "快速倒带",
+    "录像带",
+    "声画配合",
+    "落字",
+    "横向撕裂",
+    "闪回",
+    "时间回溯",
+    "滚屏",
+    "音效"
+  ],
+  "status": "report",
+  "statusLabel": "全段带声 · 4 组参考 · 7 段声画拆解",
+  "duration": 4.9,
+  "previewDuration": 4.9,
+  "fullPreview": true,
+  "preview": "reports/date-rewind/preview-web.mp4",
+  "poster": "reports/date-rewind/evidence/00060.jpg",
+  "report": "reports/date-rewind/shots-report.html",
+  "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba",
+  "audioStatus": "全段试听并分段复听，预览沿用原片 AAC 双声道混音。声音时间为听感结合波形定位的近似值。未分轨，不能确定素材名、具体声源或对白内容。",
+  "shots": [
+    {
+      "id": "S01",
+      "title": "先让当下的画面裂开",
+      "start": 0.0,
+      "end": 0.233333,
+      "frame": "女生握笔看着对面。F5 起，窗框、头发和嘴附近出现多道近乎等距的横向错位，人物和机位还没换。",
+      "audio": "先听见极轻的高音。横纹已经出现，明显的冲击声还没来。",
+      "fight": "先听见极轻的高音。横纹已经出现，明显的冲击声还没来。",
+      "cameraRead": "窗框和脸只在窄条里被拉歪。画面先出变化，观众还认得出刚才的场景。",
+      "remake": "留两帧给旧场景变形，再切反打。",
+      "image": "reports/date-rewind/evidence/00005.jpg"
+    },
+    {
+      "id": "S02",
+      "title": "反打、全景，最后只留一帧笔尖",
+      "start": 0.233333,
+      "end": 0.5,
+      "frame": "F7 男生反打占 4 帧，F11 室内全景占 3 帧，F14 纸笔特写只出现 1 帧。横纹穿过每一刀，位置缓慢上移。",
+      "audio": "约 0.32 秒突然一声脆响，紧接一串向上窜又折回来的急响。第一下落在男生反打里。",
+      "fight": "约 0.32 秒突然一声脆响，紧接一串向上窜又折回来的急响。第一下落在男生反打里。",
+      "cameraRead": "同一房间先从脸退到全景，再猛地靠近手。镜头越来越短，听感却是一股连续的劲。",
+      "remake": "给第一声留出滞后，让急响贯穿后续切点。",
+      "image": "reports/date-rewind/evidence/00014.jpg"
+    },
+    {
+      "id": "S03",
+      "title": "日期往下，身后的时间往回",
+      "start": 0.5,
+      "end": 0.933333,
+      "frame": "F15 雨墙旁的人和倾斜字脚一起出现。F19 闪过湿路，F21 换成晴天河堤俯景，底部出现「（一个月前）」。F25 从平视看人群，字顶一条弧线，F26 变三条，F27 切近。",
+      "audio": "尖细的滑音裹着几下硬响，约 0.85 秒尤其突出，此时大字还斜着。",
+      "fight": "尖细的滑音裹着几下硬响，约 0.85 秒尤其突出，此时大字还斜着。",
+      "cameraRead": "雨天到晴天，俯拍到平视，环境和景别一起跳。前景只有一组字朝同一个方向走，视线能跟住。",
+      "remake": "把整组字每一两帧换一次位置和倾角。音效强点提前到快落地的一瞬。",
+      "image": "reports/date-rewind/evidence/00025.jpg"
+    },
+    {
+      "id": "S04",
+      "title": "字已经站住，底片还在赶",
+      "start": 0.933333,
+      "end": 1.2,
+      "frame": "F28 主字摆正。盯着字下沿，F29 条纹衫男生、F30 抓住手臂、F31 红领结女生，三帧三幅画面。随后是草坡和台阶。",
+      "audio": "约 1.10 秒又一声更低、更厚的「咚」，在字停下约 5 帧后。余响延伸进下一场。",
+      "fight": "约 1.10 秒又一声更低、更厚的「咚」，在字停下约 5 帧后。余响延伸进下一场。",
+      "cameraRead": "0.10 秒里三个画面只能看出动作碎片。大字提供稳定的阅读位置，低声给这一串切换收尾。",
+      "remake": "字先停，底下再补几帧关系最清楚的人和动作。",
+      "image": "reports/date-rewind/evidence/00030.jpg"
+    },
+    {
+      "id": "S05",
+      "title": "新场景先到，黑带随后翻过去",
+      "start": 1.2,
+      "end": 1.6,
+      "frame": "F36 起能认出草坡、树和右下的人。F41–46 一条夹白短线的黑带从下向上扫，人物卷到上边，树冠从下边重新出现。主字和底部译字都不随它滚。F47 只剩细横纹。",
+      "audio": "这 6 帧主要听到上一记低响在衰减，听不出黑带每移一次就另响一下。",
+      "fight": "这 6 帧主要听到上一记低响在衰减，听不出黑带每移一次就另响一下。",
+      "cameraRead": "上下边缘交换了画面内容，说明背景本身也在滚。新地点比黑带早 5 帧出现，观众能把卷动前后认作同一个地方。",
+      "remake": "把新场景上下续接，让接缝与黑带一起上移。日期和字幕单独放在上层。",
+      "image": "reports/date-rewind/evidence/00044.jpg"
+    },
+    {
+      "id": "S06",
+      "title": "横纹消失，小字补最后一下",
+      "start": 1.6,
+      "end": 3.6,
+      "frame": "F48 背景恢复连续，人物仍在动。约 F52 右下的手写小字由斜转平，旁边短线闪动，F55 底部换成对白字幕。",
+      "audio": "闷响的尾巴越拖越轻，约 2 秒后有很轻的呼吸样声音和远处的底声，听不清具体词句。",
+      "fight": "闷响的尾巴越拖越轻，约 2 秒后有很轻的呼吸样声音和远处的底声，听不清具体词句。",
+      "cameraRead": "从字稳到背景干净隔了 20 帧。先读日期，随后目光才落到小字和人物身上。",
+      "remake": "大动作结束后只留小范围强调，给场内动作腾出时间。",
+      "image": "reports/date-rewind/evidence/00054.jpg"
+    },
+    {
+      "id": "S07",
+      "title": "先切大全景，八帧后才撤字",
+      "start": 3.6,
+      "end": 4.9,
+      "frame": "F108 切到更宽的台阶全景，草坡、人群和黄色的球都进入视野。标题沿用原位置 8 帧。F116 整组左右交替倾斜着下坠，F125 只剩一点边，F126 完全离画，后面留 21 帧。",
+      "audio": "约 3.4 秒已能听见一阵轻擦声，早于切宽。较低的滚动声拖过撤字，日期消失后还能听见。",
+      "fight": "约 3.4 秒已能听见一阵轻擦声，早于切宽。较低的滚动声拖过撤字，日期消失后还能听见。",
+      "cameraRead": "镜头先交代现场，标题再让开。声音越过出画点，人物的动作接住了注意力。",
+      "remake": "把撤字放到新景别里。留出一小段没有标题的实拍，避免所有动作挤在切点上。",
+      "image": "reports/date-rewind/evidence/00121.jpg"
+    }
+  ],
+  "topics": [
+    {
+      "tag": "剪辑节奏",
+      "title": "看字下沿的三帧",
+      "observed": "室内先用反打 4 帧、全景 3 帧、纸笔 1 帧缩短间隔。到 F29–31，条纹衫、手臂和红领结连续换过。",
+      "meaning": "连起来看像录像带飞速回找。中间不必看懂每次跳切，前后的两个场景必须认得出。",
+      "apply": "挑地点、人物和一个能辨认的动作，先疏后密排进同一条滑音里。",
+      "times": [
+        0.166667,
+        0.233333,
+        0.366667,
+        0.466667,
+        0.5,
+        0.966667,
+        1.0,
+        1.033333,
+        1.2
+      ]
+    },
+    {
+      "tag": "动效设计",
+      "title": "文字、地点、信号分三次停",
+      "observed": "主字 F28 站住，F36 进入同一草坡机位，F48 横纹才消失。黑带只存在 F41–46。",
+      "meaning": "大字给读数，新场景给方向，最后一圈滚屏完成从倒带到正常播放的感觉。",
+      "apply": "把字和译字留在滚屏效果上方，检查卷动时字边有没有一起撕开。",
+      "times": [
+        0.5,
+        0.833333,
+        0.933333,
+        1.2,
+        1.366667,
+        1.466667,
+        1.533333,
+        1.6,
+        1.733333,
+        3.6,
+        3.866667,
+        4.2
+      ]
+    },
+    {
+      "tag": "音效与声画同步",
+      "title": "脆响开门，低声压住最后几刀",
+      "observed": "0.17 秒先扭，约 0.32 秒起响，0.50 秒见字。约 0.85 秒硬响、0.93 秒主字停、约 1.10 秒低响。黑带到来时已是尾音。",
+      "meaning": "把视觉落点放在两次听觉重音之间，字停了，耳朵还在追后面的画面。",
+      "apply": "先用一道短促滑音串起碎切，再把较低的冲击落到最后几张动作画面，让尾音继续穿过新场。",
+      "times": [
+        0.166667,
+        0.3,
+        0.5,
+        0.833333,
+        0.933333,
+        1.1,
+        1.2,
+        1.466667,
+        1.6
+      ]
+    },
+    {
+      "tag": "配乐分析",
+      "title": "先听清转场的声音轮廓",
+      "observed": "开头有很轻的高音，随后被一串急响和低沉尾音盖住。后段能听到很轻的气声、人声般的底声和擦过声。全段没有听清可稳定跟拍的旋律或鼓点，无法据此判断有无独立配乐轨。",
+      "meaning": "可清楚对照的是冲击、滑动和余响的先后，音乐节拍没有足够依据。",
+      "apply": "新作如有音乐，给转场短暂留出音量空间，恢复对白时再检查尾音会不会盖字。",
+      "times": [
+        0.0,
+        0.333333,
+        1.1,
+        1.6,
+        2.0,
+        3.6,
+        4.2,
+        4.866667
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "创意迁移 · 让时间字先停",
+      "text": "出发点（推断）　怎么让人一边读到「一个月前」，一边感觉自己正被带回去？\n逻辑　原片把主字、新地点和横纹分三次停下。字停时背景还在追赶，低响又比字晚约五帧。眼睛有了固定的阅读位置，耳朵还听得到时间在往回跑。\n手法　固定最需要读清的那条信息，让周围画面继续倒着交代过程。把最后一记重音给动作，余响带进起点。\n新作建议　码头上，旅客拧出一把水。「三小时前」先停住，背后依次闪过翻起的浪、登船的脚、干燥的背包。浪声拖到他出门时的晴天。 婚宴散场，桌上只剩一枚戒指。「清晨六点」落稳，花束、空椅、搬桌子的手向前追溯。杯子碰响的尾音落在第一张桌子打开的瞬间。\n创意延伸　跑者扶着终点栏杆喘气。「赛前三分钟」落下，计时牌、补给站、鞋带迅速换过。画面已回到起跑线，耳边还留着终点的喘息，直到发令前那次吸气。"
+    },
+    {
+      "title": "观察范围",
+      "text": "《日期.mp4》全段 4.90 秒，30 fps，147 帧。按播放顺序逐帧核对，复听原混音。F0 起算，区间含首帧、不含结束帧。能确认倒带观感、碎切顺序和画面错位，无法从成片确认每个镜头是否反放、变速倍率或原工程用的插件。"
+    }
+  ],
+  "cases": [
+    {
+      "id": "date-rewind-c01",
+      "videoId": "date-rewind",
+      "start": 0.0,
+      "end": 4.9,
+      "title": "日期先停，背景继续倒带",
+      "structure": "中央横排大字占画宽约七成。人物在字的空隙和下沿不断换位，最底部留给译字和对白。",
+      "typography": "「1ヶ月前」用黑边包住米白排线，大小字错落。手写罗马字斜压在右下方，底部另有中文「（一个月前）」。",
+      "motion": "0.50 秒字脚从上沿露出，整组交替倾斜、分步落下。约 0.85 秒先听到一记硬响，0.93 秒主字停，约 1.10 秒低响。1.20 秒进入草坡机位，1.60 秒画面才干净。",
+      "why": "时间信息最先读清，后面的碎切和余响让人感到还在往回找。先读到多久以前，再看清当时发生了什么。",
+      "apply": "在{当前场景}保留两帧横向错位后切反打，带入短促滑音。将「{时间}」整组从上方交替倾斜落到中央，硬响先来，字停后再接一记低响。背景继续闪切，换到{过去场景}后只滚背景，低声自然拖尾。",
+      "kind": "packaging",
+      "tags": [
+        "一个月前",
+        "日期包装",
+        "1ヶ月前",
+        "快速倒带",
+        "日期下落",
+        "时间跳转",
+        "闪回",
+        "声画错位",
+        "倒叙",
+        "时间回溯"
+      ],
+      "uses": [
+        "从结果倒叙原因、章节回跳或交代时间跨度。"
+      ],
+      "image": "reports/date-rewind/evidence/00060.jpg",
+      "evidenceBasis": "《日期.mp4》全段 4.90 秒，30 fps，147 帧。按播放顺序逐帧核对，复听原混音。F0 起算，区间含首帧、不含结束帧。",
+      "visualAnnotations": {
+        "summary": "时间信息最先读清，后面的碎切和余响让人感到还在往回找。先读到多久以前，再看清当时发生了什么。",
+        "searchTags": [
+          "一个月前",
+          "日期包装",
+          "1ヶ月前",
+          "快速倒带",
+          "日期下落",
+          "时间跳转",
+          "闪回",
+          "声画错位",
+          "倒叙",
+          "时间回溯"
+        ],
+        "borrowScope": [
+          "视觉风格",
+          "动效方式",
+          "运动节奏",
+          "文字与图形设计",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "style",
+            "description": "实拍人群上叠带笔触的大字，右下手写小字贴着标题。",
+            "tags": [
+              "实拍 + 综艺花字/旁注",
+              "一个月前"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "animation",
+            "description": "整组字先倾斜落下，F28 起主字保持，后方人物和构图继续换。",
+            "tags": [
+              "前景锁定 + 背景动态切换",
+              "一个月前"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "rhythm",
+            "description": "字稳、到新机位、横纹消失分别在 F28、36、48。",
+            "tags": [
+              "错峰进入 + 整组停读",
+              "一个月前"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "typography",
+            "description": "黑描边和浅排线填色让时间字跨过明暗背景仍能读清。",
+            "tags": [
+              "章节体系、列表导航与片名大字",
+              "一个月前"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "同一标题的位置连接雨地、河堤和草坡。",
+            "tags": [
+              "锚点保持、跨镜漂浮与匹配剪辑",
+              "一个月前"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 0.0,
+            "frameIndex": 0,
+            "image": "reports/date-rewind/evidence/00000.jpg",
+            "caption": "女生握笔",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.166667,
+            "frameIndex": 5,
+            "image": "reports/date-rewind/evidence/00005.jpg",
+            "caption": "窗框与脸横向错位",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.5,
+            "frameIndex": 15,
+            "image": "reports/date-rewind/evidence/00015.jpg",
+            "caption": "字脚和雨景同来",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.7,
+            "frameIndex": 21,
+            "image": "reports/date-rewind/evidence/00021.jpg",
+            "caption": "切到晴天俯景",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.833333,
+            "frameIndex": 25,
+            "image": "reports/date-rewind/evidence/00025.jpg",
+            "caption": "字顶一弧，硬响",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.933333,
+            "frameIndex": 28,
+            "image": "reports/date-rewind/evidence/00028.jpg",
+            "caption": "主字站稳",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.0,
+            "frameIndex": 30,
+            "image": "reports/date-rewind/evidence/00030.jpg",
+            "caption": "抓住手臂",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.1,
+            "frameIndex": 33,
+            "image": "reports/date-rewind/evidence/00033.jpg",
+            "caption": "草坡，低响",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.2,
+            "frameIndex": 36,
+            "image": "reports/date-rewind/evidence/00036.jpg",
+            "caption": "找到新机位",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.466667,
+            "frameIndex": 44,
+            "image": "reports/date-rewind/evidence/00044.jpg",
+            "caption": "接缝过字后",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.6,
+            "frameIndex": 48,
+            "image": "reports/date-rewind/evidence/00048.jpg",
+            "caption": "背景干净",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.8,
+            "frameIndex": 54,
+            "image": "reports/date-rewind/evidence/00054.jpg",
+            "caption": "手写强调线",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 2.0,
+            "frameIndex": 60,
+            "image": "reports/date-rewind/evidence/00060.jpg",
+            "caption": "底部已换对白",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 3.6,
+            "frameIndex": 108,
+            "image": "reports/date-rewind/evidence/00108.jpg",
+            "caption": "全景，字不动",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 4.2,
+            "frameIndex": 126,
+            "image": "reports/date-rewind/evidence/00126.jpg",
+            "caption": "只剩现场与字幕",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 4.866667,
+            "frameIndex": 146,
+            "image": "reports/date-rewind/evidence/00146.jpg",
+            "caption": "人物动作继续",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          }
+        ],
+        "pending": [
+          "能确认倒带观感、碎切顺序和画面错位，无法从成片确认每个镜头是否反放、变速倍率或原工程用的插件。",
+          "全段试听并分段复听，预览沿用原片 AAC 双声道混音。声音时间为听感结合波形定位的近似值。未分轨，不能确定素材名、具体声源或对白内容。"
+        ],
+        "source": {
+          "filmId": "date-rewind",
+          "caseId": "date-rewind-c01",
+          "start": 0.0,
+          "end": 4.9,
+          "sha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba",
+          "report": "reports/date-rewind/shots-report.html"
+        },
+        "evidenceBasis": "《日期.mp4》全段 4.90 秒，30 fps，147 帧。按播放顺序逐帧核对，复听原混音。F0 起算，区间含首帧、不含结束帧。"
+      },
+      "creativeTransfer": {
+        "出发点（推断）": "怎么让人一边读到「一个月前」，一边感觉自己正被带回去？",
+        "逻辑": "原片把主字、新地点和横纹分三次停下。字停时背景还在追赶，低响又比字晚约五帧。眼睛有了固定的阅读位置，耳朵还听得到时间在往回跑。",
+        "手法": "固定最需要读清的那条信息，让周围画面继续倒着交代过程。把最后一记重音给动作，余响带进起点。",
+        "新作建议": "码头上，旅客拧出一把水。「三小时前」先停住，背后依次闪过翻起的浪、登船的脚、干燥的背包。浪声拖到他出门时的晴天。 婚宴散场，桌上只剩一枚戒指。「清晨六点」落稳，花束、空椅、搬桌子的手向前追溯。杯子碰响的尾音落在第一张桌子打开的瞬间。",
+        "创意延伸": "跑者扶着终点栏杆喘气。「赛前三分钟」落下，计时牌、补给站、鞋带迅速换过。画面已回到起跑线，耳边还留着终点的喘息，直到发令前那次吸气。"
+      }
+    },
+    {
+      "id": "date-rewind-c02",
+      "videoId": "date-rewind",
+      "start": 0.0,
+      "end": 1.2,
+      "title": "换场扰动｜先撕开旧镜头，再一帧一换",
+      "structure": "窗框和脸被几道窄横纹局部拉开。撕裂越过反打、全景和纸笔特写，一直到雨天和晴天。",
+      "typography": "扭曲先发生在实拍。日期后来才露头，前景字边完整。",
+      "motion": "F5 画面先扭，F7 切男生，约 0.32 秒脆响。反打、全景、纸笔各占 4、3、1 帧。F15 见字，F29–31 连切条纹衫、手臂、红领结，约 1.10 秒低声接住。",
+      "why": "旧画面提前露出变化，横纹和滑音又跨过切点。地点和景别虽然跳得快，看起来仍像一次连续的倒带。",
+      "apply": "从{人物近景}的窗框和脸开始做四道局部横向撕裂，保持两帧再反打。近景、全景、手部各留 4、3、1 帧，再接过去的地点。脆响落在反打里，短滑音穿过碎切，末端连给三张一帧动作。",
+      "kind": "packaging",
+      "tags": [
+        "转场扰动",
+        "横向撕裂",
+        "画面扰动",
+        "快速倒带",
+        "一帧一切",
+        "反打",
+        "闪切",
+        "滑音",
+        "故障转场"
+      ],
+      "uses": [
+        "同一人物从眼前回到往事，或在极短时间穿过几个地点。"
+      ],
+      "image": "reports/date-rewind/evidence/00005.jpg",
+      "evidenceBasis": "《日期.mp4》全段 4.90 秒，30 fps，147 帧。按播放顺序逐帧核对，复听原混音。F0 起算，区间含首帧、不含结束帧。",
+      "visualAnnotations": {
+        "summary": "旧画面提前露出变化，横纹和滑音又跨过切点。地点和景别虽然跳得快，看起来仍像一次连续的倒带。",
+        "searchTags": [
+          "转场扰动",
+          "横向撕裂",
+          "画面扰动",
+          "快速倒带",
+          "一帧一切",
+          "反打",
+          "闪切",
+          "滑音",
+          "故障转场"
+        ],
+        "borrowScope": [
+          "运动节奏",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "rhythm",
+            "description": "4、3、1 帧短切后换地点，主字落稳时又有三张单帧画面。",
+            "tags": [
+              "动作快切、静态闪切与剪辑节奏对照",
+              "转场扰动"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "同一组窄横纹连续穿过不同构图，雨景与晴景直接跳切。",
+            "tags": [
+              "状态跳切、并置对照与反差硬切",
+              "转场扰动"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 0.0,
+            "frameIndex": 0,
+            "image": "reports/date-rewind/evidence/00000.jpg",
+            "caption": "女生握笔",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.166667,
+            "frameIndex": 5,
+            "image": "reports/date-rewind/evidence/00005.jpg",
+            "caption": "窗框与脸横向错位",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.2,
+            "frameIndex": 6,
+            "image": "reports/date-rewind/evidence/00006.jpg",
+            "caption": "横纹略微上移",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.233333,
+            "frameIndex": 7,
+            "image": "reports/date-rewind/evidence/00007.jpg",
+            "caption": "反打男生",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.333333,
+            "frameIndex": 10,
+            "image": "reports/date-rewind/evidence/00010.jpg",
+            "caption": "脆响后仍是反打",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.366667,
+            "frameIndex": 11,
+            "image": "reports/date-rewind/evidence/00011.jpg",
+            "caption": "室内全景",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.466667,
+            "frameIndex": 14,
+            "image": "reports/date-rewind/evidence/00014.jpg",
+            "caption": "纸笔只留一帧",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.5,
+            "frameIndex": 15,
+            "image": "reports/date-rewind/evidence/00015.jpg",
+            "caption": "字脚和雨景同来",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.633333,
+            "frameIndex": 19,
+            "image": "reports/date-rewind/evidence/00019.jpg",
+            "caption": "路面积水",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.7,
+            "frameIndex": 21,
+            "image": "reports/date-rewind/evidence/00021.jpg",
+            "caption": "切到晴天俯景",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.766667,
+            "frameIndex": 23,
+            "image": "reports/date-rewind/evidence/00023.jpg",
+            "caption": "整组换倾角",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.833333,
+            "frameIndex": 25,
+            "image": "reports/date-rewind/evidence/00025.jpg",
+            "caption": "字顶一弧，硬响",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.866667,
+            "frameIndex": 26,
+            "image": "reports/date-rewind/evidence/00026.jpg",
+            "caption": "弧线增至三条",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.9,
+            "frameIndex": 27,
+            "image": "reports/date-rewind/evidence/00027.jpg",
+            "caption": "白衬衫男生",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.933333,
+            "frameIndex": 28,
+            "image": "reports/date-rewind/evidence/00028.jpg",
+            "caption": "主字站稳",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 0.966667,
+            "frameIndex": 29,
+            "image": "reports/date-rewind/evidence/00029.jpg",
+            "caption": "条纹衫",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.0,
+            "frameIndex": 30,
+            "image": "reports/date-rewind/evidence/00030.jpg",
+            "caption": "抓住手臂",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.033333,
+            "frameIndex": 31,
+            "image": "reports/date-rewind/evidence/00031.jpg",
+            "caption": "红领结",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.1,
+            "frameIndex": 33,
+            "image": "reports/date-rewind/evidence/00033.jpg",
+            "caption": "草坡，低响",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.133333,
+            "frameIndex": 34,
+            "image": "reports/date-rewind/evidence/00034.jpg",
+            "caption": "台阶",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          }
+        ],
+        "pending": [
+          "能确认倒带观感、碎切顺序和画面错位，无法从成片确认每个镜头是否反放、变速倍率或原工程用的插件。",
+          "全段试听并分段复听，预览沿用原片 AAC 双声道混音。声音时间为听感结合波形定位的近似值。未分轨，不能确定素材名、具体声源或对白内容。"
+        ],
+        "source": {
+          "filmId": "date-rewind",
+          "caseId": "date-rewind-c02",
+          "start": 0.0,
+          "end": 1.2,
+          "sha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba",
+          "report": "reports/date-rewind/shots-report.html"
+        },
+        "evidenceBasis": "《日期.mp4》全段 4.90 秒，30 fps，147 帧。按播放顺序逐帧核对，复听原混音。F0 起算，区间含首帧、不含结束帧。"
+      }
+    },
+    {
+      "id": "date-rewind-c03",
+      "videoId": "date-rewind",
+      "start": 1.2,
+      "end": 2.2,
+      "title": "六帧滚屏｜背景翻卷，时间字不动",
+      "structure": "草坡右下的人卷至上部，树冠从底部再次出现。接缝是一道夹白短线的黑带。",
+      "typography": "黑带穿过主字后方，底部译字也留在原高度。F52 左右才轮到手写小字转平。",
+      "motion": "F36 先到草坡。F41–46 黑带由下往上扫，共 0.20 秒。F47 黑带消失但有细纹，F48 恢复。此处听到的是低响余音。",
+      "why": "先把观众送到目的地，再让背景短暂翻一圈。对比树冠和字的位置，就能看出哪些内容在卷动。",
+      "apply": "先露出{目的地}约 5 帧。将同一场景上下拼接，使黑底白点的接缝在 6 帧内从底部滚到顶部，留 1 帧细横纹再清除。日期和译字固定，承接上一声低响的尾部。",
+      "kind": "packaging",
+      "tags": [
+        "滚屏",
+        "黑带",
+        "雪花",
+        "录像带",
+        "画面扰动",
+        "背景翻卷",
+        "竖向滚动",
+        "低频尾音",
+        "图层分离"
+      ],
+      "uses": [
+        "倒带结束、重放接回现场、资料回看落到一个明确地点。"
+      ],
+      "image": "reports/date-rewind/evidence/00044.jpg",
+      "evidenceBasis": "《日期.mp4》全段 4.90 秒，30 fps，147 帧。按播放顺序逐帧核对，复听原混音。F0 起算，区间含首帧、不含结束帧。",
+      "visualAnnotations": {
+        "summary": "先把观众送到目的地，再让背景短暂翻一圈。对比树冠和字的位置，就能看出哪些内容在卷动。",
+        "searchTags": [
+          "滚屏",
+          "黑带",
+          "雪花",
+          "录像带",
+          "画面扰动",
+          "背景翻卷",
+          "竖向滚动",
+          "低频尾音",
+          "图层分离"
+        ],
+        "borrowScope": [
+          "动效方式",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "animation",
+            "description": "草坡和人物上下循环，字和译字留在原位置。",
+            "tags": [
+              "前景锁定 + 背景动态切换",
+              "滚屏"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "同一树冠从下边缘回来，标题位置一路相同。",
+            "tags": [
+              "锚点保持、跨镜漂浮与匹配剪辑",
+              "滚屏"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 1.2,
+            "frameIndex": 36,
+            "image": "reports/date-rewind/evidence/00036.jpg",
+            "caption": "找到新机位",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.366667,
+            "frameIndex": 41,
+            "image": "reports/date-rewind/evidence/00041.jpg",
+            "caption": "黑带从底部入",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.4,
+            "frameIndex": 42,
+            "image": "reports/date-rewind/evidence/00042.jpg",
+            "caption": "树冠从下方重现",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.433333,
+            "frameIndex": 43,
+            "image": "reports/date-rewind/evidence/00043.jpg",
+            "caption": "人物往上卷",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.466667,
+            "frameIndex": 44,
+            "image": "reports/date-rewind/evidence/00044.jpg",
+            "caption": "接缝过字后",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.5,
+            "frameIndex": 45,
+            "image": "reports/date-rewind/evidence/00045.jpg",
+            "caption": "画面上下续接",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.533333,
+            "frameIndex": 46,
+            "image": "reports/date-rewind/evidence/00046.jpg",
+            "caption": "接缝抵达上沿",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.566667,
+            "frameIndex": 47,
+            "image": "reports/date-rewind/evidence/00047.jpg",
+            "caption": "只剩细横纹",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.6,
+            "frameIndex": 48,
+            "image": "reports/date-rewind/evidence/00048.jpg",
+            "caption": "背景干净",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.733333,
+            "frameIndex": 52,
+            "image": "reports/date-rewind/evidence/00052.jpg",
+            "caption": "小字转平",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 1.8,
+            "frameIndex": 54,
+            "image": "reports/date-rewind/evidence/00054.jpg",
+            "caption": "手写强调线",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 2.0,
+            "frameIndex": 60,
+            "image": "reports/date-rewind/evidence/00060.jpg",
+            "caption": "底部已换对白",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          }
+        ],
+        "pending": [
+          "能确认倒带观感、碎切顺序和画面错位，无法从成片确认每个镜头是否反放、变速倍率或原工程用的插件。",
+          "全段试听并分段复听，预览沿用原片 AAC 双声道混音。声音时间为听感结合波形定位的近似值。未分轨，不能确定素材名、具体声源或对白内容。"
+        ],
+        "source": {
+          "filmId": "date-rewind",
+          "caseId": "date-rewind-c03",
+          "start": 1.2,
+          "end": 2.2,
+          "sha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba",
+          "report": "reports/date-rewind/shots-report.html"
+        },
+        "evidenceBasis": "《日期.mp4》全段 4.90 秒，30 fps，147 帧。按播放顺序逐帧核对，复听原混音。F0 起算，区间含首帧、不含结束帧。"
+      }
+    },
+    {
+      "id": "date-rewind-c04",
+      "videoId": "date-rewind",
+      "start": 3.333333,
+      "end": 4.9,
+      "title": "先切全景，八帧后标题再掉下去",
+      "structure": "近处人物换成台阶和一群人的全景，标题继续占住中央，等它掉下去才看全人物关系。",
+      "typography": "同一组黑边米白字跨过景别变化，底部对白另行保留。",
+      "motion": "约 3.4 秒轻擦声先来。F108 切全景，F116 标题续向下掉，F125 剩字边，F126 离开。较低的滚动声还在，留 0.70 秒现场。",
+      "why": "先让眼睛适应新景别，再让字让开。开头从上方入，结尾继续往下出，方向连贯。",
+      "apply": "让一阵轻擦声提前进入，切到{人物全景}后保留标题 8 帧，再用 10 帧交替向左右倾斜着滑出。保留对白和现场动作，让尾音越过出画点。",
+      "kind": "packaging",
+      "tags": [
+        "跨镜留字",
+        "日期退场",
+        "错峰退出",
+        "下坠",
+        "先声后画",
+        "全景",
+        "时间字"
+      ],
+      "uses": [
+        "章节结束、字幕把注意力交还给下一场的人物。"
+      ],
+      "image": "reports/date-rewind/evidence/00121.jpg",
+      "evidenceBasis": "《日期.mp4》全段 4.90 秒，30 fps，147 帧。按播放顺序逐帧核对，复听原混音。F0 起算，区间含首帧、不含结束帧。",
+      "visualAnnotations": {
+        "summary": "先让眼睛适应新景别，再让字让开。开头从上方入，结尾继续往下出，方向连贯。",
+        "searchTags": [
+          "跨镜留字",
+          "日期退场",
+          "错峰退出",
+          "下坠",
+          "先声后画",
+          "全景",
+          "时间字"
+        ],
+        "borrowScope": [
+          "运动节奏",
+          "转场与画面衔接"
+        ],
+        "dimensions": [
+          {
+            "key": "rhythm",
+            "description": "先换全景，8 帧后动字，出画后余 21 帧。",
+            "tags": [
+              "错峰进入 + 整组停读",
+              "跨镜留字"
+            ],
+            "status": "source_frames_reviewed"
+          },
+          {
+            "key": "transition",
+            "description": "切换景别时保持字的位置，动作留到切点之后。",
+            "tags": [
+              "锚点保持、跨镜漂浮与匹配剪辑",
+              "跨镜留字"
+            ],
+            "status": "source_frames_reviewed"
+          }
+        ],
+        "evidenceFrames": [
+          {
+            "time": 3.566667,
+            "frameIndex": 107,
+            "image": "reports/date-rewind/evidence/00107.jpg",
+            "caption": "切宽前一帧",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 3.6,
+            "frameIndex": 108,
+            "image": "reports/date-rewind/evidence/00108.jpg",
+            "caption": "全景，字不动",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 3.866667,
+            "frameIndex": 116,
+            "image": "reports/date-rewind/evidence/00116.jpg",
+            "caption": "标题开始掉落",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 4.033333,
+            "frameIndex": 121,
+            "image": "reports/date-rewind/evidence/00121.jpg",
+            "caption": "倾斜着穿出下沿",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 4.166667,
+            "frameIndex": 125,
+            "image": "reports/date-rewind/evidence/00125.jpg",
+            "caption": "最后一小截",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 4.2,
+            "frameIndex": 126,
+            "image": "reports/date-rewind/evidence/00126.jpg",
+            "caption": "只剩现场与字幕",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          },
+          {
+            "time": 4.866667,
+            "frameIndex": 146,
+            "image": "reports/date-rewind/evidence/00146.jpg",
+            "caption": "人物动作继续",
+            "sourceSha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba"
+          }
+        ],
+        "pending": [
+          "能确认倒带观感、碎切顺序和画面错位，无法从成片确认每个镜头是否反放、变速倍率或原工程用的插件。",
+          "全段试听并分段复听，预览沿用原片 AAC 双声道混音。声音时间为听感结合波形定位的近似值。未分轨，不能确定素材名、具体声源或对白内容。"
+        ],
+        "source": {
+          "filmId": "date-rewind",
+          "caseId": "date-rewind-c04",
+          "start": 3.333333,
+          "end": 4.9,
+          "sha256": "2c8894fdb950d9f193dd8e0204e4419e59f443a47c79c45f94e79fb7728a7cba",
+          "report": "reports/date-rewind/shots-report.html"
+        },
+        "evidenceBasis": "《日期.mp4》全段 4.90 秒，30 fps，147 帧。按播放顺序逐帧核对，复听原混音。F0 起算，区间含首帧、不含结束帧。"
+      }
+    }
+  ],
+  "prompts": [
+    {
+      "kind": "setting",
+      "label": "时间跳转",
+      "caption": "新作共同设定",
+      "text": "沿用两场实拍。背景、时间主字、底部译字分层，只有背景受横纹和滚屏影响。声音依次由轻底声、骤响、短滑音和有尾巴的低冲击接力。"
+    },
+    {
+      "kind": "segment",
+      "label": "日期先停，背景继续倒带",
+      "caption": "0.00–4.90 秒 · 新作建议",
+      "text": "在{当前场景}保留两帧横向错位后切反打，带入短促滑音。将「{时间}」整组从上方交替倾斜落到中央，硬响先来，字停后再接一记低响。背景继续闪切，换到{过去场景}后只滚背景，低声自然拖尾。"
+    },
+    {
+      "kind": "segment",
+      "label": "换场扰动｜先撕开旧镜头，再一帧一换",
+      "caption": "0.00–1.20 秒 · 新作建议",
+      "text": "从{人物近景}的窗框和脸开始做四道局部横向撕裂，保持两帧再反打。近景、全景、手部各留 4、3、1 帧，再接过去的地点。脆响落在反打里，短滑音穿过碎切，末端连给三张一帧动作。"
+    },
+    {
+      "kind": "segment",
+      "label": "六帧滚屏｜背景翻卷，时间字不动",
+      "caption": "1.20–2.20 秒 · 新作建议",
+      "text": "先露出{目的地}约 5 帧。将同一场景上下拼接，使黑底白点的接缝在 6 帧内从底部滚到顶部，留 1 帧细横纹再清除。日期和译字固定，承接上一声低响的尾部。"
+    },
+    {
+      "kind": "segment",
+      "label": "先切全景，八帧后标题再掉下去",
+      "caption": "3.33–4.90 秒 · 新作建议",
+      "text": "让一阵轻擦声提前进入，切到{人物全景}后保留标题 8 帧，再用 10 帧交替向左右倾斜着滑出。保留对白和现场动作，让尾音越过出画点。"
+    }
+  ]
+}
